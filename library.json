@@ -2,6 +2,144 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-19_membrii-gyw.html",
+   "title": "Membrii GYW",
+   "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
+   "date": "2026-12-19",
+   "speakers": "Valentin Dragu, Alex Marian",
+   "thread_line": "6 threads · Japan, China and the ECB · jobs vs the 2% target · Nvidia's 12% jump · Micron and Apple · Arm, Anthropic and OpenAI's IPO · CoreWeave's 7.4% loan · a faster, harsher market",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "consumer",
+    "finance",
+    "macro-rates",
+    "mindset",
+    "policy",
+    "semis"
+   ],
+   "entities": [
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "BUYING-ADDING",
+     "conviction": "High",
+     "horizon": "to mid-2027",
+     "color": "green"
+    },
+    {
+     "key": "meta",
+     "ticker": "META",
+     "display": "Meta",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "broadcom",
+     "ticker": "AVGO",
+     "display": "Broadcom",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "sandisk",
+     "ticker": "SNDK",
+     "display": "SanDisk",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "arm",
+     "ticker": "ARM",
+     "display": "ARM",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "softbank",
+     "ticker": null,
+     "display": "SoftBank",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "Jan-Mar 2027",
+     "color": "red"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": "spring-summer 2027",
+     "color": "green"
+    },
+    {
+     "key": "coreweave",
+     "ticker": "CRWV",
+     "display": "CoreWeave",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "the-wolf-of-all-streets_2026-12-18_is-bitcoin-s-bottom-finally-in-benjamin-cowen.html",
    "title": "Is Bitcoin's Bottom Finally IN? | Benjamin Cowen",
    "channel": "The Wolf Of All Streets",
