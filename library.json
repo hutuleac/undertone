@@ -2,6 +2,180 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "anthony-pompliano_2026-12-19_bitcoin-ai-swarms-the-10x-acceleration-coming-in-2027.html",
+   "title": "Bitcoin, AI Swarms & the 10x Acceleration Coming in 2027",
+   "channel": "Anthony Pompliano",
+   "date": "2026-12-19",
+   "speakers": "Anthony Pompliano (host, voice lost, mostly listening), Jordi Visser (macro investor)",
+   "thread_line": "6 threads · the washout and a 6-12 week risk rally · Anthropic revenue and the private economy · feed / survive / settle the swarm portfolio · Fed, jobs and a dual-track economy · security, trust and tokenization · Bitcoin, quantum risk and the dollar",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "crypto",
+    "finance",
+    "macro-rates",
+    "policy",
+    "robotics",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "kre",
+     "ticker": null,
+     "display": "KRE",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "BUYING-ADDING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "BUYING-ADDING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "BUYING-ADDING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "BUYING-ADDING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3 years",
+     "color": "green"
+    },
+    {
+     "key": "eli-lilly",
+     "ticker": "LLY",
+     "display": "Eli Lilly",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3 years",
+     "color": "green"
+    },
+    {
+     "key": "costco",
+     "ticker": "COST",
+     "display": "Costco",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3 years",
+     "color": "green"
+    },
+    {
+     "key": "walmart",
+     "ticker": "WMT",
+     "display": "Walmart",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3 years",
+     "color": "green"
+    },
+    {
+     "key": "salesforce",
+     "ticker": "CRM",
+     "display": "Salesforce",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "adobe",
+     "ticker": "ADBE",
+     "display": "Adobe",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "ethereum",
+     "ticker": "ETH",
+     "display": "Ethereum",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "kkr",
+     "ticker": "KKR",
+     "display": "KKR",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "goldman-sachs",
+     "ticker": "GS",
+     "display": "Goldman Sachs",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "next 4 months",
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-19_membrii-gyw.html",
    "title": "Membrii GYW",
    "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
