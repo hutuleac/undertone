@@ -33799,6 +33799,60 @@
    "entities": []
   },
   {
+   "html": "sources-podcast_2026-09-08_mark-zuckerberg-on-how-meta-s-muse-ai-agent-will-make-people-money.html",
+   "title": "Mark Zuckerberg on how Meta's Muse AI agent will make people money",
+   "channel": "Sources Podcast",
+   "date": "2026-09-08",
+   "speakers": "Mark Zuckerberg (Meta CEO), host (Sources Podcast)",
+   "thread_line": "6 threads · distribute AI widely · data centers · Muse agent · privacy design · model race · trust & regulation",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "consumer",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "hugging-face",
+     "ticker": null,
+     "display": "Hugging Face",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "meta",
+     "ticker": "META",
+     "display": "Meta",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "multi-year",
+     "color": "green"
+    },
+    {
+     "key": "stripe",
+     "ticker": null,
+     "display": "Stripe",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "instacart",
+     "ticker": "CART",
+     "display": "Instacart",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "my-first-million_2026-09-07_a-high-school-dropout-reveals-how-he-built-a-200m-brand.html",
    "title": "A high school dropout reveals how he built a $200M brand",
    "channel": "My First Million",
