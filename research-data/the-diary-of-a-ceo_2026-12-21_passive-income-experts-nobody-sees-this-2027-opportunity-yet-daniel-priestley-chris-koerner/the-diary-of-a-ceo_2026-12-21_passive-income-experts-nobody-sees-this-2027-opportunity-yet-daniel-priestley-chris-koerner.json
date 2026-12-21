@@ -1,0 +1,472 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
+  "channel": "The Diary Of A CEO",
+  "speakers": "Steven Bartlett (host), Daniel Priestley, Chris Koerner",
+  "date": "2026-12-21",
+  "video_url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc",
+  "thread_line": "9 threads · why now, finding the idea, copying what works, cheap validation, product-market fit and selling, AI-run businesses, the software shake-out, 2027 opportunities, focus and quitting",
+  "category": "life",
+  "region": ""
+ },
+ "snapshot": [
+  "Two serial founders, Daniel Priestley and Chris Koerner, lay out parallel playbooks for starting a business in 2027: **Daniel's six steps** (founder-opportunity fit, validate, product-market fit, go to market, scale, exit) and **Chris's five-step, 8-week side-hustle blueprint** (spot, test, all in, and so on).",
+  "Both say ideas are cheap and **fit between founder and opportunity** is what matters: Chris's obsession audit (CHEST) and Daniel's passion + problem + profit, with Chris adding precedent.",
+  "Validation should be fast and cheap: a **waiting list of 150 people**, a fake checkout with price A/B tests, five questions on the way out, and cold calls to local suppliers.",
+  "They disagree on **product-market fit** (Daniel keeps it as a step; Chris says he lacked it in about 90% of 80+ launches) and on **mentors** (Daniel: helpful; Chris: advanced procrastination).",
+  "AI makes a no-employee business possible: Chris built **lead-gen sites for $11 plus $6 of AI credits** and now earns $3-4k a month from them. Daniel still prefers teams of four.",
+  "Both avoid trading, drop shipping and white-collar middle-of-the-barbell work, and expect **AI consulting, rank and rent, and buying retiring owners' businesses** to be the 2027 openings.",
+  "On software: huge SaaS firms are exposed, but **4-12 person niche software businesses with community and services** have a higher floor and a lower ceiling.",
+  "Mindset thread: hold both wing-walker railings before quitting, earn your first $100 online, be optimistic, and don't confuse a boss-free life with freedom."
+ ],
+ "themes": [
+  {
+   "id": "why-now",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "THE CASE FOR STARTING NOW",
+   "title": "Three tailwinds make 2027 the easiest time in decades to start",
+   "lead": "Free AI help, algorithms that show new accounts to the right audience, and retiring owners all favour new entrepreneurs, while jobs get harder to find.",
+   "bullets": [
+    "Daniel's three tailwinds: **AI as a near-free co-founder** (legal research, coaching), social algorithms that show content to new audiences without a following, and baby boomers aging out and leaving gaps to fill.",
+    "Daniel adds that it has never been harder to get a decent job, so entrepreneurship makes sense for more people; more entrepreneurs also put pressure on wages and lift the economy for non-founders.",
+    "Chris: skills need food storage the way a family once needed a buffalo before winter. A degree and a good job are not enough, and AI-enabled side hustles are the way to build the skill base.",
+    "Chris recently interviewed a **19-year-old making $10,000 a month** selling cinnamon rolls from her porch in suburban Dallas.",
+    "Chris sees the economy localising again, buying eggs from neighbours; the trade-off is maybe three small jobs instead of one steady job.",
+    "Daniel: one in 200 US businesses is now a seven-figure business with no employees, and that has tripled in three years.",
+    "Stat cited in the conversation: the average age of a successful founder is 42 and of someone selling a business for seven figures or more is 57, so there is more time than most people think."
+   ],
+   "quote": {
+    "text": "We are about to enter the greatest era of abundance that we've ever had.",
+    "cite": "— Chris Koerner"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "find-the-idea",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "STEP 1 · SPOT THE IDEA",
+   "title": "Find the idea for you: obsession audit and founder-opportunity fit",
+   "lead": "Generic ideas are worthless; the right idea is the one that overlaps your obsession, a problem you can solve and a route to profit.",
+   "bullets": [
+    "Chris's **CHEST audit**: Childhood (what you were obsessed with), Hijack (what you can't shut up about; ask five friends), Envy (whose life you covet in your feed), Spend (export Amazon transactions to ChatGPT), Teach (what you'd teach for free).",
+    "Chris: anything can make money now, so the passion no longer needs a profit filter. Shiny object syndrome just means you haven't found the right thing; follow traction, and treat distraction as a signal too (Steven's podcast only took off after three years).",
+    "Daniel's **founder-opportunity fit**: passion (you'd suffer for it), a problem you are uniquely placed to solve, and a sensible pathway to profit. Align origin, mission and vision (his example is Batman).",
+    "Daniel's three profit tests: customers with disposable income, an existing budget they are frustrated with, or a clear return on investment (painting a house, negotiation training, Facebook ads). His existing-budget example: a local KPMG already spending about $1,000 on unloved cupcakes every few days.",
+    "Chris adds a third P, **precedent**: his wife's mail-order recipe subscription flopped at $10 a month, and he says a business with no precedent has maybe a 5% chance of reaching $100 million.",
+    "Steven adds competence as a missing fourth ingredient, i.e. your 10-20 years of expertise. Chris adds that people sell to broke students out of insecurity because it's less intimidating than selling to a millionaire at a country club, which is where the money is.",
+    "Both use AI for self-discovery: Chris talks to it for hours about his childhood; Daniel builds a timeline of highs and lows and asks it to interview him on his origin story."
+   ],
+   "quote": {
+    "text": "ideas are like snowflakes. They're all unique.",
+    "cite": "— Chris Koerner"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "copy-what-works",
+   "tags": [
+    "career",
+    "consumer"
+   ],
+   "color": "amber",
+   "badge": "Counterintuitive take",
+   "status": "COMPETITION AND IDEA QUALITY",
+   "title": "Copy what works, don't twist it, and watch for mirage ideas",
+   "lead": "Seeing that someone already does your idea is evidence, not a reason to quit, but copy the real drivers rather than the Instagram surface.",
+   "bullets": [
+    "Mirage ideas (Steven's term): a campus ticketing or nightclub-night app, a social media agency. They look obvious because everyone has them, and the variance in outcomes is marginal.",
+    "Chris: adding a twist, such as cupcakes in a wine glass instead of a jar, is usually insecurity, not strategy. Differentiate by city, ad channel or market share instead.",
+    "Steven's story: a Warner Music CEO told him the first one-storey London record labels looked like a finished industry, and 10-15 years later they were skyscrapers.",
+    "Reasoning from analogy fails (Steven): founders pitched Tinder for shopping, but Tinder works because looks take a millisecond and personality takes longer, a first principle shopping doesn't share.",
+    "Daniel: check the real story behind a business that looks successful; a gorgeous New York cupcake shop turned out to be funded by a wealthy family. Use AI to build a profit-and-loss model, work there six months, or talk to staff.",
+    "Chris's e-commerce fulfilment firm changed every competitor fee it disliked, then realised each existed for a reason and ended up looking like them; mature industries (car rental, airlines) converge on what works."
+   ],
+   "quote": null,
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "validate-cheap",
+   "tags": [
+    "career",
+    "dev-workflow"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "STEP 2 · TEST IT",
+   "title": "Validate fast and cheap before building anything",
+   "lead": "Confidence-building mini-businesses, waiting lists, fake checkouts and cold calls show demand before you commit time or money.",
+   "bullets": [
+    "Daniel's **confidence-building business**: a 90-day campaign with a budget under $1,000 (for example collecting unwanted items and selling on eBay 50/50) to learn the mechanics, not to make money.",
+    "Daniel's **entrepreneur apprenticeship**: work 1-2 years directly for a founder, ideally one with under 10 employees. About a dozen of his ex-employees built multi-million businesses; one grew an air conditioning firm from $0.5M to $5M.",
+    "**Waiting list test** (Daniel): announce a new approach without describing it and see how fast 150 people join. A false store with A/B tested prices showed willingness to pay about £25 a month for a product that didn't yet exist; Steven's own test said about $30, then he shipped a costlier product and watched for reorders.",
+    "**Strategically introduced friction:** Chris suggests five questions (situation, outcome, what failed before, budget, anything else) after someone clicks buy, which raise purchase intent and can reveal a better idea, such as payments instead of accounting.",
+    "Daniel used this for four ideas with thousands of sign-ups each; every one raised over $1 million from angels after a couple of Zoom calls, selling the **CHAOS** pitch: concept, audience, offer, sales strategy.",
+    "Chris's **supplier call test**: he called every tree trimmer in Houston and Dallas about stump grinding; 80% didn't answer, 20-30% would subcontract, with about one trimmer per 10,000 people, giving a baseline for a third city.",
+    "Chris has an AI agent scan hundreds of Facebook groups daily for people asking for recommendations and drafts replies. Both say to test more ideas than feels reasonable."
+   ],
+   "quote": null,
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "pmf-and-pricing",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "STEP 3 · PRODUCT-MARKET FIT AND PRICE",
+   "title": "Is product-market fit a step or a white whale, and does profit come first?",
+   "lead": "Daniel treats product-market fit as a gate where you collect criticism; Chris says it rarely arrives and shouldn't discourage anyone.",
+   "bullets": [
+    "Daniel: do 30 sales meetings, get curious about every objection, and use gold, silver and bronze packages to find what people want. Criticism is free consulting.",
+    "Chris, who has launched over 80 businesses, says about 90% never had product-market fit; the other 10% feels like **sprinting down a hill away from a boulder** of customer demand. He would drop the step and keep a broad surface area of tests.",
+    "Steven: in year one, two friends asking when the next episode was coming, because they would not flatter him, was his product-market fit. Face thumbnails performed worse in year one and better in years two and three, so they sharpen in the market, not in their heads.",
+    "Pricing split: Daniel isn't worried about profitability early and would buy retail on Amazon to test a $300 package; Chris agrees demand is the hard part and says cupcake costs fall from $10 to $2 at scale.",
+    "Steven cites Paul Graham's do things that don't scale, with the Airbnb founders photographing hosts' homes themselves; a guest adds that almost everything their teams start is unprofitable at first.",
+    "Steven challenges that there would be demand for $5 bills sold at $1. Chris's answer is the ethical bait and switch: in a pricing meeting, frame it as learning, then offer the $5,000 option and see if they sign on the iPad; friends will praise a cupcake business, then go quiet when orders open.",
+    "Daniel's scissors analogy: a century ago any scissors sold; today the problem is getting people to buy among 1,500 variants on Amazon, so test whether you can get attention and a purchase at a set price."
+   ],
+   "quote": null,
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "go-to-market-sales",
+   "tags": [
+    "career"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "STEP 4 · GO TO MARKET",
+   "title": "Go to market is repetition and a sales process, not a personality",
+   "lead": "Once something works, do it again every week, track the activity, and treat sales as a scripted process introverts can run.",
+   "bullets": [
+    "Daniel's weekly **LAPS** metrics: leads, appointments, presentations, sales. Online: short form for attention, long form for trust, lead form to capture interest. A successful business is a band touring the same 20 songs.",
+    "Daniel's four sales buckets: a sales culture, warm leads (cold leads make salespeople quit), a weekly rhythm tracked on a wall chart, and a script.",
+    "His script has four bases: opening (rapport and framing), discovery (where they are, what held them back), presentation (insight, method, price), and completion (objections and next steps).",
+    "Chris: start with people who already trust you because the first sale is the hardest, and find a sales method that suits you; as an introvert he avoids in-person and phone selling.",
+    "Chris's eight-week framework: spot it (one to two weeks), test it, then go all in for two weeks; and don't rely on friends and family, who will not tell you whether it scales.",
+    "Asking strangers is a core skill: a short, specific question about their post gets a reply, and Chris ignores obviously AI-written emails but answers long, typo-filled ones with a real story. Approach the people around a famous person first."
+   ],
+   "quote": null,
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "ai-business-moats",
+   "tags": [
+    "dev-workflow",
+    "consumer"
+   ],
+   "color": "amber",
+   "badge": "Recommendation",
+   "status": "AI-RUN BUSINESSES AND CONTENT",
+   "title": "No-employee businesses are possible, but human faces and community are the moat",
+   "lead": "Chris runs lead-gen sites with almost no staff; Daniel says four people with AI agents beat zero, and both say lived experience is what AI can't copy.",
+   "bullets": [
+    "Chris's **rank-and-rent** example: an AI agent scanned US cities and industries for search demand with little supply; top hit was crane rental in Laredo, Texas. He bought the domain for $11, had an AI coding tool build the site with about $6 of credits, and a local crane owner now pays a flat monthly fee for exclusive leads.",
+    "That site makes $500 a month; all of his sites together make $3-4k a month. Tools: a domain registrar, an AI site builder, a call-tracking number and a lead form.",
+    "Daniel prefers **teams of four** with specialisation across media, growth, delight and performance, each person with their own AI agents; he does not think the optimal business has no employees.",
+    "Avoid commoditised trading (stocks, crypto, drop shipping; Daniel) and the middle of the barbell, white-collar work AI can do such as software engineers, accountants and CPAs (Chris); go either physical, like fixing toilets, or fully AI.",
+    "On AI slop: Chris says YouTube and Meta are deprioritising it and that OpenAI's Sora reached 100 million users in a week but failed; Steven cites a Financial Times report that time on social media has stagnated since 2022.",
+    "Daniel's **ecosystem business**: media, community, services and software together are hard to copy. The semantic algorithm gives newcomers an edge: a new dental-tips account reaches dentists, while established accounts such as Gary Vaynerchuk's lose reach.",
+    "Steven's five-years-out first principles: community, parasocial relationships and the irreplaceably human (streamers, vlogging, live casting). Audience sovereignty means treating social platforms as the top of the funnel and an email or address as the bottom."
+   ],
+   "quote": null,
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "software-shakeout",
+   "tags": [
+    "software",
+    "dev-workflow"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "SOFTWARE AND SAAS",
+   "title": "SaaS giants are exposed, but small software businesses have a better floor",
+   "lead": "Vibe coding hits software priced at $1,000 a month or more, yet 4-12 person niche products with community can profit from a few thousand subscribers.",
+   "bullets": [
+    "Chris won't invest in SaaS on the thesis that a 17-year-old can prompt a rebuild of a niche product, but he builds SaaS because it's a low-friction way to learn distribution, customer acquisition and Stripe. He would not raise money on something ChatGPT could eat in three months.",
+    "Daniel: SaaS locked in at $1,000 a month (12-20k a year) is most exposed; $30-50 tools with specialist knowledge, community and done-for-you services are safer. Steven adds that big tools like Slack and Monday survive because enterprises defer security risk.",
+    "Vibe-coded software is like getting a free puppy: fun on day one, then it needs looking after. Steven warns frontier labs are killing companies overnight.",
+    "Coase's law: companies are the size coordination requires, so a SaaS company could be 4-12 people with a few thousand subscribers. Daniel cites Jack Dorsey's essay on an AI brain managing work.",
+    "Chris's picture (his own SaaS has him and two co-founders, zero employees): software value rises from about a trillion to about $3 trillion with a flatter distribution; Anthropic, OpenAI, X and then many small makers. It's harder to go public and easier to make a living.",
+    "Daniel's own example is Vidary, a video-scripting and teleprompter app with a 4-12 person team that is profitable monthly and has Zoom sessions and accountability groups; he asks for training, community, services and tools in each product.",
+    "Higher floor, lower ceiling: a vet-clinic-specific CRM can beat Salesforce for vets, and, as with 1990s TV versus YouTube channels, a personal-brand face for the product matters."
+   ],
+   "quote": null,
+   "watch": "Daniel owns four software companies and an accelerator, and Chris builds SaaS himself, so both are describing their own bets.",
+   "names": null
+  },
+  {
+   "id": "opportunities-2027",
+   "tags": [
+    "career",
+    "finance"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "THE ENVELOPE QUESTIONS",
+   "title": "Where they'd put effort in 2027: AI consulting, rank and rent, retiring owners",
+   "lead": "Both pick opportunities where the buyer already has money and humans are still needed: AI consulting, lead sites, and boring boomer businesses.",
+   "bullets": [
+    "**Biggest mistake (envelope):** Chris wrote outsource your brain to AI (AI as partner, not brain); Daniel wrote supply-side thinking, i.e. loving your product instead of building customer pipelines.",
+    "**Business not to touch:** Chris, middle-of-the-barbell white-collar work like accounting or software engineering; Daniel, anything with poor founder-opportunity fit, such as football for him.",
+    "**AI consulting** (Chris): of 400 million small businesses, 85% say they need AI and only 12-15% use it. There are about a million management consultants, and he expects 10 million AI consultants. A phone-contacts route: record a coffee meeting, have an AI draft the proposal, and charge about $4,000 upfront plus $750 a month.",
+    "Daniel: set up every employee with five or six agents in a couple of days; he reckons a window of about three or four years. He also wants to build on consulting reports (McKinsey's workplace report): post daily on LinkedIn, run a 27-question assessment, and raise $1M at a $5M valuation within six months.",
+    "**Boring baby boomer businesses** (Daniel): 6 million US businesses have an owner over 60 and Goldman Sachs thinks under a million are ready to sell. Buy one with seller financing and start at $500k a year of revenue; Chris says 10,000 owners retire daily.",
+    "Chris says buyers of existing businesses fail only 5-10% of the time versus starting from scratch; he cites the Lindy effect, and Cody Sanchez's Biscout marketplace. Find owners by scraping business databases, Yelp and Google Maps with AI agents.",
+    "**With $1,000:** Chris would put $800 into a pallet of liquidated returns (blenders bought for about $1, sold at $12 on Facebook Marketplace) and spend the rest on a $20-a-month AI plan to help people in his orbit."
+   ],
+   "quote": null,
+   "watch": "Chris's own rank-and-rent income and Daniel's accelerator business both benefit if listeners pursue the opportunities they name.",
+   "names": null
+  },
+  {
+   "id": "focus-quitting-mindset",
+   "tags": [
+    "mindset",
+    "career"
+   ],
+   "color": "amber",
+   "badge": "Counterintuitive take",
+   "status": "MENTORS, FOCUS, QUITTING",
+   "title": "Hold both railings, don't wait for a mentor, and experiment before you focus",
+   "lead": "Quit only when the side project shows a path to enough income, and the founders split on mentors and on how much to focus.",
+   "bullets": [
+    "Daniel's **wing walker's code**: never let go of one railing until holding the other; test on the 20-30 spare weekly hours and quit when signals show a path to replacing income.",
+    "Mentors: Daniel says a mentor a few steps ahead helps; Steven adds they can make investor introductions; Chris says mentor hunting is procrastination and that the busy people you want are unavailable. Chris's workaround is a one-sentence question to an incumbent.",
+    "Chris on freedom: everyone has a boss, whether customers, the inbox or a spouse, and in his first year of business he had significantly less freedom. Daniel: entrepreneurship is a power-law game, not a bell curve, but most people never do the basics (post daily, call), so the top 5% is easier than it sounds.",
+    "Focus: Chris says focus is overrated; he weighed 260 pounds for a decade, then won ultramarathons, and compounding doesn't care if you focus. He had 7 businesses; once did $9.8M in 90 days with $1.2M profit and no shiny objects. Steven recommends being T-shaped in your 20s; Daniel wants a steel thread through everything; Steven is obsessive about one thing.",
+    "Chris had a false childhood memory (selling golf balls, a Disney trip, money never returned) that Claude surfaced as his drive; his mother's journals showed it never happened that way, and he says it doesn't matter.",
+    "Daniel's 2027 action: explore founder-opportunity fit on January 1; Chris's: make your first $100 online before judging entrepreneurship, and be impatient with action and patient with results.",
+    "Steven's **obvious pain paralysis**: the cost of a decision is visible and the upside abstract, so surround yourself with people living the upside. Daniel: pessimists sound smart, optimists win. Chris also cites the marshmallow-tower study in which children beat executives by iterating."
+   ],
+   "quote": {
+    "text": "people looking for a mentor is an advanced form of procrastination.",
+    "cite": "— Chris Koerner"
+   },
+   "watch": null,
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "icon": "🎯",
+   "tag": "Ideas",
+   "title": "Run the CHEST audit and score each idea on passion, a problem you can solve, profit and precedent before building."
+  },
+  {
+   "icon": "🧪",
+   "tag": "Validation",
+   "title": "Launch a waiting list with five questions and test two prices; aim for 150 sign-ups before making anything."
+  },
+  {
+   "icon": "🛠",
+   "tag": "Experience",
+   "title": "Take a 90-day sub-$1,000 side campaign or a one-to-two-year role with a founder to learn how the machine works."
+  },
+  {
+   "icon": "💰",
+   "tag": "Opportunities",
+   "title": "Shortlist AI consulting, rank-and-rent lead sites or buying a retiring owner's business; skip trading and the white-collar middle."
+  },
+  {
+   "icon": "📞",
+   "tag": "Selling",
+   "title": "Track leads, appointments, presentations and sales weekly, script the call, and start with people who already trust you."
+  },
+  {
+   "icon": "🚪",
+   "tag": "Career",
+   "title": "Quit only when the side project shows a path to your income, and earn your first $100 online before judging it."
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "I think passive income is a juvenile description of what someone who's never run a business or owned assets looks at someone who's got a business",
+   "cite": "— Daniel Priestley",
+   "why": "dismisses a popular framing"
+  },
+  {
+   "take": "people looking for a mentor is an advanced form of procrastination",
+   "cite": "— Chris Koerner",
+   "why": "contrarian on mentors"
+  },
+  {
+   "take": "the first business that I think is absolutely terrible is anything that is trading",
+   "cite": "— Daniel Priestley",
+   "why": "names the business to avoid"
+  },
+  {
+   "take": "a very bad time to be a SAS and it's a very amazing time to start one",
+   "cite": "— Chris Koerner",
+   "why": "two-sided call on software"
+  },
+  {
+   "take": "I think focus is overrated",
+   "cite": "— Chris Koerner",
+   "why": "against the standard advice"
+  },
+  {
+   "take": "pessimists always sound smart. Optimists actually win the game",
+   "cite": "— Daniel Priestley",
+   "why": "personal conviction"
+  }
+ ],
+ "claims": [
+  {
+   "who": "Chris Koerner",
+   "claim": "There will be over 10 million AI consultants helping business owners save or make money with AI over the next decade.",
+   "metric": "AI consultants",
+   "target": "10 million",
+   "by": "next decade",
+   "condition": null,
+   "entity": null
+  },
+  {
+   "who": "Daniel Priestley",
+   "claim": "Setting up every employee with AI agents is an opportunity with probably a three or four year window.",
+   "metric": "AI agent rollout window",
+   "target": null,
+   "by": "3-4 years",
+   "condition": null,
+   "entity": null
+  },
+  {
+   "who": "Chris Koerner",
+   "claim": "Software value will grow from about $1 trillion to about $3 trillion with more small makers and fewer public behemoths.",
+   "metric": "software value",
+   "target": "$3 trillion",
+   "by": null,
+   "condition": null,
+   "entity": null
+  },
+  {
+   "who": "Steven Bartlett",
+   "claim": "Informational podcasting becomes commoditised and moves to live casting, with streaming, vlogging and in-person communities growing.",
+   "metric": "content formats",
+   "target": "live casting",
+   "by": "5 years",
+   "condition": null,
+   "entity": null
+  },
+  {
+   "who": "Chris Koerner",
+   "claim": "People who buy an existing retiring owner's business fail at about 5-10%, the inverse of starting from scratch.",
+   "metric": "failure rate of acquired businesses",
+   "target": "5-10%",
+   "by": null,
+   "condition": null,
+   "entity": null
+  },
+  {
+   "who": "Daniel Priestley",
+   "claim": "Building on a consulting report with daily LinkedIn posts and an assessment can raise $1 million on a $5 million valuation.",
+   "metric": "angel raise",
+   "target": "$1M at $5M valuation",
+   "by": "6 months",
+   "condition": "if 500-1,000 people engage",
+   "entity": null
+  }
+ ],
+ "relations": [],
+ "other_news": [
+  {
+   "icon": "📚",
+   "title": "Sources referenced this episode: Paul Graham's essay Do Things That Don't Scale (Airbnb photos), Jack Dorsey's essay on company structure and context, a Financial Times report on stagnating social media time, Goldman Sachs on businesses ready to sell, McKinsey's workplace report, Cody Sanchez's Biscout, David Goggins' ultramarathons, Daniel's book Scorecard Marketing.",
+   "tag": "Sources"
+  },
+  {
+   "icon": "📰",
+   "title": "Mark Zuckerberg said on an earnings call that apps will move from recommending content to an AI that understands each user and can generate personalised content.",
+   "tag": "Platforms"
+  },
+  {
+   "icon": "🧠",
+   "title": "Chris says new science shows brain pathways are not fixed at 25; he went from delivering pizzas and average grades to knocking on 50,000 doors in Hungary on a two-year church mission, which changed him.",
+   "tag": "Mindset"
+  },
+  {
+   "icon": "📺",
+   "title": "Where to follow: Chris's YouTube channel covers business ideas and how to start them; Daniel's channel unpacks seven-figure businesses, and he has written seven books on entrepreneurship.",
+   "tag": "Creators"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "CHEST audit",
+   "def": "Chris's five prompts for finding an obsession: Childhood, Hijack, Envy, Spend, Teach."
+  },
+  {
+   "term": "Founder-opportunity fit",
+   "def": "A good match between who the founder is and the business chosen, covering passion, a problem they can solve and a path to profit."
+  },
+  {
+   "term": "Confidence-building business",
+   "def": "A 90-day, under-$1,000 campaign run to learn the mechanics of selling, not to earn."
+  },
+  {
+   "term": "Entrepreneur apprenticeship",
+   "def": "Working directly under a founder for one to two years to see the whole business."
+  },
+  {
+   "term": "CHAOS",
+   "def": "Daniel's investor-ready checklist: concept, audience, offer, sales strategy."
+  },
+  {
+   "term": "Strategically introduced friction",
+   "def": "Adding a few questions before a waiting-list sign-up to raise intent and learn about the buyer."
+  },
+  {
+   "term": "LAPS",
+   "def": "Leads, appointments, presentations, sales: the weekly activity counts Daniel tracks."
+  },
+  {
+   "term": "Rank and rent",
+   "def": "Building a website that ranks for local searches and renting the leads to a business owner for a monthly fee."
+  },
+  {
+   "term": "Middle of the barbell",
+   "def": "White-collar work that AI can disrupt, as opposed to hands-on trades or fully AI-based businesses."
+  },
+  {
+   "term": "Ecosystem business",
+   "def": "A business combining media, community, services and software so the whole is harder to copy."
+  },
+  {
+   "term": "Wing walker's code",
+   "def": "Never release one railing until you hold the next; keep your job until the side business shows a path."
+  },
+  {
+   "term": "Obvious pain paralysis",
+   "def": "Steven's term for stalling because the cost of acting is visible and the upside is abstract."
+  },
+  {
+   "term": "Lindy effect",
+   "def": "The longer something has lasted, the longer it is expected to last."
+  },
+  {
+   "term": "Coase's law",
+   "def": "Companies end up the size that coordination requires, and technology changes that size."
+  }
+ ]
+}
