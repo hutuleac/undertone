@@ -2,6 +2,236 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "latent-space_2026-12-21_how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deployed.html",
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+   "channel": "Latent Space",
+   "date": "2026-12-21",
+   "speakers": "Jared Friedman (YC partner, Scribd co-founder); host Basil Chatha",
+   "thread_line": "7 threads · YC as a software company, founder tooling, post-training, compute bottlenecks, AI-native batches, agents as customers, hard tech",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "biotech",
+    "career",
+    "dev-workflow",
+    "energy",
+    "robotics",
+    "semis",
+    "software",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "y-combinator",
+     "ticker": null,
+     "display": "Y Combinator",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "salesforce",
+     "ticker": "CRM",
+     "display": "Salesforce",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "conductor",
+     "ticker": null,
+     "display": "Conductor",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "capy",
+     "ticker": null,
+     "display": "Capy",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "cmux",
+     "ticker": null,
+     "display": "cmux",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "scale-ai",
+     "ticker": null,
+     "display": "Scale AI",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "wafer",
+     "ticker": null,
+     "display": "Wafer",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "deepgram",
+     "ticker": null,
+     "display": "Deepgram",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "instinct",
+     "ticker": null,
+     "display": "Instinct",
+     "stance": "UNCERTAIN",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tsmc",
+     "ticker": "TSM",
+     "display": "TSMC",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "asml",
+     "ticker": "ASML",
+     "display": "ASML",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "together-ai",
+     "ticker": null,
+     "display": "Together AI",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "boom-supersonic",
+     "ticker": null,
+     "display": "Boom Supersonic",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "short term",
+     "color": "green"
+    },
+    {
+     "key": "stripe",
+     "ticker": null,
+     "display": "Stripe",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "dropbox",
+     "ticker": "DBX",
+     "display": "Dropbox",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "supabase",
+     "ticker": null,
+     "display": "Supabase",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "agentmail",
+     "ticker": null,
+     "display": "AgentMail",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "agent-phone",
+     "ticker": null,
+     "display": "Agent Phone",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "UNCERTAIN",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "starcloud",
+     "ticker": null,
+     "display": "StarCloud",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "next few years",
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anduril",
+     "ticker": null,
+     "display": "Anduril",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "gecko-robotics",
+     "ticker": null,
+     "display": "Gecko Robotics",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "the-diary-of-a-ceo_2026-12-21_passive-income-experts-nobody-sees-this-2027-opportunity-yet-daniel-priestley-chris-koerner.html",
    "title": "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
    "channel": "The Diary Of A CEO",
