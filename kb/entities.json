@@ -313,6 +313,7 @@
   "credit-suisse": {"name": "Credit Suisse", "ticker": null, "kind": "company", "aliases": []},
   "credo": {"name": "Credo", "ticker": "CRDO", "kind": "company", "aliases": ["credo (crdo)"]},
   "cresta": {"name": "Cresta", "ticker": null, "kind": "company", "aliases": []},
+  "cristian-ionesi": {"name": "Cristian Ionesi", "ticker": null, "kind": "person", "aliases": []},
   "cristiano-amon": {"name": "Cristiano Amon", "ticker": null, "kind": "person", "aliases": []},
   "crowdstrike": {"name": "CrowdStrike", "ticker": "CRWD", "kind": "company", "aliases": ["crowdstrike (crwd)"]},
   "crunchyroll": {"name": "Crunchyroll", "ticker": null, "kind": "company", "aliases": []},

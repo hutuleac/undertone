@@ -2,6 +2,26 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "it-school_2026-12-22_sfarsitul-programarii-clasice-ce-trebuie-sa-stii-acum-cristian-ionesi.html",
+   "title": "Sfârșitul programării clasice? Ce trebuie să știi acum | Cristian Ionesi",
+   "channel": "IT School",
+   "date": "2026-12-22",
+   "speakers": "Cristian Ionesi (guest, AI-agent creator and community founder), Marius (host)",
+   "thread_line": "4 threads · the programmer as the accountable person · juniors and context engineering · Romania's adoption gap · family, attention and community",
+   "category": "dev",
+   "region": "ro",
+   "tags": [
+    "career",
+    "consumer",
+    "dev-workflow",
+    "family",
+    "mindset",
+    "relationships",
+    "romania"
+   ],
+   "entities": []
+  },
+  {
    "html": "silicon-valley-girl_2026-12-22_google-x-founder-the-3-biggest-business-opportunities-in-the-ai-era.html",
    "title": "Google X Founder: The 3 Biggest Business Opportunities in the AI Era",
    "channel": "Silicon Valley Girl",
