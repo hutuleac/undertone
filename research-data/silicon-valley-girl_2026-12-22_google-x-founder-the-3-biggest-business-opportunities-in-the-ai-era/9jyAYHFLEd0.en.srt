@@ -1,0 +1,6259 @@
+1
+00:00:00,200 --> 00:00:05,000
+I have one regret in my life. I wish I
+
+2
+00:00:02,720 --> 00:00:07,038
+was in my 20s again because so much
+
+3
+00:00:05,000 --> 00:00:09,198
+amazing stuff is happening right now.
+
+4
+00:00:07,038 --> 00:00:11,640
+>> This is Sebastian Thrun. He founded
+
+5
+00:00:09,198 --> 00:00:13,239
+Google X, co-founded Udacity, and
+
+6
+00:00:11,640 --> 00:00:15,600
+started [music] the self-driving car
+
+7
+00:00:13,239 --> 00:00:17,760
+project that became Waymo.
+
+8
+00:00:15,599 --> 00:00:21,439
+So I have to bring this up.
+
+9
+00:00:17,760 --> 00:00:23,200
+>> My god. Sadly, it wasn't a good product.
+
+10
+00:00:21,440 --> 00:00:25,840
+AI wasn't ready at the time.
+
+11
+00:00:23,199 --> 00:00:28,158
+>> How do you know when you stop pushing on
+
+12
+00:00:25,839 --> 00:00:29,600
+the concrete idea and still pursue the
+
+13
+00:00:28,158 --> 00:00:30,798
+vision as a founder?
+
+14
+00:00:29,600 --> 00:00:32,279
+>> People shouldn't be patient when it
+
+15
+00:00:30,798 --> 00:00:33,839
+comes to ideas, but they should be
+
+16
+00:00:32,279 --> 00:00:35,279
+patient when it comes to a vision.
+
+17
+00:00:33,840 --> 00:00:37,799
+>> What if the thought that you're getting
+
+18
+00:00:35,279 --> 00:00:38,919
+from making those mistakes is I'm just
+
+19
+00:00:37,798 --> 00:00:40,658
+not built for this?
+
+20
+00:00:38,918 --> 00:00:41,778
+>> That's just so wrong. You got to take
+
+21
+00:00:40,658 --> 00:00:42,978
+your ego out of it.
+
+22
+00:00:41,779 --> 00:00:44,659
+>> Can you name top three business
+
+23
+00:00:42,978 --> 00:00:47,500
+opportunities for founders?
+
+24
+00:00:44,658 --> 00:00:50,060
+>> I have this rule.
+
+25
+00:00:47,500 --> 00:00:52,859
+>> You co-founded Google X.
+
+26
+00:00:50,060 --> 00:00:55,540
+You co-founded Waymo. You founded
+
+27
+00:00:52,859 --> 00:00:56,899
+Udacity. You co-founded Kitty Hawk. You
+
+28
+00:00:55,539 --> 00:00:58,618
+are doing so many things.
+
+29
+00:00:56,899 --> 00:00:59,060
+>> And we just sold Cresta to Salesforce
+
+30
+00:00:58,618 --> 00:01:00,298
+yesterday.
+
+31
+00:00:59,060 --> 00:01:00,900
+>> Oh, you just sold Cresta?
+
+32
+00:01:00,298 --> 00:01:03,859
+>> Yeah.
+
+33
+00:01:00,899 --> 00:01:05,620
+>> Oh. Congratulations. Okay, we need to
+
+34
+00:01:03,859 --> 00:01:08,019
+talk about this. You're doing so many
+
+35
+00:01:05,620 --> 00:01:09,900
+projects at the same time, and we are
+
+36
+00:01:08,019 --> 00:01:11,779
+living through a different time now
+
+37
+00:01:09,900 --> 00:01:13,660
+versus when you started all of this. How
+
+38
+00:01:11,778 --> 00:01:17,179
+is this time different? What do you see?
+
+39
+00:01:13,659 --> 00:01:19,738
+>> I am one regret in my life. I'm too old.
+
+40
+00:01:17,180 --> 00:01:21,220
+I wish I was in my 20s again because so
+
+41
+00:01:19,739 --> 00:01:24,058
+much amazing stuff is happening right
+
+42
+00:01:21,219 --> 00:01:27,659
+now. We see such a revolution of
+
+43
+00:01:24,058 --> 00:01:30,418
+society, of people, of the global
+
+44
+00:01:27,659 --> 00:01:32,539
+discourse, of technology that it's just
+
+45
+00:01:30,418 --> 00:01:33,459
+amazing to see all this progress in such
+
+46
+00:01:32,540 --> 00:01:34,620
+a short amount of time.
+
+47
+00:01:33,459 --> 00:01:36,939
+>> This is interesting that you mention
+
+48
+00:01:34,620 --> 00:01:38,620
+that. I had Brian Chesky in this seat,
+
+49
+00:01:36,939 --> 00:01:41,539
+and he was talking to me about how he
+
+50
+00:01:38,620 --> 00:01:44,779
+was just that he were 26 again. At the
+
+51
+00:01:41,540 --> 00:01:46,379
+same time, I heard Sergey Brin say he's
+
+52
+00:01:44,778 --> 00:01:48,418
+so proud of what they're building at
+
+53
+00:01:46,379 --> 00:01:50,300
+Google that he wouldn't go back to his
+
+54
+00:01:48,418 --> 00:01:53,698
+20s just yet.
+
+55
+00:01:50,299 --> 00:01:55,659
+Do you think this newcomer's energy
+
+56
+00:01:53,698 --> 00:01:56,739
+beats experience and connections that
+
+57
+00:01:55,659 --> 00:01:58,698
+you've made in Silicon Valley?
+
+58
+00:01:56,739 --> 00:02:00,171
+>> I think it's both, honestly. Experience
+
+59
+00:01:58,698 --> 00:02:02,171
+gets you to become more
+
+60
+00:02:00,171 --> 00:02:04,971
+and you understand what's what's
+
+61
+00:02:02,171 --> 00:02:07,891
+important much, much better. So most of
+
+62
+00:02:04,971 --> 00:02:10,572
+my experience is actually people, how to
+
+63
+00:02:07,891 --> 00:02:13,972
+empower people, how to build teams, how
+
+64
+00:02:10,572 --> 00:02:15,451
+to focus teams, less so is technology,
+
+65
+00:02:13,972 --> 00:02:17,812
+even though I'm a technologist by
+
+66
+00:02:15,451 --> 00:02:19,692
+training. And those skills are like
+
+67
+00:02:17,812 --> 00:02:21,012
+they're timeless, right? Like people
+
+68
+00:02:19,692 --> 00:02:23,012
+want to be respected, people want to
+
+69
+00:02:21,012 --> 00:02:24,132
+understand, they want safety, they want
+
+70
+00:02:23,012 --> 00:02:25,292
+to have clarity, they want to have
+
+71
+00:02:24,132 --> 00:02:26,932
+vision, they want to have leadership.
+
+72
+00:02:25,292 --> 00:02:28,331
+And then technology changes, right? We
+
+73
+00:02:26,931 --> 00:02:30,651
+go through, I don't know, quantum
+
+74
+00:02:28,331 --> 00:02:31,852
+computing and blockchain and now
+
+75
+00:02:30,651 --> 00:02:35,571
+artificial intelligence.
+
+76
+00:02:31,852 --> 00:02:37,692
+>> Talk to me about ideas. Uh you said that
+
+77
+00:02:35,572 --> 00:02:40,092
+sometimes you work on a bad idea for 6
+
+78
+00:02:37,692 --> 00:02:41,611
+months versus shutting it down within 24
+
+79
+00:02:40,092 --> 00:02:43,252
+hours. Is there something you think
+
+80
+00:02:41,611 --> 00:02:45,371
+you're working on that needs to be shut
+
+81
+00:02:43,252 --> 00:02:47,412
+down? [laughter]
+
+82
+00:02:45,372 --> 00:02:49,052
+>> I just stepped down from a position in a
+
+83
+00:02:47,412 --> 00:02:51,731
+social network company where I really
+
+84
+00:02:49,051 --> 00:02:53,012
+helped trying to build a an AI for
+
+85
+00:02:51,731 --> 00:02:55,931
+social media.
+
+86
+00:02:53,012 --> 00:02:57,812
+But um overall what what's happening is
+
+87
+00:02:55,931 --> 00:02:59,731
+it's very hard to get the timing right.
+
+88
+00:02:57,812 --> 00:03:01,172
+So in in in my world, what I always
+
+89
+00:02:59,731 --> 00:03:03,852
+believe in that there's has to be a kind
+
+90
+00:03:01,171 --> 00:03:05,692
+of a north star vision, something that
+
+91
+00:03:03,852 --> 00:03:07,331
+there has to be true no matter what.
+
+92
+00:03:05,692 --> 00:03:09,132
+Like for example, when I built Udacity,
+
+93
+00:03:07,331 --> 00:03:11,731
+I really believed that education should
+
+94
+00:03:09,132 --> 00:03:13,852
+be democratized and reach everybody. And
+
+95
+00:03:11,731 --> 00:03:15,532
+that is the guiding path. And then you
+
+96
+00:03:13,852 --> 00:03:17,132
+you make a lot of mistakes. You try
+
+97
+00:03:15,532 --> 00:03:18,772
+something out. It's almost like like
+
+98
+00:03:17,132 --> 00:03:21,292
+throwing spaghetti on the wall and you
+
+99
+00:03:18,771 --> 00:03:23,531
+throw it and it like falls down and and
+
+100
+00:03:21,292 --> 00:03:25,611
+yeah, I mean, generally speaking, the
+
+101
+00:03:23,532 --> 00:03:27,012
+the people who stick with the idea do
+
+102
+00:03:25,611 --> 00:03:29,271
+better than the people who move on all
+
+103
+00:03:27,012 --> 00:03:31,792
+the time. It's really easy to move on.
+
+104
+00:03:29,271 --> 00:03:34,711
+It's much harder to to stay with it. But
+
+105
+00:03:31,792 --> 00:03:36,271
+when the when the north star is correct,
+
+106
+00:03:34,711 --> 00:03:37,991
+there is a way to make it happen. You
+
+107
+00:03:36,271 --> 00:03:40,072
+just have to be on it long enough.
+
+108
+00:03:37,991 --> 00:03:42,191
+>> Okay. So I have to bring this up.
+
+109
+00:03:40,072 --> 00:03:42,991
+>> Ah. [laughter] My god.
+
+110
+00:03:42,192 --> 00:03:44,272
+>> Look at them.
+
+111
+00:03:42,991 --> 00:03:47,551
+>> It's dangerous.
+
+112
+00:03:44,271 --> 00:03:50,151
+>> I actually think they are so cool. Like
+
+113
+00:03:47,551 --> 00:03:52,591
+they are so lightweight and they don't
+
+114
+00:03:50,151 --> 00:03:53,071
+fall down. Like it's actually a really
+
+115
+00:03:52,592 --> 00:03:54,392
+cool product.
+
+116
+00:03:53,072 --> 00:03:57,592
+>> Look amazing. 42 grams.
+
+117
+00:03:54,391 --> 00:03:58,352
+>> 42 grams. So tell me, when was the last
+
+118
+00:03:57,592 --> 00:04:00,552
+time you held them?
+
+119
+00:03:58,352 --> 00:04:02,551
+>> Wow. [laughter]
+
+120
+00:04:00,551 --> 00:04:04,554
+This I'm very, very proud of it, even
+
+121
+00:04:02,551 --> 00:04:06,713
+though wasn't a commercial success. It
+
+122
+00:04:04,554 --> 00:04:08,834
+was really a precursor, Google Glass.
+
+123
+00:04:06,713 --> 00:04:10,713
+The project started by Larry and Sergey
+
+124
+00:04:08,834 --> 00:04:12,794
+telling me, look, we want to basically
+
+125
+00:04:10,713 --> 00:04:14,433
+build a brain implant. And I went around
+
+126
+00:04:12,794 --> 00:04:15,794
+and asked like, what's the safest and
+
+127
+00:04:14,433 --> 00:04:17,992
+best way to build a brain implant? And
+
+128
+00:04:15,794 --> 00:04:19,432
+the answer is, there is no safe way.
+
+129
+00:04:17,992 --> 00:04:20,754
+Like you have to have a surgeon open
+
+130
+00:04:19,432 --> 00:04:22,514
+your skull and that and you have to
+
+131
+00:04:20,754 --> 00:04:25,274
+maintain it. Then I said, okay, what if
+
+132
+00:04:22,514 --> 00:04:27,234
+the second best? Uh I built a sensor
+
+133
+00:04:25,274 --> 00:04:28,994
+exactly where people's perception is,
+
+134
+00:04:27,233 --> 00:04:30,873
+where their eyes are, where their voice
+
+135
+00:04:28,994 --> 00:04:32,434
+is, and so on. And this thing has a
+
+136
+00:04:30,874 --> 00:04:34,114
+camera, you can see what you are seeing.
+
+137
+00:04:32,434 --> 00:04:35,114
+It has a microphone, you can hear what
+
+138
+00:04:34,113 --> 00:04:36,393
+you're what you're talking to, what
+
+139
+00:04:35,113 --> 00:04:37,953
+you're listening to.
+
+140
+00:04:36,394 --> 00:04:40,114
+And all these things come together and
+
+141
+00:04:37,954 --> 00:04:42,793
+build a beautiful device. And then we
+
+142
+00:04:40,113 --> 00:04:44,393
+built this as a basically a portable PC
+
+143
+00:04:42,793 --> 00:04:46,633
+that could do all kinds of stuff. It
+
+144
+00:04:44,394 --> 00:04:49,093
+weighs 42 grams. It has a dual core PC.
+
+145
+00:04:46,634 --> 00:04:50,894
+It has Wi-Fi. It has a Bluetooth. It has
+
+146
+00:04:49,093 --> 00:04:53,014
+a display. It has battery for a whole
+
+147
+00:04:50,894 --> 00:04:54,934
+day. It has speakers. A lot of stuff
+
+148
+00:04:53,014 --> 00:04:58,454
+integrated, camera. And it was a
+
+149
+00:04:54,934 --> 00:05:00,054
+beautiful exercise. Sadly, it didn't
+
+150
+00:04:58,454 --> 00:05:01,694
+wasn't a good product. We didn't we
+
+151
+00:05:00,053 --> 00:05:02,853
+didn't fully understand what the product
+
+152
+00:05:01,694 --> 00:05:05,374
+really is. We kind of built this
+
+153
+00:05:02,853 --> 00:05:07,014
+technology without clarity. Who's going
+
+154
+00:05:05,374 --> 00:05:08,574
+to buy it and why they want to buy it?
+
+155
+00:05:07,014 --> 00:05:09,934
+But it turns out the the better way
+
+156
+00:05:08,574 --> 00:05:11,254
+would have been in hindsight to market
+
+157
+00:05:09,934 --> 00:05:13,534
+it more like an outdoor device, like an
+
+158
+00:05:11,254 --> 00:05:15,174
+out and about, because indoors privacy
+
+159
+00:05:13,533 --> 00:05:17,134
+issues came up and the privacy issues
+
+160
+00:05:15,173 --> 00:05:18,493
+were very, very cracked. Uh people
+
+161
+00:05:17,134 --> 00:05:20,454
+didn't want to be filmed with someone
+
+162
+00:05:18,494 --> 00:05:21,494
+wearing this thing and then it went down
+
+163
+00:05:20,454 --> 00:05:23,334
+the drain afterwards.
+
+164
+00:05:21,494 --> 00:05:25,614
+>> Do you wish you kept pushing further?
+
+165
+00:05:23,334 --> 00:05:26,374
+Cuz now we see meta glasses and they're
+
+166
+00:05:25,613 --> 00:05:28,973
+pretty cool.
+
+167
+00:05:26,374 --> 00:05:30,894
+>> Yeah, I mean, that that field is hot. Uh
+
+168
+00:05:28,973 --> 00:05:33,413
+I have an an Apple Vision Pro. I have
+
+169
+00:05:30,894 --> 00:05:34,614
+meta glasses at home. The entire idea
+
+170
+00:05:33,413 --> 00:05:36,813
+that that you have something with you
+
+171
+00:05:34,613 --> 00:05:38,493
+that can talk to you, I'm still waiting
+
+172
+00:05:36,814 --> 00:05:39,774
+for the universal AI to be on it.
+
+173
+00:05:38,494 --> 00:05:41,134
+Something that gives me advice when I
+
+174
+00:05:39,774 --> 00:05:42,894
+need it, but we're getting really,
+
+175
+00:05:41,134 --> 00:05:44,374
+really, really close, right? There's a
+
+176
+00:05:42,894 --> 00:05:46,814
+whole bunch of companies now that build
+
+177
+00:05:44,374 --> 00:05:48,174
+glasses specifically to coach you. And
+
+178
+00:05:46,814 --> 00:05:49,294
+when that happens, I think we're going
+
+179
+00:05:48,173 --> 00:05:51,373
+to be better people because we have
+
+180
+00:05:49,293 --> 00:05:52,973
+someone like a wingman who can talk to
+
+181
+00:05:51,374 --> 00:05:53,814
+us when we need it and help us be better
+
+182
+00:05:52,973 --> 00:05:55,373
+human beings.
+
+183
+00:05:53,814 --> 00:05:56,854
+>> Yeah, and that's already happening,
+
+184
+00:05:55,374 --> 00:05:58,774
+right, with uh, you know, all the
+
+185
+00:05:56,853 --> 00:06:00,933
+devices, the wearables that we have with
+
+186
+00:05:58,774 --> 00:06:03,334
+AIs. And I really like what you said is
+
+187
+00:06:00,934 --> 00:06:06,335
+that founders often have the right
+
+188
+00:06:03,334 --> 00:06:09,134
+intuition, but they have wrong ideas.
+
+189
+00:06:06,334 --> 00:06:11,454
+How do you know when you stop pushing on
+
+190
+00:06:09,134 --> 00:06:13,014
+the concrete idea and still pursue the
+
+191
+00:06:11,454 --> 00:06:15,254
+vision as a founder?
+
+192
+00:06:13,014 --> 00:06:17,854
+>> I believe that if the vision is
+
+193
+00:06:15,254 --> 00:06:20,214
+game-changing and your vision passes
+
+194
+00:06:17,855 --> 00:06:21,775
+your grandmother test, which is the
+
+195
+00:06:20,214 --> 00:06:23,594
+vision that your grandmother would
+
+196
+00:06:21,774 --> 00:06:24,294
+understand and appreciate,
+
+197
+00:06:23,595 --> 00:06:26,975
+>> Hm.
+
+198
+00:06:24,295 --> 00:06:28,615
+>> then you should keep pushing it.
+
+199
+00:06:26,975 --> 00:06:29,254
+>> So you wish you you kept pushing the
+
+200
+00:06:28,615 --> 00:06:30,975
+glasses?
+
+201
+00:06:29,254 --> 00:06:32,735
+>> Glasses, we should have keep pushing it.
+
+202
+00:06:30,975 --> 00:06:33,975
+AI wasn't ready at the time, so we
+
+203
+00:06:32,735 --> 00:06:35,495
+couldn't build a system that could
+
+204
+00:06:33,975 --> 00:06:37,215
+listen to you and become a good advisor.
+
+205
+00:06:35,495 --> 00:06:40,134
+They didn't exist 15 years ago. So it
+
+206
+00:06:37,214 --> 00:06:41,614
+became more of a a GoPro version of
+
+207
+00:06:40,134 --> 00:06:43,454
+mobile GoPro, and had we pushed it
+
+208
+00:06:41,615 --> 00:06:45,295
+longer, it might have worked. Yeah.
+
+209
+00:06:43,454 --> 00:06:46,814
+>> How do you know you're too early when it
+
+210
+00:06:45,295 --> 00:06:48,855
+comes to building something with Kitty
+
+211
+00:06:46,814 --> 00:06:51,055
+Hawk, right? I don't know. You saw Elon
+
+212
+00:06:48,855 --> 00:06:51,254
+Musk's presentation, right? What did you
+
+213
+00:06:51,055 --> 00:06:52,295
+think?
+
+214
+00:06:51,254 --> 00:06:55,055
+>> Yes, I did. It was a amazing
+
+215
+00:06:52,295 --> 00:06:56,535
+presentation. I if I have one flaw in my
+
+216
+00:06:55,055 --> 00:06:58,415
+life, it's I'm tend to be a little bit
+
+217
+00:06:56,535 --> 00:06:59,375
+on the early side, where it's good or
+
+218
+00:06:58,415 --> 00:07:01,775
+bad.
+
+219
+00:06:59,375 --> 00:07:06,214
+But there's no no good timing. And many
+
+220
+00:07:01,774 --> 00:07:08,774
+ideas in Silicon Valley uh work after 20
+
+221
+00:07:06,214 --> 00:07:10,534
+years of failure. It's very common. And
+
+222
+00:07:08,774 --> 00:07:12,254
+then it's not just technology. The the
+
+223
+00:07:10,535 --> 00:07:14,215
+world has to be ready for it. Like take
+
+224
+00:07:12,254 --> 00:07:16,694
+for example, Waymo. Waymo took us 15
+
+225
+00:07:14,214 --> 00:07:18,774
+years to build, and it didn't work for a
+
+226
+00:07:16,694 --> 00:07:20,375
+long time. Part of this was technology
+
+227
+00:07:18,774 --> 00:07:22,454
+to make sure it's safe enough, and part
+
+228
+00:07:20,375 --> 00:07:24,495
+of it was society. Was San Francisco
+
+229
+00:07:22,454 --> 00:07:25,814
+ready to accept these like alien looking
+
+230
+00:07:24,495 --> 00:07:28,415
+things that would drive without a driver
+
+231
+00:07:25,814 --> 00:07:31,134
+inside? And it turns out now they are.
+
+232
+00:07:28,415 --> 00:07:33,495
+Uh it took a long time. So I think if
+
+233
+00:07:31,134 --> 00:07:34,894
+anything at all, people often like they
+
+234
+00:07:33,495 --> 00:07:36,295
+shouldn't be patient when it comes to
+
+235
+00:07:34,894 --> 00:07:37,894
+ideas, but they should be patient when
+
+236
+00:07:36,295 --> 00:07:38,975
+it comes to a vision. The vision is
+
+237
+00:07:37,894 --> 00:07:41,814
+something you should carry the day.
+
+238
+00:07:38,975 --> 00:07:43,095
+>> Do you have any rules around when you
+
+239
+00:07:41,814 --> 00:07:45,735
+stop working on an idea?
+
+240
+00:07:43,095 --> 00:07:48,615
+>> I pivot when I believe the idea when I
+
+241
+00:07:45,735 --> 00:07:49,975
+learn something new that invalidates the
+
+242
+00:07:48,615 --> 00:07:53,415
+idea. For example, let's take Google
+
+243
+00:07:49,975 --> 00:07:56,855
+Glass. We learned, wow, it's charged. Uh
+
+244
+00:07:53,415 --> 00:07:59,375
+we learned that uh Google Glass created
+
+245
+00:07:56,855 --> 00:08:01,335
+a massive privacy problem. And in the
+
+246
+00:07:59,375 --> 00:08:04,055
+public debate, we gave it the name
+
+247
+00:08:01,334 --> 00:08:05,574
+Glasshole, uh which was not a not good
+
+248
+00:08:04,055 --> 00:08:08,014
+choice. Obviously, I I made a mistake
+
+249
+00:08:05,574 --> 00:08:09,497
+with the original naming in hindsight. I
+
+250
+00:08:08,014 --> 00:08:11,296
+didn't see this coming. When I learned
+
+251
+00:08:09,497 --> 00:08:12,977
+this, uh it was clear to me that the
+
+252
+00:08:11,297 --> 00:08:15,857
+current incarnation, the marketing, the
+
+253
+00:08:12,976 --> 00:08:17,936
+product itself would not be a good
+
+254
+00:08:15,857 --> 00:08:19,857
+product market fit. And that's common in
+
+255
+00:08:17,937 --> 00:08:21,576
+the world of innovation that you build
+
+256
+00:08:19,857 --> 00:08:23,177
+something. Every startup company builds
+
+257
+00:08:21,576 --> 00:08:25,016
+a product for which there's no product
+
+258
+00:08:23,177 --> 00:08:26,417
+market fit. They have a hypothesis of
+
+259
+00:08:25,016 --> 00:08:27,737
+what the would could be true, but
+
+260
+00:08:26,416 --> 00:08:29,856
+there's no product market fit. There's
+
+261
+00:08:27,737 --> 00:08:30,857
+no people waiting for this product to
+
+262
+00:08:29,857 --> 00:08:32,976
+come into their life. So you have to
+
+263
+00:08:30,857 --> 00:08:34,697
+kind of convince and persuade them that
+
+264
+00:08:32,976 --> 00:08:36,976
+this is what they always wanted. In that
+
+265
+00:08:34,697 --> 00:08:39,297
+persuasion, there's always surprises.
+
+266
+00:08:36,976 --> 00:08:40,856
+And so for Google Glass, we I misread
+
+267
+00:08:39,297 --> 00:08:42,976
+the tea leaves. I thought I thought that
+
+268
+00:08:40,856 --> 00:08:44,776
+having a device with you, we look at
+
+269
+00:08:42,976 --> 00:08:46,297
+this in in detail. This has no foldable
+
+270
+00:08:44,777 --> 00:08:47,737
+temples, right? You can't fold it away.
+
+271
+00:08:46,297 --> 00:08:49,237
+This is going to put in your pocket.
+
+272
+00:08:47,736 --> 00:08:51,636
+>> Oh yeah, that's the case, right? It's
+
+273
+00:08:49,236 --> 00:08:53,756
+>> Yeah, this was meant to be so focused on
+
+274
+00:08:51,636 --> 00:08:55,836
+your nose that even if you get into a
+
+275
+00:08:53,756 --> 00:08:57,596
+meeting, say have a nice romantic dinner
+
+276
+00:08:55,836 --> 00:08:59,716
+or like a a business meeting, you
+
+277
+00:08:57,596 --> 00:09:00,896
+couldn't take it off like regular
+
+278
+00:08:59,716 --> 00:09:03,356
+glasses.
+
+279
+00:09:00,897 --> 00:09:05,517
+It was a bit arrogant on my end to uh
+
+280
+00:09:03,356 --> 00:09:07,036
+design it without folds and later on
+
+281
+00:09:05,517 --> 00:09:09,357
+Google revised it and put little folds
+
+282
+00:09:07,037 --> 00:09:11,557
+in there. But that spoke to the idea
+
+283
+00:09:09,356 --> 00:09:12,636
+that we were so taken by the idea that
+
+284
+00:09:11,557 --> 00:09:14,157
+something should be with you at all
+
+285
+00:09:12,636 --> 00:09:14,836
+times. It ended up be the wrong answer
+
+286
+00:09:14,157 --> 00:09:16,917
+at the time.
+
+287
+00:09:14,836 --> 00:09:18,956
+>> Sebastian said they built Google Glass
+
+288
+00:09:16,917 --> 00:09:21,596
+without fully understanding who would
+
+289
+00:09:18,956 --> 00:09:23,516
+buy it and why. That is worth figuring
+
+290
+00:09:21,596 --> 00:09:25,516
+out before you spend months building.
+
+291
+00:09:23,517 --> 00:09:27,557
+This part of the episode is sponsored by
+
+292
+00:09:25,517 --> 00:09:29,717
+Lovable, which helps you build a website
+
+293
+00:09:27,557 --> 00:09:31,677
+or app and find ways to grow it. Say
+
+294
+00:09:29,716 --> 00:09:34,236
+you're launching a workshop on starting
+
+295
+00:09:31,677 --> 00:09:36,236
+a podcast. Tell Lovable, build me a page
+
+296
+00:09:34,236 --> 00:09:38,096
+with the dates, a sample lesson, and a
+
+297
+00:09:36,236 --> 00:09:40,576
+sign up form. Then ask, where I could
+
+298
+00:09:38,096 --> 00:09:42,256
+have find my first 10 students? Lovable
+
+299
+00:09:40,576 --> 00:09:44,177
+can find relevant communities, check
+
+300
+00:09:42,256 --> 00:09:45,856
+their posting rules and draft a post for
+
+301
+00:09:44,177 --> 00:09:47,537
+you to edit and share. You can keep
+
+302
+00:09:45,856 --> 00:09:49,416
+improving the page too. People keep
+
+303
+00:09:47,537 --> 00:09:51,216
+asking, do I need a microphone? Tell
+
+304
+00:09:49,417 --> 00:09:53,177
+Lovable to add the answer above the
+
+305
+00:09:51,216 --> 00:09:55,136
+signup form. Check the preview and
+
+306
+00:09:53,177 --> 00:09:57,657
+publish. Try Lovable through the link in
+
+307
+00:09:55,136 --> 00:10:00,856
+the description. Now back to Sebastian.
+
+308
+00:09:57,657 --> 00:10:03,377
+Talk to me about huge ideas. When uh you
+
+309
+00:10:00,856 --> 00:10:05,336
+were talking to Larry about Waymo, you
+
+310
+00:10:03,376 --> 00:10:07,817
+said driving down Lombard Street will be
+
+311
+00:10:05,336 --> 00:10:11,138
+a homicide, right? What is this thing
+
+312
+00:10:07,817 --> 00:10:13,138
+that prevents great people from working
+
+313
+00:10:11,138 --> 00:10:13,858
+breakthrough ideas, and how can they
+
+314
+00:10:13,138 --> 00:10:17,177
+work on it?
+
+315
+00:10:13,857 --> 00:10:19,097
+>> I often tell people working on Waymo is
+
+316
+00:10:17,177 --> 00:10:20,937
+actually easier than working on building
+
+317
+00:10:19,097 --> 00:10:22,377
+a new pizza restaurant. And you'd think
+
+318
+00:10:20,937 --> 00:10:24,337
+it the opposite is true. There's tons of
+
+319
+00:10:22,378 --> 00:10:25,778
+pizza places. You pick up a book, how to
+
+320
+00:10:24,337 --> 00:10:27,097
+run a pizza restaurant, you run your
+
+321
+00:10:25,778 --> 00:10:29,138
+restaurant. It turns out you're not
+
+322
+00:10:27,097 --> 00:10:31,017
+going to able to raise $10 billion
+
+323
+00:10:29,138 --> 00:10:32,218
+running a pizza chain. Staffing is one
+
+324
+00:10:31,018 --> 00:10:33,398
+of the hardest things in the restaurant
+
+325
+00:10:32,217 --> 00:10:34,937
+industry.
+
+326
+00:10:33,398 --> 00:10:37,418
+Whereas in Waymo, you get the world's
+
+327
+00:10:34,937 --> 00:10:41,298
+best engineers by the thousands come and
+
+328
+00:10:37,418 --> 00:10:42,898
+work for you. Uh the innovation in Waymo
+
+329
+00:10:41,298 --> 00:10:44,778
+is so different that you can have very
+
+330
+00:10:42,898 --> 00:10:46,577
+different economics. You can charge much
+
+331
+00:10:44,778 --> 00:10:48,378
+more. You can charge investors more, you
+
+332
+00:10:46,577 --> 00:10:50,457
+can charge customers more. Whereas in
+
+333
+00:10:48,378 --> 00:10:51,858
+pizzas, you are highly commoditized.
+
+334
+00:10:50,457 --> 00:10:54,457
+You're just like a neighboring pizza
+
+335
+00:10:51,857 --> 00:10:55,497
+shop. You have thin margins and almost
+
+336
+00:10:54,457 --> 00:10:56,817
+certainly you're going to burn your
+
+337
+00:10:55,498 --> 00:10:57,698
+retirement money if you try to make a
+
+338
+00:10:56,817 --> 00:11:00,018
+new pizza chain.
+
+339
+00:10:57,697 --> 00:11:01,817
+>> This is so interesting. Uh and I
+
+340
+00:11:00,018 --> 00:11:04,057
+remember that you said this, but I'm
+
+341
+00:11:01,817 --> 00:11:06,217
+thinking in the age of AI, when there
+
+342
+00:11:04,057 --> 00:11:07,898
+are so many things that are standard
+
+343
+00:11:06,217 --> 00:11:10,337
+business processes that you can automate
+
+344
+00:11:07,898 --> 00:11:12,498
+now, didn't it become easier to build a
+
+345
+00:11:10,337 --> 00:11:14,377
+pizza shop? Just because you can like,
+
+346
+00:11:12,498 --> 00:11:16,658
+you know, ask AI to build a website, ask
+
+347
+00:11:14,378 --> 00:11:19,978
+AI to fulfill the orders, right?
+
+348
+00:11:16,658 --> 00:11:23,538
+>> Yeah, but I mean, restaurants are brutal
+
+349
+00:11:19,977 --> 00:11:25,657
+businesses. Very thin margins.
+
+350
+00:11:23,538 --> 00:11:28,138
+Most of them don't work out. Obviously
+
+351
+00:11:25,658 --> 00:11:30,098
+now certain processes are faster, like
+
+352
+00:11:28,138 --> 00:11:31,578
+bookkeeping and maybe filing your taxes,
+
+353
+00:11:30,097 --> 00:11:32,777
+maybe running a website. But at the end
+
+354
+00:11:31,577 --> 00:11:35,257
+of the day, you're still making food for
+
+355
+00:11:32,778 --> 00:11:37,138
+everybody and you you make money 50
+
+356
+00:11:35,258 --> 00:11:38,498
+bucks at a time, or 20 bucks at a time.
+
+357
+00:11:37,138 --> 00:11:39,778
+I'm saying this not because I'm against
+
+358
+00:11:38,498 --> 00:11:42,898
+restaurants. I love restaurants. It's
+
+359
+00:11:39,778 --> 00:11:43,978
+more like look, if you don't aim high,
+
+360
+00:11:42,898 --> 00:11:45,298
+you're not going to shoot high. You
+
+361
+00:11:43,977 --> 00:11:45,418
+might as well aim high.
+
+362
+00:11:45,298 --> 00:11:47,097
+>> Yeah.
+
+363
+00:11:45,418 --> 00:11:48,858
+>> If you aim high, people always think
+
+364
+00:11:47,097 --> 00:11:50,097
+aiming low is easier, but it's not true.
+
+365
+00:11:48,857 --> 00:11:51,497
+Aiming low, you're much more in an
+
+366
+00:11:50,097 --> 00:11:53,777
+existing business field with more
+
+367
+00:11:51,498 --> 00:11:55,458
+competition. If you really aim high,
+
+368
+00:11:53,778 --> 00:11:57,218
+you're on your own. How cool is that?
+
+369
+00:11:55,457 --> 00:11:58,577
+>> Yeah, and I'm thinking from an
+
+370
+00:11:57,217 --> 00:12:00,497
+entrepreneur's perspective and somebody
+
+371
+00:11:58,577 --> 00:12:02,298
+who's watching this, they're maybe 35.
+
+372
+00:12:00,498 --> 00:12:04,098
+They're thinking, oh, this is the right
+
+373
+00:12:02,298 --> 00:12:05,738
+time to start a business. I might quit
+
+374
+00:12:04,097 --> 00:12:08,177
+my job. But [snorts] they also have
+
+375
+00:12:05,738 --> 00:12:11,758
+mortgage, they have kids, and shooting
+
+376
+00:12:08,177 --> 00:12:12,938
+for the moon seems like too risky. How
+
+377
+00:12:11,758 --> 00:12:15,658
+do you balance this?
+
+378
+00:12:12,938 --> 00:12:17,178
+>> So most
+
+379
+00:12:15,658 --> 00:12:19,139
+first time first time startup captains
+
+380
+00:12:17,178 --> 00:12:21,698
+are actually young people that come set
+
+381
+00:12:19,139 --> 00:12:23,019
+of a college or dropped out of college,
+
+382
+00:12:21,698 --> 00:12:24,938
+and they happen to have no family
+
+383
+00:12:23,019 --> 00:12:27,219
+usually and no mortgage.
+
+384
+00:12:24,938 --> 00:12:28,578
+>> That's such an advantage.
+
+385
+00:12:27,219 --> 00:12:30,619
+>> And no And that is a big plus, honestly.
+
+386
+00:12:28,578 --> 00:12:33,899
+You can really see it. And the mid-level
+
+387
+00:12:30,619 --> 00:12:36,499
+of people are people who do need
+
+388
+00:12:33,899 --> 00:12:38,139
+financial safety and constancy.
+
+389
+00:12:36,499 --> 00:12:40,379
+I actually generally harder to recruit
+
+390
+00:12:38,139 --> 00:12:41,979
+and much less frequently start companies
+
+391
+00:12:40,379 --> 00:12:42,499
+and take that plunge. It's very
+
+392
+00:12:41,979 --> 00:12:44,819
+uncommon.
+
+393
+00:12:42,499 --> 00:12:46,899
+>> But they still like still we see
+
+394
+00:12:44,818 --> 00:12:47,778
+founders in the 30s and 40s.
+
+395
+00:12:46,899 --> 00:12:49,578
+>> Oh, 50s.
+
+396
+00:12:47,778 --> 00:12:49,938
+>> 50s. What would be your advice to
+
+397
+00:12:49,578 --> 00:12:51,498
+someone?
+
+398
+00:12:49,938 --> 00:12:53,218
+>> Just go for it. I mean, it's the most
+
+399
+00:12:51,499 --> 00:12:55,739
+fun thing to do to invent something new.
+
+400
+00:12:53,219 --> 00:12:58,499
+And I would tell most people, look, your
+
+401
+00:12:55,739 --> 00:13:00,699
+intuition, your your north star is
+
+402
+00:12:58,499 --> 00:13:03,459
+correct. Don't get distracted or
+
+403
+00:13:00,698 --> 00:13:04,978
+discouraged by the many, many attempts
+
+404
+00:13:03,458 --> 00:13:06,578
+to implement it where it didn't work.
+
+405
+00:13:04,979 --> 00:13:08,658
+You can look at the path of an
+
+406
+00:13:06,578 --> 00:13:09,578
+entrepreneur similar to like climbing a
+
+407
+00:13:08,658 --> 00:13:11,739
+mountain that hasn't been climbed
+
+408
+00:13:09,578 --> 00:13:12,738
+before. And no one can tell you a book
+
+409
+00:13:11,739 --> 00:13:14,059
+and say, this is how you build
+
+410
+00:13:12,739 --> 00:13:15,979
+self-driving cars because you're the
+
+411
+00:13:14,058 --> 00:13:17,538
+first one ever doing it. As you try to
+
+412
+00:13:15,979 --> 00:13:18,739
+get to the summit, you have to kind of
+
+413
+00:13:17,538 --> 00:13:19,619
+take your first step and second step,
+
+414
+00:13:18,739 --> 00:13:21,579
+and you're going to make mistakes.
+
+415
+00:13:19,619 --> 00:13:23,099
+You're going to hike up a false summit
+
+416
+00:13:21,578 --> 00:13:25,498
+and have to come back and retract.
+
+417
+00:13:23,099 --> 00:13:26,819
+You're going to be stuck in in dense fog
+
+418
+00:13:25,499 --> 00:13:28,219
+and you can't even see the summit. You
+
+419
+00:13:26,818 --> 00:13:30,058
+have to believe it's still there. The
+
+420
+00:13:28,219 --> 00:13:32,059
+reason why I get excited about this
+
+421
+00:13:30,058 --> 00:13:33,618
+personally is because I I think of even
+
+422
+00:13:32,058 --> 00:13:35,499
+if you make a mistake and and build
+
+423
+00:13:33,619 --> 00:13:36,778
+something that doesn't work, there's
+
+424
+00:13:35,499 --> 00:13:38,019
+amazing learnings in there. You never
+
+425
+00:13:36,778 --> 00:13:40,139
+going to make the same mistake again.
+
+426
+00:13:38,019 --> 00:13:42,459
+You get a wisdom about something that is
+
+427
+00:13:40,139 --> 00:13:44,698
+very, very deep that I mean, if we speak
+
+428
+00:13:42,458 --> 00:13:45,858
+about winning, that your competitors
+
+429
+00:13:44,698 --> 00:13:47,878
+have to get too, and they're going to
+
+430
+00:13:45,859 --> 00:13:49,158
+make the same mistakes you just made.
+
+431
+00:13:47,879 --> 00:13:50,639
+They can't move any faster than you're
+
+432
+00:13:49,158 --> 00:13:52,479
+moving because you're moving as fast as
+
+433
+00:13:50,639 --> 00:13:53,318
+possible. It's just that you are going
+
+434
+00:13:52,479 --> 00:13:54,799
+to make mistakes.
+
+435
+00:13:53,318 --> 00:13:57,278
+>> What if the thought that you're getting
+
+436
+00:13:54,798 --> 00:13:58,438
+from making those mistakes is I'm just
+
+437
+00:13:57,278 --> 00:14:01,078
+not built for this.
+
+438
+00:13:58,438 --> 00:14:03,358
+>> This is so wrong. You got to take your
+
+439
+00:14:01,078 --> 00:14:05,438
+ego out of it and you're like I have
+
+440
+00:14:03,359 --> 00:14:08,759
+this rule, no fear, no guilt. I mean,
+
+441
+00:14:05,438 --> 00:14:10,478
+fear and guilt are just the two worst
+
+442
+00:14:08,759 --> 00:14:13,119
+like motivations.
+
+443
+00:14:10,479 --> 00:14:14,439
+Life is amazing and most of the things I
+
+444
+00:14:13,119 --> 00:14:16,781
+touch don't work out correctly, and
+
+445
+00:14:14,438 --> 00:14:18,700
+that's okay. And some do work out fine.
+
+446
+00:14:16,780 --> 00:14:21,100
+But I'm having so much fun in that
+
+447
+00:14:18,701 --> 00:14:23,221
+process learning things. I get to to
+
+448
+00:14:21,100 --> 00:14:24,660
+drink from the firehouse. Self doubts, I
+
+449
+00:14:23,221 --> 00:14:26,581
+mean, everyone has self doubts to some
+
+450
+00:14:24,660 --> 00:14:28,340
+level. Stop doing this. You're amazing.
+
+451
+00:14:26,581 --> 00:14:30,421
+You're really amazing. If you try really
+
+452
+00:14:28,341 --> 00:14:31,380
+hard, I'm your biggest fan. I am your
+
+453
+00:14:30,421 --> 00:14:33,301
+biggest fan for trying.
+
+454
+00:14:31,380 --> 00:14:35,461
+>> Is that what you said to yourself when
+
+455
+00:14:33,301 --> 00:14:36,600
+you you launched Udacity right with San
+
+456
+00:14:35,461 --> 00:14:38,380
+Jose University?
+
+457
+00:14:36,600 --> 00:14:40,260
+>> Well, the Udacity, my biggest mistake
+
+458
+00:14:38,380 --> 00:14:42,620
+was that I didn't quite understand the
+
+459
+00:14:40,260 --> 00:14:44,820
+the power of the unions and. The
+
+460
+00:14:42,620 --> 00:14:46,341
+California Faculty Association called me
+
+461
+00:14:44,821 --> 00:14:48,181
+up and said, "Don't take it personal,
+
+462
+00:14:46,341 --> 00:14:49,900
+but if you, Sebastian, together with
+
+463
+00:14:48,181 --> 00:14:52,541
+Governor Brown, or governor at the time,
+
+464
+00:14:49,900 --> 00:14:53,860
+cut tuition by 90%, we're going to fight
+
+465
+00:14:52,541 --> 00:14:55,561
+you tooth and nail and destroy what
+
+466
+00:14:53,860 --> 00:14:58,040
+you're doing." And they did. Udacity is
+
+467
+00:14:55,561 --> 00:14:59,521
+this thing where we basically give these
+
+468
+00:14:58,041 --> 00:15:01,441
+inter-level college courses with San
+
+469
+00:14:59,520 --> 00:15:03,640
+Francisco University to disadvantaged
+
+470
+00:15:01,441 --> 00:15:05,360
+students. We went to various inner city
+
+471
+00:15:03,640 --> 00:15:07,500
+schools. We got funding from Bill and
+
+472
+00:15:05,360 --> 00:15:09,321
+Melinda Gates, from Laurene Powell Jobs.
+
+473
+00:15:07,500 --> 00:15:10,920
+We really care deeply about education to
+
+474
+00:15:09,321 --> 00:15:12,240
+reach out to these kids and say, for
+
+475
+00:15:10,921 --> 00:15:14,600
+you, there could be college. And by the
+
+476
+00:15:12,240 --> 00:15:17,201
+way, instead of AP courses, which the
+
+477
+00:15:14,600 --> 00:15:18,841
+rich kids get, now you can get a class
+
+478
+00:15:17,201 --> 00:15:19,760
+for free where you can get college
+
+479
+00:15:18,841 --> 00:15:22,081
+credit.
+
+480
+00:15:19,760 --> 00:15:24,280
+And the cost per student was roughly 150
+
+481
+00:15:22,081 --> 00:15:26,561
+bucks a course, and we could make it
+
+482
+00:15:24,280 --> 00:15:28,960
+work economically, whereas on campus,
+
+483
+00:15:26,561 --> 00:15:32,281
+the same class cost 1,500. So literally
+
+484
+00:15:28,961 --> 00:15:33,760
+10% of the cost. And and everybody loved
+
+485
+00:15:32,280 --> 00:15:35,680
+it. The kids actually, in the second
+
+486
+00:15:33,760 --> 00:15:38,240
+iteration, got the same pass rates as on
+
+487
+00:15:35,681 --> 00:15:39,721
+campus, was 71.4%,
+
+488
+00:15:38,240 --> 00:15:40,920
+the exact same number as the kids on
+
+489
+00:15:39,721 --> 00:15:44,301
+campus. And these were like high school
+
+490
+00:15:40,921 --> 00:15:46,041
+kids from like low income neighborhoods.
+
+491
+00:15:44,301 --> 00:15:48,161
+So that was all good. But we completely
+
+492
+00:15:46,041 --> 00:15:49,361
+underestimated was the power that it's
+
+493
+00:15:48,160 --> 00:15:51,120
+going to do to the existing
+
+494
+00:15:49,360 --> 00:15:52,360
+establishment. University education is
+
+495
+00:15:51,120 --> 00:15:54,520
+one of the biggest budget items in the
+
+496
+00:15:52,360 --> 00:15:56,441
+state of California. We could show to
+
+497
+00:15:54,520 --> 00:15:58,800
+the world you could educate kids at a
+
+498
+00:15:56,441 --> 00:16:00,881
+small fraction of the cost.
+
+499
+00:15:58,801 --> 00:16:02,401
+That would just invalidate the business
+
+500
+00:16:00,880 --> 00:16:04,760
+model of these existing players, and
+
+501
+00:16:02,400 --> 00:16:07,280
+that was not welcome. And they they did
+
+502
+00:16:04,760 --> 00:16:09,201
+kill us. It literally killed us.
+
+503
+00:16:07,280 --> 00:16:10,760
+>> You had this article where you admitted
+
+504
+00:16:09,201 --> 00:16:11,721
+you had a bad product. How was that
+
+505
+00:16:10,760 --> 00:16:13,721
+connected to unions?
+
+506
+00:16:11,721 --> 00:16:15,721
+>> The biggest one was uh Fast Company
+
+507
+00:16:13,721 --> 00:16:18,782
+magazine. They knew about uh the first
+
+508
+00:16:15,721 --> 00:16:20,662
+iteration of the of the uh pass rates
+
+509
+00:16:18,782 --> 00:16:22,542
+were substandard. They were in the 50%
+
+510
+00:16:20,662 --> 00:16:25,142
+range. And then the second iteration we
+
+511
+00:16:22,542 --> 00:16:27,101
+did was 71.4% as I mentioned. And that
+
+512
+00:16:25,142 --> 00:16:28,782
+uh article led to a firestorm. So the
+
+513
+00:16:27,101 --> 00:16:30,302
+New York Times wrote me off on a Sunday
+
+514
+00:16:28,782 --> 00:16:31,302
+morning on the front page, above the
+
+515
+00:16:30,302 --> 00:16:32,981
+fold.
+
+516
+00:16:31,302 --> 00:16:35,782
+So did the Financial Times, so did many
+
+517
+00:16:32,981 --> 00:16:37,541
+others. But I I can tell you, I lived
+
+518
+00:16:35,782 --> 00:16:39,182
+through this. It ended up costing me our
+
+519
+00:16:37,542 --> 00:16:41,302
+marriage. Um I lived through this
+
+520
+00:16:39,182 --> 00:16:43,221
+because I do believe I do believe that
+
+521
+00:16:41,302 --> 00:16:44,942
+the um that the general vision was
+
+522
+00:16:43,221 --> 00:16:46,381
+correct. And the general vision was we
+
+523
+00:16:44,942 --> 00:16:47,902
+want to empower people and democratize
+
+524
+00:16:46,381 --> 00:16:50,101
+education. And it ended up to not play
+
+525
+00:16:47,902 --> 00:16:51,581
+out in California. There was just no
+
+526
+00:16:50,101 --> 00:16:53,221
+collaboration in California. We we
+
+527
+00:16:51,581 --> 00:16:55,022
+worked with the government in in
+
+528
+00:16:53,221 --> 00:16:56,662
+Washington. It didn't work out either.
+
+529
+00:16:55,022 --> 00:16:58,782
+But it did work out in the Middle East.
+
+530
+00:16:56,662 --> 00:17:01,221
+In Egypt, we managed to materially
+
+531
+00:16:58,782 --> 00:17:02,622
+impact the GDP of the country by
+
+532
+00:17:01,221 --> 00:17:05,021
+teaching hundreds of thousands of people
+
+533
+00:17:02,621 --> 00:17:07,140
+to become freelancers. In Saudi Arabia,
+
+534
+00:17:05,021 --> 00:17:09,740
+in in Jordan, and in North Africa,
+
+535
+00:17:07,141 --> 00:17:11,740
+Nigeria, parts of Asia, we really have
+
+536
+00:17:09,740 --> 00:17:12,821
+an impact. And the the truth is, and I
+
+537
+00:17:11,740 --> 00:17:16,461
+didn't see this in the beginning, the
+
+538
+00:17:12,821 --> 00:17:18,740
+truth is for countries that aspire to be
+
+539
+00:17:16,461 --> 00:17:21,342
+participating in this amazing technology
+
+540
+00:17:18,740 --> 00:17:23,461
+wave that didn't have the educational
+
+541
+00:17:21,342 --> 00:17:23,862
+potential, there was no one to object
+
+542
+00:17:23,461 --> 00:17:25,461
+us.
+
+543
+00:17:23,862 --> 00:17:27,500
+>> After living through this, what would be
+
+544
+00:17:25,461 --> 00:17:28,061
+your advice to a founder going through a
+
+545
+00:17:27,500 --> 00:17:30,461
+crisis?
+
+546
+00:17:28,061 --> 00:17:31,541
+>> Stick with it. Um you have to wake up
+
+547
+00:17:30,461 --> 00:17:33,501
+and look in the mirror and say, are you
+
+548
+00:17:31,541 --> 00:17:35,261
+doing the right thing for humanity? Be
+
+549
+00:17:33,501 --> 00:17:37,001
+motivated by how much you change other
+
+550
+00:17:35,261 --> 00:17:38,001
+people's lives. That's the only
+
+551
+00:17:37,001 --> 00:17:39,402
+motivation that matters. Don't be
+
+552
+00:17:38,001 --> 00:17:41,721
+motivated by money or anything like
+
+553
+00:17:39,402 --> 00:17:44,082
+this. It's not going to work out. Be
+
+554
+00:17:41,721 --> 00:17:45,721
+motivated by how you affect the world
+
+555
+00:17:44,082 --> 00:17:48,562
+and what the legacy is going to be, if
+
+556
+00:17:45,721 --> 00:17:49,841
+ever. And ask yourself, are you doing
+
+557
+00:17:48,561 --> 00:17:51,101
+something that's transformative for
+
+558
+00:17:49,842 --> 00:17:52,682
+other people?
+
+559
+00:17:51,102 --> 00:17:54,562
+That is the single most important thing
+
+560
+00:17:52,682 --> 00:17:56,322
+you can do and stick with it. Just stick
+
+561
+00:17:54,561 --> 00:17:57,561
+with it. Ignore all the noise and and
+
+562
+00:17:56,321 --> 00:17:59,601
+just go for it.
+
+563
+00:17:57,561 --> 00:18:01,161
+>> What if the voices of those people from
+
+564
+00:17:59,602 --> 00:18:02,242
+the union are louder than your
+
+565
+00:18:01,162 --> 00:18:03,802
+customers' voices?
+
+566
+00:18:02,241 --> 00:18:05,642
+>> They were. I mean, look, they really
+
+567
+00:18:03,801 --> 00:18:08,241
+tried to destroy us. And the the media
+
+568
+00:18:05,642 --> 00:18:09,922
+was hammering me onto me. People would
+
+569
+00:18:08,241 --> 00:18:10,882
+write the most obnoxious things about me
+
+570
+00:18:09,922 --> 00:18:11,122
+personally.
+
+571
+00:18:10,882 --> 00:18:13,442
+>> Wow.
+
+572
+00:18:11,122 --> 00:18:15,002
+>> It was a brutal moment. Uh and and I had
+
+573
+00:18:13,442 --> 00:18:17,041
+enough money in the bank to do a pivot
+
+574
+00:18:15,001 --> 00:18:19,121
+and say, okay, maybe it's not
+
+575
+00:18:17,041 --> 00:18:21,423
+accredited. And then we we found um
+
+576
+00:18:19,122 --> 00:18:23,702
+Georgia Tech, which in all the
+
+577
+00:18:21,423 --> 00:18:25,663
+was willing to work with me anyhow, uh a
+
+578
+00:18:23,702 --> 00:18:27,903
+gentleman named Zvi Galil. And they had
+
+579
+00:18:25,663 --> 00:18:29,423
+no unions. So we started an online
+
+580
+00:18:27,903 --> 00:18:30,423
+degree program, a master's program in
+
+581
+00:18:29,423 --> 00:18:30,823
+Georgia Tech.
+
+582
+00:18:30,423 --> 00:18:33,623
+>> Wow.
+
+583
+00:18:30,823 --> 00:18:35,983
+>> It Look, you you got to you got to
+
+584
+00:18:33,623 --> 00:18:37,423
+navigate, right? So am I against unions?
+
+585
+00:18:35,982 --> 00:18:39,022
+Not really. I think they do good stuff
+
+586
+00:18:37,423 --> 00:18:41,343
+for the world. They really care about
+
+587
+00:18:39,022 --> 00:18:43,382
+labor and so on. Do do I promote
+
+588
+00:18:41,343 --> 00:18:45,903
+everything they do? No. Obviously, I was
+
+589
+00:18:43,383 --> 00:18:48,103
+an enemy to them. They they published
+
+590
+00:18:45,903 --> 00:18:49,903
+papers that they linked me to the
+
+591
+00:18:48,103 --> 00:18:52,103
+subprime mortgage crisis and said I'm
+
+592
+00:18:49,903 --> 00:18:54,623
+just equally as bad for the world as as
+
+593
+00:18:52,103 --> 00:18:57,063
+what just happened in the big meltdown.
+
+594
+00:18:54,623 --> 00:18:58,742
+Um but you know what? Uh live and learn.
+
+595
+00:18:57,063 --> 00:19:01,103
+>> Do you have to have this inner power?
+
+596
+00:18:58,742 --> 00:19:03,102
+Cuz as a creator, I also get so much
+
+597
+00:19:01,103 --> 00:19:04,903
+hate sometimes and you're like, which
+
+598
+00:19:03,103 --> 00:19:07,423
+voices do I believe? These people are
+
+599
+00:19:04,903 --> 00:19:09,423
+very happy with my content. These people
+
+600
+00:19:07,423 --> 00:19:12,742
+are just throwing trash at me. Like, how
+
+601
+00:19:09,423 --> 00:19:14,383
+do you make sure you're not agreeing
+
+602
+00:19:12,742 --> 00:19:16,262
+with all the bad stuff?
+
+603
+00:19:14,383 --> 00:19:18,863
+>> I would say as a creator, first and
+
+604
+00:19:16,262 --> 00:19:20,302
+foremost, listen to yourself and ask
+
+605
+00:19:18,863 --> 00:19:23,543
+yourself, I'm doing something good for
+
+606
+00:19:20,303 --> 00:19:25,103
+the world. I can tell you today, like
+
+607
+00:19:23,542 --> 00:19:26,423
+more than 10 years later, there's no
+
+608
+00:19:25,103 --> 00:19:27,823
+meeting in the world go where I go to
+
+609
+00:19:26,423 --> 00:19:29,702
+where someone someone comes to me and
+
+610
+00:19:27,823 --> 00:19:31,182
+says, by the way, Sebastian, I took your
+
+611
+00:19:29,702 --> 00:19:33,062
+audacity classes and you changed my
+
+612
+00:19:31,182 --> 00:19:35,782
+life. And I have tears in my eyes when I
+
+613
+00:19:33,063 --> 00:19:37,783
+hear this. It's obviously now much later
+
+614
+00:19:35,782 --> 00:19:39,582
+and the company is now a global company.
+
+615
+00:19:37,782 --> 00:19:41,622
+It's very well known, which wasn't the
+
+616
+00:19:39,583 --> 00:19:43,063
+case back then. The same is true for
+
+617
+00:19:41,623 --> 00:19:45,423
+podcasts. You're changing people's
+
+618
+00:19:43,063 --> 00:19:47,623
+lives. Listen to the people whose life
+
+619
+00:19:45,423 --> 00:19:49,343
+you change. I mean, honestly, girls for
+
+620
+00:19:47,623 --> 00:19:52,023
+selling value, I I love the fact that
+
+621
+00:19:49,343 --> 00:19:53,903
+you look at like a broader spectrum of
+
+622
+00:19:52,022 --> 00:19:55,822
+people than we normally attract.
+
+623
+00:19:53,903 --> 00:19:57,022
+You break the prototype. You encourage
+
+624
+00:19:55,823 --> 00:19:58,863
+people. There's probably people in the
+
+625
+00:19:57,022 --> 00:19:59,742
+world that are where they are because of
+
+626
+00:19:58,863 --> 00:20:00,583
+you, Marina.
+
+627
+00:19:59,742 --> 00:20:02,862
+>> Mm, thank you.
+
+628
+00:20:00,583 --> 00:20:04,942
+>> These are the people to listen to.
+
+629
+00:20:02,863 --> 00:20:06,103
+>> Can you talk to me about uh the fact
+
+630
+00:20:04,942 --> 00:20:07,903
+that you mentioned that you lost your
+
+631
+00:20:06,103 --> 00:20:09,423
+marriage because of that scandal? I talk
+
+632
+00:20:07,903 --> 00:20:11,903
+to so many successful people in Silicon
+
+633
+00:20:09,423 --> 00:20:13,702
+Valley and it's very hard to maintain a
+
+634
+00:20:11,903 --> 00:20:15,383
+good marriage, especially if you have
+
+635
+00:20:13,702 --> 00:20:15,863
+two ambitious people in the same
+
+636
+00:20:15,383 --> 00:20:18,543
+marriage.
+
+637
+00:20:15,863 --> 00:20:20,462
+>> Yeah. Um I mean, I really still very
+
+638
+00:20:18,542 --> 00:20:23,324
+much adore my ex-wife. She's a wonderful
+
+639
+00:20:20,462 --> 00:20:24,045
+human being, but at the time, she was an
+
+640
+00:20:23,325 --> 00:20:24,444
+professor.
+
+641
+00:20:24,045 --> 00:20:27,085
+>> Mhm. Oh.
+
+642
+00:20:24,444 --> 00:20:29,884
+>> And the the voices were very loud um
+
+643
+00:20:27,085 --> 00:20:31,325
+between the the minority like myself
+
+644
+00:20:29,884 --> 00:20:33,244
+saying, look, this is going to change
+
+645
+00:20:31,325 --> 00:20:35,325
+the world because we truly democratize
+
+646
+00:20:33,244 --> 00:20:37,524
+and the world of mostly actually
+
+647
+00:20:35,325 --> 00:20:39,245
+humanities people who looked at the
+
+648
+00:20:37,525 --> 00:20:41,125
+world as zero sum as in like Sebastian
+
+649
+00:20:39,244 --> 00:20:42,764
+is taking something away from us. He's
+
+650
+00:20:41,125 --> 00:20:44,325
+doing something that takes away. I've
+
+651
+00:20:42,765 --> 00:20:46,565
+never believed that zero sum is the
+
+652
+00:20:44,325 --> 00:20:48,765
+correct way to look at the world, but
+
+653
+00:20:46,565 --> 00:20:50,125
+there's a huge number of people uh that
+
+654
+00:20:48,765 --> 00:20:52,005
+look at the world as zero sum. Like if
+
+655
+00:20:50,125 --> 00:20:53,605
+you do something interesting, you're
+
+656
+00:20:52,005 --> 00:20:55,565
+taking it away from somebody else. And
+
+657
+00:20:53,605 --> 00:20:57,525
+those voices were very loud and I mean,
+
+658
+00:20:55,565 --> 00:20:58,965
+I can't really speak for her, but I I
+
+659
+00:20:57,525 --> 00:21:00,125
+think she was very conflicted at the
+
+660
+00:20:58,964 --> 00:21:01,804
+time, whom to believe.
+
+661
+00:21:00,125 --> 00:21:03,805
+>> What would be your advice to people
+
+662
+00:21:01,805 --> 00:21:04,884
+navigating similar situations? Anything
+
+663
+00:21:03,805 --> 00:21:07,245
+you've learned from that?
+
+664
+00:21:04,884 --> 00:21:10,058
+>> That specific one was hard and I'm sure
+
+665
+00:21:07,244 --> 00:21:11,484
+the fault is is majorly on my side.
+
+666
+00:21:10,058 --> 00:21:13,605
+[gasps]
+
+667
+00:21:11,484 --> 00:21:15,204
+I do believe, I still believe come back
+
+668
+00:21:13,605 --> 00:21:16,924
+to the the core of it. If you can spend
+
+669
+00:21:15,204 --> 00:21:19,164
+your life making other people's life
+
+670
+00:21:16,924 --> 00:21:21,724
+amazing, whether it's in a small scale,
+
+671
+00:21:19,164 --> 00:21:23,764
+say your dentist or a neurosurgeon or in
+
+672
+00:21:21,724 --> 00:21:26,804
+my case, your Stanford professor raising
+
+673
+00:21:23,765 --> 00:21:28,445
+grad students or large scale, you build
+
+674
+00:21:26,805 --> 00:21:30,884
+street view or you build something like
+
+675
+00:21:28,444 --> 00:21:33,524
+audacity. I think it's worthwhile. Uh be
+
+676
+00:21:30,884 --> 00:21:35,724
+driven by it. The the the the safety we
+
+677
+00:21:33,525 --> 00:21:37,485
+have today, the the supply, the food,
+
+678
+00:21:35,724 --> 00:21:39,084
+all the things we taken for granted, we
+
+679
+00:21:37,484 --> 00:21:39,804
+have because other people before us did
+
+680
+00:21:39,085 --> 00:21:41,125
+the same thing.
+
+681
+00:21:39,805 --> 00:21:43,205
+>> What do you think is going to happen to
+
+682
+00:21:41,125 --> 00:21:45,204
+education in general with AI? People go
+
+683
+00:21:43,204 --> 00:21:46,964
+to AI for all types of information.
+
+684
+00:21:45,204 --> 00:21:48,684
+>> Yes, what has happened already even
+
+685
+00:21:46,964 --> 00:21:51,384
+before AI, that education has been
+
+686
+00:21:48,684 --> 00:21:52,345
+transformed at a global scale.
+
+687
+00:21:51,384 --> 00:21:54,105
+I would always say the biggest
+
+688
+00:21:52,345 --> 00:21:56,225
+educational company ever built is Google
+
+689
+00:21:54,105 --> 00:21:57,505
+because we searched things on Google and
+
+690
+00:21:56,224 --> 00:22:00,144
+all of a sudden information became
+
+691
+00:21:57,505 --> 00:22:02,785
+accessible. But now it's obviously open
+
+692
+00:22:00,144 --> 00:22:04,345
+AI and Anthropic and and Gemini who
+
+693
+00:22:02,785 --> 00:22:05,865
+really help us answer questions. It's
+
+694
+00:22:04,345 --> 00:22:07,265
+such a transformational thing. There
+
+695
+00:22:05,865 --> 00:22:08,825
+will always be a a space for the
+
+696
+00:22:07,265 --> 00:22:11,185
+Stanfords in the world. There'll always
+
+697
+00:22:08,825 --> 00:22:12,865
+be the name, the brand. And Stanford for
+
+698
+00:22:11,184 --> 00:22:14,384
+me is more just more than just access to
+
+699
+00:22:12,865 --> 00:22:16,345
+books, right? It's really about the
+
+700
+00:22:14,384 --> 00:22:18,984
+community, it's about the character
+
+701
+00:22:16,345 --> 00:22:21,345
+development, all the things you pick up
+
+702
+00:22:18,984 --> 00:22:24,904
+and your friendships for your life that
+
+703
+00:22:21,345 --> 00:22:28,466
+I cherish. But nowadays, you can be
+
+704
+00:22:24,904 --> 00:22:30,865
+successful in the world growing up in
+
+705
+00:22:28,465 --> 00:22:33,305
+Egypt, a place that would never afford
+
+706
+00:22:30,865 --> 00:22:35,465
+you a success if you grew up like 50
+
+707
+00:22:33,306 --> 00:22:37,905
+years ago. It really is equalizing the
+
+708
+00:22:35,465 --> 00:22:40,505
+playing field. We had um a program with
+
+709
+00:22:37,905 --> 00:22:42,105
+funded by Google of uh women in Nigeria
+
+710
+00:22:40,506 --> 00:22:44,426
+in in rural countries that we would give
+
+711
+00:22:42,105 --> 00:22:46,465
+tech skills. And if you look at the type
+
+712
+00:22:44,425 --> 00:22:48,005
+students that Stanford accepts today,
+
+713
+00:22:46,465 --> 00:22:49,465
+they are more and more international.
+
+714
+00:22:48,006 --> 00:22:52,146
+It's a great thing for the world.
+
+715
+00:22:49,465 --> 00:22:53,545
+>> Yeah, it's just like sometimes when I
+
+716
+00:22:52,145 --> 00:22:55,905
+talk to people who are outside Silicon
+
+717
+00:22:53,546 --> 00:22:57,426
+Valley and I see a lot of deals
+
+718
+00:22:55,905 --> 00:22:59,105
+happening just because, you know, it's a
+
+719
+00:22:57,425 --> 00:23:01,185
+repeat founder and they know the
+
+720
+00:22:59,105 --> 00:23:02,905
+investors and they have a track record.
+
+721
+00:23:01,185 --> 00:23:05,225
+For someone who's starting an AI, what
+
+722
+00:23:02,905 --> 00:23:06,105
+would be your advice uh to get into
+
+723
+00:23:05,226 --> 00:23:07,786
+Silicon Valley?
+
+724
+00:23:06,105 --> 00:23:09,746
+>> Come here and move here. There's a
+
+725
+00:23:07,786 --> 00:23:11,546
+gazillion opportunities to engage here.
+
+726
+00:23:09,746 --> 00:23:13,086
+There's hackathons, there's Y
+
+727
+00:23:11,546 --> 00:23:14,926
+Combinator.
+
+728
+00:23:13,086 --> 00:23:16,885
+This environment is very, very open
+
+729
+00:23:14,925 --> 00:23:18,326
+towards foreigners like myself and I
+
+730
+00:23:16,885 --> 00:23:18,885
+would say by extension yourself.
+
+731
+00:23:18,326 --> 00:23:20,605
+>> Yeah.
+
+732
+00:23:18,885 --> 00:23:22,645
+>> And we find ourselves very much very
+
+733
+00:23:20,605 --> 00:23:24,685
+much welcome here. So come here. It's
+
+734
+00:23:22,645 --> 00:23:26,205
+the number one. Don't just dream about
+
+735
+00:23:24,685 --> 00:23:26,485
+Silicon Valley from a distance. Come
+
+736
+00:23:26,205 --> 00:23:28,005
+here.
+
+737
+00:23:26,486 --> 00:23:29,526
+>> How many years do you think somebody
+
+738
+00:23:28,006 --> 00:23:30,766
+should spend here to become successful
+
+739
+00:23:29,526 --> 00:23:32,766
+or to build the network?
+
+740
+00:23:30,766 --> 00:23:35,446
+>> I find that a lot of very young people
+
+741
+00:23:32,766 --> 00:23:37,646
+have crazy dreams and they don't quite
+
+742
+00:23:35,445 --> 00:23:38,905
+know how hard it is yet, so they pretend
+
+743
+00:23:37,645 --> 00:23:40,326
+it's easy.
+
+744
+00:23:38,905 --> 00:23:42,046
+And that's actually a great attitude
+
+745
+00:23:40,326 --> 00:23:44,046
+because it turns out things are actually
+
+746
+00:23:42,046 --> 00:23:45,605
+not that hard and it's only the experts
+
+747
+00:23:44,046 --> 00:23:47,885
+that often say they're hard that that
+
+748
+00:23:45,605 --> 00:23:49,806
+that believe it's hard. It's the
+
+749
+00:23:47,885 --> 00:23:51,945
+innocent mind that that makes things
+
+750
+00:23:49,806 --> 00:23:53,546
+really happen. And everywhere so often
+
+751
+00:23:51,945 --> 00:23:55,346
+these people are brilliant and they do
+
+752
+00:23:53,546 --> 00:23:57,865
+something truly amazing.
+
+753
+00:23:55,346 --> 00:23:59,786
+>> Sebastian's built and moved on from so
+
+754
+00:23:57,865 --> 00:24:01,905
+many ideas on this podcast, Google
+
+755
+00:23:59,786 --> 00:24:03,865
+Glass, Kitty Hawk, and a social media
+
+756
+00:24:01,905 --> 00:24:06,786
+project. And he said the real skill
+
+757
+00:24:03,865 --> 00:24:08,786
+isn't having an idea, it's knowing fast
+
+758
+00:24:06,786 --> 00:24:10,946
+whether it's worth building or whether
+
+759
+00:24:08,786 --> 00:24:12,666
+to walk away. That's the exact question
+
+760
+00:24:10,945 --> 00:24:14,945
+I kept getting after talking to Ethan
+
+761
+00:24:12,665 --> 00:24:16,745
+Mollick and Karim Lakhani, professors at
+
+762
+00:24:14,945 --> 00:24:19,385
+top American universities. So I put
+
+763
+00:24:16,746 --> 00:24:21,546
+together five ways to actually test a
+
+764
+00:24:19,385 --> 00:24:23,266
+business idea before you sink six months
+
+765
+00:24:21,546 --> 00:24:25,466
+into it. Pick a problem you've lived,
+
+766
+00:24:23,266 --> 00:24:27,826
+write your own answer before you ask AI,
+
+767
+00:24:25,465 --> 00:24:29,826
+check what's already failed and get AI
+
+768
+00:24:27,826 --> 00:24:31,707
+to argue against you. Subscribe to my
+
+769
+00:24:29,826 --> 00:24:33,507
+newsletter, Silicon Valley Mindset, and
+
+770
+00:24:31,707 --> 00:24:34,587
+get it for free. The link is in the
+
+771
+00:24:33,507 --> 00:24:37,586
+description.
+
+772
+00:24:34,586 --> 00:24:41,267
+>> Question. When you were leaving Google
+
+773
+00:24:37,586 --> 00:24:43,227
+X, you cut your monthly salary by 97%
+
+774
+00:24:41,267 --> 00:24:44,346
+and then you mentioned it was a mistake.
+
+775
+00:24:43,227 --> 00:24:47,227
+Can you elaborate?
+
+776
+00:24:44,346 --> 00:24:49,227
+>> I mean, I It's hard I mean, look, you
+
+777
+00:24:47,227 --> 00:24:51,346
+make decisions in life and and they go
+
+778
+00:24:49,227 --> 00:24:53,227
+always like you make good decisions, bad
+
+779
+00:24:51,346 --> 00:24:54,706
+decisions. I always just look forward as
+
+780
+00:24:53,227 --> 00:24:57,586
+opposed to backwards.
+
+781
+00:24:54,707 --> 00:25:00,667
+If I look backwards, uh I left Google X
+
+782
+00:24:57,586 --> 00:25:04,227
+probably prematurely. I was really
+
+783
+00:25:00,666 --> 00:25:06,186
+convinced at the time it didn't need me.
+
+784
+00:25:04,227 --> 00:25:07,907
+And the the conviction came along
+
+785
+00:25:06,186 --> 00:25:09,746
+because I had such amazing people like
+
+786
+00:25:07,906 --> 00:25:11,346
+Astro Teller who basically ran the shop
+
+787
+00:25:09,747 --> 00:25:14,187
+that I could go on vacation for a week
+
+788
+00:25:11,346 --> 00:25:16,267
+or two and and nothing bad happened.
+
+789
+00:25:14,186 --> 00:25:17,986
+And at the same time, Udacity came along
+
+790
+00:25:16,267 --> 00:25:20,187
+and it was in trouble from day one. It
+
+791
+00:25:17,987 --> 00:25:21,427
+was a hard to lead company. So I felt I
+
+792
+00:25:20,186 --> 00:25:24,986
+would have a bigger impact there. But
+
+793
+00:25:21,426 --> 00:25:27,106
+yes, and kudos to my uh now ex-wife to
+
+794
+00:25:24,987 --> 00:25:30,187
+play it along easily. I said, look,
+
+795
+00:25:27,106 --> 00:25:31,386
+97% pay cut. And she said, okay. Are we
+
+796
+00:25:30,186 --> 00:25:32,706
+going to be safe? I said, yeah, sure
+
+797
+00:25:31,386 --> 00:25:33,106
+we're going to be safe. And that was the
+
+798
+00:25:32,707 --> 00:25:35,187
+outcome.
+
+799
+00:25:33,106 --> 00:25:37,067
+>> For someone who is thinking about
+
+800
+00:25:35,186 --> 00:25:38,806
+quitting their job, what should they be
+
+801
+00:25:37,067 --> 00:25:41,186
+waiting to make this decision?
+
+802
+00:25:38,807 --> 00:25:44,346
+>> I can tell you people error on the side
+
+803
+00:25:41,186 --> 00:25:46,946
+of safety. We are wired to seek safety.
+
+804
+00:25:44,346 --> 00:25:48,706
+Um and at some level, safety is just the
+
+805
+00:25:46,946 --> 00:25:50,586
+most boring thing on the planet to have.
+
+806
+00:25:48,707 --> 00:25:52,987
+The more most spectacular thing I
+
+807
+00:25:50,586 --> 00:25:55,227
+resigned from was tenured Stanford
+
+808
+00:25:52,987 --> 00:25:57,667
+because I didn't want to have the safety
+
+809
+00:25:55,227 --> 00:25:59,147
+associated with it. Safety does one
+
+810
+00:25:57,666 --> 00:26:01,106
+thing great for you, right? You have an
+
+811
+00:25:59,146 --> 00:26:02,986
+income tomorrow, your mortgage is safe,
+
+812
+00:26:01,106 --> 00:26:04,426
+your kids are safe, college, all that
+
+813
+00:26:02,987 --> 00:26:07,067
+stuff is important. I'm not against
+
+814
+00:26:04,426 --> 00:26:09,386
+this, but it takes away the experience.
+
+815
+00:26:07,067 --> 00:26:11,586
+We learn the most, we live the most when
+
+816
+00:26:09,386 --> 00:26:12,906
+we're completely uncertain about things.
+
+817
+00:26:11,586 --> 00:26:13,946
+Just I mean, you know this, go to a
+
+818
+00:26:12,906 --> 00:26:16,746
+country where you don't speak the
+
+819
+00:26:13,946 --> 00:26:17,066
+language. Every day feels like a week.
+
+820
+00:26:16,747 --> 00:26:19,467
+>> Oh, yeah.
+
+821
+00:26:17,067 --> 00:26:20,906
+>> Right? I have years of my life as a
+
+822
+00:26:19,467 --> 00:26:22,427
+professor where I can't remember a
+
+823
+00:26:20,906 --> 00:26:24,706
+single thing because it was just the
+
+824
+00:26:22,426 --> 00:26:26,706
+same thing every day. I was good at it.
+
+825
+00:26:24,707 --> 00:26:28,907
+And that was my mistake. I should be bad
+
+826
+00:26:26,707 --> 00:26:30,667
+at stuff because if I'm bad at things, I
+
+827
+00:26:28,906 --> 00:26:32,428
+learn more. I make more mistakes. We
+
+828
+00:26:30,666 --> 00:26:34,108
+should enjoy making mistakes.
+
+829
+00:26:32,429 --> 00:26:35,788
+>> You're so good at it. And I like your
+
+830
+00:26:34,108 --> 00:26:37,908
+frameworks that you have. No Fear
+
+831
+00:26:35,788 --> 00:26:38,828
+Tuesday, No Complaint Thursday. Do you
+
+832
+00:26:37,909 --> 00:26:40,669
+still have those?
+
+833
+00:26:38,828 --> 00:26:42,269
+>> Yeah. So if you if you talk to me when
+
+834
+00:26:40,669 --> 00:26:43,788
+if if I interview you, I'm going to ask
+
+835
+00:26:42,269 --> 00:26:45,509
+you a simple question. Tell me something
+
+836
+00:26:43,788 --> 00:26:46,908
+that has you excelled in, and everybody
+
+837
+00:26:45,509 --> 00:26:47,749
+else's long story, and tell me something
+
+838
+00:26:46,909 --> 00:26:48,269
+you screwed up.
+
+839
+00:26:47,749 --> 00:26:49,788
+>> Uh-huh.
+
+840
+00:26:48,269 --> 00:26:51,469
+>> And you'd be surprised how few people
+
+841
+00:26:49,788 --> 00:26:53,868
+can give me a credible story out there
+
+842
+00:26:51,469 --> 00:26:56,469
+screwed up. To me, this means your
+
+843
+00:26:53,868 --> 00:26:57,188
+awareness of yourself is probably not
+
+844
+00:26:56,469 --> 00:26:59,429
+there.
+
+845
+00:26:57,189 --> 00:27:01,469
+Most of us like blaming other people. We
+
+846
+00:26:59,429 --> 00:27:02,749
+go around blame all the time. I blame
+
+847
+00:27:01,469 --> 00:27:04,669
+all the time. I hate this about me, but
+
+848
+00:27:02,749 --> 00:27:07,449
+I do blame all the time, to be honest.
+
+849
+00:27:04,669 --> 00:27:09,369
+And everybody around me knows this.
+
+850
+00:27:07,449 --> 00:27:10,689
+And I I wish that was not true because
+
+851
+00:27:09,368 --> 00:27:11,968
+the only person we should blame is
+
+852
+00:27:10,689 --> 00:27:13,528
+ourselves because it's the only person
+
+853
+00:27:11,969 --> 00:27:15,088
+we can ever change. If these people come
+
+854
+00:27:13,528 --> 00:27:17,848
+across me and I try to convince them, be
+
+855
+00:27:15,088 --> 00:27:19,848
+an optimist, be positive, like be like
+
+856
+00:27:17,848 --> 00:27:21,009
+assume good intentions. One of my my big
+
+857
+00:27:19,848 --> 00:27:22,729
+rules is assume good intentions of other
+
+858
+00:27:21,009 --> 00:27:25,169
+people all the time. To get them over
+
+859
+00:27:22,729 --> 00:27:27,288
+the line and say, try it one day a week.
+
+860
+00:27:25,169 --> 00:27:30,209
+Just one day a week. You can be a
+
+861
+00:27:27,288 --> 00:27:32,408
+negative, idiotic, stupid, like
+
+862
+00:27:30,209 --> 00:27:34,969
+whatever, unhappy person six days a
+
+863
+00:27:32,409 --> 00:27:37,009
+week. And one day a week go around and
+
+864
+00:27:34,969 --> 00:27:38,969
+say everyone's good intentions, for
+
+865
+00:27:37,009 --> 00:27:40,489
+example. And if you feel there's
+
+866
+00:27:38,969 --> 00:27:42,489
+something odd, ask them about it and
+
+867
+00:27:40,489 --> 00:27:44,009
+say, what are your intentions?
+
+868
+00:27:42,489 --> 00:27:46,088
+And see what the person says before you
+
+869
+00:27:44,009 --> 00:27:48,769
+describe bad intentions. It's such a
+
+870
+00:27:46,088 --> 00:27:50,408
+refreshing thing. I I had many I have
+
+871
+00:27:48,769 --> 00:27:52,048
+fights with people and I ask them, what
+
+872
+00:27:50,409 --> 00:27:54,769
+are your intentions? And they say, here
+
+873
+00:27:52,048 --> 00:27:56,769
+are my intentions. Okay. But what you
+
+874
+00:27:54,769 --> 00:27:59,249
+said over here makes me feel this way.
+
+875
+00:27:56,769 --> 00:28:01,808
+And they might say, I'm sorry, I didn't
+
+876
+00:27:59,249 --> 00:28:03,889
+intend to do this. Like what a great
+
+877
+00:28:01,808 --> 00:28:05,689
+conversation to have. I have yet to meet
+
+878
+00:28:03,888 --> 00:28:07,808
+a single person with truly bad
+
+879
+00:28:05,689 --> 00:28:09,969
+intentions in my life. That to me was a
+
+880
+00:28:07,808 --> 00:28:11,449
+such a breakthrough when I realized just
+
+881
+00:28:09,969 --> 00:28:13,288
+assume good intentions because it's
+
+882
+00:28:11,449 --> 00:28:14,649
+true. People have good intentions.
+
+883
+00:28:13,288 --> 00:28:16,608
+>> So what do you do on your No Fear
+
+884
+00:28:14,648 --> 00:28:17,768
+Tuesdays? What's your typical Tuesday
+
+885
+00:28:16,608 --> 00:28:20,088
+now?
+
+886
+00:28:17,769 --> 00:28:21,888
+>> Look, I mean, I I can I can preach these
+
+887
+00:28:20,088 --> 00:28:23,408
+things. I don't I don't can't complain.
+
+888
+00:28:21,888 --> 00:28:24,208
+I can't say I live up to all the things
+
+889
+00:28:23,409 --> 00:28:26,309
+I say.
+
+890
+00:28:24,209 --> 00:28:29,089
+I wish I did. I
+
+891
+00:28:26,308 --> 00:28:31,128
+I got to blame myself, Sebastian.
+
+892
+00:28:29,088 --> 00:28:33,328
+Remember, no fear. But yeah, I mean,
+
+893
+00:28:31,128 --> 00:28:35,149
+just imagine um if you have a day a week
+
+894
+00:28:33,328 --> 00:28:37,950
+where you say just can't be a factor,
+
+895
+00:28:35,150 --> 00:28:39,950
+you can't be driven by fear. Do it. Just
+
+896
+00:28:37,950 --> 00:28:42,309
+try it out. It's eye opening what you
+
+897
+00:28:39,950 --> 00:28:44,210
+can accomplish when you take away fear.
+
+898
+00:28:42,309 --> 00:28:46,869
+And fear is a self-fulfilling prophecy.
+
+899
+00:28:44,210 --> 00:28:49,590
+If you approach the way in a fearful
+
+900
+00:28:46,869 --> 00:28:51,029
+way, then you will be proven correct.
+
+901
+00:28:49,589 --> 00:28:53,069
+The world is screwing you. If you
+
+902
+00:28:51,029 --> 00:28:55,829
+approach the the world in a non-fearful
+
+903
+00:28:53,069 --> 00:28:57,230
+way, you'd be surprised how little fear
+
+904
+00:28:55,829 --> 00:28:59,549
+you truly need. The world is not
+
+905
+00:28:57,230 --> 00:29:00,910
+screwing you anymore. You have You can
+
+906
+00:28:59,549 --> 00:29:02,149
+influence your own luck. It's almost
+
+907
+00:29:00,910 --> 00:29:03,590
+like in a gaming table, you want to
+
+908
+00:29:02,150 --> 00:29:06,070
+throw a six with a die and you want to
+
+909
+00:29:03,589 --> 00:29:07,549
+throw six and it it comes. In real life,
+
+910
+00:29:06,069 --> 00:29:09,470
+that's what happens. If it when you talk
+
+911
+00:29:07,549 --> 00:29:11,349
+with people and you go to them and say,
+
+912
+00:29:09,470 --> 00:29:13,630
+look, I respect you. You have good
+
+913
+00:29:11,349 --> 00:29:15,549
+intentions. I work things out with you.
+
+914
+00:29:13,630 --> 00:29:18,470
+I aspire you. I I'm being inspired by
+
+915
+00:29:15,549 --> 00:29:20,669
+you. I listen to you. Then the all the
+
+916
+00:29:18,470 --> 00:29:22,670
+fearful scenarios go away. They're gone.
+
+917
+00:29:20,670 --> 00:29:24,670
+>> Wow, I love it. And I like how you said
+
+918
+00:29:22,670 --> 00:29:24,870
+you attract your own luck by acting that
+
+919
+00:29:24,670 --> 00:29:26,430
+way.
+
+920
+00:29:24,869 --> 00:29:28,469
+>> It's absolutely true. I live it all my
+
+921
+00:29:26,430 --> 00:29:29,549
+life. I have this thing called parking
+
+922
+00:29:28,470 --> 00:29:31,509
+karma, okay? Let me tell you about
+
+923
+00:29:29,549 --> 00:29:32,990
+parking karma. For many, many years now,
+
+924
+00:29:31,509 --> 00:29:34,829
+the last 15 years, I'm together with
+
+925
+00:29:32,990 --> 00:29:36,430
+this wonderful lady, Doreen. We joke
+
+926
+00:29:34,829 --> 00:29:38,509
+about it because wherever I go, I find a
+
+927
+00:29:36,430 --> 00:29:40,430
+parking spot every single time. It's
+
+928
+00:29:38,509 --> 00:29:41,629
+been twice the last two years, 10 years
+
+929
+00:29:40,430 --> 00:29:42,910
+where I didn't find a parking spot.
+
+930
+00:29:41,630 --> 00:29:44,550
+>> Really? In San Francisco.
+
+931
+00:29:42,910 --> 00:29:45,950
+>> In San Francisco. I found one here.
+
+932
+00:29:44,549 --> 00:29:47,069
+>> You just go with good intentions.
+
+933
+00:29:45,950 --> 00:29:48,309
+>> I go with good intentions to say there's
+
+934
+00:29:47,069 --> 00:29:50,549
+going to be parking karma. And then I go
+
+935
+00:29:48,309 --> 00:29:52,109
+to shopping spaces. I go to the main
+
+936
+00:29:50,549 --> 00:29:53,430
+street because it's the highest turnover
+
+937
+00:29:52,109 --> 00:29:54,789
+and I going to find a parking spot. It
+
+938
+00:29:53,430 --> 00:29:57,230
+sounds ridiculous. It really sounds
+
+939
+00:29:54,789 --> 00:29:59,710
+ridiculous, but I wish every person like
+
+940
+00:29:57,230 --> 00:30:01,430
+one day a week just try it out. Be go to
+
+941
+00:29:59,710 --> 00:30:02,829
+work and say, whatever I wish to happen
+
+942
+00:30:01,430 --> 00:30:04,870
+will happen today. And to take the
+
+943
+00:30:02,829 --> 00:30:07,869
+attitude, other people take their leads
+
+944
+00:30:04,869 --> 00:30:09,469
+from you. They feel you, they see you.
+
+945
+00:30:07,869 --> 00:30:11,189
+They they want to be with you. They
+
+946
+00:30:09,470 --> 00:30:13,269
+aspire to be with you. People hire you
+
+947
+00:30:11,190 --> 00:30:15,110
+because they like you, right? People
+
+948
+00:30:13,269 --> 00:30:17,549
+work with you that they join your
+
+949
+00:30:15,109 --> 00:30:19,429
+company because they like you, right? So
+
+950
+00:30:17,549 --> 00:30:21,029
+don't make yourself unliked. Make
+
+951
+00:30:19,430 --> 00:30:22,230
+yourself liked. And coming back to
+
+952
+00:30:21,029 --> 00:30:24,349
+Silicon Valley, Silicon Valley is
+
+953
+00:30:22,230 --> 00:30:27,110
+generally full of optimistic people. And
+
+954
+00:30:24,349 --> 00:30:28,909
+I I feel like coming here made me more
+
+955
+00:30:27,109 --> 00:30:31,029
+of an optimist and more of a positive
+
+956
+00:30:28,910 --> 00:30:32,710
+person because people generally, they
+
+957
+00:30:31,029 --> 00:30:34,430
+want to create, they want to change the
+
+958
+00:30:32,710 --> 00:30:36,390
+world. People they're not grumpy here,
+
+959
+00:30:34,430 --> 00:30:38,432
+they're not upset by and large. And I
+
+960
+00:30:36,390 --> 00:30:40,351
+like this about us because it impacts
+
+961
+00:30:38,432 --> 00:30:42,230
+me, right? If I'm I'm go back to
+
+962
+00:30:40,351 --> 00:30:44,192
+Germany, Germany is not this way.
+
+963
+00:30:42,230 --> 00:30:45,951
+Germany people are grumpy. [laughter]
+
+964
+00:30:44,192 --> 00:30:47,832
+People are skeptical. The very first
+
+965
+00:30:45,951 --> 00:30:48,551
+thing, whom is it going to hurt? That's
+
+966
+00:30:47,832 --> 00:30:49,111
+not going to work.
+
+967
+00:30:48,551 --> 00:30:50,390
+>> Yeah. Yep.
+
+968
+00:30:49,111 --> 00:30:52,871
+>> And if you're surrounded by those
+
+969
+00:30:50,391 --> 00:30:54,552
+people, you become a pessimist. So I was
+
+970
+00:30:52,871 --> 00:30:55,911
+a pessimist when I was a kid because
+
+971
+00:30:54,551 --> 00:30:56,311
+everybody around me said it doesn't
+
+972
+00:30:55,911 --> 00:30:57,832
+work.
+
+973
+00:30:56,311 --> 00:30:59,610
+>> All right, let's let's get back to
+
+974
+00:30:57,832 --> 00:31:02,391
+talking about Silicon Valley and ideas.
+
+975
+00:30:59,611 --> 00:31:03,991
+You have a you run a lot of things. Sage
+
+976
+00:31:02,391 --> 00:31:05,750
+AI, right? The the company that you
+
+977
+00:31:03,990 --> 00:31:08,671
+started. And you also said something
+
+978
+00:31:05,750 --> 00:31:10,551
+that this big frontier lab companies are
+
+979
+00:31:08,671 --> 00:31:11,790
+like amoebas who going to eat all the
+
+980
+00:31:10,551 --> 00:31:13,320
+vertical startup.
+
+981
+00:31:11,790 --> 00:31:13,551
+>> You did your research, Marina.
+
+982
+00:31:13,320 --> 00:31:15,630
+[laughter]
+
+983
+00:31:13,551 --> 00:31:16,831
+>> Yeah. What what makes you think
+
+984
+00:31:15,631 --> 00:31:19,791
+different about Sage?
+
+985
+00:31:16,832 --> 00:31:23,111
+>> I moved into a company called Sage which
+
+986
+00:31:19,790 --> 00:31:25,270
+does uh basically e-commerce. It has a
+
+987
+00:31:23,111 --> 00:31:27,871
+it really integrates the entire process
+
+988
+00:31:25,270 --> 00:31:29,911
+of finding things you like to buying
+
+989
+00:31:27,871 --> 00:31:32,990
+them into like a single platform because
+
+990
+00:31:29,911 --> 00:31:34,832
+I felt agentic AI
+
+991
+00:31:32,990 --> 00:31:37,270
+will not just have an enterprise impact,
+
+992
+00:31:34,832 --> 00:31:39,951
+but a consumer impact. Deep in my heart,
+
+993
+00:31:37,270 --> 00:31:42,270
+I'm I'm a I love consumer products
+
+994
+00:31:39,951 --> 00:31:44,832
+because you have to effectively you can
+
+995
+00:31:42,270 --> 00:31:46,311
+empower people at scale um that is
+
+996
+00:31:44,832 --> 00:31:47,991
+harder to do in enterprise when you
+
+997
+00:31:46,311 --> 00:31:49,750
+really get it right. And holding one
+
+998
+00:31:47,990 --> 00:31:51,432
+that failed in my hand here. When AI
+
+999
+00:31:49,750 --> 00:31:53,551
+became a big topic three years ago, I
+
+1000
+00:31:51,432 --> 00:31:55,592
+felt that there was an overinvestment of
+
+1001
+00:31:53,551 --> 00:31:58,230
+enterprise AI, like making faster
+
+1002
+00:31:55,592 --> 00:32:00,511
+lawyers, faster finance people, faster
+
+1003
+00:31:58,230 --> 00:32:02,171
+and even faster podcasters with no
+
+1004
+00:32:00,510 --> 00:32:03,730
+podcast. But there was very little work
+
+1005
+00:32:02,171 --> 00:32:05,371
+on empowering consumers, which is coming
+
+1006
+00:32:03,730 --> 00:32:07,332
+back right now at this very moment. So
+
+1007
+00:32:05,371 --> 00:32:10,291
+the company built a beautiful agentic
+
+1008
+00:32:07,332 --> 00:32:11,651
+layer that integrates product discovery,
+
+1009
+00:32:10,290 --> 00:32:13,490
+search, surfacing all the way to
+
+1010
+00:32:11,651 --> 00:32:14,932
+checkout across the entire internet in a
+
+1011
+00:32:13,490 --> 00:32:17,211
+way that doesn't exist today. And we
+
+1012
+00:32:14,932 --> 00:32:20,812
+have amazing conversations, but the
+
+1013
+00:32:17,211 --> 00:32:23,211
+journey was hard. We made mistakes. Uh I
+
+1014
+00:32:20,811 --> 00:32:25,010
+I failed to build a consumer brand. We
+
+1015
+00:32:23,211 --> 00:32:27,530
+built a brand called Gold that is on the
+
+1016
+00:32:25,010 --> 00:32:28,610
+App Store, and it never caught on as a
+
+1017
+00:32:27,530 --> 00:32:29,730
+as a a major brand.
+
+1018
+00:32:28,611 --> 00:32:31,730
+>> Was it a fashion?
+
+1019
+00:32:29,730 --> 00:32:32,891
+>> It was fashion. Yeah, it was in fashion.
+
+1020
+00:32:31,730 --> 00:32:34,932
+The people I worked with at the time
+
+1021
+00:32:32,891 --> 00:32:37,052
+were all like young people in their 20s
+
+1022
+00:32:34,932 --> 00:32:37,812
+and they all liked fashion. Like so we
+
+1023
+00:32:37,051 --> 00:32:38,832
+did fashion.
+
+1024
+00:32:37,811 --> 00:32:41,673
+>> So what is it
+
+1025
+00:32:38,833 --> 00:32:43,353
+>> now and what makes you think that uh I
+
+1026
+00:32:41,673 --> 00:32:44,032
+don't know, Anthropic, Open AI won't
+
+1027
+00:32:43,353 --> 00:32:45,833
+take over?
+
+1028
+00:32:44,032 --> 00:32:47,112
+>> We didn't ever amaze, but the big
+
+1029
+00:32:45,833 --> 00:32:48,233
+companies do, including of course
+
+1030
+00:32:47,113 --> 00:32:49,952
+Gemini.
+
+1031
+00:32:48,232 --> 00:32:52,393
+Um what they've accomplished. I do
+
+1032
+00:32:49,952 --> 00:32:54,232
+believe that they will break into many,
+
+1033
+00:32:52,393 --> 00:32:57,192
+many different business fields. I think
+
+1034
+00:32:54,232 --> 00:33:00,192
+Muse and Meta is straight where Sage is
+
+1035
+00:32:57,192 --> 00:33:02,192
+right now, trying to basically put the
+
+1036
+00:33:00,192 --> 00:33:03,472
+entire shopping process into a single
+
+1037
+00:33:02,192 --> 00:33:04,792
+platform and then the other ones
+
+1038
+00:33:03,472 --> 00:33:06,413
+inflection and others doing the same
+
+1039
+00:33:04,792 --> 00:33:08,272
+thing, perplexity.
+
+1040
+00:33:06,413 --> 00:33:10,232
+Um we are getting this we are in the
+
+1041
+00:33:08,272 --> 00:33:11,272
+same space. Um will it take over? I
+
+1042
+00:33:10,232 --> 00:33:12,952
+don't know. We have really great
+
+1043
+00:33:11,272 --> 00:33:15,752
+conversations at this very moment with
+
+1044
+00:33:12,952 --> 00:33:17,952
+partners which I can't name to really
+
+1045
+00:33:15,752 --> 00:33:19,192
+super power the shopping capabilities on
+
+1046
+00:33:17,952 --> 00:33:21,072
+aggregated platforms.
+
+1047
+00:33:19,192 --> 00:33:22,752
+>> If a founder is watching this and
+
+1048
+00:33:21,073 --> 00:33:25,033
+they're thinking of starting a consumer
+
+1049
+00:33:22,752 --> 00:33:27,832
+business with AI, what would be your
+
+1050
+00:33:25,032 --> 00:33:29,632
+advice to them? Uh because the fear is
+
+1051
+00:33:27,833 --> 00:33:32,432
+real. Like you you want to build
+
+1052
+00:33:29,633 --> 00:33:33,873
+something, but then you know, [laughter]
+
+1053
+00:33:32,432 --> 00:33:35,752
+a big lab drops something and you're
+
+1054
+00:33:33,873 --> 00:33:36,273
+like, oh, this is exactly what I was
+
+1055
+00:33:35,752 --> 00:33:39,032
+building.
+
+1056
+00:33:36,272 --> 00:33:40,913
+>> It is rare that someone else does
+
+1057
+00:33:39,032 --> 00:33:42,832
+exactly what you want to do. And if you
+
+1058
+00:33:40,913 --> 00:33:44,673
+really believe uh that what you do is
+
+1059
+00:33:42,833 --> 00:33:47,713
+changing the world, stick with it. Just
+
+1060
+00:33:44,673 --> 00:33:49,752
+do it. Um don't get distracted. Mostly
+
+1061
+00:33:47,712 --> 00:33:51,032
+don't be run by fear. I think it's much,
+
+1062
+00:33:49,752 --> 00:33:54,352
+much harder to get a product out there
+
+1063
+00:33:51,032 --> 00:33:55,992
+than most people think in spaces and
+
+1064
+00:33:54,353 --> 00:33:58,153
+just focus on it and make it happen.
+
+1065
+00:33:55,992 --> 00:34:00,512
+>> Would you say if you were to invest in a
+
+1066
+00:33:58,153 --> 00:34:02,553
+company that is building something
+
+1067
+00:34:00,512 --> 00:34:04,472
+that's really replicable, will there be
+
+1068
+00:34:02,553 --> 00:34:04,993
+any advice around modes for that
+
+1069
+00:34:04,472 --> 00:34:07,113
+founder?
+
+1070
+00:34:04,992 --> 00:34:08,672
+>> The modes are often the businesses, the
+
+1071
+00:34:07,113 --> 00:34:10,432
+the brand you build in the consumer
+
+1072
+00:34:08,672 --> 00:34:13,072
+space is a big moat. And we saw this
+
+1073
+00:34:10,432 --> 00:34:14,873
+when um Microsoft went after search and
+
+1074
+00:34:13,072 --> 00:34:17,112
+didn't succeed because the moat was
+
+1075
+00:34:14,873 --> 00:34:18,673
+owned by Google. When Google went after
+
+1076
+00:34:17,112 --> 00:34:20,552
+social media, didn't succeed because
+
+1077
+00:34:18,672 --> 00:34:22,312
+Facebook at the time, Meta had the moat.
+
+1078
+00:34:20,552 --> 00:34:23,873
+Look, people obsess over this and they
+
+1079
+00:34:22,313 --> 00:34:26,231
+want to win, and I want to win too.
+
+1080
+00:34:23,873 --> 00:34:28,833
+Trust me. If your vision is a vision
+
+1081
+00:34:26,231 --> 00:34:30,072
+that is transformative for the world, uh
+
+1082
+00:34:28,833 --> 00:34:32,313
+just go after it. You're not going to be
+
+1083
+00:34:30,072 --> 00:34:34,512
+the only one. People raise funding on
+
+1084
+00:34:32,313 --> 00:34:36,673
+absolutely everything. If you ask me,
+
+1085
+00:34:34,512 --> 00:34:39,273
+what is the biggest flaw among young
+
+1086
+00:34:36,672 --> 00:34:41,512
+founders that I see in my deal flow?
+
+1087
+00:34:39,273 --> 00:34:43,273
+It's not that, it's that the vision is
+
+1088
+00:34:41,512 --> 00:34:45,232
+very marginal. It's like something very,
+
+1089
+00:34:43,273 --> 00:34:47,153
+very small, where I feel like, for
+
+1090
+00:34:45,233 --> 00:34:50,273
+example, I recently saw a company that
+
+1091
+00:34:47,153 --> 00:34:51,474
+reinvent air traffic control for planes
+
+1092
+00:34:50,273 --> 00:34:53,474
+in the United States.
+
+1093
+00:34:51,474 --> 00:34:54,874
+Yes, it's an important thing to do, but
+
+1094
+00:34:53,474 --> 00:34:56,513
+your chances of building a business is
+
+1095
+00:34:54,873 --> 00:34:58,793
+effectively zero. We're in the middle of
+
+1096
+00:34:56,512 --> 00:35:00,913
+a hyper regulated field that's run by
+
+1097
+00:34:58,793 --> 00:35:02,753
+government, go figure. And a tiny
+
+1098
+00:35:00,914 --> 00:35:04,754
+market. Aim for something big. Aim for
+
+1099
+00:35:02,753 --> 00:35:05,433
+something large, honestly. Most people
+
+1100
+00:35:04,753 --> 00:35:07,273
+aim too low.
+
+1101
+00:35:05,434 --> 00:35:09,594
+>> And I think Blackstone co-founder also
+
+1102
+00:35:07,273 --> 00:35:11,554
+said it is the same effort to build
+
+1103
+00:35:09,594 --> 00:35:12,213
+something small versus building
+
+1104
+00:35:11,554 --> 00:35:13,514
+something big.
+
+1105
+00:35:12,213 --> 00:35:15,193
+>> It's even harder to build something
+
+1106
+00:35:13,514 --> 00:35:16,673
+small. It's harder to build something
+
+1107
+00:35:15,193 --> 00:35:18,753
+small and incremental than something big
+
+1108
+00:35:16,673 --> 00:35:20,713
+because the small and incremental, trust
+
+1109
+00:35:18,753 --> 00:35:22,153
+me, the incumbents who know about it and
+
+1110
+00:35:20,713 --> 00:35:23,733
+they do the same thing. And they have
+
+1111
+00:35:22,153 --> 00:35:25,293
+the advantage of being the incumbents.
+
+1112
+00:35:23,733 --> 00:35:26,973
+>> What I'm thinking as a founder, it's one
+
+1113
+00:35:25,293 --> 00:35:28,453
+thing to compete with someone who's
+
+1114
+00:35:26,974 --> 00:35:31,653
+building another restaurant, another
+
+1115
+00:35:28,454 --> 00:35:33,094
+thing is to go against the unions or the
+
+1116
+00:35:31,653 --> 00:35:34,134
+government, whatever, like because if
+
+1117
+00:35:33,094 --> 00:35:36,454
+you're building something like Uber,
+
+1118
+00:35:34,134 --> 00:35:38,094
+right, their legal team is huge because
+
+1119
+00:35:36,454 --> 00:35:40,693
+they're dealing with governments.
+
+1120
+00:35:38,094 --> 00:35:43,293
+And it's it comes to your level of
+
+1121
+00:35:40,693 --> 00:35:44,733
+ambition, but also your level of
+
+1122
+00:35:43,293 --> 00:35:46,933
+acceptance of your mistakes.
+
+1123
+00:35:44,733 --> 00:35:50,134
+>> If you look at Udacity, I would say we
+
+1124
+00:35:46,934 --> 00:35:52,054
+won, and I don't think the unions won.
+
+1125
+00:35:50,134 --> 00:35:54,693
+They gave us a setback in California, so
+
+1126
+00:35:52,054 --> 00:35:56,854
+we abandoned California, but we went to
+
+1127
+00:35:54,693 --> 00:35:58,213
+Georgia Tech, and Georgia Tech is not
+
+1128
+00:35:56,853 --> 00:36:00,573
+the biggest university in the state of
+
+1129
+00:35:58,213 --> 00:36:03,094
+Georgia because of us. And we went
+
+1130
+00:36:00,574 --> 00:36:06,213
+international with Udacity into Middle
+
+1131
+00:36:03,094 --> 00:36:10,374
+East and we materially changed lives
+
+1132
+00:36:06,213 --> 00:36:11,773
+there. Um, the vision stands. The vision
+
+1133
+00:36:10,373 --> 00:36:14,453
+that education is the most important
+
+1134
+00:36:11,773 --> 00:36:16,933
+thing we ever did for people stands.
+
+1135
+00:36:14,454 --> 00:36:19,214
+What you have to be smart about,
+
+1136
+00:36:16,934 --> 00:36:21,454
+there'll be setbacks and for reasons
+
+1137
+00:36:19,213 --> 00:36:23,253
+that make no sense, that you'll say in
+
+1138
+00:36:21,454 --> 00:36:25,614
+the beginning, that's wrong. Like the
+
+1139
+00:36:23,253 --> 00:36:27,134
+customer, the ecosystem are just very,
+
+1140
+00:36:25,614 --> 00:36:29,213
+very different what you expect. You have
+
+1141
+00:36:27,134 --> 00:36:31,293
+to understand people's psychology, who
+
+1142
+00:36:29,213 --> 00:36:32,813
+the buyer and so on, understand who buys
+
+1143
+00:36:31,293 --> 00:36:34,293
+your product and so on. We didn't
+
+1144
+00:36:32,813 --> 00:36:35,493
+understand this in Udacity well enough
+
+1145
+00:36:34,293 --> 00:36:37,733
+in the beginning, and we got better at
+
+1146
+00:36:35,494 --> 00:36:39,494
+it over time. Pick a vision that stands.
+
+1147
+00:36:37,733 --> 00:36:42,293
+Um, a vision where you'd say, if if
+
+1148
+00:36:39,494 --> 00:36:44,334
+that's written on my tombstone, I'm
+
+1149
+00:36:42,293 --> 00:36:44,496
+going to be so proud to be buried here.
+
+1150
+00:36:44,333 --> 00:36:45,815
+>> How
+
+1151
+00:36:44,496 --> 00:36:47,256
+>> do you work on your ambition?
+
+1152
+00:36:45,815 --> 00:36:49,415
+>> I think this is the nice thing about
+
+1153
+00:36:47,255 --> 00:36:51,655
+sitting here. You come here and dinner
+
+1154
+00:36:49,416 --> 00:36:53,056
+conversation last year about how you're
+
+1155
+00:36:51,655 --> 00:36:54,855
+going to change the world. And there's
+
+1156
+00:36:53,056 --> 00:36:57,416
+so many things missing in the world,
+
+1157
+00:36:54,855 --> 00:36:59,775
+right? Including current debate about
+
+1158
+00:36:57,416 --> 00:37:01,655
+poverty, really important. Opportunity,
+
+1159
+00:36:59,775 --> 00:37:03,094
+really important. World peace, like how
+
+1160
+00:37:01,655 --> 00:37:05,536
+can we make the world safer and better
+
+1161
+00:37:03,094 --> 00:37:07,715
+for everybody? Energy, right? Compute,
+
+1162
+00:37:05,536 --> 00:37:09,175
+data centers, really important topics.
+
+1163
+00:37:07,715 --> 00:37:10,815
+There's enough stuff to go around for
+
+1164
+00:37:09,175 --> 00:37:12,976
+anybody to pick a big idea.
+
+1165
+00:37:10,815 --> 00:37:14,775
+>> I think you you what you mentioned now,
+
+1166
+00:37:12,976 --> 00:37:16,976
+uh in Silicon Valley, you have this
+
+1167
+00:37:14,775 --> 00:37:18,875
+freshwater carp framework, which also
+
+1168
+00:37:16,976 --> 00:37:21,316
+really like. Can you talk about this?
+
+1169
+00:37:18,875 --> 00:37:22,675
+>> Yes, this is a childhood memory. Like we
+
+1170
+00:37:21,315 --> 00:37:24,114
+all have like these crazy memories of
+
+1171
+00:37:22,675 --> 00:37:25,556
+our parents. My father used to buy a
+
+1172
+00:37:24,114 --> 00:37:26,875
+carp for Christmas, and it would be a
+
+1173
+00:37:25,556 --> 00:37:28,316
+live carp, and we would put it in our
+
+1174
+00:37:26,875 --> 00:37:30,635
+bathtub, and it would swim around like
+
+1175
+00:37:28,315 --> 00:37:32,076
+crazy, and we kids like we are five,
+
+1176
+00:37:30,635 --> 00:37:33,115
+six, seven year old kids would freak out
+
+1177
+00:37:32,076 --> 00:37:34,516
+at this big [laughter] carp, and we
+
+1178
+00:37:33,114 --> 00:37:36,155
+would kill it, and we would cut it in
+
+1179
+00:37:34,516 --> 00:37:37,516
+pieces and make it for dinner on
+
+1180
+00:37:36,155 --> 00:37:39,755
+Christmas Eve.
+
+1181
+00:37:37,516 --> 00:37:42,155
+And he would say, look, you should know
+
+1182
+00:37:39,755 --> 00:37:44,155
+that a carp tastes muddy because they're
+
+1183
+00:37:42,155 --> 00:37:46,715
+raised in these muddy little ponds, but
+
+1184
+00:37:44,155 --> 00:37:48,516
+the week before we buy it, the the
+
+1185
+00:37:46,715 --> 00:37:50,594
+fishery puts it from this muddy pond to
+
+1186
+00:37:48,516 --> 00:37:53,076
+a freshwater pond and then it tastes
+
+1187
+00:37:50,594 --> 00:37:55,394
+fresh. The carp literally takes on the
+
+1188
+00:37:53,076 --> 00:37:56,996
+the taste of the water it's in. And and
+
+1189
+00:37:55,394 --> 00:37:59,916
+people who fish know about this. You
+
+1190
+00:37:56,996 --> 00:38:01,675
+want the fish to be taken from the right
+
+1191
+00:37:59,916 --> 00:38:03,216
+correct water because it tastes like the
+
+1192
+00:38:01,675 --> 00:38:05,094
+water it comes from. And to me, that's
+
+1193
+00:38:03,215 --> 00:38:07,976
+true for humanity. Like, if I'm
+
+1194
+00:38:05,094 --> 00:38:10,255
+surrounded by pessimist people, I become
+
+1195
+00:38:07,976 --> 00:38:12,816
+a pessimist. And there's nothing I can
+
+1196
+00:38:10,255 --> 00:38:14,775
+do about it. If I'm around aggressive
+
+1197
+00:38:12,815 --> 00:38:17,695
+people or like my language, my own
+
+1198
+00:38:14,775 --> 00:38:19,775
+language, I can tell the the curse words
+
+1199
+00:38:17,695 --> 00:38:21,815
+I use are copied from the people that I
+
+1200
+00:38:19,775 --> 00:38:24,255
+look up to when I'm around with them.
+
+1201
+00:38:21,815 --> 00:38:26,094
+I'm tempted to say if you around people
+
+1202
+00:38:24,255 --> 00:38:27,375
+who eat too much or drink too much, you
+
+1203
+00:38:26,094 --> 00:38:28,894
+you become the same. I don't know if
+
+1204
+00:38:27,375 --> 00:38:30,576
+it's entirely true, but certainly in my
+
+1205
+00:38:28,894 --> 00:38:31,894
+life, that's true now these days I drink
+
+1206
+00:38:30,576 --> 00:38:33,375
+much, much less because I'm surrounded
+
+1207
+00:38:31,894 --> 00:38:33,456
+by pretty much people who don't drink at
+
+1208
+00:38:33,375 --> 00:38:34,576
+all.
+
+1209
+00:38:33,456 --> 00:38:35,615
+>> Nobody drinks in a separate.
+
+1210
+00:38:34,576 --> 00:38:36,516
+>> That's [laughter] great. It's good for
+
+1211
+00:38:35,614 --> 00:38:38,455
+my health.
+
+1212
+00:38:36,516 --> 00:38:41,255
+Yeah, so the the the water you're in,
+
+1213
+00:38:38,456 --> 00:38:43,536
+um, and I go as far to say like you say,
+
+1214
+00:38:41,255 --> 00:38:44,894
+you go to someone and and and you create
+
+1215
+00:38:43,536 --> 00:38:47,077
+your business idea, and the the person
+
+1216
+00:38:44,894 --> 00:38:49,237
+just says something negative like it
+
+1217
+00:38:47,077 --> 00:38:52,877
+work or it's stupid or it's against the
+
+1218
+00:38:49,237 --> 00:38:54,157
+people, walk away. Don't try to convince
+
+1219
+00:38:52,876 --> 00:38:55,755
+this person. If the person has
+
+1220
+00:38:54,157 --> 00:38:56,876
+technically insightful thoughts,
+
+1221
+00:38:55,755 --> 00:38:59,396
+[snorts] like here's something you
+
+1222
+00:38:56,876 --> 00:39:01,476
+should know about, a risk, a
+
+1223
+00:38:59,396 --> 00:39:04,016
+technological hurdle, something I know
+
+1224
+00:39:01,476 --> 00:39:06,596
+about sales you might not know, listen.
+
+1225
+00:39:04,016 --> 00:39:08,596
+But the person is like blanket negative,
+
+1226
+00:39:06,597 --> 00:39:09,997
+don't spend time. It it'll impact you.
+
+1227
+00:39:08,597 --> 00:39:10,717
+It'll impact the way you think in a
+
+1228
+00:39:09,996 --> 00:39:12,876
+negative way.
+
+1229
+00:39:10,717 --> 00:39:15,037
+>> Before we keep going, can I ask you for
+
+1230
+00:39:12,876 --> 00:39:17,596
+a small favor? If you've been enjoying
+
+1231
+00:39:15,036 --> 00:39:19,276
+this conversation, I'd really appreciate
+
+1232
+00:39:17,597 --> 00:39:21,037
+you subscribing. It's a free way to
+
+1233
+00:39:19,277 --> 00:39:23,476
+support me and the team behind Silicon
+
+1234
+00:39:21,036 --> 00:39:24,916
+Valley Girl, and it means a lot to us.
+
+1235
+00:39:23,476 --> 00:39:26,836
+Thank you so much.
+
+1236
+00:39:24,916 --> 00:39:28,076
+Looking at business opportunities now,
+
+1237
+00:39:26,836 --> 00:39:29,956
+can you name top three business
+
+1238
+00:39:28,077 --> 00:39:30,757
+opportunities for founders that they
+
+1239
+00:39:29,956 --> 00:39:32,797
+should be looking at?
+
+1240
+00:39:30,757 --> 00:39:34,237
+>> Oh, um I'm a big fan of the healthcare
+
+1241
+00:39:32,797 --> 00:39:36,597
+space, even though it's very hard to
+
+1242
+00:39:34,237 --> 00:39:39,197
+make true uh progress.
+
+1243
+00:39:36,597 --> 00:39:41,317
+Life extension, quality of life, uh
+
+1244
+00:39:39,197 --> 00:39:42,436
+precision medicine. Uh we're going to
+
+1245
+00:39:41,317 --> 00:39:44,356
+look back and say we were in the Middle
+
+1246
+00:39:42,436 --> 00:39:46,156
+Ages. The holy grail, of course, is
+
+1247
+00:39:44,356 --> 00:39:48,476
+decomposing cell biology and understand
+
+1248
+00:39:46,157 --> 00:39:50,437
+that and then be able to derive things
+
+1249
+00:39:48,476 --> 00:39:53,036
+based on a more physics, biology,
+
+1250
+00:39:50,436 --> 00:39:55,036
+chemistry perspective than a trial and
+
+1251
+00:39:53,036 --> 00:39:57,436
+error perspective. Transportation is
+
+1252
+00:39:55,036 --> 00:39:59,236
+still open. Uh we still drive cars. It's
+
+1253
+00:39:57,436 --> 00:40:00,996
+insane. Flying cars are where
+
+1254
+00:39:59,237 --> 00:40:02,956
+self-driving cars were 10 years ago. So
+
+1255
+00:40:00,996 --> 00:40:04,636
+if you believe it would have been smart
+
+1256
+00:40:02,956 --> 00:40:07,036
+to sell start a self-driving car company
+
+1257
+00:40:04,637 --> 00:40:10,417
+10 years ago, try a flying car company
+
+1258
+00:40:07,036 --> 00:40:12,656
+or drone company. I would say um in AI,
+
+1259
+00:40:10,416 --> 00:40:15,016
+um while we have now these amazing
+
+1260
+00:40:12,657 --> 00:40:18,097
+public systems that are very wise and
+
+1261
+00:40:15,016 --> 00:40:19,336
+and I use many hours every single day,
+
+1262
+00:40:18,097 --> 00:40:21,417
+we haven't seen the same for your
+
+1263
+00:40:19,336 --> 00:40:23,217
+personal life yet, like a personal coach
+
+1264
+00:40:21,416 --> 00:40:24,737
+that's truly useful for you. And people
+
+1265
+00:40:23,217 --> 00:40:26,097
+have tried, but somehow we haven't
+
+1266
+00:40:24,737 --> 00:40:28,336
+gotten AI to the level that it really
+
+1267
+00:40:26,097 --> 00:40:30,257
+knows you and knows the people you know
+
+1268
+00:40:28,336 --> 00:40:31,777
+and can maybe represent you on your
+
+1269
+00:40:30,257 --> 00:40:33,976
+behalf, knows what you can disclose,
+
+1270
+00:40:31,777 --> 00:40:35,936
+what you cannot disclose, and feel you
+
+1271
+00:40:33,976 --> 00:40:37,216
+and help you be a better human being.
+
+1272
+00:40:35,936 --> 00:40:38,936
+That's certainly something the market
+
+1273
+00:40:37,217 --> 00:40:40,697
+would be gargantuan.
+
+1274
+00:40:38,936 --> 00:40:43,176
+>> Huh, interesting. And you don't think a
+
+1275
+00:40:40,697 --> 00:40:45,137
+frontier lab would just easily build
+
+1276
+00:40:43,177 --> 00:40:47,017
+this cuz they already have all the data?
+
+1277
+00:40:45,137 --> 00:40:49,318
+>> They're getting there. I mean, uh when I
+
+1278
+00:40:47,016 --> 00:40:51,518
+go to OpenAI now, it remembers my past
+
+1279
+00:40:49,318 --> 00:40:53,358
+conversations, same with Claude. But not
+
+1280
+00:40:51,518 --> 00:40:54,998
+in a way that's proactive, that comes to
+
+1281
+00:40:53,358 --> 00:40:55,758
+me, that listens to me all day.
+
+1282
+00:40:54,998 --> 00:40:57,557
+>> Got it. No?
+
+1283
+00:40:55,757 --> 00:40:58,797
+>> It's it's it's getting there. It's like
+
+1284
+00:40:57,557 --> 00:41:00,998
+you see bits and pieces. There's a
+
+1285
+00:40:58,797 --> 00:41:03,117
+little wristband that I know was sold to
+
+1286
+00:41:00,998 --> 00:41:04,838
+B, to to Amazon that that listens to me
+
+1287
+00:41:03,117 --> 00:41:06,757
+and so, but it's not quite there yet.
+
+1288
+00:41:04,838 --> 00:41:08,478
+>> So you think that's a legit business
+
+1289
+00:41:06,757 --> 00:41:10,477
+idea that people should be working on it
+
+1290
+00:41:08,478 --> 00:41:12,157
+and it's not in danger of being taken
+
+1291
+00:41:10,478 --> 00:41:14,398
+over by the large companies?
+
+1292
+00:41:12,157 --> 00:41:15,797
+>> Look, my take is just build it. I mean,
+
+1293
+00:41:14,398 --> 00:41:17,637
+don't don't worry too much about the
+
+1294
+00:41:15,797 --> 00:41:19,277
+takeover purchase, build it. If you get
+
+1295
+00:41:17,637 --> 00:41:21,557
+your brand there, you build a product
+
+1296
+00:41:19,277 --> 00:41:22,477
+and a following, yes, I think it's very
+
+1297
+00:41:21,557 --> 00:41:24,237
+defensible.
+
+1298
+00:41:22,478 --> 00:41:26,637
+>> What are the next like the the
+
+1299
+00:41:24,237 --> 00:41:28,837
+professions that in the next 5 years
+
+1300
+00:41:26,637 --> 00:41:30,637
+will be automated by AI?
+
+1301
+00:41:28,838 --> 00:41:32,638
+>> I think that automating is the wrong
+
+1302
+00:41:30,637 --> 00:41:34,557
+perspective because it has a zero sum
+
+1303
+00:41:32,637 --> 00:41:36,317
+feel to it, like we take something away.
+
+1304
+00:41:34,557 --> 00:41:37,557
+Which one will be superpowered by AI,
+
+1305
+00:41:36,318 --> 00:41:39,718
+right? So for example, the medical
+
+1306
+00:41:37,557 --> 00:41:41,557
+profession is being superpowered with
+
+1307
+00:41:39,717 --> 00:41:43,677
+much better diagnostic techniques today
+
+1308
+00:41:41,557 --> 00:41:45,518
+and much better note taking techniques.
+
+1309
+00:41:43,677 --> 00:41:47,998
+And that to me means not that we kind of
+
+1310
+00:41:45,518 --> 00:41:50,077
+cut doctors, it means that doctors are
+
+1311
+00:41:47,998 --> 00:41:51,637
+universally more available to the world.
+
+1312
+00:41:50,077 --> 00:41:54,277
+And if you go a little step further and
+
+1313
+00:41:51,637 --> 00:41:56,637
+look at what you can do for foreign
+
+1314
+00:41:54,277 --> 00:41:58,237
+countries, in India, I happen to know
+
+1315
+00:41:56,637 --> 00:42:01,117
+that there's one ophthalmologist, one
+
+1316
+00:41:58,237 --> 00:42:03,197
+eye doctor per 50,000 people. That's not
+
+1317
+00:42:01,117 --> 00:42:05,357
+because the doctors are wrong, but
+
+1318
+00:42:03,197 --> 00:42:06,837
+there's not enough of those. In North
+
+1319
+00:42:05,358 --> 00:42:08,758
+America, in the United States, we have
+
+1320
+00:42:06,838 --> 00:42:10,318
+about 10,000 dermatologists. There's way
+
+1321
+00:42:08,757 --> 00:42:11,957
+too few dermatologists for what we
+
+1322
+00:42:10,318 --> 00:42:13,678
+actually need. There's and if go a
+
+1323
+00:42:11,958 --> 00:42:15,918
+little bit further education, there's
+
+1324
+00:42:13,677 --> 00:42:17,357
+way too few teachers. We know that
+
+1325
+00:42:15,918 --> 00:42:19,438
+teacher with six students is better than
+
+1326
+00:42:17,358 --> 00:42:21,338
+a teacher with 30 students. I think what
+
+1327
+00:42:19,438 --> 00:42:23,698
+we will see is that the
+
+1328
+00:42:21,338 --> 00:42:26,658
+the super specialists that we specialize
+
+1329
+00:42:23,697 --> 00:42:27,978
+on repetitive things, they will find
+
+1330
+00:42:26,657 --> 00:42:29,337
+themselves that the repetitive things
+
+1331
+00:42:27,978 --> 00:42:30,738
+are better handled by the machines. So
+
+1332
+00:42:29,338 --> 00:42:33,018
+for example, lawyers who draft
+
+1333
+00:42:30,737 --> 00:42:35,617
+documents, who do research, pilots like
+
+1334
+00:42:33,018 --> 00:42:37,097
+myself who fly aircraft, or taxi
+
+1335
+00:42:35,617 --> 00:42:38,857
+drivers. There's a a number of
+
+1336
+00:42:37,097 --> 00:42:40,978
+professions and and and funnily enough,
+
+1337
+00:42:38,858 --> 00:42:42,538
+it's software engineers, like the crown
+
+1338
+00:42:40,978 --> 00:42:45,057
+of Silicon Valley is under attack
+
+1339
+00:42:42,538 --> 00:42:47,018
+because now the new programming language
+
+1340
+00:42:45,057 --> 00:42:48,498
+is English and and everybody can be a
+
+1341
+00:42:47,018 --> 00:42:50,737
+software engineer. That wasn the case
+
+1342
+00:42:48,498 --> 00:42:52,400
+before. So do we see a lot of automation
+
+1343
+00:42:50,737 --> 00:42:54,319
+in that space? To me, that mean we're
+
+1344
+00:42:52,400 --> 00:42:55,639
+taking jobs away. It means we are
+
+1345
+00:42:54,320 --> 00:42:56,440
+empowering those professions to have
+
+1346
+00:42:55,639 --> 00:42:57,599
+more impact.
+
+1347
+00:42:56,440 --> 00:43:00,280
+>> Software engineers as well?
+
+1348
+00:42:57,599 --> 00:43:02,319
+>> Yeah, 100%. So, I spent about 3 to 4
+
+1349
+00:43:00,280 --> 00:43:05,320
+hours a day now writing software.
+
+1350
+00:43:02,320 --> 00:43:07,280
+And 5 years ago, I spent exactly 0 hours
+
+1351
+00:43:05,320 --> 00:43:08,840
+a month writing software. The innovation
+
+1352
+00:43:07,280 --> 00:43:10,680
+cycles are much faster now, right? So, I
+
+1353
+00:43:08,840 --> 00:43:12,519
+can build in a month what would
+
+1354
+00:43:10,679 --> 00:43:14,319
+previously take me a year. I can build
+
+1355
+00:43:12,519 --> 00:43:15,840
+on a shoestring budget what previously
+
+1356
+00:43:14,320 --> 00:43:17,920
+would take me a real budget. And if you
+
+1357
+00:43:15,840 --> 00:43:19,480
+look back at software engineering, it
+
+1358
+00:43:17,920 --> 00:43:22,039
+was ridiculous what we did. Like, we had
+
+1359
+00:43:19,480 --> 00:43:23,519
+to learn an API. Like, for those of you,
+
+1360
+00:43:22,039 --> 00:43:25,320
+API is this application programming
+
+1361
+00:43:23,519 --> 00:43:26,840
+interface. Exactly like, what is the
+
+1362
+00:43:25,320 --> 00:43:28,920
+argument number two and number three and
+
+1363
+00:43:26,840 --> 00:43:30,960
+number four? And if you get one wrong,
+
+1364
+00:43:28,920 --> 00:43:32,400
+the thing just crashes in your face,
+
+1365
+00:43:30,960 --> 00:43:33,920
+right? And then you go to manuals,
+
+1366
+00:43:32,400 --> 00:43:35,760
+figure out what it or ask your
+
+1367
+00:43:33,920 --> 00:43:38,159
+colleagues.
+
+1368
+00:43:35,760 --> 00:43:39,960
+It's like online resources. And now, you
+
+1369
+00:43:38,159 --> 00:43:41,480
+just tell AI, go figure it out and it
+
+1370
+00:43:39,960 --> 00:43:43,240
+does it by itself. And we look at what
+
+1371
+00:43:41,480 --> 00:43:45,119
+it actually does, it's all the boring
+
+1372
+00:43:43,239 --> 00:43:45,639
+stuff it does. Like the stuff I don't
+
+1373
+00:43:45,119 --> 00:43:46,920
+want to do.
+
+1374
+00:43:45,639 --> 00:43:49,279
+>> And you mentioned the most important
+
+1375
+00:43:46,920 --> 00:43:50,039
+thing is grit. How do you teach your
+
+1376
+00:43:49,280 --> 00:43:51,720
+kids grit?
+
+1377
+00:43:50,039 --> 00:43:53,880
+>> That's like that I would love every
+
+1378
+00:43:51,719 --> 00:43:55,599
+listener to to to pick this up. Grit is
+
+1379
+00:43:53,880 --> 00:43:57,200
+hard. Grit just means whatever you
+
+1380
+00:43:55,599 --> 00:43:59,159
+begin, you have to finish. If you go to
+
+1381
+00:43:57,199 --> 00:44:01,239
+college, finish your degree, honestly,
+
+1382
+00:43:59,159 --> 00:44:02,920
+in my books. If you decide to build a
+
+1383
+00:44:01,239 --> 00:44:04,599
+company, build the company.
+
+1384
+00:44:02,920 --> 00:44:06,240
+Don't walk away halfway in between. It's
+
+1385
+00:44:04,599 --> 00:44:08,279
+really important because the people who
+
+1386
+00:44:06,239 --> 00:44:10,319
+win are the people who see it through,
+
+1387
+00:44:08,280 --> 00:44:13,480
+by and large. We tell ourselves the tale
+
+1388
+00:44:10,320 --> 00:44:15,360
+of the wunderkind, but the reality is
+
+1389
+00:44:13,480 --> 00:44:17,840
+everything is hard or easy, depending
+
+1390
+00:44:15,360 --> 00:44:20,800
+how you define it. So for me, I mean, I
+
+1391
+00:44:17,840 --> 00:44:23,600
+have four kids. I'm doing okay. Um my
+
+1392
+00:44:20,800 --> 00:44:25,440
+oldest is now in college. Um he's going
+
+1393
+00:44:23,599 --> 00:44:27,440
+to test his grit. He's become very
+
+1394
+00:44:25,440 --> 00:44:29,200
+gritful in the last year. Before that,
+
+1395
+00:44:27,440 --> 00:44:30,800
+it was hard for me to see him not quite
+
+1396
+00:44:29,199 --> 00:44:32,279
+as focused, but he found his passion,
+
+1397
+00:44:30,800 --> 00:44:34,360
+which is making music and he's very good
+
+1398
+00:44:32,280 --> 00:44:36,280
+at this. I think that, yeah, if you ask
+
+1399
+00:44:34,360 --> 00:44:38,880
+myself, I would love for all my kids to
+
+1400
+00:44:36,280 --> 00:44:40,519
+be able to stick something through and
+
+1401
+00:44:38,880 --> 00:44:41,079
+and and learn that. How to teach it, I
+
+1402
+00:44:40,519 --> 00:44:43,800
+don't know.
+
+1403
+00:44:41,079 --> 00:44:46,039
+>> And I totally agree. Grit, being
+
+1404
+00:44:43,800 --> 00:44:47,680
+hardworking, being responsible, and
+
+1405
+00:44:46,039 --> 00:44:49,679
+making sure you finish things is so
+
+1406
+00:44:47,679 --> 00:44:52,119
+important. And also like learning to
+
+1407
+00:44:49,679 --> 00:44:53,440
+work hard from early age is so, so, so
+
+1408
+00:44:52,119 --> 00:44:55,040
+This is what got me here because my
+
+1409
+00:44:53,440 --> 00:44:57,681
+parents were like, you just work like
+
+1410
+00:44:55,041 --> 00:44:59,280
+9:00 to 9:00. I was busy. Um and I'm
+
+1411
+00:44:57,681 --> 00:45:00,880
+trying to teach kids that as well, but
+
+1412
+00:44:59,280 --> 00:45:01,360
+I'm sometimes thinking if I'm pushing
+
+1413
+00:45:00,880 --> 00:45:03,040
+too hard on.
+
+1414
+00:45:01,360 --> 00:45:04,320
+>> You live in a bizarre bubble in Silicon
+
+1415
+00:45:03,041 --> 00:45:06,041
+Valley. We're like everything's being
+
+1416
+00:45:04,320 --> 00:45:07,840
+taken care of. That's not true for the
+
+1417
+00:45:06,041 --> 00:45:09,361
+rest of this country. Uh I do worry
+
+1418
+00:45:07,840 --> 00:45:10,840
+about my kids being in a bubble, right?
+
+1419
+00:45:09,360 --> 00:45:12,360
+So I fly my own plane. Like what a
+
+1420
+00:45:10,840 --> 00:45:14,161
+bubble is that? I mean, in terms of
+
+1421
+00:45:12,360 --> 00:45:16,161
+grid, my observation with kids has been,
+
+1422
+00:45:14,161 --> 00:45:18,161
+now that I have multiple data points,
+
+1423
+00:45:16,161 --> 00:45:19,320
+uh that at some point it just gets them.
+
+1424
+00:45:18,161 --> 00:45:21,561
+There's something they're passionate
+
+1425
+00:45:19,320 --> 00:45:23,520
+about, really passionate about. And then
+
+1426
+00:45:21,561 --> 00:45:25,240
+as a parent, our job is to just support
+
+1427
+00:45:23,521 --> 00:45:26,721
+their passion, even the passion if you
+
+1428
+00:45:25,240 --> 00:45:28,521
+don't like it. Like I would love my
+
+1429
+00:45:26,721 --> 00:45:30,041
+oldest son to be a software engineer and
+
+1430
+00:45:28,521 --> 00:45:32,121
+never told him this. And that's why I
+
+1431
+00:45:30,041 --> 00:45:33,801
+don't listen to any. But he's passionate
+
+1432
+00:45:32,121 --> 00:45:35,280
+about music and I love his passion. I
+
+1433
+00:45:33,800 --> 00:45:37,081
+did whatever I could to support his
+
+1434
+00:45:35,280 --> 00:45:38,601
+passion. I bought him equipment and so
+
+1435
+00:45:37,081 --> 00:45:40,161
+on to make sure that he can do this.
+
+1436
+00:45:38,601 --> 00:45:41,361
+That moment occurs to all of us at some
+
+1437
+00:45:40,161 --> 00:45:42,840
+point in our lives. It might not be the
+
+1438
+00:45:41,360 --> 00:45:45,360
+five year old because five year olds
+
+1439
+00:45:42,840 --> 00:45:47,000
+notoriously they don't stick with stuff.
+
+1440
+00:45:45,360 --> 00:45:47,681
+Maybe they're 10 years old, whatever the
+
+1441
+00:45:47,001 --> 00:45:47,921
+age is.
+
+1442
+00:45:47,681 --> 00:45:48,760
+>> Yeah.
+
+1443
+00:45:47,920 --> 00:45:50,240
+>> Maybe they're 18.
+
+1444
+00:45:48,760 --> 00:45:53,621
+>> I really like that you said you don't
+
+1445
+00:45:50,240 --> 00:45:55,240
+own a house and that you're renting.
+
+1446
+00:45:53,621 --> 00:45:57,840
+Uh I'm also renting. For my
+
+1447
+00:45:55,240 --> 00:45:59,840
+grandparents, that means I'm homeless.
+
+1448
+00:45:57,840 --> 00:46:01,280
+That's like equal, cuz in Soviet Union,
+
+1449
+00:45:59,840 --> 00:46:01,641
+like you get an apartment, that's your
+
+1450
+00:46:01,280 --> 00:46:02,400
+castle.
+
+1451
+00:46:01,641 --> 00:46:04,840
+>> Good. Good. Yeah.
+
+1452
+00:46:02,400 --> 00:46:06,640
+>> Um so and I know a lot of people who
+
+1453
+00:46:04,840 --> 00:46:08,360
+move to Silicon Valley, they're renting,
+
+1454
+00:46:06,641 --> 00:46:09,800
+not because they don't want a house,
+
+1455
+00:46:08,360 --> 00:46:11,681
+they can't afford a house, but I really
+
+1456
+00:46:09,800 --> 00:46:11,960
+like that this is not a motivation for
+
+1457
+00:46:11,681 --> 00:46:13,601
+you.
+
+1458
+00:46:11,960 --> 00:46:16,320
+>> My partner, Doreen, really opened my
+
+1459
+00:46:13,601 --> 00:46:18,921
+eyes. Um before I met her, I was more
+
+1460
+00:46:16,320 --> 00:46:22,081
+into possessions and she did the
+
+1461
+00:46:18,920 --> 00:46:24,360
+proverbial experiences that many of the
+
+1462
+00:46:22,081 --> 00:46:26,800
+millennials really emphasize.
+
+1463
+00:46:24,360 --> 00:46:29,960
+And if you think about possessions, it's
+
+1464
+00:46:26,800 --> 00:46:31,760
+basically a safe sequence of
+
+1465
+00:46:29,960 --> 00:46:33,680
+experiences, right? So the the house
+
+1466
+00:46:31,760 --> 00:46:35,601
+ownership means you have the house 10,
+
+1467
+00:46:33,681 --> 00:46:37,320
+15, 20 years from now, whereas a rental
+
+1468
+00:46:35,601 --> 00:46:40,161
+house you might not.
+
+1469
+00:46:37,320 --> 00:46:42,480
+So you get safety, but it also makes the
+
+1470
+00:46:40,161 --> 00:46:44,721
+uh experience more repetitive. And
+
+1471
+00:46:42,481 --> 00:46:46,201
+repetitive experiences to me, they're
+
+1472
+00:46:44,721 --> 00:46:49,201
+weird. They become less interesting.
+
+1473
+00:46:46,201 --> 00:46:51,081
+They they live less. If you if you're
+
+1474
+00:46:49,201 --> 00:46:53,400
+forced to move around say every two
+
+1475
+00:46:51,081 --> 00:46:54,521
+years, you might hate it, but trust me,
+
+1476
+00:46:53,400 --> 00:46:56,320
+you live. [snorts]
+
+1477
+00:46:54,521 --> 00:46:57,562
+Because every single time there's new
+
+1478
+00:46:56,320 --> 00:46:59,322
+things you have to new problems you have
+
+1479
+00:46:57,561 --> 00:47:01,442
+to solve, new skills to pick up, new
+
+1480
+00:46:59,322 --> 00:47:03,083
+things to learn about. The safe thing to
+
+1481
+00:47:01,442 --> 00:47:05,681
+me is the boring thing where you
+
+1482
+00:47:03,083 --> 00:47:07,561
+basically throw your life away. Sorry.
+
+1483
+00:47:05,681 --> 00:47:09,481
+And I know I'm surrounded by people from
+
+1484
+00:47:07,561 --> 00:47:11,761
+my high school that all have a safe job,
+
+1485
+00:47:09,481 --> 00:47:13,362
+right? And tenure at a university is the
+
+1486
+00:47:11,762 --> 00:47:15,682
+safest thing ever, right? Why would you
+
+1487
+00:47:13,362 --> 00:47:18,322
+not want to have tenure at Stanford? But
+
+1488
+00:47:15,681 --> 00:47:19,601
+to me, it's the the sizzle of the
+
+1489
+00:47:18,322 --> 00:47:20,322
+unknown that makes life really
+
+1490
+00:47:19,601 --> 00:47:22,961
+interesting.
+
+1491
+00:47:20,322 --> 00:47:25,122
+>> I really, really like it. And my mom
+
+1492
+00:47:22,961 --> 00:47:26,641
+taught me this. Like she told me every
+
+1493
+00:47:25,121 --> 00:47:28,882
+seven years you have to have a big
+
+1494
+00:47:26,641 --> 00:47:30,121
+change in your life. Like she moved to
+
+1495
+00:47:28,882 --> 00:47:31,922
+Thailand five years ago.
+
+1496
+00:47:30,121 --> 00:47:32,402
+>> Yes. That number is a great number.
+
+1497
+00:47:31,922 --> 00:47:34,161
+>> Yeah.
+
+1498
+00:47:32,402 --> 00:47:35,282
+>> Seven years is also my constant. It was
+
+1499
+00:47:34,161 --> 00:47:36,481
+seven years at Carnegie Mellon, it was
+
+1500
+00:47:35,282 --> 00:47:38,961
+seven years at Stanford, seven years at
+
+1501
+00:47:36,481 --> 00:47:41,322
+Google. Completely randomly, yes.
+
+1502
+00:47:38,961 --> 00:47:42,722
+>> Yeah, cuz then by five years you figure
+
+1503
+00:47:41,322 --> 00:47:44,182
+out the game and then it gets boring,
+
+1504
+00:47:42,722 --> 00:47:44,961
+right? And then you need to switch.
+
+1505
+00:47:44,181 --> 00:47:47,401
+>> Yeah.
+
+1506
+00:47:44,961 --> 00:47:49,481
+Yeah. We grow. This is the what's called
+
+1507
+00:47:47,402 --> 00:47:51,162
+the growth mindset. We do do kids in
+
+1508
+00:47:49,481 --> 00:47:52,362
+school, we all tell them have a growth
+
+1509
+00:47:51,161 --> 00:47:54,881
+mindset and we look in the mirror and
+
+1510
+00:47:52,362 --> 00:47:56,322
+say, do we have a growth mindset, right?
+
+1511
+00:47:54,882 --> 00:47:57,922
+What does it take to have a growth
+
+1512
+00:47:56,322 --> 00:48:00,322
+mindset? It means you're exposing
+
+1513
+00:47:57,922 --> 00:48:02,242
+yourself to situations that are
+
+1514
+00:48:00,322 --> 00:48:04,642
+effectively scary to you and new to you,
+
+1515
+00:48:02,242 --> 00:48:06,002
+right? And if you don't do this, you
+
+1516
+00:48:04,641 --> 00:48:07,442
+don't have a growth mindset.
+
+1517
+00:48:06,001 --> 00:48:09,201
+You're not going to grow. And in my
+
+1518
+00:48:07,442 --> 00:48:10,882
+world in Silicon Valley, I can tell you
+
+1519
+00:48:09,202 --> 00:48:12,083
+that people are flatlined. They could be
+
+1520
+00:48:10,882 --> 00:48:14,442
+very good. They could be like world
+
+1521
+00:48:12,083 --> 00:48:16,083
+class people. They stay flatlined. The
+
+1522
+00:48:14,442 --> 00:48:17,161
+people who are willing to grow are the
+
+1523
+00:48:16,083 --> 00:48:18,682
+ones that put themselves into
+
+1524
+00:48:17,161 --> 00:48:20,801
+uncomfortable situations, they quit
+
+1525
+00:48:18,681 --> 00:48:22,321
+their job, take a new situation, and
+
+1526
+00:48:20,802 --> 00:48:23,083
+then they learn from this and become
+
+1527
+00:48:22,322 --> 00:48:25,402
+stronger.
+
+1528
+00:48:23,083 --> 00:48:27,561
+>> Thank you so much. Thank you for making
+
+1529
+00:48:25,402 --> 00:48:29,802
+us feel better about our mistakes, about
+
+1530
+00:48:27,561 --> 00:48:31,681
+constant change, about instability. I
+
+1531
+00:48:29,802 --> 00:48:33,602
+think looking at all of this from
+
+1532
+00:48:31,681 --> 00:48:34,961
+another perspective really helps you go
+
+1533
+00:48:33,601 --> 00:48:37,281
+through turbulent times.
+
+1534
+00:48:34,961 --> 00:48:40,201
+>> Look, anybody on the show, please make
+
+1535
+00:48:37,282 --> 00:48:42,521
+your Tuesday a no fear, no bad intention
+
+1536
+00:48:40,202 --> 00:48:43,922
+Tuesday. Just try it out once and see.
+
+1537
+00:48:42,521 --> 00:48:45,322
+In the end of the day, ask yourself, did
+
+1538
+00:48:43,922 --> 00:48:46,222
+you like it or not? And I know it's
+
+1539
+00:48:45,322 --> 00:48:48,162
+hard.
+
+1540
+00:48:46,222 --> 00:48:49,602
+But just one day, okay? So one day you
+
+1541
+00:48:48,161 --> 00:48:51,401
+could do this and try this out. And if
+
+1542
+00:48:49,601 --> 00:48:52,561
+it works, next Tuesday, a week from now,
+
+1543
+00:48:51,402 --> 00:48:54,083
+do it again. And then tell your people
+
+1544
+00:48:52,561 --> 00:48:55,442
+around you, this is my plan. Every
+
+1545
+00:48:54,083 --> 00:48:58,481
+Tuesday I'm going to be a nice human
+
+1546
+00:48:55,442 --> 00:48:59,684
+being, curious, open-minded, assume good
+
+1547
+00:48:58,481 --> 00:49:01,284
+intentions and have no fear.
+
+1548
+00:48:59,684 --> 00:49:01,684
+>> Thank you so much, Sebastian. It was
+
+1549
+00:49:01,284 --> 00:49:01,844
+amazing.
+
+1550
+00:49:01,684 --> 00:49:03,403
+>> Oh yeah, thank you.
+
+1551
+00:49:01,844 --> 00:49:05,204
+>> If you've enjoyed my conversation with
+
+1552
+00:49:03,403 --> 00:49:06,643
+Sebastian, I honestly think it was one
+
+1553
+00:49:05,204 --> 00:49:07,923
+of the best on this channel. What do you
+
+1554
+00:49:06,643 --> 00:49:09,763
+think? Let me know in the comments. I
+
+1555
+00:49:07,923 --> 00:49:11,403
+have another one for you, which was also
+
+1556
+00:49:09,764 --> 00:49:13,604
+brilliant with Marissa Mayer. She was
+
+1557
+00:49:11,403 --> 00:49:15,523
+Google's 20th employee and their first
+
+1558
+00:49:13,603 --> 00:49:17,763
+female engineer, and later she ran
+
+1559
+00:49:15,523 --> 00:49:19,723
+Yahoo. We talked about why her engineers
+
+1560
+00:49:17,764 --> 00:49:21,483
+don't write code by hand anymore. AI
+
+1561
+00:49:19,724 --> 00:49:23,604
+agents do it for them, and about the
+
+1562
+00:49:21,483 --> 00:49:25,923
+career rule she's followed her whole
+
+1563
+00:49:23,603 --> 00:49:27,683
+life. Always pick the thing you feel a
+
+1564
+00:49:25,923 --> 00:49:31,603
+little not ready for. I think you'll
+
+1565
+00:49:27,684 --> 00:49:31,604
+love it. It's right here.
