@@ -1,0 +1,677 @@
+{
+ "week": "2026-W52",
+ "date": "2026-12-22",
+ "since": "2026-12-14",
+ "title": "Demand is not the argument anymore. Funding and security are",
+ "summary": "The newest briefs largely agree AI demand outruns supply. The open questions are who finances the buildout and what breaks as agents start acting, hacking and paying on their own.",
+ "insights": [
+  {
+   "title": "Supply is short, and the stress shows in credit",
+   "bullets": [
+    "YC's GPU cluster booked out instantly; Friedman lists limits at TSMC, ASML, grid power and high-voltage gear.",
+    "Jassy puts AWS on a path to $1T and says AI capex pays back in two to three years. He is describing his own company.",
+    "Pal says this is not 2001: demand exceeds supply, and data-center credit is the wobble.",
+    "Grow Your Wealth: a $4.3B loan at 7.4% lifted CoreWeave 26%, while its junk bonds yield 15%.",
+    "Private credit / alt managers is now emerging, 1% to 7% of briefs, but that is only 2 recent ones."
+   ],
+   "evidence": [
+    "latent-space_2026-12-21_how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deployed.html",
+    "all-in-podcast_2026-12-16_andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight.html",
+    "raoul-pal-the-journey-man_2026-12-17_why-2027-could-change-everything-for-markets-raoul-pal-the-journey-man.html",
+    "grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-19_membrii-gyw.html"
+   ]
+  },
+  {
+   "title": "Agents are turning into customers, which puts toll collectors in play",
+   "bullets": [
+    "Meta plans to earn from Muse through a take rate on transactions; Robinhood already lets agents trade and shop.",
+    "YC sees a category built for bots: inboxes, phone numbers and databases that agents open on their own.",
+    "Diamandis' panel says OpenAI's computer-use agent leaves SaaS in a pincer; This Week in AI found screen control still slow.",
+    "Visser says swarms favor blockchain rails over banks. KRE is a new name (2 briefs, sentiment -0.67), but both mentions are Visser's view."
+   ],
+   "evidence": [
+    "sources-podcast_2026-09-08_mark-zuckerberg-on-how-meta-s-muse-ai-agent-will-make-people-money.html",
+    "silicon-valley-girl_2026-11-24_robinhood-ceo-the-real-ai-winners-arent-who-you-think.html",
+    "latent-space_2026-12-21_how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deployed.html",
+    "anthony-pompliano_2026-12-19_bitcoin-ai-swarms-the-10x-acceleration-coming-in-2027.html"
+   ]
+  },
+  {
+   "title": "Cyber is the risk that unites bulls and safety voices",
+   "bullets": [
+    "Jassy worries more about models finding holes faster than companies patch than about rogue AI.",
+    "Amodei says AI found holes in the math behind internet and banking codes, without giving details, and wants a speed limit on self-improving AI.",
+    "Hoffman ranks a near-term cyber hurricane above rogue agents; Pal says the forced rebuild pays the model labs.",
+    "The 2027 predictions panel expects attacks to triple; one panelist notes that may just track a bigger economy."
+   ],
+   "evidence": [
+    "all-in-podcast_2026-12-16_andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight.html",
+    "60-minutes_2026-12-14_extended-interview-anthropic-ceo-dario-amodei.html",
+    "a16z_2026-12-14_reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy.html",
+    "raoul-pal-the-journey-man_2026-12-17_why-2027-could-change-everything-for-markets-raoul-pal-the-journey-man.html",
+    "peter-h-diamandis_2026-12-17_2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits-200k-ep-323.html"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "CoreWeave and the price of neocloud debt",
+   "why": "The cheap loan and the 15% junk yield disagree. AI infra fell from 33% to 10% of briefs, so fewer voices are testing it.",
+   "entities": [
+    "coreweave",
+    "nebius",
+    "nvidia"
+   ]
+  },
+  {
+   "title": "Anthropic and OpenAI listings and revenue",
+   "why": "Visser expects lab revenue to surprise in 2027; Dragu expects Anthropic holders to sell from January to fund OpenAI's IPO, with no source cited.",
+   "entities": [
+    "anthropic",
+    "openai",
+    "softbank"
+   ]
+  },
+  {
+   "title": "Bitcoin: washout or lost decade",
+   "why": "Visser says the low is in; Cowen says bottoming has only begun and 30-40K is still possible. Freezing Satoshi's coins is Cowen's red line.",
+   "entities": [
+    "bitcoin"
+   ]
+  },
+  {
+   "title": "Amazon as the hedge on every AI outcome",
+   "why": "Camillo calls it the best risk/reward and holds about half his net worth in it, so weigh the conviction accordingly.",
+   "entities": [
+    "amazon"
+   ]
+  }
+ ],
+ "signals": {
+  "window": {
+   "latest": "2026-12-21",
+   "recent_from": "2026-12-07",
+   "recent_briefs": 30,
+   "prior_briefs": 90
+  },
+  "narratives": [
+   {
+    "members": [
+     "blackrock",
+     "apollo",
+     "kkr",
+     "blackstone",
+     "brookfield"
+    ],
+    "names": [
+     "BlackRock",
+     "Apollo",
+     "KKR",
+     "Blackstone",
+     "Brookfield"
+    ],
+    "tickers": [
+     "BLK",
+     "APO",
+     "KKR",
+     "BX",
+     "BN"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 6,
+    "briefs": 2,
+    "prior": 1,
+    "recent_pct": 7,
+    "prior_pct": 1,
+    "lift": 5.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": true,
+    "label": "private credit / alt managers"
+   },
+   {
+    "members": [
+     "palantir",
+     "robinhood",
+     "amd",
+     "oracle",
+     "coreweave",
+     "broadcom",
+     "nebius",
+     "iren",
+     "rocket-lab",
+     "ast-spacemobile",
+     "sofi",
+     "centrus-energy",
+     "ondas",
+     "cleanspark"
+    ],
+    "names": [
+     "Palantir",
+     "Robinhood",
+     "AMD",
+     "Oracle",
+     "CoreWeave",
+     "Broadcom",
+     "Nebius",
+     "IREN",
+     "Rocket Lab",
+     "AST SpaceMobile",
+     "SoFi",
+     "Centrus Energy",
+     "Ondas",
+     "CleanSpark"
+    ],
+    "tickers": [
+     "PLTR",
+     "HOOD",
+     "AMD",
+     "ORCL",
+     "CRWV",
+     "AVGO",
+     "NBIS",
+     "IREN",
+     "RKLB",
+     "ASTS",
+     "SOFI",
+     "LEU",
+     "ONDS",
+     "CLSK"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 64,
+    "briefs": 3,
+    "prior": 30,
+    "recent_pct": 10,
+    "prior_pct": 33,
+    "lift": 0.34,
+    "sent_recent": 0.0,
+    "sent_prior": 0.5,
+    "emerging": false,
+    "label": "AI infra / neoclouds"
+   },
+   {
+    "members": [
+     "ethereum",
+     "coinbase",
+     "solana",
+     "hyperliquid",
+     "sui",
+     "franklin-templeton"
+    ],
+    "names": [
+     "Ethereum",
+     "Coinbase",
+     "Solana",
+     "Hyperliquid",
+     "Sui",
+     "Franklin Templeton"
+    ],
+    "tickers": [
+     "ETH",
+     "COIN",
+     "SOL",
+     "HYPE",
+     "SUI",
+     "BEN"
+    ],
+    "tag": "crypto",
+    "briefs_all": 30,
+    "briefs": 0,
+    "prior": 9,
+    "recent_pct": 0,
+    "prior_pct": 10,
+    "lift": 0.16,
+    "sent_recent": null,
+    "sent_prior": 0.71,
+    "emerging": false,
+    "label": "crypto platforms"
+   },
+   {
+    "members": [
+     "visa",
+     "ford",
+     "mastercard",
+     "general-motors"
+    ],
+    "names": [
+     "Visa",
+     "Ford",
+     "Mastercard",
+     "General Motors"
+    ],
+    "tickers": [
+     "V",
+     "F",
+     "MA",
+     "GM"
+    ],
+    "tag": "finance",
+    "briefs_all": 10,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": -0.33,
+    "emerging": false
+   },
+   {
+    "members": [
+     "jpmorgan",
+     "citi",
+     "bank-of-america",
+     "fidelity"
+    ],
+    "names": [
+     "JPMorgan",
+     "Citi",
+     "Bank of America",
+     "Fidelity"
+    ],
+    "tickers": [
+     "JPM",
+     "C",
+     "BAC"
+    ],
+    "tag": "finance",
+    "briefs_all": 8,
+    "briefs": 1,
+    "prior": 2,
+    "recent_pct": 3,
+    "prior_pct": 2,
+    "lift": 1.8,
+    "sent_recent": null,
+    "sent_prior": -0.67,
+    "emerging": false
+   },
+   {
+    "members": [
+     "cloudflare",
+     "crowdstrike",
+     "palo-alto-networks",
+     "fortinet"
+    ],
+    "names": [
+     "Cloudflare",
+     "CrowdStrike",
+     "Palo Alto Networks",
+     "Fortinet"
+    ],
+    "tickers": [
+     "NET",
+     "CRWD",
+     "PANW",
+     "FTNT"
+    ],
+    "tag": "software",
+    "briefs_all": 8,
+    "briefs": 1,
+    "prior": 3,
+    "recent_pct": 3,
+    "prior_pct": 3,
+    "lift": 1.29,
+    "sent_recent": -0.5,
+    "sent_prior": -0.33,
+    "emerging": false,
+    "label": "software margins vs AI spend"
+   },
+   {
+    "members": [
+     "lumentum",
+     "cisco",
+     "coherent",
+     "credo",
+     "astera-labs",
+     "ciena",
+     "nokia"
+    ],
+    "names": [
+     "Lumentum",
+     "Cisco",
+     "Coherent",
+     "Credo",
+     "Astera Labs",
+     "Ciena",
+     "Nokia"
+    ],
+    "tickers": [
+     "LITE",
+     "CSCO",
+     "COHR",
+     "CRDO",
+     "ALAB",
+     "CIEN",
+     "NOK"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 6,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "vistra",
+     "vertiv",
+     "situational-awareness",
+     "lattice-semiconductor",
+     "lone-pine-capital"
+    ],
+    "names": [
+     "Vistra",
+     "Vertiv",
+     "Situational Awareness",
+     "Lattice Semiconductor",
+     "Lone Pine Capital"
+    ],
+    "tickers": [
+     "VST",
+     "VRT",
+     "LSCC"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 6,
+    "briefs": 0,
+    "prior": 4,
+    "recent_pct": 0,
+    "prior_pct": 4,
+    "lift": 0.33,
+    "sent_recent": null,
+    "sent_prior": 0.89,
+    "emerging": false,
+    "label": "AI power names"
+   },
+   {
+    "members": [
+     "caterpillar",
+     "ge-vernova",
+     "constellation",
+     "hut-8"
+    ],
+    "names": [
+     "Caterpillar",
+     "GE Vernova",
+     "Constellation",
+     "Hut 8"
+    ],
+    "tickers": [
+     "CAT",
+     "GEV",
+     "CEG",
+     "HUT"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 6,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": 0.67,
+    "emerging": false,
+    "label": "power + grid buildout"
+   },
+   {
+    "members": [
+     "at-t",
+     "verizon",
+     "t-mobile"
+    ],
+    "names": [
+     "AT&T",
+     "Verizon",
+     "T-Mobile"
+    ],
+    "tickers": [
+     "T",
+     "VZ",
+     "TMUS"
+    ],
+    "tag": "space",
+    "briefs_all": 6,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": -0.33,
+    "emerging": false
+   },
+   {
+    "members": [
+     "harvey",
+     "cursor",
+     "decagon"
+    ],
+    "names": [
+     "Harvey",
+     "Cursor",
+     "Decagon"
+    ],
+    "tickers": [],
+    "tag": "software",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "samsung",
+     "bitwise",
+     "charles-schwab",
+     "okx"
+    ],
+    "names": [
+     "Samsung",
+     "Bitwise",
+     "Charles Schwab",
+     "OKX"
+    ],
+    "tickers": [
+     "005930.KS",
+     "SCHW"
+    ],
+    "tag": "crypto",
+    "briefs_all": 4,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "huawei",
+     "sandisk",
+     "cadence",
+     "synopsys"
+    ],
+    "names": [
+     "Huawei",
+     "SanDisk",
+     "Cadence",
+     "Synopsys"
+    ],
+    "tickers": [
+     "SNDK",
+     "CDNS",
+     "SNPS"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 4,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": -0.67,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "walmart",
+     "costco",
+     "nike"
+    ],
+    "names": [
+     "Walmart",
+     "Costco",
+     "Nike"
+    ],
+    "tickers": [
+     "WMT",
+     "COST",
+     "NKE"
+    ],
+    "tag": "consumer",
+    "briefs_all": 4,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": 0.67,
+    "sent_prior": -0.11,
+    "emerging": false
+   },
+   {
+    "members": [
+     "bytedance",
+     "crusoe",
+     "jane-street"
+    ],
+    "names": [
+     "ByteDance",
+     "Crusoe",
+     "Jane Street"
+    ],
+    "tickers": [],
+    "tag": "ai-infra",
+    "briefs_all": 4,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "bending-spoons",
+     "figma",
+     "micro1"
+    ],
+    "names": [
+     "Bending Spoons",
+     "Figma",
+     "Micro1"
+    ],
+    "tickers": [
+     "BSP",
+     "FIG"
+    ],
+    "tag": "finance",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "instinct-ai",
+     "databricks",
+     "elevenlabs"
+    ],
+    "names": [
+     "Instinct AI",
+     "Databricks",
+     "ElevenLabs"
+    ],
+    "tickers": [],
+    "tag": "software",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": 0.33,
+    "emerging": false
+   }
+  ],
+  "new_names": [
+   {
+    "key": "kre",
+    "name": "KRE",
+    "ticker": null,
+    "briefs": 2,
+    "first_seen": "2026-12-13",
+    "sent": -0.67
+   }
+  ]
+ },
+ "briefs": [
+  "sources-podcast_2026-09-08_mark-zuckerberg-on-how-meta-s-muse-ai-agent-will-make-people-money.html",
+  "silicon-valley-girl_2026-09-25_stanford-doctor-never-tell-ai-what-you-think-is-wrong-with-you.html",
+  "silicon-valley-girl_2026-09-30_openai-co-founder-start-building-with-ai-before-you-feel-ready-greg-brockman.html",
+  "silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html",
+  "silicon-valley-girl_2026-11-05_from-googles-16th-employee-to-youtube-ceo-susan-wojcickis-family-shares-her-story.html",
+  "silicon-valley-girl_2026-11-10_ais-next-trillion-dollar-market-isnt-software-max-jaderberg-president-of-isomorphic-labs.html",
+  "silicon-valley-girl_2026-11-17_head-of-instagram-reveals-how-the-top-1-actually-work-with-ai.html",
+  "silicon-valley-girl_2026-11-24_robinhood-ceo-the-real-ai-winners-arent-who-you-think.html",
+  "joe-polish_2026-11-30_4-entrepreneurial-freedoms-that-unlock-10x-growth-ft-dr-benjamin-hardy-and-dan-sullivan.html",
+  "silicon-valley-girl_2026-12-01_linkedin-ceo-founders-are-up-70-ai-now-does-the-boring-part.html",
+  "silicon-valley-girl_2026-12-08_google-s-head-of-research-the-ai-shift-most-people-are-missing.html",
+  "grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-13_singura-sansa-a-americii.html",
+  "60-minutes_2026-12-14_extended-interview-anthropic-ceo-dario-amodei.html",
+  "a16z_2026-12-14_reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy.html",
+  "joe-polish_2026-12-14_the-psychological-trick-to-get-exactly-what-you-want-ft-jefferson-fisher-and-chris-voss.html",
+  "the-master-investor-podcast-with-wilfred-frost_2026-12-14_bill-ackman-the-biggest-risk-facing-investors-has-changed.html",
+  "genius-network-highlights_2026-12-15_10-billion-robots-when-will-there-be-more-robots-than-humans-larkin-diamandis-polish.html",
+  "peter-h-diamandis_2026-12-15_openai-strikes-back-with-gpt-6-3-astra-ai-s-soft-nationalization-and-vance-rejects-ubi-ep-322.html",
+  "silicon-valley-girl_2026-12-15_former-yahoo-ceo-how-to-find-your-next-big-ai-idea-without-copying-marissa-mayer.html",
+  "all-in-podcast_2026-12-16_andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight.html",
+  "genius-network-highlights_2026-12-16_the-singularity-is-here-merging-with-ai-ray-kurzweil-peter-diamandis-steven-kotler.html",
+  "a16z_2026-12-17_why-venture-capital-may-still-be-too-small.html",
+  "anthony-pompliano_2026-12-17_ai-insider-reveals-what-the-future-really-looks-like.html",
+  "dumb-money-live_2026-12-17_what-the-hell-do-we-buy-now.html",
+  "genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html",
+  "meet-kevin_2026-12-17_lutnick-shocking-testimony-just-flipped-the-stock-market.html",
+  "peter-h-diamandis_2026-12-17_2027-predictions-ai-cracks-physics-quantum-computing-is-cooked-and-bitcoin-hits-200k-ep-323.html",
+  "raoul-pal-the-journey-man_2026-12-17_why-2027-could-change-everything-for-markets-raoul-pal-the-journey-man.html",
+  "the-diary-of-a-ceo_2026-12-17_this-1-hidden-part-of-your-brain-is-the-reason-you-ll-fail-your-new-year-s-goals-joe-hudson.html",
+  "this-week-in-ai_2026-12-17_openai-just-gave-your-boss-a-way-to-replace-you.html",
+  "the-wolf-of-all-streets_2026-12-18_is-bitcoin-s-bottom-finally-in-benjamin-cowen.html",
+  "anthony-pompliano_2026-12-19_bitcoin-ai-swarms-the-10x-acceleration-coming-in-2027.html",
+  "grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-19_membrii-gyw.html",
+  "latent-space_2026-12-21_how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deployed.html",
+  "the-diary-of-a-ceo_2026-12-21_passive-income-experts-nobody-sees-this-2027-opportunity-yet-daniel-priestley-chris-koerner.html"
+ ]
+}
