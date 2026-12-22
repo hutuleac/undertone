@@ -722,6 +722,7 @@
   "market-anthony-pompliano": {"name": "Market @ Anthony Pompliano", "ticker": null, "kind": "other", "aliases": []},
   "markiplier": {"name": "Markiplier", "ticker": null, "kind": "person", "aliases": []},
   "marshall-wace": {"name": "Marshall Wace", "ticker": null, "kind": "fund", "aliases": []},
+  "martin-keen": {"name": "Martin Keen", "ticker": null, "kind": "person", "aliases": []},
   "martin-milk-road-stocks": {"name": "Martin @ Milk Road Stocks", "ticker": null, "kind": "person", "aliases": []},
   "martin-shkreli": {"name": "Martin Shkreli", "ticker": null, "kind": "person", "aliases": []},
   "marvel": {"name": "Marvel", "ticker": null, "kind": "company", "aliases": []},
