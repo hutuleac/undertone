@@ -376,6 +376,53 @@
    "entities": []
   },
   {
+   "html": "lex-fridman_2026-12-20_anthropic-claude-claude-code-ai-agents-the-future-of-programming-lex-fridman-podcast-507.html",
+   "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+   "channel": "Lex Fridman",
+   "date": "2026-12-20",
+   "speakers": "Boris Cherny (guest, creator and lead of Claude Code), Katelyn Lesse (guest, Claude platform engineering lead), Lex Fridman (host)",
+   "thread_line": "8 threads · AI writes all the code · managing agents · engineering quality · multi-agent systems · bitter lesson · safety · models and competition · who builds software next",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "dev-workflow",
+    "mindset",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "anthony-pompliano_2026-12-19_bitcoin-ai-swarms-the-10x-acceleration-coming-in-2027.html",
    "title": "Bitcoin, AI Swarms & the 10x Acceleration Coming in 2027",
    "channel": "Anthony Pompliano",
