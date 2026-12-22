@@ -164,6 +164,7 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
+    {"icon": "\U0001FA9E", "title": "His interview question: tell me something you screwed up. Few give a credible answer; he admits he still blames others, though you can only change yourself.", "tag": "Careers"},
     {"icon": "\U0001F91D", "title": "Thrun says Cresta was sold to **Salesforce** the day before the interview.", "tag": "M&A"},
     {"icon": "\U0001F9ED", "title": "He recently stepped down from a role building AI for a social network.", "tag": "Career"},
     {"icon": "\U0001F697", "title": "Parking karma: with partner Doreen he says expecting a spot almost always finds one; surrounded by non-drinkers, he also drinks much less.", "tag": "Life"},

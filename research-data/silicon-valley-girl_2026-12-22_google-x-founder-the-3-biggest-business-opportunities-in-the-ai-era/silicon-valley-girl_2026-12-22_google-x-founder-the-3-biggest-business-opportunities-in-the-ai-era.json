@@ -340,6 +340,11 @@
  ],
  "other_news": [
   {
+   "icon": "🪞",
+   "title": "His interview question: tell me something you screwed up. Few give a credible answer; he admits he still blames others, though you can only change yourself.",
+   "tag": "Careers"
+  },
+  {
    "icon": "🤝",
    "title": "Thrun says Cresta was sold to **Salesforce** the day before the interview.",
    "tag": "M&A"
