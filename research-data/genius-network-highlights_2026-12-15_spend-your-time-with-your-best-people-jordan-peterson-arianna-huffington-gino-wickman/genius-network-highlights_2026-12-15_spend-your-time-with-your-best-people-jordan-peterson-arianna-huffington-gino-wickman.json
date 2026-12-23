@@ -1,0 +1,354 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "Spend Your Time With Your Best People | Jordan Peterson, Arianna Huffington & Gino Wickman",
+  "channel": "Genius Network Highlights",
+  "speakers": "Jordan Peterson, Arianna Huffington, Gino Wickman, Keith Cunningham, Kasim Aslam, Sam Horn, Cameron Herold, Annie Hyman Pratt, Verne Harnish, Michael Erath, Dan Sullivan, Patty McCord, Benjamin Hardy, Gwen Bortner, Dean Jackson, Joe Polish (host)",
+  "date": "2026-12-15",
+  "video_url": "https://www.youtube.com/watch?v=kzdfpcLzqug",
+  "thread_line": "8 threads · back your best people · right person, right seat · standards and dashboards · how to delegate · accountability · letting people go · hiring · giving up control",
+  "category": "life",
+  "region": ""
+ },
+ "snapshot": [
+  "A two-hour mashup of Genius Network talks from 2014 to 2026: sixteen speakers on managing, delegating, hiring and firing.",
+  "**The opening rule:** spend your time with your most productive people. Most managers do the reverse and pour it into the 10% who are floundering.",
+  "Nearly everyone blames the leader first: unclear expectations, missing standards and conversations put off for months.",
+  "Cunningham replaces goals with standards. Each person runs their own dashboard and reports in, so the owner stops chasing.",
+  "Aslam wants delegation big, early and messy. Harnish and Erath add the missing half: a feedback loop, or it's abdication.",
+  "They disagree on whether accountability can be built. Bortner and Horn teach a process for it; Herold says you can only hire people who already have it.",
+  "Hire for the problem you need solved in six months, and ask for proof that the person has done it, not that they know how."
+ ],
+ "themes": [
+  {
+   "id": "best-people",
+   "tags": [
+    "career"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "JORDAN PETERSON · ARIANNA HUFFINGTON · KASIM ASLAM",
+   "title": "Give your time to your strongest people, not to rescuing the weakest",
+   "lead": "Propping up someone who is failing feels kind, but it costs them, their team and you.",
+   "bullets": [
+    "**Peterson:** you lack the time and ability to fix a floundering person, and they lack the motivation. Effort on your best people does the most good for the most people.",
+    "Drifters are worse than clear failures, because they escape notice. Ask if they want 15 more years of second-rate work or something they could commit to.",
+    "Weak performers also damage others: they hoard information, envy good colleagues and push down anyone who threatens them.",
+    "Agreeableness is a good ethic for a family, he says; conscientiousness is the one that works in large enterprises. The question there is whether you can do the job.",
+    "**His rule of output:** the square root of your headcount does half the work. That is 3 people out of 10, but only 100 out of 10,000.",
+    "**Huffington** allows no brilliant jerks. She fired one who was excellent at his job but toxic to the newsroom, and told everyone why.",
+    "**Aslam's 2-6-2:** of ten tasks, a person fails at two, does six fine and is world-class at two. Take away the first two and build on the last two."
+   ],
+   "quote": {
+    "text": "enabling someone's failure is not a moral accomplishment",
+    "cite": "— Jordan Peterson"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "right-seat",
+   "tags": [
+    "career"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "GINO WICKMAN · MICHAEL ERATH",
+   "title": "Every people problem is the wrong person or the wrong seat",
+   "lead": "Name which one it is, then follow a fixed set of steps so emotion doesn't stall the decision.",
+   "bullets": [
+    "**Wickman's test:** right person means they share your core values. Right seat means they get the job, want it and have the capacity for it.",
+    "Productive people who don't share the values are poison in the long run. People you love with no seat to fill also have to go.",
+    "**Three strikes:** show them where they fall short with three data points per issue and give 30 days, then 30 more. Most improve because someone finally told them what was expected; the rest usually leave by strike three.",
+    "On average 20% of staff leave in a client's first year, within a range of 10% to 50%. Culture takes one to three years at least.",
+    "When a leadership team fully agrees, it solves 5 to 15 issues a week. He says 80% of those issues were really just disagreement.",
+    "**Erath's seven options:** no action, observe with a deadline, coach, formal corrective plan, move seats, find a replacement first, or end it now.",
+    "Erath's example of outgrowing a team: Postino had seven restaurants and is now in the high 40s. Lauren Bailey hired leaders with experience from bigger chains, paying for what 50 locations would need."
+   ],
+   "quote": {
+    "text": "You're not going to get the thing you want from your business if you keep bad people around.",
+    "cite": "— Gino Wickman"
+   },
+   "watch": "Wickman created EOS, the system these tools belong to, and Erath coaches companies for a living.",
+   "names": null
+  },
+  {
+   "id": "standards",
+   "tags": [
+    "career"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "KEITH CUNNINGHAM",
+   "title": "Swap goals for standards, and let each person own their dashboard",
+   "lead": "If you are always checking in, you are being the mom; the job isn't theirs until they report to you.",
+   "bullets": [
+    "**A goal is a wish.** A standard comes with a plan and gets measured daily, weekly and monthly.",
+    "Anyone below standard sends a note: what fell short, why, and what they will do. Or they ask for help, and your job becomes building the yellow brick road.",
+    "**Critical drivers:** three to five actions produce about 95% of a result. For losing 10 pounds, that means things like food and exercise. Measure whether they happen and the result follows.",
+    "**A players love to be measured.** When he quit keeping score at golf, the professional Tom Kite told him he had decided to stop getting better.",
+    "His culture is three lines: do the right thing, do the best you can, show people you care.",
+    "Change gradually. Pulling every lever at once blows up the team, like suddenly disciplining a child whose tantrums you always allowed.",
+    "He says he runs 10 businesses, with revenue in nine figures combined, on an hour a week of reading dashboards."
+   ],
+   "quote": {
+    "text": "If you don't keep score, you're not getting better.",
+    "cite": "— Keith Cunningham"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "delegate",
+   "tags": [
+    "career",
+    "dev-workflow"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "KASIM ASLAM · VERNE HARNISH · MICHAEL ERATH · DAN SULLIVAN",
+   "title": "Delegate whole projects early and messy, then close the loop",
+   "lead": "Hand over the outcome, stay out of the method, and check that the message landed.",
+   "bullets": [
+    "**Aslam's laws:** you're the bottleneck, expect miracles, delegate messy, give 12 tasks where 10 fit, let authors own their work, silence is negligence, and trust beats fear. He says they apply to AI as well.",
+    "**Messy works:** a voice message of under three minutes got his assistant to build a website, funnel and ads. It led to a storage facility bought for $490,000 and sold for $750,000.",
+    "Don't tweak good work. If it then fails they blame you, and if it succeeds they stop thinking. He counts 70% good as great.",
+    "Start new hires in the deep end, because nobody runs faster than in the first 90 days.",
+    "**Harnish:** saying \"here, you do that\" is abdication. Delegation needs a thermostat, a constant feedback loop. He says 96% of US companies never reach $1 million in revenue because founders can't let go.",
+    "**Erath:** paint what done looks like, then have them email back what they heard. Nine times out of ten it won't match.",
+    "**Sullivan:** \"who not how\" is something else. You find someone far better than you, with no training or managing, who wants to use their skill on your goal."
+   ],
+   "quote": {
+    "text": "If you're delegating tasks, you're micromanaging.",
+    "cite": "— Kasim Aslam"
+   },
+   "watch": "Aslam owns a staffing agency that places executive assistants. He says 99 times out of 100 a failed placement is the entrepreneur's fault.",
+   "names": null
+  },
+  {
+   "id": "accountability",
+   "tags": [
+    "career",
+    "relationships"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "HORN AND BORTNER VS HEROLD",
+   "title": "Can you hold people accountable, or only hire those who already are?",
+   "lead": "Horn and Bortner offer a process; Herold and Aslam say motivated people don't need one.",
+   "bullets": [
+    "**Horn's steps:** ask if the rule was clear from the start and always enforced. If not, say it's your fault, then name a date when things change.",
+    "Never ask \"Do you understand?\" Ask \"What is your understanding of our agreement?\" and book a follow-up two weeks out.",
+    "If it still fails, they have chosen to leave by breaking terms they agreed to. She recalls Harvey Mackay's biggest lesson: the trouble came from the people he should have fired and didn't.",
+    "**Bortner:** accountability isn't chasing tasks. It takes consistency, focus on what is important but not urgent, and curious feedback.",
+    "Swap why for what. \"What prevented you\" gets problem-solving; why gets excuses. Review good results too, since luck can hide a bad decision.",
+    "Leaders need it most. Find a partner with the insight and authority to challenge you.",
+    "**Herold's view:** people show up motivated or they don't, and bonuses won't change it. **Hardy** adds that raising the bar makes some people leave, which is honest and not a failure."
+   ],
+   "quote": {
+    "text": "urgent is seductive",
+    "cite": "— Gwen Bortner"
+   },
+   "watch": "Bortner sells accountability coaching. Hardy's segment, on a flooring franchise aiming for $1 billion, also appears in the November 30 Joe Polish brief.",
+   "names": null
+  },
+  {
+   "id": "letting-go",
+   "tags": [
+    "career",
+    "relationships"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "CAMERON HEROLD · ANNIE HYMAN PRATT · PATTY McCORD",
+   "title": "Fire quickly, briefly and kindly, and never as a surprise",
+   "lead": "Keep the talk short, explain the fit, and help the person land well.",
+   "bullets": [
+    "**Herold:** say it isn't working because of results or culture fit, hand over the separation pay and don't debate. Like a bouncer, keep to one line.",
+    "He suggests two weeks' pay, or two weeks to a month per year for longer service. Then help them get back on their feet.",
+    "No day is a good day, so don't wait. If it comes as a shock, that is a lesson for you, not a reason for delay.",
+    "**Feedback belongs in the moment.** Praise and correct people the same day, as you would your children.",
+    "**Pratt:** talk about the impact on the business, not their faults. Explain what changed, and don't create a culture of fear.",
+    "**McCord's three reasons people don't work out:** you hired wrong, they finished the job, or the new manager works differently.",
+    "She warns uncertain hires up front that it may not work in six months. One she let go, then helped into a job at Apple, brought her a shrub as thanks."
+   ],
+   "quote": {
+    "text": "there's just never a good time to fire somebody",
+    "cite": "— Cameron Herold"
+   },
+   "watch": "Notice periods and severance depend on where you are; these are US and Canadian habits.",
+   "names": null
+  },
+  {
+   "id": "hiring",
+   "tags": [
+    "career"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "PATTY McCORD · CAMERON HEROLD · VERNE HARNISH",
+   "title": "Hire for a problem you need solved in six months, and ask for proof",
+   "lead": "Knowing how to do something is not the same as having done it.",
+   "bullets": [
+    "**McCord's method:** picture an amazing team in six months, describe it like a film, work back, and hire for the gaps. Write the job ad around the problem, not years of experience.",
+    "**Netflix example:** a bank programmer in Phoenix had built a movie-matching app as a hobby. She hired him to do what he loved, and he became a VP.",
+    "Hire A players in every role, payroll included. An A player at Google was never one at Netflix, which ran on deadlines and one product.",
+    "Stop pretending people stay forever. Aim to be a great place to be **from**, with work worth putting on a resume.",
+    "**Herold's test:** a candidate described perfect time management. Asked to fetch his planner from the car, he never came back.",
+    "**Harnish:** get at least 20 good applicants. He says the topgrading method picks right 90% of the time or more, while the feel-good interview does worse than a dart.",
+    "**Huffington** never rushes a hire, uses many interviewers and meets every candidate herself, even for 10 minutes. Being rested helps her spot the small red flags."
+   ],
+   "quote": {
+    "text": "If you create a company that's a great place to be from, it'll change everything you do.",
+    "cite": "— Patty McCord"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "giving-up-control",
+   "tags": [
+    "mindset",
+    "career"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "PETERSON · HARNISH · HUFFINGTON · HEROLD · JACKSON · POLISH",
+   "title": "If you're overwhelmed, ask whether you are controlling too much",
+   "lead": "Keep what only you can do and what gives you energy; build trusted layers beneath you for the rest.",
+   "bullets": [
+    "**Peterson** on his tours ignores flights, hotels and restaurants. His job is to arrive an hour early and ready, because he chose people strictly and leaves them alone.",
+    "Overwork can be ego, he says: you are unlikely to be the only one who can do all of it. Exhaustion then turns into resentment.",
+    "**Harnish**, quoting Marcus Buckingham: a weakness is anything that tires you, even if you're good at it. List those tasks and find someone who loves them.",
+    "**Huffington** delegates with checks: weekly updates from key reports, and everyone has a green light until she steps in.",
+    "**Herold's guardrails:** make the call if it fits the values and goals and you'll live with the result. His boss Brian asked if he would bet his job on a disputed hire; he did, and it worked out brilliantly.",
+    "**Jackson** delegates at home too. For about $400 a week his \"easy button\", Courtney, handled groceries, repairs and errands. Like a parked car, she didn't need every minute filled.",
+    "**Polish** finds delegating painful, and not delegating worse. A hire should make money, save money or reduce stress, and marketing is delegation too, because it repeats your message for you."
+   ],
+   "quote": {
+    "text": "you got to ask yourself if you're trying to control too much",
+    "cite": "— Jordan Peterson"
+   },
+   "watch": null,
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "icon": "📆",
+   "tag": "Time",
+   "title": "Check last week's calendar and move an hour from your weakest performer to your strongest."
+  },
+  {
+   "icon": "💬",
+   "tag": "Courage",
+   "title": "Have the one conversation you've been putting off, with three concrete examples in hand."
+  },
+  {
+   "icon": "📊",
+   "tag": "Standards",
+   "title": "Pick three to five critical drivers per role and let the person report them to you."
+  },
+  {
+   "icon": "📨",
+   "tag": "Delegation",
+   "title": "After handing something over, ask for a short email saying what they heard."
+  },
+  {
+   "icon": "🗂",
+   "tag": "Hiring",
+   "title": "Ask candidates to show the actual work, not describe how they would do it."
+  },
+  {
+   "icon": "🔋",
+   "tag": "Energy",
+   "title": "List what drains you, at work and at home, and hand off the first item this month."
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "You don't hold someone accountable. You hire an accountable person.",
+   "cite": "— Cameron Herold",
+   "why": "Rejects accountability systems."
+  },
+  {
+   "take": "Goals are wishful thinking.",
+   "cite": "— Keith Cunningham",
+   "why": "Contradicts mainstream management."
+  },
+  {
+   "take": "Anybody who needs to be managed is not a miracle.",
+   "cite": "— Kasim Aslam",
+   "why": "Extreme hiring bar."
+  },
+  {
+   "take": "I think everybody should hire A players in every single role in your company.",
+   "cite": "— Patty McCord",
+   "why": "Founders pushed back on it."
+  },
+  {
+   "take": "having an annual review or a quarterly review is kind of useless",
+   "cite": "— Cameron Herold",
+   "why": "Dismisses a standard HR practice."
+  },
+  {
+   "take": "the greatest failure of leadership is a lack of courage",
+   "cite": "— Keith Cunningham",
+   "why": "Puts the blame on leaders."
+  }
+ ],
+ "claims": [],
+ "relations": [],
+ "other_news": [
+  {
+   "icon": "🌎",
+   "title": "Hardy asked a designer of national economic systems what separates poor countries from rich ones. The answer was one word: accountability.",
+   "tag": "Economics"
+  },
+  {
+   "icon": "🧠",
+   "title": "Peterson's analogy for delegation is the brain: practice turns a skill into an automatic routine, which frees attention for the next level. He says Steve Jobs excelled at deciding what not to do.",
+   "tag": "Psychology"
+  },
+  {
+   "icon": "🎯",
+   "title": "Aslam replaces annual plans with three lists the whole team knows: big rocks to move, big risks a ruthless competitor would exploit, and big reaches you'd make with a magic wand.",
+   "tag": "Planning"
+  },
+  {
+   "icon": "📚",
+   "title": "Books and tools named: *Traction* (Wickman), *The Road Less Stupid* (Cunningham), *Powerful* (McCord), *Thinking in Bets* (Annie Duke), topgrading, and Jim Collins and Brené Brown (\"Clear is kind\").",
+   "tag": "Sources"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "EOS",
+   "def": "Entrepreneurial Operating System, Wickman's set of 20 tools for running a company."
+  },
+  {
+   "term": "GWC",
+   "def": "Get it, want it, capacity to do it: the EOS test for whether someone is in the right seat."
+  },
+  {
+   "term": "PIP",
+   "def": "Performance improvement plan, a formal period to fix specific shortcomings."
+  },
+  {
+   "term": "Critical driver",
+   "def": "One of the few actions that cause most of a result."
+  },
+  {
+   "term": "Topgrading",
+   "def": "A structured interview method that digs through a candidate's full work history."
+  },
+  {
+   "term": "Torque",
+   "def": "Threat of reference check: telling candidates you will verify their answers, so they stay honest."
+  },
+  {
+   "term": "Parkinson's law",
+   "def": "Work expands to fill the time available for it."
+  }
+ ]
+}
