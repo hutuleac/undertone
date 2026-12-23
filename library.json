@@ -2,6 +2,35 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "genius-network-highlights_2026-12-23_every-white-collar-job-will-change-what-ai-means-for-your-job-diamandis-kurzweil-rowe.html",
+   "title": "Every White Collar Job Will Change: What AI Means for Your Job | Diamandis, Kurzweil & Rowe",
+   "channel": "Genius Network Highlights",
+   "date": "2026-12-23",
+   "speakers": "Peter Diamandis, Ray Kurzweil, Mike Rowe, Kasim Aslam, Jonathan Cronstedt, Vishen Lakhiani, Mike Koenigs, Dan Sullivan, Robin Farmanfarmaian, Steven Kotler, Peter Cobabe, Cameron Herold, Joe Polish (host)",
+   "thread_line": "7 threads · which jobs go and when · life after jobs · the trades gap · bottom-up AI · shrinking a team · breaking old habits · AI as a change in thinking",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "health",
+    "mindset",
+    "robotics",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "airtable",
+     "ticker": null,
+     "display": "Airtable",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "it-school_2026-12-22_sfarsitul-programarii-clasice-ce-trebuie-sa-stii-acum-cristian-ionesi.html",
    "title": "Sfârșitul programării clasice? Ce trebuie să știi acum | Cristian Ionesi",
    "channel": "IT School",
