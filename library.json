@@ -808,6 +808,91 @@
    ]
   },
   {
+   "html": "all-in-podcast_2026-12-19_lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will.html",
+   "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+   "channel": "All-In Podcast",
+   "date": "2026-12-19",
+   "speakers": "Jason Calacanis, David Sacks, Chamath Palihapitiya, David Friedberg",
+   "thread_line": "6 threads · Lutnick's chip-smuggling hearing · how long export controls last · whether Nvidia has been overearning · New York vs Amazon delivery · Buffett's leaked will · ending tax-exempt status",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "consumer",
+    "family",
+    "finance",
+    "geopolitics",
+    "policy",
+    "semis",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "huawei",
+     "ticker": null,
+     "display": "Huawei",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": "by 2030",
+     "color": "amber"
+    },
+    {
+     "key": "deepseek",
+     "ticker": null,
+     "display": "DeepSeek",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "UNCERTAIN",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "8090",
+     "ticker": null,
+     "display": "8090",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "anthony-pompliano_2026-12-19_bitcoin-ai-swarms-the-10x-acceleration-coming-in-2027.html",
    "title": "Bitcoin, AI Swarms & the 10x Acceleration Coming in 2027",
    "channel": "Anthony Pompliano",

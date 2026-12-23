@@ -1008,6 +1008,7 @@
   "runway": {"name": "Runway", "ticker": null, "kind": "company", "aliases": []},
   "russell-brunson": {"name": "Russell Brunson", "ticker": null, "kind": "person", "aliases": []},
   "russia": {"name": "Russia", "ticker": null, "kind": "country", "aliases": []},
+  "ryan-fedasiuk": {"name": "Ryan Fedasiuk", "ticker": null, "kind": "person", "aliases": []},
   "ryan-pineda": {"name": "Ryan Pineda", "ticker": null, "kind": "person", "aliases": []},
   "ryan-zurrer": {"name": "Ryan Zurrer", "ticker": null, "kind": "person", "aliases": []},
   "ryanair": {"name": "Ryanair", "ticker": "RYAAY", "kind": "company", "aliases": ["ryanair (ryaay)"]},

@@ -1,0 +1,9619 @@
+1
+00:00:00,180 --> 00:00:04,658
+All right, everybody, welcome back. It's
+
+2
+00:00:01,700 --> 00:00:06,259
+episode 301 of the number one podcast in
+
+3
+00:00:04,658 --> 00:00:08,140
+the world. I'm your host, Jason
+
+4
+00:00:06,259 --> 00:00:10,579
+Calacanis, the world's greatest
+
+5
+00:00:08,140 --> 00:00:12,300
+moderator, bar none, on the world's
+
+6
+00:00:10,579 --> 00:00:14,060
+greatest podcast, number one podcast in
+
+7
+00:00:12,300 --> 00:00:16,940
+the world. With me, of course, David
+
+8
+00:00:14,060 --> 00:00:19,658
+Sacks, David Friedberg, and Chamath
+
+9
+00:00:16,940 --> 00:00:22,020
+Palihapitiya. We got a full docket.
+
+10
+00:00:19,658 --> 00:00:24,218
+Let's get into it. Howard Lutnick had
+
+11
+00:00:22,019 --> 00:00:26,458
+his much anticipated Senate hearing
+
+12
+00:00:24,219 --> 00:00:28,700
+today, Thursday. We tape on Thursdays.
+
+13
+00:00:26,458 --> 00:00:30,619
+You guys get the pod on Fridays most
+
+14
+00:00:28,699 --> 00:00:33,259
+weeks. This obviously it was all about
+
+15
+00:00:30,620 --> 00:00:37,579
+Nvidia export controls and chip
+
+16
+00:00:33,259 --> 00:00:39,278
+smuggling. But Sacks, I think best plan
+
+17
+00:00:37,579 --> 00:00:43,560
+here is to just play the clips. It was a
+
+18
+00:00:39,279 --> 00:00:44,799
+pretty amazing and informative hearing.
+
+19
+00:00:43,560 --> 00:00:47,959
+All right, here's your first clip,
+
+20
+00:00:44,798 --> 00:00:51,478
+Sacks. Lutnick came in very confident
+
+21
+00:00:47,959 --> 00:00:51,479
+and obviously had a great performance.
+
+22
+00:00:51,598 --> 00:00:54,199
+What are we what are we seeing here?
+
+23
+00:00:52,840 --> 00:00:56,720
+>> Well, this is before the hearing. He
+
+24
+00:00:54,200 --> 00:00:57,919
+comes up to all the Senate inquisitors
+
+25
+00:00:56,719 --> 00:00:59,278
+and starts shaking their hand. He's
+
+26
+00:00:57,918 --> 00:01:01,278
+smiling. Obviously, the body language
+
+27
+00:00:59,279 --> 00:01:03,840
+here is very confident. But he's even
+
+28
+00:01:01,279 --> 00:01:07,159
+shaking the hands of the enemies. And
+
+29
+00:01:03,840 --> 00:01:08,838
+it's almost like intimating that I know
+
+30
+00:01:07,159 --> 00:01:11,119
+that this is all performative, that you
+
+31
+00:01:08,838 --> 00:01:12,439
+have a job to do, but, you know, we can
+
+32
+00:01:11,120 --> 00:01:15,800
+all be friends at the end of the day.
+
+33
+00:01:12,439 --> 00:01:17,918
+Anyway, it just came across as being
+
+34
+00:01:15,799 --> 00:01:19,278
+very confident and, you know, nothing to
+
+35
+00:01:17,918 --> 00:01:21,319
+hide here.
+
+36
+00:01:19,278 --> 00:01:24,479
+>> Obviously premeditated, diffused the
+
+37
+00:01:21,319 --> 00:01:25,959
+whole room. And Jensen tried a a version
+
+38
+00:01:24,480 --> 00:01:28,040
+of this where he tried to shake hands
+
+39
+00:01:25,959 --> 00:01:29,838
+with Elizabeth Warren during his
+
+40
+00:01:28,040 --> 00:01:32,040
+hearing. And we'll get into comparing
+
+41
+00:01:29,838 --> 00:01:33,359
+this hearing to Jensen's. But let's go
+
+42
+00:01:32,040 --> 00:01:35,080
+to the the next clip here and we'll
+
+43
+00:01:33,359 --> 00:01:37,680
+actually get into the meat and potatoes
+
+44
+00:01:35,079 --> 00:01:40,079
+here. Obviously, we're talking about the
+
+45
+00:01:37,680 --> 00:01:42,639
+smuggling, alleged smuggling of chips
+
+46
+00:01:40,079 --> 00:01:45,638
+and obviously Jensen's affairs with the
+
+47
+00:01:42,638 --> 00:01:47,399
+alleged Chinese spy. Here's Senator
+
+48
+00:01:45,638 --> 00:01:49,878
+Elizabeth Warren.
+
+49
+00:01:47,400 --> 00:01:52,719
+>> CBS reported last night that the State
+
+50
+00:01:49,879 --> 00:01:54,959
+Department officials sounded the alarm
+
+51
+00:01:52,719 --> 00:01:59,120
+six months ago about your failure to
+
+52
+00:01:54,959 --> 00:02:01,532
+police a quote systemic industrial scale
+
+53
+00:01:59,120 --> 00:02:04,812
+diversion network. They warn that at
+
+54
+00:02:01,531 --> 00:02:07,572
+least $1.2 billion in smuggled chips and
+
+55
+00:02:04,811 --> 00:02:09,051
+hardware had reached China over the past
+
+56
+00:02:07,572 --> 00:02:11,812
+18 months.
+
+57
+00:02:09,051 --> 00:02:14,132
+Massive smuggling that involved dozens
+
+58
+00:02:11,812 --> 00:02:17,012
+of companies. State Department wanted to
+
+59
+00:02:14,132 --> 00:02:19,451
+add a big stack of suspected smuggler
+
+60
+00:02:17,012 --> 00:02:21,572
+companies to the blacklist to shut this
+
+61
+00:02:19,451 --> 00:02:25,331
+down, but Commerce, under your
+
+62
+00:02:21,572 --> 00:02:28,012
+leadership, did absolutely nothing. Is
+
+63
+00:02:25,331 --> 00:02:28,451
+that just more fake news from the State
+
+64
+00:02:28,012 --> 00:02:31,771
+Department?
+
+65
+00:02:28,451 --> 00:02:33,852
+>> Oh, this is so fantastic for BIS. That
+
+66
+00:02:31,771 --> 00:02:37,811
+report that you've just quoted, that
+
+67
+00:02:33,852 --> 00:02:40,039
+state was they were distributing a BIS
+
+68
+00:02:37,812 --> 00:02:42,038
+report. It's literally a BIS report of
+
+69
+00:02:40,038 --> 00:02:43,584
+the 1.2 trillion. It led to indictments.
+
+70
+00:02:42,038 --> 00:02:45,584
+It led to work. This is proving.
+
+71
+00:02:43,585 --> 00:02:47,454
+>> Okay. So, state So, the State Department
+
+72
+00:02:45,584 --> 00:02:48,461
+is not telling the truth here. That's
+
+73
+00:02:47,454 --> 00:02:50,614
+your testimony?
+
+74
+00:02:48,461 --> 00:02:52,575
+>> State Department was distributing a BIS
+
+75
+00:02:50,614 --> 00:02:53,905
+statement. If you understand the news,
+
+76
+00:02:52,575 --> 00:02:55,549
+it is great for us. It's just
+
+77
+00:02:53,905 --> 00:02:57,449
+>> I'm reading I'm reading the State
+
+78
+00:02:55,550 --> 00:02:57,932
+Department's quote. Let's do one final
+
+79
+00:02:57,449 --> 00:02:59,212
+example.
+
+80
+00:02:57,931 --> 00:03:02,531
+>> It's just written incorrectly, but it's
+
+81
+00:02:59,211 --> 00:03:04,091
+the BIS report. It was our work. It was
+
+82
+00:03:02,532 --> 00:03:06,332
+fantastic.
+
+83
+00:03:04,092 --> 00:03:08,172
+>> Chamath, we rarely see Elizabeth Warren
+
+84
+00:03:06,331 --> 00:03:10,451
+get shut down like that. Um, and
+
+85
+00:03:08,171 --> 00:03:12,532
+obviously these are largely performative
+
+86
+00:03:10,451 --> 00:03:14,012
+affairs, but maybe you could talk a
+
+87
+00:03:12,532 --> 00:03:14,492
+little bit to the substance of this
+
+88
+00:03:14,012 --> 00:03:17,292
+moment.
+
+89
+00:03:14,491 --> 00:03:19,776
+>> I think that we realize that the
+
+90
+00:03:17,292 --> 00:03:20,412
+government has no idea what's going on.
+
+91
+00:03:19,776 --> 00:03:24,891
+[laughter]
+
+92
+00:03:20,412 --> 00:03:27,231
+I mean, Congress could have understood
+
+93
+00:03:24,891 --> 00:03:29,031
+all of this.
+
+94
+00:03:27,231 --> 00:03:34,032
+I think Howard's been trying to explain
+
+95
+00:03:29,032 --> 00:03:36,832
+this for months and months now.
+
+96
+00:03:34,032 --> 00:03:41,992
+What did we learn? We learned that the
+
+97
+00:03:36,831 --> 00:03:45,111
+company in question was blacklisted by
+
+98
+00:03:41,991 --> 00:03:48,311
+Nvidia as soon as they found out. We
+
+99
+00:03:45,111 --> 00:03:51,751
+learned that the blacklist exists in two
+
+100
+00:03:48,312 --> 00:03:54,592
+forms, a public list and a private list.
+
+101
+00:03:51,752 --> 00:03:57,671
+Both essentially say the same thing. We
+
+102
+00:03:54,592 --> 00:03:59,392
+learned that Commerce
+
+103
+00:03:57,671 --> 00:04:00,831
+had them on the blacklist as soon as
+
+104
+00:03:59,391 --> 00:04:02,693
+Nvidia figured out that they shouldn't
+
+105
+00:04:00,831 --> 00:04:04,653
+be selling chips to them
+
+106
+00:04:02,693 --> 00:04:07,253
+And now we go through this performative
+
+107
+00:04:04,653 --> 00:04:09,334
+theater to try to play gotcha. And
+
+108
+00:04:07,253 --> 00:04:11,573
+instead, I got to give a lot of credit
+
+109
+00:04:09,334 --> 00:04:12,734
+to Howard. He came and punched him right
+
+110
+00:04:11,574 --> 00:04:15,774
+in the nose.
+
+111
+00:04:12,734 --> 00:04:17,374
+So what are you to take away except the
+
+112
+00:04:15,774 --> 00:04:19,454
+Senate could have been briefed on how
+
+113
+00:04:17,374 --> 00:04:22,814
+all of this works. Everything was
+
+114
+00:04:19,454 --> 00:04:26,014
+available to them and they tried to make
+
+115
+00:04:22,814 --> 00:04:27,774
+something appear that wasn't there. I
+
+116
+00:04:26,014 --> 00:04:29,494
+think the whole thing is just we should
+
+117
+00:04:27,774 --> 00:04:30,134
+really expect better of our politicians
+
+118
+00:04:29,494 --> 00:04:31,454
+was my big takeaway.
+
+119
+00:04:30,134 --> 00:04:32,814
+>> Let's play the third clip and then we'll
+
+120
+00:04:31,454 --> 00:04:33,574
+get your input, Friedberg, and go around
+
+121
+00:04:32,814 --> 00:04:36,254
+the horn.
+
+122
+00:04:33,574 --> 00:04:39,694
+>> The report last night from Vanity Fair
+
+123
+00:04:36,254 --> 00:04:43,093
+that showed, I believe, texts
+
+124
+00:04:39,694 --> 00:04:44,854
+from your sons who run Cantor Fitzgerald
+
+125
+00:04:43,093 --> 00:04:47,074
+talking about communications with Dad
+
+126
+00:04:44,853 --> 00:04:50,033
+about a variety of these deals. Is that
+
+127
+00:04:47,074 --> 00:04:51,634
+all false news? Fake news?
+
+128
+00:04:50,033 --> 00:04:53,713
+>> Even that was all before I was
+
+129
+00:04:51,634 --> 00:04:55,874
+confirmed. Of course, I talked business
+
+130
+00:04:53,713 --> 00:04:58,673
+before I was confirmed with my sons. Why
+
+131
+00:04:55,874 --> 00:04:59,754
+wouldn't that be fine? Of course I did.
+
+132
+00:04:58,673 --> 00:05:01,993
+>> This was during the confirmation
+
+133
+00:04:59,754 --> 00:05:04,394
+process, right?
+
+134
+00:05:01,994 --> 00:05:06,274
+>> While I owned my firm, of course I
+
+135
+00:05:04,394 --> 00:05:08,074
+talked to my sons before I sold it to
+
+136
+00:05:06,274 --> 00:05:09,553
+them. That's natural.
+
+137
+00:05:08,074 --> 00:05:11,473
+>> And you think it
+
+138
+00:05:09,553 --> 00:05:12,873
+>> I I don't know what was reported. I
+
+139
+00:05:11,473 --> 00:05:14,553
+didn't read the Vanity Fair article, but
+
+140
+00:05:12,874 --> 00:05:15,354
+I'm happy to testify that I talked to my
+
+141
+00:05:14,553 --> 00:05:17,473
+boys.
+
+142
+00:05:15,353 --> 00:05:20,153
+>> And and you've had no communications
+
+143
+00:05:17,473 --> 00:05:21,873
+with your sons about business matters or
+
+144
+00:05:20,153 --> 00:05:23,194
+your role as Commerce Secretary in the
+
+145
+00:05:21,874 --> 00:05:25,594
+two years?
+
+146
+00:05:23,194 --> 00:05:29,074
+>> I've spoken no commerce business with my
+
+147
+00:05:25,593 --> 00:05:30,913
+sons since I've been confirmed at all.
+
+148
+00:05:29,074 --> 00:05:32,234
+>> All right, Friedberg. I guess we're
+
+149
+00:05:30,913 --> 00:05:33,634
+they're trying to do the gotcha on him
+
+150
+00:05:32,233 --> 00:05:35,233
+as well.
+
+151
+00:05:33,634 --> 00:05:36,834
+For people who don't know, our Lutnick
+
+152
+00:05:35,233 --> 00:05:41,593
+obviously has a very robust business
+
+153
+00:05:36,834 --> 00:05:43,194
+prior to uh taking office and uh and
+
+154
+00:05:41,593 --> 00:05:44,754
+working in the administration. So
+
+155
+00:05:43,194 --> 00:05:46,994
+they're trying to get him there on when
+
+156
+00:05:44,754 --> 00:05:49,514
+he stopped talking to his children who
+
+157
+00:05:46,994 --> 00:05:51,434
+he gave the firm to. Your thoughts,
+
+158
+00:05:49,514 --> 00:05:52,033
+Freiberg, on the three clips we've seen
+
+159
+00:05:51,434 --> 00:05:54,474
+so far.
+
+160
+00:05:52,033 --> 00:05:56,194
+>> Well, I think watching someone manage
+
+161
+00:05:54,473 --> 00:05:58,394
+Elizabeth Warren is like drinking maple
+
+162
+00:05:56,194 --> 00:06:00,713
+syrup. It's sort of like my rodeo. I
+
+163
+00:05:58,394 --> 00:06:04,033
+loved I loved that that clip. I don't
+
+164
+00:06:00,713 --> 00:06:06,654
+know how to assess the goings on here
+
+165
+00:06:04,033 --> 00:06:08,814
+with like what got when. There's a lot
+
+166
+00:06:06,654 --> 00:06:10,894
+of confusion for me. I, you know, it's
+
+167
+00:06:08,814 --> 00:06:12,814
+not really clear.
+
+168
+00:06:10,894 --> 00:06:15,334
+I think there's a lot of performative
+
+169
+00:06:12,814 --> 00:06:18,415
+theater going on here all to kind of set
+
+170
+00:06:15,334 --> 00:06:20,174
+up a big legislative efforts that are
+
+171
+00:06:18,415 --> 00:06:21,895
+already underway in the new year. And
+
+172
+00:06:20,175 --> 00:06:24,335
+this is meant to kind of buttress that,
+
+173
+00:06:21,894 --> 00:06:27,615
+meaning like it's meant to create sort
+
+174
+00:06:24,334 --> 00:06:29,574
+of this dramatic reason why Congress
+
+175
+00:06:27,615 --> 00:06:32,595
+needs to quote do more, get more
+
+176
+00:06:29,574 --> 00:06:33,754
+involved in managing commerce. And I
+
+177
+00:06:32,595 --> 00:06:36,555
+think, you know, we've talked about this
+
+178
+00:06:33,754 --> 00:06:38,355
+in the past. It's very much related to
+
+179
+00:06:36,555 --> 00:06:43,435
+the importance
+
+180
+00:06:38,355 --> 00:06:45,715
+for parties, political parties and
+
+181
+00:06:43,435 --> 00:06:48,194
+legislators to feel like they have the
+
+182
+00:06:45,714 --> 00:06:49,794
+control and power that's enabled by AI
+
+183
+00:06:48,194 --> 00:06:51,314
+and that it doesn't diffuse to
+
+184
+00:06:49,795 --> 00:06:53,475
+individuals and diffuse in the world,
+
+185
+00:06:51,314 --> 00:06:55,295
+which I think is the way that AI is
+
+186
+00:06:53,475 --> 00:06:56,555
+going to help lift everyone up.
+
+187
+00:06:55,295 --> 00:06:58,995
+Instead, they want to maintain
+
+188
+00:06:56,555 --> 00:07:01,834
+centralized control and command of AI
+
+189
+00:06:58,995 --> 00:07:03,634
+systems, AI technology and platforms.
+
+190
+00:07:01,834 --> 00:07:04,875
+And so this is, you know, call it a
+
+191
+00:07:03,634 --> 00:07:06,194
+sideshow. I don't think it went very
+
+192
+00:07:04,875 --> 00:07:08,115
+well for them. I think they look pretty
+
+193
+00:07:06,194 --> 00:07:11,314
+bad. I think they looked as Chamath
+
+194
+00:07:08,115 --> 00:07:15,155
+said, kind of underinformed. And I think
+
+195
+00:07:11,314 --> 00:07:16,995
+Howard looked just incredibly in command
+
+196
+00:07:15,154 --> 00:07:19,134
+of being able to kind of respond to
+
+197
+00:07:16,995 --> 00:07:21,254
+these points and knock them back down.
+
+198
+00:07:19,134 --> 00:07:23,014
+And I do think that the media, specific
+
+199
+00:07:21,254 --> 00:07:25,334
+journalists, specific publications have
+
+200
+00:07:23,014 --> 00:07:26,894
+played a pretty nefarious role in kind
+
+201
+00:07:25,334 --> 00:07:29,614
+of fanning this narrative and and
+
+202
+00:07:26,894 --> 00:07:31,534
+driving it. That there's a high degree
+
+203
+00:07:29,615 --> 00:07:33,735
+of corruption. Now, look, I could be
+
+204
+00:07:31,535 --> 00:07:36,095
+wrong. And it may be the case that there
+
+205
+00:07:33,735 --> 00:07:37,455
+was some corruption. I think we'll see.
+
+206
+00:07:36,095 --> 00:07:39,215
+I don't think they did a convincing job
+
+207
+00:07:37,454 --> 00:07:40,495
+pulling that out today. And so if they
+
+208
+00:07:39,214 --> 00:07:42,454
+have evidence, if they have
+
+209
+00:07:40,495 --> 00:07:43,935
+documentation, if they have a belief,
+
+210
+00:07:42,454 --> 00:07:46,254
+they should bring the evidence forward
+
+211
+00:07:43,935 --> 00:07:48,655
+and be very clear rather than doing
+
+212
+00:07:46,254 --> 00:07:50,894
+another congressional hearing that
+
+213
+00:07:48,654 --> 00:07:53,375
+literally just references hearsay
+
+214
+00:07:50,894 --> 00:07:54,935
+published in the press and in the media
+
+215
+00:07:53,375 --> 00:07:58,774
+rather than bringing evidence forward
+
+216
+00:07:54,935 --> 00:08:01,495
+and and directly addressing key points.
+
+217
+00:07:58,774 --> 00:08:03,974
+>> Sachs, uh your thoughts here overall on
+
+218
+00:08:01,495 --> 00:08:06,095
+what we saw today and then the larger
+
+219
+00:08:03,975 --> 00:08:07,857
+case and what's going on with, you know,
+
+220
+00:08:06,095 --> 00:08:11,257
+where we are in the timelines.
+
+221
+00:08:07,857 --> 00:08:14,057
+Obviously, Jensen when he was
+
+222
+00:08:11,257 --> 00:08:18,096
+when when Jensen faced his hearings, he
+
+223
+00:08:14,057 --> 00:08:21,896
+did a terrible job. He seemed to be a
+
+224
+00:08:18,096 --> 00:08:23,856
+bit dishonest, squirrely, not confident.
+
+225
+00:08:21,896 --> 00:08:25,937
+Exact opposite of today, and obviously
+
+226
+00:08:23,857 --> 00:08:27,337
+he had a bunch of affairs, so I guess it
+
+227
+00:08:25,937 --> 00:08:28,857
+makes it kind of difficult when when
+
+228
+00:08:27,336 --> 00:08:30,776
+you're that's the starting point here in
+
+229
+00:08:28,857 --> 00:08:33,096
+one of the affairs, obviously, with
+
+230
+00:08:30,776 --> 00:08:34,395
+somebody who's an alleged spy or at
+
+231
+00:08:33,096 --> 00:08:35,697
+least an asset.
+
+232
+00:08:34,395 --> 00:08:37,455
+Uh we'll find out the truth about that
+
+233
+00:08:35,697 --> 00:08:39,177
+probably in short order. But your
+
+234
+00:08:37,456 --> 00:08:41,377
+thoughts here on his performance
+
+235
+00:08:39,177 --> 00:08:44,417
+compared to Jensen's and then the larger
+
+236
+00:08:41,376 --> 00:08:46,856
+narrative here that there was a giant
+
+237
+00:08:44,417 --> 00:08:49,096
+smuggling operation that Howard Lutnick
+
+238
+00:08:46,856 --> 00:08:51,116
+and Jensen were fully aware of and
+
+239
+00:08:49,096 --> 00:08:52,917
+profiting from. That the allegation
+
+240
+00:08:51,116 --> 00:08:54,476
+here. That's the insinuation, Sachs.
+
+241
+00:08:52,917 --> 00:08:56,437
+>> Right. No, that's the expressed
+
+242
+00:08:54,476 --> 00:08:57,716
+accusation. First, let me just make a
+
+243
+00:08:56,437 --> 00:09:00,557
+comment about the structural
+
+244
+00:08:57,716 --> 00:09:02,516
+disadvantage that the witness faces in
+
+245
+00:09:00,557 --> 00:09:03,877
+these hearings. You're up against, I
+
+246
+00:09:02,517 --> 00:09:05,317
+don't know, a couple of dozen senators
+
+247
+00:09:03,876 --> 00:09:07,676
+who have these large staffs and they've
+
+248
+00:09:05,317 --> 00:09:09,876
+written all these questions in the most
+
+249
+00:09:07,677 --> 00:09:11,317
+pointed way, the most accusatory way,
+
+250
+00:09:09,876 --> 00:09:14,236
+and you have no idea what they're going
+
+251
+00:09:11,317 --> 00:09:16,037
+to ask. So they can sort of be extremely
+
+252
+00:09:14,236 --> 00:09:18,437
+prepared to interrogate you and there's
+
+253
+00:09:16,037 --> 00:09:21,117
+this huge surface area of things that
+
+254
+00:09:18,437 --> 00:09:22,956
+you have to respond to in real time. I
+
+255
+00:09:21,116 --> 00:09:25,276
+mean, if this was a real fair
+
+256
+00:09:22,956 --> 00:09:26,516
+fact-finding process, they would submit
+
+257
+00:09:25,277 --> 00:09:28,157
+their questions to you in advance, you'd
+
+258
+00:09:26,517 --> 00:09:29,677
+be able to like actually do discovery
+
+259
+00:09:28,157 --> 00:09:30,937
+and find out all the answers and get
+
+260
+00:09:29,677 --> 00:09:33,017
+back. That's what would happen in a
+
+261
+00:09:30,937 --> 00:09:34,537
+legal proceeding. But this is not that,
+
+262
+00:09:33,017 --> 00:09:37,377
+right? So it's an incredibly
+
+263
+00:09:34,537 --> 00:09:38,737
+intimidating thing to have to do. And
+
+264
+00:09:37,376 --> 00:09:40,616
+then on top of it, you got all these
+
+265
+00:09:38,736 --> 00:09:42,336
+lights in your face and anytime you try
+
+266
+00:09:40,616 --> 00:09:43,216
+to even answer the question, they cut
+
+267
+00:09:42,336 --> 00:09:44,297
+you off.
+
+268
+00:09:43,216 --> 00:09:46,285
+I mean, I think
+
+269
+00:09:44,297 --> 00:09:48,571
+I think they gave Lutnick like 20
+
+270
+00:09:46,285 --> 00:09:51,075
+seconds. So not only do you have to have
+
+271
+00:09:48,571 --> 00:09:53,581
+answers on this incredibly wide range of
+
+272
+00:09:51,076 --> 00:09:55,792
+subject matter where they can literally
+
+273
+00:09:53,581 --> 00:09:58,149
+ask you anything, but you have to go to
+
+274
+00:09:55,792 --> 00:09:59,737
+then give your answers in seconds, like
+
+275
+00:09:58,149 --> 00:10:01,417
+extremely in a extremely
+
+276
+00:09:59,736 --> 00:10:02,456
+>> answer that doesn't fit their narrative,
+
+277
+00:10:01,417 --> 00:10:03,737
+they're going to cut you off and be
+
+278
+00:10:02,456 --> 00:10:05,096
+like, that's not the answer I'm looking
+
+279
+00:10:03,736 --> 00:10:07,296
+for. Let me move on.
+
+280
+00:10:05,096 --> 00:10:09,376
+>> Right. Exactly. Yes. Now, look, I think
+
+281
+00:10:07,297 --> 00:10:10,817
+Jensen got off on the wrong foot when at
+
+282
+00:10:09,376 --> 00:10:12,097
+the very beginning that hearing, they're
+
+283
+00:10:10,817 --> 00:10:14,217
+basically accusing him of being a
+
+284
+00:10:12,097 --> 00:10:16,857
+traitor and he's just sitting there
+
+285
+00:10:14,217 --> 00:10:18,597
+meekly and sort of almost too
+
+286
+00:10:16,857 --> 00:10:21,017
+respectfully, I would say.
+
+287
+00:10:18,597 --> 00:10:23,097
+Instead of strongly rebutting that, cuz
+
+288
+00:10:21,018 --> 00:10:24,738
+I don't think he's a traitor, he doesn't
+
+289
+00:10:23,097 --> 00:10:26,977
+believe he's a traitor. He needs to
+
+290
+00:10:24,738 --> 00:10:28,698
+strongly, forcefully rebut that. Lutnick
+
+291
+00:10:26,977 --> 00:10:29,937
+did that right out of the gate in his
+
+292
+00:10:28,697 --> 00:10:31,577
+opening statement, talked about his
+
+293
+00:10:29,937 --> 00:10:34,617
+experience with 9/11, talked about how
+
+294
+00:10:31,577 --> 00:10:37,257
+personally he suffered because of a
+
+295
+00:10:34,618 --> 00:10:38,738
+failure of national security. He said he
+
+296
+00:10:37,258 --> 00:10:41,778
+was never going to let that happen again
+
+297
+00:10:38,738 --> 00:10:44,338
+under his watch. So he right away did
+
+298
+00:10:41,778 --> 00:10:46,898
+not let these guys get on their soapbox
+
+299
+00:10:44,337 --> 00:10:48,477
+and try to lecture him about how he had
+
+300
+00:10:46,898 --> 00:10:51,478
+failed national security. He made it
+
+301
+00:10:48,477 --> 00:10:53,757
+really clear that he cared about it.
+
+302
+00:10:51,477 --> 00:10:56,197
+Then you go to the actual questions. We
+
+303
+00:10:53,758 --> 00:10:57,798
+kind of knew the the general thrust of
+
+304
+00:10:56,197 --> 00:10:59,757
+what the interrogation would be about.
+
+305
+00:10:57,798 --> 00:11:01,998
+It was basically this idea that somehow
+
+306
+00:10:59,758 --> 00:11:04,358
+the Trump administration under his watch
+
+307
+00:11:01,998 --> 00:11:06,798
+had failed on policy or failed on
+
+308
+00:11:04,357 --> 00:11:07,798
+enforcement to implement these export
+
+309
+00:11:06,798 --> 00:11:09,837
+controls.
+
+310
+00:11:07,798 --> 00:11:12,158
+And Lutnick had answers back on all of
+
+311
+00:11:09,837 --> 00:11:13,437
+it. I mean, on the failures of policy,
+
+312
+00:11:12,158 --> 00:11:15,358
+he pointed back to the Biden
+
+313
+00:11:13,437 --> 00:11:17,518
+administration, said, look, the failure
+
+314
+00:11:15,357 --> 00:11:20,957
+came from here. The Biden administration
+
+315
+00:11:17,518 --> 00:11:23,998
+allowed the H800 chip and the H20 chip
+
+316
+00:11:20,957 --> 00:11:25,997
+to go to China on a unlimited basis.
+
+317
+00:11:23,998 --> 00:11:28,158
+If you want to then change that policy,
+
+318
+00:11:25,998 --> 00:11:30,557
+that's fine, but don't memory hole what
+
+319
+00:11:28,158 --> 00:11:31,677
+the Biden administration did. He pointed
+
+320
+00:11:30,557 --> 00:11:32,998
+out that it was under the Trump
+
+321
+00:11:31,677 --> 00:11:35,518
+administration that they closed the
+
+322
+00:11:32,998 --> 00:11:37,638
+remote access loophole. The Biden
+
+323
+00:11:35,518 --> 00:11:38,958
+administration did not do that. So when
+
+324
+00:11:37,638 --> 00:11:40,798
+it came to policy, he had all these
+
+325
+00:11:38,957 --> 00:11:42,957
+facts at his command. And then when it
+
+326
+00:11:40,798 --> 00:11:45,597
+comes to enforcement, you know, we kept
+
+327
+00:11:42,957 --> 00:11:47,877
+hearing in the lead up to this that
+
+328
+00:11:45,597 --> 00:11:49,918
+that it was Commerce's fault that all
+
+329
+00:11:47,878 --> 00:11:52,398
+these failures took place. But he was
+
+330
+00:11:49,918 --> 00:11:53,557
+able to say, no, actually we were
+
+331
+00:11:52,398 --> 00:11:56,598
+enforcing this. We did these
+
+332
+00:11:53,557 --> 00:11:58,197
+investigations. The very reports that
+
+333
+00:11:56,597 --> 00:11:59,997
+you are claiming pointed to our failure
+
+334
+00:11:58,197 --> 00:12:01,398
+were released by us. And they don't
+
+335
+00:11:59,998 --> 00:12:03,118
+point to failure. They show that we were
+
+336
+00:12:01,398 --> 00:12:05,077
+doing our jobs. And the really
+
+337
+00:12:03,118 --> 00:12:07,038
+impressive thing was that after Lutnick
+
+338
+00:12:05,077 --> 00:12:08,677
+made these points, there was no follow
+
+339
+00:12:07,038 --> 00:12:09,278
+up. They could not come up with a follow
+
+340
+00:12:08,677 --> 00:12:11,998
+up. I mean,
+
+341
+00:12:09,278 --> 00:12:14,499
+>> You can't do a follow up, Sachs, if, you
+
+342
+00:12:11,998 --> 00:12:16,379
+know, you're coming to this. And I think
+
+343
+00:12:14,499 --> 00:12:18,739
+the the problem with this overall
+
+344
+00:12:16,379 --> 00:12:21,058
+hearing is they're coming to it with
+
+345
+00:12:18,739 --> 00:12:23,298
+Lutnick being guilty as the premise,
+
+346
+00:12:21,058 --> 00:12:24,938
+with Jensen being guilty as the premise,
+
+347
+00:12:23,298 --> 00:12:26,019
+and they don't actually have any of that
+
+348
+00:12:24,938 --> 00:12:27,538
+evidence.
+
+349
+00:12:26,019 --> 00:12:30,698
+>> Nothing. They have nothing.
+
+350
+00:12:27,538 --> 00:12:31,778
+>> So, when he replies with evidence, then
+
+351
+00:12:30,698 --> 00:12:33,578
+they're like, wait a second, I thought
+
+352
+00:12:31,778 --> 00:12:35,658
+you were guilty. And then the reason
+
+353
+00:12:33,578 --> 00:12:37,161
+these people think that the reason
+
+354
+00:12:35,658 --> 00:12:38,860
+they're convinced he's guilty though
+
+355
+00:12:37,162 --> 00:12:40,317
+happening here, folks. And and I did
+
+356
+00:12:38,860 --> 00:12:42,015
+Stephanie Rule show on MSNBC.
+
+357
+00:12:40,317 --> 00:12:43,956
+>> It's our just stop just stop for one
+
+358
+00:12:42,015 --> 00:12:45,596
+second. You're absolutely right. They're
+
+359
+00:12:43,956 --> 00:12:46,739
+like, hey, you're guilty. He's like, no,
+
+360
+00:12:45,596 --> 00:12:47,818
+I'm not. And then they're like, okay, no
+
+361
+00:12:46,739 --> 00:12:50,179
+more questions. [laughter]
+
+362
+00:12:47,818 --> 00:12:51,978
+>> No more questions. But like literally
+
+363
+00:12:50,178 --> 00:12:54,058
+Stephanie Rule, who's super delightful,
+
+364
+00:12:51,979 --> 00:12:56,179
+has a show on MSNBC
+
+365
+00:12:54,058 --> 00:12:58,259
+and she her her kids are big fans of
+
+366
+00:12:56,178 --> 00:12:59,298
+this podcast. So I told her, you know,
+
+367
+00:12:58,259 --> 00:13:00,379
+like, yeah, I'd love to come on the show
+
+368
+00:12:59,298 --> 00:13:02,698
+when I'm in for Thanksgiving. I go on
+
+369
+00:13:00,379 --> 00:13:04,859
+the show and I had like one of those,
+
+370
+00:13:02,698 --> 00:13:06,258
+you know when you like you you have like
+
+371
+00:13:04,859 --> 00:13:06,459
+perfect clarity. I'm on the show and
+
+372
+00:13:06,259 --> 00:13:07,699
+it's
+
+373
+00:13:06,458 --> 00:13:08,978
+>> Did you do that by yourself? Thanks for
+
+374
+00:13:07,698 --> 00:13:11,198
+including us.
+
+375
+00:13:08,979 --> 00:13:12,599
+>> Uh it was just [laughter] it was MSNBC.
+
+376
+00:13:11,198 --> 00:13:14,048
+>> I want I want Jake out to go on MSNBC.
+
+377
+00:13:12,599 --> 00:13:14,749
+>> I go on I went on MSNBC in the morning
+
+378
+00:13:14,048 --> 00:13:16,249
+to defend Jensen.
+
+379
+00:13:14,749 --> 00:13:17,749
+>> We should all have the option to join
+
+380
+00:13:16,249 --> 00:13:18,499
+you anytime you do media. We should be
+
+381
+00:13:17,749 --> 00:13:20,099
+able to just hop on.
+
+382
+00:13:18,499 --> 00:13:20,658
+>> No, I remember that episode. You crushed
+
+383
+00:13:20,099 --> 00:13:23,299
+it. You crushed it.
+
+384
+00:13:20,658 --> 00:13:25,259
+>> Yeah, I went thank you. I went to MS,
+
+385
+00:13:23,298 --> 00:13:27,818
+we'll get into your shenanigans later,
+
+386
+00:13:25,259 --> 00:13:30,058
+Freeberg. [laughter] I went on MSNBC in
+
+387
+00:13:27,818 --> 00:13:31,438
+the morning and then I went on Jesse
+
+388
+00:13:30,058 --> 00:13:33,198
+Waters at night.
+
+389
+00:13:31,438 --> 00:13:35,278
+So I was equal opportunity just to
+
+390
+00:13:33,198 --> 00:13:38,198
+defend Jensen because the moment of
+
+391
+00:13:35,278 --> 00:13:41,078
+clarity I had was these folks have
+
+392
+00:13:38,198 --> 00:13:42,918
+determined that you are guilty until you
+
+393
+00:13:41,078 --> 00:13:44,478
+prove your innocent. They have taken
+
+394
+00:13:42,918 --> 00:13:48,399
+that position with Lutnick and they have
+
+395
+00:13:44,479 --> 00:13:49,999
+taken that position with Jensen. And now
+
+396
+00:13:48,399 --> 00:13:52,078
+it doesn't look good for Jensen. There's
+
+397
+00:13:49,999 --> 00:13:55,158
+a bunch of mistakes he's obviously made.
+
+398
+00:13:52,078 --> 00:13:57,238
+And they take that additionally with
+
+399
+00:13:55,158 --> 00:13:58,718
+Lutnick. But what where are they basing
+
+400
+00:13:57,239 --> 00:14:02,079
+this on? And what you find out today
+
+401
+00:13:58,719 --> 00:14:03,159
+when Lutnick is calm and composed, he's
+
+402
+00:14:02,078 --> 00:14:05,238
+like, well, where do you where are you
+
+403
+00:14:03,158 --> 00:14:07,038
+getting this report from? And the report
+
+404
+00:14:05,239 --> 00:14:09,199
+is from journalists. Now, the
+
+405
+00:14:07,038 --> 00:14:10,678
+journalists are also in the bag. The
+
+406
+00:14:09,198 --> 00:14:13,278
+journalists who have been going after
+
+407
+00:14:10,678 --> 00:14:14,838
+Jensen, they did get a lot of really
+
+408
+00:14:13,278 --> 00:14:16,540
+important breaking news. They broke the
+
+409
+00:14:14,839 --> 00:14:19,541
+story
+
+410
+00:14:16,541 --> 00:14:21,221
+this person being an asset potentially
+
+411
+00:14:19,541 --> 00:14:22,461
+and of this company's even existence.
+
+412
+00:14:21,221 --> 00:14:24,221
+>> That that being actually wrong. She what
+
+413
+00:14:22,461 --> 00:14:25,781
+they initially described her as a honey
+
+414
+00:14:24,221 --> 00:14:26,661
+pot operation, which turned out not to
+
+415
+00:14:25,780 --> 00:14:29,420
+be correct.
+
+416
+00:14:26,660 --> 00:14:31,140
+>> Well, she's definitely in touch with
+
+417
+00:14:29,421 --> 00:14:32,861
+>> That's not what they reported. They said
+
+418
+00:14:31,140 --> 00:14:34,940
+that she was a honey pot operation
+
+419
+00:14:32,860 --> 00:14:36,581
+instigated by the MSS and then that got
+
+420
+00:14:34,941 --> 00:14:39,000
+refuted. And then they changed the
+
+421
+00:14:36,581 --> 00:14:40,181
+definition of spy to asset.
+
+422
+00:14:39,000 --> 00:14:40,221
+>> Right. Which is what happens in
+
+423
+00:14:40,181 --> 00:14:41,860
+journalism.
+
+424
+00:14:40,221 --> 00:14:43,780
+>> But why even credit? But look, your
+
+425
+00:14:41,860 --> 00:14:45,620
+larger point your larger point's correct
+
+426
+00:14:43,780 --> 00:14:47,380
+that that the hold on, this I think what
+
+427
+00:14:45,620 --> 00:14:48,780
+you're saying, correct me if I'm wrong,
+
+428
+00:14:47,380 --> 00:14:50,060
+is that the press was engaged in a
+
+429
+00:14:48,780 --> 00:14:52,100
+feeding frenzy.
+
+430
+00:14:50,061 --> 00:14:53,701
+And I do not think they cared that much
+
+431
+00:14:52,100 --> 00:14:55,780
+about the truth. Their objective was to
+
+432
+00:14:53,701 --> 00:14:57,581
+put out the next story that further the
+
+433
+00:14:55,780 --> 00:15:00,300
+frenzy. And the fact of the matter is
+
+434
+00:14:57,581 --> 00:15:02,100
+when you compound the layer after layer,
+
+435
+00:15:00,301 --> 00:15:03,781
+the story starts to deviate
+
+436
+00:15:02,100 --> 00:15:03,821
+significantly from the facts and the
+
+437
+00:15:03,780 --> 00:15:05,660
+truth.
+
+438
+00:15:03,821 --> 00:15:07,980
+>> Yes, it's a leaning tower of
+
+439
+00:15:05,660 --> 00:15:10,100
+misrepresentation. At the core, there
+
+440
+00:15:07,980 --> 00:15:12,701
+are these affairs. At the core, there is
+
+441
+00:15:10,100 --> 00:15:15,100
+probably some gray market stuff going
+
+442
+00:15:12,701 --> 00:15:16,620
+on. And Lutnick was like, listen,
+
+443
+00:15:15,100 --> 00:15:18,100
+they're going to pay substantial fines
+
+444
+00:15:16,620 --> 00:15:20,860
+if it is in fact that they're guilty.
+
+445
+00:15:18,100 --> 00:15:23,341
+But let's run the process. And what you
+
+446
+00:15:20,860 --> 00:15:25,860
+realize here when you see the press,
+
+447
+00:15:23,341 --> 00:15:27,100
+which had some part of this story, so I
+
+448
+00:15:25,860 --> 00:15:28,301
+actually do give them some credit and
+
+449
+00:15:27,100 --> 00:15:30,061
+they're going to get some things wrong
+
+450
+00:15:28,301 --> 00:15:32,501
+as long as they correct it. But they are
+
+451
+00:15:30,061 --> 00:15:33,541
+determined because they hate Trump so
+
+452
+00:15:32,500 --> 00:15:35,180
+much and because they hate this
+
+453
+00:15:33,541 --> 00:15:38,061
+administration so much, they're
+
+454
+00:15:35,181 --> 00:15:40,181
+determined to make them guilty before
+
+455
+00:15:38,061 --> 00:15:42,740
+there's a trial. There's no due process
+
+456
+00:15:40,181 --> 00:15:44,621
+going on here. There is no process of
+
+457
+00:15:42,740 --> 00:15:47,341
+saying like, is this true or not? If the
+
+458
+00:15:44,620 --> 00:15:49,660
+press prints from an anonymous source,
+
+459
+00:15:47,341 --> 00:15:50,860
+now you have Senator Warren basically
+
+460
+00:15:49,660 --> 00:15:52,340
+coming out and saying, well, it was in
+
+461
+00:15:50,860 --> 00:15:53,860
+the New York Times. Well, it's in the
+
+462
+00:15:52,341 --> 00:15:55,140
+New York Times from anonymous sources
+
+463
+00:15:53,860 --> 00:15:57,461
+who obviously have an agenda. You
+
+464
+00:15:55,140 --> 00:15:59,980
+shouldn't be taking it as a senator in a
+
+465
+00:15:57,461 --> 00:16:01,500
+hearing as that's the gospel. You have
+
+466
+00:15:59,980 --> 00:16:04,701
+to actually go find those facts. And
+
+467
+00:16:01,500 --> 00:16:06,221
+this should be more open-minded inquiry.
+
+468
+00:16:04,701 --> 00:16:08,461
+They should be Warren should be trying
+
+469
+00:16:06,221 --> 00:16:10,061
+to learn here, not try him. And that was
+
+470
+00:16:08,461 --> 00:16:11,860
+like I think the objection I have to
+
+471
+00:16:10,061 --> 00:16:13,661
+this is it's so dumb.
+
+472
+00:16:11,860 --> 00:16:17,701
+>> Hey, Cal, it's it's a mean-spirited
+
+473
+00:16:13,660 --> 00:16:19,181
+process because the objective is for the
+
+474
+00:16:17,701 --> 00:16:21,341
+person who's doing the Inquisition to
+
+475
+00:16:19,182 --> 00:16:23,142
+create a clip that goes on TikTok or
+
+476
+00:16:21,341 --> 00:16:24,981
+YouTube or whatever and they get their,
+
+477
+00:16:23,142 --> 00:16:27,201
+you know, 30 seconds short. And so the
+
+478
+00:16:24,981 --> 00:16:29,221
+whole thing is a game of gotcha.
+
+479
+00:16:27,201 --> 00:16:31,942
+And you're right that a lot of it is
+
+480
+00:16:29,221 --> 00:16:34,581
+driven by news articles that themselves
+
+481
+00:16:31,942 --> 00:16:37,501
+have a bias and can be inaccurate and
+
+482
+00:16:34,581 --> 00:16:39,461
+fake news as Lutnick said. Can I just
+
+483
+00:16:37,501 --> 00:16:40,661
+give two examples of how much the
+
+484
+00:16:39,461 --> 00:16:41,302
+feeding frenzy has gotten out of
+
+485
+00:16:40,662 --> 00:16:42,622
+control?
+
+486
+00:16:41,302 --> 00:16:43,422
+>> Absolutely. And then Chamath, over to
+
+487
+00:16:42,621 --> 00:16:46,541
+you after that. Yeah.
+
+488
+00:16:43,422 --> 00:16:49,142
+>> Yeah, so there was a big CBS article and
+
+489
+00:16:46,542 --> 00:16:52,221
+the headline was that Nvidia made a
+
+490
+00:16:49,142 --> 00:16:54,302
+secret deal back in 2020 to evade export
+
+491
+00:16:52,221 --> 00:16:55,741
+controls with the Chinese government.
+
+492
+00:16:54,302 --> 00:16:57,062
+There's just one problem. The export
+
+493
+00:16:55,741 --> 00:17:00,301
+controls on chips didn't start till
+
+494
+00:16:57,062 --> 00:17:02,262
+2022. So obviously that story just
+
+495
+00:17:00,302 --> 00:17:03,622
+doesn't even hold up on its face. Then
+
+496
+00:17:02,261 --> 00:17:05,301
+you had a story that was published by
+
+497
+00:17:03,621 --> 00:17:08,541
+CNBC
+
+498
+00:17:05,301 --> 00:17:12,260
+about how Nvidia chips were being used
+
+499
+00:17:08,541 --> 00:17:13,500
+in an Iranian satellite to target our
+
+500
+00:17:12,260 --> 00:17:15,061
+troops in the Middle East. And of
+
+501
+00:17:13,500 --> 00:17:16,102
+course, that's horrible. That's the
+
+502
+00:17:15,061 --> 00:17:17,701
+worst headline possible. It's like, oh
+
+503
+00:17:16,102 --> 00:17:20,141
+my god, like Nvidia chips were being
+
+504
+00:17:17,701 --> 00:17:21,981
+used to kill our troops. Then you look
+
+505
+00:17:20,141 --> 00:17:25,621
+into the actual details of the article
+
+506
+00:17:21,981 --> 00:17:27,862
+and the chip was an A800, which was a
+
+507
+00:17:25,621 --> 00:17:30,222
+chip that was legal. It was unlicensed.
+
+508
+00:17:27,862 --> 00:17:32,542
+It was legal to sell all over the world.
+
+509
+00:17:30,221 --> 00:17:34,902
+And moreover, this article claimed that
+
+510
+00:17:32,541 --> 00:17:38,182
+this Chinese spy satellite, that their
+
+511
+00:17:34,902 --> 00:17:41,862
+model was trained with just 16 of these
+
+512
+00:17:38,182 --> 00:17:44,301
+A800 chips. Now, we know that it's not
+
+513
+00:17:41,862 --> 00:17:47,102
+possible to train a really capable
+
+514
+00:17:44,301 --> 00:17:50,621
+frontier model with 16 chips. You need
+
+515
+00:17:47,102 --> 00:17:53,221
+thousands of cutting edge chips and the
+
+516
+00:17:50,622 --> 00:17:55,142
+A800 is not that. The A stands for
+
+517
+00:17:53,221 --> 00:17:57,301
+ampere. This was a less powerful chip
+
+518
+00:17:55,142 --> 00:17:59,142
+even than the hoppers. So, and if when
+
+519
+00:17:57,301 --> 00:18:01,661
+you dig into the article, they kind of
+
+520
+00:17:59,142 --> 00:18:03,302
+even acknowledge this fact, but again,
+
+521
+00:18:01,662 --> 00:18:05,626
+the headline is horrible.
+
+522
+00:18:03,301 --> 00:18:08,026
+>> Wait a second, Sachs. You're saying that
+
+523
+00:18:05,626 --> 00:18:09,676
+you need more than that number of chips
+
+524
+00:18:08,027 --> 00:18:11,852
+for Alibaba to make a [laughter] large
+
+525
+00:18:09,676 --> 00:18:14,101
+language model? I mean, these people
+
+526
+00:18:11,852 --> 00:18:15,961
+don't know what they're talking about.
+
+527
+00:18:14,102 --> 00:18:17,886
+>> I know. They don't know. They don't know
+
+528
+00:18:15,961 --> 00:18:18,143
+the basics of technology is that you
+
+529
+00:18:17,885 --> 00:18:18,912
+need
+
+530
+00:18:18,143 --> 00:18:21,363
+>> It's maddening.
+
+531
+00:18:18,912 --> 00:18:23,043
+>> Frontier models are trained on not just
+
+532
+00:18:21,363 --> 00:18:24,442
+>> thousands, not just tens of thousands,
+
+533
+00:18:23,042 --> 00:18:27,202
+but now we're getting into the hundreds
+
+534
+00:18:24,442 --> 00:18:28,843
+of thousands now. Back then, maybe tens
+
+535
+00:18:27,202 --> 00:18:31,363
+of thousands or thousands. But the idea
+
+536
+00:18:28,843 --> 00:18:33,363
+that you could train a frontier model
+
+537
+00:18:31,363 --> 00:18:35,202
+with 16
+
+538
+00:18:33,363 --> 00:18:37,363
+completely obsolete chips, like not
+
+539
+00:18:35,202 --> 00:18:38,802
+possible. What it probably was, if
+
+540
+00:18:37,363 --> 00:18:40,603
+there's any accuracy to it, was a
+
+541
+00:18:38,803 --> 00:18:42,603
+computer vision app, which you could
+
+542
+00:18:40,603 --> 00:18:44,843
+have trained with a lot of different
+
+543
+00:18:42,603 --> 00:18:47,442
+chips that China had access to. But
+
+544
+00:18:44,843 --> 00:18:49,323
+again, this chip was allowed by Biden.
+
+545
+00:18:47,442 --> 00:18:50,962
+So if it was a failure, it was not on
+
+546
+00:18:49,323 --> 00:18:53,163
+this administration. It was not on
+
+547
+00:18:50,962 --> 00:18:55,403
+Lutnick, it was on Biden. But again,
+
+548
+00:18:53,163 --> 00:18:57,242
+these are facts that are completely
+
+549
+00:18:55,403 --> 00:18:59,442
+omitted. But this is where I think
+
+550
+00:18:57,242 --> 00:19:02,602
+Lutnick did a good job of pushing back
+
+551
+00:18:59,442 --> 00:19:04,163
+is he was able to say, look, we we were
+
+552
+00:19:02,603 --> 00:19:05,442
+not the source of failure here. He
+
+553
+00:19:04,163 --> 00:19:07,682
+acknowledged that yes, there's smuggling
+
+554
+00:19:05,442 --> 00:19:10,002
+going on. Of course there is. But he
+
+555
+00:19:07,682 --> 00:19:12,202
+explained how his department was doing
+
+556
+00:19:10,002 --> 00:19:14,042
+everything in his power to stop it. And
+
+557
+00:19:12,202 --> 00:19:16,843
+again, there was no follow up. There's
+
+558
+00:19:14,042 --> 00:19:17,762
+no comeback on the other side
+
+559
+00:19:16,843 --> 00:19:19,323
+to refute him.
+
+560
+00:19:17,762 --> 00:19:23,522
+>> And when they do that, you then,
+
+561
+00:19:19,323 --> 00:19:25,363
+Chamath, all this silly like doing the
+
+562
+00:19:23,522 --> 00:19:27,522
+gotcha stuff falls apart when you
+
+563
+00:19:25,363 --> 00:19:28,283
+actually don't have the substance behind
+
+564
+00:19:27,522 --> 00:19:29,762
+it.
+
+565
+00:19:28,282 --> 00:19:31,402
+So the whole thing just felt
+
+566
+00:19:29,762 --> 00:19:32,082
+performative and stupid. Where where
+
+567
+00:19:31,403 --> 00:19:32,843
+where are you winding up?
+
+568
+00:19:32,083 --> 00:19:34,483
+>> And then by the way, do you want to
+
+569
+00:19:32,843 --> 00:19:36,923
+point out what's happening in the market
+
+570
+00:19:34,482 --> 00:19:39,742
+today? I call this the Lutnick rally. So
+
+571
+00:19:36,923 --> 00:19:41,222
+Nvidia is up almost 12% today and
+
+572
+00:19:39,742 --> 00:19:41,542
+>> Yum, yum for JCAL. I
+
+573
+00:19:41,222 --> 00:19:42,982
+>> And
+
+574
+00:19:41,542 --> 00:19:46,582
+>> I sweat it on the dip.
+
+575
+00:19:42,982 --> 00:19:48,222
+>> The Nasdaq is over 4%, the S&P is over
+
+576
+00:19:46,583 --> 00:19:49,983
+3%. I mean, I call this the Lutnick
+
+577
+00:19:48,222 --> 00:19:52,302
+rally because I think there was a real
+
+578
+00:19:49,982 --> 00:19:53,903
+sense that this feeding frenzy was
+
+579
+00:19:52,303 --> 00:19:53,943
+getting out of control. It was almost
+
+580
+00:19:53,903 --> 00:19:55,502
+becoming
+
+581
+00:19:53,942 --> 00:19:57,502
+>> Well, and there was something to it. I
+
+582
+00:19:55,502 --> 00:19:59,423
+think people were starting to believe
+
+583
+00:19:57,502 --> 00:20:01,782
+that there was something very serious
+
+584
+00:19:59,423 --> 00:20:03,542
+here, Chamath. And I think what we're
+
+585
+00:20:01,782 --> 00:20:06,942
+going to look back on here when the
+
+586
+00:20:03,542 --> 00:20:08,862
+facts come out is that some salespeople
+
+587
+00:20:06,942 --> 00:20:10,942
+and some partners of Nvidia's were
+
+588
+00:20:08,863 --> 00:20:12,503
+selling some chips out the back door or
+
+589
+00:20:10,942 --> 00:20:15,383
+giving remote access to them, which is
+
+590
+00:20:12,502 --> 00:20:17,262
+illegal, which results in a fine.
+
+591
+00:20:15,383 --> 00:20:18,783
+And then it results in a conversation
+
+592
+00:20:17,262 --> 00:20:20,782
+amongst our government and these
+
+593
+00:20:18,782 --> 00:20:22,822
+companies of how do we protect this from
+
+594
+00:20:20,782 --> 00:20:24,784
+happening again in the future, which is
+
+595
+00:20:22,823 --> 00:20:26,144
+part of the process, right? Like
+
+596
+00:20:24,785 --> 00:20:28,585
+somebody makes a mistake, they get a
+
+597
+00:20:26,144 --> 00:20:29,904
+fine and then, hey, what's a better
+
+598
+00:20:28,585 --> 00:20:30,944
+solution here? And Nvidia came out with
+
+599
+00:20:29,904 --> 00:20:32,264
+a better solution. We're only going to
+
+600
+00:20:30,944 --> 00:20:34,464
+rent these things. We're going to have
+
+601
+00:20:32,265 --> 00:20:36,025
+eyes on them, etc. So the problem
+
+602
+00:20:34,464 --> 00:20:38,251
+>> I'm not sure that's even the goal with
+
+603
+00:20:36,025 --> 00:20:38,345
+this stuff. I think the whole point of
+
+604
+00:20:38,251 --> 00:20:39,784
+this is
+
+605
+00:20:38,345 --> 00:20:41,664
+>> Oh, Friedberg, what is the goal? Get
+
+606
+00:20:39,785 --> 00:20:43,621
+based here. Be Why don't you be honest,
+
+607
+00:20:41,664 --> 00:20:44,424
+Friedberg, instead of couching things.
+
+608
+00:20:43,621 --> 00:20:44,705
+Be honest.
+
+609
+00:20:44,424 --> 00:20:44,796
+>> Okay.
+
+610
+00:20:44,704 --> 00:20:45,904
+>> Okay.
+
+611
+00:20:44,796 --> 00:20:46,305
+>> It's all a bunch of
+
+612
+00:20:45,904 --> 00:20:49,984
+>> Let it out.
+
+613
+00:20:46,305 --> 00:20:51,904
+>> It's all theatrical. There's no real
+
+614
+00:20:49,984 --> 00:20:54,424
+like concern by these congressional
+
+615
+00:20:51,904 --> 00:20:56,464
+people about chip smuggling. It's all
+
+616
+00:20:54,424 --> 00:20:58,504
+about creating more grips on power and
+
+617
+00:20:56,464 --> 00:21:00,865
+creating more systems of control because
+
+618
+00:20:58,505 --> 00:21:02,625
+AI is a real threat and they want to be
+
+619
+00:21:00,865 --> 00:21:04,345
+able to take advantage of the moment. So
+
+620
+00:21:02,625 --> 00:21:06,345
+they're creating a lot of hysteria and
+
+621
+00:21:04,345 --> 00:21:07,585
+fear and fright around all this stuff.
+
+622
+00:21:06,345 --> 00:21:09,464
+Let me tell you the reality, and I
+
+623
+00:21:07,585 --> 00:21:11,785
+shared this last week, that there are a
+
+624
+00:21:09,464 --> 00:21:14,664
+systems where you can take just one of
+
+625
+00:21:11,785 --> 00:21:16,665
+these super magical advanced chips and
+
+626
+00:21:14,664 --> 00:21:18,904
+scan it in three dimensions at one
+
+627
+00:21:16,664 --> 00:21:21,184
+angstrom. You can basically create an
+
+628
+00:21:18,904 --> 00:21:24,305
+entire three-dimensional
+
+629
+00:21:21,184 --> 00:21:26,384
+model of the entire chip. You can run
+
+630
+00:21:24,305 --> 00:21:27,705
+software through the chip and basically
+
+631
+00:21:26,384 --> 00:21:28,424
+you could come up with your own chip
+
+632
+00:21:27,704 --> 00:21:30,504
+design.
+
+633
+00:21:28,424 --> 00:21:32,144
+China has technology that has been
+
+634
+00:21:30,505 --> 00:21:34,785
+demonstrated and talked about and
+
+635
+00:21:32,144 --> 00:21:36,944
+published about for having very small
+
+636
+00:21:34,785 --> 00:21:39,725
+scale lithography systems, advanced
+
+637
+00:21:36,944 --> 00:21:43,484
+systems for semiconductor manufacturing.
+
+638
+00:21:39,724 --> 00:21:46,004
+China is going to catch up on chips.
+
+639
+00:21:43,484 --> 00:21:48,284
+Unlike software where the AI models
+
+640
+00:21:46,005 --> 00:21:50,925
+themselves have a compounding advantage,
+
+641
+00:21:48,285 --> 00:21:53,205
+version one is now programming version
+
+642
+00:21:50,924 --> 00:21:56,004
+two, which programs version three.
+
+643
+00:21:53,204 --> 00:21:57,924
+So you can see that in the anthropic
+
+644
+00:21:56,005 --> 00:22:00,565
+model data, that there's kind of like a
+
+645
+00:21:57,924 --> 00:22:03,404
+runaway acceleration of model
+
+646
+00:22:00,565 --> 00:22:05,205
+performance because of RSI. It is going
+
+647
+00:22:03,404 --> 00:22:06,924
+to be hard if we allow that to keep
+
+648
+00:22:05,204 --> 00:22:09,244
+going, it's going to be hard for China
+
+649
+00:22:06,924 --> 00:22:11,565
+or anyone else to catch up.
+
+650
+00:22:09,244 --> 00:22:13,884
+On chip technology, the chip technology
+
+651
+00:22:11,565 --> 00:22:15,485
+is advancing at a rapid pace. So by the
+
+652
+00:22:13,884 --> 00:22:16,884
+time the export controls actually
+
+653
+00:22:15,484 --> 00:22:19,084
+matter, they don't really matter
+
+654
+00:22:16,884 --> 00:22:20,845
+anymore. The next generation of chips
+
+655
+00:22:19,085 --> 00:22:23,365
+are already here and we've got that
+
+656
+00:22:20,845 --> 00:22:24,845
+advantage domestically before it gets
+
+657
+00:22:23,365 --> 00:22:27,105
+distributed and diffused to the rest of
+
+658
+00:22:24,845 --> 00:22:29,105
+the world. So the chip thing doesn't
+
+659
+00:22:27,105 --> 00:22:31,026
+matter. At the end of the day, China
+
+660
+00:22:29,105 --> 00:22:32,746
+will read, they will copy the chips and
+
+661
+00:22:31,026 --> 00:22:34,426
+they will catch up. And I think in the
+
+662
+00:22:32,746 --> 00:22:36,706
+near term, all of the systems that are
+
+663
+00:22:34,425 --> 00:22:38,425
+already in place seem to prevent them
+
+664
+00:22:36,705 --> 00:22:39,985
+from having a runaway moat. We just need
+
+665
+00:22:38,425 --> 00:22:41,265
+to make sure that there are more chips
+
+666
+00:22:39,986 --> 00:22:42,946
+on our side than there are on their
+
+667
+00:22:41,266 --> 00:22:44,865
+side, and we will maintain a core
+
+668
+00:22:42,945 --> 00:22:46,826
+advantage. So the real point of all of
+
+669
+00:22:44,865 --> 00:22:48,806
+this is not about real kind of AI
+
+670
+00:22:46,826 --> 00:22:50,066
+threats and security concerns.
+
+671
+00:22:48,806 --> 00:22:52,145
+It's about creating fear, creating
+
+672
+00:22:50,066 --> 00:22:53,466
+hysteria, putting certain people down
+
+673
+00:22:52,145 --> 00:22:56,385
+that are viewed to be politically
+
+674
+00:22:53,465 --> 00:22:57,865
+opposed to the view that these people
+
+675
+00:22:56,385 --> 00:22:59,905
+have, which is absolute control,
+
+676
+00:22:57,865 --> 00:23:02,145
+centralized control and command over a
+
+677
+00:22:59,905 --> 00:23:04,346
+new technology which should be diffused
+
+678
+00:23:02,145 --> 00:23:06,346
+to the world for the benefit of
+
+679
+00:23:04,346 --> 00:23:07,746
+humanity, to every individual, to every
+
+680
+00:23:06,346 --> 00:23:09,145
+business, rather than have the
+
+681
+00:23:07,746 --> 00:23:10,586
+government sit around and tell us all
+
+682
+00:23:09,145 --> 00:23:11,385
+what we can and can't eat for
+
+683
+00:23:10,586 --> 00:23:12,665
+lunch.
+
+684
+00:23:11,385 --> 00:23:14,346
+>> Don't you feel better now that you've
+
+685
+00:23:12,665 --> 00:23:15,705
+just been honest and you let you let it
+
+686
+00:23:14,346 --> 00:23:16,665
+out, Freeberg? Doesn't it feel better
+
+687
+00:23:15,705 --> 00:23:18,145
+when you let it out?
+
+688
+00:23:16,665 --> 00:23:19,985
+>> I keep it in all the time.
+
+689
+00:23:18,145 --> 00:23:21,665
+>> You do, and I voice encouraging you off
+
+690
+00:23:19,986 --> 00:23:22,866
+the show to just be based and be your
+
+691
+00:23:21,665 --> 00:23:24,785
+real self.
+
+692
+00:23:22,865 --> 00:23:26,985
+Chamath, what what lessons do we learn
+
+693
+00:23:24,786 --> 00:23:30,186
+here? And going forward, what are your
+
+694
+00:23:26,986 --> 00:23:33,266
+predictions for 2027, Nvidia?
+
+695
+00:23:30,185 --> 00:23:35,025
+You know, and and and maybe this overall
+
+696
+00:23:33,266 --> 00:23:37,426
+relationship with China, which is what
+
+697
+00:23:35,026 --> 00:23:39,145
+this is all about at the end of the day,
+
+698
+00:23:37,425 --> 00:23:40,826
+because we do need their minerals. We do
+
+699
+00:23:39,145 --> 00:23:42,745
+need to have a working relationship with
+
+700
+00:23:40,826 --> 00:23:44,865
+them. And this whole thing could have
+
+701
+00:23:42,746 --> 00:23:46,466
+started because the China Hawks leaked
+
+702
+00:23:44,865 --> 00:23:48,506
+this information to the New York Times.
+
+703
+00:23:46,465 --> 00:23:49,905
+That's one of the theories out there.
+
+704
+00:23:48,506 --> 00:23:51,586
+Give us big picture wrap up here while
+
+705
+00:23:49,905 --> 00:23:52,625
+we wrap
+
+706
+00:23:51,586 --> 00:23:54,466
+on the first story.
+
+707
+00:23:52,625 --> 00:23:56,826
+>> I would say two things. One, at the
+
+708
+00:23:54,465 --> 00:23:59,825
+hardware layer, if you look at the stock
+
+709
+00:23:56,826 --> 00:24:01,586
+market, I think the stock market is
+
+710
+00:23:59,826 --> 00:24:04,905
+trying to figure out whether what
+
+711
+00:24:01,586 --> 00:24:09,385
+Freeberg said is true or not.
+
+712
+00:24:04,905 --> 00:24:12,985
+In more market language,
+
+713
+00:24:09,385 --> 00:24:15,705
+the key question is, has Nvidia been
+
+714
+00:24:12,986 --> 00:24:15,706
+overearning?
+
+715
+00:24:15,905 --> 00:24:22,066
+And is that period of overearning
+
+716
+00:24:19,986 --> 00:24:25,426
+at an end?
+
+717
+00:24:22,066 --> 00:24:27,105
+And if the answer is no, they're not
+
+718
+00:24:25,425 --> 00:24:30,666
+overearning because they have something
+
+719
+00:24:27,105 --> 00:24:34,227
+that's extremely unique, then the stocks
+
+720
+00:24:30,666 --> 00:24:38,226
+is going to find its way back to where
+
+721
+00:24:34,227 --> 00:24:39,987
+it was maybe in September, October and
+
+722
+00:24:38,227 --> 00:24:43,787
+it'll erase what Sachs talked about,
+
+723
+00:24:39,987 --> 00:24:46,067
+which is about $3 trillion of losses.
+
+724
+00:24:43,787 --> 00:24:48,626
+If, on the other end, the market
+
+725
+00:24:46,067 --> 00:24:51,507
+actually says what Freeberg says is
+
+726
+00:24:48,626 --> 00:24:54,666
+right which is that
+
+727
+00:24:51,507 --> 00:24:58,787
+the software layer is getting more and
+
+728
+00:24:54,666 --> 00:25:01,466
+more capable of marginalizing
+
+729
+00:24:58,787 --> 00:25:06,146
+the differentiation in the hardware, and
+
+730
+00:25:01,467 --> 00:25:07,547
+it matters less and less then
+
+731
+00:25:06,146 --> 00:25:10,027
+all of the stocks that have been
+
+732
+00:25:07,547 --> 00:25:12,267
+overearning at the hardware layer will
+
+733
+00:25:10,027 --> 00:25:13,787
+have to give up a lot of their gains
+
+734
+00:25:12,267 --> 00:25:16,467
+because
+
+735
+00:25:13,787 --> 00:25:18,227
+they won't be seen to be defensible in
+
+736
+00:25:16,467 --> 00:25:19,627
+the eyes of investors. That's where we
+
+737
+00:25:18,227 --> 00:25:22,907
+are right now. There's a fork in the
+
+738
+00:25:19,626 --> 00:25:25,547
+road where the memory stocks and the AI
+
+739
+00:25:22,906 --> 00:25:26,906
+chip stocks are going to go in one of
+
+740
+00:25:25,547 --> 00:25:29,666
+those two directions.
+
+741
+00:25:26,906 --> 00:25:31,787
+Now, to answer that question, you should
+
+742
+00:25:29,666 --> 00:25:34,106
+look at the answer to the software
+
+743
+00:25:31,787 --> 00:25:37,507
+question, which is, is the software
+
+744
+00:25:34,106 --> 00:25:40,027
+layer now good enough to essentially
+
+745
+00:25:37,507 --> 00:25:41,626
+obsolete the hardware layer?
+
+746
+00:25:40,027 --> 00:25:44,626
+And so Nick, I just sent you a chart.
+
+747
+00:25:41,626 --> 00:25:46,826
+You can just put that up there.
+
+748
+00:25:44,626 --> 00:25:48,507
+So Freeberg mentioned this thing called
+
+749
+00:25:46,826 --> 00:25:51,227
+recursive self-improvement and I just
+
+750
+00:25:48,507 --> 00:25:52,427
+want to give you a sense of what does
+
+751
+00:25:51,227 --> 00:25:54,267
+this mean?
+
+752
+00:25:52,426 --> 00:25:56,386
+Recursive self-improvement means you
+
+753
+00:25:54,267 --> 00:25:58,866
+started on a loop that you don't
+
+754
+00:25:56,386 --> 00:26:02,027
+control. You essentially press a button
+
+755
+00:25:58,866 --> 00:26:03,666
+and walk away. Version one makes version
+
+756
+00:26:02,027 --> 00:26:06,346
+two, which then makes version three,
+
+757
+00:26:03,666 --> 00:26:07,826
+which then makes version four and it
+
+758
+00:26:06,346 --> 00:26:11,106
+just goes on forever.
+
+759
+00:26:07,826 --> 00:26:14,067
+A different way to think about it is how
+
+760
+00:26:11,106 --> 00:26:15,586
+much time will it take me today to do
+
+761
+00:26:14,067 --> 00:26:17,866
+work that used to take a long time in
+
+762
+00:26:15,586 --> 00:26:20,027
+the past, right? Cuz essentially it can
+
+763
+00:26:17,866 --> 00:26:21,787
+just redo and learn very quickly. This
+
+764
+00:26:20,027 --> 00:26:23,427
+is a chart that Anthropic published. We
+
+765
+00:26:21,787 --> 00:26:27,906
+just put it in a different visual
+
+766
+00:26:23,426 --> 00:26:27,906
+format. But this is crazy.
+
+767
+00:26:28,067 --> 00:26:36,749
+The entirety of the work that Anthropic
+
+768
+00:26:32,269 --> 00:26:39,348
+did in all of March, so 5,300 employees
+
+769
+00:26:36,749 --> 00:26:41,749
+in 31 days,
+
+770
+00:26:39,348 --> 00:26:44,229
+they were able to replicate in the month
+
+771
+00:26:41,749 --> 00:26:46,308
+of October in 3.8 hours. What is this
+
+772
+00:26:44,229 --> 00:26:49,109
+trying to show you? What it's trying to
+
+773
+00:26:46,308 --> 00:26:51,668
+show you is now we are in an inexorable
+
+774
+00:26:49,108 --> 00:26:55,548
+march forward where technology is going
+
+775
+00:26:51,669 --> 00:26:57,528
+to improve on its own without human
+
+776
+00:26:55,548 --> 00:26:59,689
+intervention.
+
+777
+00:26:57,528 --> 00:27:02,848
+And I think what that means, if
+
+778
+00:26:59,689 --> 00:27:06,609
+Freeberg's conclusion is then taken at
+
+779
+00:27:02,848 --> 00:27:08,048
+face value, is this chart affects the
+
+780
+00:27:06,608 --> 00:27:09,888
+previous conversation about the
+
+781
+00:27:08,048 --> 00:27:12,568
+valuations of chip stocks and memory
+
+782
+00:27:09,888 --> 00:27:15,888
+stocks because this chart says that
+
+783
+00:27:12,568 --> 00:27:18,568
+computers using software is now good
+
+784
+00:27:15,888 --> 00:27:20,008
+enough that the hardware becomes less
+
+785
+00:27:18,568 --> 00:27:21,328
+and less important.
+
+786
+00:27:20,009 --> 00:27:22,929
+We can debate whether that's true or
+
+787
+00:27:21,328 --> 00:27:27,688
+not, but I think that's the threshold
+
+788
+00:27:22,929 --> 00:27:29,209
+question. And this is also why
+
+789
+00:27:27,689 --> 00:27:30,308
+the government wants to get their hands
+
+790
+00:27:29,209 --> 00:27:32,328
+on this.
+
+791
+00:27:30,308 --> 00:27:36,088
+Because you're now, in the matter of a
+
+792
+00:27:32,328 --> 00:27:38,288
+few months and definitely within a year,
+
+793
+00:27:36,088 --> 00:27:41,288
+going to be able to replicate a month's
+
+794
+00:27:38,288 --> 00:27:43,009
+worth of work in a few minutes.
+
+795
+00:27:41,288 --> 00:27:47,169
+And so you can imagine the totality and
+
+796
+00:27:43,009 --> 00:27:50,409
+the scale of what's possible. So it is a
+
+797
+00:27:47,169 --> 00:27:52,449
+moment of intervention
+
+798
+00:27:50,409 --> 00:27:54,369
+at the governmental level.
+
+799
+00:27:52,449 --> 00:27:55,808
+The reason they want it is obvious. It's
+
+800
+00:27:54,368 --> 00:27:58,728
+this chart where the bars are going to
+
+801
+00:27:55,808 --> 00:28:01,128
+zero. You know, you can do infinite work
+
+802
+00:27:58,729 --> 00:28:03,209
+in a nanosecond. That's effectively
+
+803
+00:28:01,128 --> 00:28:04,448
+where we're going.
+
+804
+00:28:03,209 --> 00:28:06,288
+And when you can do all the work you
+
+805
+00:28:04,449 --> 00:28:08,048
+want, you'll be able to do it in a
+
+806
+00:28:06,288 --> 00:28:09,808
+cheaper and cheaper way. This is why
+
+807
+00:28:08,048 --> 00:28:12,209
+everybody now is glomming on to try to
+
+808
+00:28:09,808 --> 00:28:15,128
+figure out who should control it and who
+
+809
+00:28:12,209 --> 00:28:18,729
+should allocate it. For what it's worth,
+
+810
+00:28:15,128 --> 00:28:20,288
+my perspective is this chart benefits
+
+811
+00:28:18,729 --> 00:28:23,409
+everybody,
+
+812
+00:28:20,288 --> 00:28:25,648
+not just Anthropic. And it's already
+
+813
+00:28:23,409 --> 00:28:28,169
+happened and it's too late. What do I
+
+814
+00:28:25,648 --> 00:28:30,888
+mean by that? I don't think there's any
+
+815
+00:28:28,169 --> 00:28:34,310
+effort that anybody could do to open
+
+816
+00:28:30,888 --> 00:28:37,229
+source that will change this impact. All
+
+817
+00:28:34,309 --> 00:28:40,750
+it will change and allocate is where you
+
+818
+00:28:37,230 --> 00:28:41,430
+can absorb the benefits from. That's all
+
+819
+00:28:40,750 --> 00:28:42,150
+it's going to change.
+
+820
+00:28:41,430 --> 00:28:42,350
+>> That's right.
+
+821
+00:28:42,150 --> 00:28:46,070
+That's right.
+
+822
+00:28:42,349 --> 00:28:48,949
+>> So this is going to exist everywhere and
+
+823
+00:28:46,069 --> 00:28:50,750
+for everybody. It's done. It's a fait
+
+824
+00:28:48,950 --> 00:28:51,670
+accompli. It's over.
+
+825
+00:28:50,750 --> 00:28:53,430
+>> You're right.
+
+826
+00:28:51,670 --> 00:28:55,150
+Chamath is 100% correct. Yeah.
+
+827
+00:28:53,430 --> 00:28:57,029
+>> Now you can decide whether you would
+
+828
+00:28:55,150 --> 00:28:58,750
+like it inside the United States or you
+
+829
+00:28:57,029 --> 00:29:00,509
+want us to go through the
+
+830
+00:28:58,750 --> 00:29:02,630
+rigmarole of getting on a plane and
+
+831
+00:29:00,509 --> 00:29:04,509
+flying to some other country that's not
+
+832
+00:29:02,630 --> 00:29:07,870
+the United States to take advantage of
+
+833
+00:29:04,509 --> 00:29:10,470
+it. Whether it's a cancer vaccine for a
+
+834
+00:29:07,869 --> 00:29:13,109
+sick relative or whether it's an
+
+835
+00:29:10,470 --> 00:29:15,870
+improvement to your business or whether
+
+836
+00:29:13,109 --> 00:29:17,509
+it's a way to get a great idea built in
+
+837
+00:29:15,869 --> 00:29:19,949
+a way that you couldn't do before at
+
+838
+00:29:17,509 --> 00:29:22,470
+dramatically cheaper cost.
+
+839
+00:29:19,950 --> 00:29:24,190
+And the only decision that's left is are
+
+840
+00:29:22,470 --> 00:29:25,710
+you going to gatekeep it within a
+
+841
+00:29:24,190 --> 00:29:28,070
+physical border, which again
+
+842
+00:29:25,710 --> 00:29:29,710
+>> And can you gatekeep it, right? Like to
+
+843
+00:29:28,069 --> 00:29:30,789
+what extent can you gatekeep it? Like
+
+844
+00:29:29,710 --> 00:29:31,630
+>> let's just say you can.
+
+845
+00:29:30,789 --> 00:29:32,710
+>> Okay.
+
+846
+00:29:31,630 --> 00:29:34,590
+>> All you're going to have to do is get on
+
+847
+00:29:32,710 --> 00:29:36,470
+a plane, fly somewhere else. It's very
+
+848
+00:29:34,589 --> 00:29:38,069
+funny. Do you guys remember This is like
+
+849
+00:29:36,470 --> 00:29:40,309
+a very stupid and dumb example, but
+
+850
+00:29:38,069 --> 00:29:42,349
+explains this. There was a moment where
+
+851
+00:29:40,309 --> 00:29:43,230
+online poker was a huge thing inside of
+
+852
+00:29:42,349 --> 00:29:43,509
+the United States.
+
+853
+00:29:43,230 --> 00:29:44,710
+>> Yeah.
+
+854
+00:29:43,509 --> 00:29:47,109
+>> And there was this thing called Black
+
+855
+00:29:44,710 --> 00:29:49,470
+Friday or Black Monday, April 15th of
+
+856
+00:29:47,109 --> 00:29:49,629
+like 2011 or something. And they shut it
+
+857
+00:29:49,470 --> 00:29:50,910
+down.
+
+858
+00:29:49,630 --> 00:29:52,470
+>> Yeah, they shut it down.
+
+859
+00:29:50,910 --> 00:29:54,269
+>> And you know what the poker players did?
+
+860
+00:29:52,470 --> 00:29:55,509
+They went to Montreal. They went to
+
+861
+00:29:54,269 --> 00:29:57,470
+Montreal. They went to Vancouver. They
+
+862
+00:29:55,509 --> 00:29:58,390
+went to Toronto. They went to Mexico and
+
+863
+00:29:57,470 --> 00:29:59,069
+they were like, I'm just going to
+
+864
+00:29:58,390 --> 00:29:59,470
+partake
+
+865
+00:29:59,069 --> 00:30:01,389
+>> Beautiful. Great. They got great lofts.
+
+866
+00:29:59,470 --> 00:30:03,190
+>> and get the advantages of what I had in
+
+867
+00:30:01,390 --> 00:30:04,910
+America outside of the United States.
+
+868
+00:30:03,190 --> 00:30:06,430
+That is the only decision that's left.
+
+869
+00:30:04,910 --> 00:30:08,630
+>> Let me just like double down on what
+
+870
+00:30:06,430 --> 00:30:10,590
+Chamath is saying. I agree completely.
+
+871
+00:30:08,630 --> 00:30:12,390
+The rocket has left. We've kind of
+
+872
+00:30:10,589 --> 00:30:14,149
+reached escape velocity and the rocket
+
+873
+00:30:12,390 --> 00:30:15,790
+has left. It has escaped the gravity
+
+874
+00:30:14,150 --> 00:30:18,350
+well. That is what has happened with the
+
+875
+00:30:15,789 --> 00:30:19,990
+software layer in AI. It is an
+
+876
+00:30:18,349 --> 00:30:22,629
+incredible miracle. It is probably the
+
+877
+00:30:19,990 --> 00:30:24,870
+greatest miracle of humankind that we
+
+878
+00:30:22,630 --> 00:30:27,150
+have created a system that can do
+
+879
+00:30:24,869 --> 00:30:28,750
+computation meaning it can take
+
+880
+00:30:27,150 --> 00:30:30,509
+information about the world and the
+
+881
+00:30:28,750 --> 00:30:33,069
+universe that has been gathered by us
+
+882
+00:30:30,509 --> 00:30:34,869
+and by machines and it can compute what
+
+883
+00:30:33,069 --> 00:30:37,831
+that means about the future and give us
+
+884
+00:30:34,869 --> 00:30:40,551
+the ability to redraft and redirect our
+
+885
+00:30:37,832 --> 00:30:42,751
+future as a species. It is powerful, it
+
+886
+00:30:40,551 --> 00:30:44,951
+is visionary, it is incredible. I think
+
+887
+00:30:42,750 --> 00:30:47,270
+the momentousness of this moment is
+
+888
+00:30:44,951 --> 00:30:49,551
+being completely overshadowed by this
+
+889
+00:30:47,270 --> 00:30:51,471
+fear hysteria that's being drummed up by
+
+890
+00:30:49,551 --> 00:30:53,390
+people that want to grab it and put it
+
+891
+00:30:51,471 --> 00:30:55,471
+back in the cage and control it and make
+
+892
+00:30:53,391 --> 00:30:57,351
+it theirs and give themselves the
+
+893
+00:30:55,471 --> 00:30:58,411
+authority to decide who gets to benefit
+
+894
+00:30:57,351 --> 00:31:00,271
+when and how.
+
+895
+00:30:58,411 --> 00:31:02,510
+At the end of the day, this technology
+
+896
+00:31:00,270 --> 00:31:05,110
+to Chamath's point, lets any individual
+
+897
+00:31:02,510 --> 00:31:07,432
+sitting in a basement build anything
+
+898
+00:31:05,111 --> 00:31:09,712
+that they want. That gives everyone the
+
+899
+00:31:07,432 --> 00:31:12,371
+capacity to progress their lives, to
+
+900
+00:31:09,711 --> 00:31:13,770
+move forward, to accelerate. And I think
+
+901
+00:31:12,371 --> 00:31:16,131
+that that's what's so powerful about
+
+902
+00:31:13,770 --> 00:31:17,571
+this moment. And this hysteria that's
+
+903
+00:31:16,131 --> 00:31:20,250
+being drummed up in Congress, this
+
+904
+00:31:17,571 --> 00:31:22,091
+insanity, it's a fool's errand because
+
+905
+00:31:20,250 --> 00:31:23,692
+at the end of the day, even even if they
+
+906
+00:31:22,092 --> 00:31:25,812
+drum up the hysteria and they get the
+
+907
+00:31:23,692 --> 00:31:28,171
+legislation passed,
+
+908
+00:31:25,811 --> 00:31:28,811
+the moment is here. We have reached this
+
+909
+00:31:28,171 --> 00:31:30,131
+new pinnacle.
+
+910
+00:31:28,811 --> 00:31:31,610
+>> It's really interesting that you use the
+
+911
+00:31:30,131 --> 00:31:34,291
+term fool's errand because that's
+
+912
+00:31:31,611 --> 00:31:36,851
+exactly what Gina Raimondo, who was the
+
+913
+00:31:34,290 --> 00:31:38,730
+Secretary of Commerce under Biden, said
+
+914
+00:31:36,851 --> 00:31:40,011
+in the last interview she gave as
+
+915
+00:31:38,730 --> 00:31:41,131
+Secretary of Commerce. This was with the
+
+916
+00:31:40,010 --> 00:31:43,331
+Wall Street Journal in, I think it was
+
+917
+00:31:41,131 --> 00:31:47,171
+December of 2024. She said it was a
+
+918
+00:31:43,332 --> 00:31:48,730
+fool's errand to try and stop China with
+
+919
+00:31:47,171 --> 00:31:49,971
+the chip export controls because
+
+920
+00:31:48,730 --> 00:31:51,192
+ultimately that would just be a speed
+
+921
+00:31:49,971 --> 00:31:52,671
+bump for them.
+
+922
+00:31:51,192 --> 00:31:54,151
+Now, Democrats are trying to rewrite
+
+923
+00:31:52,671 --> 00:31:56,631
+that history. They're trying to
+
+924
+00:31:54,151 --> 00:31:58,471
+whitewash all these very inconvenient
+
+925
+00:31:56,631 --> 00:31:59,592
+statements that were made in the Biden
+
+926
+00:31:58,471 --> 00:32:01,790
+administration because they're trying to
+
+927
+00:31:59,592 --> 00:32:03,352
+portray the Trump administration as
+
+928
+00:32:01,790 --> 00:32:05,432
+being soft on China, and that's not
+
+929
+00:32:03,352 --> 00:32:07,192
+true. But look, let me me disagree with
+
+930
+00:32:05,432 --> 00:32:08,592
+you slightly on the export controls. You
+
+931
+00:32:07,192 --> 00:32:11,192
+basically said they don't matter and and
+
+932
+00:32:08,592 --> 00:32:13,111
+I do think they do matter. But the way I
+
+933
+00:32:11,192 --> 00:32:15,911
+would nuance it, it's to say there's a
+
+934
+00:32:13,111 --> 00:32:18,391
+short-term versus long-term effect.
+
+935
+00:32:15,911 --> 00:32:20,592
+So in the short term, I think it matters
+
+936
+00:32:18,391 --> 00:32:22,552
+and it might matter quite a bit to make
+
+937
+00:32:20,592 --> 00:32:24,871
+sure that we have the best chips and
+
+938
+00:32:22,551 --> 00:32:26,790
+that we have a lot more compute than
+
+939
+00:32:24,871 --> 00:32:28,072
+they do. But the question is in the long
+
+940
+00:32:26,790 --> 00:32:29,951
+term, how much is this going to matter?
+
+941
+00:32:28,071 --> 00:32:32,750
+And when exactly does the short term
+
+942
+00:32:29,951 --> 00:32:35,891
+become the long term? And on that point,
+
+943
+00:32:32,750 --> 00:32:38,792
+I would yes, and I would point you to
+
+944
+00:32:35,891 --> 00:32:40,273
+there is a report done by a fellow at
+
+945
+00:32:38,792 --> 00:32:42,392
+the American Enterprise Institute named
+
+946
+00:32:40,272 --> 00:32:44,392
+Ryan Fadasiuk. I hope I'm pronouncing
+
+947
+00:32:42,393 --> 00:32:45,833
+his name right, who is very pro-export
+
+948
+00:32:44,393 --> 00:32:49,192
+controls. So he's like, you know, an
+
+949
+00:32:45,833 --> 00:32:51,873
+export control hawk. But even he says
+
+950
+00:32:49,192 --> 00:32:54,032
+that the real advantage here is this the
+
+951
+00:32:51,873 --> 00:32:57,353
+short term is two to three years. And he
+
+952
+00:32:54,032 --> 00:32:59,592
+says that by 2030
+
+953
+00:32:57,353 --> 00:33:01,673
+Huawei and China will have full
+
+954
+00:32:59,593 --> 00:33:02,793
+self-sufficiency on chip manufacturing.
+
+955
+00:33:01,673 --> 00:33:04,432
+>> Yep, 100%.
+
+956
+00:33:02,792 --> 00:33:05,912
+>> So, you know, this is really like a two
+
+957
+00:33:04,432 --> 00:33:07,633
+to three year advantage. Now, he's
+
+958
+00:33:05,913 --> 00:33:09,393
+>> I would bet the under. I think humans
+
+959
+00:33:07,633 --> 00:33:11,472
+are terrible at exponentials and they're
+
+960
+00:33:09,393 --> 00:33:13,232
+terrible at compounding. Again,
+
+961
+00:33:11,472 --> 00:33:14,712
+Anthropic is telling you they can do a
+
+962
+00:33:13,232 --> 00:33:16,352
+month's worth of work in under four
+
+963
+00:33:14,712 --> 00:33:17,432
+hours. In a few months, it's going to be
+
+964
+00:33:16,353 --> 00:33:19,033
+under four minutes.
+
+965
+00:33:17,432 --> 00:33:20,353
+>> It's not going to be worth even
+
+966
+00:33:19,032 --> 00:33:20,472
+recording how much time it took.
+
+967
+00:33:20,353 --> 00:33:22,273
+>> Yeah.
+
+968
+00:33:20,472 --> 00:33:24,393
+>> They can use this new advanced x-ray
+
+969
+00:33:22,272 --> 00:33:26,432
+scanner, scan any Nvidia chip and have
+
+970
+00:33:24,393 --> 00:33:27,913
+the AI build the chip design model that
+
+971
+00:33:26,432 --> 00:33:29,032
+can then be run in a fab that they can
+
+972
+00:33:27,913 --> 00:33:30,472
+then build with AI.
+
+973
+00:33:29,032 --> 00:33:32,352
+>> And they'll say, just make it at, you
+
+974
+00:33:30,472 --> 00:33:34,032
+know, seven nanometers, so something
+
+975
+00:33:32,353 --> 00:33:34,993
+simple where everything is de-risked.
+
+976
+00:33:34,032 --> 00:33:36,312
+>> Totally right. Totally right.
+
+977
+00:33:34,992 --> 00:33:38,032
+>> Yeah, well, here here here's what I
+
+978
+00:33:36,313 --> 00:33:40,873
+would say is, look, you you you guys are
+
+979
+00:33:38,032 --> 00:33:42,792
+right that China keeps surprising us
+
+980
+00:33:40,873 --> 00:33:46,432
+with how innovative they are and how
+
+981
+00:33:42,792 --> 00:33:48,272
+good they are at overcoming these
+
+982
+00:33:46,432 --> 00:33:50,232
+obstacles that we set in their way. For
+
+983
+00:33:48,272 --> 00:33:51,232
+example, remember the DeepSeek moment? I
+
+984
+00:33:50,232 --> 00:33:53,393
+remember at the very beginning of the
+
+985
+00:33:51,232 --> 00:33:54,673
+Trump administration, all the, you know,
+
+986
+00:33:53,393 --> 00:33:55,633
+the safety advocates, the doomers said,
+
+987
+00:33:54,673 --> 00:33:56,752
+we don't have to worry about China
+
+988
+00:33:55,633 --> 00:33:58,313
+because we're two or three years ahead
+
+989
+00:33:56,752 --> 00:33:59,393
+of them. Then DeepSeek comes out and all
+
+990
+00:33:58,313 --> 00:34:00,273
+of a sudden it's like, no, it's more
+
+991
+00:33:59,393 --> 00:34:00,673
+like six months.
+
+992
+00:34:00,272 --> 00:34:03,432
+>> Right.
+
+993
+00:34:00,673 --> 00:34:05,113
+>> So we've constantly underestimated how
+
+994
+00:34:03,432 --> 00:34:06,593
+good they are at catching up. So I
+
+995
+00:34:05,113 --> 00:34:08,393
+think, you know, you guys may be right
+
+996
+00:34:06,593 --> 00:34:10,751
+to take the under on it. What I would
+
+997
+00:34:08,393 --> 00:34:14,112
+say is, look, I think that there is a
+
+998
+00:34:10,751 --> 00:34:17,072
+two to three year window of advantage in
+
+999
+00:34:14,112 --> 00:34:18,792
+having export controls, okay? So I'm not
+
+1000
+00:34:17,072 --> 00:34:20,353
+against them, but I think it's wrong to
+
+1001
+00:34:18,793 --> 00:34:21,833
+view them as a silver bullet. And I
+
+1002
+00:34:20,353 --> 00:34:22,873
+think there's too many people who want
+
+1003
+00:34:21,833 --> 00:34:25,393
+to say, well, if we just have these
+
+1004
+00:34:22,873 --> 00:34:27,353
+export controls, then, you know, it
+
+1005
+00:34:25,393 --> 00:34:28,153
+doesn't matter, then we win. And and
+
+1006
+00:34:27,353 --> 00:34:28,273
+that's not true. That
+
+1007
+00:34:28,152 --> 00:34:30,272
+>> Yeah. That's exactly right.
+
+1008
+00:34:28,273 --> 00:34:33,393
+>> We're still in a competition. Either
+
+1009
+00:34:30,273 --> 00:34:34,512
+party can win. This is a speed bump as
+
+1010
+00:34:33,393 --> 00:34:36,751
+described in the previous
+
+1011
+00:34:34,512 --> 00:34:38,273
+administration. So if it is in fact a
+
+1012
+00:34:36,751 --> 00:34:40,432
+speed bump, okay, it's a short-term
+
+1013
+00:34:38,273 --> 00:34:42,294
+advantage. What we need to do is then
+
+1014
+00:34:40,432 --> 00:34:44,614
+the logical thing to Sachs, would be to
+
+1015
+00:34:42,293 --> 00:34:46,012
+look at what are the things where we're
+
+1016
+00:34:44,614 --> 00:34:48,094
+behind and what are
+
+1017
+00:34:46,012 --> 00:34:49,453
+>> Energy and innovation. We have to
+
+1018
+00:34:48,094 --> 00:34:50,894
+produce the most energy. We have to
+
+1019
+00:34:49,454 --> 00:34:51,533
+produce the most infrastructure.
+
+1020
+00:34:50,893 --> 00:34:53,492
+>> And rare earth.
+
+1021
+00:34:51,532 --> 00:34:55,453
+>> And what just happened in the midterms?
+
+1022
+00:34:53,492 --> 00:34:56,871
+40 out of 41 data center projects got
+
+1023
+00:34:55,454 --> 00:34:56,903
+canceled and the public hate data
+
+1024
+00:34:56,871 --> 00:34:58,253
+centers.
+
+1025
+00:34:56,902 --> 00:34:58,933
+>> Right. So here we are to fight the real
+
+1026
+00:34:58,253 --> 00:35:00,293
+enemy.
+
+1027
+00:34:58,934 --> 00:35:01,214
+>> So there's no there's no infrastructure
+
+1028
+00:35:00,293 --> 00:35:02,574
+being built out. This is a point I've
+
+1029
+00:35:01,213 --> 00:35:05,094
+made many times. It's like, look, if you
+
+1030
+00:35:02,574 --> 00:35:06,974
+want to maximize the balance of compute
+
+1031
+00:35:05,094 --> 00:35:09,173
+between the US and China, the most
+
+1032
+00:35:06,974 --> 00:35:10,814
+important thing we can do is build out
+
+1033
+00:35:09,173 --> 00:35:12,014
+the most compute in the United States.
+
+1034
+00:35:10,813 --> 00:35:13,644
+So I don't really believe these
+
+1035
+00:35:12,014 --> 00:35:14,892
+politicians who in one breath are trying
+
+1036
+00:35:13,644 --> 00:35:16,523
+to shut down all the data center
+
+1037
+00:35:14,891 --> 00:35:18,058
+construction and in the other breath are
+
+1038
+00:35:16,523 --> 00:35:18,394
+saying they don't want China to have the
+
+1039
+00:35:18,059 --> 00:35:19,595
+compute.
+
+1040
+00:35:18,394 --> 00:35:21,081
+>> 100%. Either you're committed to
+
+1041
+00:35:19,594 --> 00:35:23,033
+winning, Sachs, or you're not committed
+
+1042
+00:35:21,081 --> 00:35:25,193
+to winning. And committing to winning
+
+1043
+00:35:23,034 --> 00:35:26,794
+means you can say on one hand, we're not
+
+1044
+00:35:25,193 --> 00:35:29,353
+sending the latest chips there, but then
+
+1045
+00:35:26,793 --> 00:35:31,074
+you have to use those chips here. If you
+
+1046
+00:35:29,353 --> 00:35:32,273
+can't have it both ways. And
+
+1047
+00:35:31,074 --> 00:35:33,713
+>> Yes, of course. Yes. And and actually,
+
+1048
+00:35:32,273 --> 00:35:35,193
+let me let me just make one last point
+
+1049
+00:35:33,713 --> 00:35:37,913
+on this, which is: if you listen
+
+1050
+00:35:35,193 --> 00:35:39,634
+carefully to what Elizabeth Warren says
+
+1051
+00:35:37,914 --> 00:35:41,194
+and other people who are in favor of the
+
+1052
+00:35:39,634 --> 00:35:43,793
+chip export controls from the Biden
+
+1053
+00:35:41,193 --> 00:35:45,954
+administration, what they say is the
+
+1054
+00:35:43,793 --> 00:35:50,033
+purpose of building this lead is to
+
+1055
+00:35:45,954 --> 00:35:52,354
+spend it on AI safety, to spend it on
+
+1056
+00:35:50,034 --> 00:35:54,114
+slowing down or pacing. This is what
+
+1057
+00:35:52,353 --> 00:35:56,513
+Warren just said at a speech at the
+
+1058
+00:35:54,114 --> 00:35:58,713
+Council of Foreign Relations is that we
+
+1059
+00:35:56,514 --> 00:36:01,153
+want to basically take the lead we build
+
+1060
+00:35:58,713 --> 00:36:02,514
+up and then slow down.
+
+1061
+00:36:01,153 --> 00:36:04,353
+>> I don't think she knows what she means
+
+1062
+00:36:02,514 --> 00:36:06,233
+because she's technically incompetent.
+
+1063
+00:36:04,353 --> 00:36:08,114
+Let me just say two things maybe to wrap
+
+1064
+00:36:06,233 --> 00:36:09,873
+this up. The first is tactical, the
+
+1065
+00:36:08,114 --> 00:36:11,193
+second is strategic. The tactical one,
+
+1066
+00:36:09,873 --> 00:36:13,833
+I'll talk about recursive
+
+1067
+00:36:11,193 --> 00:36:16,793
+self-improvement and 8090 as an example.
+
+1068
+00:36:13,833 --> 00:36:19,153
+Jason, there's one metric that I think
+
+1069
+00:36:16,793 --> 00:36:22,114
+is the north star metric of whether you
+
+1070
+00:36:19,153 --> 00:36:24,014
+are on the right curve with respect to
+
+1071
+00:36:22,114 --> 00:36:25,273
+RSI. You know what that metric is?
+
+1072
+00:36:24,014 --> 00:36:27,794
+>> Tell us. Enlighten us.
+
+1073
+00:36:25,273 --> 00:36:30,153
+>> The number of people
+
+1074
+00:36:27,793 --> 00:36:31,153
+that have to support every million
+
+1075
+00:36:30,153 --> 00:36:33,233
+dollar of revenue.
+
+1076
+00:36:31,153 --> 00:36:34,313
+>> Yeah, revenue per employee. Yes, we've
+
+1077
+00:36:33,233 --> 00:36:37,634
+talked about this. Yeah.
+
+1078
+00:36:34,313 --> 00:36:39,433
+>> We see it falling dramatically and being
+
+1079
+00:36:37,634 --> 00:36:41,634
+well under one person per million
+
+1080
+00:36:39,434 --> 00:36:43,153
+dollars
+
+1081
+00:36:41,634 --> 00:36:45,875
+in very short order.
+
+1082
+00:36:43,153 --> 00:36:48,394
+So I, as a normal business person can
+
+1083
+00:36:45,875 --> 00:36:49,875
+deliver a service now that's very
+
+1084
+00:36:48,394 --> 00:36:51,634
+valuable to people and I can do it at
+
+1085
+00:36:49,875 --> 00:36:53,036
+cheaper and cheaper prices, which means
+
+1086
+00:36:51,635 --> 00:36:54,355
+that we can take a lot of that and
+
+1087
+00:36:53,036 --> 00:36:55,916
+reduce the prices for our customers,
+
+1088
+00:36:54,355 --> 00:36:57,755
+which should allow us to grow.
+
+1089
+00:36:55,916 --> 00:36:59,076
+If you hamstrung me in doing that, I'd
+
+1090
+00:36:57,755 --> 00:37:00,435
+be forced to basically take that
+
+1091
+00:36:59,076 --> 00:37:02,195
+business outside the United States and
+
+1092
+00:37:00,436 --> 00:37:04,556
+build it there. And I just don't see the
+
+1093
+00:37:02,195 --> 00:37:06,996
+point of doing that. Why not pay the
+
+1094
+00:37:04,556 --> 00:37:09,956
+people here a really good salary and
+
+1095
+00:37:06,996 --> 00:37:11,836
+help all of these companies thrive
+
+1096
+00:37:09,956 --> 00:37:14,836
+versus going outside. The second thing
+
+1097
+00:37:11,835 --> 00:37:15,915
+I'll say is history will show that at
+
+1098
+00:37:14,835 --> 00:37:17,995
+the end of the day, the Trump
+
+1099
+00:37:15,916 --> 00:37:20,076
+administration and Sachs in that one
+
+1100
+00:37:17,996 --> 00:37:22,556
+year, in that critical year, by not
+
+1101
+00:37:20,076 --> 00:37:25,556
+allowing anything insane to happen
+
+1102
+00:37:22,556 --> 00:37:27,436
+around any of this legislation
+
+1103
+00:37:25,556 --> 00:37:28,155
+essentially democratized AI for the
+
+1104
+00:37:27,436 --> 00:37:29,394
+world.
+
+1105
+00:37:28,155 --> 00:37:30,556
+And I think that's what it'll show
+
+1106
+00:37:29,394 --> 00:37:31,715
+because again,
+
+1107
+00:37:30,556 --> 00:37:33,195
+>> Wow. Big statement.
+
+1108
+00:37:31,715 --> 00:37:35,675
+>> Right now, it's all theater. And if you
+
+1109
+00:37:33,195 --> 00:37:38,155
+just look at these numbers, it's over.
+
+1110
+00:37:35,675 --> 00:37:41,476
+And so thank god, if this legislation
+
+1111
+00:37:38,155 --> 00:37:43,315
+happened a year ago, we would be in a
+
+1112
+00:37:41,476 --> 00:37:44,796
+very different conversation. Now, these
+
+1113
+00:37:43,315 --> 00:37:47,235
+curves exist for the benefit of
+
+1114
+00:37:44,795 --> 00:37:49,035
+everybody and that cannot be undone.
+
+1115
+00:37:47,235 --> 00:37:51,475
+>> Yes, that's right. Yeah, look, I think
+
+1116
+00:37:49,036 --> 00:37:53,556
+it's clearly better to do no legislation
+
+1117
+00:37:51,476 --> 00:37:55,316
+than manifestly harmful legislation. And
+
+1118
+00:37:53,556 --> 00:37:57,355
+so much of what is being talked about
+
+1119
+00:37:55,315 --> 00:37:59,675
+would be harmful and would cause us to
+
+1120
+00:37:57,355 --> 00:38:02,195
+lose to China. And there's a lot of like
+
+1121
+00:37:59,675 --> 00:38:03,476
+willing self-delusion going on. I think
+
+1122
+00:38:02,195 --> 00:38:06,476
+some of the people who want to slow us
+
+1123
+00:38:03,476 --> 00:38:08,675
+down the most are leaning into this chip
+
+1124
+00:38:06,476 --> 00:38:10,394
+scandal the hardest because they're
+
+1125
+00:38:08,675 --> 00:38:12,476
+trying to convince the public, and maybe
+
+1126
+00:38:10,394 --> 00:38:14,195
+themselves, that if we just restrict
+
+1127
+00:38:12,476 --> 00:38:15,394
+chip exports, then we win the AI race
+
+1128
+00:38:14,195 --> 00:38:17,556
+against China, so we can do whatever we
+
+1129
+00:38:15,394 --> 00:38:18,996
+want on regulation and it won't matter.
+
+1130
+00:38:17,556 --> 00:38:22,436
+And I guess again, this is what I'm
+
+1131
+00:38:18,996 --> 00:38:24,836
+saying is that export controls will
+
+1132
+00:38:22,436 --> 00:38:26,635
+help, but they don't win us this AI
+
+1133
+00:38:24,835 --> 00:38:27,995
+race. China's going to figure out ways
+
+1134
+00:38:26,635 --> 00:38:29,756
+around it. They're going to be
+
+1135
+00:38:27,996 --> 00:38:31,619
+completely semiconductor independent by
+
+1136
+00:38:29,755 --> 00:38:32,966
+2030. This according to AEI, which is
+
+1137
+00:38:31,619 --> 00:38:33,352
+pro export controls. And by the way,
+
+1138
+00:38:32,967 --> 00:38:34,844
+there's no
+
+1139
+00:38:33,351 --> 00:38:35,903
+>> They probably already have. If they're
+
+1140
+00:38:34,844 --> 00:38:37,394
+not if they're not [laughter] if they're
+
+1141
+00:38:35,903 --> 00:38:37,588
+not accepting the chips, they already
+
+1142
+00:38:37,394 --> 00:38:38,983
+have.
+
+1143
+00:38:37,588 --> 00:38:40,525
+>> there's no rules set for them. They're
+
+1144
+00:38:38,983 --> 00:38:41,775
+going to do whatever they want in terms
+
+1145
+00:38:40,525 --> 00:38:43,220
+of rules. All right. Chamath, your
+
+1146
+00:38:41,775 --> 00:38:44,712
+revenue per employee is the perfect
+
+1147
+00:38:43,219 --> 00:38:45,963
+segue here because yes, companies are
+
+1148
+00:38:44,713 --> 00:38:47,256
+able to make much more money per
+
+1149
+00:38:45,963 --> 00:38:47,717
+employee and they're able to pay
+
+1150
+00:38:47,255 --> 00:38:48,676
+>> People
+
+1151
+00:38:47,717 --> 00:38:49,836
+>> million dollars of revenue.
+
+1152
+00:38:48,677 --> 00:38:51,317
+>> Yeah, and another way to say that is
+
+1153
+00:38:49,836 --> 00:38:52,797
+revenue per person. If you look at a
+
+1154
+00:38:51,317 --> 00:38:54,996
+company like Microsoft, they're at 4 or
+
+1155
+00:38:52,797 --> 00:38:56,356
+500,000 per employee and they're on
+
+1156
+00:38:54,996 --> 00:38:57,757
+their road to 2 million per employee.
+
+1157
+00:38:56,356 --> 00:38:59,516
+>> Is that productivity? I mean, isn't that
+
+1158
+00:38:57,757 --> 00:39:01,157
+a measure of productivity? It's like the
+
+1159
+00:38:59,516 --> 00:39:01,636
+the revenue that each person can
+
+1160
+00:39:01,157 --> 00:39:01,917
+generate.
+
+1161
+00:39:01,637 --> 00:39:02,197
+>> Sure.
+
+1162
+00:39:01,916 --> 00:39:03,556
+>> Yep.
+
+1163
+00:39:02,197 --> 00:39:04,077
+>> That's incredible. That's great for the
+
+1164
+00:39:03,556 --> 00:39:05,317
+whole economy.
+
+1165
+00:39:04,077 --> 00:39:06,717
+>> It's going to be incredible. You're
+
+1166
+00:39:05,317 --> 00:39:09,117
+going to have static team size. You
+
+1167
+00:39:06,717 --> 00:39:10,277
+don't need to grow your headcount.
+
+1168
+00:39:09,117 --> 00:39:11,957
+>> And it doesn't mean that it has to be
+
+1169
+00:39:10,277 --> 00:39:14,117
+inside of a company. Just just to be
+
+1170
+00:39:11,956 --> 00:39:16,196
+really clear, it means an individual, an
+
+1171
+00:39:14,117 --> 00:39:18,265
+individual person outside of a company
+
+1172
+00:39:16,197 --> 00:39:19,869
+can be productive. They can make income.
+
+1173
+00:39:18,264 --> 00:39:21,657
+>> They can make a million dollars.
+
+1174
+00:39:19,869 --> 00:39:23,260
+>> That's the thing that's I think that's
+
+1175
+00:39:21,657 --> 00:39:25,295
+really important for people to
+
+1176
+00:39:23,260 --> 00:39:27,023
+understand. The tools being in the hands
+
+1177
+00:39:25,295 --> 00:39:28,873
+of the individuals means that the
+
+1178
+00:39:27,023 --> 00:39:30,662
+individuals don't need to be part of a
+
+1179
+00:39:28,873 --> 00:39:32,652
+company or a system to earn money, to
+
+1180
+00:39:30,661 --> 00:39:34,298
+make money. It really democratizes
+
+1181
+00:39:32,652 --> 00:39:35,945
+income generating capability for
+
+1182
+00:39:34,298 --> 00:39:36,967
+everyone. That's what's so important
+
+1183
+00:39:35,945 --> 00:39:38,443
+about the technology.
+
+1184
+00:39:36,967 --> 00:39:40,088
+>> We've seen this. Yes. And by the way,
+
+1185
+00:39:38,443 --> 00:39:41,793
+Freeberg, we've seen this already. If
+
+1186
+00:39:40,088 --> 00:39:42,556
+you look at podcasting, if you look at
+
+1187
+00:39:41,793 --> 00:39:43,876
+YouTubers, Mr. Beast here.
+
+1188
+00:39:42,556 --> 00:39:44,916
+>> Instagram, etc.
+
+1189
+00:39:43,876 --> 00:39:45,596
+>> Onlyfans.
+
+1190
+00:39:44,916 --> 00:39:48,476
+>> Onlyfans.
+
+1191
+00:39:45,597 --> 00:39:50,157
+>> Well, yes, Chamath, your specialty.
+
+1192
+00:39:48,476 --> 00:39:52,516
+Thank you for producing that economy.
+
+1193
+00:39:50,157 --> 00:39:54,717
+But that was all enabled by digital
+
+1194
+00:39:52,516 --> 00:39:56,556
+technology and the internet. It's going
+
+1195
+00:39:54,717 --> 00:39:57,217
+to be more and more independent
+
+1196
+00:39:56,556 --> 00:39:58,196
+millionaires.
+
+1197
+00:39:57,217 --> 00:39:58,677
+>> Orders of magnitude more now. Orders of
+
+1198
+00:39:58,197 --> 00:40:00,197
+magnitude.
+
+1199
+00:39:58,677 --> 00:40:02,557
+>> Of course. This is like intelligence,
+
+1200
+00:40:00,197 --> 00:40:04,916
+not just bandwidth and distribution.
+
+1201
+00:40:02,556 --> 00:40:07,516
+>> And unemployment is still at near
+
+1202
+00:40:04,916 --> 00:40:09,170
+historic lows of 4.1, 4.2%.
+
+1203
+00:40:07,516 --> 00:40:10,059
+>> 50, 60 year low. It's a 60 record low
+
+1204
+00:40:09,170 --> 00:40:12,157
+for our lifetime.
+
+1205
+00:40:10,059 --> 00:40:12,985
+>> 60 year low for new unemployment claims.
+
+1206
+00:40:12,157 --> 00:40:14,701
+>> So much winning.
+
+1207
+00:40:12,985 --> 00:40:16,800
+>> Right. So we're at full employment
+
+1208
+00:40:14,702 --> 00:40:18,395
+basically, and the revenue per employee
+
+1209
+00:40:16,800 --> 00:40:19,118
+just keeps going up. That's what you
+
+1210
+00:40:18,394 --> 00:40:20,418
+want in an economy.
+
+1211
+00:40:19,117 --> 00:40:21,333
+>> That's called winning, folks. Like,
+
+1212
+00:40:20,418 --> 00:40:22,971
+let's just keep winning.
+
+1213
+00:40:21,333 --> 00:40:24,416
+>> That represents not just rising revenue
+
+1214
+00:40:22,971 --> 00:40:26,054
+per employee, but rising incomes and
+
+1215
+00:40:24,416 --> 00:40:27,457
+rising standards of living for everyone.
+
+1216
+00:40:26,054 --> 00:40:30,416
+>> No, but we've got we do have we do have
+
+1217
+00:40:27,456 --> 00:40:31,936
+a fundamental wage growth and inflation
+
+1218
+00:40:30,416 --> 00:40:33,096
+challenge where people can't afford
+
+1219
+00:40:31,936 --> 00:40:33,976
+stuff and they're not earning enough to
+
+1220
+00:40:33,097 --> 00:40:34,857
+pay for stuff and that
+
+1221
+00:40:33,976 --> 00:40:36,856
+>> Well, which we're going to get to in
+
+1222
+00:40:34,856 --> 00:40:38,976
+this next story. Just now, uh New York
+
+1223
+00:40:36,856 --> 00:40:41,297
+City passed the delivery protection act
+
+1224
+00:40:38,976 --> 00:40:43,536
+today as we're taping and they've become
+
+1225
+00:40:41,297 --> 00:40:46,217
+the first American city to regulate
+
+1226
+00:40:43,536 --> 00:40:47,856
+Amazon's controversial
+
+1227
+00:40:46,217 --> 00:40:50,557
+delivery operations.
+
+1228
+00:40:47,856 --> 00:40:54,117
+This was backed by Mandami, the
+
+1229
+00:40:50,557 --> 00:40:56,277
+Teamsters Union, and of course, the DSA.
+
+1230
+00:40:54,117 --> 00:40:58,958
+Obviously, Amazon is opposed to this and
+
+1231
+00:40:56,277 --> 00:40:59,917
+making all kinds of uh threats to leave
+
+1232
+00:40:58,958 --> 00:41:01,878
+the city.
+
+1233
+00:40:59,918 --> 00:41:04,117
+Uh the bill tightens how Amazon is
+
+1234
+00:41:01,878 --> 00:41:06,398
+allowed to use what's called DSPs. Those
+
+1235
+00:41:04,117 --> 00:41:08,597
+are delivery service partners. They're
+
+1236
+00:41:06,398 --> 00:41:10,518
+subcontractors that deliver Amazon
+
+1237
+00:41:08,597 --> 00:41:12,597
+packages. There's about 40 of them in
+
+1238
+00:41:10,518 --> 00:41:14,157
+New York. There's 4,500 across the
+
+1239
+00:41:12,597 --> 00:41:17,317
+country according to some reports I've
+
+1240
+00:41:14,157 --> 00:41:19,757
+read. And Amazon started this program in
+
+1241
+00:41:17,318 --> 00:41:21,118
+2018. They say they did it to meet
+
+1242
+00:41:19,757 --> 00:41:23,038
+surging demand.
+
+1243
+00:41:21,117 --> 00:41:25,597
+It's pretty obvious there are other
+
+1244
+00:41:23,038 --> 00:41:28,798
+advantages to using this program, like
+
+1245
+00:41:25,597 --> 00:41:31,557
+they are no longer responsible or it
+
+1246
+00:41:28,797 --> 00:41:33,737
+shields them from accidents that happen.
+
+1247
+00:41:31,557 --> 00:41:35,898
+It also curtails unions. We'll get into
+
+1248
+00:41:33,737 --> 00:41:37,937
+that as well. New York City lawmakers
+
+1249
+00:41:35,898 --> 00:41:39,938
+believe Amazon's current model, the DSP
+
+1250
+00:41:37,938 --> 00:41:41,978
+model, allows it to control and exploit
+
+1251
+00:41:39,938 --> 00:41:44,617
+these DSPs without assuming liability
+
+1252
+00:41:41,978 --> 00:41:47,057
+for safety or legal issues. So the new
+
+1253
+00:41:44,617 --> 00:41:49,657
+bill would require that DSPs have
+
+1254
+00:41:47,057 --> 00:41:51,777
+genuine independence from Amazon. The
+
+1255
+00:41:49,657 --> 00:41:53,938
+DSPs would face new licensing and safety
+
+1256
+00:41:51,777 --> 00:41:55,817
+requirements. They're got a terrible
+
+1257
+00:41:53,938 --> 00:41:58,518
+track record, these DSPs, in terms of
+
+1258
+00:41:55,818 --> 00:42:00,338
+safety when compared to other services.
+
+1259
+00:41:58,518 --> 00:42:02,137
+And they have to be certified annually.
+
+1260
+00:42:00,338 --> 00:42:04,458
+Amazon can no longer set their routes.
+
+1261
+00:42:02,137 --> 00:42:06,498
+Right now, Amazon sets the routes. And
+
+1262
+00:42:04,458 --> 00:42:08,338
+they won't be able to monitor individual
+
+1263
+00:42:06,498 --> 00:42:10,137
+drivers, uh which is a key part to the
+
+1264
+00:42:08,338 --> 00:42:11,258
+DSP network. They get to pick the
+
+1265
+00:42:10,137 --> 00:42:12,498
+routes, they get to put them in their
+
+1266
+00:42:11,257 --> 00:42:15,097
+uniforms, they have to drive their
+
+1267
+00:42:12,498 --> 00:42:17,458
+trucks, all of that. Amazon says if the
+
+1268
+00:42:15,097 --> 00:42:20,297
+bill passes, they will stop operating
+
+1269
+00:42:17,458 --> 00:42:22,018
+within New York City, which means $5
+
+1270
+00:42:20,297 --> 00:42:24,657
+more per delivery, slower delivery
+
+1271
+00:42:22,018 --> 00:42:25,697
+times, uh 5,000 blue-collar delivery
+
+1272
+00:42:24,657 --> 00:42:27,257
+jobs at risk.
+
+1273
+00:42:25,697 --> 00:42:29,297
+>> Jason, what is this issue about?
+
+1274
+00:42:27,257 --> 00:42:30,977
+>> Oh, what is this about? Uh well,
+
+1275
+00:42:29,297 --> 00:42:33,097
+>> The person that's listening or watching
+
+1276
+00:42:30,978 --> 00:42:35,858
+this, why should I care?
+
+1277
+00:42:33,097 --> 00:42:38,297
+>> Um yeah, so well, Friedberg, you just
+
+1278
+00:42:35,858 --> 00:42:39,858
+interviewed Andy Jassy, uh an interview
+
+1279
+00:42:38,297 --> 00:42:41,457
+I would have loved to have been invited
+
+1280
+00:42:39,858 --> 00:42:43,338
+to, but I think maybe my take is a
+
+1281
+00:42:41,458 --> 00:42:44,697
+little too spicy for Andy Jassy to
+
+1282
+00:42:43,338 --> 00:42:46,418
+handle my questions.
+
+1283
+00:42:44,697 --> 00:42:48,177
+But uh Friedberg, you asked him a couple
+
+1284
+00:42:46,418 --> 00:42:49,538
+of great softball questions. What what
+
+1285
+00:42:48,177 --> 00:42:50,777
+are you what's your take?
+
+1286
+00:42:49,538 --> 00:42:52,199
+>> Yeah, once you learn to be a good
+
+1287
+00:42:50,777 --> 00:42:54,599
+interviewer, you'll start get invited to
+
+1288
+00:42:52,199 --> 00:42:55,879
+more interviews. So I'll I'll, you know,
+
+1289
+00:42:54,599 --> 00:42:56,599
+I'll coach you, bro. Like we'll do some
+
+1290
+00:42:55,880 --> 00:42:57,920
+coaching sessions.
+
+1291
+00:42:56,599 --> 00:42:59,319
+>> Absolutely. Absolutely, absolutely. But
+
+1292
+00:42:57,920 --> 00:43:00,680
+when you gave him the softball question
+
+1293
+00:42:59,320 --> 00:43:02,880
+about this, uh describe his
+
+1294
+00:43:00,679 --> 00:43:04,679
+>> You mean when I asked him? Yeah, like
+
+1295
+00:43:02,880 --> 00:43:06,480
+rather than insult him? Yeah, it went
+
+1296
+00:43:04,679 --> 00:43:08,119
+great. I mean, he uh he did a good job
+
+1297
+00:43:06,480 --> 00:43:11,480
+sharing his
+
+1298
+00:43:08,119 --> 00:43:11,480
+sharing his view.
+
+1299
+00:43:13,079 --> 00:43:16,019
+>> No, but guys, can somebody explain to me
+
+1300
+00:43:15,000 --> 00:43:17,760
+cuz I don't use Amazon, but
+
+1301
+00:43:16,019 --> 00:43:18,800
+>> Well, let Friedberg do it and then I'll
+
+1302
+00:43:17,760 --> 00:43:20,600
+I'll give you my take, yeah.
+
+1303
+00:43:18,800 --> 00:43:22,393
+>> Why is this important? Why should we
+
+1304
+00:43:20,599 --> 00:43:23,319
+care? What is this a microcosm of?
+
+1305
+00:43:22,393 --> 00:43:25,199
+>> Because it's well, so it's going to make
+
+1306
+00:43:23,320 --> 00:43:26,720
+things more expensive for consumers
+
+1307
+00:43:25,199 --> 00:43:28,319
+because it's the government saying this
+
+1308
+00:43:26,719 --> 00:43:30,639
+kind of free system where people sort of
+
+1309
+00:43:28,320 --> 00:43:32,039
+like Uber drivers, DoorDash drivers they
+
+1310
+00:43:30,639 --> 00:43:33,359
+get to choose the hours they want to
+
+1311
+00:43:32,039 --> 00:43:34,519
+work, they get to choose the routes they
+
+1312
+00:43:33,360 --> 00:43:36,000
+want to take, they get to choose the
+
+1313
+00:43:34,519 --> 00:43:38,280
+deliveries they want to do.
+
+1314
+00:43:36,000 --> 00:43:39,599
+It creates a off-on schedule for them.
+
+1315
+00:43:38,280 --> 00:43:40,932
+It gives them a lot more freedom and
+
+1316
+00:43:39,599 --> 00:43:40,972
+flexibility. So this idea of kind of
+
+1317
+00:43:40,932 --> 00:43:42,360
+having
+
+1318
+00:43:40,972 --> 00:43:42,920
+>> Okay, so you're saying Wait, sorry, hold
+
+1319
+00:43:42,360 --> 00:43:43,000
+on. Let me just
+
+1320
+00:43:42,920 --> 00:43:44,760
+>> Yeah.
+
+1321
+00:43:43,000 --> 00:43:48,679
+>> You're saying
+
+1322
+00:43:44,760 --> 00:43:50,400
+Mayor Mom Danni and the left-leaning
+
+1323
+00:43:48,679 --> 00:43:53,279
+folks that are elected, the defenders of
+
+1324
+00:43:50,400 --> 00:43:55,320
+the poor are actually going to hurt the
+
+1325
+00:43:53,280 --> 00:43:56,543
+poor with this law?
+
+1326
+00:43:55,320 --> 00:43:57,992
+>> Delivery costs are going to go up.
+
+1327
+00:43:56,543 --> 00:43:59,398
+>> Well, then then they should they should
+
+1328
+00:43:57,992 --> 00:44:00,711
+pass the law and you should measure it.
+
+1329
+00:43:59,398 --> 00:44:00,803
+Shouldn't it's I guess what I'm saying
+
+1330
+00:44:00,711 --> 00:44:02,119
+is
+
+1331
+00:44:00,802 --> 00:44:02,920
+>> Yeah. And that's what's going to happen.
+
+1332
+00:44:02,119 --> 00:44:05,014
+It's a
+
+1333
+00:44:02,920 --> 00:44:07,032
+it's a around find out moment.
+
+1334
+00:44:05,014 --> 00:44:09,438
+>> No, no. Let me explain to you what's
+
+1335
+00:44:07,032 --> 00:44:10,059
+actually happening here. In this case,
+
+1336
+00:44:09,438 --> 00:44:12,465
+Amazon is
+
+1337
+00:44:10,059 --> 00:44:13,085
+>> And there's 5,000 of these people in New
+
+1338
+00:44:12,465 --> 00:44:15,181
+York City.
+
+1339
+00:44:13,085 --> 00:44:17,199
+>> Amazon is explicitly using this
+
+1340
+00:44:15,181 --> 00:44:19,837
+loophole, DSPs, in order to not be
+
+1341
+00:44:17,199 --> 00:44:22,553
+responsible for the number of accidents
+
+1342
+00:44:19,838 --> 00:44:25,300
+and injuries which these individuals are
+
+1343
+00:44:22,554 --> 00:44:27,340
+having. They have a bunch of on the job
+
+1344
+00:44:25,300 --> 00:44:29,980
+injuries. In fact, the injuries for
+
+1345
+00:44:27,340 --> 00:44:33,140
+people who are DSP drivers is two and a
+
+1346
+00:44:29,980 --> 00:44:34,940
+half times what the industry averages.
+
+1347
+00:44:33,139 --> 00:44:37,460
+Additionally, these are incredibly
+
+1348
+00:44:34,940 --> 00:44:39,740
+dangerous these drivers because they are
+
+1349
+00:44:37,460 --> 00:44:41,780
+put under significant pressure by these
+
+1350
+00:44:39,739 --> 00:44:44,059
+small businesses. So the reason Amazon
+
+1351
+00:44:41,780 --> 00:44:45,780
+created this program is not to support
+
+1352
+00:44:44,059 --> 00:44:48,019
+entrepreneurship, it's to shield
+
+1353
+00:44:45,780 --> 00:44:50,540
+themselves from the liability when these
+
+1354
+00:44:48,019 --> 00:44:51,980
+drivers get in accidents. And this isn't
+
+1355
+00:44:50,539 --> 00:44:54,099
+a new phenomenon.
+
+1356
+00:44:51,980 --> 00:44:57,081
+Back in 2013, Joy Covey, she was
+
+1357
+00:44:54,099 --> 00:44:58,480
+Amazon's ever CFO. And she was taken
+
+1358
+00:44:57,081 --> 00:44:59,601
+out, uh she was out on a bike ride in
+
+1359
+00:44:58,481 --> 00:44:59,665
+San Francisco, if you guys remember
+
+1360
+00:44:59,601 --> 00:45:01,041
+this.
+
+1361
+00:44:59,664 --> 00:45:01,521
+>> I remember. No, it was Woodside. She
+
+1362
+00:45:01,041 --> 00:45:04,801
+died in Woodside.
+
+1363
+00:45:01,521 --> 00:45:06,601
+>> Yeah, in a delivery van and Amazon
+
+1364
+00:45:04,800 --> 00:45:08,721
+a contractor working for Amazon killed
+
+1365
+00:45:06,601 --> 00:45:12,681
+her. She was 50 years old. That was the
+
+1366
+00:45:08,721 --> 00:45:14,760
+start of this strategy of hey, we're
+
+1367
+00:45:12,681 --> 00:45:16,121
+going to have a delivery network and
+
+1368
+00:45:14,760 --> 00:45:16,621
+we're going to have low-cost
+
+1369
+00:45:16,121 --> 00:45:18,320
+contractors.
+
+1370
+00:45:16,621 --> 00:45:20,800
+>> This is the first time I heard this. Joy
+
+1371
+00:45:18,320 --> 00:45:23,800
+was actually killed by an Amazon truck?
+
+1372
+00:45:20,800 --> 00:45:25,760
+>> It was a contractor working for Amazon.
+
+1373
+00:45:23,800 --> 00:45:27,681
+And this is even before they formalized
+
+1374
+00:45:25,760 --> 00:45:28,641
+it with the DSP. Yes, it's it's quite
+
+1375
+00:45:27,681 --> 00:45:29,320
+ironic and tragic.
+
+1376
+00:45:28,641 --> 00:45:31,041
+>> And what do you think would be
+
+1377
+00:45:29,320 --> 00:45:31,960
+different? So you're saying if Amazon
+
+1378
+00:45:31,041 --> 00:45:33,641
+>> ProPublica. Yeah, let me finish.
+
+1379
+00:45:31,960 --> 00:45:35,760
+>> uh employed the delivery driver, they
+
+1380
+00:45:33,641 --> 00:45:36,481
+would be responsible for the accident?
+
+1381
+00:45:35,760 --> 00:45:38,240
+Uh-huh.
+
+1382
+00:45:36,481 --> 00:45:40,561
+>> So
+
+1383
+00:45:38,240 --> 00:45:42,760
+what they're trying to do, Amazon, by
+
+1384
+00:45:40,561 --> 00:45:44,401
+having this, according to ProPublica and
+
+1385
+00:45:42,760 --> 00:45:46,400
+a bunch of research that's been done on
+
+1386
+00:45:44,400 --> 00:45:48,400
+this by Harvard and a bunch of studies,
+
+1387
+00:45:46,400 --> 00:45:51,640
+they're trying to save 15 cents to $2
+
+1388
+00:45:48,400 --> 00:45:54,400
+per order of deliveries for us.
+
+1389
+00:45:51,641 --> 00:45:57,201
+Now, what they what the survey found is
+
+1390
+00:45:54,400 --> 00:46:00,240
+that these drivers
+
+1391
+00:45:57,201 --> 00:46:02,840
+are full-time for Amazon. They wear
+
+1392
+00:46:00,240 --> 00:46:05,601
+Amazon uniforms, but they don't get the
+
+1393
+00:46:02,840 --> 00:46:08,601
+benefit of being an Amazon worker and
+
+1394
+00:46:05,601 --> 00:46:12,161
+they are shielded from this liability.
+
+1395
+00:46:08,601 --> 00:46:14,921
+Amazon is. So, you know, if these are in
+
+1396
+00:46:12,161 --> 00:46:17,081
+fact independent businesses, then the
+
+1397
+00:46:14,920 --> 00:46:18,480
+people who are working for them wouldn't
+
+1398
+00:46:17,081 --> 00:46:19,721
+have to wear the uniforms. They would
+
+1399
+00:46:18,481 --> 00:46:21,321
+pick their routes and they would be able
+
+1400
+00:46:19,721 --> 00:46:24,360
+to pick who they work for. So they like
+
+1401
+00:46:21,320 --> 00:46:25,840
+to bring up the Uber DoorDash analogy.
+
+1402
+00:46:24,360 --> 00:46:28,320
+Those people
+
+1403
+00:46:25,840 --> 00:46:30,360
+those people can pick what hours they
+
+1404
+00:46:28,320 --> 00:46:31,960
+work. They don't have to wear a uniform.
+
+1405
+00:46:30,360 --> 00:46:33,440
+I remember seeing this up close and and
+
+1406
+00:46:31,960 --> 00:46:34,920
+personal 10 years ago when Travis was
+
+1407
+00:46:33,440 --> 00:46:36,040
+running Uber. And I was like, hey, why
+
+1408
+00:46:34,920 --> 00:46:37,600
+don't they wear Uber shirts? He's like,
+
+1409
+00:46:36,041 --> 00:46:40,081
+well, because they don't work for us.
+
+1410
+00:46:37,601 --> 00:46:42,800
+They're independent contractors, right?
+
+1411
+00:46:40,081 --> 00:46:45,121
+And and what this the reason why this is
+
+1412
+00:46:42,800 --> 00:46:46,081
+all important isn't just safety,
+
+1413
+00:46:45,121 --> 00:46:47,021
+Chamath, because you're saying, why
+
+1414
+00:46:46,081 --> 00:46:48,561
+should I care?
+
+1415
+00:46:47,021 --> 00:46:52,201
+These drivers are dangerous. They're put
+
+1416
+00:46:48,561 --> 00:46:54,721
+under ungodly expectations. And this is
+
+1417
+00:46:52,201 --> 00:46:58,041
+all so they can save a dollar a package.
+
+1418
+00:46:54,721 --> 00:47:00,083
+This is what Amazon's goal is. Amazon is
+
+1419
+00:46:58,041 --> 00:47:01,882
+reason that Mandami is going to win this
+
+1420
+00:47:00,083 --> 00:47:04,001
+argument. He's the reason the Democrats
+
+1421
+00:47:01,882 --> 00:47:06,402
+are going to win because they are
+
+1422
+00:47:04,001 --> 00:47:08,402
+inspiring people to hate capitalism.
+
+1423
+00:47:06,402 --> 00:47:10,481
+This is crony capitalism. In addition to
+
+1424
+00:47:08,402 --> 00:47:13,242
+making it more dangerous, they're taking
+
+1425
+00:47:10,481 --> 00:47:14,802
+the Amazon experience where we love
+
+1426
+00:47:13,242 --> 00:47:17,202
+Amazon. I'm a shareholder of Amazon.
+
+1427
+00:47:14,802 --> 00:47:18,481
+I've been day one with Amazon since the
+
+1428
+00:47:17,202 --> 00:47:20,762
+beginning.
+
+1429
+00:47:18,481 --> 00:47:22,041
+These people should be able to move up
+
+1430
+00:47:20,762 --> 00:47:23,481
+in the organization. They should be
+
+1431
+00:47:22,041 --> 00:47:26,721
+Amazon employees. They should get all
+
+1432
+00:47:23,481 --> 00:47:29,322
+those benefits. But instead, they take
+
+1433
+00:47:26,722 --> 00:47:33,482
+these, you know, employees and they make
+
+1434
+00:47:29,322 --> 00:47:34,882
+them into just commodities to be abused.
+
+1435
+00:47:33,481 --> 00:47:36,282
+And that's what's truly unfair about
+
+1436
+00:47:34,882 --> 00:47:37,762
+this. These people should get to have
+
+1437
+00:47:36,282 --> 00:47:40,162
+Amazon stock. They should get to have
+
+1438
+00:47:37,762 --> 00:47:42,242
+Amazon benefits. And who cares if it
+
+1439
+00:47:40,161 --> 00:47:44,721
+costs a dollar more per package? It's
+
+1440
+00:47:42,242 --> 00:47:46,937
+already the cheapest solution there.
+
+1441
+00:47:44,722 --> 00:47:48,950
+Amazon is the reason people are turning
+
+1442
+00:47:46,936 --> 00:47:49,554
+to socialism. Andy Jassy is creating
+
+1443
+00:47:48,949 --> 00:47:51,165
+socialism.
+
+1444
+00:47:49,554 --> 00:47:51,836
+>> Can I Can I defend Amazon? Okay.
+
+1445
+00:47:51,166 --> 00:47:53,715
+>> Not Mandami.
+
+1446
+00:47:51,835 --> 00:47:55,521
+>> Let me just give the mathematical
+
+1447
+00:47:53,715 --> 00:47:57,722
+defense of Amazon.
+
+1448
+00:47:55,521 --> 00:48:00,442
+I suspect that they see that the costs
+
+1449
+00:47:57,722 --> 00:48:03,162
+are correlated to churn for Amazon Prime
+
+1450
+00:48:00,442 --> 00:48:05,481
+and for deliveries, which probably has a
+
+1451
+00:48:03,161 --> 00:48:07,001
+bigger net negative economic effect if
+
+1452
+00:48:05,481 --> 00:48:08,641
+there's less people buying in general.
+
+1453
+00:48:07,001 --> 00:48:09,721
+That's probably why they're doing this.
+
+1454
+00:48:08,641 --> 00:48:11,082
+Is that why?
+
+1455
+00:48:09,722 --> 00:48:13,017
+>> They want to shield themselves from
+
+1456
+00:48:11,083 --> 00:48:13,122
+safety, from the liability. And people
+
+1457
+00:48:13,016 --> 00:48:14,402
+are getting
+
+1458
+00:48:13,121 --> 00:48:15,761
+>> Oh, but you're saying it in the most
+
+1459
+00:48:14,402 --> 00:48:17,121
+negative way possible. I guess what I'm
+
+1460
+00:48:15,762 --> 00:48:18,542
+just saying is I don't understand this
+
+1461
+00:48:17,121 --> 00:48:20,701
+issue well. I don't have a point of view
+
+1462
+00:48:18,541 --> 00:48:22,741
+except to say if governments want to
+
+1463
+00:48:20,702 --> 00:48:25,022
+pass rules, they should. But we should
+
+1464
+00:48:22,742 --> 00:48:26,583
+be able to also measure what happened
+
+1465
+00:48:25,021 --> 00:48:28,342
+before and what happens after and hold
+
+1466
+00:48:26,583 --> 00:48:31,782
+people accountable for bad decisions.
+
+1467
+00:48:28,342 --> 00:48:33,541
+>> Yeah. I mean, at this point, they should
+
+1468
+00:48:31,782 --> 00:48:36,461
+This is such a missed opportunity too
+
+1469
+00:48:33,541 --> 00:48:39,021
+for Amazon. I love this company. Like
+
+1470
+00:48:36,461 --> 00:48:40,661
+those employees who bring your package
+
+1471
+00:48:39,021 --> 00:48:41,916
+to you, like that should be employees of
+
+1472
+00:48:40,661 --> 00:48:43,109
+Amazon. This should be like Starbucks
+
+1473
+00:48:41,916 --> 00:48:44,304
+making a barista at outsource. No, you
+
+1474
+00:48:43,110 --> 00:48:44,900
+were to cut yourself out of the thing.
+
+1475
+00:48:44,304 --> 00:48:46,094
+So shut the up,
+
+1476
+00:48:44,900 --> 00:48:47,288
+>> So I totally disagree. Yeah. Okay. Well,
+
+1477
+00:48:46,094 --> 00:48:48,662
+you've done your rant. Are you going to
+
+1478
+00:48:47,288 --> 00:48:49,782
+rant a second time or third time? Like
+
+1479
+00:48:48,661 --> 00:48:51,141
+how much ranting are you doing? You're
+
+1480
+00:48:49,782 --> 00:48:52,461
+going to do 18 minutes of just you
+
+1481
+00:48:51,141 --> 00:48:53,781
+ranting on Amazon because you weren't
+
+1482
+00:48:52,461 --> 00:48:55,541
+invited to a interview because
+
+1483
+00:48:53,782 --> 00:48:56,742
+no one wants to have you on because you
+
+1484
+00:48:55,541 --> 00:48:58,621
+don't shut the up when you do an
+
+1485
+00:48:56,742 --> 00:49:00,260
+interview and all you do is attack the
+
+1486
+00:48:58,621 --> 00:49:00,466
+people you're interviewing and you just
+
+1487
+00:49:00,260 --> 00:49:01,601
+like
+
+1488
+00:49:00,467 --> 00:49:02,273
+>> This is why I wasn't invited.
+
+1489
+00:49:01,601 --> 00:49:03,819
+>> MSDNC
+
+1490
+00:49:02,273 --> 00:49:04,903
+>> This is why I wasn't invited, because I
+
+1491
+00:49:03,820 --> 00:49:06,554
+asked him a hard question.
+
+1492
+00:49:04,903 --> 00:49:06,811
+>> Now you're doing the MSDNC monologue. Go
+
+1493
+00:49:06,554 --> 00:49:07,173
+ahead.
+
+1494
+00:49:06,811 --> 00:49:08,864
+>> Popcorn.
+
+1495
+00:49:07,172 --> 00:49:09,383
+>> Rant on, you socialist, commie
+
+1496
+00:49:08,864 --> 00:49:10,384
+Go ahead.
+
+1497
+00:49:09,384 --> 00:49:11,864
+>> It's not social communism.
+
+1498
+00:49:10,384 --> 00:49:12,684
+>> Commie one day and I'm a capitalist the
+
+1499
+00:49:11,864 --> 00:49:14,344
+next day. Whatever suits the ratings.
+
+1500
+00:49:12,684 --> 00:49:15,344
+>> No, it's crony capitalism. It's crony
+
+1501
+00:49:14,344 --> 00:49:16,824
+capitalism.
+
+1502
+00:49:15,344 --> 00:49:17,344
+>> He's just calling balls and strikes.
+
+1503
+00:49:16,824 --> 00:49:19,503
+He's being a
+
+1504
+00:49:17,344 --> 00:49:19,903
+>> Exactly. Thank you, Sacks. Balls and
+
+1505
+00:49:19,503 --> 00:49:20,423
+strikes.
+
+1506
+00:49:19,903 --> 00:49:21,143
+>> Yeah, right.
+
+1507
+00:49:20,423 --> 00:49:22,344
+>> Keep this in.
+
+1508
+00:49:21,143 --> 00:49:23,903
+>> You weren't invited on the
+
+1509
+00:49:22,344 --> 00:49:25,063
+interview and now you got your butt hurt
+
+1510
+00:49:23,903 --> 00:49:26,023
+about it and so suddenly you're a
+
+1511
+00:49:25,063 --> 00:49:28,123
+communist.
+
+1512
+00:49:26,023 --> 00:49:29,688
+>> Fact, 11 Oh, he left the show.
+
+1513
+00:49:28,123 --> 00:49:31,204
+>> Communist Calacanis because he wasn't
+
+1514
+00:49:29,688 --> 00:49:32,769
+invited on, because he doesn't shut the
+
+1515
+00:49:31,204 --> 00:49:34,139
+ up when he does interviews and all
+
+1516
+00:49:32,769 --> 00:49:35,605
+he does is insult the interviewee.
+
+1517
+00:49:34,139 --> 00:49:36,291
+>> No, it's called asking a hard question
+
+1518
+00:49:35,606 --> 00:49:37,612
+and following up.
+
+1519
+00:49:36,291 --> 00:49:38,932
+>> It's okay, bro. It's okay. No one wants
+
+1520
+00:49:37,612 --> 00:49:40,497
+to come to the Calacanis
+
+1521
+00:49:38,931 --> 00:49:41,977
+interview where they just get
+
+1522
+00:49:40,496 --> 00:49:42,583
+insulted for half an hour. It's not fun
+
+1523
+00:49:41,978 --> 00:49:43,894
+for anyone, bro.
+
+1524
+00:49:42,583 --> 00:49:45,458
+>> No, it's not an insult. I would have
+
+1525
+00:49:43,894 --> 00:49:45,610
+asked him a hard question and he's a big
+
+1526
+00:49:45,458 --> 00:49:47,123
+boy.
+
+1527
+00:49:45,610 --> 00:49:48,587
+>> Bro, I stopped listening to this when
+
+1528
+00:49:47,123 --> 00:49:50,252
+you got on your soapbox. You stopped
+
+1529
+00:49:48,588 --> 00:49:51,716
+being a moderator and you started being
+
+1530
+00:49:50,253 --> 00:49:52,724
+the crazy person in the town square
+
+1531
+00:49:51,715 --> 00:49:54,403
+who's up on the soapbox.
+
+1532
+00:49:52,724 --> 00:49:55,844
+>> I can give my opinion on the show. I can
+
+1533
+00:49:54,403 --> 00:49:57,844
+moderate. I can do both. All right.
+
+1534
+00:49:55,844 --> 00:50:00,324
+Warren Buffett's will was made public
+
+1535
+00:49:57,844 --> 00:50:01,884
+and people are having strong reactions
+
+1536
+00:50:00,324 --> 00:50:04,403
+to it. Here's the breakdown in
+
+1537
+00:50:01,884 --> 00:50:06,764
+descending order. 99.9%
+
+1538
+00:50:04,403 --> 00:50:08,844
+of his $160 billion fortune will be
+
+1539
+00:50:06,764 --> 00:50:11,764
+dispersed by his kids to various
+
+1540
+00:50:08,844 --> 00:50:15,124
+charities and NGOs over the next decade.
+
+1541
+00:50:11,764 --> 00:50:16,923
+As for the other 0.1%,
+
+1542
+00:50:15,123 --> 00:50:22,123
+his wife, [laughter]
+
+1543
+00:50:16,923 --> 00:50:23,684
+his wife gets $100 million of his $160
+
+1544
+00:50:22,123 --> 00:50:25,803
+billion fortune. She doesn't even get a
+
+1545
+00:50:23,684 --> 00:50:27,804
+billion. Not a billion six, not 1%, she
+
+1546
+00:50:25,804 --> 00:50:30,564
+gets 0.1%.
+
+1547
+00:50:27,804 --> 00:50:33,164
+Wow. His three kids get a whopping $20
+
+1548
+00:50:30,563 --> 00:50:36,803
+million each. His long-term assistant
+
+1549
+00:50:33,164 --> 00:50:39,524
+gets a whopping $3 million. Longtime CFO
+
+1550
+00:50:36,804 --> 00:50:41,523
+gets 2 million. His nine grandchildren
+
+1551
+00:50:39,523 --> 00:50:44,043
+get 500k each. I think that pays for
+
+1552
+00:50:41,523 --> 00:50:46,163
+half of their college. All Berkshire
+
+1553
+00:50:44,043 --> 00:50:48,844
+employees who have worked there for six
+
+1554
+00:50:46,164 --> 00:50:50,764
+months or more get at least 100k. More
+
+1555
+00:50:48,844 --> 00:50:52,764
+senior people obviously get more. All
+
+1556
+00:50:50,764 --> 00:50:55,724
+the cash to his family, friends, and
+
+1557
+00:50:52,764 --> 00:50:59,524
+coworkers adds up to just 0.14% of his
+
+1558
+00:50:55,724 --> 00:51:01,724
+wealth. This seems shockingly low and
+
+1559
+00:50:59,523 --> 00:51:05,964
+bizarre.
+
+1560
+00:51:01,724 --> 00:51:06,885
+Yeah, Chamath, Sacks, help me out here.
+
+1561
+00:51:05,965 --> 00:51:10,045
+What are your thoughts here?
+
+1562
+00:51:06,885 --> 00:51:11,685
+>> Well, I I started to intimate that I
+
+1563
+00:51:10,045 --> 00:51:13,724
+thought something was a little bit off
+
+1564
+00:51:11,684 --> 00:51:15,724
+when we first discussed it in the sense
+
+1565
+00:51:13,724 --> 00:51:17,764
+that, you know, Buffett made all these
+
+1566
+00:51:15,724 --> 00:51:21,244
+left-wing contributions and he cared
+
+1567
+00:51:17,764 --> 00:51:23,644
+enormously about his portrayal in the
+
+1568
+00:51:21,244 --> 00:51:25,605
+mainstream media or the left-wing media.
+
+1569
+00:51:23,644 --> 00:51:27,764
+And it seems like he was giving a lot of
+
+1570
+00:51:25,605 --> 00:51:29,605
+these donations so that either they
+
+1571
+00:51:27,764 --> 00:51:31,764
+would leave him alone during his life or
+
+1572
+00:51:29,605 --> 00:51:35,085
+that he would again get all of this
+
+1573
+00:51:31,764 --> 00:51:37,684
+favorable coverage. And this is like, I
+
+1574
+00:51:35,085 --> 00:51:39,545
+think the final version of this where he
+
+1575
+00:51:37,684 --> 00:51:40,945
+leaks his will. I mean, apparently like
+
+1576
+00:51:39,545 --> 00:51:43,144
+you don't have to disclose your will. It
+
+1577
+00:51:40,945 --> 00:51:45,865
+was leaked. And I guess he thought this
+
+1578
+00:51:43,144 --> 00:51:47,304
+would make him look good. But I think to
+
+1579
+00:51:45,864 --> 00:51:50,144
+a lot of people looking at it, they're
+
+1580
+00:51:47,304 --> 00:51:52,464
+like, this is just kind of weird that I
+
+1581
+00:51:50,144 --> 00:51:56,625
+mean, 500k for each grandchild when
+
+1582
+00:51:52,465 --> 00:51:58,425
+you're worth 160 billion. I mean, okay,
+
+1583
+00:51:56,625 --> 00:52:00,105
+like 20 million to a kid, I guess they
+
+1584
+00:51:58,425 --> 00:52:01,705
+can buy a nice beach house, but they
+
+1585
+00:52:00,105 --> 00:52:03,824
+don't have the money to upkeep it. I
+
+1586
+00:52:01,704 --> 00:52:06,025
+mean, it's just it's a little weird. And
+
+1587
+00:52:03,824 --> 00:52:06,304
+then you give all this money to
+
+1588
+00:52:06,025 --> 00:52:08,545
+>> To whom?
+
+1589
+00:52:06,304 --> 00:52:11,065
+>> uh NGOs and and well, all these
+
+1590
+00:52:08,545 --> 00:52:14,625
+foundations are run by people with super
+
+1591
+00:52:11,065 --> 00:52:16,465
+left-wing views. So, I mean, I don't
+
+1592
+00:52:14,625 --> 00:52:18,804
+know. Just to me, this is the debasement
+
+1593
+00:52:16,465 --> 00:52:20,445
+of the Andrew Carnegie model.
+
+1594
+00:52:18,804 --> 00:52:22,324
+I don't know if you guys remember, but
+
+1595
+00:52:20,445 --> 00:52:23,805
+you know, during the late 1800s, you had
+
+1596
+00:52:22,324 --> 00:52:25,564
+Andrew Carnegie was this great captain
+
+1597
+00:52:23,804 --> 00:52:27,605
+of industry, created the whole steel
+
+1598
+00:52:25,565 --> 00:52:29,804
+industry. And he kind of created the
+
+1599
+00:52:27,605 --> 00:52:31,244
+template in America for someone who
+
+1600
+00:52:29,804 --> 00:52:32,565
+would accumulate a great deal of wealth,
+
+1601
+00:52:31,244 --> 00:52:34,844
+have a very productive life, and then
+
+1602
+00:52:32,565 --> 00:52:37,565
+give it away to charities. And it is a
+
+1603
+00:52:34,844 --> 00:52:39,884
+great model, okay? But what did Carnegie
+
+1604
+00:52:37,565 --> 00:52:41,365
+invest in? Libraries and parks and
+
+1605
+00:52:39,885 --> 00:52:43,845
+public works, things that benefit the
+
+1606
+00:52:41,364 --> 00:52:46,404
+public. And now, you know, like a
+
+1607
+00:52:43,844 --> 00:52:47,964
+hundred years, 120 years later, I feel
+
+1608
+00:52:46,405 --> 00:52:50,845
+like that model's so debased where now
+
+1609
+00:52:47,965 --> 00:52:53,045
+you just give it to these left-wing NGOs
+
+1610
+00:52:50,844 --> 00:52:55,244
+who are paying for abortions and funding
+
+1611
+00:52:53,045 --> 00:52:57,125
+a bunch of things that only very woke
+
+1612
+00:52:55,244 --> 00:52:58,284
+people, I think, could ever really agree
+
+1613
+00:52:57,125 --> 00:52:59,525
+with. It doesn't really benefit the
+
+1614
+00:52:58,284 --> 00:53:01,484
+average person.
+
+1615
+00:52:59,525 --> 00:53:03,565
+>> Why not give all the shares away through
+
+1616
+00:53:01,485 --> 00:53:05,967
+Invest America, the the Trump accounts?
+
+1617
+00:53:03,565 --> 00:53:08,206
+Just give every American kid the next
+
+1618
+00:53:05,967 --> 00:53:09,126
+100 years or 50 years a share.
+
+1619
+00:53:08,206 --> 00:53:10,766
+>> That'd be so much better.
+
+1620
+00:53:09,126 --> 00:53:13,166
+>> Sorry, you're saying that you think the
+
+1621
+00:53:10,766 --> 00:53:15,086
+world's greatest capitalist should have
+
+1622
+00:53:13,166 --> 00:53:16,687
+endowed every American child with a
+
+1623
+00:53:15,086 --> 00:53:18,226
+share of Berkshire so that they saw the
+
+1624
+00:53:16,686 --> 00:53:19,606
+benefits of capitalism?
+
+1625
+00:53:18,226 --> 00:53:20,446
+>> I was just I'm spitballing here, but
+
+1626
+00:53:19,606 --> 00:53:22,007
+yeah, I think that would be
+
+1627
+00:53:20,447 --> 00:53:23,207
+>> Spitballing, just
+
+1628
+00:53:22,007 --> 00:53:24,405
+>> Yeah, obviously that would have been
+
+1629
+00:53:23,206 --> 00:53:26,246
+amazing, but I'll tell you the reason he
+
+1630
+00:53:24,405 --> 00:53:27,806
+didn't do it is because that doesn't get
+
+1631
+00:53:26,246 --> 00:53:28,806
+you a better obituary in the New York
+
+1632
+00:53:27,806 --> 00:53:30,366
+Times.
+
+1633
+00:53:28,806 --> 00:53:32,766
+>> Really? I I don't know, man.
+
+1634
+00:53:30,367 --> 00:53:35,247
+>> You think that was the motivation, huh?
+
+1635
+00:53:32,766 --> 00:53:37,246
+>> Of course, dude. He was obituary maxing.
+
+1636
+00:53:35,246 --> 00:53:38,086
+He cared way too much about what the New
+
+1637
+00:53:37,246 --> 00:53:40,726
+York Times thought.
+
+1638
+00:53:38,086 --> 00:53:43,086
+>> maxing. It it's ridiculous. He he he It
+
+1639
+00:53:40,726 --> 00:53:44,726
+makes no sense. Friedberg, what what are
+
+1640
+00:53:43,086 --> 00:53:47,086
+your what are your thoughts here? And do
+
+1641
+00:53:44,726 --> 00:53:49,246
+you think about your own will and what
+
+1642
+00:53:47,086 --> 00:53:50,967
+you want to do with the incredible
+
+1643
+00:53:49,246 --> 00:53:53,007
+O'Halloran shares that will become worth
+
+1644
+00:53:50,967 --> 00:53:53,527
+a trillion dollars? I mean, if you were
+
+1645
+00:53:53,007 --> 00:53:54,927
+in this situation
+
+1646
+00:53:53,527 --> 00:53:56,206
+>> That's a couple centuries from now.
+
+1647
+00:53:54,927 --> 00:53:59,247
+We're going to live forever. But let me
+
+1648
+00:53:56,206 --> 00:54:01,086
+walk you through a little history of tax
+
+1649
+00:53:59,246 --> 00:54:04,446
+exempt status in the United States. I
+
+1650
+00:54:01,086 --> 00:54:06,206
+have a view that I've kind of come to
+
+1651
+00:54:04,447 --> 00:54:08,166
+at this point, which is I believe that
+
+1652
+00:54:06,206 --> 00:54:10,766
+tax exempt status should be revoked for
+
+1653
+00:54:08,166 --> 00:54:12,487
+all organizations in the United States.
+
+1654
+00:54:10,766 --> 00:54:14,206
+And if you go back on the history of
+
+1655
+00:54:12,487 --> 00:54:16,447
+this, you know, it was 1913 when we
+
+1656
+00:54:14,206 --> 00:54:19,646
+passed the 16th Amendment that allowed
+
+1657
+00:54:16,447 --> 00:54:21,927
+Congress to pass an income tax. And that
+
+1658
+00:54:19,646 --> 00:54:23,905
+was also when the original tax exempt
+
+1659
+00:54:21,927 --> 00:54:26,267
+status was determined.
+
+1660
+00:54:23,905 --> 00:54:28,106
+And the basis of it was private
+
+1661
+00:54:26,266 --> 00:54:30,826
+organizations
+
+1662
+00:54:28,106 --> 00:54:32,867
+providing public benefits should be
+
+1663
+00:54:30,827 --> 00:54:35,427
+exempt from taxation because they
+
+1664
+00:54:32,867 --> 00:54:36,906
+relieve the government of expenses it
+
+1665
+00:54:35,427 --> 00:54:38,787
+would otherwise incur.
+
+1666
+00:54:36,905 --> 00:54:41,186
+That's why it was determined that you
+
+1667
+00:54:38,786 --> 00:54:43,426
+could have this concept of a nonprofit.
+
+1668
+00:54:41,186 --> 00:54:46,665
+And a nonprofit, including a school or a
+
+1669
+00:54:43,427 --> 00:54:49,267
+university, an NGO, a church, these
+
+1670
+00:54:46,666 --> 00:54:51,905
+organizations fundamentally would be
+
+1671
+00:54:49,266 --> 00:54:53,146
+doing public benefits, public services,
+
+1672
+00:54:51,905 --> 00:54:56,067
+and that the government would otherwise
+
+1673
+00:54:53,146 --> 00:54:58,826
+not do. To Sax's point, the use of tax
+
+1674
+00:54:56,067 --> 00:55:00,947
+exempt status in organizations is so far
+
+1675
+00:54:58,827 --> 00:55:02,787
+afield from that original set of
+
+1676
+00:55:00,947 --> 00:55:05,067
+intentions, I don't think that they
+
+1677
+00:55:02,786 --> 00:55:08,106
+apply anymore. Harvard University has a
+
+1678
+00:55:05,067 --> 00:55:09,688
+$68 billion endowment. They're tax
+
+1679
+00:55:08,106 --> 00:55:11,967
+exempt, So they get to invest that
+
+1680
+00:55:09,688 --> 00:55:14,048
+endowment, earn returns on that
+
+1681
+00:55:11,967 --> 00:55:17,248
+endowment, compound those returns
+
+1682
+00:55:14,047 --> 00:55:18,027
+tax-free year after year and grow their
+
+1683
+00:55:17,248 --> 00:55:19,336
+balance sheet.
+
+1684
+00:55:18,027 --> 00:55:20,597
+>> While keeping the same number of
+
+1685
+00:55:19,336 --> 00:55:22,003
+students, by the way. It's not like
+
+1686
+00:55:20,597 --> 00:55:23,264
+they're Yeah, they're not going 10x on
+
+1687
+00:55:22,003 --> 00:55:24,670
+the number of Harvard students.
+
+1688
+00:55:23,264 --> 00:55:26,028
+>> That's my point. So in a sense, they are
+
+1689
+00:55:24,670 --> 00:55:27,628
+not substituting for government
+
+1690
+00:55:26,027 --> 00:55:29,367
+spending. They are not doing things that
+
+1691
+00:55:27,628 --> 00:55:31,688
+are necessarily in the public interest.
+
+1692
+00:55:29,367 --> 00:55:34,047
+They are not in promotion of public
+
+1693
+00:55:31,688 --> 00:55:36,288
+welfare. Fundamentally, they operate a
+
+1694
+00:55:34,047 --> 00:55:38,487
+private institution for the education of
+
+1695
+00:55:36,288 --> 00:55:40,487
+wealthy people in a controlled and
+
+1696
+00:55:38,487 --> 00:55:42,447
+contained way. There's some research
+
+1697
+00:55:40,487 --> 00:55:43,807
+that gets published, but they do a ton
+
+1698
+00:55:42,447 --> 00:55:45,407
+of private research that doesn't go
+
+1699
+00:55:43,807 --> 00:55:48,047
+public that gets used to start
+
+1700
+00:55:45,407 --> 00:55:49,447
+companies, that get used to benefit
+
+1701
+00:55:48,047 --> 00:55:51,607
+wealthy people who invest in those
+
+1702
+00:55:49,447 --> 00:55:53,927
+companies and who then get wealthier.
+
+1703
+00:55:51,608 --> 00:55:55,807
+The NGOs, there are some that are very
+
+1704
+00:55:53,927 --> 00:55:58,447
+good, feeding people that are in need of
+
+1705
+00:55:55,807 --> 00:56:01,088
+food and so on. Sure, that makes sense.
+
+1706
+00:55:58,447 --> 00:56:03,687
+But there's a lot of NGOs that have a
+
+1707
+00:56:01,088 --> 00:56:06,488
+kind of social view. They want to recast
+
+1708
+00:56:03,688 --> 00:56:07,807
+and redirect our social policies, and
+
+1709
+00:56:06,487 --> 00:56:09,647
+they can't do it through government, so
+
+1710
+00:56:07,807 --> 00:56:11,407
+they do it through private capital. At
+
+1711
+00:56:09,648 --> 00:56:13,608
+the end of the day, tax exempt
+
+1712
+00:56:11,407 --> 00:56:16,487
+organizations are being used as a place
+
+1713
+00:56:13,608 --> 00:56:18,408
+for ultra wealthy people to shield their
+
+1714
+00:56:16,487 --> 00:56:20,047
+capital and increase the wealth
+
+1715
+00:56:18,407 --> 00:56:22,407
+inequality problems in the United
+
+1716
+00:56:20,047 --> 00:56:24,447
+States. Capital is contributed by
+
+1717
+00:56:22,407 --> 00:56:27,647
+wealthy people so that they don't have
+
+1718
+00:56:24,447 --> 00:56:29,527
+to pay taxes when they sell assets and
+
+1719
+00:56:27,648 --> 00:56:31,367
+use those assets to go spend money and
+
+1720
+00:56:29,527 --> 00:56:33,567
+whatnot. They get to offset their tax
+
+1721
+00:56:31,367 --> 00:56:36,407
+base. Someone like Warren Buffett can
+
+1722
+00:56:33,568 --> 00:56:39,968
+spend his entire career building a $160
+
+1723
+00:56:36,407 --> 00:56:41,447
+billion asset base tax-free, and then
+
+1724
+00:56:39,967 --> 00:56:42,407
+the government doesn't see any of that
+
+1725
+00:56:41,447 --> 00:56:44,007
+capital.
+
+1726
+00:56:42,407 --> 00:56:45,847
+None of that goes to the government to
+
+1727
+00:56:44,007 --> 00:56:47,807
+provide the public services that the
+
+1728
+00:56:45,847 --> 00:56:49,447
+public is asking for. When these tax
+
+1729
+00:56:47,807 --> 00:56:51,288
+exempt organizations are compounding
+
+1730
+00:56:49,447 --> 00:56:53,327
+capital and the individuals like Warren
+
+1731
+00:56:51,288 --> 00:56:55,847
+Buffett are compounding their capital
+
+1732
+00:56:53,327 --> 00:56:57,608
+and no one is paying taxes on any of it,
+
+1733
+00:56:55,847 --> 00:56:59,367
+it fundamentally creates that wealth
+
+1734
+00:56:57,608 --> 00:57:00,847
+inequality gap because the individuals
+
+1735
+00:56:59,367 --> 00:57:03,367
+that are living off of earned income
+
+1736
+00:57:00,847 --> 00:57:05,087
+every year pay taxes every single year
+
+1737
+00:57:03,367 --> 00:57:06,648
+on their income. So this idea that you
+
+1738
+00:57:05,088 --> 00:57:08,568
+can keep compounding without paying
+
+1739
+00:57:06,648 --> 00:57:10,649
+taxes and then transfer it all to
+
+1740
+00:57:08,568 --> 00:57:11,209
+another place that doesn't pay taxes is
+
+1741
+00:57:10,648 --> 00:57:14,128
+very wrong.
+
+1742
+00:57:11,208 --> 00:57:16,048
+>> It's loophole maxing and if we look at
+
+1743
+00:57:14,128 --> 00:57:19,168
+the history of Open AI, they also
+
+1744
+00:57:16,048 --> 00:57:20,409
+started as a nonprofit and and acquired,
+
+1745
+00:57:19,168 --> 00:57:21,768
+you know, and all this wealth.
+
+1746
+00:57:20,409 --> 00:57:23,128
+>> And I think you can preserve charitable
+
+1747
+00:57:21,768 --> 00:57:24,528
+action. There's no reason that you
+
+1748
+00:57:23,128 --> 00:57:25,848
+should have these shields that allow
+
+1749
+00:57:24,528 --> 00:57:27,128
+people to accumulate all this wealth and
+
+1750
+00:57:25,849 --> 00:57:30,369
+then never pay tax on it.
+
+1751
+00:57:27,128 --> 00:57:32,528
+>> Chamath, you uh tweeted I think last
+
+1752
+00:57:30,369 --> 00:57:34,729
+week or the week before, hey, never meet
+
+1753
+00:57:32,528 --> 00:57:38,088
+your heroes. And the great irony here, I
+
+1754
+00:57:34,728 --> 00:57:41,328
+think the people working at the NGOs
+
+1755
+00:57:38,088 --> 00:57:44,849
+will make more money than the children
+
+1756
+00:57:41,329 --> 00:57:46,409
+and grandchildren of Warren
+
+1757
+00:57:44,849 --> 00:57:49,689
+based on uh what we're seeing here with
+
+1758
+00:57:46,409 --> 00:57:51,809
+these donations. It feels incredibly, I
+
+1759
+00:57:49,688 --> 00:57:53,168
+don't know, it it felt off. Like I think
+
+1760
+00:57:51,809 --> 00:57:56,169
+everybody's reaction was like, this is
+
+1761
+00:57:53,168 --> 00:57:57,168
+so weird. Yeah, why does everybody feel
+
+1762
+00:57:56,168 --> 00:57:58,768
+this is so off?
+
+1763
+00:57:57,168 --> 00:58:01,608
+>> I can't speak for everybody, but I think
+
+1764
+00:57:58,768 --> 00:58:02,168
+this is so sad
+
+1765
+00:58:01,608 --> 00:58:04,449
+>> Hm.
+
+1766
+00:58:02,168 --> 00:58:09,808
+>> and tragic
+
+1767
+00:58:04,449 --> 00:58:11,648
+and so broken and wrong. At the very end
+
+1768
+00:58:09,809 --> 00:58:15,409
+of it,
+
+1769
+00:58:11,648 --> 00:58:18,248
+the idea that you would endow
+
+1770
+00:58:15,409 --> 00:58:21,689
+so much money
+
+1771
+00:58:18,248 --> 00:58:24,488
+to people you don't know,
+
+1772
+00:58:21,688 --> 00:58:28,288
+to do things you have no idea
+
+1773
+00:58:24,489 --> 00:58:30,728
+about, whose effectiveness is not very
+
+1774
+00:58:28,289 --> 00:58:33,049
+good, from the person who more than
+
+1775
+00:58:30,728 --> 00:58:36,928
+anybody understood return on invested
+
+1776
+00:58:33,048 --> 00:58:38,288
+capital is just so contorted and wrong.
+
+1777
+00:58:36,929 --> 00:58:40,409
+The idea that I would look at my
+
+1778
+00:58:38,289 --> 00:58:44,849
+children and my grandchildren in the
+
+1779
+00:58:40,409 --> 00:58:46,648
+eyes and say, not you, them. And them is
+
+1780
+00:58:44,849 --> 00:58:49,068
+some random nameless, faceless
+
+1781
+00:58:46,648 --> 00:58:51,708
+organization and group of people.
+
+1782
+00:58:49,068 --> 00:58:54,228
+They'll now get compensated, they'll
+
+1783
+00:58:51,708 --> 00:58:56,068
+feed off of that money. They won't solve
+
+1784
+00:58:54,228 --> 00:58:58,308
+any of the problems. I actually have no
+
+1785
+00:58:56,068 --> 00:59:00,528
+idea what the charities will do, but I
+
+1786
+00:58:58,309 --> 00:59:00,949
+can tell you is nothing will get better.
+
+1787
+00:59:00,528 --> 00:59:02,789
+>> Hm.
+
+1788
+00:59:00,949 --> 00:59:05,068
+>> Remember what they said that Elon was
+
+1789
+00:59:02,789 --> 00:59:06,669
+responsible for world hunger because he
+
+1790
+00:59:05,068 --> 00:59:09,148
+hadn't personally donated the money to
+
+1791
+00:59:06,668 --> 00:59:10,509
+solve it? Well, Buffett just donated a
+
+1792
+00:59:09,148 --> 00:59:13,028
+much greater amount of money to these
+
+1793
+00:59:10,509 --> 00:59:14,411
+supposed NGOs. Why is world hunger still
+
+1794
+00:59:13,028 --> 00:59:16,530
+around? It'll still be around next year
+
+1795
+00:59:14,411 --> 00:59:18,090
+and in five years. I mean, obviously
+
+1796
+00:59:16,530 --> 00:59:20,050
+it's not just a money problem.
+
+1797
+00:59:18,090 --> 00:59:21,891
+>> If you're in a position to be blessed
+
+1798
+00:59:20,050 --> 00:59:24,769
+with success,
+
+1799
+00:59:21,891 --> 00:59:27,010
+near the end of your life, what do I
+
+1800
+00:59:24,769 --> 00:59:29,250
+feel my responsibility is, Jason? I
+
+1801
+00:59:27,010 --> 00:59:33,411
+think my responsibility is to get my
+
+1802
+00:59:29,250 --> 00:59:37,371
+affairs in order. It's to make sure that
+
+1803
+00:59:33,411 --> 00:59:39,210
+I have taught my children and hopefully,
+
+1804
+00:59:37,371 --> 00:59:42,451
+if I can live long enough, my children's
+
+1805
+00:59:39,210 --> 00:59:44,451
+children the moral clarity of how to act
+
+1806
+00:59:42,451 --> 00:59:45,690
+properly in society. And then if I'm
+
+1807
+00:59:44,451 --> 00:59:47,610
+going to give anybody money to go and
+
+1808
+00:59:45,690 --> 00:59:49,610
+solve problems, it's going to be them.
+
+1809
+00:59:47,610 --> 00:59:51,969
+And at the point where I'm like, no, not
+
+1810
+00:59:49,610 --> 00:59:56,030
+you, it's just an incredible testament
+
+1811
+00:59:51,969 --> 00:59:57,310
+to my failure as a father. That's how I
+
+1812
+00:59:56,030 --> 00:59:59,469
+would look at it. And then the other
+
+1813
+00:59:57,311 --> 01:00:02,871
+thing is,
+
+1814
+00:59:59,469 --> 01:00:05,110
+it is so simple
+
+1815
+01:00:02,871 --> 01:00:06,931
+to be generous. It is an incredible way
+
+1816
+01:00:05,110 --> 01:00:09,030
+to live.
+
+1817
+01:00:06,931 --> 01:00:10,311
+And then to be remembered, to say, wow,
+
+1818
+01:00:09,030 --> 01:00:12,831
+look at that great experience I had
+
+1819
+01:00:10,311 --> 01:00:14,311
+because of this person. Look at that Why
+
+1820
+01:00:12,831 --> 01:00:16,550
+not do some of that for all these
+
+1821
+01:00:14,311 --> 01:00:16,550
+people?
+
+1822
+01:00:16,871 --> 01:00:20,191
+I'm sorry, but like I'm I'm not trying
+
+1823
+01:00:18,269 --> 01:00:22,311
+to be a jerk, but like what is that
+
+1824
+01:00:20,190 --> 01:00:24,830
+person actually going to do with 100k?
+
+1825
+01:00:22,311 --> 01:00:28,990
+Pay for less than one year after they
+
+1826
+01:00:24,831 --> 01:00:30,550
+pay taxes of their kid to go to college?
+
+1827
+01:00:28,989 --> 01:00:32,070
+One of their kids for one year?
+
+1828
+01:00:30,550 --> 01:00:33,590
+>> Yeah, not even. 500k for a grandkid.
+
+1829
+01:00:32,070 --> 01:00:36,590
+That's not enough to make a down payment
+
+1830
+01:00:33,590 --> 01:00:38,391
+on a house in the cities we live in.
+
+1831
+01:00:36,590 --> 01:00:40,070
+>> Why wasn't there a fund that says for
+
+1832
+01:00:38,391 --> 01:00:42,250
+all the employees, I'm going to pay for
+
+1833
+01:00:40,070 --> 01:00:43,969
+all your kids to go to college.
+
+1834
+01:00:42,250 --> 01:00:46,291
+For all the employees, I'm going to pay
+
+1835
+01:00:43,969 --> 01:00:49,530
+for every single medical expense
+
+1836
+01:00:46,291 --> 01:00:51,571
+forever. Why not that? You'd still have
+
+1837
+01:00:49,530 --> 01:00:52,969
+159 billion to give away.
+
+1838
+01:00:51,570 --> 01:00:55,290
+>> Did you guys see how this is actually
+
+1839
+01:00:52,969 --> 01:00:57,650
+going to be administered? His kids are
+
+1840
+01:00:55,291 --> 01:00:59,970
+going to run the foundation that will
+
+1841
+01:00:57,650 --> 01:01:02,411
+make the charitable contributions each
+
+1842
+01:00:59,969 --> 01:01:05,009
+year. So his children, the three of
+
+1843
+01:01:02,411 --> 01:01:06,730
+them, were have to all unanimously agree
+
+1844
+01:01:05,010 --> 01:01:08,891
+to any contribution. So he didn't define
+
+1845
+01:01:06,730 --> 01:01:10,530
+any specific organizations. So I think
+
+1846
+01:01:08,891 --> 01:01:12,931
+one thing to take note of is he's giving
+
+1847
+01:01:10,530 --> 01:01:13,690
+his children the capacity to be
+
+1848
+01:01:12,931 --> 01:01:15,412
+charitable.
+
+1849
+01:01:13,690 --> 01:01:16,091
+>> And they have to give it
+
+1850
+01:01:15,411 --> 01:01:17,571
+>> by 2034.
+
+1851
+01:01:16,092 --> 01:01:19,412
+>> And they they have to give it away and
+
+1852
+01:01:17,572 --> 01:01:21,291
+they have to act charitably and they're
+
+1853
+01:01:19,411 --> 01:01:23,491
+going to they're going to have now this
+
+1854
+01:01:21,291 --> 01:01:25,612
+responsibility but this opportunity to
+
+1855
+01:01:23,492 --> 01:01:26,932
+spend their lives being charitable. And
+
+1856
+01:01:25,612 --> 01:01:28,331
+you could argue, Chamath, that that's a
+
+1857
+01:01:26,931 --> 01:01:28,531
+blessing that he's given them, right?
+
+1858
+01:01:28,331 --> 01:01:30,132
+Like, yeah.
+
+1859
+01:01:28,532 --> 01:01:32,692
+>> I think that that's fine. No. No. Do
+
+1860
+01:01:30,132 --> 01:01:35,331
+that with take a billion and take care
+
+1861
+01:01:32,692 --> 01:01:36,931
+of all the people around you. They will
+
+1862
+01:01:35,331 --> 01:01:39,891
+not know the difference between getting
+
+1863
+01:01:36,931 --> 01:01:40,771
+159 and 158 billion to give away to
+
+1864
+01:01:39,891 --> 01:01:41,611
+charity.
+
+1865
+01:01:40,771 --> 01:01:44,491
+>> Correct. Yes.
+
+1866
+01:01:41,612 --> 01:01:46,692
+>> So I am not talking about them. I am
+
+1867
+01:01:44,492 --> 01:01:49,692
+talking about a complete lack of
+
+1868
+01:01:46,692 --> 01:01:51,692
+generosity. And I think that is sad. And
+
+1869
+01:01:49,692 --> 01:01:53,692
+that he blindly ignored the thing that
+
+1870
+01:01:51,692 --> 01:01:55,532
+he lived by, which is the best
+
+1871
+01:01:53,692 --> 01:01:57,371
+understanding of return on invested
+
+1872
+01:01:55,532 --> 01:01:58,052
+capital more than anybody else in the
+
+1873
+01:01:57,371 --> 01:02:00,172
+world.
+
+1874
+01:01:58,052 --> 01:02:01,852
+>> Here's the the sad thing about it is
+
+1875
+01:02:00,172 --> 01:02:02,652
+>> Don't meet your heroes. Be your own
+
+1876
+01:02:01,851 --> 01:02:04,251
+ idol.
+
+1877
+01:02:02,652 --> 01:02:06,612
+>> I [laughter]
+
+1878
+01:02:04,251 --> 01:02:08,731
+mean, I think the sad thing about it is
+
+1879
+01:02:06,612 --> 01:02:10,572
+he spent his whole life accumulating
+
+1880
+01:02:08,731 --> 01:02:12,211
+this vast wealth and then showed a
+
+1881
+01:02:10,572 --> 01:02:13,231
+strange indifference to where it would
+
+1882
+01:02:12,211 --> 01:02:13,371
+actually go.
+
+1883
+01:02:13,231 --> 01:02:15,371
+>> Right.
+
+1884
+01:02:13,371 --> 01:02:17,411
+>> I mean, who actually will define his
+
+1885
+01:02:15,371 --> 01:02:19,091
+legacy? Is it, you know, is it the fact
+
+1886
+01:02:17,411 --> 01:02:20,971
+that he was this great stock trader and
+
+1887
+01:02:19,092 --> 01:02:23,572
+accumulated all these stocks? Or is it
+
+1888
+01:02:20,972 --> 01:02:25,492
+the fact that that claimed check on the
+
+1889
+01:02:23,572 --> 01:02:27,892
+resource of society will now be given
+
+1890
+01:02:25,492 --> 01:02:30,332
+away by all these people who run these
+
+1891
+01:02:27,891 --> 01:02:32,491
+NGOs who have all these crazy values?
+
+1892
+01:02:30,331 --> 01:02:33,891
+I mean, that's the thing that's so weird
+
+1893
+01:02:32,492 --> 01:02:36,012
+is, I mean, look, I'll give Bill Gates
+
+1894
+01:02:33,891 --> 01:02:37,652
+some credit here in the sense that
+
+1895
+01:02:36,012 --> 01:02:38,572
+>> Yeah, he went to work at the Gates
+
+1896
+01:02:37,652 --> 01:02:40,211
+Foundation every day.
+
+1897
+01:02:38,572 --> 01:02:42,251
+>> in the time. He's putting in the work.
+
+1898
+01:02:40,211 --> 01:02:43,891
+Now, I don't know why he also needs so
+
+1899
+01:02:42,251 --> 01:02:45,931
+much money from the government to do
+
+1900
+01:02:43,891 --> 01:02:48,531
+that. He has enough money himself. He
+
+1901
+01:02:45,931 --> 01:02:50,051
+claims it's not, you know, but obviously
+
+1902
+01:02:48,532 --> 01:02:52,652
+he had some sort of weird alliance with
+
+1903
+01:02:50,052 --> 01:02:53,692
+USAID. Okay, putting that aside, putting
+
+1904
+01:02:52,652 --> 01:02:55,652
+aside the fact that I don't necessarily
+
+1905
+01:02:53,692 --> 01:02:58,972
+agree with all of his causes, I still
+
+1906
+01:02:55,652 --> 01:03:00,291
+respect the fact that he reached a point
+
+1907
+01:02:58,972 --> 01:03:01,372
+in his career where he said, look, I've
+
+1908
+01:03:00,291 --> 01:03:03,652
+done enough in business, now I'm going
+
+1909
+01:03:01,371 --> 01:03:05,891
+to do philanthropy, and he personally
+
+1910
+01:03:03,652 --> 01:03:07,012
+oversees where the money goes, right?
+
+1911
+01:03:05,891 --> 01:03:08,251
+>> That was smart.
+
+1912
+01:03:07,012 --> 01:03:09,731
+>> That at least is putting in the time,
+
+1913
+01:03:08,251 --> 01:03:11,612
+putting in the work. With Buffett, it's
+
+1914
+01:03:09,731 --> 01:03:12,731
+like the exact opposite. It's like
+
+1915
+01:03:11,612 --> 01:03:14,492
+>> This is the argument that he's giving
+
+1916
+01:03:12,731 --> 01:03:16,331
+his children that opportunity where he's
+
+1917
+01:03:14,492 --> 01:03:17,892
+giving them the gift of being able to
+
+1918
+01:03:16,331 --> 01:03:19,353
+run a charity now and and spend their
+
+1919
+01:03:17,891 --> 01:03:19,393
+lives, you kind of giving the money
+
+1920
+01:03:19,353 --> 01:03:20,913
+away.
+
+1921
+01:03:19,393 --> 01:03:22,992
+>> But then he's they're on this weird shot
+
+1922
+01:03:20,913 --> 01:03:25,592
+clock. That also seems weird to me. Like
+
+1923
+01:03:22,992 --> 01:03:27,353
+give them 30 years or whatever to run
+
+1924
+01:03:25,592 --> 01:03:28,232
+the foundation. And you give credit you
+
+1925
+01:03:27,353 --> 01:03:28,871
+got to give Gates credit.
+
+1926
+01:03:28,233 --> 01:03:30,150
+He looked at like
+
+1927
+01:03:28,871 --> 01:03:31,609
+>> How how can you give away that much
+
+1928
+01:03:30,150 --> 01:03:32,568
+money effectively in eight years? Like
+
+1929
+01:03:31,610 --> 01:03:33,710
+20 billion a year? Like how?
+
+1930
+01:03:32,568 --> 01:03:33,983
+>> He can't. No. It's it's insane. I mean,
+
+1931
+01:03:33,710 --> 01:03:35,262
+I think
+
+1932
+01:03:33,983 --> 01:03:36,630
+>> Do you think it's going to be wisely
+
+1933
+01:03:35,262 --> 01:03:37,293
+spent? Do you think it's going to solve
+
+1934
+01:03:36,630 --> 01:03:37,833
+world hunger?
+
+1935
+01:03:37,293 --> 01:03:38,353
+>> No.
+
+1936
+01:03:37,833 --> 01:03:40,432
+>> No.
+
+1937
+01:03:38,353 --> 01:03:42,592
+>> Of course not. He should have actually
+
+1938
+01:03:40,432 --> 01:03:44,913
+thought about this before he died. He I
+
+1939
+01:03:42,592 --> 01:03:47,432
+mean, he lived to 90 something. Like he
+
+1940
+01:03:44,913 --> 01:03:48,632
+had 30 years to give this a lot of
+
+1941
+01:03:47,432 --> 01:03:49,952
+thought. And this doesn't seem like a
+
+1942
+01:03:48,632 --> 01:03:50,472
+very thought out decision.
+
+1943
+01:03:49,952 --> 01:03:52,313
+>> Yeah, exactly. That's what I'm saying.
+
+1944
+01:03:50,472 --> 01:03:54,712
+He thought about it. This was his
+
+1945
+01:03:52,313 --> 01:03:56,432
+decision. He was of sound mind and body.
+
+1946
+01:03:54,713 --> 01:03:57,913
+He underwrote and re-underwrote
+
+1947
+01:03:56,432 --> 01:03:59,273
+thisumpteen times, guys.
+
+1948
+01:03:57,913 --> 01:04:00,072
+>> All right, Zach, tell us what your will
+
+1949
+01:03:59,273 --> 01:04:01,472
+looks like. What are you doing?
+
+1950
+01:04:00,072 --> 01:04:03,032
+>> Look, first of all, I don't have the
+
+1951
+01:04:01,472 --> 01:04:04,152
+kind of wealth that Buffett has, right?
+
+1952
+01:04:03,032 --> 01:04:04,752
+>> Okay, but you're doing okay. You're
+
+1953
+01:04:04,152 --> 01:04:06,112
+doing all right.
+
+1954
+01:04:04,753 --> 01:04:08,793
+>> But look, the first thing you got to do
+
+1955
+01:04:06,112 --> 01:04:11,272
+is take care of your family, obviously.
+
+1956
+01:04:08,793 --> 01:04:13,032
+That's the first priority. And then if
+
+1957
+01:04:11,273 --> 01:04:14,593
+you're fortunate enough to be where
+
+1958
+01:04:13,032 --> 01:04:16,072
+Buffett is, then yes, you do a lot to
+
+1959
+01:04:14,592 --> 01:04:17,992
+charity, but you don't forget the first
+
+1960
+01:04:16,072 --> 01:04:18,232
+thing, the first priority
+
+1961
+01:04:17,992 --> 01:04:19,992
+>> Yes.
+
+1962
+01:04:18,233 --> 01:04:21,193
+>> is to make sure your loved ones don't
+
+1963
+01:04:19,992 --> 01:04:21,913
+have to worry about money in their
+
+1964
+01:04:21,193 --> 01:04:23,673
+lives.
+
+1965
+01:04:21,913 --> 01:04:27,353
+>> Sax, I encourage you to not define your
+
+1966
+01:04:23,672 --> 01:04:29,783
+family as including any progeny of your
+
+1967
+01:04:27,353 --> 01:04:30,233
+siblings.
+
+1968
+01:04:29,784 --> 01:04:31,113
+[laughter]
+
+1969
+01:04:30,233 --> 01:04:32,198
+>> You know what I mean? Like
+
+1970
+01:04:31,112 --> 01:04:33,792
+>> Dude, he barely included his grandkids.
+
+1971
+01:04:32,197 --> 01:04:34,192
+>> You mean your nephews and your nieces?
+
+1972
+01:04:33,793 --> 01:04:36,393
+>> 500k.
+
+1973
+01:04:34,193 --> 01:04:37,673
+>> No, no nieces or nephews. Sorry.
+
+1974
+01:04:36,393 --> 01:04:39,153
+Sorry. SOL.
+
+1975
+01:04:37,672 --> 01:04:41,632
+>> Listen, I got to I got to read the
+
+1976
+01:04:39,152 --> 01:04:43,232
+comment of uh producer Nick in our chat
+
+1977
+01:04:41,632 --> 01:04:44,352
+group. This is like an all-timer. I got
+
+1978
+01:04:43,233 --> 01:04:44,673
+to give him some credit.
+
+1979
+01:04:44,353 --> 01:04:45,503
+>> Okay.
+
+1980
+01:04:44,672 --> 01:04:45,832
+>> He said, can I read this?
+
+1981
+01:04:45,503 --> 01:04:47,032
+[clears throat] He said
+
+1982
+01:04:45,833 --> 01:04:49,833
+>> Kyle Cannis.
+
+1983
+01:04:47,032 --> 01:04:51,793
+>> This is Nick Alcanis, um Jason's nephew,
+
+1984
+01:04:49,833 --> 01:04:52,793
+who works for us. But it's not nepotism.
+
+1985
+01:04:51,793 --> 01:04:53,793
+He's actually really good.
+
+1986
+01:04:52,793 --> 01:04:54,833
+>> He's actually qualified.
+
+1987
+01:04:53,793 --> 01:04:55,153
+>> Yeah, he's actually good.
+
+1988
+01:04:54,833 --> 01:04:55,833
+>> Yeah.
+
+1989
+01:04:55,152 --> 01:04:57,112
+>> Unlike Jason.
+
+1990
+01:04:55,833 --> 01:04:58,353
+>> It's nepotism the other way.
+
+1991
+01:04:57,112 --> 01:05:01,032
+>> Yeah, I knew that was coming. [laughter]
+
+1992
+01:04:58,353 --> 01:05:02,353
+Reverse nepotism.
+
+1993
+01:05:01,032 --> 01:05:03,512
+>> I should just take credit for it and
+
+1994
+01:05:02,353 --> 01:05:05,153
+just redline myself, but I'm going to
+
+1995
+01:05:03,512 --> 01:05:06,992
+give Nick credit. Anyway, he said, it
+
+1996
+01:05:05,152 --> 01:05:09,672
+really does feel like the defining
+
+1997
+01:05:06,992 --> 01:05:11,672
+boomer move. You hoard vast wealth and
+
+1998
+01:05:09,672 --> 01:05:13,592
+shortchange your grandkids in favor of
+
+1999
+01:05:11,672 --> 01:05:15,392
+handing out a million needles to drug
+
+2000
+01:05:13,592 --> 01:05:17,232
+addicts so the New York Times writes
+
+2001
+01:05:15,393 --> 01:05:18,833
+nice things about you.
+
+2002
+01:05:17,233 --> 01:05:20,695
+Can I take my name off that one? I don't
+
+2003
+01:05:18,833 --> 01:05:23,974
+think I want smoke. [laughter]
+
+2004
+01:05:20,695 --> 01:05:25,055
+>> It was by producer Black B. Producer.
+
+2005
+01:05:23,974 --> 01:05:25,494
+>> Sacks, you could take [laughter] that
+
+2006
+01:05:25,054 --> 01:05:26,654
+one.
+
+2007
+01:05:25,494 --> 01:05:28,654
+>> Oh, you know what? It's brilliant.
+
+2008
+01:05:26,655 --> 01:05:29,735
+>> Yeah, it's so great. It's so brilliant.
+
+2009
+01:05:28,655 --> 01:05:31,175
+It's great. It's based.
+
+2010
+01:05:29,735 --> 01:05:34,015
+>> Look, it's like I said, it's New York
+
+2011
+01:05:31,175 --> 01:05:35,815
+Times Obit maxing. But I think he jumped
+
+2012
+01:05:34,014 --> 01:05:36,974
+the shark on this one because so many
+
+2013
+01:05:35,815 --> 01:05:37,014
+people are reacting the way that we're
+
+2014
+01:05:36,974 --> 01:05:38,974
+reacting.
+
+2015
+01:05:37,014 --> 01:05:39,855
+>> He's virtue signaling. He's virtue
+
+2016
+01:05:38,974 --> 01:05:41,054
+signaling.
+
+2017
+01:05:39,855 --> 01:05:41,934
+>> Well, it's like some sort of virtue
+
+2018
+01:05:41,054 --> 01:05:44,375
+signaling for sure.
+
+2019
+01:05:41,934 --> 01:05:45,454
+>> I mean, okay, but just cuz he didn't
+
+2020
+01:05:44,375 --> 01:05:45,695
+have to put out the will.
+
+2021
+01:05:45,454 --> 01:05:48,154
+>> Lot of shame. Lot of shame.
+
+2022
+01:05:45,695 --> 01:05:49,275
+>> If you had 100 bill, okay, just if you
+
+2023
+01:05:48,155 --> 01:05:50,515
+if you could think of something off the
+
+2024
+01:05:49,275 --> 01:05:53,555
+top of your head that you could do with
+
+2025
+01:05:50,514 --> 01:05:55,154
+$100 billion, I mean, the the obvious
+
+2026
+01:05:53,554 --> 01:05:56,674
+one I said was just give it to Invest
+
+2027
+01:05:55,155 --> 01:05:58,715
+America. I mean, there's that means
+
+2028
+01:05:56,675 --> 01:06:01,635
+every child born year after year gets a
+
+2029
+01:05:58,715 --> 01:06:03,795
+thousand dollars, you know, sustainably,
+
+2030
+01:06:01,635 --> 01:06:05,395
+even if the money just makes 5% a year,
+
+2031
+01:06:03,795 --> 01:06:07,315
+you could just literally give a thousand
+
+2032
+01:06:05,394 --> 01:06:08,914
+dollars forever because you could just
+
+2033
+01:06:07,315 --> 01:06:10,155
+live off the interest payments. But what
+
+2034
+01:06:08,914 --> 01:06:11,474
+what do you guys got? What do you got,
+
+2035
+01:06:10,155 --> 01:06:12,195
+Friedberg? If you could give away 100
+
+2036
+01:06:11,474 --> 01:06:14,235
+billion,
+
+2037
+01:06:12,195 --> 01:06:16,075
+>> I'd like to move to the next topic.
+
+2038
+01:06:14,235 --> 01:06:17,035
+>> You'd move to the next topic. Okay. What
+
+2039
+01:06:16,074 --> 01:06:18,434
+about you, Sacks? What about you,
+
+2040
+01:06:17,034 --> 01:06:19,754
+Chamath? If you give away 100 billion,
+
+2041
+01:06:18,434 --> 01:06:22,034
+like you have a a concept there?
+
+2042
+01:06:19,755 --> 01:06:23,474
+>> 160 billion. Yeah, I give I give I think
+
+2043
+01:06:22,034 --> 01:06:25,074
+giving a share of Berkshire to every kid
+
+2044
+01:06:23,474 --> 01:06:27,594
+in America is a brilliant idea.
+
+2045
+01:06:25,074 --> 01:06:29,355
+>> Brilliant idea. Let's go. Maybe that's
+
+2046
+01:06:27,594 --> 01:06:31,074
+what his kids could do. Hey kids.
+
+2047
+01:06:29,355 --> 01:06:32,994
+>> The beauty of that approach is there's
+
+2048
+01:06:31,074 --> 01:06:35,474
+no skimming off the top by all these
+
+2049
+01:06:32,994 --> 01:06:36,855
+NGOs and like this whole parasitic
+
+2050
+01:06:35,474 --> 01:06:38,255
+class.
+
+2051
+01:06:36,855 --> 01:06:40,094
+>> Absolutely. All right, let's see what
+
+2052
+01:06:38,255 --> 01:06:43,055
+you guys want to do one more um
+
+2053
+01:06:40,094 --> 01:06:45,294
+>> And by the way, I mean, like speaking of
+
+2054
+01:06:43,054 --> 01:06:47,094
+parasitic behavior, look, [laughter] it
+
+2055
+01:06:45,295 --> 01:06:48,375
+was
+
+2056
+01:06:47,094 --> 01:06:50,214
+>> Here we go.
+
+2057
+01:06:48,375 --> 01:06:51,175
+Don't say Biden. You got your Biden in
+
+2058
+01:06:50,215 --> 01:06:53,295
+already. You got one Biden left.
+
+2059
+01:06:51,175 --> 01:06:56,815
+>> There's another reminder that there's
+
+2060
+01:06:53,295 --> 01:06:59,575
+this clip of like Munger, Charlie Munger
+
+2061
+01:06:56,815 --> 01:07:01,335
+talking about how he had like a lunch
+
+2062
+01:06:59,574 --> 01:07:03,634
+with Elon and Elon was telling him all
+
+2063
+01:07:01,335 --> 01:07:05,175
+the difficulties with Tesla or whatever.
+
+2064
+01:07:03,635 --> 01:07:08,415
+And he gets out of the lunch and doubles
+
+2065
+01:07:05,175 --> 01:07:09,735
+his position in BYD. And okay, whatever,
+
+2066
+01:07:08,414 --> 01:07:13,255
+he turned out to be right about that
+
+2067
+01:07:09,735 --> 01:07:15,015
+trade. But you know, Buffett and Munger,
+
+2068
+01:07:13,255 --> 01:07:17,414
+they never said good things about Elon
+
+2069
+01:07:15,014 --> 01:07:19,654
+because they never invested in anything
+
+2070
+01:07:17,414 --> 01:07:21,735
+that was truly risky or innovative or
+
+2071
+01:07:19,655 --> 01:07:23,536
+disruptive. They invested in the things
+
+2072
+01:07:21,735 --> 01:07:25,776
+that they thought undisruptible. They
+
+2073
+01:07:23,536 --> 01:07:28,016
+basically were short innovation their
+
+2074
+01:07:25,775 --> 01:07:30,295
+entire careers. And they did brilliantly
+
+2075
+01:07:28,016 --> 01:07:32,615
+with that strategy, but is that really
+
+2076
+01:07:30,295 --> 01:07:35,975
+noble? Or is that just them figuring out
+
+2077
+01:07:32,615 --> 01:07:38,175
+a way to skim a vig off all these assets
+
+2078
+01:07:35,976 --> 01:07:40,576
+in society that just kind of are
+
+2079
+01:07:38,175 --> 01:07:41,855
+permanent but don't actually make
+
+2080
+01:07:40,576 --> 01:07:43,456
+anything better. Like there's no
+
+2081
+01:07:41,856 --> 01:07:43,936
+improvement there, right? Cuz there's no
+
+2082
+01:07:43,456 --> 01:07:46,896
+innovation.
+
+2083
+01:07:43,936 --> 01:07:49,456
+>> I mean, seize candy is pretty
+
+2084
+01:07:46,896 --> 01:07:49,615
+>> I know, I get it. It's not yeah. I I
+
+2085
+01:07:49,456 --> 01:07:51,056
+mean
+
+2086
+01:07:49,615 --> 01:07:52,376
+>> pretty mid. Mid candy, I don't know.
+
+2087
+01:07:51,056 --> 01:07:54,536
+>> But you see what I'm saying? Like
+
+2088
+01:07:52,376 --> 01:07:55,096
+>> Yes, it did feel like they just were
+
+2089
+01:07:54,536 --> 01:07:56,896
+durable businesses.
+
+2090
+01:07:55,096 --> 01:07:58,456
+>> So they got their share. They got their
+
+2091
+01:07:56,896 --> 01:08:01,496
+share. Good for them. And then they give
+
+2092
+01:07:58,456 --> 01:08:02,856
+it away to a bunch of left-wing NGOs.
+
+2093
+01:08:01,496 --> 01:08:03,296
+Like whatever. I don't think it's a
+
+2094
+01:08:02,856 --> 01:08:04,816
+great legacy.
+
+2095
+01:08:03,295 --> 01:08:06,775
+>> I think the irony is that he spent his
+
+2096
+01:08:04,815 --> 01:08:09,215
+whole career espousing the virtues of
+
+2097
+01:08:06,775 --> 01:08:11,655
+capitalism. And then at the end of his
+
+2098
+01:08:09,215 --> 01:08:13,615
+life, he hands all the capital that he
+
+2099
+01:08:11,655 --> 01:08:16,576
+accumulates over to organizations that
+
+2100
+01:08:13,615 --> 01:08:17,836
+to some extent may end up espousing the
+
+2101
+01:08:16,576 --> 01:08:18,296
+damage that capitalism causes.
+
+2102
+01:08:17,836 --> 01:08:20,576
+>> Totally.
+
+2103
+01:08:18,296 --> 01:08:22,136
+>> I mean the whole the whole snaky snake
+
+2104
+01:08:20,576 --> 01:08:24,055
+story here is unbelievable.
+
+2105
+01:08:22,136 --> 01:08:25,576
+>> Well, Lenin said that the capitalists
+
+2106
+01:08:24,055 --> 01:08:27,335
+will sell us the rope with which to hang
+
+2107
+01:08:25,576 --> 01:08:29,234
+themselves. In his case, he gave the
+
+2108
+01:08:27,336 --> 01:08:30,576
+rope away for free.
+
+2109
+01:08:29,234 --> 01:08:32,375
+He didn't even sell it. He just gave it
+
+2110
+01:08:30,576 --> 01:08:35,136
+away to these groups.
+
+2111
+01:08:32,376 --> 01:08:37,056
+>> Gave him a bushel of uh a lot of uses.
+
+2112
+01:08:35,136 --> 01:08:39,776
+>> But that's but that's the problem is
+
+2113
+01:08:37,055 --> 01:08:41,535
+that all the centers of respectability
+
+2114
+01:08:39,775 --> 01:08:44,734
+in our society are controlled by all
+
+2115
+01:08:41,536 --> 01:08:46,935
+these left-wingers. And so all the
+
+2116
+01:08:44,734 --> 01:08:48,694
+capitalists who want to play that game,
+
+2117
+01:08:46,935 --> 01:08:50,496
+you know, and get the favorable news
+
+2118
+01:08:48,694 --> 01:08:52,456
+coverage, they all end up funding them.
+
+2119
+01:08:50,496 --> 01:08:55,136
+>> On the opposite end of the spectrum, I
+
+2120
+01:08:52,456 --> 01:08:58,336
+came across this today.
+
+2121
+01:08:55,136 --> 01:08:59,576
+But Nick, you can find it. Benioff, Mark
+
+2122
+01:08:58,336 --> 01:09:01,856
+and his wife Lynn have been doing
+
+2123
+01:08:59,576 --> 01:09:04,734
+something incredible. They've been going
+
+2124
+01:09:01,855 --> 01:09:07,135
+to Hawaii for a bunch of years.
+
+2125
+01:09:04,734 --> 01:09:09,734
+What were they doing?
+
+2126
+01:09:07,136 --> 01:09:12,336
+They were going up and buying homes and
+
+2127
+01:09:09,734 --> 01:09:14,615
+then contributing them to land trusts
+
+2128
+01:09:12,336 --> 01:09:16,536
+that essentially go to all of the
+
+2129
+01:09:14,615 --> 01:09:20,234
+teachers, policemen, firefighters that
+
+2130
+01:09:16,536 --> 01:09:21,435
+work in their area in Hawaii.
+
+2131
+01:09:20,234 --> 01:09:25,496
+>> In Waimea, right?
+
+2132
+01:09:21,435 --> 01:09:27,136
+>> In Waimea. So here's an example of like
+
+2133
+01:09:25,496 --> 01:09:29,735
+you can do things that are super, super,
+
+2134
+01:09:27,136 --> 01:09:31,978
+super impactful.
+
+2135
+01:09:29,735 --> 01:09:34,018
+>> Marks always had this incredible view. I
+
+2136
+01:09:31,978 --> 01:09:35,578
+went to a dinner with Mark Benioff 15
+
+2137
+01:09:34,018 --> 01:09:37,457
+years ago, 2011.
+
+2138
+01:09:35,578 --> 01:09:39,417
+And at the dinner, he invited a bunch of
+
+2139
+01:09:37,457 --> 01:09:41,896
+startup CEOs together and he said, start
+
+2140
+01:09:39,417 --> 01:09:43,498
+being charitable now because the time to
+
+2141
+01:09:41,896 --> 01:09:45,216
+be charitable is when you can actually
+
+2142
+01:09:43,497 --> 01:09:46,416
+enjoy being charitable.
+
+2143
+01:09:45,216 --> 01:09:47,736
+And he tried to make the case to
+
+2144
+01:09:46,417 --> 01:09:48,856
+everyone around the table, like if
+
+2145
+01:09:47,735 --> 01:09:50,735
+you're going to give money away, if
+
+2146
+01:09:48,856 --> 01:09:52,216
+you're going to be charitable, do it
+
+2147
+01:09:50,735 --> 01:09:54,136
+while you can enjoy it. Do it while you
+
+2148
+01:09:52,216 --> 01:09:57,018
+can be a part of it. And he's obviously
+
+2149
+01:09:54,136 --> 01:09:59,697
+a big donor in his life to UCSF, but he
+
+2150
+01:09:57,018 --> 01:10:01,617
+also made Salesforce this kind of 1%
+
+2151
+01:09:59,697 --> 01:10:02,817
+profit organization where all the, you
+
+2152
+01:10:01,617 --> 01:10:03,070
+know, percent of the profits go to
+
+2153
+01:10:02,817 --> 01:10:04,582
+charity.
+
+2154
+01:10:03,070 --> 01:10:05,466
+>> you're referring to, yeah. 1% of equity,
+
+2155
+01:10:04,582 --> 01:10:06,875
+1% of time, 1% of profits.
+
+2156
+01:10:05,466 --> 01:10:08,436
+>> Yeah. But I think he's got the right
+
+2157
+01:10:06,875 --> 01:10:10,000
+he's got the opposite view of Buffett,
+
+2158
+01:10:08,436 --> 01:10:11,336
+which is like, you know, when's the best
+
+2159
+01:10:10,000 --> 01:10:12,417
+time to be charitable? While you're
+
+2160
+01:10:11,337 --> 01:10:14,097
+alive, while you're able to be
+
+2161
+01:10:12,417 --> 01:10:15,458
+charitable, while you're able to do the
+
+2162
+01:10:14,096 --> 01:10:17,176
+work, while you can be active and
+
+2163
+01:10:15,457 --> 01:10:18,296
+participate. And he does the hard does
+
+2164
+01:10:17,176 --> 01:10:20,096
+it the hard way to Chamath's point,
+
+2165
+01:10:18,296 --> 01:10:22,756
+buying the buildings, giving them away
+
+2166
+01:10:20,096 --> 01:10:24,896
+to trusts to support educators and and
+
+2167
+01:10:22,756 --> 01:10:26,616
+and firemen and whatnot. That's a lot
+
+2168
+01:10:24,896 --> 01:10:29,537
+different than just writing a billion
+
+2169
+01:10:26,617 --> 01:10:32,096
+dollar check into an NGO run by a, you
+
+2170
+01:10:29,537 --> 01:10:33,696
+know, $5 million your salaried president
+
+2171
+01:10:32,096 --> 01:10:35,457
+who's going to go build a, you know,
+
+2172
+01:10:33,697 --> 01:10:36,096
+balance sheet and endowment and go run
+
+2173
+01:10:35,457 --> 01:10:37,978
+capital. You know?
+
+2174
+01:10:36,096 --> 01:10:39,617
+>> We we talked about this like two years
+
+2175
+01:10:37,978 --> 01:10:41,257
+ago and I think we're kind of entering
+
+2176
+01:10:39,617 --> 01:10:43,896
+this golden age of philanthropy now
+
+2177
+01:10:41,256 --> 01:10:46,057
+where you have Elon giving away and and
+
+2178
+01:10:43,896 --> 01:10:48,577
+and Gwen giving away a massive amount of
+
+2179
+01:10:46,057 --> 01:10:50,737
+SpaceX stock. You have Michael Dell and
+
+2180
+01:10:48,578 --> 01:10:52,117
+Susan Dell giving away a massive amount
+
+2181
+01:10:50,737 --> 01:10:54,117
+of their wealth.
+
+2182
+01:10:52,117 --> 01:10:55,677
+Uh Benioff obviously here. You just so
+
+2183
+01:10:54,117 --> 01:10:57,757
+many examples of
+
+2184
+01:10:55,676 --> 01:11:00,317
+>> That's not so many. It's three. It's the
+
+2185
+01:10:57,756 --> 01:11:01,716
+opposite, Jason. You have three people,
+
+2186
+01:11:00,317 --> 01:11:02,237
+you know, three people that are actually
+
+2187
+01:11:01,716 --> 01:11:03,636
+doing the right thing.
+
+2188
+01:11:02,237 --> 01:11:05,518
+>> Hold on. Hold on. A short period of
+
+2189
+01:11:03,636 --> 01:11:07,077
+time, a large amount of wealth, and I
+
+2190
+01:11:05,518 --> 01:11:08,557
+have a feeling that will do a preference
+
+2191
+01:11:07,078 --> 01:11:10,877
+cascade. Um I think you're going to
+
+2192
+01:11:08,557 --> 01:11:12,478
+start to see it go right down the line
+
+2193
+01:11:10,877 --> 01:11:14,677
+to people behind it. Yeah.
+
+2194
+01:11:12,478 --> 01:11:18,237
+>> I think the objective should be a world
+
+2195
+01:11:14,676 --> 01:11:20,478
+where you don't need to do charity. If
+
+2196
+01:11:18,237 --> 01:11:22,917
+we create a world of abundance, a world
+
+2197
+01:11:20,478 --> 01:11:25,317
+where resources are available broadly
+
+2198
+01:11:22,917 --> 01:11:26,677
+and everyone knows and is participating
+
+2199
+01:11:25,317 --> 01:11:28,458
+in a system where they're progressing
+
+2200
+01:11:26,676 --> 01:11:30,098
+themselves every year and everyone has
+
+2201
+01:11:28,458 --> 01:11:33,139
+access to everything they need. That
+
+2202
+01:11:30,099 --> 01:11:34,538
+abundant world to me is the opposite
+
+2203
+01:11:33,139 --> 01:11:36,899
+because if you have a world with more
+
+2204
+01:11:34,538 --> 01:11:38,778
+charity, it's a fairly dystopian, fairly
+
+2205
+01:11:36,899 --> 01:11:40,739
+negative view of the future, which is we
+
+2206
+01:11:38,779 --> 01:11:42,299
+have to do stuff to save people.
+
+2207
+01:11:40,738 --> 01:11:42,938
+>> Yeah, there's failure. It's riddled with
+
+2208
+01:11:42,298 --> 01:11:44,658
+failure.
+
+2209
+01:11:42,939 --> 01:11:46,298
+>> What if we build a world that's so
+
+2210
+01:11:44,658 --> 01:11:48,259
+resourced and everyone is so successful
+
+2211
+01:11:46,298 --> 01:11:50,179
+and everyone has access to progression
+
+2212
+01:11:48,259 --> 01:11:51,738
+that we don't need the charitability,
+
+2213
+01:11:50,179 --> 01:11:52,899
+that we don't need to go feed a billion
+
+2214
+01:11:51,738 --> 01:11:54,338
+people a year, which is what we have to
+
+2215
+01:11:52,899 --> 01:11:55,899
+do right now. There's over a billion
+
+2216
+01:11:54,338 --> 01:11:58,139
+people a year that live on less than
+
+2217
+01:11:55,899 --> 01:11:59,539
+1,200 calories a day. What if we had a
+
+2218
+01:11:58,139 --> 01:12:00,939
+world where everyone had access to the
+
+2219
+01:11:59,538 --> 01:12:03,338
+calories they need, they had the access
+
+2220
+01:12:00,939 --> 01:12:04,859
+to places where they could earn income,
+
+2221
+01:12:03,338 --> 01:12:06,338
+they could develop themselves, they
+
+2222
+01:12:04,859 --> 01:12:07,779
+could advance themselves. That's the
+
+2223
+01:12:06,338 --> 01:12:09,338
+world that I think we should be looking
+
+2224
+01:12:07,779 --> 01:12:11,299
+forward to. I think it's a fairly
+
+2225
+01:12:09,338 --> 01:12:12,979
+dystopian view of the future if we have
+
+2226
+01:12:11,298 --> 01:12:15,259
+to continue to think like we need more
+
+2227
+01:12:12,979 --> 01:12:15,838
+charity to make everyone successful in
+
+2228
+01:12:15,259 --> 01:12:17,298
+the world and make everyone happy.
+
+2229
+01:12:15,838 --> 01:12:18,939
+>> Yeah, and on and on the other topic, I
+
+2230
+01:12:17,298 --> 01:12:21,819
+think there's three people like Jason,
+
+2231
+01:12:18,939 --> 01:12:24,418
+you mentioned, the Dells, Elon, Mark,
+
+2232
+01:12:21,819 --> 01:12:27,439
+that are doing incredible examples of
+
+2233
+01:12:24,418 --> 01:12:29,658
+philanthropy while they're living.
+
+2234
+01:12:27,439 --> 01:12:33,779
+But I think most people, most of the
+
+2235
+01:12:29,658 --> 01:12:36,458
+time, sadly, are presented
+
+2236
+01:12:33,779 --> 01:12:37,539
+charity as a form of tax arbitrage.
+
+2237
+01:12:36,458 --> 01:12:39,578
+>> Totally.
+
+2238
+01:12:37,538 --> 01:12:41,099
+>> And we all have people that will sell
+
+2239
+01:12:39,578 --> 01:12:42,538
+these things to us every which way to
+
+2240
+01:12:41,099 --> 01:12:42,819
+Sunday, and it's gross.
+
+2241
+01:12:42,538 --> 01:12:45,259
+>> Totally.
+
+2242
+01:12:42,819 --> 01:12:48,259
+>> And you view it more as a way to
+
+2243
+01:12:45,259 --> 01:12:50,378
+minimize tax. And this is why the entire
+
+2244
+01:12:48,259 --> 01:12:52,019
+industrial complex of of nonprofit
+
+2245
+01:12:50,378 --> 01:12:54,858
+charities exist because it's a tax
+
+2246
+01:12:52,019 --> 01:12:54,859
+arbitrage for the wealthy.
+
+2247
+01:12:54,958 --> 01:12:56,358
+>> Yeah, well
+
+2248
+01:12:55,279 --> 01:12:57,599
+>> That's exactly right.
+
+2249
+01:12:56,359 --> 01:12:59,119
+>> I mean, Friedberg, I hope we get to the
+
+2250
+01:12:57,599 --> 01:13:00,479
+world you're describing, but I'm not
+
+2251
+01:12:59,118 --> 01:13:03,278
+convinced that's going to solve all of
+
+2252
+01:13:00,479 --> 01:13:04,119
+our problems. I mean, it's not going to
+
+2253
+01:13:03,279 --> 01:13:06,279
+>> Correct.
+
+2254
+01:13:04,118 --> 01:13:07,318
+>> solve like, you know, the
+
+2255
+01:13:06,279 --> 01:13:09,079
+>> Envy.
+
+2256
+01:13:07,319 --> 01:13:12,119
+>> envy and the security competition
+
+2257
+01:13:09,078 --> 01:13:14,078
+between nations or the the status games
+
+2258
+01:13:12,118 --> 01:13:15,878
+that people play. I mean, look, who
+
+2259
+01:13:14,078 --> 01:13:17,478
+cares the most about these stupid status
+
+2260
+01:13:15,878 --> 01:13:19,198
+games? Like rich people.
+
+2261
+01:13:17,479 --> 01:13:21,878
+So you solve all these different types
+
+2262
+01:13:19,198 --> 01:13:23,798
+of competitions that have nothing to do
+
+2263
+01:13:21,878 --> 01:13:25,918
+with material deprivation. Now, I think
+
+2264
+01:13:23,798 --> 01:13:27,918
+it's good to solve that deprivation
+
+2265
+01:13:25,918 --> 01:13:29,398
+because when someone can't, you know,
+
+2266
+01:13:27,918 --> 01:13:30,659
+get access to enough calories, obviously
+
+2267
+01:13:29,399 --> 01:13:34,020
+that's all they're going to think about.
+
+2268
+01:13:30,659 --> 01:13:35,340
+So we should solve that problem, but I
+
+2269
+01:13:34,020 --> 01:13:36,900
+think that the world you're describing
+
+2270
+01:13:35,340 --> 01:13:38,940
+may just get us to the first version of
+
+2271
+01:13:36,899 --> 01:13:39,379
+the Matrix. Remember that where
+
+2272
+01:13:38,939 --> 01:13:40,819
+>> Right.
+
+2273
+01:13:39,380 --> 01:13:41,940
+>> The machines tried to give us a perfect
+
+2274
+01:13:40,819 --> 01:13:42,979
+world and humans rejected it.
+
+2275
+01:13:41,939 --> 01:13:43,839
+>> Right. And then we went crazy. Yeah,
+
+2276
+01:13:42,979 --> 01:13:44,419
+totally.
+
+2277
+01:13:43,840 --> 01:13:45,900
+Totally.
+
+2278
+01:13:44,420 --> 01:13:48,340
+>> I think there might be something, you
+
+2279
+01:13:45,899 --> 01:13:49,699
+know, in well, certainly the Matrix is
+
+2280
+01:13:48,340 --> 01:13:51,420
+saying that there's something in the
+
+2281
+01:13:49,699 --> 01:13:53,420
+human psyche that doesn't want to live
+
+2282
+01:13:51,420 --> 01:13:55,340
+in that utopian world, but
+
+2283
+01:13:53,420 --> 01:13:57,300
+>> We're definitely programmed not for
+
+2284
+01:13:55,340 --> 01:13:58,779
+absolute conditions. The human brain is
+
+2285
+01:13:57,300 --> 01:14:01,380
+programmed for the change in one's
+
+2286
+01:13:58,779 --> 01:14:02,939
+condition and that change factor is what
+
+2287
+01:14:01,380 --> 01:14:04,980
+motivates us. I always want to have a
+
+2288
+01:14:02,939 --> 01:14:06,539
+better day tomorrow than I had today. I
+
+2289
+01:14:04,979 --> 01:14:07,939
+always want to have more stuff next year
+
+2290
+01:14:06,539 --> 01:14:09,019
+than I have this year. I want to make
+
+2291
+01:14:07,939 --> 01:14:10,699
+more money. I want to be able to eat
+
+2292
+01:14:09,020 --> 01:14:12,860
+more, live in a better house, have a
+
+2293
+01:14:10,699 --> 01:14:15,380
+bigger, you know, car, have a nicer
+
+2294
+01:14:12,859 --> 01:14:16,599
+watch, whatever it is.
+
+2295
+01:14:15,380 --> 01:14:18,720
+>> Yeah. Can Sacks testify tomorrow?
+
+2296
+01:14:16,600 --> 01:14:19,360
+Can Sacks testify on Friday and Monday,
+
+2297
+01:14:18,720 --> 01:14:20,880
+too?
+
+2298
+01:14:19,359 --> 01:14:23,119
+>> We need him to testify for the next
+
+2299
+01:14:20,880 --> 01:14:24,680
+seven days straight. [laughter]
+
+2300
+01:14:23,119 --> 01:14:27,039
+>> That core programming of humans is what
+
+2301
+01:14:24,680 --> 01:14:29,119
+basically gave birth to innovation and
+
+2302
+01:14:27,039 --> 01:14:30,600
+engineering. It's what gave birth to our
+
+2303
+01:14:29,119 --> 01:14:31,960
+concept of finding leverage in our
+
+2304
+01:14:30,600 --> 01:14:33,920
+environment that we could then use to
+
+2305
+01:14:31,960 --> 01:14:35,239
+get more from what we have. But I also
+
+2306
+01:14:33,920 --> 01:14:37,399
+think there's an irony and a sadness to
+
+2307
+01:14:35,239 --> 01:14:40,920
+the fact that the motivation for a
+
+2308
+01:14:37,399 --> 01:14:43,279
+charitable organization can be to
+
+2309
+01:14:40,920 --> 01:14:44,760
+maintain the charitable organization,
+
+2310
+01:14:43,279 --> 01:14:45,439
+which is to not actually solve a
+
+2311
+01:14:44,760 --> 01:14:46,360
+problem.
+
+2312
+01:14:45,439 --> 01:14:47,119
+Right? It's like
+
+2313
+01:14:46,359 --> 01:14:48,039
+>> Absolutely. Well, what if you
+
+2314
+01:14:47,119 --> 01:14:49,439
+>> This is what a lot of people have said
+
+2315
+01:14:48,039 --> 01:14:51,039
+about the homeless industrial complex,
+
+2316
+01:14:49,439 --> 01:14:51,960
+that the more the more homeless
+
+2317
+01:14:51,039 --> 01:14:53,000
+charities there are, the more
+
+2318
+01:14:51,960 --> 01:14:55,079
+homelessness there is.
+
+2319
+01:14:53,000 --> 01:14:58,180
+>> Yes. If they solve the homeless problem,
+
+2320
+01:14:55,079 --> 01:14:59,300
+they shut the NGO down, right? It's like
+
+2321
+01:14:58,180 --> 01:15:00,900
+it's the irony there.
+
+2322
+01:14:59,300 --> 01:15:03,260
+>> And I I don't think it's a deliberate
+
+2323
+01:15:00,899 --> 01:15:04,839
+like, you know, nefarious view of the
+
+2324
+01:15:03,260 --> 01:15:06,100
+leadership. I think it's just a fact of
+
+2325
+01:15:04,840 --> 01:15:06,619
+>> Oh, I think it is.
+
+2326
+01:15:06,100 --> 01:15:08,900
+>> Yeah. [laughter]
+
+2327
+01:15:06,619 --> 01:15:11,779
+>> I think those people are specifically
+
+2328
+01:15:08,899 --> 01:15:13,339
+trying to get another 25k per homeless
+
+2329
+01:15:11,779 --> 01:15:14,699
+person, and I don't think they have any
+
+2330
+01:15:13,340 --> 01:15:16,300
+interest in ending the homeless problem.
+
+2331
+01:15:14,699 --> 01:15:18,619
+I think they're making massive profits
+
+2332
+01:15:16,300 --> 01:15:19,820
+on it. Sorry. Uh they there there are
+
+2333
+01:15:18,619 --> 01:15:21,779
+solutions to homelessness. You just
+
+2334
+01:15:19,819 --> 01:15:23,619
+build more homes
+
+2335
+01:15:21,779 --> 01:15:24,979
+and you give people the homes. Like,
+
+2336
+01:15:23,619 --> 01:15:26,260
+sorry, I don't buy it.
+
+2337
+01:15:24,979 --> 01:15:28,259
+>> You know what Buffett could have done?
+
+2338
+01:15:26,260 --> 01:15:29,739
+He could have created a fund to build a
+
+2339
+01:15:28,260 --> 01:15:30,619
+million single family homes.
+
+2340
+01:15:29,739 --> 01:15:34,219
+>> That's true.
+
+2341
+01:15:30,619 --> 01:15:35,242
+>> Yeah. Actually, that would only be
+
+2342
+01:15:34,220 --> 01:15:36,722
+uh yeah, actually that would have been
+
+2343
+01:15:35,242 --> 01:15:39,601
+that math works out. A million seven how
+
+2344
+01:15:36,721 --> 01:15:41,721
+much works out perfectly. Yeah. 160,000
+
+2345
+01:15:39,601 --> 01:15:43,202
+each cost. Yeah. Sure, why not? Or you
+
+2346
+01:15:41,721 --> 01:15:45,601
+could just build them every year off of
+
+2347
+01:15:43,202 --> 01:15:46,440
+the [snorts] the, you know, 7% he's
+
+2348
+01:15:45,601 --> 01:15:49,291
+earning on it or whatever.
+
+2349
+01:15:46,440 --> 01:15:51,188
+>> Or or or you could give a couple used $1
+
+2350
+01:15:49,291 --> 01:15:53,753
+bills to your grandkids. [laughter]
+
+2351
+01:15:51,189 --> 01:15:56,508
+>> You could give them a brown bag of
+
+2352
+01:15:53,752 --> 01:15:58,520
+>> A a crumpled $5 bill, a couple nickels,
+
+2353
+01:15:56,507 --> 01:15:59,841
+and an Adam West. a couple rolls of
+
+2354
+01:15:58,520 --> 01:16:00,201
+quarters [laughter] and go play some
+
+2355
+01:15:59,841 --> 01:16:01,561
+video games, kids.
+
+2356
+01:16:00,202 --> 01:16:02,521
+>> Can you imagine being a Buffett
+
+2357
+01:16:01,561 --> 01:16:03,681
+grandchild?
+
+2358
+01:16:02,520 --> 01:16:05,000
+>> How about being a nephew?
+
+2359
+01:16:03,681 --> 01:16:06,561
+>> Can you get 500?
+
+2360
+01:16:05,001 --> 01:16:07,440
+>> What what what about the niece or the
+
+2361
+01:16:06,561 --> 01:16:09,987
+nephew? Oh my god.
+
+2362
+01:16:07,440 --> 01:16:10,641
+>> Now I'm just on the outside looking in.
+
+2363
+01:16:09,987 --> 01:16:12,041
+[laughter]
+
+2364
+01:16:10,641 --> 01:16:12,162
+>> And isn't he old enough to have great
+
+2365
+01:16:12,041 --> 01:16:13,662
+grandkids?
+
+2366
+01:16:12,162 --> 01:16:13,722
+>> Can I get an Amazon gift card? Of
+
+2367
+01:16:13,662 --> 01:16:15,601
+course.
+
+2368
+01:16:13,721 --> 01:16:16,822
+>> 'Cause he's 96, so he must have great
+
+2369
+01:16:15,601 --> 01:16:19,061
+grandkids. They got to be saying, what
+
+2370
+01:16:16,822 --> 01:16:21,141
+do we chop liver? I mean [laughter]
+
+2371
+01:16:19,061 --> 01:16:23,141
+>> I got an idea for I got an idea for the
+
+2372
+01:16:21,141 --> 01:16:25,662
+three grandkids. I'm sorry, for his
+
+2373
+01:16:23,141 --> 01:16:27,940
+three kids. Give every single niece and
+
+2374
+01:16:25,662 --> 01:16:29,702
+nephew their own NGO. Just give them a
+
+2375
+01:16:27,940 --> 01:16:31,420
+billion dollar NGO. Tell them to start
+
+2376
+01:16:29,702 --> 01:16:33,461
+whatever the heck they want and they can
+
+2377
+01:16:31,421 --> 01:16:36,141
+pay themselves $10 million a year.
+
+2378
+01:16:33,461 --> 01:16:37,541
+Problem solved. All right everybody,
+
+2379
+01:16:36,141 --> 01:16:39,020
+another amazing episode of the All-In
+
+2380
+01:16:37,541 --> 01:16:39,900
+podcast. We'll see you all next time.
+
+2381
+01:16:39,020 --> 01:16:43,221
+Bye-bye.
+
+2382
+01:16:39,900 --> 01:16:46,101
+>> Love you, Besties. Bye-bye.
+
+2383
+01:16:43,221 --> 01:16:49,242
+We'll let [music] your winners ride.
+
+2384
+01:16:46,101 --> 01:16:49,242
+>> Rain Man, David Sacks.
+
+2385
+01:16:50,341 --> 01:16:53,781
+>> And it said we open sourced it to the
+
+2386
+01:16:52,181 --> 01:16:54,501
+fans [music] and they've just gone crazy
+
+2387
+01:16:53,782 --> 01:16:56,501
+with it.
+
+2388
+01:16:54,501 --> 01:16:57,742
+>> Love you, West. I'm the Queen of Quinoa.
+
+2389
+01:16:56,501 --> 01:17:00,461
+>> I'm going all in.
+
+2390
+01:16:57,742 --> 01:17:01,078
+>> Let your winners
+
+2391
+01:17:00,461 --> 01:17:03,097
+ride.
+
+2392
+01:17:01,078 --> 01:17:03,098
+[music]
+
+2393
+01:17:03,341 --> 01:17:05,900
+>> Besties are
+
+2394
+01:17:12,868 --> 01:17:15,082
+[music]
+
+2395
+01:17:13,721 --> 01:17:16,641
+>> We should all just get a room and just
+
+2396
+01:17:15,082 --> 01:17:18,108
+have one big huge orgy because they're
+
+2397
+01:17:16,641 --> 01:17:19,480
+all just useless. It's like this like
+
+2398
+01:17:18,108 --> 01:17:23,041
+[music] sexual tension but they just
+
+2399
+01:17:19,480 --> 01:17:23,041
+need to release somehow.
+
+2400
+01:17:26,622 --> 01:17:28,641
+[laughter]
+
+2401
+01:17:27,001 --> 01:17:30,552
+>> We need to get merch.
+
+2402
+01:17:28,641 --> 01:17:32,572
+>> I'm going all in.
+
+2403
+01:17:30,552 --> 01:17:32,573
+[music]
+
+2404
+01:17:36,541 --> 01:17:39,693
+I'm going
+
+2405
+01:17:37,372 --> 01:17:39,692
+>> all in.
