@@ -211,6 +211,271 @@
    ]
   },
   {
+   "html": "anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html",
+   "title": "Dan Ives Reveals His Top AI Stocks For 2027",
+   "channel": "Anthony Pompliano",
+   "date": "2026-12-21",
+   "speakers": "Dan Ives (guest), Anthony Pompliano (host)",
+   "thread_line": "6 threads · growth scare vs bear market, hyperscaler capacity, cyber and software, Anthropic vs open models, SpaceX-Tesla, regulation",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "geopolitics",
+    "macro-rates",
+    "policy",
+    "robotics",
+    "semis",
+    "software",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "early 2027",
+     "color": "green"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "meta",
+     "ticker": "META",
+     "display": "Meta",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "UNCERTAIN",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2028",
+     "color": "green"
+    },
+    {
+     "key": "tsmc",
+     "ticker": "TSM",
+     "display": "TSMC",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "bloom-energy",
+     "ticker": "BE",
+     "display": "Bloom Energy",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "crowdstrike",
+     "ticker": "CRWD",
+     "display": "CrowdStrike",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "3-4 years",
+     "color": "green"
+    },
+    {
+     "key": "palo-alto-networks",
+     "ticker": "PANW",
+     "display": "Palo Alto Networks",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "3-4 years",
+     "color": "green"
+    },
+    {
+     "key": "fortinet",
+     "ticker": "FTNT",
+     "display": "Fortinet",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3-4 years",
+     "color": "green"
+    },
+    {
+     "key": "check-point",
+     "ticker": "CHKP",
+     "display": "Check Point",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3-4 years",
+     "color": "green"
+    },
+    {
+     "key": "tenable",
+     "ticker": "TENB",
+     "display": "Tenable",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3-4 years",
+     "color": "green"
+    },
+    {
+     "key": "rubrik",
+     "ticker": "RBRK",
+     "display": "Rubrik",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3-4 years",
+     "color": "green"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "snowflake",
+     "ticker": "SNOW",
+     "display": "Snowflake",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "servicenow",
+     "ticker": "NOW",
+     "display": "ServiceNow",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "salesforce",
+     "ticker": "CRM",
+     "display": "Salesforce",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "quantinuum",
+     "ticker": null,
+     "display": "Quantinuum",
+     "stance": "WATCHING",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2-5 years",
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "UNCERTAIN",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "navan",
+     "ticker": "NAVN",
+     "display": "Navan",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2-5 years",
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "genius-network-highlights_2026-12-21_world-s-best-negotiation-experts-reveal-their-secret-strategies-voss-cialdini-fisher.html",
    "title": "World's Best Negotiation Experts Reveal Their Secret Strategies | Voss, Cialdini & Fisher",
    "channel": "Genius Network Highlights",
