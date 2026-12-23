@@ -920,6 +920,7 @@
   "peter-h-diamandis": {"name": "Peter H. Diamandis", "ticker": null, "kind": "person", "aliases": []},
   "peter-imagination-in-action": {"name": "Peter @ Imagination in Action", "ticker": null, "kind": "person", "aliases": []},
   "peter-thiel": {"name": "Peter Thiel", "ticker": null, "kind": "person", "aliases": []},
+  "peter-zeihan": {"name": "Peter Zeihan", "ticker": null, "kind": "person", "aliases": []},
   "pfizer": {"name": "Pfizer", "ticker": "PFE", "kind": "company", "aliases": ["pfizer (pfe)"]},
   "phantom": {"name": "Phantom", "ticker": null, "kind": "product", "aliases": []},
   "phil-rosen": {"name": "Phil Rosen", "ticker": null, "kind": "person", "aliases": []},
