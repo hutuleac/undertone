@@ -1,0 +1,4783 @@
+1
+00:00:00,159 --> 00:00:05,479
+Overnight, the revenue was already at a
+
+2
+00:00:02,240 --> 00:00:07,480
+2020 $100 million run rate. Overnight,
+
+3
+00:00:05,480 --> 00:00:09,039
+it became negative. We needed to even
+
+4
+00:00:07,480 --> 00:00:11,880
+pay. So think about it. At that point,
+
+5
+00:00:09,038 --> 00:00:13,640
+by the way, in 2019, we grew 5X from 20
+
+6
+00:00:11,880 --> 00:00:17,600
+million to 100 million.
+
+7
+00:00:13,640 --> 00:00:18,199
+Employees from 200 to 1,200 in a year.
+
+8
+00:00:17,600 --> 00:00:20,079
+So
+
+9
+00:00:18,199 --> 00:00:21,719
+>> What's going on, guys? Obviously, I lost
+
+10
+00:00:20,079 --> 00:00:23,600
+my voice, but don't worry. I'm not going
+
+11
+00:00:21,719 --> 00:00:25,359
+to be talking that much. Ariel Cohen is
+
+12
+00:00:23,600 --> 00:00:26,120
+here. He's the co-founder and CEO of
+
+13
+00:00:25,359 --> 00:00:27,958
+Navan.
+
+14
+00:00:26,120 --> 00:00:29,839
+In this conversation, we talk about a
+
+15
+00:00:27,958 --> 00:00:31,600
+public company that absolutely got
+
+16
+00:00:29,839 --> 00:00:33,798
+smashed because everyone thought AI was
+
+17
+00:00:31,600 --> 00:00:36,000
+going to disrupt it. But then he and his
+
+18
+00:00:33,798 --> 00:00:38,000
+team got together. They're using AI and
+
+19
+00:00:36,000 --> 00:00:40,000
+they have come roaring right back.
+
+20
+00:00:38,000 --> 00:00:41,880
+This is the type of underdog story that
+
+21
+00:00:40,000 --> 00:00:43,560
+founders are all about. And what I find
+
+22
+00:00:41,880 --> 00:00:45,240
+fascinating is that they're attacking a
+
+23
+00:00:43,560 --> 00:00:47,000
+legacy industry in business travel and
+
+24
+00:00:45,240 --> 00:00:49,279
+expense management, but they're doing it
+
+25
+00:00:47,000 --> 00:00:50,840
+with brand new tools and they're using
+
+26
+00:00:49,279 --> 00:00:52,680
+these new tools to build consumer
+
+27
+00:00:50,840 --> 00:00:54,319
+experiences that I find valuable and I
+
+28
+00:00:52,679 --> 00:00:55,840
+think you will as well. This is a
+
+29
+00:00:54,319 --> 00:00:57,679
+fascinating conversation both as a
+
+30
+00:00:55,840 --> 00:00:59,400
+consumer, but also as an investor
+
+31
+00:00:57,679 --> 00:01:01,039
+looking at the public market, trying to
+
+32
+00:00:59,399 --> 00:01:02,359
+understand where is AI going to have a
+
+33
+00:01:01,039 --> 00:01:03,918
+negative impact and where is it going to
+
+34
+00:01:02,359 --> 00:01:06,000
+have a positive impact. Here's my
+
+35
+00:01:03,918 --> 00:01:07,399
+conversation with Ariel Cohen.
+
+36
+00:01:06,000 --> 00:01:09,120
+All right, Ariel, let's start with uh
+
+37
+00:01:07,400 --> 00:01:10,959
+your stock got crushed right after you
+
+38
+00:01:09,120 --> 00:01:12,680
+went public. Everyone thought AI was
+
+39
+00:01:10,959 --> 00:01:14,519
+going to disrupt your business. Stock
+
+40
+00:01:12,680 --> 00:01:16,639
+dropped significantly. But you're
+
+41
+00:01:14,519 --> 00:01:18,379
+actually using AI to fight back and to
+
+42
+00:01:16,638 --> 00:01:19,098
+build a big business. Tell me what the
+
+43
+00:01:18,379 --> 00:01:21,180
+market got wrong.
+
+44
+00:01:19,099 --> 00:01:24,698
+>> Yeah. First of all, we went from 25 our
+
+45
+00:01:21,180 --> 00:01:26,419
+IPO price to eight like in in no time.
+
+46
+00:01:24,698 --> 00:01:28,859
+March last year, actually end of March,
+
+47
+00:01:26,418 --> 00:01:31,459
+we were eight bucks. So think how hard
+
+48
+00:01:28,859 --> 00:01:33,739
+it is to convince the team that it will
+
+49
+00:01:31,459 --> 00:01:35,500
+be okay. And I remember I would do this
+
+50
+00:01:33,739 --> 00:01:37,338
+all hands and I will tell the team, hey,
+
+51
+00:01:35,500 --> 00:01:39,939
+look, you all know our metrics. You all
+
+52
+00:01:37,338 --> 00:01:42,338
+know that we are going extremely fast.
+
+53
+00:01:39,939 --> 00:01:45,859
+Uh you know that customers love us. You
+
+54
+00:01:42,338 --> 00:01:48,219
+actually know our AI story. So stay and
+
+55
+00:01:45,859 --> 00:01:49,739
+eventually the market will get it.
+
+56
+00:01:48,219 --> 00:01:51,579
+And our share price completely
+
+57
+00:01:49,739 --> 00:01:53,939
+recovered. We are now traded at around
+
+58
+00:01:51,579 --> 00:01:56,859
+32 and kind of we just came out of a
+
+59
+00:01:53,939 --> 00:01:59,659
+quarter of reporting 40% year-over-year
+
+60
+00:01:56,859 --> 00:02:00,831
+revenue growth rate, profitable, cash
+
+61
+00:01:59,659 --> 00:02:03,871
+flow positive.
+
+62
+00:02:00,831 --> 00:02:06,791
+So a lot of a positive momentum. But the
+
+63
+00:02:03,871 --> 00:02:09,991
+AI story was in a van from day one. We
+
+64
+00:02:06,792 --> 00:02:12,032
+started the company in 2015 and our goal
+
+65
+00:02:09,991 --> 00:02:14,431
+was that to make travel easy, to make it
+
+66
+00:02:12,032 --> 00:02:16,671
+easy. And to make it easy, you have to
+
+67
+00:02:14,431 --> 00:02:18,271
+use AI. Think about it. You come to our
+
+68
+00:02:16,671 --> 00:02:20,632
+system, it takes seven minutes to book
+
+69
+00:02:18,271 --> 00:02:22,711
+your entire business trip. And all of
+
+70
+00:02:20,632 --> 00:02:25,152
+this back then was machine learning. I
+
+71
+00:02:22,711 --> 00:02:27,711
+know you. I know the content. I know
+
+72
+00:02:25,151 --> 00:02:29,111
+your company. I know people like you. I
+
+73
+00:02:27,711 --> 00:02:30,311
+can serve you with the flight that
+
+74
+00:02:29,111 --> 00:02:31,271
+you're going to book. I can serve you
+
+75
+00:02:30,312 --> 00:02:33,472
+with the hotel that you're going to
+
+76
+00:02:31,271 --> 00:02:36,111
+book. You don't need to sort and search
+
+77
+00:02:33,472 --> 00:02:38,092
+and get into uh, you know, a lot of
+
+78
+00:02:36,111 --> 00:02:41,611
+process. So AI was always part of the
+
+79
+00:02:38,092 --> 00:02:43,332
+company. The magic was that uh before
+
+80
+00:02:41,611 --> 00:02:45,371
+Gen AI actually became a thing, we
+
+81
+00:02:43,331 --> 00:02:47,331
+already knew about it and we knew that
+
+82
+00:02:45,372 --> 00:02:50,052
+we can solve one of the biggest problem
+
+83
+00:02:47,331 --> 00:02:52,491
+in travel when you travel agencies,
+
+84
+00:02:50,051 --> 00:02:54,771
+which is service. In business travel,
+
+85
+00:02:52,491 --> 00:02:58,251
+30% of your bookings, people will
+
+86
+00:02:54,771 --> 00:03:02,171
+change. If we can do that service for
+
+87
+00:02:58,252 --> 00:03:04,212
+you uh with Gen AI, it suggests that the
+
+88
+00:03:02,171 --> 00:03:06,451
+quality will be high. We can change your
+
+89
+00:03:04,211 --> 00:03:08,371
+trip. We can book your hotel. We can do
+
+90
+00:03:06,451 --> 00:03:11,091
+everything for you. Then our entire
+
+91
+00:03:08,372 --> 00:03:12,972
+business model will change. So four
+
+92
+00:03:11,092 --> 00:03:16,731
+years ago, we started to develop Ava,
+
+93
+00:03:12,972 --> 00:03:19,092
+our chatbot with our entire homegrown um
+
+94
+00:03:16,731 --> 00:03:20,592
+AI infrastructure, especially agentic
+
+95
+00:03:19,092 --> 00:03:23,792
+platform. I will explain in a second
+
+96
+00:03:20,592 --> 00:03:27,592
+why. And this thing picked like today,
+
+97
+00:03:23,792 --> 00:03:31,192
+64% of our discussions uh are done with
+
+98
+00:03:27,592 --> 00:03:33,512
+AI. Uh so people didn't see it because
+
+99
+00:03:31,192 --> 00:03:36,512
+people view us as a SaaS company. But
+
+100
+00:03:33,512 --> 00:03:38,271
+our business model is is usage. Uh so
+
+101
+00:03:36,512 --> 00:03:40,271
+completely the opposite. We are getting
+
+102
+00:03:38,271 --> 00:03:42,951
+paid exactly like AI when we are doing
+
+103
+00:03:40,271 --> 00:03:44,831
+something for you or for an airline or
+
+104
+00:03:42,951 --> 00:03:46,951
+for for hotel. So the business model is
+
+105
+00:03:44,831 --> 00:03:49,751
+actually not SaaS, was never SaaS. But
+
+106
+00:03:46,951 --> 00:03:51,912
+people viewed us as Silicon Valley. Here
+
+107
+00:03:49,752 --> 00:03:54,391
+are the investors. They sell to
+
+108
+00:03:51,912 --> 00:03:57,592
+companies. Uh it's us.
+
+109
+00:03:54,391 --> 00:04:00,072
+And when and we IPOed on the same time
+
+110
+00:03:57,592 --> 00:04:02,734
+that SaaS was starting to to tank. So it
+
+111
+00:04:00,072 --> 00:04:05,734
+took us uh I think four or five to
+
+112
+00:04:02,734 --> 00:04:07,134
+explain to the market it's not SaaS.
+
+113
+00:04:05,734 --> 00:04:09,493
+It's completely different business
+
+114
+00:04:07,133 --> 00:04:11,653
+model. Uh we are enjoying, we are
+
+115
+00:04:09,493 --> 00:04:13,294
+benefiting from AI. Look at our gross
+
+116
+00:04:11,653 --> 00:04:17,293
+margins. Usually a travel agency will
+
+117
+00:04:13,294 --> 00:04:19,894
+have 50 to 60% gross margins. Our is at
+
+118
+00:04:17,293 --> 00:04:21,733
+78 and keep going up. So if you want the
+
+119
+00:04:19,894 --> 00:04:23,814
+proof. And by the way, we are getting
+
+120
+00:04:21,733 --> 00:04:26,653
+way more engagement, which we we measure
+
+121
+00:04:23,814 --> 00:04:28,334
+through NPS, by using Gen AI. And
+
+122
+00:04:26,653 --> 00:04:30,894
+eventually the market got it right. It
+
+123
+00:04:28,334 --> 00:04:33,014
+actually surprisingly didn't took it
+
+124
+00:04:30,894 --> 00:04:34,614
+didn't take that long to to have the
+
+125
+00:04:33,014 --> 00:04:36,853
+market kind of noticing.
+
+126
+00:04:34,613 --> 00:04:38,774
+>> Now, when you talk about the AI system
+
+127
+00:04:36,853 --> 00:04:41,193
+that you've built, uh you have full
+
+128
+00:04:38,774 --> 00:04:42,593
+sovereignty over that system. So
+
+129
+00:04:41,194 --> 00:04:44,153
+explain, you know, I think people know
+
+130
+00:04:42,593 --> 00:04:46,394
+I've got a little bit of experience at
+
+131
+00:04:44,153 --> 00:04:48,593
+this point now dealing with uh the large
+
+132
+00:04:46,394 --> 00:04:49,834
+language labs and building sovereignty.
+
+133
+00:04:48,593 --> 00:04:51,514
+How exactly did you build this?
+
+134
+00:04:49,834 --> 00:04:55,314
+>> Yes. First of all, I think something
+
+135
+00:04:51,514 --> 00:04:58,153
+that is from day one up until today, we
+
+136
+00:04:55,314 --> 00:05:00,914
+are not doing AI or any technology
+
+137
+00:04:58,153 --> 00:05:03,093
+because it's a fashionable or because
+
+138
+00:05:00,913 --> 00:05:05,074
+people need to see AI.
+
+139
+00:05:03,093 --> 00:05:07,033
+We are doing stuff to solve real
+
+140
+00:05:05,074 --> 00:05:09,554
+business problems for ourselves and our
+
+141
+00:05:07,033 --> 00:05:12,353
+customers. So that's really important.
+
+142
+00:05:09,553 --> 00:05:13,553
+Uh we've built our own agentic platform
+
+143
+00:05:12,353 --> 00:05:16,113
+for a reason.
+
+144
+00:05:13,553 --> 00:05:19,274
+Uh we have a problem that we need to
+
+145
+00:05:16,113 --> 00:05:22,913
+combine AI agents with human agents,
+
+146
+00:05:19,274 --> 00:05:25,473
+travel agents. Uh it is impossible to
+
+147
+00:05:22,913 --> 00:05:27,553
+support a real business trip by just
+
+148
+00:05:25,473 --> 00:05:29,113
+using AI agents. There is a lot of
+
+149
+00:05:27,553 --> 00:05:32,113
+operations that is done behind the
+
+150
+00:05:29,113 --> 00:05:34,834
+scenes that is actually manual. Uh there
+
+151
+00:05:32,113 --> 00:05:36,353
+is uh sometimes you will want to talk
+
+152
+00:05:34,834 --> 00:05:38,233
+with an agent. You are stuck in the
+
+153
+00:05:36,353 --> 00:05:41,834
+airport, the flight got canceled, even
+
+154
+00:05:38,233 --> 00:05:43,834
+if it is the best uh AI agent, you will
+
+155
+00:05:41,834 --> 00:05:45,754
+want to talk with an agent. Sometimes we
+
+156
+00:05:43,834 --> 00:05:47,793
+need to pick up the phone to our
+
+157
+00:05:45,754 --> 00:05:50,153
+partner, Marriott, to our partner,
+
+158
+00:05:47,793 --> 00:05:54,394
+United, and to tell them, we need a
+
+159
+00:05:50,153 --> 00:05:56,834
+solution for this 1K global service gold
+
+160
+00:05:54,394 --> 00:05:59,793
+right now for you. If you actually want
+
+161
+00:05:56,834 --> 00:06:01,874
+to put you on the last seat on the
+
+162
+00:05:59,793 --> 00:06:04,193
+flight, AI will not solve it for you. So
+
+163
+00:06:01,874 --> 00:06:07,375
+our agentic platform is actually
+
+164
+00:06:04,194 --> 00:06:11,775
+orchestrating in real in a kind of
+
+165
+00:06:07,375 --> 00:06:14,055
+magical way AI agents with human agents.
+
+166
+00:06:11,774 --> 00:06:18,094
+And this orchestration actually creates
+
+167
+00:06:14,055 --> 00:06:20,935
+in a while we are using a lot of AI,
+
+168
+00:06:18,095 --> 00:06:22,975
+high NPS, high CSAT. So that's why we've
+
+169
+00:06:20,935 --> 00:06:24,535
+developed our own agentic platform.
+
+170
+00:06:22,975 --> 00:06:26,575
+Developing our own model, and I know
+
+171
+00:06:24,535 --> 00:06:28,255
+that you are very, you know, bullish
+
+172
+00:06:26,574 --> 00:06:29,654
+about that, was first of all the
+
+173
+00:06:28,254 --> 00:06:31,694
+advantages that you get when you
+
+174
+00:06:29,654 --> 00:06:34,334
+actually run small models versus, you
+
+175
+00:06:31,694 --> 00:06:36,394
+know, frontier big models, especially
+
+176
+00:06:34,334 --> 00:06:38,394
+around quality. So it started with
+
+177
+00:06:36,394 --> 00:06:40,234
+quality, not with cost. The quality of
+
+178
+00:06:38,394 --> 00:06:43,314
+the discussion, we saw when we moved
+
+179
+00:06:40,235 --> 00:06:45,995
+from frontier models to our own model,
+
+180
+00:06:43,314 --> 00:06:48,754
+we saw a spike in the deflection calls
+
+181
+00:06:45,995 --> 00:06:51,314
+that are done by the AI agents, but also
+
+182
+00:06:48,754 --> 00:06:52,154
+the quality, the satisfaction from that
+
+183
+00:06:51,314 --> 00:06:54,274
+agent.
+
+184
+00:06:52,154 --> 00:06:57,274
+So that was a main reason to go to our
+
+185
+00:06:54,274 --> 00:06:59,514
+own model. The other one is
+
+186
+00:06:57,274 --> 00:07:01,474
+kind of controlling our own destiny and
+
+187
+00:06:59,514 --> 00:07:05,354
+obviously cost. So all of these things
+
+188
+00:07:01,475 --> 00:07:09,235
+together, we in I think nine months
+
+189
+00:07:05,355 --> 00:07:11,795
+moved from using frontier labs to using
+
+190
+00:07:09,235 --> 00:07:14,235
+our own model in more than 80% of the of
+
+191
+00:07:11,795 --> 00:07:16,235
+the cases, which 10% of that we are
+
+192
+00:07:14,235 --> 00:07:17,675
+actually just keeping for redundancy. So
+
+193
+00:07:16,235 --> 00:07:19,035
+you can see that we are basically having
+
+194
+00:07:17,675 --> 00:07:19,875
+our own we're controlling our own
+
+195
+00:07:19,035 --> 00:07:22,235
+destiny.
+
+196
+00:07:19,875 --> 00:07:25,274
+>> When you think about building that, how
+
+197
+00:07:22,235 --> 00:07:27,275
+much of it is your training on internal
+
+198
+00:07:25,274 --> 00:07:29,354
+information, data, etc., that is unique
+
+199
+00:07:27,274 --> 00:07:31,274
+to you versus you guys are going to your
+
+200
+00:07:29,355 --> 00:07:32,715
+partners and getting information or
+
+201
+00:07:31,274 --> 00:07:35,034
+training data? Like just talk a little
+
+202
+00:07:32,714 --> 00:07:36,674
+bit about the process of a specialized
+
+203
+00:07:35,035 --> 00:07:37,275
+model or specialized expertise.
+
+204
+00:07:36,675 --> 00:07:39,795
+>> Yeah.
+
+205
+00:07:37,274 --> 00:07:41,674
+>> You need the the data to make this work.
+
+206
+00:07:39,795 --> 00:07:43,515
+>> Travel and payments, we are in both
+
+207
+00:07:41,675 --> 00:07:45,835
+businesses. So payments, think about it
+
+208
+00:07:43,514 --> 00:07:48,555
+that we need to be able to create a
+
+209
+00:07:45,834 --> 00:07:50,995
+credit card for people all over the
+
+210
+00:07:48,555 --> 00:07:53,435
+world. So basically to generate a credit
+
+211
+00:07:50,995 --> 00:07:55,715
+card, but also to have the ability to
+
+212
+00:07:53,435 --> 00:08:00,355
+support any type of payment. So there is
+
+213
+00:07:55,714 --> 00:08:02,714
+a lot of built-in physical world, legal,
+
+214
+00:08:00,355 --> 00:08:05,955
+you know, regulation, everything,
+
+215
+00:08:02,714 --> 00:08:07,394
+compliance in credit cards. Same with
+
+216
+00:08:05,954 --> 00:08:08,697
+travel. You need to be licensed
+
+217
+00:08:07,394 --> 00:08:10,377
+everywhere. Sometimes in the US, there
+
+218
+00:08:08,697 --> 00:08:12,377
+are states that requires you to have
+
+219
+00:08:10,377 --> 00:08:15,137
+different licenses. You need to have
+
+220
+00:08:12,377 --> 00:08:17,537
+agreements with airlines globally,
+
+221
+00:08:15,137 --> 00:08:19,536
+locally. So a United Airlines agreement
+
+222
+00:08:17,536 --> 00:08:22,197
+in the US does not mean that I have a
+
+223
+00:08:19,536 --> 00:08:24,376
+United Airlines agreement in Australia.
+
+224
+00:08:22,197 --> 00:08:26,096
+And to give you the right price if you
+
+225
+00:08:24,377 --> 00:08:28,537
+are in Australia, I need to have that
+
+226
+00:08:26,096 --> 00:08:31,376
+point of sale. So in travel and in
+
+227
+00:08:28,536 --> 00:08:34,697
+payments, you have endless amount of
+
+228
+00:08:31,377 --> 00:08:38,096
+data and this amount of sources of data.
+
+229
+00:08:34,697 --> 00:08:40,376
+Think about VAT compliance. VAT, GST in
+
+230
+00:08:38,096 --> 00:08:42,655
+India, VAT in Germany, I always like to
+
+231
+00:08:40,376 --> 00:08:45,096
+give this example, is different when you
+
+232
+00:08:42,655 --> 00:08:47,356
+sit inside the restaurant than outside
+
+233
+00:08:45,096 --> 00:08:48,756
+the restaurant. So our system knows all
+
+234
+00:08:47,356 --> 00:08:50,276
+of these things because that was the
+
+235
+00:08:48,756 --> 00:08:52,156
+knowledge that we gathered through
+
+236
+00:08:50,277 --> 00:08:54,717
+connecting to a lot of systems over the
+
+237
+00:08:52,157 --> 00:08:56,357
+year the years. Now this data sits in a
+
+238
+00:08:54,716 --> 00:08:58,197
+van for very, very long time. We
+
+239
+00:08:56,356 --> 00:08:59,716
+actually started to collect data like 10
+
+240
+00:08:58,197 --> 00:09:02,716
+years ago. We knew that one day it will
+
+241
+00:08:59,716 --> 00:09:04,636
+pay off. And now we can build our own
+
+242
+00:09:02,716 --> 00:09:06,197
+model. So that's more of the
+
+243
+00:09:04,636 --> 00:09:07,436
+connectivity
+
+244
+00:09:06,197 --> 00:09:10,116
+to the world.
+
+245
+00:09:07,437 --> 00:09:12,917
+And all of this came from the outside,
+
+246
+00:09:10,116 --> 00:09:14,996
+but it's now a Navan data. The other
+
+247
+00:09:12,917 --> 00:09:17,517
+extremely important part of this is what
+
+248
+00:09:14,996 --> 00:09:20,556
+everybody and us are calling memory.
+
+249
+00:09:17,517 --> 00:09:23,477
+That is the data about you. What do you
+
+250
+00:09:20,557 --> 00:09:26,157
+want? Uh things that are travel related
+
+251
+00:09:23,476 --> 00:09:29,956
+such as what is your loyalty
+
+252
+00:09:26,157 --> 00:09:32,257
+in every uh supplier, but also what do
+
+253
+00:09:29,956 --> 00:09:34,736
+you like? You know, do you like boutique
+
+254
+00:09:32,256 --> 00:09:36,176
+hotels? Do you like hotels with bars? Do
+
+255
+00:09:34,736 --> 00:09:38,057
+you really care about the gym? Do you
+
+256
+00:09:36,177 --> 00:09:40,697
+really care about is the room having
+
+257
+00:09:38,057 --> 00:09:43,937
+carpets or not? It's actually all real
+
+258
+00:09:40,697 --> 00:09:46,017
+data [snorts] that we have internally
+
+259
+00:09:43,937 --> 00:09:48,297
+and we are using it to create for you a
+
+260
+00:09:46,017 --> 00:09:52,497
+magical experience. When we use AI, the
+
+261
+00:09:48,297 --> 00:09:54,657
+NPS is 78. When we don't is 45. Both are
+
+262
+00:09:52,496 --> 00:09:56,896
+fairly high compared to the industry,
+
+263
+00:09:54,657 --> 00:09:58,737
+but think about it, 78 NPS, it means
+
+264
+00:09:56,897 --> 00:10:00,897
+that most of the users that are using us
+
+265
+00:09:58,736 --> 00:10:01,296
+through the AI lens are very, very
+
+266
+00:10:00,897 --> 00:10:02,456
+happy.
+
+267
+00:10:01,297 --> 00:10:03,497
+>> Why do you think it's higher when you're
+
+268
+00:10:02,456 --> 00:10:05,937
+using the AI?
+
+269
+00:10:03,496 --> 00:10:08,256
+>> Because, you know, it's so interesting.
+
+270
+00:10:05,937 --> 00:10:10,358
+We are founders. We started a company uh
+
+271
+00:10:08,256 --> 00:10:12,117
+uh with a vision. The vision was that it
+
+272
+00:10:10,357 --> 00:10:14,517
+will be super easy for you to book a
+
+273
+00:10:12,118 --> 00:10:17,358
+trip, so you will be able to focus on
+
+274
+00:10:14,518 --> 00:10:18,918
+being there, on meeting people, on not
+
+275
+00:10:17,357 --> 00:10:21,917
+thinking about like when do you need to
+
+276
+00:10:18,918 --> 00:10:24,358
+leave to the airport? Is there traffic
+
+277
+00:10:21,918 --> 00:10:25,998
+or not? You know, flight notifications,
+
+278
+00:10:24,357 --> 00:10:28,117
+the flight got canceled, is there a
+
+279
+00:10:25,998 --> 00:10:29,798
+club? All of these things that road
+
+280
+00:10:28,118 --> 00:10:31,478
+warriors and travelers like business
+
+281
+00:10:29,798 --> 00:10:32,557
+travelers are kind of used to to fight.
+
+282
+00:10:31,477 --> 00:10:34,397
+That's why it's called the road
+
+283
+00:10:32,557 --> 00:10:36,837
+warriors. And we said we want to
+
+284
+00:10:34,398 --> 00:10:38,677
+actually kill the warrior part. We want
+
+285
+00:10:36,837 --> 00:10:41,278
+to like it's easy, it's smooth. I'm
+
+286
+00:10:38,677 --> 00:10:43,278
+focusing on the real thing, meeting. And
+
+287
+00:10:41,278 --> 00:10:45,598
+the reality is that with the technology
+
+288
+00:10:43,278 --> 00:10:47,837
+that was around before GenAI, you can
+
+289
+00:10:45,597 --> 00:10:49,877
+build a really nice app, a really nice
+
+290
+00:10:47,837 --> 00:10:51,477
+website. You can personalize it kind of
+
+291
+00:10:49,878 --> 00:10:54,198
+Netflix style. I'm going to create a
+
+292
+00:10:51,477 --> 00:10:56,037
+match between you and a and a flight
+
+293
+00:10:54,197 --> 00:10:59,197
+exactly as Netflix is creating a match
+
+294
+00:10:56,038 --> 00:11:01,717
+between you and a movie. Uh so we could
+
+295
+00:10:59,197 --> 00:11:04,837
+actually get nice satisfaction way
+
+296
+00:11:01,717 --> 00:11:07,197
+better than our than our competitors.
+
+297
+00:11:04,837 --> 00:11:10,317
+GenAI is taking the level of
+
+298
+00:11:07,197 --> 00:11:13,638
+personalization on one side, but also
+
+299
+00:11:10,317 --> 00:11:16,077
+the ability to do everything uh for you
+
+300
+00:11:13,638 --> 00:11:17,478
+because of what agents can do to to a
+
+301
+00:11:16,077 --> 00:11:19,077
+completely different level.
+
+302
+00:11:17,477 --> 00:11:21,517
+So now we are no longer thinking about
+
+303
+00:11:19,077 --> 00:11:23,357
+it as flight, hotels, cars as usually,
+
+304
+00:11:21,518 --> 00:11:24,557
+you know, travel agency will think about
+
+305
+00:11:23,357 --> 00:11:26,997
+it like this. We think about it as the
+
+306
+00:11:24,557 --> 00:11:28,957
+entire experience. You land in New York,
+
+307
+00:11:26,998 --> 00:11:31,238
+we are telling you welcome.
+
+308
+00:11:28,957 --> 00:11:33,517
+Uh here is your ride. The best way to
+
+309
+00:11:31,238 --> 00:11:37,318
+get right now at this time from New York
+
+310
+00:11:33,518 --> 00:11:39,358
+to the center is a blade or a car or a
+
+311
+00:11:37,317 --> 00:11:41,278
+subway or whatever, right? Then you
+
+312
+00:11:39,357 --> 00:11:42,757
+arrive, we see that you have some time.
+
+313
+00:11:41,278 --> 00:11:44,598
+Do you want to go and have breakfast
+
+314
+00:11:42,758 --> 00:11:46,398
+here? We think that this restaurant is
+
+315
+00:11:44,597 --> 00:11:48,437
+the one that is that will meet all of
+
+316
+00:11:46,398 --> 00:11:50,677
+your needs, right? Uh we see that there
+
+317
+00:11:48,437 --> 00:11:52,038
+is an NBA game at the night and we see
+
+318
+00:11:50,677 --> 00:11:53,197
+that you don't have any dinner or
+
+319
+00:11:52,038 --> 00:11:55,518
+meeting or whatever. Do you want us to
+
+320
+00:11:53,197 --> 00:11:57,798
+book you a ticket? So it's an entire
+
+321
+00:11:55,518 --> 00:12:00,437
+experience and to build that kind of
+
+322
+00:11:57,798 --> 00:12:02,238
+thing before AI, it was impossible.
+
+323
+00:12:00,437 --> 00:12:04,357
+First of all, we'd never had enough
+
+324
+00:12:02,238 --> 00:12:06,318
+developers because there is a lot of
+
+325
+00:12:04,357 --> 00:12:08,677
+priorities that are competing.
+
+326
+00:12:06,317 --> 00:12:10,717
+Uh but also the technology was not there
+
+327
+00:12:08,677 --> 00:12:12,158
+to build something on that level of
+
+328
+00:12:10,717 --> 00:12:13,598
+personalization.
+
+329
+00:12:12,158 --> 00:12:16,558
+>> This episode is brought to you
+
+330
+00:12:13,599 --> 00:12:18,439
+>> Figure. You can earn up to $1,250
+
+331
+00:12:16,558 --> 00:12:20,158
+this Christmas just for taking out your
+
+332
+00:12:18,438 --> 00:12:21,558
+first crypto-backed loan. [music] Our
+
+333
+00:12:20,158 --> 00:12:23,678
+partner, Figure, is running a special
+
+334
+00:12:21,558 --> 00:12:25,918
+holiday promo from December 1st to the
+
+335
+00:12:23,678 --> 00:12:27,399
+31st. Borrow against your crypto without
+
+336
+00:12:25,918 --> 00:12:29,239
+selling it, and when your first loan
+
+337
+00:12:27,399 --> 00:12:31,558
+funds, you earn a reward. [music] The
+
+338
+00:12:29,239 --> 00:12:33,158
+bigger the loan, the bigger the reward.
+
+339
+00:12:31,558 --> 00:12:34,759
+Details and eligibility are in the
+
+340
+00:12:33,158 --> 00:12:37,198
+description below. If you're into
+
+341
+00:12:34,759 --> 00:12:38,899
+Bitcoin, you already know selling's the
+
+342
+00:12:37,198 --> 00:12:40,278
+last thing you want to do.
+
+343
+00:12:38,899 --> 00:12:43,038
+But at the same time, [music] life
+
+344
+00:12:40,278 --> 00:12:44,879
+happens, man. Opportunities arise, bills
+
+345
+00:12:43,038 --> 00:12:46,718
+come up, and markets move. That's where
+
+346
+00:12:44,879 --> 00:12:48,438
+Figure comes in. Instead of selling your
+
+347
+00:12:46,719 --> 00:12:50,199
+Bitcoin, Figure lets you borrow against
+
+348
+00:12:48,438 --> 00:12:52,158
+it so you [music] can get cash without
+
+349
+00:12:50,198 --> 00:12:54,378
+losing your position, and they also
+
+350
+00:12:52,158 --> 00:12:56,859
+avoid triggering a tax event.
+
+351
+00:12:54,379 --> 00:12:58,418
+Right now, their loans are around 8.91%
+
+352
+00:12:56,859 --> 00:13:02,078
+interest. That's 9.9% [music]
+
+353
+00:12:58,418 --> 00:13:03,499
+APR at a 50% loan to value. So you keep
+
+354
+00:13:02,077 --> 00:13:05,538
+[music] your upside but still get
+
+355
+00:13:03,499 --> 00:13:07,658
+liquidity. And I know the first question
+
+356
+00:13:05,538 --> 00:13:10,379
+people ask is, yeah, [music] but is it
+
+357
+00:13:07,658 --> 00:13:13,019
+safe? It's a good question. Figure uses
+
+358
+00:13:10,379 --> 00:13:14,979
+MPC custody, which basically means your
+
+359
+00:13:13,019 --> 00:13:16,818
+Bitcoin stays in its own segregated
+
+360
+00:13:14,979 --> 00:13:18,819
+wallet. It's not [music] being lent out,
+
+361
+00:13:16,818 --> 00:13:20,738
+pooled, or sitting on some exchange.
+
+362
+00:13:18,818 --> 00:13:22,538
+They also have optional liquidation
+
+363
+00:13:20,739 --> 00:13:24,179
+protection, which helps if the market
+
+364
+00:13:22,538 --> 00:13:25,818
+gets volatile. And if you're on the
+
+365
+00:13:24,178 --> 00:13:27,259
+other side, like [music] you've got cash
+
+366
+00:13:25,818 --> 00:13:29,098
+and you want to yield, they've got
+
+367
+00:13:27,259 --> 00:13:32,418
+something called Democratized Prime.
+
+368
+00:13:29,099 --> 00:13:34,019
+It's earning up to 9% APY paid hourly
+
+369
+00:13:32,418 --> 00:13:36,938
+and is backed [music] by real world
+
+370
+00:13:34,019 --> 00:13:37,859
+assets, not just token inflation. So
+
+371
+00:13:36,938 --> 00:13:39,498
+whether you're trying to hold your
+
+372
+00:13:37,859 --> 00:13:41,219
+Bitcoin long term [music] or actually
+
+373
+00:13:39,499 --> 00:13:43,038
+put capital to work, it's a pretty
+
+374
+00:13:41,219 --> 00:13:44,399
+interesting setup. If you want to check
+
+375
+00:13:43,038 --> 00:13:46,278
+it out, I've got a link in the
+
+376
+00:13:44,399 --> 00:13:49,293
+description that you can go to, or you
+
+377
+00:13:46,278 --> 00:13:49,293
+can go to figuremarkets.co/pomp. [music]
+
+378
+00:13:50,958 --> 00:13:55,598
+Now, when you're building this out,
+
+379
+00:13:53,119 --> 00:13:57,559
+obviously there are a lot of moving
+
+380
+00:13:55,599 --> 00:13:58,759
+parts in the AI industry. There's new
+
+381
+00:13:57,558 --> 00:14:00,238
+models coming out, there's new
+
+382
+00:13:58,759 --> 00:14:02,079
+competitors. There are people who think
+
+383
+00:14:00,239 --> 00:14:02,519
+that they can just go and copy your
+
+384
+00:14:02,078 --> 00:14:03,318
+software.
+
+385
+00:14:02,519 --> 00:14:04,999
+>> Yeah. All the time.
+
+386
+00:14:03,318 --> 00:14:07,478
+>> How do you think about what the moats
+
+387
+00:14:04,999 --> 00:14:09,158
+are for your business, but also how to
+
+388
+00:14:07,479 --> 00:14:10,479
+evaluate which of the models or
+
+389
+00:14:09,158 --> 00:14:12,239
+companies that you partner with will
+
+390
+00:14:10,479 --> 00:14:13,439
+still be around in three to five years?
+
+391
+00:14:12,239 --> 00:14:15,141
+>> Yeah. First of all, you know, since
+
+392
+00:14:13,438 --> 00:14:17,700
+we've built Nivana, it's it's kind
+
+393
+00:14:15,140 --> 00:14:20,860
+interesting. When we started it, um
+
+394
+00:14:17,701 --> 00:14:23,181
+every VC uh told us that there are so
+
+395
+00:14:20,860 --> 00:14:24,821
+many companies that tried to disrupt
+
+396
+00:14:23,181 --> 00:14:26,461
+business travel, and it's just
+
+397
+00:14:24,821 --> 00:14:29,581
+impossible. A lot there is a list of
+
+398
+00:14:26,461 --> 00:14:31,541
+reasons why it's impossible. And we were
+
+399
+00:14:29,581 --> 00:14:33,260
+very, very bullish of changing it. We
+
+400
+00:14:31,541 --> 00:14:35,100
+didn't come to this industry with any
+
+401
+00:14:33,260 --> 00:14:36,581
+knowledge. We were not travel agents. I
+
+402
+00:14:35,100 --> 00:14:38,581
+didn't know anything about airlines or
+
+403
+00:14:36,581 --> 00:14:40,620
+hotels, but we are travelers and
+
+404
+00:14:38,581 --> 00:14:43,140
+managers, execs in organizations. So we
+
+405
+00:14:40,620 --> 00:14:45,581
+cared about the budget issue, and we
+
+406
+00:14:43,140 --> 00:14:48,500
+really cared about the, you know, the
+
+407
+00:14:45,581 --> 00:14:50,341
+service, the I'm stuck in this place and
+
+408
+00:14:48,500 --> 00:14:53,180
+help me out and don't tell me that the
+
+409
+00:14:50,341 --> 00:14:57,581
+policy or whatever. So we really, really
+
+410
+00:14:53,181 --> 00:14:59,541
+uh uh cared about uh about that. And as
+
+411
+00:14:57,581 --> 00:15:02,581
+a company,
+
+412
+00:14:59,541 --> 00:15:05,821
+we were always trying to use the latest
+
+413
+00:15:02,581 --> 00:15:07,461
+technology to solve problems. So Elon,
+
+414
+00:15:05,821 --> 00:15:10,261
+my co-founder, is running a team. We
+
+415
+00:15:07,461 --> 00:15:12,860
+call it zero to one. And that team was
+
+416
+00:15:10,260 --> 00:15:16,060
+always saying, okay, here is a problem.
+
+417
+00:15:12,860 --> 00:15:18,341
+Can we solve this problem uh with the
+
+418
+00:15:16,061 --> 00:15:20,021
+most interesting disruptive uh
+
+419
+00:15:18,341 --> 00:15:23,341
+disruptive way?
+
+420
+00:15:20,020 --> 00:15:26,780
+And one of the decisions from day one is
+
+421
+00:15:23,341 --> 00:15:29,701
+to connect to everything. To connect to
+
+422
+00:15:26,780 --> 00:15:31,560
+everything. Uh to connect to low-cost
+
+423
+00:15:29,701 --> 00:15:33,721
+carriers. Nobody wants to connect to
+
+424
+00:15:31,561 --> 00:15:35,360
+them or to support them. We said our
+
+425
+00:15:33,721 --> 00:15:39,841
+users want it, we're going to connect to
+
+426
+00:15:35,360 --> 00:15:42,040
+them. Bus systems in India. Uh any type
+
+427
+00:15:39,841 --> 00:15:45,561
+of everything, everything, everything.
+
+428
+00:15:42,041 --> 00:15:47,881
+This created a moat that if you want to
+
+429
+00:15:45,561 --> 00:15:49,961
+do serious travel, not like I'm
+
+430
+00:15:47,880 --> 00:15:53,321
+traveling from point A to Z and that's
+
+431
+00:15:49,961 --> 00:15:56,240
+the trip, and serious travel, uh it's a
+
+432
+00:15:53,321 --> 00:15:58,921
+moat that it is very, very, very hard to
+
+433
+00:15:56,240 --> 00:16:00,880
+replicate. So during the years, a lot of
+
+434
+00:15:58,921 --> 00:16:02,801
+companies, even before I tried to mimic
+
+435
+00:16:00,880 --> 00:16:04,880
+Navan, there is Navan for Brazil, Navan
+
+436
+00:16:02,801 --> 00:16:07,041
+for Germany, Navan for this. A lot of
+
+437
+00:16:04,880 --> 00:16:08,880
+times we are ending up buying them. Uh
+
+438
+00:16:07,041 --> 00:16:10,201
+but in some cases they just, you know,
+
+439
+00:16:08,880 --> 00:16:12,280
+it's actually without this
+
+440
+00:16:10,201 --> 00:16:14,161
+infrastructure that I would estimate
+
+441
+00:16:12,280 --> 00:16:15,760
+that probably cost more than $1 billion
+
+442
+00:16:14,160 --> 00:16:17,820
+to create, because it's a lot of
+
+443
+00:16:15,760 --> 00:16:19,541
+licensing, global stuff. Think about it
+
+444
+00:16:17,821 --> 00:16:20,701
+like Uber needed to send these people.
+
+445
+00:16:19,542 --> 00:16:22,942
+It's the same thing. We actually use the
+
+446
+00:16:20,701 --> 00:16:24,861
+same model. Even almost the same teams.
+
+447
+00:16:22,942 --> 00:16:27,062
+People from Uber came to work for us to
+
+448
+00:16:24,861 --> 00:16:28,901
+create this go to Australia and don't
+
+449
+00:16:27,062 --> 00:16:31,382
+come back until we have a point of sale
+
+450
+00:16:28,902 --> 00:16:33,022
+in Australia. That's how we operated on
+
+451
+00:16:31,381 --> 00:16:35,101
+our early years. Today it's a major
+
+452
+00:16:33,022 --> 00:16:37,102
+moat. So I would say that's one moat.
+
+453
+00:16:35,101 --> 00:16:38,701
+The other moat, we're not a SaaS
+
+454
+00:16:37,101 --> 00:16:40,461
+company, but we are definitely an
+
+455
+00:16:38,701 --> 00:16:41,802
+enterprise company and we are selling to
+
+456
+00:16:40,461 --> 00:16:45,662
+enterprises.
+
+457
+00:16:41,802 --> 00:16:47,981
+Uh companies like Netflix, Adobe, uh
+
+458
+00:16:45,662 --> 00:16:52,341
+big, big, you know, Unilever, Heineken,
+
+459
+00:16:47,981 --> 00:16:55,442
+big companies. Um and big companies are
+
+460
+00:16:52,341 --> 00:16:58,121
+buying stuff in a certain way.
+
+461
+00:16:55,442 --> 00:17:01,282
+Uh we have one of the best enterprise
+
+462
+00:16:58,121 --> 00:17:04,041
+sales team in uh in Silicon Valley. Uh
+
+463
+00:17:01,282 --> 00:17:06,562
+just to give you an idea, last quarter,
+
+464
+00:17:04,041 --> 00:17:09,481
+they added net new business for the last
+
+465
+00:17:06,561 --> 00:17:10,161
+12 months of more than $4 billion,
+
+466
+00:17:09,481 --> 00:17:12,120
+right?
+
+467
+00:17:10,162 --> 00:17:13,682
+This is like a third of the entire size
+
+468
+00:17:12,121 --> 00:17:15,522
+of Navan that we've created in the last
+
+469
+00:17:13,682 --> 00:17:17,760
+12 years. Really, really strong sales
+
+470
+00:17:15,521 --> 00:17:20,120
+team. That's something that is a huge
+
+471
+00:17:17,760 --> 00:17:22,321
+moat. When you add customer success to
+
+472
+00:17:20,121 --> 00:17:24,001
+this, how do you deploy? How do you
+
+473
+00:17:22,321 --> 00:17:27,561
+support the customer on an ongoing
+
+474
+00:17:24,000 --> 00:17:30,402
+basis? I think what we've created is
+
+475
+00:17:27,561 --> 00:17:31,641
+actually impossible to uh to recreate.
+
+476
+00:17:30,402 --> 00:17:32,961
+And the last thing, and I know it's
+
+477
+00:17:31,642 --> 00:17:35,282
+something that every founder will say,
+
+478
+00:17:32,961 --> 00:17:37,241
+but I really believe in it, culture. I
+
+479
+00:17:35,281 --> 00:17:38,922
+think it is very, very hard to mimic the
+
+480
+00:17:37,241 --> 00:17:42,481
+culture that we've created. We got
+
+481
+00:17:38,922 --> 00:17:44,362
+hardened through a lot of crises. We had
+
+482
+00:17:42,481 --> 00:17:46,375
+an issue with an airline at the
+
+483
+00:17:44,362 --> 00:17:47,467
+beginning of Navan. Then there was
+
+484
+00:17:46,375 --> 00:17:49,505
+>> What was the issue?
+
+485
+00:17:47,467 --> 00:17:51,833
+>> Um you know when you you know who is
+
+486
+00:17:49,505 --> 00:17:54,089
+facing these issues right now? Muse and
+
+487
+00:17:51,833 --> 00:17:56,127
+Instinct. Uh when you don't understand
+
+488
+00:17:54,088 --> 00:17:58,309
+how airlines think, and I'll give an
+
+489
+00:17:56,126 --> 00:17:59,922
+example in a second, they will they're
+
+490
+00:17:58,309 --> 00:18:01,761
+going to block you.
+
+491
+00:17:59,922 --> 00:18:03,521
+And here's the thing, to get to the
+
+492
+00:18:01,761 --> 00:18:05,961
+airplane, which is a physical thing,
+
+493
+00:18:03,521 --> 00:18:09,682
+there is no way to vibe coding it. You
+
+494
+00:18:05,961 --> 00:18:12,241
+need to have real relationships with
+
+495
+00:18:09,682 --> 00:18:14,162
+every airline that is out there.
+
+496
+00:18:12,241 --> 00:18:16,442
+Uh you need to understand how they make
+
+497
+00:18:14,162 --> 00:18:17,961
+money. You need to respect their product
+
+498
+00:18:16,442 --> 00:18:22,883
+and brand. I'll give you one obvious
+
+499
+00:18:17,961 --> 00:18:25,603
+example. Uh a lot of uh uh chatbots,
+
+500
+00:18:22,883 --> 00:18:27,763
+right? Or uh will call will tell you, do
+
+501
+00:18:25,603 --> 00:18:30,962
+you want to book a business class? But
+
+502
+00:18:27,762 --> 00:18:32,602
+you know, United Airlines really values
+
+503
+00:18:30,962 --> 00:18:33,702
+the fact, value the fact that they call
+
+504
+00:18:32,603 --> 00:18:35,962
+it Polaris.
+
+505
+00:18:33,702 --> 00:18:38,962
+And these are the things that comes with
+
+506
+00:18:35,962 --> 00:18:41,363
+Polaris. And Delta really cares about
+
+507
+00:18:38,962 --> 00:18:43,603
+Delta One. And I can go on and on and
+
+508
+00:18:41,363 --> 00:18:45,442
+on, and they view it as a product.
+
+509
+00:18:43,603 --> 00:18:48,163
+And as you don't want to that people
+
+510
+00:18:45,442 --> 00:18:51,002
+will dumb down your product to this is a
+
+511
+00:18:48,163 --> 00:18:53,123
+chatbot, they don't want you to call it
+
+512
+00:18:51,002 --> 00:18:55,242
+this is an airline, this is an airplane,
+
+513
+00:18:53,123 --> 00:18:57,202
+and this is a business class. So when
+
+514
+00:18:55,242 --> 00:18:58,762
+you do this mistakes, because you are
+
+515
+00:18:57,202 --> 00:19:00,883
+from Silicon Valley, you don't really
+
+516
+00:18:58,762 --> 00:19:02,202
+know how the this world operates,
+
+517
+00:19:00,883 --> 00:19:04,323
+they're going to just tell you, they're
+
+518
+00:19:02,202 --> 00:19:05,982
+going to block you. And so you need to
+
+519
+00:19:04,323 --> 00:19:08,063
+learn this. We learned it, okay? We are
+
+520
+00:19:05,982 --> 00:19:11,302
+now again part of our moat. We know how
+
+521
+00:19:08,063 --> 00:19:15,063
+to work with this uh this uh suppliers.
+
+522
+00:19:11,303 --> 00:19:17,263
+Um but then uh uh we had COVID. I said
+
+523
+00:19:15,063 --> 00:19:19,383
+that uh we are a usage model, right? We
+
+524
+00:19:17,262 --> 00:19:22,022
+are only getting paid when you are
+
+525
+00:19:19,383 --> 00:19:24,383
+booking a flight on the Navan platform.
+
+526
+00:19:22,022 --> 00:19:27,742
+So overnight, our revenue was already at
+
+527
+00:19:24,383 --> 00:19:30,263
+a 2020 $100 million run rate. Overnight,
+
+528
+00:19:27,742 --> 00:19:31,462
+it became negative. We needed to pay. So
+
+529
+00:19:30,262 --> 00:19:34,462
+think about it. At that point, by the
+
+530
+00:19:31,462 --> 00:19:37,863
+way, in 2019, we grew 5X from 20 million
+
+531
+00:19:34,462 --> 00:19:41,423
+to 100 million. Employees from 200 to
+
+532
+00:19:37,863 --> 00:19:45,903
+1,200 in a year. So one of the the
+
+533
+00:19:41,423 --> 00:19:48,482
+fastest back then uh B2B uh companies in
+
+534
+00:19:45,903 --> 00:19:50,883
+terms of growth, and went to zero.
+
+535
+00:19:48,482 --> 00:19:53,682
+So think about your OPEX at that point,
+
+536
+00:19:50,883 --> 00:19:55,563
+you know, you're basically uh uh burning
+
+537
+00:19:53,682 --> 00:19:57,403
+a lot of money, almost died.
+
+538
+00:19:55,563 --> 00:20:00,523
+>> Did you have to raise money?
+
+539
+00:19:57,403 --> 00:20:03,522
+>> Yeah, I need to I did layoffs. I raised
+
+540
+00:20:00,522 --> 00:20:05,602
+money in very bad terms, right, in these
+
+541
+00:20:03,522 --> 00:20:07,722
+things. But we also did other things. We
+
+542
+00:20:05,603 --> 00:20:09,163
+innovated with this is when we went to
+
+543
+00:20:07,722 --> 00:20:10,923
+payments and expense.
+
+544
+00:20:09,163 --> 00:20:13,282
+Uh we didn't have payments and expense
+
+545
+00:20:10,923 --> 00:20:15,403
+management before COVID. This is when we
+
+546
+00:20:13,282 --> 00:20:17,242
+decided to actually build our enterprise
+
+547
+00:20:15,403 --> 00:20:20,803
+segment. Now, it's strange. I was
+
+548
+00:20:17,242 --> 00:20:22,842
+selling a sales team in April 2020 to
+
+549
+00:20:20,803 --> 00:20:25,505
+call the person that is managing travel
+
+550
+00:20:22,843 --> 00:20:27,664
+at Netflix really, and to tell that
+
+551
+00:20:25,505 --> 00:20:31,665
+person, hey, we have a travel system for
+
+552
+00:20:27,664 --> 00:20:34,825
+you. Now, like it's it's insanity. But
+
+553
+00:20:31,664 --> 00:20:37,144
+the pitch was and it it it worked.
+
+554
+00:20:34,825 --> 00:20:39,105
+Uh we are fairly new in the market.
+
+555
+00:20:37,144 --> 00:20:41,984
+There is no way that you're going to bet
+
+556
+00:20:39,105 --> 00:20:43,345
+on us, you Netflix, during normal times.
+
+557
+00:20:41,984 --> 00:20:45,464
+You you know, you're going to stay with
+
+558
+00:20:43,345 --> 00:20:46,704
+the safe solution that that is out there
+
+559
+00:20:45,464 --> 00:20:47,865
+that is proven.
+
+560
+00:20:46,704 --> 00:20:49,304
+You're not going to bet on the new
+
+561
+00:20:47,865 --> 00:20:50,585
+thing, even if we'll prove to you that
+
+562
+00:20:49,305 --> 00:20:52,185
+it's better for you. You're going to
+
+563
+00:20:50,585 --> 00:20:54,105
+save money, your employees will be
+
+564
+00:20:52,184 --> 00:20:55,384
+happy, life would be great. But here's
+
+565
+00:20:54,105 --> 00:20:58,424
+the thing, you probably have a year or
+
+566
+00:20:55,384 --> 00:20:59,785
+two now. We can do migration together.
+
+567
+00:20:58,424 --> 00:21:02,024
+We can learn your learn your
+
+568
+00:20:59,785 --> 00:21:04,345
+requirements. We can build it together.
+
+569
+00:21:02,025 --> 00:21:06,025
+For enterprises, this is the best thing
+
+570
+00:21:04,345 --> 00:21:07,904
+that you can tell them. Let's do it
+
+571
+00:21:06,025 --> 00:21:09,665
+together and we have time and nobody is
+
+572
+00:21:07,904 --> 00:21:13,744
+using the system anyway, so there is no
+
+573
+00:21:09,664 --> 00:21:16,224
+risk. We came out of COVID, uh a company
+
+574
+00:21:13,744 --> 00:21:18,824
+that was three X bigger in terms of
+
+575
+00:21:16,224 --> 00:21:21,024
+revenue and other things than out while
+
+576
+00:21:18,825 --> 00:21:22,424
+we didn't make a dime during and I'm
+
+577
+00:21:21,025 --> 00:21:25,144
+talking about revenue, not profit. We
+
+578
+00:21:22,424 --> 00:21:27,784
+didn't make any money during COVID. Uh
+
+579
+00:21:25,144 --> 00:21:30,384
+we paid sales commission while we didn't
+
+580
+00:21:27,785 --> 00:21:33,505
+see a dime out of the deals. Uh so huge
+
+581
+00:21:30,384 --> 00:21:35,105
+bet, raised money for that. The Green
+
+582
+00:21:33,505 --> 00:21:37,865
+Oaks actually invested in it and for
+
+583
+00:21:35,105 --> 00:21:40,065
+them we've explained the bet to them.
+
+584
+00:21:37,865 --> 00:21:41,825
+Uh and they were willing to bet that
+
+585
+00:21:40,065 --> 00:21:43,065
+post COVID somebody will want to travel,
+
+586
+00:21:41,825 --> 00:21:45,105
+which back then it was kind of
+
+587
+00:21:43,065 --> 00:21:46,865
+questionable. People said that everybody
+
+588
+00:21:45,105 --> 00:21:48,305
+would move to Zoom, that habits were
+
+589
+00:21:46,865 --> 00:21:50,144
+were already changed and nobody will do
+
+590
+00:21:48,305 --> 00:21:53,185
+business travel again. Completely not
+
+591
+00:21:50,144 --> 00:21:56,144
+not correct, but that was kind of the
+
+592
+00:21:53,184 --> 00:21:57,865
+wisdom, you know, uh back then. So, but
+
+593
+00:21:56,144 --> 00:22:00,025
+I'm I'm mentioning this story because
+
+594
+00:21:57,865 --> 00:22:02,865
+you asked me about modes.
+
+595
+00:22:00,025 --> 00:22:07,025
+Each of these things and many more
+
+596
+00:22:02,865 --> 00:22:10,265
+crises in a van hardened the team. Uh I
+
+597
+00:22:07,025 --> 00:22:11,945
+had a um all hands today and it's
+
+598
+00:22:10,265 --> 00:22:13,105
+exactly a year from the time that we
+
+599
+00:22:11,944 --> 00:22:14,664
+went public.
+
+600
+00:22:13,105 --> 00:22:17,704
+And I told the team, do you remember
+
+601
+00:22:14,664 --> 00:22:20,105
+that a year ago I stood here and told
+
+602
+00:22:17,704 --> 00:22:22,064
+you, don't worry, okay? It will be fine.
+
+603
+00:22:20,105 --> 00:22:24,625
+I understand that this is not what we
+
+604
+00:22:22,065 --> 00:22:26,345
+wanted to see, this kind of decline, uh
+
+605
+00:22:24,625 --> 00:22:28,806
+but it will be fine.
+
+606
+00:22:26,345 --> 00:22:32,165
+And and most of the people stayed.
+
+607
+00:22:28,806 --> 00:22:34,405
+That's a surprising part in COVID. Share
+
+608
+00:22:32,165 --> 00:22:36,765
+price going to eight bucks. All of these
+
+609
+00:22:34,405 --> 00:22:40,086
+things, people stayed. And I think this
+
+610
+00:22:36,766 --> 00:22:42,105
+is a very, very tough culture that can
+
+611
+00:22:40,086 --> 00:22:43,766
+really win all the time.
+
+612
+00:22:42,105 --> 00:22:46,445
+>> When you were raising money during the
+
+613
+00:22:43,766 --> 00:22:50,166
+crisis, how contentious was it?
+
+614
+00:22:46,445 --> 00:22:52,846
+>> It was hard. Uh we went to first of it
+
+615
+00:22:50,165 --> 00:22:54,566
+was the first time that we took a
+
+616
+00:22:52,846 --> 00:22:56,605
+banker, Goldman Sachs to help us to
+
+617
+00:22:54,566 --> 00:22:59,966
+raise money. Before that, it was like,
+
+618
+00:22:56,605 --> 00:23:03,205
+you know, we had Andris and with Ben on
+
+619
+00:22:59,965 --> 00:23:04,645
+the board. We had Lightspeed. Uh we
+
+620
+00:23:03,205 --> 00:23:06,725
+later we had Greenox. We had kind of the
+
+621
+00:23:04,645 --> 00:23:08,885
+top VCs in the company and it was kind
+
+622
+00:23:06,726 --> 00:23:10,886
+of cool to invest in Avan.
+
+623
+00:23:08,885 --> 00:23:12,846
+Uh every round I need to fight on pro
+
+624
+00:23:10,885 --> 00:23:14,326
+rata of people to not that will not
+
+625
+00:23:12,846 --> 00:23:17,566
+invest. That was all the way through
+
+626
+00:23:14,326 --> 00:23:19,405
+2020. And obviously then in 2020,
+
+627
+00:23:17,566 --> 00:23:20,086
+crickets. Nobody wanted to hear about
+
+628
+00:23:19,405 --> 00:23:22,205
+that.
+
+629
+00:23:20,086 --> 00:23:23,806
+Uh serious VCs, you know, would will
+
+630
+00:23:22,205 --> 00:23:25,285
+explain to me, people that are very
+
+631
+00:23:23,806 --> 00:23:26,726
+known in the market will explain to me,
+
+632
+00:23:25,286 --> 00:23:28,486
+hey, travel will not come back again.
+
+633
+00:23:26,726 --> 00:23:30,446
+Like, and I was telling them, obviously
+
+634
+00:23:28,486 --> 00:23:32,526
+I'm talking from my position, but I
+
+635
+00:23:30,445 --> 00:23:35,245
+understand business travel so much that
+
+636
+00:23:32,526 --> 00:23:37,486
+you are so, so, so wrong. Like the first
+
+637
+00:23:35,246 --> 00:23:38,966
+company that will sell in the sales team
+
+638
+00:23:37,486 --> 00:23:40,526
+to close the deal, will win the deal,
+
+639
+00:23:38,965 --> 00:23:41,685
+then everybody will travel. That's what
+
+640
+00:23:40,526 --> 00:23:44,446
+will happen. And by the way, that's what
+
+641
+00:23:41,685 --> 00:23:46,805
+exactly what happened. Uh very hard. We
+
+642
+00:23:44,445 --> 00:23:48,885
+talked with I've never talked with in my
+
+643
+00:23:46,806 --> 00:23:49,986
+life with more investors than during
+
+644
+00:23:48,885 --> 00:23:54,185
+COVID.
+
+645
+00:23:49,986 --> 00:23:56,666
+Uh everybody but one uh said no uh
+
+646
+00:23:54,185 --> 00:24:00,346
+during that time. The one was Neil from
+
+647
+00:23:56,665 --> 00:24:02,625
+uh from Greenox. Uh and he made a lot of
+
+648
+00:24:00,346 --> 00:24:05,306
+money on that. He had a fairly late bet,
+
+649
+00:24:02,625 --> 00:24:07,625
+but it was actually a structured round.
+
+650
+00:24:05,306 --> 00:24:10,186
+So he could make a lot of money. Later,
+
+651
+00:24:07,625 --> 00:24:13,066
+it was interesting, later in COVID,
+
+652
+00:24:10,185 --> 00:24:16,105
+[snorts] uh kind of it was uh I with the
+
+653
+00:24:13,066 --> 00:24:18,046
+Delta variant, uh I was kind of, okay,
+
+654
+00:24:16,105 --> 00:24:18,586
+let's raise money before it picks up
+
+655
+00:24:18,046 --> 00:24:20,506
+[laughter]
+
+656
+00:24:18,586 --> 00:24:23,466
+so we'll not die here.
+
+657
+00:24:20,506 --> 00:24:25,506
+And then actually really cool investors
+
+658
+00:24:23,465 --> 00:24:26,785
+were actually getting it. Neil was one
+
+659
+00:24:25,506 --> 00:24:28,987
+of them. He was already knew the
+
+660
+00:24:26,786 --> 00:24:32,626
+company, but Elad Gil joined at that
+
+661
+00:24:28,987 --> 00:24:35,067
+point. And other kind of investors that
+
+662
+00:24:32,626 --> 00:24:37,426
+usually are not investing late, and this
+
+663
+00:24:35,067 --> 00:24:39,626
+was late, you know, it was already a $7
+
+664
+00:24:37,426 --> 00:24:42,426
+billion round during COVID, still no
+
+665
+00:24:39,626 --> 00:24:43,267
+revenue, not structured like a real
+
+666
+00:24:42,426 --> 00:24:44,826
+round.
+
+667
+00:24:43,267 --> 00:24:48,106
+So at that point, I think the fact that
+
+668
+00:24:44,826 --> 00:24:49,866
+we survived uh spoke to these guys.
+
+669
+00:24:48,106 --> 00:24:52,146
+>> Mhm. I mean that that is the whole
+
+670
+00:24:49,866 --> 00:24:53,346
+thing, right? If uh what doesn't kill
+
+671
+00:24:52,146 --> 00:24:55,986
+you makes you stronger?
+
+672
+00:24:53,346 --> 00:24:58,227
+>> 100% and I and I purposely talked about
+
+673
+00:24:55,987 --> 00:25:00,987
+it in the context of moat because I
+
+674
+00:24:58,227 --> 00:25:02,947
+think that investors generally, but
+
+675
+00:25:00,987 --> 00:25:06,787
+definitely public market investors,
+
+676
+00:25:02,946 --> 00:25:08,466
+don't see culture as a tangible thing.
+
+677
+00:25:06,787 --> 00:25:11,027
+You know, I told you about AI and gross
+
+678
+00:25:08,467 --> 00:25:13,307
+margins. It's a number, right? Revenue
+
+679
+00:25:11,027 --> 00:25:14,866
+growth, it's a number. I explained the
+
+680
+00:25:13,307 --> 00:25:16,426
+infrastructure and how travel is
+
+681
+00:25:14,866 --> 00:25:18,466
+complex. If you research it a little
+
+682
+00:25:16,426 --> 00:25:20,786
+bit, you know that I'm right. Uh we show
+
+683
+00:25:18,467 --> 00:25:23,147
+people our AI platform. They're, okay,
+
+684
+00:25:20,787 --> 00:25:25,547
+that's really amazing. Uh I would say
+
+685
+00:25:23,146 --> 00:25:28,106
+that our AI platform was built because
+
+686
+00:25:25,547 --> 00:25:30,146
+of culture, not because of AI was uh was
+
+687
+00:25:28,106 --> 00:25:33,146
+out there. So I think it's a huge moat.
+
+688
+00:25:30,146 --> 00:25:35,307
+>> Talk a little bit about um you start off
+
+689
+00:25:33,146 --> 00:25:37,547
+with everything from enterprise to small
+
+690
+00:25:35,307 --> 00:25:39,007
+business, but you also have this
+
+691
+00:25:37,547 --> 00:25:39,386
+offering for individuals.
+
+692
+00:25:39,007 --> 00:25:40,907
+>> Yes.
+
+693
+00:25:39,386 --> 00:25:43,267
+>> And the individuals, I think most people
+
+694
+00:25:40,906 --> 00:25:44,706
+who listen or watch this show, they have
+
+695
+00:25:43,267 --> 00:25:46,626
+some form of they own a business,
+
+696
+00:25:44,707 --> 00:25:49,107
+they're an independent, you know, uh
+
+697
+00:25:46,626 --> 00:25:50,307
+entrepreneur, etc. And I'd never heard
+
+698
+00:25:49,106 --> 00:25:51,906
+of somebody being able to do this. It
+
+699
+00:25:50,307 --> 00:25:52,687
+sounds like AI plays a huge part of
+
+700
+00:25:51,906 --> 00:25:54,646
+unlocking this.
+
+701
+00:25:52,686 --> 00:25:57,006
+>> 100%. First of all, we are one of the
+
+702
+00:25:54,646 --> 00:25:59,686
+few companies like in the world that was
+
+703
+00:25:57,007 --> 00:26:02,967
+able to build an enterprise company and
+
+704
+00:25:59,686 --> 00:26:04,567
+then go go down market. And uh we did it
+
+705
+00:26:02,967 --> 00:26:06,326
+in three years.
+
+706
+00:26:04,567 --> 00:26:08,366
+Uh three years ago, we didn't have a
+
+707
+00:26:06,326 --> 00:26:11,247
+business like this of selling to uh
+
+708
+00:26:08,366 --> 00:26:13,206
+small businesses. Uh we reported last
+
+709
+00:26:11,247 --> 00:26:15,086
+earnings that this business reached $22
+
+710
+00:26:13,207 --> 00:26:17,167
+million of revenue.
+
+711
+00:26:15,086 --> 00:26:18,926
+Uh so you think about run rate higher
+
+712
+00:26:17,166 --> 00:26:20,846
+and it's doubling every year and
+
+713
+00:26:18,926 --> 00:26:23,046
+accelerating. This is what we told the
+
+714
+00:26:20,846 --> 00:26:25,007
+street last quarter. So it's a really,
+
+715
+00:26:23,047 --> 00:26:28,166
+really cool product.
+
+716
+00:26:25,007 --> 00:26:31,788
+Uh it is designed for small businesses,
+
+717
+00:26:28,166 --> 00:26:34,628
+but now we took it even farther. We've
+
+718
+00:26:31,788 --> 00:26:38,388
+several months ago Navan Edge. It is an
+
+719
+00:26:34,628 --> 00:26:41,148
+amazing AI product. You download it, you
+
+720
+00:26:38,388 --> 00:26:43,468
+connect it to your email. It will know
+
+721
+00:26:41,148 --> 00:26:46,868
+everything about you, especially
+
+722
+00:26:43,469 --> 00:26:49,709
+something that businesses and travelers
+
+723
+00:26:46,868 --> 00:26:51,009
+that are kind of on their own cares a
+
+724
+00:26:49,709 --> 00:26:54,028
+lot about.
+
+725
+00:26:51,009 --> 00:26:56,068
+And this is loyalty. This is my status
+
+726
+00:26:54,028 --> 00:26:58,028
+with United. This is my status with
+
+727
+00:26:56,068 --> 00:27:00,548
+Marriott. By the way, we also have our
+
+728
+00:26:58,028 --> 00:27:04,308
+own loyalty club and you can double and
+
+729
+00:27:00,548 --> 00:27:05,868
+triple deep. People love it. So first of
+
+730
+00:27:04,308 --> 00:27:07,749
+all, the fact that I know your loyalty
+
+731
+00:27:05,868 --> 00:27:10,269
+and then you're saying I'm traveling to
+
+732
+00:27:07,749 --> 00:27:11,288
+Paris and you know, book me a trip.
+
+733
+00:27:10,269 --> 00:27:13,088
+That's it.
+
+734
+00:27:11,288 --> 00:27:14,808
+And then it will pick the right airline
+
+735
+00:27:13,088 --> 00:27:16,688
+that you are probably is the one that
+
+736
+00:27:14,808 --> 00:27:18,408
+you will want to book and the right
+
+737
+00:27:16,689 --> 00:27:21,169
+hotel and it will talk with you a little
+
+738
+00:27:18,409 --> 00:27:22,769
+bit. But it is magical. It's a magical
+
+739
+00:27:21,169 --> 00:27:25,089
+product. There are agents there that are
+
+740
+00:27:22,769 --> 00:27:26,848
+working for you. You don't have the
+
+741
+00:27:25,088 --> 00:27:28,648
+right seat on the airplane, an agent
+
+742
+00:27:26,848 --> 00:27:31,048
+will start to work until it will find
+
+743
+00:27:28,648 --> 00:27:32,888
+you the right seat. You this hotel that
+
+744
+00:27:31,048 --> 00:27:35,648
+you wanted is not available.
+
+745
+00:27:32,888 --> 00:27:37,408
+Somebody will work for you. And and
+
+746
+00:27:35,648 --> 00:27:39,968
+different agent will see that there is
+
+747
+00:27:37,409 --> 00:27:41,609
+traffic to the, you know, the airport or
+
+748
+00:27:39,969 --> 00:27:44,209
+to the hotel. It will warn you. It will
+
+749
+00:27:41,608 --> 00:27:46,769
+tell you, do you want me to change your
+
+750
+00:27:44,209 --> 00:27:48,489
+black car or maybe you should actually
+
+751
+00:27:46,769 --> 00:27:50,929
+take the train because it's rush hour.
+
+752
+00:27:48,489 --> 00:27:53,889
+It's like a magical, magical, magical
+
+753
+00:27:50,929 --> 00:27:55,929
+system. It was designed for the
+
+754
+00:27:53,888 --> 00:27:57,728
+individual, but the business traveler,
+
+755
+00:27:55,929 --> 00:27:59,969
+we are not going on consumer market on
+
+756
+00:27:57,729 --> 00:28:02,568
+the vacation or something like this for
+
+757
+00:27:59,969 --> 00:28:04,288
+the business traveler. And it also works
+
+758
+00:28:02,568 --> 00:28:06,608
+really well for businesses that have
+
+759
+00:28:04,288 --> 00:28:10,608
+like 10 employees. So it's really
+
+760
+00:28:06,608 --> 00:28:12,249
+engaging system. NPS there is 78.
+
+761
+00:28:10,608 --> 00:28:14,928
+Really, really high on every kind of
+
+762
+00:28:12,249 --> 00:28:16,729
+consumer grade kind of company.
+
+763
+00:28:14,929 --> 00:28:19,489
+And I'm very proud of the team. Like the
+
+764
+00:28:16,729 --> 00:28:22,929
+ability to sell as a corporate to
+
+765
+00:28:19,489 --> 00:28:25,889
+Netflix and on the same time to to to
+
+766
+00:28:22,929 --> 00:28:27,769
+find an individual that we like the app,
+
+767
+00:28:25,888 --> 00:28:30,648
+that we like the product. I think it's
+
+768
+00:28:27,769 --> 00:28:33,528
+it's amazing. So whoever watches it, go
+
+769
+00:28:30,648 --> 00:28:34,750
+try to to to use it. I think that you're
+
+770
+00:28:33,528 --> 00:28:36,190
+going to it.
+
+771
+00:28:34,750 --> 00:28:37,869
+>> Today's episode is brought to you by
+
+772
+00:28:36,190 --> 00:28:39,870
+Arch Public. Arch Public has just
+
+773
+00:28:37,869 --> 00:28:41,750
+expanded its agentic trading platform
+
+774
+00:28:39,869 --> 00:28:43,709
+beyond crypto, so pay attention. This is
+
+775
+00:28:41,750 --> 00:28:45,470
+a big one. Now they are automating
+
+776
+00:28:43,710 --> 00:28:47,309
+strategies across stocks, commodities,
+
+777
+00:28:45,470 --> 00:28:48,309
+and ETFs, and I think that this is going
+
+778
+00:28:47,309 --> 00:28:49,829
+to be huge.
+
+779
+00:28:48,309 --> 00:28:51,710
+You can now automatically take profits
+
+780
+00:28:49,829 --> 00:28:53,230
+when one market hits new all-time highs
+
+781
+00:28:51,710 --> 00:28:55,190
+and rotate that capital into other
+
+782
+00:28:53,230 --> 00:28:56,870
+markets showing more opportunity.
+
+783
+00:28:55,190 --> 00:28:58,470
+Whether you're rotating capital into AI
+
+784
+00:28:56,869 --> 00:29:00,989
+stocks, gold, if you're investing in the
+
+785
+00:28:58,470 --> 00:29:02,710
+S&P 500 or you're accumulating Bitcoin,
+
+786
+00:29:00,990 --> 00:29:04,910
+Arch Public brings real discipline and
+
+787
+00:29:02,710 --> 00:29:06,110
+automation to your investment strategy.
+
+788
+00:29:04,910 --> 00:29:08,070
+Additionally, they've launched a
+
+789
+00:29:06,109 --> 00:29:09,789
+powerful new tax loss harvesting tool.
+
+790
+00:29:08,069 --> 00:29:12,029
+With crypto being so volatile and its
+
+791
+00:29:09,789 --> 00:29:13,829
+exemption from the wash sale rule, Arch
+
+792
+00:29:12,029 --> 00:29:15,629
+Public can offset gains with losses
+
+793
+00:29:13,829 --> 00:29:16,549
+without compromising your long-term
+
+794
+00:29:15,630 --> 00:29:18,390
+positions.
+
+795
+00:29:16,549 --> 00:29:20,309
+It's exactly what every serious investor
+
+796
+00:29:18,390 --> 00:29:21,870
+does. Institutional grade automation
+
+797
+00:29:20,309 --> 00:29:23,509
+that works across every major asset
+
+798
+00:29:21,869 --> 00:29:24,869
+class. There's no more emotional
+
+799
+00:29:23,509 --> 00:29:27,069
+trading, no more missing tax
+
+800
+00:29:24,869 --> 00:29:29,309
+opportunities, just smarter, hands-free
+
+801
+00:29:27,069 --> 00:29:32,069
+execution of your preferred strategies.
+
+802
+00:29:29,309 --> 00:29:33,869
+Go to archpublic.com right now. Connect
+
+803
+00:29:32,069 --> 00:29:35,629
+with your team, set up [music] a time,
+
+804
+00:29:33,869 --> 00:29:37,189
+bring your account if you'd like, then
+
+805
+00:29:35,630 --> 00:29:40,670
+you can learn what automated trading can
+
+806
+00:29:37,190 --> 00:29:42,150
+do for you. archpublic.com.
+
+807
+00:29:40,670 --> 00:29:43,910
+Today's episode is brought to you by
+
+808
+00:29:42,150 --> 00:29:45,590
+investorhealth.com.
+
+809
+00:29:43,910 --> 00:29:47,470
+You've built the portfolio, you've made
+
+810
+00:29:45,589 --> 00:29:50,230
+the long-term bets. You still have to be
+
+811
+00:29:47,470 --> 00:29:51,990
+around though to compound. Your body is
+
+812
+00:29:50,230 --> 00:29:53,750
+the balance sheet and most people never
+
+813
+00:29:51,990 --> 00:29:54,769
+invested in a way that they invest in
+
+814
+00:29:53,750 --> 00:29:56,609
+everything else.
+
+815
+00:29:54,769 --> 00:29:58,769
+Investor Health is a company that we've
+
+816
+00:29:56,609 --> 00:30:01,049
+built that is a clinician prescribed
+
+817
+00:29:58,769 --> 00:30:05,129
+protocol for weight, [music] metabolism,
+
+818
+00:30:01,049 --> 00:30:07,690
+energy and longevity. GLP-1s, NAD plus,
+
+819
+00:30:05,130 --> 00:30:09,850
+B12, all reviewed and prescribed by
+
+820
+00:30:07,690 --> 00:30:10,970
+board certified clinicians, not picked
+
+821
+00:30:09,849 --> 00:30:13,449
+off a menu.
+
+822
+00:30:10,970 --> 00:30:15,690
+The process is a short online intake
+
+823
+00:30:13,450 --> 00:30:17,490
+form, a clinician review, then
+
+824
+00:30:15,690 --> 00:30:19,730
+medication compounded and shipped
+
+825
+00:30:17,490 --> 00:30:22,130
+straight to your door. Most patients are
+
+826
+00:30:19,730 --> 00:30:22,849
+approved and shipped within 48 to 72
+
+827
+00:30:22,130 --> 00:30:24,610
+hours.
+
+828
+00:30:22,849 --> 00:30:27,089
+No office visits, no referrals, [music]
+
+829
+00:30:24,609 --> 00:30:30,049
+and no waiting rooms. Ongoing check-ins
+
+830
+00:30:27,089 --> 00:30:31,929
+at 30, 60 and 90 days and a 24/7
+
+831
+00:30:30,049 --> 00:30:33,970
+clinician support line. [music] Health
+
+832
+00:30:31,930 --> 00:30:37,351
+coaching is included as well.
+
+833
+00:30:33,970 --> 00:30:40,230
+Plans start at $149 a month. They're HSA
+
+834
+00:30:37,351 --> 00:30:43,031
+and FSA eligible, and it's available in
+
+835
+00:30:40,230 --> 00:30:44,790
+all 50 states plus Washington, DC.
+
+836
+00:30:43,030 --> 00:30:45,750
+There's no contracts and you can cancel
+
+837
+00:30:44,790 --> 00:30:47,630
+anytime.
+
+838
+00:30:45,750 --> 00:30:49,750
+Go to investorhealth.com
+
+839
+00:30:47,631 --> 00:30:51,312
+and complete your intake form today.
+
+840
+00:30:49,750 --> 00:30:53,990
+Investorhealth.com.
+
+841
+00:30:51,311 --> 00:30:55,990
+Go long on life. Investor Health [music]
+
+842
+00:30:53,990 --> 00:30:56,811
+is a telehealth platform, not a medical
+
+843
+00:30:55,990 --> 00:30:58,192
+provider.
+
+844
+00:30:56,811 --> 00:31:00,270
+Medical services are provided by
+
+845
+00:30:58,192 --> 00:31:02,072
+affiliated licensed clinicians.
+
+846
+00:31:00,270 --> 00:31:04,591
+Compounded medications are not FDA
+
+847
+00:31:02,071 --> 00:31:06,510
+approved. Individual results may vary,
+
+848
+00:31:04,592 --> 00:31:07,791
+and treatment requires evaluation by a
+
+849
+00:31:06,510 --> 00:31:09,951
+licensed provider.
+
+850
+00:31:07,790 --> 00:31:12,432
+Terms and conditions apply. See
+
+851
+00:31:09,951 --> 00:31:14,192
+investorhealth.com.
+
+852
+00:31:12,432 --> 00:31:17,832
+>> So let's let's say that I want a certain
+
+853
+00:31:14,192 --> 00:31:20,391
+seat. I want the aisle seat in the exit
+
+854
+00:31:17,832 --> 00:31:22,031
+row, and it's not available.
+
+855
+00:31:20,391 --> 00:31:23,806
+Will the agent just keep pinging like
+
+856
+00:31:22,030 --> 00:31:23,807
+every 15 seconds the server for me or
+
+857
+00:31:23,806 --> 00:31:25,990
+like
+
+858
+00:31:23,807 --> 00:31:27,671
+>> Yeah. Yeah. Yeah. We have a technology
+
+859
+00:31:25,990 --> 00:31:30,871
+we call it travel close so you get where
+
+860
+00:31:27,671 --> 00:31:33,832
+the name is coming from. Uh a technology
+
+861
+00:31:30,871 --> 00:31:37,151
+that was designed to really, really
+
+862
+00:31:33,832 --> 00:31:39,751
+hyper service you proactively. The
+
+863
+00:31:37,151 --> 00:31:41,391
+notification, we call it there is a a
+
+864
+00:31:39,750 --> 00:31:43,151
+technology there that we call it, it's
+
+865
+00:31:41,391 --> 00:31:46,352
+internal technology, we call it Mojo.
+
+866
+00:31:43,151 --> 00:31:49,031
+That's an internal name. And it's about
+
+867
+00:31:46,352 --> 00:31:51,671
+really understanding everything about
+
+868
+00:31:49,030 --> 00:31:53,351
+you and send you high, highly, highly
+
+869
+00:31:51,671 --> 00:31:55,432
+personalized notification.
+
+870
+00:31:53,352 --> 00:31:57,871
+So it's not just finding the aisle seat,
+
+871
+00:31:55,432 --> 00:31:59,270
+but it's finding you a place in the
+
+872
+00:31:57,871 --> 00:32:01,592
+restaurant. So let's say that you are
+
+873
+00:31:59,270 --> 00:32:04,311
+planning today to have a business dinner
+
+874
+00:32:01,592 --> 00:32:05,791
+with six people, and we sent you to this
+
+875
+00:32:04,311 --> 00:32:07,010
+restaurant because that's the restaurant
+
+876
+00:32:05,790 --> 00:32:09,130
+that had availability. We have
+
+877
+00:32:07,010 --> 00:32:11,290
+integration with the open with
+
+878
+00:32:09,131 --> 00:32:13,490
+OpenTable. It's not some browser plugin.
+
+879
+00:32:11,290 --> 00:32:16,051
+It's integration. We we live in real
+
+880
+00:32:13,490 --> 00:32:17,891
+partnerships with our with our partners.
+
+881
+00:32:16,051 --> 00:32:20,170
+And uh and it will check. It's not
+
+882
+00:32:17,891 --> 00:32:21,771
+available. It's not available. But now
+
+883
+00:32:20,171 --> 00:32:24,490
+suddenly a restaurant that you really
+
+884
+00:32:21,770 --> 00:32:27,051
+wanted uh became available. It will
+
+885
+00:32:24,490 --> 00:32:28,411
+cancel. It will uh create a new, you
+
+886
+00:32:27,051 --> 00:32:30,490
+know, the new thing.
+
+887
+00:32:28,411 --> 00:32:33,291
+Uh the cool thing, it's not dependent of
+
+888
+00:32:30,490 --> 00:32:35,290
+bookings that you did in Navan. We will
+
+889
+00:32:33,290 --> 00:32:37,370
+serve you anyway. Like if your trip is
+
+890
+00:32:35,290 --> 00:32:40,153
+in your calendar, if your trip is in
+
+891
+00:32:37,371 --> 00:32:42,313
+your uh email, if it's somewhere that
+
+892
+00:32:40,153 --> 00:32:44,153
+you've connected, uh we're going to
+
+893
+00:32:42,313 --> 00:32:46,193
+support you. We we you're going to
+
+894
+00:32:44,153 --> 00:32:48,113
+support you. And the other cool thing
+
+895
+00:32:46,192 --> 00:32:51,272
+here, you are not on your own.
+
+896
+00:32:48,113 --> 00:32:53,073
+Uh we have agents, uh whether it's AI
+
+897
+00:32:51,272 --> 00:32:55,512
+agents that will try to support you, and
+
+898
+00:32:53,073 --> 00:32:57,833
+this is our capabilities. Think about it
+
+899
+00:32:55,512 --> 00:32:59,712
+like the capability of a travel agency
+
+900
+00:32:57,833 --> 00:33:02,553
+of understanding how to change a trip
+
+901
+00:32:59,712 --> 00:33:07,512
+and get the refund back and all of this,
+
+902
+00:33:02,553 --> 00:33:09,273
+versus some uh um AI chatbot that is
+
+903
+00:33:07,512 --> 00:33:12,032
+really cool and will tell you that they
+
+904
+00:33:09,272 --> 00:33:13,392
+canceled your trip, but will forget to
+
+905
+00:33:12,032 --> 00:33:15,112
+give you the refund.
+
+906
+00:33:13,393 --> 00:33:16,952
+And or will tell you go and chase it
+
+907
+00:33:15,113 --> 00:33:19,313
+later. So this combination with real
+
+908
+00:33:16,952 --> 00:33:22,312
+understanding of travel with real travel
+
+909
+00:33:19,313 --> 00:33:23,993
+agents combined with AI agents, uh in a
+
+910
+00:33:22,313 --> 00:33:25,993
+van edge and generally in a van, by the
+
+911
+00:33:23,992 --> 00:33:29,212
+way, uh it's really the best service
+
+912
+00:33:25,992 --> 00:33:30,633
+that is out there for travel.
+
+913
+00:33:29,212 --> 00:33:32,952
+>> There are multiple ways to pay for this
+
+914
+00:33:30,633 --> 00:33:35,192
+stuff. There's regular dollars,
+
+915
+00:33:32,952 --> 00:33:38,192
+electronic dollars, stable coins,
+
+916
+00:33:35,192 --> 00:33:39,432
+Bitcoin, loyalty points, credit card,
+
+917
+00:33:38,192 --> 00:33:40,952
+like just talk about payments in
+
+918
+00:33:39,432 --> 00:33:42,232
+general. What do you guys accept? What
+
+919
+00:33:40,952 --> 00:33:43,913
+do the merchants want? What are the
+
+920
+00:33:42,232 --> 00:33:45,552
+users try to use? Is there anything
+
+921
+00:33:43,913 --> 00:33:46,472
+that's unique or insightful about
+
+922
+00:33:45,553 --> 00:33:49,833
+payments and currencies?
+
+923
+00:33:46,472 --> 00:33:51,952
+>> Yeah. Yeah, so the most uh the most
+
+924
+00:33:49,833 --> 00:33:54,513
+important thing in travel, a lot of the
+
+925
+00:33:51,952 --> 00:33:57,472
+clankiness that you sometimes as an as a
+
+926
+00:33:54,512 --> 00:33:59,532
+user experience in a hotel uh will be
+
+927
+00:33:57,472 --> 00:34:01,413
+related to the payment. And the reason
+
+928
+00:33:59,532 --> 00:34:03,732
+that we got into payments was not like
+
+929
+00:34:01,413 --> 00:34:05,373
+we want to play in this space. It was
+
+930
+00:34:03,732 --> 00:34:07,572
+kind of sec afterwards we also saw that
+
+931
+00:34:05,373 --> 00:34:09,893
+it's actually a really good business. Uh
+
+932
+00:34:07,573 --> 00:34:11,813
+but the first thing was that we realized
+
+933
+00:34:09,893 --> 00:34:14,052
+that a lot of times people will will
+
+934
+00:34:11,813 --> 00:34:15,113
+arrive to their hotel and the booking
+
+935
+00:34:14,052 --> 00:34:17,092
+was canceled.
+
+936
+00:34:15,112 --> 00:34:19,932
+And we start to ask ourselves, why was
+
+937
+00:34:17,092 --> 00:34:21,652
+the booking canceled? And we started to
+
+938
+00:34:19,932 --> 00:34:24,913
+realize, let's say that you book hotel
+
+939
+00:34:21,652 --> 00:34:27,172
+room and you are arriving at midnight.
+
+940
+00:34:24,913 --> 00:34:29,132
+At 11:00 p.m., the hotel will run a
+
+941
+00:34:27,172 --> 00:34:31,852
+manual job that will say: if you're not
+
+942
+00:34:29,132 --> 00:34:33,893
+there and you didn't prepaid for the
+
+943
+00:34:31,853 --> 00:34:35,653
+trip so basically it's called pay later,
+
+944
+00:34:33,893 --> 00:34:37,173
+you're going to pay on the thing and you
+
+945
+00:34:35,652 --> 00:34:39,652
+didn't call them, they're going to
+
+946
+00:34:37,172 --> 00:34:42,473
+cancel their that trip. So we said,
+
+947
+00:34:39,652 --> 00:34:44,873
+okay, we have to control the
+
+948
+00:34:42,474 --> 00:34:47,354
+And if we are controlling the payment,
+
+949
+00:34:44,873 --> 00:34:49,673
+then we can actually we use a by the
+
+950
+00:34:47,353 --> 00:34:52,673
+way, an AI chat. Actually, it's not a
+
+951
+00:34:49,673 --> 00:34:55,634
+chatbot, it's an AI voice bot that calls
+
+952
+00:34:52,673 --> 00:34:57,114
+the hotel and tell the hotel, hey, our
+
+953
+00:34:55,634 --> 00:34:59,434
+traveler, because we know your location,
+
+954
+00:34:57,114 --> 00:35:01,594
+is still up in the air or whatever.
+
+955
+00:34:59,434 --> 00:35:04,234
+And we'll tell them he will arrive
+
+956
+00:35:01,594 --> 00:35:07,074
+later, but don't cancel the the room.
+
+957
+00:35:04,233 --> 00:35:08,473
+We'll spin off a virtual credit card.
+
+958
+00:35:07,074 --> 00:35:10,034
+We're going to pay for that. Obviously,
+
+959
+00:35:08,474 --> 00:35:11,954
+we're going to charge the the user.
+
+960
+00:35:10,034 --> 00:35:14,074
+We're going to pay for that and we are
+
+961
+00:35:11,954 --> 00:35:16,834
+serving into the app. We talked with
+
+962
+00:35:14,074 --> 00:35:19,954
+that person in the hotel. We secured
+
+963
+00:35:16,833 --> 00:35:22,793
+your room. We paid for it. Don't worry
+
+964
+00:35:19,954 --> 00:35:25,153
+about it. The room is yours. By
+
+965
+00:35:22,793 --> 00:35:28,313
+controlling the payment mechanism,
+
+966
+00:35:25,153 --> 00:35:30,634
+virtual card, a physical card, we are
+
+967
+00:35:28,313 --> 00:35:32,473
+solving clankiness around travel, but
+
+968
+00:35:30,634 --> 00:35:35,954
+the other thing, clankiness around the
+
+969
+00:35:32,474 --> 00:35:37,794
+finance team. Finance people are Yeah,
+
+970
+00:35:35,954 --> 00:35:39,034
+expenses, but reconciliation. You know
+
+971
+00:35:37,793 --> 00:35:40,953
+what is reconciliation? You are
+
+972
+00:35:39,034 --> 00:35:43,634
+employing people that did MBA, that
+
+973
+00:35:40,954 --> 00:35:45,673
+learned finance, that did economics in
+
+974
+00:35:43,634 --> 00:35:47,514
+like in Stern here, like did, you know,
+
+975
+00:35:45,673 --> 00:35:50,954
+business school at Stern. And they do
+
+976
+00:35:47,514 --> 00:35:53,474
+jigsaw. This is a trip. This is like the
+
+977
+00:35:50,954 --> 00:35:55,434
+hotel. This is the car. This is the
+
+978
+00:35:53,474 --> 00:35:57,354
+reason. This is the department. It's
+
+979
+00:35:55,434 --> 00:35:59,814
+insanity. Sometimes you'll see people
+
+980
+00:35:57,353 --> 00:36:01,853
+like 50, like we are talking about AI.
+
+981
+00:35:59,813 --> 00:36:04,413
+You can go to enterprises right now and
+
+982
+00:36:01,853 --> 00:36:07,293
+see people doing this jigsaw. When you
+
+983
+00:36:04,414 --> 00:36:10,854
+control the payment, you can completely
+
+984
+00:36:07,293 --> 00:36:13,253
+completely eliminate this jigsaw. Travel
+
+985
+00:36:10,853 --> 00:36:14,773
+is one of the biggest
+
+986
+00:36:13,253 --> 00:36:16,534
+pain points there because you can think
+
+987
+00:36:14,773 --> 00:36:19,094
+about procurement, you know, guys like
+
+988
+00:36:16,534 --> 00:36:20,574
+Ramp, Brex.
+
+989
+00:36:19,094 --> 00:36:22,213
+Procurement is, you know, a few people
+
+990
+00:36:20,574 --> 00:36:24,253
+in the company are buying stuff, right,
+
+991
+00:36:22,213 --> 00:36:26,453
+bill pay. Travel, everybody are buying
+
+992
+00:36:24,253 --> 00:36:28,014
+stuff. So every employee is going out
+
+993
+00:36:26,454 --> 00:36:30,374
+and about and buying stuff. And if you
+
+994
+00:36:28,014 --> 00:36:32,454
+know to reconcile it automatically, you
+
+995
+00:36:30,373 --> 00:36:33,134
+are you are basically saving a lot of
+
+996
+00:36:32,454 --> 00:36:34,894
+time.
+
+997
+00:36:33,134 --> 00:36:37,614
+So again, by the way, we don't use
+
+998
+00:36:34,893 --> 00:36:39,613
+stablecoin or crypto, but we do use our
+
+999
+00:36:37,614 --> 00:36:41,773
+own credit card. We have our own
+
+1000
+00:36:39,614 --> 00:36:44,715
+payments infrastructure.
+
+1001
+00:36:41,773 --> 00:36:48,315
+We have a combination with uh Stripe and
+
+1002
+00:36:44,715 --> 00:36:50,915
+Adian and uh Airwallex Airwallex depend
+
+1003
+00:36:48,315 --> 00:36:52,555
+of where. Uh and we are basically
+
+1004
+00:36:50,916 --> 00:36:54,016
+supporting you with payments all over
+
+1005
+00:36:52,556 --> 00:36:56,956
+the world.
+
+1006
+00:36:54,016 --> 00:36:59,235
+>> When you think about um the future
+
+1007
+00:36:56,956 --> 00:37:00,516
+prospects of the business, it sounds
+
+1008
+00:36:59,235 --> 00:37:01,155
+like more customers,
+
+1009
+00:37:00,516 --> 00:37:02,276
+>> Mhm.
+
+1010
+00:37:01,155 --> 00:37:03,076
+>> more market expansion,
+
+1011
+00:37:02,275 --> 00:37:03,995
+>> Yeah.
+
+1012
+00:37:03,076 --> 00:37:04,675
+>> more AI,
+
+1013
+00:37:03,996 --> 00:37:06,956
+>> Yeah.
+
+1014
+00:37:04,675 --> 00:37:08,715
+>> more revenue, more profit. You're doing
+
+1015
+00:37:06,956 --> 00:37:11,355
+about a billion dollars of revenue or so
+
+1016
+00:37:08,715 --> 00:37:13,195
+right now. Um I before this went and
+
+1017
+00:37:11,355 --> 00:37:15,315
+looked, there's a number of analysts out
+
+1018
+00:37:13,195 --> 00:37:16,755
+there with stock price targets
+
+1019
+00:37:15,315 --> 00:37:19,275
+significantly higher. You're sure, you
+
+1020
+00:37:16,755 --> 00:37:20,915
+know, 30ish dollars or so in the 40s.
+
+1021
+00:37:19,275 --> 00:37:22,435
+>> Yeah. Yeah.
+
+1022
+00:37:20,916 --> 00:37:24,316
+>> If they're right, which you you don't
+
+1023
+00:37:22,436 --> 00:37:26,236
+have crystal ball, but if they're right,
+
+1024
+00:37:24,315 --> 00:37:26,835
+what has to happen at Navan for that to
+
+1025
+00:37:26,235 --> 00:37:29,114
+happen?
+
+1026
+00:37:26,835 --> 00:37:31,555
+>> First of all, our goal is to build the
+
+1027
+00:37:29,114 --> 00:37:33,114
+best and the biggest travel agency in
+
+1028
+00:37:31,556 --> 00:37:34,556
+the world. We are not shy about it.
+
+1029
+00:37:33,114 --> 00:37:34,594
+That's what we want to build. Think
+
+1030
+00:37:34,556 --> 00:37:35,916
+about it.
+
+1031
+00:37:34,594 --> 00:37:36,355
+>> So would you consider yourself a travel
+
+1032
+00:37:35,916 --> 00:37:37,956
+agency?
+
+1033
+00:37:36,355 --> 00:37:39,836
+>> Yeah, the business model is travel
+
+1034
+00:37:37,956 --> 00:37:42,436
+agency. You know, internally, I'm
+
+1035
+00:37:39,835 --> 00:37:44,475
+calling it agency and I'm basically
+
+1036
+00:37:42,436 --> 00:37:47,796
+saying, hey, you know, it doesn't really
+
+1037
+00:37:44,476 --> 00:37:50,316
+matter if it is an AI agent or a human
+
+1038
+00:37:47,795 --> 00:37:52,634
+agent. You are basically doing a task, a
+
+1039
+00:37:50,315 --> 00:37:55,114
+job for somebody. The somebody is the
+
+1040
+00:37:52,635 --> 00:37:57,156
+traveler who pays us. The somebody is
+
+1041
+00:37:55,114 --> 00:37:59,715
+the airline who pays us. Somebody is the
+
+1042
+00:37:57,155 --> 00:38:02,315
+hotel who pays us. So so yeah, we view
+
+1043
+00:37:59,715 --> 00:38:04,594
+ourselves as agency that designed to
+
+1044
+00:38:02,315 --> 00:38:06,076
+make travel easy for every frequent
+
+1045
+00:38:04,594 --> 00:38:09,355
+traveler. That's actually our mission.
+
+1046
+00:38:06,076 --> 00:38:13,036
+That's what uh that's what we do. So for
+
+1047
+00:38:09,355 --> 00:38:14,155
+this analysts to be right, uh we need to
+
+1048
+00:38:13,036 --> 00:38:15,635
+do three things. By the way, these are
+
+1049
+00:38:14,155 --> 00:38:18,076
+the priorities. So I'm actually sharing
+
+1050
+00:38:15,635 --> 00:38:20,316
+you the priorities of Navan. Continue to
+
+1051
+00:38:18,076 --> 00:38:22,275
+execute across everything. It's the
+
+1052
+00:38:20,315 --> 00:38:24,475
+delivery. It's the ability to support
+
+1053
+00:38:22,275 --> 00:38:27,556
+you, to support the company, to have a
+
+1054
+00:38:24,476 --> 00:38:30,036
+discussion with you to replace uh
+
+1055
+00:38:27,556 --> 00:38:31,516
+somebody uh with us. To have a
+
+1056
+00:38:30,036 --> 00:38:33,476
+discussion with you, you didn't manage
+
+1057
+00:38:31,516 --> 00:38:35,755
+travel at all to start to manage travel.
+
+1058
+00:38:33,476 --> 00:38:37,635
+There is managed and non-managed to
+
+1059
+00:38:35,755 --> 00:38:39,516
+bring you into the system. That's the
+
+1060
+00:38:37,635 --> 00:38:41,615
+first thing. That's execution. Every
+
+1061
+00:38:39,516 --> 00:38:42,796
+company needs to do this execution.
+
+1062
+00:38:41,614 --> 00:38:44,594
+Right now we are doing it with
+
+1063
+00:38:42,795 --> 00:38:47,556
+hypergrowth. We just reported the
+
+1064
+00:38:44,594 --> 00:38:51,236
+quarter of 40% revenue growth, but also
+
+1065
+00:38:47,556 --> 00:38:54,156
+GBV growth, that's the that's the usage
+
+1066
+00:38:51,237 --> 00:38:56,197
+in the system of 46% year over year. So
+
+1067
+00:38:54,157 --> 00:38:58,477
+really hyper growth with all this trade
+
+1068
+00:38:56,197 --> 00:39:00,277
+that we're going to go next year 35%
+
+1069
+00:38:58,476 --> 00:39:02,237
+year over year. So you can see that we
+
+1070
+00:39:00,277 --> 00:39:04,557
+are we have a lot of confidence, right?
+
+1071
+00:39:02,237 --> 00:39:06,277
+That needs to happen. The second thing,
+
+1072
+00:39:04,556 --> 00:39:08,516
+we have to build from a product
+
+1073
+00:39:06,277 --> 00:39:10,396
+perspective the best AI products that
+
+1074
+00:39:08,516 --> 00:39:13,156
+are out there. I've mentioned Navan
+
+1075
+00:39:10,396 --> 00:39:15,396
+Edge. I've mentioned AVA. AVA is more
+
+1076
+00:39:13,157 --> 00:39:18,037
+for enterprise. Navan Edge is more for
+
+1077
+00:39:15,396 --> 00:39:19,836
+small businesses and and individuals.
+
+1078
+00:39:18,036 --> 00:39:21,496
+But the infrastructure is kind of the
+
+1079
+00:39:19,836 --> 00:39:25,056
+same. We need to be the leaders there.
+
+1080
+00:39:21,496 --> 00:39:27,817
+Like when you look at Muse or Instinct
+
+1081
+00:39:25,056 --> 00:39:30,016
+or Dots or whatever will come tomorrow,
+
+1082
+00:39:27,817 --> 00:39:32,577
+we need to show people that when it
+
+1083
+00:39:30,016 --> 00:39:35,016
+comes to travel, business travel,
+
+1084
+00:39:32,577 --> 00:39:35,817
+frequent travel, this is us. We have a
+
+1085
+00:39:35,016 --> 00:39:37,176
+huge advantage there.
+
+1086
+00:39:35,817 --> 00:39:37,856
+>> Is that who you think your competitors
+
+1087
+00:39:37,177 --> 00:39:40,617
+are?
+
+1088
+00:39:37,856 --> 00:39:42,737
+>> So I think that in the in the kind of
+
+1089
+00:39:40,617 --> 00:39:44,697
+existing world, our biggest competitors
+
+1090
+00:39:42,737 --> 00:39:46,416
+are Concur and American Express, right?
+
+1091
+00:39:44,697 --> 00:39:49,097
+This is in the in the
+
+1092
+00:39:46,416 --> 00:39:51,177
+in the real world. In the new world,
+
+1093
+00:39:49,097 --> 00:39:54,817
+yeah, that's the reality. In the new
+
+1094
+00:39:51,177 --> 00:39:57,777
+world, um we view them as two different
+
+1095
+00:39:54,817 --> 00:40:00,896
+things actually. As somebody that
+
+1096
+00:39:57,777 --> 00:40:02,557
+educate the market to use that kind of a
+
+1097
+00:40:00,896 --> 00:40:05,197
+solution. So it's actually great for us
+
+1098
+00:40:02,556 --> 00:40:07,396
+because we ride on this on this wave.
+
+1099
+00:40:05,197 --> 00:40:09,677
+Navan Edge is our fastest growing
+
+1100
+00:40:07,396 --> 00:40:11,237
+product by far in like in the history of
+
+1101
+00:40:09,677 --> 00:40:13,317
+Navan and I think it's happening not
+
+1102
+00:40:11,237 --> 00:40:15,197
+because of Navan Edge, because the
+
+1103
+00:40:13,317 --> 00:40:16,836
+market is going there.
+
+1104
+00:40:15,197 --> 00:40:19,876
+But yeah, they are also a possible
+
+1105
+00:40:16,836 --> 00:40:22,797
+competitor. So we need to show that we
+
+1106
+00:40:19,876 --> 00:40:24,757
+are significantly better than these guys
+
+1107
+00:40:22,797 --> 00:40:26,237
+when it comes to travel to this
+
+1108
+00:40:24,757 --> 00:40:28,157
+vertical. It goes to model. You know,
+
+1109
+00:40:26,237 --> 00:40:29,717
+our model is very specific. Their model
+
+1110
+00:40:28,157 --> 00:40:31,797
+is like this. It comes to knowledge,
+
+1111
+00:40:29,717 --> 00:40:33,317
+connectivity, all of these things. So
+
+1112
+00:40:31,797 --> 00:40:35,356
+that's the second priority. Build the
+
+1113
+00:40:33,317 --> 00:40:38,516
+best products when it comes to AI
+
+1114
+00:40:35,356 --> 00:40:40,757
+products. And the third one, and I think
+
+1115
+00:40:38,516 --> 00:40:42,756
+this is a task that every company that
+
+1116
+00:40:40,757 --> 00:40:44,717
+was created more than two years ago and
+
+1117
+00:40:42,757 --> 00:40:46,996
+probably a year ago, will need to either
+
+1118
+00:40:44,717 --> 00:40:49,717
+go to go through or die.
+
+1119
+00:40:46,996 --> 00:40:51,357
+It's to become an agentic Navan, right?
+
+1120
+00:40:49,717 --> 00:40:54,557
+And I'm talking across the board. Today
+
+1121
+00:40:51,358 --> 00:40:58,318
+we have really good agentic platform for
+
+1122
+00:40:54,557 --> 00:41:00,717
+our product, right? But do I have uh
+
+1123
+00:40:58,318 --> 00:41:03,118
+Navan has 4,000 employees, right?
+
+1124
+00:41:00,717 --> 00:41:04,957
+Andropic has 5,000, right? So you need
+
+1125
+00:41:03,117 --> 00:41:07,237
+to kind of look at this and ask
+
+1126
+00:41:04,958 --> 00:41:09,758
+yourself, do you think that in 5 years
+
+1127
+00:41:07,237 --> 00:41:11,998
+from now, companies will be built like
+
+1128
+00:41:09,757 --> 00:41:13,997
+Navan? And the answer is no, right? And
+
+1129
+00:41:11,998 --> 00:41:15,637
+and I think you will not If you build a
+
+1130
+00:41:13,998 --> 00:41:17,318
+company like this and you will keep it
+
+1131
+00:41:15,637 --> 00:41:18,998
+like that, you will not be able to
+
+1132
+00:41:17,318 --> 00:41:20,598
+compete, right? You will not be able to
+
+1133
+00:41:18,998 --> 00:41:23,237
+give the to provide the right service,
+
+1134
+00:41:20,597 --> 00:41:25,518
+the right prices to your customers. So
+
+1135
+00:41:23,237 --> 00:41:27,237
+that's the third priority. And I think
+
+1136
+00:41:25,518 --> 00:41:29,077
+if we'll do these three things together,
+
+1137
+00:41:27,237 --> 00:41:31,117
+your question was about are the analysts
+
+1138
+00:41:29,077 --> 00:41:33,117
+right or not? I think they will be wrong
+
+1139
+00:41:31,117 --> 00:41:34,837
+actually. I think that the prices will
+
+1140
+00:41:33,117 --> 00:41:36,757
+the price will be much higher.
+
+1141
+00:41:34,838 --> 00:41:38,438
+>> All right, so execution, build AI
+
+1142
+00:41:36,757 --> 00:41:40,277
+products for your customers, and then
+
+1143
+00:41:38,438 --> 00:41:41,918
+become an agentic Navan.
+
+1144
+00:41:40,277 --> 00:41:44,837
+>> Exactly. Exactly.
+
+1145
+00:41:41,918 --> 00:41:47,398
+>> It's pretty uh pretty good. Um if the
+
+1146
+00:41:44,838 --> 00:41:48,678
+company is not successful, what is the
+
+1147
+00:41:47,398 --> 00:41:49,238
+one or two reasons why you think that
+
+1148
+00:41:48,677 --> 00:41:51,518
+would happen?
+
+1149
+00:41:49,237 --> 00:41:53,237
+>> Mhm. One of the reasons, I think the
+
+1150
+00:41:51,518 --> 00:41:55,677
+first one is, and I will always say it,
+
+1151
+00:41:53,237 --> 00:41:57,717
+it's culture. I just explained this
+
+1152
+00:41:55,677 --> 00:41:59,797
+agentic Navan, right? You can look at
+
+1153
+00:41:57,717 --> 00:42:01,757
+agentic Navan as, wait a second, is this
+
+1154
+00:41:59,797 --> 00:42:03,997
+guy saying that uh we're going to fire
+
+1155
+00:42:01,757 --> 00:42:05,837
+everybody here? Or is this guy saying,
+
+1156
+00:42:03,998 --> 00:42:07,677
+no, our life would be much, much easier
+
+1157
+00:42:05,838 --> 00:42:10,758
+and because of it, we're going to grow
+
+1158
+00:42:07,677 --> 00:42:14,478
+faster, right? Uh so if you are in the
+
+1159
+00:42:10,757 --> 00:42:16,797
+Navan culture today, you will be so
+
+1160
+00:42:14,478 --> 00:42:19,958
+tough, so innovative, by the way, so
+
+1161
+00:42:16,797 --> 00:42:22,837
+focused on the end user. Uh Navan has
+
+1162
+00:42:19,958 --> 00:42:24,838
+only three values and the first one,
+
+1163
+00:42:22,838 --> 00:42:26,838
+it's all about the users, all the users,
+
+1164
+00:42:24,838 --> 00:42:28,598
+all the time. And why all the time?
+
+1165
+00:42:26,838 --> 00:42:29,758
+Because it's really easy to be sloppy,
+
+1166
+00:42:28,597 --> 00:42:31,277
+to say, you know, it's travel, the
+
+1167
+00:42:29,757 --> 00:42:32,317
+flight was got canceled, so what do you
+
+1168
+00:42:31,277 --> 00:42:34,437
+want for me?
+
+1169
+00:42:32,318 --> 00:42:37,358
+That's our time to shine when the flight
+
+1170
+00:42:34,438 --> 00:42:39,597
+is uh is getting canceled. So I think we
+
+1171
+00:42:37,358 --> 00:42:41,718
+will not be I think the average right
+
+1172
+00:42:39,597 --> 00:42:43,918
+now is 40 bucks a share. We will not be
+
+1173
+00:42:41,717 --> 00:42:47,197
+40 bucks a share or 20 bucks a share or
+
+1174
+00:42:43,918 --> 00:42:49,318
+5 bucks a share if we're not uh maintain
+
+1175
+00:42:47,197 --> 00:42:52,739
+the culture that we have, if we will not
+
+1176
+00:42:49,318 --> 00:42:54,860
+be extremely maniacally focused on
+
+1177
+00:42:52,739 --> 00:42:56,143
+customers and users. [snorts]
+
+1178
+00:42:54,860 --> 00:42:57,980
+>> I think that's a great uh great
+
+1179
+00:42:56,143 --> 00:42:58,779
+[clears throat] place to stop. Where can
+
+1180
+00:42:57,980 --> 00:42:59,539
+we send people to find you on the
+
+1181
+00:42:58,780 --> 00:43:03,019
+internet?
+
+1182
+00:42:59,539 --> 00:43:06,019
+>> Navan.com uh or go to uh you know, to
+
+1183
+00:43:03,019 --> 00:43:07,619
+the app markets, Navan or Navan Edge.
+
+1184
+00:43:06,019 --> 00:43:08,860
+>> Amazing. All right, Ariel, thank you so
+
+1185
+00:43:07,619 --> 00:43:10,699
+much for taking the time to do this. I
+
+1186
+00:43:08,860 --> 00:43:12,980
+think you got a fascinating business. I
+
+1187
+00:43:10,699 --> 00:43:14,339
+love the fact that the market thought AI
+
+1188
+00:43:12,980 --> 00:43:15,420
+was going to disrupt you, and instead
+
+1189
+00:43:14,340 --> 00:43:15,900
+you're like, no, I'm going to use that
+
+1190
+00:43:15,420 --> 00:43:16,500
+tool
+
+1191
+00:43:15,900 --> 00:43:17,980
+>> Exactly.
+
+1192
+00:43:16,500 --> 00:43:19,139
+>> to come back. So, I love a great
+
+1193
+00:43:17,980 --> 00:43:19,539
+comeback story, and we'll do it again in
+
+1194
+00:43:19,139 --> 00:43:21,299
+the future.
+
+1195
+00:43:19,539 --> 00:43:23,380
+>> Yeah. Amazing. Thank you so much. Thank
+
+1196
+00:43:21,300 --> 00:43:23,380
+you.

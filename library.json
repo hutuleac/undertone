@@ -18,6 +18,88 @@
    "entities": []
   },
   {
+   "html": "anthony-pompliano_2026-12-23_100-million-to-zero-overnight-the-craziest-comeback-in-tech.html",
+   "title": "$100 Million To Zero Overnight: The Craziest Comeback In Tech",
+   "channel": "Anthony Pompliano",
+   "date": "2026-12-23",
+   "speakers": "Ariel Cohen (Navan co-founder and CEO), Anthony Pompliano (host)",
+   "thread_line": "5 threads · the stock's round trip, Navan's own AI model, moats and the Covid bet, going down market with Edge and payments, what has to go right next",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "finance",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "navan",
+     "ticker": "NAVN",
+     "display": "Navan",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "greenoaks",
+     "ticker": null,
+     "display": "Greenoaks",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "ramp",
+     "ticker": null,
+     "display": "Ramp",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "brex",
+     "ticker": null,
+     "display": "Brex",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "american-express",
+     "ticker": "AXP",
+     "display": "American Express",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "concur",
+     "ticker": null,
+     "display": "Concur",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "genius-network-highlights_2026-12-23_every-white-collar-job-will-change-what-ai-means-for-your-job-diamandis-kurzweil-rowe.html",
    "title": "Every White Collar Job Will Change: What AI Means for Your Job | Diamandis, Kurzweil & Rowe",
    "channel": "Genius Network Highlights",
