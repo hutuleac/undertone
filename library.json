@@ -3743,6 +3743,82 @@
    "entities": []
   },
   {
+   "html": "a16z_2026-12-11_the-two-things-that-changed-in-ai-this-year.html",
+   "title": "The Two Things That Changed in AI This Year",
+   "channel": "a16z",
+   "date": "2026-12-11",
+   "speakers": "Benedict Evans, Steven Sinofsky, Erik Torenberg (host)",
+   "thread_line": "6 threads · capex vs cash flow, shallow adoption, which industries change, jobs and the verification glut, the limits of chat, new questions over automation",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "dev-workflow",
+    "finance",
+    "macro-rates",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "ramp",
+     "ticker": null,
+     "display": "Ramp",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "stripe",
+     "ticker": null,
+     "display": "Stripe",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "salesforce",
+     "ticker": "CRM",
+     "display": "Salesforce",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "goldman-sachs",
+     "ticker": "GS",
+     "display": "Goldman Sachs",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "spotify",
+     "ticker": "SPOT",
+     "display": "Spotify",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "dark-realism_2026-12-11_when-you-look-poor-everything-works-against-you-machiavelli-robert-greene-motivational-speech.html",
    "title": "When You Look Poor, Everything Works Against You Machiavelli! — Robert Greene Motivational Speech",
    "channel": "Dark Realism",

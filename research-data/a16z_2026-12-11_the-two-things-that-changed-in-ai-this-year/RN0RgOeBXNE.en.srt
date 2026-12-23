@@ -1,0 +1,6523 @@
+1
+00:00:00,079 --> 00:00:04,000
+The two things that have changed this
+
+2
+00:00:01,798 --> 00:00:05,198
+year are firstly that agentic coding
+
+3
+00:00:04,000 --> 00:00:08,239
+made everything work. They blew the
+
+4
+00:00:05,198 --> 00:00:10,559
+doors off. And the other thing is that
+
+5
+00:00:08,239 --> 00:00:11,319
+the CapEx outgrew the cash flows of the
+
+6
+00:00:10,560 --> 00:00:13,560
+hyperscalers.
+
+7
+00:00:11,319 --> 00:00:16,719
+>> We're at a point where people think that
+
+8
+00:00:13,560 --> 00:00:17,280
+AI can only be tokens you buy from 104
+
+9
+00:00:16,719 --> 00:00:18,798
+companies.
+
+10
+00:00:17,280 --> 00:00:20,798
+>> You can build something very big and
+
+11
+00:00:18,798 --> 00:00:22,478
+very expensive and make no money because
+
+12
+00:00:20,798 --> 00:00:24,280
+all the cool stuff gets built by other
+
+13
+00:00:22,478 --> 00:00:25,839
+people further up the stack. That was
+
+14
+00:00:24,280 --> 00:00:27,839
+what happened with mobile. That was what
+
+15
+00:00:25,839 --> 00:00:29,759
+happened with the ISPs. It was what
+
+16
+00:00:27,839 --> 00:00:31,839
+happened indeed with PCs. The place
+
+17
+00:00:29,760 --> 00:00:33,959
+where you build companies is having
+
+18
+00:00:31,839 --> 00:00:35,399
+weird, wild, crazy ideas that don't make
+
+19
+00:00:33,959 --> 00:00:35,959
+any sense. Someone had to invent
+
+20
+00:00:35,399 --> 00:00:37,679
+Spotify.
+
+21
+00:00:35,959 --> 00:00:40,159
+>> And now people are sharing their end of
+
+22
+00:00:37,679 --> 00:00:42,439
+year genres where that would have been
+
+23
+00:00:40,158 --> 00:00:44,060
+weird and impossible and creepy all at
+
+24
+00:00:42,439 --> 00:00:46,819
+the same time 10 years ago.
+
+25
+00:00:44,060 --> 00:00:51,099
+>> The one way in which AI is fundamentally
+
+26
+00:00:46,819 --> 00:00:51,099
+different from previous platform shifts
+
+27
+00:00:51,139 --> 00:00:54,060
+>> Benedict, you you make the best
+
+28
+00:00:52,259 --> 00:00:55,099
+presentations in the industry and you
+
+29
+00:00:54,060 --> 00:00:57,139
+you've just come out with one. We're
+
+30
+00:00:55,098 --> 00:00:58,458
+excited to to chat with you about it.
+
+31
+00:00:57,139 --> 00:00:59,819
+And every time you do, you're you're
+
+32
+00:00:58,459 --> 00:01:01,459
+trying to figure out kind of what are
+
+33
+00:00:59,819 --> 00:01:02,700
+the what are, you know, what are we
+
+34
+00:01:01,459 --> 00:01:03,979
+going to now see clearer and and what
+
+35
+00:01:02,700 --> 00:01:05,459
+are the what are the right questions to
+
+36
+00:01:03,978 --> 00:01:08,338
+to be asking? And maybe, maybe I'll
+
+37
+00:01:05,459 --> 00:01:10,099
+start with that as a broad, uh, question
+
+38
+00:01:08,338 --> 00:01:11,859
+to lead into it, which is: since you
+
+39
+00:01:10,099 --> 00:01:14,620
+made the the last presentation, what,
+
+40
+00:01:11,859 --> 00:01:16,980
+what feels clearer to you and what is
+
+41
+00:01:14,620 --> 00:01:18,500
+yet still, uh, unclear, or, or what is
+
+42
+00:01:16,980 --> 00:01:20,219
+something that has newly become, you
+
+43
+00:01:18,500 --> 00:01:22,000
+know, what new questions, um, do we
+
+44
+00:01:20,219 --> 00:01:24,519
+have? Just to set the discussion.
+
+45
+00:01:22,000 --> 00:01:25,879
+>> So, I mean, I think, maybe not since the
+
+46
+00:01:24,519 --> 00:01:27,719
+last presentation, but I think clearly
+
+47
+00:01:25,879 --> 00:01:30,959
+the two things that have changed this
+
+48
+00:01:27,719 --> 00:01:32,679
+year are firstly that agentic coding
+
+49
+00:01:30,959 --> 00:01:34,918
+made everything work and, you to quote
+
+50
+00:01:32,680 --> 00:01:38,720
+Michael Kane, they blew the doors off.
+
+51
+00:01:34,918 --> 00:01:40,159
+And the other thing is that the CapEx
+
+52
+00:01:38,719 --> 00:01:43,558
+outgrew the cash flows of the
+
+53
+00:01:40,159 --> 00:01:45,119
+hyperscalers. So, certainly until 2024,
+
+54
+00:01:43,558 --> 00:01:47,399
+arguably well into last year, this was
+
+55
+00:01:45,120 --> 00:01:49,680
+still being funded out of cash flows.
+
+56
+00:01:47,400 --> 00:01:51,319
+And in the course of this year, I think
+
+57
+00:01:49,680 --> 00:01:53,680
+three of the big four platform companies
+
+58
+00:01:51,319 --> 00:01:55,599
+are at or about 50% CapEx to sales, and
+
+59
+00:01:53,680 --> 00:01:57,279
+so they have to go to Wall Street. And
+
+60
+00:01:55,599 --> 00:01:59,400
+so those are the two changes that on the
+
+61
+00:01:57,278 --> 00:02:01,211
+one hand you have this extraordinary
+
+62
+00:01:59,400 --> 00:02:02,772
+revenue growth. And on the other hand,
+
+63
+00:02:01,212 --> 00:02:04,132
+um this is now a Wall Street
+
+64
+00:02:02,772 --> 00:02:05,652
+conversation in a way that it wasn't
+
+65
+00:02:04,132 --> 00:02:07,532
+before. And indeed, it's a sort of
+
+66
+00:02:05,652 --> 00:02:09,532
+macroeconomist conversation and a
+
+67
+00:02:07,531 --> 00:02:11,531
+currency analyst conversation and a
+
+68
+00:02:09,532 --> 00:02:12,812
+credit analyst conversation. You always
+
+69
+00:02:11,532 --> 00:02:13,892
+need to be slightly nervous when you
+
+70
+00:02:12,812 --> 00:02:15,932
+realize you're looking at what the
+
+71
+00:02:13,891 --> 00:02:18,371
+credit analysts have to say about your
+
+72
+00:02:15,931 --> 00:02:20,131
+industry. That's that's the time to get
+
+73
+00:02:18,372 --> 00:02:22,732
+start getting worried.
+
+74
+00:02:20,132 --> 00:02:24,372
+>> Yeah, it's um it is a fascinating
+
+75
+00:02:22,731 --> 00:02:27,611
+conversation to have, because there
+
+76
+00:02:24,372 --> 00:02:29,812
+seems to be, um, high variance the way
+
+77
+00:02:27,611 --> 00:02:31,891
+Wall Street is thinking about these
+
+78
+00:02:29,812 --> 00:02:33,772
+companies and what people in Silicon
+
+79
+00:02:31,891 --> 00:02:37,171
+Valley are are thinking about these
+
+80
+00:02:33,771 --> 00:02:38,771
+companies, um, in terms of, um, you
+
+81
+00:02:37,171 --> 00:02:41,371
+know, there's a lot of belief here that,
+
+82
+00:02:38,771 --> 00:02:42,971
+uh, you know, this is just the start. Um
+
+83
+00:02:41,372 --> 00:02:45,612
+and uh, you know, coding is is the first
+
+84
+00:02:42,972 --> 00:02:47,652
+use case, but uh, but even, you know,
+
+85
+00:02:45,611 --> 00:02:50,491
+intra company, you know, um Stripe, I
+
+86
+00:02:47,651 --> 00:02:53,012
+believe is is has like 1% um sort of
+
+87
+00:02:50,491 --> 00:02:55,371
+spent on token. The the labs are are
+
+88
+00:02:53,012 --> 00:02:57,771
+sort of double digits and and increasing
+
+89
+00:02:55,372 --> 00:03:00,492
+and um, you know, uh and the meter
+
+90
+00:02:57,771 --> 00:03:03,132
+reports at Anthropic is is sped up twice
+
+91
+00:03:00,491 --> 00:03:05,691
+this year or 2X um because of sort of
+
+92
+00:03:03,132 --> 00:03:08,451
+their internal developments. Um I'm I'm
+
+93
+00:03:05,692 --> 00:03:10,412
+curious what what we uh what we make of
+
+94
+00:03:08,451 --> 00:03:13,371
+how to even think about how early are we
+
+95
+00:03:10,412 --> 00:03:15,012
+in in coding specifically and um, you
+
+96
+00:03:13,372 --> 00:03:17,212
+know, what what could potentially be be
+
+97
+00:03:15,012 --> 00:03:18,731
+next in terms of a a breakout use case.
+
+98
+00:03:17,211 --> 00:03:21,171
+>> Part of it is you have to sort of
+
+99
+00:03:18,731 --> 00:03:22,171
+separate out token consumption from
+
+100
+00:03:21,171 --> 00:03:22,651
+token spend.
+
+101
+00:03:22,171 --> 00:03:24,012
+>> Yeah.
+
+102
+00:03:22,651 --> 00:03:26,611
+>> And I I think that that's really
+
+103
+00:03:24,012 --> 00:03:28,132
+important relative to the the CapEx
+
+104
+00:03:26,611 --> 00:03:28,651
+point. And and, you know
+
+105
+00:03:28,132 --> 00:03:30,051
+>> Yeah.
+
+106
+00:03:28,651 --> 00:03:32,291
+>> whether, you know, not to use a
+
+107
+00:03:30,051 --> 00:03:34,491
+Churchillism in front of Benedict, but
+
+108
+00:03:32,292 --> 00:03:35,972
+of course, you know, we are really not
+
+109
+00:03:34,491 --> 00:03:36,371
+even quite at the end of the beginning
+
+110
+00:03:35,972 --> 00:03:36,772
+yet.
+
+111
+00:03:36,372 --> 00:03:40,332
+>> Yeah.
+
+112
+00:03:36,771 --> 00:03:41,691
+>> And and I and I think that there's a
+
+113
+00:03:40,331 --> 00:03:44,651
+meta theme, and I'm curious, Benedict,
+
+114
+00:03:41,692 --> 00:03:48,532
+how you look at this, which is just the
+
+115
+00:03:44,651 --> 00:03:51,811
+lack of of public market investable
+
+116
+00:03:48,532 --> 00:03:53,692
+vehicles has put an incredible amount of
+
+117
+00:03:51,812 --> 00:03:56,892
+focus on a very small number of
+
+118
+00:03:53,692 --> 00:03:58,611
+companies that are doing a particular
+
+119
+00:03:56,891 --> 00:04:00,391
+kind of investment that's unique to what
+
+120
+00:03:58,611 --> 00:04:01,731
+those companies can do.
+
+121
+00:04:00,391 --> 00:04:04,073
+But in particular, it's just put all
+
+122
+00:04:01,731 --> 00:04:07,713
+this emphasis capital expense for these
+
+123
+00:04:04,074 --> 00:04:09,914
+three or four companies and on chips.
+
+124
+00:04:07,713 --> 00:04:11,593
+But if you look back historically,
+
+125
+00:04:09,913 --> 00:04:14,593
+that's just not where the economics of
+
+126
+00:04:11,593 --> 00:04:17,033
+software really ended up.
+
+127
+00:04:14,593 --> 00:04:19,712
+And also because of the architecture,
+
+128
+00:04:17,033 --> 00:04:22,473
+we're at a point where people think that
+
+129
+00:04:19,713 --> 00:04:24,474
+AI can only be tokens you buy from one
+
+130
+00:04:22,473 --> 00:04:26,553
+of four companies, and the debate is
+
+131
+00:04:24,473 --> 00:04:28,834
+over whether there will remain four or
+
+132
+00:04:26,553 --> 00:04:31,313
+there will be three or two.
+
+133
+00:04:28,834 --> 00:04:33,634
+And and to me, that's a very weird sort
+
+134
+00:04:31,314 --> 00:04:36,434
+of very centralized
+
+135
+00:04:33,634 --> 00:04:38,394
+big scale up view of computing when the
+
+136
+00:04:36,434 --> 00:04:40,034
+history of computing has been, how do we
+
+137
+00:04:38,394 --> 00:04:41,793
+scale out?
+
+138
+00:04:40,033 --> 00:04:44,713
+And so I I just think that we're just so
+
+139
+00:04:41,793 --> 00:04:47,633
+early and lack the vehicles to to
+
+140
+00:04:44,713 --> 00:04:51,093
+express enthusiasm that it's created a a
+
+141
+00:04:47,634 --> 00:04:52,593
+focus that might not be sustainable.
+
+142
+00:04:51,093 --> 00:04:55,194
+>> Yeah, I think I'd I'd agree with that
+
+143
+00:04:52,593 --> 00:04:56,473
+and I'd sort of sort of shine a light on
+
+144
+00:04:55,194 --> 00:04:58,634
+it from a from a different direction
+
+145
+00:04:56,473 --> 00:05:00,954
+maybe kind of two observations.
+
+146
+00:04:58,634 --> 00:05:02,514
+Obviously, Steven's history is the
+
+147
+00:05:00,954 --> 00:05:06,834
+computing industry. I started my career
+
+148
+00:05:02,514 --> 00:05:09,274
+as a telecoms analyst. And um today,
+
+149
+00:05:06,834 --> 00:05:11,233
+global mobile phone networking system is
+
+150
+00:05:09,274 --> 00:05:12,673
+amazing and has transformed the world
+
+151
+00:05:11,233 --> 00:05:14,274
+and it's the reason that five and a
+
+152
+00:05:12,673 --> 00:05:16,293
+half, six billion people have an
+
+153
+00:05:14,274 --> 00:05:17,673
+interconnected computer in their pocket.
+
+154
+00:05:16,293 --> 00:05:20,274
+And it has revenue of about a trillion
+
+155
+00:05:17,673 --> 00:05:23,753
+dollars a year and it spends about $200
+
+156
+00:05:20,274 --> 00:05:26,754
+billion a year on CAPEX. And the traffic
+
+157
+00:05:23,754 --> 00:05:28,674
+grow has grown something like 1,500 X in
+
+158
+00:05:26,754 --> 00:05:30,234
+the last 10 or 15 years.
+
+159
+00:05:28,673 --> 00:05:32,033
+And the slots have gone nowhere for 20
+
+160
+00:05:30,233 --> 00:05:32,834
+years and they make no money because
+
+161
+00:05:32,033 --> 00:05:35,713
+they're selling commodity
+
+162
+00:05:32,834 --> 00:05:37,713
+infrastructure. And they are extremely
+
+163
+00:05:35,713 --> 00:05:39,553
+good and extremely efficient at selling
+
+164
+00:05:37,713 --> 00:05:42,113
+extremely technically sophisticated,
+
+165
+00:05:39,553 --> 00:05:43,753
+complicated um technical commodity
+
+166
+00:05:42,113 --> 00:05:46,193
+infrastructure.
+
+167
+00:05:43,754 --> 00:05:50,713
+And I listen to some people in the
+
+168
+00:05:46,194 --> 00:05:53,713
+valley talking about speed to power and
+
+169
+00:05:50,713 --> 00:05:55,113
+dollars per token per watt and that this
+
+170
+00:05:53,713 --> 00:05:56,593
+company is going to be more efficient
+
+171
+00:05:55,113 --> 00:06:00,073
+than that company at building this
+
+172
+00:05:56,593 --> 00:06:02,194
+infrastructure. And I think, yeah, I've
+
+173
+00:06:00,074 --> 00:06:04,033
+heard oil companies talk like that and
+
+174
+00:06:02,194 --> 00:06:05,795
+electrical electricity companies talk
+
+175
+00:06:04,033 --> 00:06:07,954
+like that and Telcos talk like that.
+
+176
+00:06:05,795 --> 00:06:09,555
+That isn't a pass of value capture. You
+
+177
+00:06:07,954 --> 00:06:11,154
+can build something very big and very
+
+178
+00:06:09,555 --> 00:06:12,475
+expensive and very sophisticated and
+
+179
+00:06:11,154 --> 00:06:14,594
+very clever that changes the world and
+
+180
+00:06:12,475 --> 00:06:16,035
+make no money because all the cool stuff
+
+181
+00:06:14,595 --> 00:06:18,195
+that we all do all day that you're
+
+182
+00:06:16,035 --> 00:06:19,795
+talking about gets built by other people
+
+183
+00:06:18,194 --> 00:06:21,514
+further up the stack.
+
+184
+00:06:19,795 --> 00:06:23,634
+That was what happened with mobile. That
+
+185
+00:06:21,514 --> 00:06:26,354
+was what happened with the ISPs. It was
+
+186
+00:06:23,634 --> 00:06:27,954
+what happened indeed with PCs. Um you
+
+187
+00:06:26,355 --> 00:06:30,675
+know, all the stuff that you do on a PC
+
+188
+00:06:27,954 --> 00:06:32,675
+isn't created by Dell or Intel, and most
+
+189
+00:06:30,675 --> 00:06:33,395
+of it wasn't created by Microsoft
+
+190
+00:06:32,675 --> 00:06:34,954
+either.
+
+191
+00:06:33,394 --> 00:06:36,714
+It was create built on top of the
+
+192
+00:06:34,954 --> 00:06:39,314
+platforms that Steven worked on and that
+
+193
+00:06:36,714 --> 00:06:40,994
+the people at at Intel created. So I
+
+194
+00:06:39,314 --> 00:06:44,274
+think you kind of have to start by
+
+195
+00:06:40,995 --> 00:06:45,814
+asking like, okay, this curve is going
+
+196
+00:06:44,274 --> 00:06:47,814
+to do that. Fine. That's one
+
+197
+00:06:45,814 --> 00:06:50,495
+conversation. How far, how much, where
+
+198
+00:06:47,814 --> 00:06:52,254
+will it go? Second conversation, how
+
+199
+00:06:50,495 --> 00:06:53,814
+much do the models themselves do all of
+
+200
+00:06:52,254 --> 00:06:55,654
+that and capture that value? And how
+
+201
+00:06:53,814 --> 00:06:58,134
+much do you have to build other things
+
+202
+00:06:55,654 --> 00:06:59,534
+around this um to make it useful for
+
+203
+00:06:58,134 --> 00:07:01,735
+normal people?
+
+204
+00:06:59,535 --> 00:07:04,095
+And then thirdly, which is a sort of an
+
+205
+00:07:01,735 --> 00:07:07,375
+interconnected question with that, why
+
+206
+00:07:04,095 --> 00:07:09,415
+is it that use is so broad and so
+
+207
+00:07:07,375 --> 00:07:12,375
+shallow? You have this extreme
+
+208
+00:07:09,415 --> 00:07:14,055
+concentration in software development
+
+209
+00:07:12,375 --> 00:07:15,694
+where, you know, I think the ramp data
+
+210
+00:07:14,055 --> 00:07:17,175
+is what is it? The top 1% of their
+
+211
+00:07:15,694 --> 00:07:19,334
+sample, which is a technology industry
+
+212
+00:07:17,175 --> 00:07:22,215
+sample, is spending 10 grand a month per
+
+213
+00:07:19,334 --> 00:07:24,174
+customer per employee on AI. But the
+
+214
+00:07:22,214 --> 00:07:26,614
+median is 15.
+
+215
+00:07:24,175 --> 00:07:28,615
+And you ask, you do these general
+
+216
+00:07:26,615 --> 00:07:30,894
+population surveys, are using AI? And
+
+217
+00:07:28,615 --> 00:07:32,615
+50, 60% of people say yes. You ask how
+
+218
+00:07:30,894 --> 00:07:35,615
+much?
+
+219
+00:07:32,615 --> 00:07:38,454
+5, 10, maybe 15% of people say daily.
+
+220
+00:07:35,615 --> 00:07:40,295
+You ask how often a day? It's another
+
+221
+00:07:38,454 --> 00:07:44,055
+fraction of that.
+
+222
+00:07:40,295 --> 00:07:46,055
+So for most people, this is kind of cool
+
+223
+00:07:44,055 --> 00:07:47,574
+and they might use it next week if they
+
+224
+00:07:46,055 --> 00:07:50,735
+remember.
+
+225
+00:07:47,574 --> 00:07:53,495
+And if you're in the valley and you're
+
+226
+00:07:50,735 --> 00:07:55,134
+deep and you're testing five agents at
+
+227
+00:07:53,495 --> 00:07:57,774
+once
+
+228
+00:07:55,134 --> 00:08:01,894
+today, then you kind of have to
+
+229
+00:07:57,774 --> 00:08:03,574
+remember, well, why is that split?
+
+230
+00:08:01,894 --> 00:08:05,615
+Why is it that people look at this and
+
+231
+00:08:03,574 --> 00:08:07,817
+can't think of what to do with it? Is it
+
+232
+00:08:05,615 --> 00:08:09,576
+just well the models will get better? Is
+
+233
+00:08:07,817 --> 00:08:11,817
+it just that it's early? Well, those are
+
+234
+00:08:09,576 --> 00:08:14,416
+both true.
+
+235
+00:08:11,817 --> 00:08:16,776
+But is it no, you need to build 200 or
+
+236
+00:08:14,416 --> 00:08:18,296
+2,000 other things on top of this and
+
+237
+00:08:16,776 --> 00:08:19,377
+around this.
+
+238
+00:08:18,297 --> 00:08:21,137
+And once you start having that
+
+239
+00:08:19,377 --> 00:08:22,977
+conversation,
+
+240
+00:08:21,137 --> 00:08:24,656
+then very quickly the foundation models
+
+241
+00:08:22,976 --> 00:08:26,496
+look like infrastructure for 2,000 other
+
+242
+00:08:24,656 --> 00:08:28,616
+companies.
+
+243
+00:08:26,497 --> 00:08:30,417
+>> It It is super interesting. Like even
+
+244
+00:08:28,617 --> 00:08:33,456
+this week we had a good example of that
+
+245
+00:08:30,416 --> 00:08:35,136
+kind of split, but this actually works
+
+246
+00:08:33,456 --> 00:08:37,656
+the the other way, which was everybody
+
+247
+00:08:35,136 --> 00:08:39,895
+looked at Cyber Monday and suddenly
+
+248
+00:08:37,655 --> 00:08:41,816
+there was there, I can I think actually
+
+249
+00:08:39,895 --> 00:08:43,655
+Stripe did a blog post, and everybody
+
+250
+00:08:41,817 --> 00:08:44,736
+was like, "Oh my god, agents aren't
+
+251
+00:08:43,655 --> 00:08:46,256
+taking off."
+
+252
+00:08:44,736 --> 00:08:48,296
+And it's like, okay, so agents like
+
+253
+00:08:46,256 --> 00:08:52,416
+literally didn't exist last Cyber
+
+254
+00:08:48,297 --> 00:08:54,576
+Monday. So anything is a huge increase.
+
+255
+00:08:52,417 --> 00:08:56,576
+But it reminded, I'm sure it reminded
+
+256
+00:08:54,576 --> 00:09:00,417
+Benedict of the same thing, which was,
+
+257
+00:08:56,576 --> 00:09:02,697
+you know, internet shopping in the 1990s
+
+258
+00:09:00,417 --> 00:09:05,456
+did not like the web was literally
+
+259
+00:09:02,697 --> 00:09:07,817
+invented like in 1991. The browser came
+
+260
+00:09:05,456 --> 00:09:10,537
+along in 1994
+
+261
+00:09:07,817 --> 00:09:12,216
+and there was no shopping until like
+
+262
+00:09:10,537 --> 00:09:13,697
+1996.
+
+263
+00:09:12,216 --> 00:09:16,177
+Like none. Like you used to be able to
+
+264
+00:09:13,697 --> 00:09:18,256
+go to a website and say, I want to buy
+
+265
+00:09:16,177 --> 00:09:19,377
+this Pez dispenser from you, and then
+
+266
+00:09:18,256 --> 00:09:20,576
+you would call them up and give them
+
+267
+00:09:19,376 --> 00:09:22,656
+your credit card number and then they
+
+268
+00:09:20,576 --> 00:09:25,496
+would ship it to you. Or you would print
+
+269
+00:09:22,657 --> 00:09:27,537
+out that that piece of the web and fax
+
+270
+00:09:25,496 --> 00:09:29,496
+it to them. And that was buying stuff.
+
+271
+00:09:27,537 --> 00:09:32,216
+Even Amazon, like the first two years of
+
+272
+00:09:29,496 --> 00:09:34,536
+Amazon, you could almost buy the book
+
+273
+00:09:32,216 --> 00:09:36,057
+and then you would you would fax them
+
+274
+00:09:34,537 --> 00:09:37,737
+your credit card number, which is
+
+275
+00:09:36,057 --> 00:09:39,497
+completely idiotic from a security
+
+276
+00:09:37,736 --> 00:09:39,937
+perspective, but people were afraid.
+
+277
+00:09:39,496 --> 00:09:42,697
+>> Yeah.
+
+278
+00:09:39,937 --> 00:09:44,616
+>> And and so here we had this moment like
+
+279
+00:09:42,697 --> 00:09:45,856
+earlier this week where people were
+
+280
+00:09:44,616 --> 00:09:46,885
+like, yeah, agent shopping isn't
+
+281
+00:09:45,856 --> 00:09:48,256
+working.
+
+282
+00:09:46,885 --> 00:09:49,576
+[snorts] And but you know, like
+
+283
+00:09:48,256 --> 00:09:51,376
+immediately I'm like, okay, well I
+
+284
+00:09:49,576 --> 00:09:53,657
+remember this. And so I just go find the
+
+285
+00:09:51,376 --> 00:09:55,856
+Wall Street Journal article from cyber
+
+286
+00:09:53,657 --> 00:09:57,537
+from pre from holiday shopping it was
+
+287
+00:09:55,856 --> 00:10:00,256
+called. And they were like, yeah, the
+
+288
+00:09:57,537 --> 00:10:02,817
+web isn't taking off. This was in 1998
+
+289
+00:10:00,256 --> 00:10:05,816
+and it just said all online orders only
+
+290
+00:10:02,817 --> 00:10:07,456
+constitute um they only doubled last
+
+291
+00:10:05,817 --> 00:10:10,057
+year. [laughter] And like there were
+
+292
+00:10:07,456 --> 00:10:12,138
+only 7 million online orders this year
+
+293
+00:10:10,057 --> 00:10:12,817
+compared to 3 million last year.
+
+294
+00:10:12,138 --> 00:10:14,738
+>> Yeah.
+
+295
+00:10:12,817 --> 00:10:15,538
+>> And you're like, well, right, cuz there
+
+296
+00:10:14,738 --> 00:10:16,138
+were none.
+
+297
+00:10:15,538 --> 00:10:18,697
+>> Yeah.
+
+298
+00:10:16,138 --> 00:10:20,298
+>> And and now there were twice as many.
+
+299
+00:10:18,697 --> 00:10:21,977
+And if you just do that for like three
+
+300
+00:10:20,298 --> 00:10:22,857
+years, suddenly there's a lot.
+
+301
+00:10:21,977 --> 00:10:23,617
+>> Yeah.
+
+302
+00:10:22,857 --> 00:10:25,057
+>> And and so
+
+303
+00:10:23,618 --> 00:10:26,618
+>> It it kind of it's like it's kind of the
+
+304
+00:10:25,057 --> 00:10:28,258
+opposite of the Hemingway line about how
+
+305
+00:10:26,618 --> 00:10:29,898
+did you go bankrupt gradually and then
+
+306
+00:10:28,258 --> 00:10:31,258
+suddenly? Like gradually, [snorts]
+
+307
+00:10:29,898 --> 00:10:32,498
+gradually, gradually, nothing happens,
+
+308
+00:10:31,258 --> 00:10:33,978
+nothing happens, nothing happens, and
+
+309
+00:10:32,498 --> 00:10:34,338
+then suddenly it's happened.
+
+310
+00:10:33,977 --> 00:10:36,137
+>> Yeah.
+
+311
+00:10:34,337 --> 00:10:37,377
+>> Um I mean, one of the the interesting
+
+312
+00:10:36,138 --> 00:10:40,578
+differences which I know Stephen and I
+
+313
+00:10:37,378 --> 00:10:43,538
+have discussed in the past is that with
+
+314
+00:10:40,577 --> 00:10:45,778
+sort of previous platform shifts, so PCs
+
+315
+00:10:43,538 --> 00:10:47,457
+or the web or smartphones, you had to
+
+316
+00:10:45,778 --> 00:10:49,077
+wait for people to buy a device and for
+
+317
+00:10:47,457 --> 00:10:50,317
+people to build infrastructure. So you
+
+318
+00:10:49,077 --> 00:10:51,557
+had to wait for Telcos to deploy
+
+319
+00:10:50,317 --> 00:10:53,477
+broadband. You had to wait for people to
+
+320
+00:10:51,557 --> 00:10:55,077
+buy a PC, and PCs were like expensive.
+
+321
+00:10:53,477 --> 00:10:56,837
+They were like two or $3,000 in today's
+
+322
+00:10:55,077 --> 00:10:59,038
+money. You had to wait for people to buy
+
+323
+00:10:56,837 --> 00:11:01,798
+a $1,000 smartphone, and you had to wait
+
+324
+00:10:59,038 --> 00:11:04,278
+for the Telcos to deploy 3G or 4G.
+
+325
+00:11:01,798 --> 00:11:07,278
+Whereas ChatGPT at the end of 2022 was
+
+326
+00:11:04,278 --> 00:11:09,478
+just a website. So yes, you can get to a
+
+327
+00:11:07,278 --> 00:11:12,158
+billion people who've had a look at it
+
+328
+00:11:09,477 --> 00:11:14,798
+really fast. But then there's all the
+
+329
+00:11:12,158 --> 00:11:16,358
+other reasons why it took a while, which
+
+330
+00:11:14,798 --> 00:11:17,717
+is you've got to build all the other
+
+331
+00:11:16,357 --> 00:11:19,117
+infrastructure around it. You've got to
+
+332
+00:11:17,717 --> 00:11:21,877
+connect everything up. You've got to
+
+333
+00:11:19,118 --> 00:11:23,438
+work out what people how what the things
+
+334
+00:11:21,878 --> 00:11:24,557
+that people actually going to do and
+
+335
+00:11:23,437 --> 00:11:26,997
+what those are going to look like and
+
+336
+00:11:24,557 --> 00:11:29,437
+how they fit together as opposed to just
+
+337
+00:11:26,998 --> 00:11:31,398
+giving them the tool and saying, there
+
+338
+00:11:29,437 --> 00:11:33,837
+you are, figure it out. And that always
+
+339
+00:11:31,398 --> 00:11:35,437
+takes longer. It's always quicker every
+
+340
+00:11:33,837 --> 00:11:36,717
+time. Like smartphones were quicker than
+
+341
+00:11:35,437 --> 00:11:38,437
+the web, and the web was quicker than
+
+342
+00:11:36,717 --> 00:11:39,798
+PCs because you're always kind of
+
+343
+00:11:38,437 --> 00:11:42,357
+compounding the previous wave of
+
+344
+00:11:39,798 --> 00:11:44,878
+innovation. But there's this sort of
+
+345
+00:11:42,357 --> 00:11:47,197
+head fake here in that it looked like it
+
+346
+00:11:44,878 --> 00:11:49,118
+just happened instantly because everyone
+
+347
+00:11:47,197 --> 00:11:50,237
+could just go to the website and use it.
+
+348
+00:11:49,118 --> 00:11:51,358
+But then obviously you've got to wait
+
+349
+00:11:50,238 --> 00:11:53,798
+for people to build the infra build the
+
+350
+00:11:51,357 --> 00:11:56,597
+servers, but but you you take longer to
+
+351
+00:11:53,798 --> 00:11:58,998
+work out, well, okay, what is this NCP
+
+352
+00:11:56,597 --> 00:12:01,597
+thing? And if I install muse, can it buy
+
+353
+00:11:58,998 --> 00:12:04,278
+from Amazon and does that work? And what
+
+354
+00:12:01,597 --> 00:12:06,357
+happens? And actually creating all those
+
+355
+00:12:04,278 --> 00:12:08,158
+building blocks takes a bit longer.
+
+356
+00:12:06,357 --> 00:12:09,237
+>> Yeah, people, one of the things I think
+
+357
+00:12:08,158 --> 00:12:10,798
+building on that that's super
+
+358
+00:12:09,238 --> 00:12:14,419
+interesting and I think you see this a
+
+359
+00:12:10,798 --> 00:12:18,379
+lot is that the the valley conversation
+
+360
+00:12:14,418 --> 00:12:20,938
+is, you know, token maxing. But in in
+
+361
+00:12:18,379 --> 00:12:22,859
+the rest of the world, most people don't
+
+362
+00:12:20,938 --> 00:12:24,538
+show up to work every day. I mean, even
+
+363
+00:12:22,859 --> 00:12:25,819
+programmers don't show up to work every
+
+364
+00:12:24,538 --> 00:12:27,379
+day saying, I wonder what new
+
+365
+00:12:25,818 --> 00:12:29,858
+programming language and tool set I
+
+366
+00:12:27,379 --> 00:12:31,938
+should use this week to keep maintaining
+
+367
+00:12:29,859 --> 00:12:32,499
+our enterprise line of business app from
+
+368
+00:12:31,938 --> 00:12:33,178
+working.
+
+369
+00:12:32,499 --> 00:12:36,058
+>> Yeah.
+
+370
+00:12:33,178 --> 00:12:38,738
+>> Or to work better. Or even, you know,
+
+371
+00:12:36,058 --> 00:12:41,259
+people who use productivity tools like
+
+372
+00:12:38,739 --> 00:12:43,699
+like Office or G Suite, they don't come
+
+373
+00:12:41,259 --> 00:12:45,538
+to work to dream up a new workflow for
+
+374
+00:12:43,698 --> 00:12:47,098
+their team. They come to work to not
+
+375
+00:12:45,538 --> 00:12:50,139
+mess up the workflow that they've been
+
+376
+00:12:47,099 --> 00:12:52,899
+assigned. But, you know, startups every
+
+377
+00:12:50,139 --> 00:12:54,979
+workflow is new. So they come they they
+
+378
+00:12:52,899 --> 00:12:57,219
+look to invent the workflow and often
+
+379
+00:12:54,979 --> 00:12:59,099
+they they just use the newest best way
+
+380
+00:12:57,219 --> 00:13:00,454
+to to look at it.
+
+381
+00:12:59,099 --> 00:13:01,595
+And I think that there's
+
+382
+00:13:00,453 --> 00:13:03,805
+>> Well, you can kind of
+
+383
+00:13:01,595 --> 00:13:05,802
+>> so much of that going on right now with
+
+384
+00:13:03,806 --> 00:13:08,419
+um with like this assumption that
+
+385
+00:13:05,802 --> 00:13:10,418
+everything should just change overnight.
+
+386
+00:13:08,418 --> 00:13:12,899
+And it's very, very difficult for that
+
+387
+00:13:10,418 --> 00:13:14,938
+to happen just because the number of
+
+388
+00:13:12,899 --> 00:13:20,379
+people who design all of these workflows
+
+389
+00:13:14,938 --> 00:13:20,379
+and all these tools is finite and busy.
+
+390
+00:13:20,619 --> 00:13:23,339
+>> There's a um you could kind of
+
+391
+00:13:21,938 --> 00:13:24,938
+generalize this further, which is that
+
+392
+00:13:23,339 --> 00:13:27,219
+everybody in the valley kind of by
+
+393
+00:13:24,938 --> 00:13:29,538
+definition is a builder. You make
+
+394
+00:13:27,219 --> 00:13:30,819
+things. That's what you are. You you're
+
+395
+00:13:29,538 --> 00:13:32,578
+making a startup.
+
+396
+00:13:30,818 --> 00:13:34,178
+You're working at an existing tech
+
+397
+00:13:32,578 --> 00:13:35,298
+company making new things, even if
+
+398
+00:13:34,178 --> 00:13:36,658
+you're at Apple or Google and you've
+
+399
+00:13:35,298 --> 00:13:39,139
+been around a while, you're still making
+
+400
+00:13:36,658 --> 00:13:40,698
+new stuff. You're in venture and so
+
+401
+00:13:39,139 --> 00:13:42,278
+you're looking for people who are making
+
+402
+00:13:40,698 --> 00:13:45,118
+new stuff. Your entire world is changing
+
+403
+00:13:42,278 --> 00:13:47,719
+how stuff works. Whereas if you're a
+
+404
+00:13:45,119 --> 00:13:49,639
+really, really good lawyer, you don't
+
+405
+00:13:47,719 --> 00:13:51,399
+spend all day thinking, hey, what would
+
+406
+00:13:49,639 --> 00:13:53,278
+a completely different kind of law firm
+
+407
+00:13:51,399 --> 00:13:54,839
+look like? If you're really, really good
+
+408
+00:13:53,278 --> 00:13:56,719
+at sales, you don't spend all day
+
+409
+00:13:54,839 --> 00:13:58,199
+thinking, how can I what would what
+
+410
+00:13:56,719 --> 00:14:00,039
+would really great sales enablement
+
+411
+00:13:58,198 --> 00:14:02,278
+software that would work differently?
+
+412
+00:14:00,038 --> 00:14:05,119
+You might be able to look at the tool
+
+413
+00:14:02,278 --> 00:14:07,119
+you have and see that it sucks and
+
+414
+00:14:05,119 --> 00:14:08,879
+imagine that something might be better.
+
+415
+00:14:07,119 --> 00:14:11,839
+But going from that to making the thing
+
+416
+00:14:08,879 --> 00:14:13,158
+that works is really hard. And even if
+
+417
+00:14:11,839 --> 00:14:14,519
+you can see that, I mean, you know,
+
+418
+00:14:13,158 --> 00:14:16,081
+every piece for every successful
+
+419
+00:14:14,519 --> 00:14:17,360
+enterprise software company, there were
+
+420
+00:14:16,081 --> 00:14:18,921
+people who tried to fix that problem
+
+421
+00:14:17,360 --> 00:14:21,240
+before and failed. So even if you can
+
+422
+00:14:18,921 --> 00:14:23,121
+see the problem, it's hard. And then if
+
+423
+00:14:21,240 --> 00:14:25,561
+you are working as a middle manager in
+
+424
+00:14:23,120 --> 00:14:27,120
+accounts payable at JP Morgan Chase,
+
+425
+00:14:25,561 --> 00:14:28,841
+you're not allowed to completely change
+
+426
+00:14:27,120 --> 00:14:30,280
+how your team of a thousand people does
+
+427
+00:14:28,841 --> 00:14:31,520
+stuff because you had this good idea at
+
+428
+00:14:30,280 --> 00:14:33,160
+the weekend and you made it on your
+
+429
+00:14:31,520 --> 00:14:35,640
+personal cloud account.
+
+430
+00:14:33,160 --> 00:14:37,840
+Um so there's a lot of like process,
+
+431
+00:14:35,640 --> 00:14:40,200
+there's a lot of like psychology
+
+432
+00:14:37,841 --> 00:14:42,721
+questions and skill questions, like
+
+433
+00:14:40,201 --> 00:14:45,801
+making product is a job. And then
+
+434
+00:14:42,721 --> 00:14:47,400
+there's the psychology of like realizing
+
+435
+00:14:45,801 --> 00:14:50,781
+you could do that in a completely
+
+436
+00:14:47,400 --> 00:14:52,221
+different way and then working out how.
+
+437
+00:14:50,780 --> 00:14:54,260
+And that's what entrepreneurial is,
+
+438
+00:14:52,221 --> 00:14:56,421
+that's what what what entrepreneurs are.
+
+439
+00:14:54,260 --> 00:14:59,260
+That's what a founder is. And that's not
+
+440
+00:14:56,421 --> 00:15:02,541
+a normal thing. Most people don't think
+
+441
+00:14:59,260 --> 00:15:04,540
+like that. Somebody actually has to like
+
+442
+00:15:02,541 --> 00:15:05,861
+have the somebody has to have the
+
+443
+00:15:04,541 --> 00:15:08,181
+imagination to think, hey, you could do
+
+444
+00:15:05,860 --> 00:15:11,221
+this in a completely different way.
+
+445
+00:15:08,181 --> 00:15:13,221
+And some of that you get, like some of
+
+446
+00:15:11,221 --> 00:15:15,301
+that sort of happens organically, like
+
+447
+00:15:13,221 --> 00:15:17,421
+you give everybody Excel and slowly they
+
+448
+00:15:15,301 --> 00:15:19,341
+change how they work. But giving
+
+449
+00:15:17,421 --> 00:15:21,421
+everybody Excel wasn't how you
+
+450
+00:15:19,341 --> 00:15:22,821
+completely digitize your financial
+
+451
+00:15:21,421 --> 00:15:25,421
+operations. And giving everyone a web
+
+452
+00:15:22,821 --> 00:15:27,860
+browser wasn't how you turn Walmart into
+
+453
+00:15:25,421 --> 00:15:28,980
+an internet retailer. Like Walmart says,
+
+454
+00:15:27,860 --> 00:15:30,980
+okay, we're going to give everybody in
+
+455
+00:15:28,980 --> 00:15:33,120
+the company Netscape or Internet
+
+456
+00:15:30,980 --> 00:15:34,561
+Explorer in 1997.
+
+457
+00:15:33,120 --> 00:15:36,321
+Great, done. Now we're an internet
+
+458
+00:15:34,561 --> 00:15:37,600
+company. Well, people actually did do
+
+459
+00:15:36,321 --> 00:15:38,521
+that, but that isn't how it works. That
+
+460
+00:15:37,600 --> 00:15:40,120
+isn't how you become an internet
+
+461
+00:15:38,520 --> 00:15:41,800
+company. And it's kind of the same now.
+
+462
+00:15:40,120 --> 00:15:43,000
+Like everyone there's a whole bunch of
+
+463
+00:15:41,801 --> 00:15:44,641
+companies where people came into the
+
+464
+00:15:43,000 --> 00:15:46,560
+office on Monday morning and there was a
+
+465
+00:15:44,640 --> 00:15:48,900
+new icon on their desktop where there
+
+466
+00:15:46,561 --> 00:15:50,521
+was like a little multi-colored star.
+
+467
+00:15:48,900 --> 00:15:53,000
+And they said, I wonder what that is.
+
+468
+00:15:50,520 --> 00:15:56,640
+Oh, that's the AI.
+
+469
+00:15:53,000 --> 00:15:58,280
+And they didn't get trained on it. Um it
+
+470
+00:15:56,640 --> 00:16:00,200
+may be the free version.
+
+471
+00:15:58,280 --> 00:16:01,721
+Um it isn't connected to anything else.
+
+472
+00:16:00,201 --> 00:16:03,081
+They nobody in management has really
+
+473
+00:16:01,721 --> 00:16:06,120
+worked out what they should be doing
+
+474
+00:16:03,081 --> 00:16:07,880
+with it. And they open it once a week
+
+475
+00:16:06,120 --> 00:16:10,800
+and do their time sheet and ask it like
+
+476
+00:16:07,880 --> 00:16:12,600
+to suggest a restaurant to go to.
+
+477
+00:16:10,801 --> 00:16:14,561
+And if you're a builder, that's hard to
+
+478
+00:16:12,600 --> 00:16:16,081
+understand that people aren't builders,
+
+479
+00:16:14,561 --> 00:16:18,122
+but that isn't going to change just
+
+480
+00:16:16,081 --> 00:16:21,581
+because you give everybody AI.
+
+481
+00:16:18,121 --> 00:16:23,101
+>> I mean, this, this cycle plays out time
+
+482
+00:16:21,581 --> 00:16:25,501
+and time again, and I think it's really
+
+483
+00:16:23,101 --> 00:16:28,822
+important for the founders.
+
+484
+00:16:25,501 --> 00:16:30,501
+You know, when, when SaaS became like a
+
+485
+00:16:28,822 --> 00:16:32,182
+thing, it was very interesting because
+
+486
+00:16:30,501 --> 00:16:34,461
+the founders, you could just go start a
+
+487
+00:16:32,182 --> 00:16:35,741
+SaaS company and then you just have to
+
+488
+00:16:34,461 --> 00:16:38,221
+go touch the customer and then they
+
+489
+00:16:35,741 --> 00:16:39,381
+could try it and they knew why you were
+
+490
+00:16:38,221 --> 00:16:40,942
+doing it. And they might have had
+
+491
+00:16:39,381 --> 00:16:43,621
+opinions that SaaS will never work in
+
+492
+00:16:40,942 --> 00:16:46,221
+our company, or, but, but the idea was
+
+493
+00:16:43,621 --> 00:16:47,901
+it did the old thing, but just in this
+
+494
+00:16:46,221 --> 00:16:50,501
+kind of new way.
+
+495
+00:16:47,902 --> 00:16:53,461
+The challenge with an entirely new tool
+
+496
+00:16:50,501 --> 00:16:56,341
+is that it takes a very long time. I I I
+
+497
+00:16:53,461 --> 00:16:58,701
+mean, it's weird to think, but uh slide
+
+498
+00:16:56,341 --> 00:17:01,782
+decks like PowerPoint were a thing that
+
+499
+00:16:58,701 --> 00:17:03,942
+just landed on people's desk as an icon.
+
+500
+00:17:01,782 --> 00:17:06,342
+And nobody did that. Like the workplace
+
+501
+00:17:03,942 --> 00:17:08,260
+was not filled with team meetings where
+
+502
+00:17:06,342 --> 00:17:09,822
+people stood up and did a presentation.
+
+503
+00:17:08,260 --> 00:17:12,821
+I mean, if you think to the TV series
+
+504
+00:17:09,821 --> 00:17:15,461
+Mad Men, like Don Draper showing the
+
+505
+00:17:12,821 --> 00:17:18,181
+Kodak carousel and showing the slides
+
+506
+00:17:15,461 --> 00:17:20,182
+was a huge moment because that just
+
+507
+00:17:18,182 --> 00:17:22,301
+wasn't how things were presented in
+
+508
+00:17:20,182 --> 00:17:24,862
+meetings. In meetings, people all sat
+
+509
+00:17:22,301 --> 00:17:26,541
+with a memo and talked about it, and
+
+510
+00:17:24,862 --> 00:17:28,381
+people read it before and then they
+
+511
+00:17:26,541 --> 00:17:30,781
+chatted. And that was how a present
+
+512
+00:17:28,381 --> 00:17:33,382
+that's how you presented. And it it
+
+513
+00:17:30,781 --> 00:17:35,662
+PowerPoint came out and this idea of
+
+514
+00:17:33,382 --> 00:17:38,582
+five bullet points with a faded blue
+
+515
+00:17:35,662 --> 00:17:41,221
+background and projecting it became like
+
+516
+00:17:38,582 --> 00:17:43,862
+a whole thing and it was literally 15
+
+517
+00:17:41,221 --> 00:17:46,781
+years before that just became how you
+
+518
+00:17:43,862 --> 00:17:48,701
+would run like a weekly staff meeting.
+
+519
+00:17:46,781 --> 00:17:51,981
+And and so this landing of like the new
+
+520
+00:17:48,701 --> 00:17:53,981
+icon on the desktop is a fascinating
+
+521
+00:17:51,981 --> 00:17:55,501
+moment. And so the founders both have to
+
+522
+00:17:53,981 --> 00:17:58,001
+get the icon on the desktop, but they
+
+523
+00:17:55,501 --> 00:17:59,662
+they have to take it further. They can't
+
+524
+00:17:58,001 --> 00:18:01,182
+they can't expect like like they can't
+
+525
+00:17:59,662 --> 00:18:05,662
+expect people to just go, oh, I need an
+
+526
+00:18:01,182 --> 00:18:07,862
+agent. Like they have absolutely no idea
+
+527
+00:18:05,662 --> 00:18:10,741
+what to do. And and that's like a great
+
+528
+00:18:07,862 --> 00:18:12,461
+tale on that is was would be Salesforce
+
+529
+00:18:10,741 --> 00:18:13,942
+because salespeople didn't use any
+
+530
+00:18:12,461 --> 00:18:16,382
+software.
+
+531
+00:18:13,942 --> 00:18:17,582
+Like maybe they they they presented with
+
+532
+00:18:16,382 --> 00:18:19,662
+PowerPoint when they got to the
+
+533
+00:18:17,582 --> 00:18:22,143
+customer, but they didn't come back and
+
+534
+00:18:19,662 --> 00:18:24,903
+like use anything to analyze their their
+
+535
+00:18:22,143 --> 00:18:27,502
+meeting or put in notes. And they they
+
+536
+00:18:24,903 --> 00:18:30,863
+recognize this need, but then to deploy
+
+537
+00:18:27,502 --> 00:18:33,102
+CRM became like an enterprise change
+
+538
+00:18:30,863 --> 00:18:35,143
+management kind of thing where you had
+
+539
+00:18:33,103 --> 00:18:37,263
+to teach the whole organization what
+
+540
+00:18:35,143 --> 00:18:39,803
+does it mean to go talk to a customer,
+
+541
+00:18:37,262 --> 00:18:41,702
+to track it, to input it.
+
+542
+00:18:39,803 --> 00:18:43,463
+And that's where we are with with AI
+
+543
+00:18:41,702 --> 00:18:46,623
+today. And that that took it actually
+
+544
+00:18:43,462 --> 00:18:49,143
+the first CRMs were decades earlier. And
+
+545
+00:18:46,623 --> 00:18:52,623
+it it took the product, it took the
+
+546
+00:18:49,143 --> 00:18:54,982
+browser, it took mobile and SaaS before
+
+547
+00:18:52,623 --> 00:18:56,383
+the experience could line up with being
+
+548
+00:18:54,982 --> 00:18:58,182
+a salesperson.
+
+549
+00:18:56,383 --> 00:19:00,863
+And I think we're seeing that happen
+
+550
+00:18:58,182 --> 00:19:03,702
+with AI today. And and I think Benedict
+
+551
+00:19:00,863 --> 00:19:05,303
+has tons of examples where and and he
+
+552
+00:19:03,702 --> 00:19:06,942
+talks about it in the the deck as well
+
+553
+00:19:05,303 --> 00:19:08,343
+of this change management needing to
+
+554
+00:19:06,942 --> 00:19:09,863
+happen.
+
+555
+00:19:08,343 --> 00:19:11,303
+>> Yeah, exactly. So there's a a friend of
+
+556
+00:19:09,863 --> 00:19:13,903
+mine said, Benedict, you you talk in
+
+557
+00:19:11,303 --> 00:19:15,743
+slides, so I have a slide. Um [laughter]
+
+558
+00:19:13,903 --> 00:19:19,863
+with which obviously it it has three
+
+559
+00:19:15,742 --> 00:19:21,623
+three bullet points. Um and there's a
+
+560
+00:19:19,863 --> 00:19:23,783
+sort of posing three problems. And when
+
+561
+00:19:21,623 --> 00:19:26,823
+you get a new technology, you have a
+
+562
+00:19:23,782 --> 00:19:28,702
+bunch of kind of deployment questions.
+
+563
+00:19:26,823 --> 00:19:30,143
+How do we buy this? Do we build it? Do
+
+564
+00:19:28,702 --> 00:19:32,343
+we buy it? How do we think about change
+
+565
+00:19:30,143 --> 00:19:35,343
+management, leadership, people being
+
+566
+00:19:32,343 --> 00:19:37,903
+scared for their jobs, training, um
+
+567
+00:19:35,343 --> 00:19:39,503
+auditing, manageability.
+
+568
+00:19:37,903 --> 00:19:41,143
+But then you've got two more fundamental
+
+569
+00:19:39,502 --> 00:19:42,702
+questions. One of them is, how does this
+
+570
+00:19:41,143 --> 00:19:44,982
+actually change how our company
+
+571
+00:19:42,702 --> 00:19:47,182
+functions, how we operate? And then the
+
+572
+00:19:44,982 --> 00:19:48,903
+other is, does this change how our
+
+573
+00:19:47,182 --> 00:19:52,143
+company works? Does this change how our
+
+574
+00:19:48,903 --> 00:19:53,583
+market or industry works? And it it kind
+
+575
+00:19:52,143 --> 00:19:54,823
+of occurred to me that it's interesting
+
+576
+00:19:53,583 --> 00:19:56,383
+to kind of back test against the
+
+577
+00:19:54,823 --> 00:19:59,263
+internet
+
+578
+00:19:56,383 --> 00:20:00,543
+because there were some industries we
+
+579
+00:19:59,262 --> 00:20:01,502
+can all think of where the internet
+
+580
+00:20:00,542 --> 00:20:02,902
+changed absolutely everything and
+
+581
+00:20:01,502 --> 00:20:05,622
+demolished a bunch of companies, like
+
+582
+00:20:02,903 --> 00:20:07,423
+newspapers, say, like clichéd examples.
+
+583
+00:20:05,623 --> 00:20:08,663
+There were also a bunch of industries
+
+584
+00:20:07,423 --> 00:20:10,303
+where the internet really didn't change
+
+585
+00:20:08,663 --> 00:20:13,663
+anything. Like if you're in the steel
+
+586
+00:20:10,303 --> 00:20:16,343
+business or if you are in the oil
+
+587
+00:20:13,663 --> 00:20:18,462
+refining business, email is great and
+
+588
+00:20:16,343 --> 00:20:20,663
+the web is really useful, but your
+
+589
+00:20:18,462 --> 00:20:23,143
+industry hasn't changed at all.
+
+590
+00:20:20,663 --> 00:20:25,625
+And then there's a sort of middle case
+
+591
+00:20:23,143 --> 00:20:28,904
+where maybe your bank or an airline or a
+
+592
+00:20:25,625 --> 00:20:31,625
+hotel where a lot of stuff changed, like
+
+593
+00:20:28,904 --> 00:20:33,305
+you're paying OTAs and you have to think
+
+594
+00:20:31,625 --> 00:20:35,904
+about customer loyalty and price
+
+595
+00:20:33,305 --> 00:20:37,664
+transparency and liquidity and maybe
+
+596
+00:20:35,904 --> 00:20:40,065
+have a loyalty scheme.
+
+597
+00:20:37,664 --> 00:20:41,744
+And maybe internet go to market makes
+
+598
+00:20:40,065 --> 00:20:43,664
+life easier for a budget airline or and
+
+599
+00:20:41,744 --> 00:20:45,304
+you have neobanks. But at the end of the
+
+600
+00:20:43,664 --> 00:20:46,944
+day, the bank's business is still
+
+601
+00:20:45,305 --> 00:20:48,705
+acquiring customers and making a spread
+
+602
+00:20:46,944 --> 00:20:50,024
+between the loans and the deposits. And
+
+603
+00:20:48,704 --> 00:20:51,384
+the airline business is still renting
+
+604
+00:20:50,025 --> 00:20:52,625
+the planes and buying the fuel and
+
+605
+00:20:51,384 --> 00:20:54,464
+owning the landing slots and filling
+
+606
+00:20:52,625 --> 00:20:55,664
+seats. And the internet didn't actually
+
+607
+00:20:54,464 --> 00:20:58,105
+fundamentally change the nature of that
+
+608
+00:20:55,664 --> 00:20:59,944
+industry. Um, it just kind of created a
+
+609
+00:20:58,105 --> 00:21:01,545
+bunch of swor competitors swirl and
+
+610
+00:20:59,944 --> 00:21:04,404
+maybe some different margins and maybe
+
+611
+00:21:01,545 --> 00:21:05,845
+some different um market shares.
+
+612
+00:21:04,404 --> 00:21:07,125
+But the business is still the airline
+
+613
+00:21:05,845 --> 00:21:08,005
+business today is basically to the
+
+614
+00:21:07,125 --> 00:21:08,724
+extent the airline business is
+
+615
+00:21:08,005 --> 00:21:10,485
+different, it's not because of the
+
+616
+00:21:08,724 --> 00:21:13,924
+internet, it's because of other stuff.
+
+617
+00:21:10,484 --> 00:21:16,004
+And that's kind of useful when you think
+
+618
+00:21:13,924 --> 00:21:18,105
+about, well, how is AI going to change
+
+619
+00:21:16,005 --> 00:21:18,885
+this industry or that industry?
+
+620
+00:21:18,105 --> 00:21:21,605
+Because there are clearly going to be
+
+621
+00:21:18,884 --> 00:21:22,805
+some industries where like all of the
+
+622
+00:21:21,605 --> 00:21:23,924
+existing companies are going to look
+
+623
+00:21:22,805 --> 00:21:25,805
+completely different and half of them
+
+624
+00:21:23,924 --> 00:21:26,964
+will be gone. And there are others where
+
+625
+00:21:25,805 --> 00:21:28,845
+this is kind of going to be really
+
+626
+00:21:26,964 --> 00:21:30,644
+useful and it'll help us get some market
+
+627
+00:21:28,845 --> 00:21:32,085
+share, but our job is still digging
+
+628
+00:21:30,644 --> 00:21:33,704
+holes in the ground and taking sand out
+
+629
+00:21:32,085 --> 00:21:35,005
+and putting it in trucks.
+
+630
+00:21:33,704 --> 00:21:37,164
+And maybe the trucks will be driven by
+
+631
+00:21:35,005 --> 00:21:38,445
+computers, but like we're still digging
+
+632
+00:21:37,164 --> 00:21:41,444
+sand out of the ground and putting it in
+
+633
+00:21:38,444 --> 00:21:44,164
+trucks and selling it to people. And so
+
+634
+00:21:41,444 --> 00:21:45,724
+you kind of have to think about like
+
+635
+00:21:44,164 --> 00:21:48,404
+what are the points of leverage in the
+
+636
+00:21:45,724 --> 00:21:51,044
+business? Where are you changing things?
+
+637
+00:21:48,404 --> 00:21:52,684
+And where are those things that you're
+
+638
+00:21:51,045 --> 00:21:54,644
+changing like an actual sort of
+
+639
+00:21:52,684 --> 00:21:57,404
+fundamental point of leverage in your
+
+640
+00:21:54,644 --> 00:21:59,164
+industry? And where are they kind of not
+
+641
+00:21:57,404 --> 00:22:00,484
+actually a fundamental point of
+
+642
+00:21:59,164 --> 00:22:02,284
+leverage? I mean, the funny thing is
+
+643
+00:22:00,484 --> 00:22:04,125
+obviously you're in you're in venture.
+
+644
+00:22:02,285 --> 00:22:05,805
+Um my wife works for consultancy.
+
+645
+00:22:04,125 --> 00:22:07,565
+Professional services is one of these
+
+646
+00:22:05,805 --> 00:22:08,605
+fields where people are like, okay, so
+
+647
+00:22:07,565 --> 00:22:10,485
+are we still going to have venture
+
+648
+00:22:08,605 --> 00:22:11,845
+firms? Remember when people said that
+
+649
+00:22:10,484 --> 00:22:12,884
+about crypto? Like, oh, it'll all just
+
+650
+00:22:11,845 --> 00:22:15,644
+be on the blockchain. You won't need
+
+651
+00:22:12,884 --> 00:22:16,365
+venture anymore. Um
+
+652
+00:22:15,644 --> 00:22:17,805
+are you still going to have
+
+653
+00:22:16,365 --> 00:22:19,125
+consultancies? What consultancies? Are
+
+654
+00:22:17,805 --> 00:22:20,245
+you still going to have the big four
+
+655
+00:22:19,125 --> 00:22:23,765
+accounting firms? Well, what will they
+
+656
+00:22:20,244 --> 00:22:25,324
+look like? And you don't know, just as
+
+657
+00:22:23,765 --> 00:22:27,586
+you didn't know when you looked at the
+
+658
+00:22:25,325 --> 00:22:29,066
+internet like 1997 what this meant for a
+
+659
+00:22:27,586 --> 00:22:30,546
+movie studio.
+
+660
+00:22:29,066 --> 00:22:32,266
+>> But I think I do think that the most
+
+661
+00:22:30,546 --> 00:22:33,986
+interesting thing is of course, you
+
+662
+00:22:32,266 --> 00:22:35,666
+know, today this jobs report came out
+
+663
+00:22:33,986 --> 00:22:38,306
+and basically the US is at full
+
+664
+00:22:35,665 --> 00:22:40,185
+employment right now. So contrary to
+
+665
+00:22:38,306 --> 00:22:43,346
+sort of the
+
+666
+00:22:40,185 --> 00:22:46,625
+the aura of of the world, in fact,
+
+667
+00:22:43,346 --> 00:22:49,746
+things are very, very they're quite good
+
+668
+00:22:46,625 --> 00:22:50,865
+right now. And and part of this is that,
+
+669
+00:22:49,746 --> 00:22:52,066
+you know, you've got all these people
+
+670
+00:22:50,865 --> 00:22:54,006
+saying, oh, AI is just going to
+
+671
+00:22:52,066 --> 00:22:56,846
+eliminate all the jobs.
+
+672
+00:22:54,006 --> 00:22:58,605
+But so far actually that nothing has
+
+673
+00:22:56,846 --> 00:22:59,965
+been eliminated. In fact, they people
+
+674
+00:22:58,605 --> 00:23:02,326
+companies still can't hire enough
+
+675
+00:22:59,965 --> 00:23:04,725
+people, and it's very, very likely we're
+
+676
+00:23:02,326 --> 00:23:06,526
+in a a repeat of the internet, which is:
+
+677
+00:23:04,726 --> 00:23:10,126
+despite the rearranging of some
+
+678
+00:23:06,526 --> 00:23:12,526
+industries and the um augmentation of
+
+679
+00:23:10,125 --> 00:23:14,365
+other industries and then the creation
+
+680
+00:23:12,526 --> 00:23:16,406
+of new industries, the net of that is
+
+681
+00:23:14,365 --> 00:23:16,766
+just a lot more jobs.
+
+682
+00:23:16,405 --> 00:23:18,005
+>> Yeah.
+
+683
+00:23:16,766 --> 00:23:19,166
+>> And and it's just it's
+
+684
+00:23:18,006 --> 00:23:21,646
+>> Old jobs and new jobs.
+
+685
+00:23:19,165 --> 00:23:23,205
+>> Right. And it's I mean like, you know,
+
+686
+00:23:21,645 --> 00:23:26,005
+two areas that I work a bunch in in
+
+687
+00:23:23,205 --> 00:23:28,045
+medicine and in law, like it's it seems
+
+688
+00:23:26,006 --> 00:23:31,306
+to me it's abundantly clear that there
+
+689
+00:23:28,046 --> 00:23:32,865
+will be more of them, not fewer. And
+
+690
+00:23:31,306 --> 00:23:35,266
+some of them will change, but of course
+
+691
+00:23:32,865 --> 00:23:36,625
+there's now this famous example of of
+
+692
+00:23:35,266 --> 00:23:38,466
+Jeff Hinton saying that there won't be a
+
+693
+00:23:36,625 --> 00:23:40,306
+need for radiologists.
+
+694
+00:23:38,465 --> 00:23:43,145
+But in in fact, now they need more
+
+695
+00:23:40,306 --> 00:23:45,986
+radiology and this is totally, well, it
+
+696
+00:23:43,145 --> 00:23:47,985
+turns out now we can read more scans, so
+
+697
+00:23:45,986 --> 00:23:50,466
+we ask for more scans. And now the
+
+698
+00:23:47,986 --> 00:23:51,426
+biggest problem is too many scans. Like
+
+699
+00:23:50,465 --> 00:23:52,625
+you can't like
+
+700
+00:23:51,425 --> 00:23:54,785
+>> Security lawsuits or
+
+701
+00:23:52,625 --> 00:23:56,665
+>> Well, well, the the the places where in
+
+702
+00:23:54,786 --> 00:23:58,746
+the US, putting the whole healthcare
+
+703
+00:23:56,665 --> 00:24:00,705
+industry nonsense aside, in the US where
+
+704
+00:23:58,746 --> 00:24:02,626
+you go to get scans now, it they're at
+
+705
+00:24:00,705 --> 00:24:05,665
+capacity. Like it's just an assembly
+
+706
+00:24:02,625 --> 00:24:09,066
+line to try to get you in and out in in
+
+707
+00:24:05,665 --> 00:24:11,665
+time. And and but the reading of it, you
+
+708
+00:24:09,066 --> 00:24:13,946
+know, yeah, the the the AI can augment
+
+709
+00:24:11,665 --> 00:24:15,745
+the reading, but the the doctor is still
+
+710
+00:24:13,945 --> 00:24:17,586
+part of that process. So there are more
+
+711
+00:24:15,746 --> 00:24:20,186
+scans now they and you no one is going
+
+712
+00:24:17,586 --> 00:24:22,385
+to just turn it over to an AI decision.
+
+713
+00:24:20,185 --> 00:24:24,305
+The law I I think it's just so
+
+714
+00:24:22,385 --> 00:24:26,005
+interesting because most people don't
+
+715
+00:24:24,306 --> 00:24:27,506
+know what the law does.
+
+716
+00:24:26,006 --> 00:24:29,547
+And so most people's interaction with
+
+717
+00:24:27,506 --> 00:24:31,227
+the law, primarily in the US, is
+
+718
+00:24:29,547 --> 00:24:33,267
+something like a mortgage or the
+
+719
+00:24:31,227 --> 00:24:36,187
+incorporation papers for these very
+
+720
+00:24:33,267 --> 00:24:39,027
+formulaic things. But that's not the
+
+721
+00:24:36,186 --> 00:24:41,266
+law. Those are filling out forms. But
+
+722
+00:24:39,027 --> 00:24:43,947
+the minute that you do anything of
+
+723
+00:24:41,267 --> 00:24:47,147
+that's substantial, that that has
+
+724
+00:24:43,946 --> 00:24:49,826
+options, the AI can generate like a
+
+725
+00:24:47,146 --> 00:24:52,027
+giant, giant contract, but the other
+
+726
+00:24:49,826 --> 00:24:54,227
+person isn't going to sign it because
+
+727
+00:24:52,027 --> 00:24:56,346
+it's like 200 pages long.
+
+728
+00:24:54,227 --> 00:24:57,467
+And and I think that that that's just
+
+729
+00:24:56,346 --> 00:24:59,386
+going to mean they're going to need a
+
+730
+00:24:57,467 --> 00:25:01,907
+lawyer. And I think that's part of where
+
+731
+00:24:59,386 --> 00:25:04,186
+we are right now is we have this tension
+
+732
+00:25:01,906 --> 00:25:06,106
+over AI can do all this stuff and
+
+733
+00:25:04,186 --> 00:25:09,466
+generate all this work, but we can't
+
+734
+00:25:06,106 --> 00:25:11,067
+absorb the verification of that work and
+
+735
+00:25:09,467 --> 00:25:12,907
+and the utility of it. And so some
+
+736
+00:25:11,067 --> 00:25:14,626
+people think that that means we're just
+
+737
+00:25:12,906 --> 00:25:15,666
+going to put AI on both sides of every
+
+738
+00:25:14,626 --> 00:25:17,946
+piece of work and then it's just going
+
+739
+00:25:15,666 --> 00:25:19,866
+to do its thing. But if you're at all
+
+740
+00:25:17,946 --> 00:25:22,106
+prudent or at all understand how things
+
+741
+00:25:19,866 --> 00:25:24,027
+work, there's no accountability in that.
+
+742
+00:25:22,106 --> 00:25:24,586
+And so you can't actually you need
+
+743
+00:25:24,027 --> 00:25:25,907
+people.
+
+744
+00:25:24,586 --> 00:25:27,267
+>> Yeah. And there's well, you can keep
+
+745
+00:25:25,906 --> 00:25:28,906
+people accountable. You're not going to
+
+746
+00:25:27,267 --> 00:25:30,346
+send AI to jail, right? So you yeah.
+
+747
+00:25:28,906 --> 00:25:32,026
+>> Right. And and so once the people are
+
+748
+00:25:30,346 --> 00:25:32,426
+accountable, you're going to need the
+
+749
+00:25:32,027 --> 00:25:32,866
+people.
+
+750
+00:25:32,426 --> 00:25:35,266
+>> Yeah.
+
+751
+00:25:32,866 --> 00:25:37,787
+>> And and and I think that there is this
+
+752
+00:25:35,267 --> 00:25:39,787
+current near-term wave that to me is
+
+753
+00:25:37,787 --> 00:25:42,866
+really interesting and this is just me
+
+754
+00:25:39,787 --> 00:25:45,346
+talking, which is just the AI is almost
+
+755
+00:25:42,866 --> 00:25:47,346
+a denial of service broadly across
+
+756
+00:25:45,346 --> 00:25:50,146
+industries right now, where
+
+757
+00:25:47,346 --> 00:25:52,186
+where basically you can produce more
+
+758
+00:25:50,146 --> 00:25:54,266
+with AI. Like I was in yoga class
+
+759
+00:25:52,186 --> 00:25:57,426
+yesterday and this eighth grade teacher
+
+760
+00:25:54,267 --> 00:25:59,267
+was explaining that he can't he doesn't
+
+761
+00:25:57,426 --> 00:26:01,586
+know what to do because his students are
+
+762
+00:25:59,267 --> 00:26:03,147
+asked to write like a one page paper on
+
+763
+00:26:01,586 --> 00:26:05,507
+something and they're coming back with
+
+764
+00:26:03,146 --> 00:26:07,146
+like four pages, which he knows is AI
+
+765
+00:26:05,507 --> 00:26:09,907
+generated.
+
+766
+00:26:07,146 --> 00:26:12,626
+But he has to grade it. And now this
+
+767
+00:26:09,906 --> 00:26:16,026
+teacher like is late for class because
+
+768
+00:26:12,626 --> 00:26:18,466
+he has 40 kids four page papers to grade
+
+769
+00:26:16,027 --> 00:26:20,146
+instead of 40 one page papers to grade.
+
+770
+00:26:18,467 --> 00:26:22,307
+And lawyers are the same. Like you
+
+771
+00:26:20,146 --> 00:26:23,826
+you're coming up with these 50 page I
+
+772
+00:26:22,307 --> 00:26:25,947
+was talking to a someone whose company's
+
+773
+00:26:23,826 --> 00:26:29,227
+getting acquired and the M&A deal from a
+
+774
+00:26:25,946 --> 00:26:31,508
+big company was 250 pages, which is
+
+775
+00:26:29,227 --> 00:26:31,989
+insane. It was a tiny little company.
+
+776
+00:26:31,509 --> 00:26:34,628
+>> Yeah.
+
+777
+00:26:31,989 --> 00:26:35,828
+>> And and so you can't the system can't
+
+778
+00:26:34,628 --> 00:26:37,509
+absorb and that's before you get to a
+
+779
+00:26:35,828 --> 00:26:38,908
+courtroom with anything. And so now all
+
+780
+00:26:37,509 --> 00:26:41,028
+of a sudden you're going to start to see
+
+781
+00:26:38,909 --> 00:26:42,189
+judges who already have page limits and
+
+782
+00:26:41,028 --> 00:26:44,509
+stuff, but they're going to start really
+
+783
+00:26:42,189 --> 00:26:46,869
+enforcing this stuff because you you
+
+784
+00:26:44,509 --> 00:26:49,469
+can't just take one case and turn it
+
+785
+00:26:46,868 --> 00:26:49,948
+into 10,000 pages of briefs.
+
+786
+00:26:49,469 --> 00:26:51,869
+Because AI can generate.
+
+787
+00:26:49,949 --> 00:26:54,068
+>> I think it was Toby um I think it was
+
+788
+00:26:51,868 --> 00:26:55,068
+Toby from Shopify who coined the phrase
+
+789
+00:26:54,068 --> 00:26:56,108
+a slop grenade.
+
+790
+00:26:55,068 --> 00:26:57,828
+>> Yeah, yeah.
+
+791
+00:26:56,108 --> 00:26:59,188
+>> Which is you write you write a thousand
+
+792
+00:26:57,828 --> 00:27:00,548
+page thing and you send it off and you
+
+793
+00:26:59,189 --> 00:27:02,069
+haven't read it, but you other people
+
+794
+00:27:00,548 --> 00:27:03,788
+somehow have to read it.
+
+795
+00:27:02,068 --> 00:27:04,868
+Um I mean, there's a, you know, there's
+
+796
+00:27:03,788 --> 00:27:06,588
+a sort of there are think your parallels
+
+797
+00:27:04,868 --> 00:27:08,188
+in the past. A comparison I joke I made
+
+798
+00:27:06,588 --> 00:27:09,469
+on on Twitter ages ago was that young
+
+799
+00:27:08,189 --> 00:27:11,069
+people won't believe this, but before
+
+800
+00:27:09,469 --> 00:27:12,788
+spreadsheets, junior investment bankers
+
+801
+00:27:11,068 --> 00:27:14,229
+worked really long hours.
+
+802
+00:27:12,788 --> 00:27:15,628
+And it's now it's only thanks to Excel
+
+803
+00:27:14,229 --> 00:27:18,629
+that Goldman's associates can all leave
+
+804
+00:27:15,628 --> 00:27:21,788
+work at lunch on Fridays. And like,
+
+805
+00:27:18,628 --> 00:27:23,548
+well, why is that not what happened? And
+
+806
+00:27:21,788 --> 00:27:24,989
+some of this is price elasticity. Like
+
+807
+00:27:23,548 --> 00:27:26,908
+if you make it cheaper to do the work,
+
+808
+00:27:24,989 --> 00:27:28,149
+you do more work. Sometimes sometimes
+
+809
+00:27:26,909 --> 00:27:29,509
+you do the same work for less money, but
+
+810
+00:27:28,148 --> 00:27:31,508
+sometimes you do more work for the same
+
+811
+00:27:29,509 --> 00:27:33,749
+money or more for more money. But it's
+
+812
+00:27:31,509 --> 00:27:36,709
+also that the job changes. So if you
+
+813
+00:27:33,749 --> 00:27:39,108
+were a um if you're a 25 or 30 year old
+
+814
+00:27:36,709 --> 00:27:40,349
+at at KPMG today, you're not doing
+
+815
+00:27:39,108 --> 00:27:43,348
+exactly what you would have been doing
+
+816
+00:27:40,348 --> 00:27:45,348
+in 1975, but more.
+
+817
+00:27:43,348 --> 00:27:46,668
+The stuff you were doing in 1975 does
+
+818
+00:27:45,348 --> 00:27:48,388
+happen at massively greater scale
+
+819
+00:27:46,669 --> 00:27:50,189
+somewhere inside SAP or whatever it is
+
+820
+00:27:48,388 --> 00:27:51,748
+that they use. But you're doing a whole
+
+821
+00:27:50,189 --> 00:27:53,269
+bunch of other stuff and you're doing
+
+822
+00:27:51,749 --> 00:27:55,149
+different analysis that didn't exist
+
+823
+00:27:53,269 --> 00:27:56,949
+then. I was at an event with the former
+
+824
+00:27:55,148 --> 00:27:58,708
+CEO of Goldman's um a couple of weeks
+
+825
+00:27:56,949 --> 00:27:59,949
+ago and he was talking about why I said
+
+826
+00:27:58,709 --> 00:28:02,189
+I asked him, well, what happened when
+
+827
+00:27:59,949 --> 00:28:04,229
+Goldman's deployed PCs in the 80s? And
+
+828
+00:28:02,189 --> 00:28:05,989
+it's like, well, some of it is that the
+
+829
+00:28:04,229 --> 00:28:07,788
+spreads get narrower. Some of it is just
+
+830
+00:28:05,989 --> 00:28:10,028
+everyone's doing better work and they
+
+831
+00:28:07,788 --> 00:28:11,469
+say the margins get competed away. Some
+
+832
+00:28:10,028 --> 00:28:13,108
+of it is that you unlock massive
+
+833
+00:28:11,469 --> 00:28:14,949
+entirely new things that you can do that
+
+834
+00:28:13,108 --> 00:28:16,148
+you weren't doing before. Meanwhile, a
+
+835
+00:28:14,949 --> 00:28:17,709
+third of Goldman staff are software
+
+836
+00:28:16,148 --> 00:28:20,028
+developers.
+
+837
+00:28:17,709 --> 00:28:22,509
+And so like the world changes around
+
+838
+00:28:20,028 --> 00:28:24,308
+this new thing, um but somebody has to
+
+839
+00:28:22,509 --> 00:28:28,389
+work out what those new things would be.
+
+840
+00:28:24,308 --> 00:28:30,709
+And some of that is, um, that you give
+
+841
+00:28:28,388 --> 00:28:32,428
+everybody the tool; but most of it is:
+
+842
+00:28:30,709 --> 00:28:34,509
+some entrepreneur has to think, "Hey, it
+
+843
+00:28:32,429 --> 00:28:36,950
+would be a good thing if this existed,"
+
+844
+00:28:34,509 --> 00:28:39,710
+and have that wild, crazy idea, and then
+
+845
+00:28:36,950 --> 00:28:40,990
+persuade people to use it, and then go
+
+846
+00:28:39,710 --> 00:28:42,230
+and work out, like, the right way of
+
+847
+00:28:40,990 --> 00:28:43,670
+building it, and maybe fail, and
+
+848
+00:28:42,230 --> 00:28:45,110
+somebody else works out a better way of
+
+849
+00:28:43,670 --> 00:28:46,310
+building it that succeeds which is like
+
+850
+00:28:45,109 --> 00:28:48,469
+the history of the, the history of the
+
+851
+00:28:46,309 --> 00:28:52,029
+software industry. Um and that need for
+
+852
+00:28:48,470 --> 00:28:54,309
+invention and imagination isn't changed.
+
+853
+00:28:52,029 --> 00:28:56,769
+Um I think there's a there's almost like
+
+854
+00:28:54,309 --> 00:28:58,470
+a um like a kind of a the kind of the
+
+855
+00:28:56,769 --> 00:29:00,230
+the great logical fallacy you can hear
+
+856
+00:28:58,470 --> 00:29:01,390
+is like, oh well, the AI will be able to
+
+857
+00:29:00,230 --> 00:29:02,750
+do that too.
+
+858
+00:29:01,390 --> 00:29:04,830
+It's like, you know the line about
+
+859
+00:29:02,750 --> 00:29:06,589
+turtles all the way down? Like, you
+
+860
+00:29:04,829 --> 00:29:08,029
+know, the world isn't round. The world
+
+861
+00:29:06,589 --> 00:29:10,429
+is actually floating through space on
+
+862
+00:29:08,029 --> 00:29:11,670
+the back of a giant turtle and the
+
+863
+00:29:10,430 --> 00:29:12,810
+astronomer says, but what's underneath
+
+864
+00:29:11,670 --> 00:29:14,110
+the turtle? And the answer is, oh, it's
+
+865
+00:29:12,809 --> 00:29:15,369
+more turtles. It's all the way down.
+
+866
+00:29:14,109 --> 00:29:17,369
+[snorts] Oh, but the AI will get better
+
+867
+00:29:15,369 --> 00:29:18,609
+and it'll be able to do that too. Okay,
+
+868
+00:29:17,369 --> 00:29:19,889
+but what about this other? It'll be able
+
+869
+00:29:18,609 --> 00:29:21,049
+to do all of the things. And and if
+
+870
+00:29:19,890 --> 00:29:22,490
+you're not careful here, you can get
+
+871
+00:29:21,049 --> 00:29:24,450
+into a sort of, you know, you're just
+
+872
+00:29:22,490 --> 00:29:26,170
+arguing by um begging the question.
+
+873
+00:29:24,450 --> 00:29:27,809
+You're just if if which is to say, if
+
+874
+00:29:26,170 --> 00:29:29,330
+you just presume that AI is going to
+
+875
+00:29:27,809 --> 00:29:30,929
+scale infinitely and will be able to do
+
+876
+00:29:29,329 --> 00:29:32,250
+absolutely everything that exists now
+
+877
+00:29:30,930 --> 00:29:34,730
+and absolutely everything that people
+
+878
+00:29:32,250 --> 00:29:38,289
+might possibly want in the future, will
+
+879
+00:29:34,730 --> 00:29:39,809
+there be any jobs? Well, no. But that's
+
+880
+00:29:38,289 --> 00:29:41,849
+just because you've said there'll be a
+
+881
+00:29:39,809 --> 00:29:42,009
+future where there aren't any jobs.
+
+882
+00:29:41,849 --> 00:29:45,849
+>> Yeah, yeah.
+
+883
+00:29:42,009 --> 00:29:47,369
+>> But we don't actually know any of that.
+
+884
+00:29:45,849 --> 00:29:50,490
+And this is kind of the, you know, the
+
+885
+00:29:47,369 --> 00:29:52,089
+kind of the the one way in which AI is
+
+886
+00:29:50,490 --> 00:29:54,049
+fundamentally different from previous
+
+887
+00:29:52,089 --> 00:29:55,849
+platform shifts is that with every
+
+888
+00:29:54,049 --> 00:29:57,970
+previous platform shift, you could say
+
+889
+00:29:55,849 --> 00:30:00,609
+we understood the physical limits. Like
+
+890
+00:29:57,970 --> 00:30:02,170
+we knew how 3G, 4G, 5G worked. We knew
+
+891
+00:30:00,609 --> 00:30:04,129
+how Moore's Law worked. You didn't know
+
+892
+00:30:02,170 --> 00:30:06,130
+exactly what Microsoft or Apple were
+
+893
+00:30:04,130 --> 00:30:08,050
+going to do next year or in two years,
+
+894
+00:30:06,130 --> 00:30:10,170
+but you knew that the new next iPhone
+
+895
+00:30:08,049 --> 00:30:11,529
+couldn't fly and wouldn't have a retinal
+
+896
+00:30:10,170 --> 00:30:13,970
+implant.
+
+897
+00:30:11,529 --> 00:30:15,730
+And we don't have the same sort of level
+
+898
+00:30:13,970 --> 00:30:17,329
+of basic sort of theoretical
+
+899
+00:30:15,730 --> 00:30:19,049
+understanding of how this stuff works,
+
+900
+00:30:17,329 --> 00:30:21,049
+and so what it could do in three years'
+
+901
+00:30:19,049 --> 00:30:22,529
+time, in the way that we did with
+
+902
+00:30:21,049 --> 00:30:24,930
+previous platform shifts. Which is why
+
+903
+00:30:22,529 --> 00:30:26,730
+you can kind of become unmoored from,
+
+904
+00:30:24,930 --> 00:30:28,210
+um, from any kind of objective,
+
+905
+00:30:26,730 --> 00:30:29,370
+observable truth and just say, "Well, in
+
+906
+00:30:28,210 --> 00:30:31,130
+the future, it's going to be able to do
+
+907
+00:30:29,369 --> 00:30:32,289
+all of that as well." It like, well,
+
+908
+00:30:31,130 --> 00:30:33,530
+that's kind of an unfalsifiable
+
+909
+00:30:32,289 --> 00:30:34,569
+statement. The only way you can find out
+
+910
+00:30:33,529 --> 00:30:36,289
+is to wait 10 years and see what
+
+911
+00:30:34,569 --> 00:30:37,671
+happens. It's a funny way. It's kind of
+
+912
+00:30:36,289 --> 00:30:38,711
+like Marxism. Like, well, the revolution
+
+913
+00:30:37,671 --> 00:30:39,471
+hasn't happened yet, but it'll happen
+
+914
+00:30:38,711 --> 00:30:39,790
+next year.
+
+915
+00:30:39,471 --> 00:30:40,990
+>> Yeah.
+
+916
+00:30:39,790 --> 00:30:42,750
+>> Well, yeah, I can't do that now, but
+
+917
+00:30:40,990 --> 00:30:44,030
+it'll be able to do it next year. And
+
+918
+00:30:42,750 --> 00:30:46,411
+well, I can't actually disprove that
+
+919
+00:30:44,030 --> 00:30:48,390
+except by waiting a year to find out.
+
+920
+00:30:46,411 --> 00:30:50,270
+>> Well, we see that I mean, that's part of
+
+921
+00:30:48,391 --> 00:30:52,552
+where where
+
+922
+00:30:50,270 --> 00:30:54,911
+this there's just this seam between like
+
+923
+00:30:52,551 --> 00:30:58,150
+sort of the futurists, you know, mostly
+
+924
+00:30:54,911 --> 00:31:00,072
+in Silicon Valley and the people that
+
+925
+00:30:58,151 --> 00:31:02,832
+have to do that have to make things
+
+926
+00:31:00,071 --> 00:31:04,951
+today that you go buy and use today.
+
+927
+00:31:02,832 --> 00:31:07,592
+You know, there are many people going
+
+928
+00:31:04,951 --> 00:31:08,990
+through horrible illnesses right now.
+
+929
+00:31:07,592 --> 00:31:09,911
+And then you have the AI companies
+
+930
+00:31:08,990 --> 00:31:12,711
+saying we're going to cure those
+
+931
+00:31:09,911 --> 00:31:15,151
+horrible illnesses in 10 years.
+
+932
+00:31:12,711 --> 00:31:17,671
+But that actually it it literally can't
+
+933
+00:31:15,151 --> 00:31:19,471
+be true and that is falsifiable as a
+
+934
+00:31:17,671 --> 00:31:20,790
+statement because if you handed the cure
+
+935
+00:31:19,471 --> 00:31:21,711
+>> This is the Theranos point.
+
+936
+00:31:20,790 --> 00:31:23,150
+>> Hm?
+
+937
+00:31:21,711 --> 00:31:24,311
+>> It's a Theranos point. It physically
+
+938
+00:31:23,151 --> 00:31:26,990
+it's physically impossible.
+
+939
+00:31:24,311 --> 00:31:29,790
+>> Right. Cuz if you handed the cure to
+
+940
+00:31:26,990 --> 00:31:32,551
+some lab today and said deploy this as a
+
+941
+00:31:29,790 --> 00:31:35,510
+drug, it would take 10 years. But they
+
+942
+00:31:32,551 --> 00:31:37,967
+don't even have the thing to hand today.
+
+943
+00:31:35,510 --> 00:31:40,339
+And even even like people, oh, but the
+
+944
+00:31:37,968 --> 00:31:42,967
+COVID vaccine we created in in six
+
+945
+00:31:40,339 --> 00:31:45,422
+months. There was 30 years of research
+
+946
+00:31:42,967 --> 00:31:48,050
+that led to that moment to be able to
+
+947
+00:31:45,422 --> 00:31:49,911
+and it's kind of debatable about where
+
+948
+00:31:48,049 --> 00:31:51,591
+we ended up.
+
+949
+00:31:49,911 --> 00:31:54,151
+And and I think that to me, that's
+
+950
+00:31:51,592 --> 00:31:57,791
+what's so interesting is that the that
+
+951
+00:31:54,151 --> 00:32:00,711
+most everything that you point AI at has
+
+952
+00:31:57,790 --> 00:32:02,451
+also has like a bunch of stuff that hits
+
+953
+00:32:00,711 --> 00:32:04,331
+the physical world.
+
+954
+00:32:02,451 --> 00:32:06,891
+And so it's fine that you AI can
+
+955
+00:32:04,332 --> 00:32:08,692
+generate a memo or it can generate a
+
+956
+00:32:06,891 --> 00:32:10,490
+proof of like even take this encryption
+
+957
+00:32:08,692 --> 00:32:12,692
+thing that's happened this week. AI is
+
+958
+00:32:10,490 --> 00:32:14,811
+going to break all the encryption as
+
+959
+00:32:12,692 --> 00:32:17,530
+soon as you get a quantum computer.
+
+960
+00:32:14,811 --> 00:32:19,331
+So if if if we had a quantum computer,
+
+961
+00:32:17,530 --> 00:32:21,490
+there would be a real problem. So it
+
+962
+00:32:19,332 --> 00:32:23,212
+turns out, well, now now there's an
+
+963
+00:32:21,490 --> 00:32:24,371
+application. So maybe the people who
+
+964
+00:32:23,211 --> 00:32:26,131
+make quantum computers are going to work
+
+965
+00:32:24,371 --> 00:32:26,971
+faster, but they were already working
+
+966
+00:32:26,131 --> 00:32:28,291
+hard.
+
+967
+00:32:26,971 --> 00:32:29,770
+>> There's an urban legend from the the
+
+968
+00:32:28,290 --> 00:32:31,692
+Cuban Missile Crisis which Stephen may
+
+969
+00:32:29,770 --> 00:32:33,211
+have heard me say before, that there's
+
+970
+00:32:31,692 --> 00:32:34,572
+this urban legend from the Cuban Missile
+
+971
+00:32:33,211 --> 00:32:35,891
+Crisis that there's a rumor on the stock
+
+972
+00:32:34,571 --> 00:32:37,331
+exchange that the missiles have launched
+
+973
+00:32:35,891 --> 00:32:39,653
+and everyone starts selling. And this
+
+974
+00:32:37,332 --> 00:32:41,813
+one veteran trader goes out and buying.
+
+975
+00:32:39,653 --> 00:32:43,711
+And he says, well, it's binary. Like
+
+976
+00:32:41,813 --> 00:32:45,413
+either the story is true and we're dead,
+
+977
+00:32:43,711 --> 00:32:47,692
+[laughter] or it's not and the software
+
+978
+00:32:45,413 --> 00:32:49,293
+cheap. So either AI is going to be able
+
+979
+00:32:47,692 --> 00:32:50,853
+to do absolutely everything for anyone
+
+980
+00:32:49,292 --> 00:32:53,572
+in any possible way, in which case, like
+
+981
+00:32:50,853 --> 00:32:55,733
+why start a company? Or it's not, in
+
+982
+00:32:53,573 --> 00:32:57,253
+which case go go start a company. And
+
+983
+00:32:55,732 --> 00:32:59,452
+actually we still have to actually build
+
+984
+00:32:57,252 --> 00:33:01,092
+stuff until we get to that point anyway.
+
+985
+00:32:59,452 --> 00:33:03,613
+Um, I mean there was a there was a
+
+986
+00:33:01,093 --> 00:33:05,333
+there's a sort of one of the the the
+
+987
+00:33:03,613 --> 00:33:07,452
+because of
+
+988
+00:33:05,333 --> 00:33:08,692
+themes in my presentation, which is, you
+
+989
+00:33:07,452 --> 00:33:10,292
+know, it's it's all very well to say we
+
+990
+00:33:08,692 --> 00:33:12,373
+don't know, but let's let's let's try
+
+991
+00:33:10,292 --> 00:33:13,772
+anyway. Um, which you think, well, what
+
+992
+00:33:12,373 --> 00:33:15,692
+are the places where we can look for
+
+993
+00:33:13,772 --> 00:33:17,112
+fundamental change that can come from
+
+994
+00:33:15,692 --> 00:33:19,312
+AI?
+
+995
+00:33:17,113 --> 00:33:22,833
+And the sort of framing that I tried to
+
+996
+00:33:19,313 --> 00:33:24,513
+use was on the one hand, um automation,
+
+997
+00:33:22,833 --> 00:33:26,192
+which is everyone wants to talk about
+
+998
+00:33:24,512 --> 00:33:27,432
+automation and sees AI as automation. If
+
+999
+00:33:26,192 --> 00:33:28,992
+you're not the utopian, you think it's
+
+1000
+00:33:27,432 --> 00:33:30,633
+just automation. And the other is to
+
+1001
+00:33:28,992 --> 00:33:32,072
+think about kind of what I call changing
+
+1002
+00:33:30,633 --> 00:33:34,712
+the layer of abstraction or changing the
+
+1003
+00:33:32,073 --> 00:33:36,473
+question. And so on the one hand,
+
+1004
+00:33:34,712 --> 00:33:38,712
+automation, fine, you're doing this
+
+1005
+00:33:36,472 --> 00:33:40,153
+faster and cheaper. Just doing stuff
+
+1006
+00:33:38,712 --> 00:33:41,012
+faster and cheaper can change a bunch of
+
+1007
+00:33:40,153 --> 00:33:42,712
+other stuff.
+
+1008
+00:33:41,012 --> 00:33:44,952
+Like if you're making the software 10
+
+1009
+00:33:42,712 --> 00:33:46,432
+times faster, all sorts of weird stuff
+
+1010
+00:33:44,952 --> 00:33:47,752
+happens inside your software company,
+
+1011
+00:33:46,432 --> 00:33:49,633
+like the bottlenecks move and the
+
+1012
+00:33:47,752 --> 00:33:51,272
+decision making changes and your speed
+
+1013
+00:33:49,633 --> 00:33:53,073
+to market changes and your ability to
+
+1014
+00:33:51,272 --> 00:33:54,872
+compete with other people who are doing
+
+1015
+00:33:53,073 --> 00:33:56,813
+something similar to you, but not quite
+
+1016
+00:33:54,873 --> 00:33:58,492
+and maybe you would have partnered with.
+
+1017
+00:33:56,813 --> 00:34:00,773
+Now maybe you go out and try and build
+
+1018
+00:33:58,492 --> 00:34:04,173
+half of their product because you can.
+
+1019
+00:34:00,772 --> 00:34:05,772
+And so you get a lot of like swirl in
+
+1020
+00:34:04,173 --> 00:34:07,012
+what your market structure and your
+
+1021
+00:34:05,772 --> 00:34:09,692
+competitive environment looks like,
+
+1022
+00:34:07,012 --> 00:34:11,932
+which is kind of what happened with SAS.
+
+1023
+00:34:09,693 --> 00:34:13,492
+But you also have like the stuff you
+
+1024
+00:34:11,932 --> 00:34:16,092
+just couldn't do before that now you can
+
+1025
+00:34:13,492 --> 00:34:18,492
+do cheaply and you can do efficiently.
+
+1026
+00:34:16,092 --> 00:34:20,772
+Um, so there was a guy called um Paul
+
+1027
+00:34:18,492 --> 00:34:22,333
+Kadrowski, um he's an analyst I follow
+
+1028
+00:34:20,773 --> 00:34:23,853
+and he he started a project where he
+
+1029
+00:34:22,333 --> 00:34:26,211
+just scans all the job boards of all the
+
+1030
+00:34:23,853 --> 00:34:27,972
+big tech companies um and works out if
+
+1031
+00:34:26,211 --> 00:34:29,373
+any of these job postings indicate that
+
+1032
+00:34:27,972 --> 00:34:30,732
+they're doing something new and
+
+1033
+00:34:29,373 --> 00:34:31,653
+non-public and interesting and
+
+1034
+00:34:30,731 --> 00:34:33,012
+strategic.
+
+1035
+00:34:31,652 --> 00:34:35,012
+And every now and then it's like, oh
+
+1036
+00:34:33,012 --> 00:34:36,893
+wow, Amazon just posted a thing for
+
+1037
+00:34:35,012 --> 00:34:40,413
+somebody to deploy human robots at
+
+1038
+00:34:36,893 --> 00:34:42,394
+retail. Like And like if you had a I
+
+1039
+00:34:40,413 --> 00:34:43,554
+always used to say AI was a million If
+
+1040
+00:34:42,393 --> 00:34:45,193
+you had a million interns reading all
+
+1041
+00:34:43,554 --> 00:34:47,673
+the job boards, you could do that. But
+
+1042
+00:34:45,193 --> 00:34:49,873
+you don't. And so that's just like if
+
+1043
+00:34:47,673 --> 00:34:51,913
+you do stuff faster, cheaper, sometimes
+
+1044
+00:34:49,873 --> 00:34:53,232
+it's a lot more than the Jevons paradox
+
+1045
+00:34:51,914 --> 00:34:55,674
+and price elasticity.
+
+1046
+00:34:53,233 --> 00:34:59,954
+It might unlock like totally different
+
+1047
+00:34:55,673 --> 00:35:01,833
+things. The other side was what I called
+
+1048
+00:34:59,954 --> 00:35:05,354
+like changing the layer of abstraction,
+
+1049
+00:35:01,833 --> 00:35:08,313
+which is like what happens if instead of
+
+1050
+00:35:05,353 --> 00:35:11,033
+saying make me a new dashboard or
+
+1051
+00:35:08,313 --> 00:35:13,353
+automate filling in my Salesforce
+
+1052
+00:35:11,034 --> 00:35:16,193
+updates or record my call with the
+
+1053
+00:35:13,353 --> 00:35:19,273
+customer and fill in Salesforce for me.
+
+1054
+00:35:16,193 --> 00:35:20,954
+Shouldn't you actually be saying go look
+
+1055
+00:35:19,273 --> 00:35:22,034
+at all of our customer data and which
+
+1056
+00:35:20,954 --> 00:35:24,794
+work out which customers are going to
+
+1057
+00:35:22,034 --> 00:35:26,874
+churn? Or go look at all of our customer
+
+1058
+00:35:24,793 --> 00:35:29,233
+data and work out what we could do to
+
+1059
+00:35:26,873 --> 00:35:30,833
+improve our margins? Like how do you get
+
+1060
+00:35:29,233 --> 00:35:33,833
+to changing the kind of question that
+
+1061
+00:35:30,833 --> 00:35:36,594
+you can ask? Which is what we had with
+
+1062
+00:35:33,833 --> 00:35:38,153
+SQL and it's what we had with computers,
+
+1063
+00:35:36,594 --> 00:35:40,394
+that you change what you could actually
+
+1064
+00:35:38,153 --> 00:35:42,873
+do and how you could manage the company.
+
+1065
+00:35:40,393 --> 00:35:45,113
+And those are right now we're at the
+
+1066
+00:35:42,873 --> 00:35:48,073
+level of like automate my Salesforce
+
+1067
+00:35:45,114 --> 00:35:49,833
+data entry, make me a new dashboard, um
+
+1068
+00:35:48,074 --> 00:35:50,834
+automatically answer this customer
+
+1069
+00:35:49,833 --> 00:35:52,553
+question.
+
+1070
+00:35:50,833 --> 00:35:54,193
+Automate all the old stuff that we were
+
+1071
+00:35:52,554 --> 00:35:56,834
+already doing and we we already
+
+1072
+00:35:54,193 --> 00:35:59,153
+understood. The place where you build
+
+1073
+00:35:56,833 --> 00:36:01,353
+companies is having weird, wild, crazy
+
+1074
+00:35:59,153 --> 00:36:02,833
+ideas that don't make any sense. Where
+
+1075
+00:36:01,353 --> 00:36:04,913
+you're asking a question that no one has
+
+1076
+00:36:02,833 --> 00:36:06,313
+asked before and where the question like
+
+1077
+00:36:04,914 --> 00:36:08,314
+you hear the question and you think, but
+
+1078
+00:36:06,313 --> 00:36:09,673
+that isn't like anything to do with what
+
+1079
+00:36:08,313 --> 00:36:11,074
+we do. And then a week later you
+
+1080
+00:36:09,673 --> 00:36:14,474
+realize, oh wait, that completely
+
+1081
+00:36:11,074 --> 00:36:16,394
+changes what we do. And
+
+1082
+00:36:14,474 --> 00:36:17,474
+all of those, you know, going back to
+
+1083
+00:36:16,393 --> 00:36:18,633
+our earlier conversation, that's a
+
+1084
+00:36:17,474 --> 00:36:21,474
+totally different question to how
+
+1085
+00:36:18,634 --> 00:36:23,514
+efficiently can you build um a token
+
+1086
+00:36:21,474 --> 00:36:25,034
+factory.
+
+1087
+00:36:23,514 --> 00:36:27,474
+And those are way harder questions.
+
+1088
+00:36:25,034 --> 00:36:30,354
+>> That, that's such an important point,
+
+1089
+00:36:27,474 --> 00:36:33,074
+it's worth worth emphasizing, which is,
+
+1090
+00:36:30,353 --> 00:36:35,713
+you know, computing spent about 20 years
+
+1091
+00:36:33,074 --> 00:36:37,514
+basically figuring out how to get stuff
+
+1092
+00:36:35,713 --> 00:36:38,953
+out of mainframe computers, which
+
+1093
+00:36:37,514 --> 00:36:41,794
+themselves were just the most
+
+1094
+00:36:38,954 --> 00:36:43,956
+rudimentary records of transactions in a
+
+1095
+00:36:41,793 --> 00:36:47,195
+company that basically all mainframes
+
+1096
+00:36:43,956 --> 00:36:49,155
+had were like the the the buys and the
+
+1097
+00:36:47,195 --> 00:36:51,915
+sells of whatever widget a company was
+
+1098
+00:36:49,155 --> 00:36:55,394
+making. You know, if you were an intern
+
+1099
+00:36:51,916 --> 00:36:57,276
+in the 1980s, your job was probably
+
+1100
+00:36:55,394 --> 00:37:01,114
+watching the data from the mainframe
+
+1101
+00:36:57,275 --> 00:37:04,394
+scroll by and then saving it as a text
+
+1102
+00:37:01,114 --> 00:37:06,634
+file and putting that into Lotus 1-2-3
+
+1103
+00:37:04,394 --> 00:37:08,875
+to try to come up with some new report.
+
+1104
+00:37:06,635 --> 00:37:11,996
+Like I worked for a company that made
+
+1105
+00:37:08,875 --> 00:37:13,755
+missiles and they wanted to see what
+
+1106
+00:37:11,996 --> 00:37:16,956
+countries were doing what with the
+
+1107
+00:37:13,755 --> 00:37:17,955
+missiles. And there was no mainframe way
+
+1108
+00:37:16,956 --> 00:37:19,875
+to do that.
+
+1109
+00:37:17,956 --> 00:37:22,635
+So I basically watched all the missile
+
+1110
+00:37:19,875 --> 00:37:24,315
+sales go through the system and then I
+
+1111
+00:37:22,635 --> 00:37:27,196
+just did a spreadsheet that listed it by
+
+1112
+00:37:24,315 --> 00:37:29,695
+country. Then along comes a new
+
+1113
+00:37:27,195 --> 00:37:32,815
+generation of software where
+
+1114
+00:37:29,695 --> 00:37:34,614
+where that's all built in. And so now
+
+1115
+00:37:32,815 --> 00:37:37,894
+any manager could go and figure out,
+
+1116
+00:37:34,614 --> 00:37:39,415
+hey, I want to see, you know, item 17 on
+
+1117
+00:37:37,894 --> 00:37:41,456
+the list of all the reports that the
+
+1118
+00:37:39,416 --> 00:37:42,976
+system generates. And then everybody
+
+1119
+00:37:41,456 --> 00:37:44,855
+goes through a couple of years of using
+
+1120
+00:37:42,976 --> 00:37:47,095
+that and then they like, oh, we need to
+
+1121
+00:37:44,855 --> 00:37:49,094
+see how the parts are distributed. We
+
+1122
+00:37:47,094 --> 00:37:50,535
+need to see what channel partners used
+
+1123
+00:37:49,094 --> 00:37:52,215
+it. We need to see the commissions on
+
+1124
+00:37:50,536 --> 00:37:53,316
+the sales and all of this stuff
+
+1125
+00:37:52,215 --> 00:37:56,496
+explodes.
+
+1126
+00:37:53,315 --> 00:37:58,134
+And that's sort of what what is
+
+1127
+00:37:56,496 --> 00:38:00,175
+happening right now is everybody's
+
+1128
+00:37:58,135 --> 00:38:02,496
+saying, oh look, our company generated
+
+1129
+00:38:00,175 --> 00:38:05,175
+like all of these PDFs that people could
+
+1130
+00:38:02,496 --> 00:38:06,816
+download to see how our product works.
+
+1131
+00:38:05,175 --> 00:38:09,976
+We should just have a way that people
+
+1132
+00:38:06,815 --> 00:38:13,535
+can ask do this with our product. And it
+
+1133
+00:38:09,976 --> 00:38:15,296
+stitches together all of those aspects
+
+1134
+00:38:13,536 --> 00:38:17,235
+in that are in the PDFs to figure out
+
+1135
+00:38:15,295 --> 00:38:20,594
+the answer. And suddenly like things
+
+1136
+00:38:17,235 --> 00:38:23,076
+like customer support with AI are vastly
+
+1137
+00:38:20,594 --> 00:38:24,835
+different. Like the the actual problems
+
+1138
+00:38:23,076 --> 00:38:27,315
+can get solved, which is a thing that
+
+1139
+00:38:24,835 --> 00:38:28,955
+just never happened before. You know,
+
+1140
+00:38:27,315 --> 00:38:31,275
+even with Google, you spent all of your
+
+1141
+00:38:28,956 --> 00:38:34,195
+time matching your problem to an
+
+1142
+00:38:31,275 --> 00:38:37,634
+article. But if your problem didn't have
+
+1143
+00:38:34,195 --> 00:38:40,114
+an article, you couldn't get it solved.
+
+1144
+00:38:37,635 --> 00:38:42,796
+And and so now one of the things that
+
+1145
+00:38:40,114 --> 00:38:44,835
+models can do is look across all of that
+
+1146
+00:38:42,795 --> 00:38:46,594
+and sort of synthesize
+
+1147
+00:38:44,835 --> 00:38:48,836
+like, oh, these four articles used
+
+1148
+00:38:46,594 --> 00:38:51,836
+together solve your problem. And I I
+
+1149
+00:38:48,836 --> 00:38:53,637
+think that that is the kind of thing
+
+1150
+00:38:51,836 --> 00:38:56,556
+that leads to new opportunity, new
+
+1151
+00:38:53,637 --> 00:38:58,237
+companies, new abstractions that then
+
+1152
+00:38:56,556 --> 00:38:59,716
+say, oh, we actually do need more people
+
+1153
+00:38:58,237 --> 00:39:01,396
+to do more work.
+
+1154
+00:38:59,717 --> 00:39:02,997
+And it's not just a zero sum game where
+
+1155
+00:39:01,396 --> 00:39:06,157
+the AI, because the AI didn't even know
+
+1156
+00:39:02,996 --> 00:39:08,916
+to ask that ask that question.
+
+1157
+00:39:06,157 --> 00:39:10,717
+>> Well, there's this old phrase that a a
+
+1158
+00:39:08,916 --> 00:39:11,797
+computer should never ask a question if
+
+1159
+00:39:10,717 --> 00:39:12,997
+it should be able to work out the
+
+1160
+00:39:11,797 --> 00:39:16,396
+answer.
+
+1161
+00:39:12,996 --> 00:39:18,236
+And that used to mean like what printer
+
+1162
+00:39:16,396 --> 00:39:21,717
+do you have or where do you want to save
+
+1163
+00:39:18,237 --> 00:39:23,157
+this file? Or um maybe this file is too
+
+1164
+00:39:21,717 --> 00:39:24,436
+big to fit on this floppy disk. What do
+
+1165
+00:39:23,157 --> 00:39:25,876
+you want to do? To which the answer is
+
+1166
+00:39:24,436 --> 00:39:27,356
+crawl under the desk, unplug the
+
+1167
+00:39:25,876 --> 00:39:31,717
+computer, plug it back in again, and try
+
+1168
+00:39:27,356 --> 00:39:34,396
+again. And now you open Salesforce and
+
+1169
+00:39:31,717 --> 00:39:37,077
+it says, what query do you want to run?
+
+1170
+00:39:34,396 --> 00:39:38,916
+Like which handcrafted 17 step query
+
+1171
+00:39:37,077 --> 00:39:40,277
+would you like to run in order to
+
+1172
+00:39:38,916 --> 00:39:43,516
+generate a list of people that you
+
+1173
+00:39:40,277 --> 00:39:45,956
+should call today? And it should you
+
+1174
+00:39:43,516 --> 00:39:47,596
+should be asking you
+
+1175
+00:39:45,956 --> 00:39:49,156
+you should be getting to a different
+
+1176
+00:39:47,597 --> 00:39:50,877
+kind of question.
+
+1177
+00:39:49,157 --> 00:39:52,997
+Instead of it saying, what query do you
+
+1178
+00:39:50,876 --> 00:39:55,317
+want to run? What search do you want to
+
+1179
+00:39:52,996 --> 00:39:57,317
+do? What calculation do you want? It
+
+1180
+00:39:55,317 --> 00:39:59,757
+should be what business objective are
+
+1181
+00:39:57,317 --> 00:40:00,916
+you trying to achieve today?
+
+1182
+00:39:59,757 --> 00:40:02,836
+Or it should just be telling you, hey,
+
+1183
+00:40:00,916 --> 00:40:04,277
+you know, you should call this person. I
+
+1184
+00:40:02,836 --> 00:40:07,436
+mean, this is one of the interesting
+
+1185
+00:40:04,277 --> 00:40:11,117
+things about um personal agents,
+
+1186
+00:40:07,436 --> 00:40:12,836
+consumer agents, which is that if they
+
+1187
+00:40:11,117 --> 00:40:13,957
+work and, you know, with the
+
+1188
+00:40:12,836 --> 00:40:14,996
+conversation we had earlier, they're not
+
+1189
+00:40:13,956 --> 00:40:16,196
+working now, but that doesn't tell us
+
+1190
+00:40:14,996 --> 00:40:18,876
+anything. They're working a little bit
+
+1191
+00:40:16,197 --> 00:40:21,317
+now. One of the interesting parts to
+
+1192
+00:40:18,876 --> 00:40:24,317
+them is solving the blank screen problem
+
+1193
+00:40:21,317 --> 00:40:25,677
+where um I was talking to a sort of
+
+1194
+00:40:24,317 --> 00:40:26,836
+technology company CEO a couple of
+
+1195
+00:40:25,677 --> 00:40:29,117
+months ago and he talked about you what
+
+1196
+00:40:26,836 --> 00:40:31,217
+he said you went from um information
+
+1197
+00:40:29,117 --> 00:40:33,517
+asymmetry to imagination asymmetry.
+
+1198
+00:40:31,217 --> 00:40:35,037
+So I'm not sure it's quite right, but
+
+1199
+00:40:33,516 --> 00:40:36,797
+what he's getting at is that somebody
+
+1200
+00:40:35,036 --> 00:40:38,797
+has to think, hey, I could ask that
+
+1201
+00:40:36,797 --> 00:40:40,396
+question. Somebody has to think, hey,
+
+1202
+00:40:38,797 --> 00:40:43,257
+you could do this completely different
+
+1203
+00:40:40,396 --> 00:40:45,056
+thing before the AI can do it for you.
+
+1204
+00:40:43,257 --> 00:40:46,137
+Again, maybe the AI will just imagine
+
+1205
+00:40:45,056 --> 00:40:47,576
+all of this stuff for you and you won't
+
+1206
+00:40:46,137 --> 00:40:50,538
+need any people and the whole thing will
+
+1207
+00:40:47,577 --> 00:40:52,378
+be fully autonomous. But if not, um, the
+
+1208
+00:40:50,538 --> 00:40:56,177
+interesting thing about something like
+
+1209
+00:40:52,378 --> 00:40:57,218
+Muse is, instead of you having to say
+
+1210
+00:40:56,177 --> 00:40:59,297
+there's like, there's like two steps
+
+1211
+00:40:57,217 --> 00:41:00,577
+here cuz step one is like it's way too
+
+1212
+00:40:59,297 --> 00:41:03,577
+complicated to work out what the right
+
+1213
+00:41:00,577 --> 00:41:05,257
+credit card is, and /or the right health
+
+1214
+00:41:03,577 --> 00:41:07,418
+insurance, or pick your complicated
+
+1215
+00:41:05,257 --> 00:41:09,617
+problem where there's lots of decision
+
+1216
+00:41:07,418 --> 00:41:11,458
+design and choice flows and black pad
+
+1217
+00:41:09,617 --> 00:41:14,177
+dark patterns and stuff.
+
+1218
+00:41:11,458 --> 00:41:16,617
+And you can just ask AI like go look at
+
+1219
+00:41:14,177 --> 00:41:19,097
+my spending and go look at all of this
+
+1220
+00:41:16,617 --> 00:41:20,297
+stuff and give me the right answer.
+
+1221
+00:41:19,097 --> 00:41:22,057
+But you then have but you have to have
+
+1222
+00:41:20,297 --> 00:41:24,177
+thought that you should do that.
+
+1223
+00:41:22,057 --> 00:41:27,577
+What's more interesting is if the thing
+
+1224
+00:41:24,177 --> 00:41:29,057
+is watching you and watching your email
+
+1225
+00:41:27,577 --> 00:41:29,978
+and watching your spending and saying,
+
+1226
+00:41:29,057 --> 00:41:31,978
+hey, it looks like you're on the wrong
+
+1227
+00:41:29,978 --> 00:41:35,657
+credit card.
+
+1228
+00:41:31,978 --> 00:41:37,057
+Or hey, you know, your building
+
+1229
+00:41:35,657 --> 00:41:38,697
+management just emailed you that there's
+
+1230
+00:41:37,057 --> 00:41:40,338
+a problem with the HVAC and I can see
+
+1231
+00:41:38,697 --> 00:41:42,018
+that you spoke to the maintenance HVAC
+
+1232
+00:41:40,338 --> 00:41:43,258
+maintenance people 3 weeks ago.
+
+1233
+00:41:42,018 --> 00:41:45,338
+Do you want me to email them and book
+
+1234
+00:41:43,257 --> 00:41:48,497
+them to come back and check it? You
+
+1235
+00:41:45,338 --> 00:41:50,938
+know, the how do you get to, um,
+
+1236
+00:41:48,498 --> 00:41:53,978
+answering different questions but also
+
+1237
+00:41:50,938 --> 00:41:56,298
+like getting proactive around that, so
+
+1238
+00:41:53,978 --> 00:41:57,818
+that you're not doing, I'm I'm, I'm
+
+1239
+00:41:56,297 --> 00:42:00,617
+jumbling up four or five different ideas
+
+1240
+00:41:57,818 --> 00:42:03,458
+here but like, how do you get from
+
+1241
+00:42:00,617 --> 00:42:07,458
+putting all of the onus on the user to
+
+1242
+00:42:03,458 --> 00:42:09,418
+work out what this is for, to AI working
+
+1243
+00:42:07,458 --> 00:42:10,617
+out what this is for?
+
+1244
+00:42:09,418 --> 00:42:12,858
+>> I think that that it's a super
+
+1245
+00:42:10,617 --> 00:42:15,697
+interesting point because I think that
+
+1246
+00:42:12,858 --> 00:42:17,178
+that speaks to, you know, the layer
+
+1247
+00:42:15,697 --> 00:42:20,237
+that's missing right now, which is
+
+1248
+00:42:17,177 --> 00:42:22,998
+domain specific applications of AI.
+
+1249
+00:42:20,237 --> 00:42:27,117
+Because domain specific software builds
+
+1250
+00:42:22,998 --> 00:42:30,157
+in a a bunch of context and knowledge
+
+1251
+00:42:27,117 --> 00:42:31,797
+not just like data and facts, but just
+
+1252
+00:42:30,157 --> 00:42:34,998
+how people work. The the beauty of the
+
+1253
+00:42:31,797 --> 00:42:37,037
+spreadsheet was it turns out that that's
+
+1254
+00:42:34,998 --> 00:42:39,278
+how financial people thought were in
+
+1255
+00:42:37,038 --> 00:42:41,318
+rows and columns of numbers and formulas
+
+1256
+00:42:39,277 --> 00:42:43,717
+that spread across. And so putting that
+
+1257
+00:42:41,318 --> 00:42:46,998
+into a tool was really important.
+
+1258
+00:42:43,717 --> 00:42:49,237
+Today, the the user interface of chat,
+
+1259
+00:42:46,998 --> 00:42:52,398
+if you had to dream up an interface
+
+1260
+00:42:49,237 --> 00:42:54,799
+that's both the most natural and least
+
+1261
+00:42:52,398 --> 00:42:58,079
+effective at the same time it would be
+
+1262
+00:42:54,800 --> 00:43:00,440
+chat. Because it it like if you work in
+
+1263
+00:42:58,079 --> 00:43:02,639
+a big company, there are basically two
+
+1264
+00:43:00,440 --> 00:43:05,019
+management classes you repeatedly take
+
+1265
+00:43:02,639 --> 00:43:08,519
+for your entire career.
+
+1266
+00:43:05,019 --> 00:43:11,480
+How to ask employees to do stuff and how
+
+1267
+00:43:08,519 --> 00:43:13,280
+to ask questions of what's going on.
+
+1268
+00:43:11,480 --> 00:43:15,760
+Those are the two things that you do,
+
+1269
+00:43:13,280 --> 00:43:17,640
+delegation and questions.
+
+1270
+00:43:15,760 --> 00:43:19,720
+Right now, the chat interface and the
+
+1271
+00:43:17,639 --> 00:43:22,319
+agent interface are questions and
+
+1272
+00:43:19,719 --> 00:43:24,719
+delegation. So it's weird that we picked
+
+1273
+00:43:22,320 --> 00:43:27,080
+the absolute most difficult lifelong
+
+1274
+00:43:24,719 --> 00:43:29,159
+skills that nobody can do as [snorts]
+
+1275
+00:43:27,079 --> 00:43:31,279
+the interface to this product.
+
+1276
+00:43:29,159 --> 00:43:34,159
+And that's because it has no context. It
+
+1277
+00:43:31,280 --> 00:43:37,040
+can't figure out what to do. And so, it
+
+1278
+00:43:34,159 --> 00:43:38,599
+right now, these the the tool, the where
+
+1279
+00:43:37,039 --> 00:43:40,679
+the entrepreneurs need to focus and
+
+1280
+00:43:38,599 --> 00:43:43,400
+where the big companies, like those that
+
+1281
+00:43:40,679 --> 00:43:45,119
+that will see this slides from Benedict,
+
+1282
+00:43:43,400 --> 00:43:47,440
+they're figuring out like, "Wow, there's
+
+1283
+00:43:45,119 --> 00:43:49,319
+just this huge gap between somebody
+
+1284
+00:43:47,440 --> 00:43:51,920
+typing in like, 'Solve my marketing
+
+1285
+00:43:49,320 --> 00:43:53,480
+plan,' to like, 'This is the marketing
+
+1286
+00:43:51,920 --> 00:43:55,519
+plan the company can go with.'" You
+
+1287
+00:43:53,480 --> 00:43:57,440
+know, to Benedict's earlier point, you
+
+1288
+00:43:55,519 --> 00:43:58,920
+know, it in software you can experiment
+
+1289
+00:43:57,440 --> 00:44:01,320
+and try to do a feature and throw it
+
+1290
+00:43:58,920 --> 00:44:03,320
+away. But if you're, like, in charge of
+
+1291
+00:44:01,320 --> 00:44:05,080
+advertising for a product line at
+
+1292
+00:44:03,320 --> 00:44:07,400
+Proctor and Gamble or some big consumer
+
+1293
+00:44:05,079 --> 00:44:09,759
+goods company, you actually can't run,
+
+1294
+00:44:07,400 --> 00:44:11,280
+like, 10 ad campaigns and hope one of
+
+1295
+00:44:09,760 --> 00:44:13,200
+them works better than all the others
+
+1296
+00:44:11,280 --> 00:44:16,000
+and run that one again, because you
+
+1297
+00:44:13,199 --> 00:44:17,480
+don't have the budget to run all 10.
+
+1298
+00:44:16,000 --> 00:44:20,360
+And there's no such thing as like a
+
+1299
+00:44:17,480 --> 00:44:23,280
+simulator to necessarily try all of
+
+1300
+00:44:20,360 --> 00:44:24,880
+them. So you're on the hook. Like your
+
+1301
+00:44:23,280 --> 00:44:26,720
+performance objective, your raise, your
+
+1302
+00:44:24,880 --> 00:44:28,760
+promotion, your bonus are all dependent
+
+1303
+00:44:26,719 --> 00:44:31,199
+on this campaign.
+
+1304
+00:44:28,760 --> 00:44:33,080
+And so you need tools to help you decide
+
+1305
+00:44:31,199 --> 00:44:34,359
+that
+
+1306
+00:44:33,079 --> 00:44:37,079
+understanding that that's your
+
+1307
+00:44:34,360 --> 00:44:39,440
+constraint. And you can't just have it
+
+1308
+00:44:37,079 --> 00:44:41,159
+be like a prompt that's waiting for a
+
+1309
+00:44:39,440 --> 00:44:43,119
+chat. You have to give it the right
+
+1310
+00:44:41,159 --> 00:44:44,960
+amount of information. Aaron Levy tweets
+
+1311
+00:44:43,119 --> 00:44:47,519
+about this relentlessly, but like the
+
+1312
+00:44:44,960 --> 00:44:49,320
+context that does exist within that
+
+1313
+00:44:47,519 --> 00:44:51,679
+business for that quarter, those
+
+1314
+00:44:49,320 --> 00:44:53,220
+reports, those goals, those people, the
+
+1315
+00:44:51,679 --> 00:44:55,040
+product you're working on,
+
+1316
+00:44:53,219 --> 00:44:56,640
+it it's everything when it comes to
+
+1317
+00:44:55,041 --> 00:44:59,561
+using AI. Otherwise, you're you're
+
+1318
+00:44:56,641 --> 00:45:01,121
+getting the the slop that that Toby
+
+1319
+00:44:59,561 --> 00:45:03,161
+talked about. And and I think that it's
+
+1320
+00:45:01,121 --> 00:45:05,561
+just so important to understand that
+
+1321
+00:45:03,161 --> 00:45:07,240
+we're we're just so early in even being
+
+1322
+00:45:05,561 --> 00:45:09,401
+able to answer like what is the
+
+1323
+00:45:07,240 --> 00:45:10,920
+experience going to be? Cuz it isn't
+
+1324
+00:45:09,400 --> 00:45:14,360
+going to be it's not going to be chat
+
+1325
+00:45:10,920 --> 00:45:17,360
+anymore than the browser experience,
+
+1326
+00:45:14,360 --> 00:45:18,480
+you know, of 1996 was what we use today.
+
+1327
+00:45:17,360 --> 00:45:20,121
+>> Yeah.
+
+1328
+00:45:18,481 --> 00:45:22,041
+There's there's kind of two interesting
+
+1329
+00:45:20,121 --> 00:45:26,121
+sort of parts to this. One of them is
+
+1330
+00:45:22,041 --> 00:45:27,881
+that we think of a gooey as giving you a
+
+1331
+00:45:26,121 --> 00:45:29,441
+way to get to all of the commands. And
+
+1332
+00:45:27,880 --> 00:45:32,400
+obviously, I'm explaining Steven's
+
+1333
+00:45:29,440 --> 00:45:34,360
+creative in, but like when you go to a
+
+1334
+00:45:32,400 --> 00:45:35,440
+gooey in office, you suddenly you can
+
+1335
+00:45:34,360 --> 00:45:36,600
+have all these commands because you
+
+1336
+00:45:35,440 --> 00:45:38,040
+don't have to memorize the keyboard
+
+1337
+00:45:36,601 --> 00:45:39,361
+commands. So you can have all these
+
+1338
+00:45:38,041 --> 00:45:42,201
+functions and you can give all of them a
+
+1339
+00:45:39,360 --> 00:45:44,760
+menu item or a button. But the other
+
+1340
+00:45:42,201 --> 00:45:46,481
+side of it is that the gooey is
+
+1341
+00:45:44,760 --> 00:45:48,121
+institutional knowledge of what you
+
+1342
+00:45:46,481 --> 00:45:49,221
+should be trying to do here and how this
+
+1343
+00:45:48,121 --> 00:45:50,840
+should work.
+
+1344
+00:45:49,221 --> 00:45:53,880
+And a bunch of people have sat and
+
+1345
+00:45:50,840 --> 00:45:56,280
+thought really hard about, well, how is
+
+1346
+00:45:53,880 --> 00:45:58,440
+it that you edit video? And how is it
+
+1347
+00:45:56,280 --> 00:46:00,121
+that you think about running a sales
+
+1348
+00:45:58,440 --> 00:46:01,840
+process? And how is it that you think
+
+1349
+00:46:00,121 --> 00:46:03,641
+about collaborating on this or sharing
+
+1350
+00:46:01,840 --> 00:46:05,601
+pictures with your friends? And what
+
+1351
+00:46:03,641 --> 00:46:07,280
+would be the best things to suggest to
+
+1352
+00:46:05,601 --> 00:46:09,481
+the user that they might want to do
+
+1353
+00:46:07,280 --> 00:46:11,721
+here? And when you just give somebody a
+
+1354
+00:46:09,481 --> 00:46:13,761
+prompt, then you're expecting them to
+
+1355
+00:46:11,721 --> 00:46:15,681
+suddenly shut their eyes and imagine all
+
+1356
+00:46:13,760 --> 00:46:19,081
+the things that they might want to do
+
+1357
+00:46:15,681 --> 00:46:20,400
+here from first principles. Or maybe you
+
+1358
+00:46:19,081 --> 00:46:21,921
+then you get this phrase generative
+
+1359
+00:46:20,400 --> 00:46:24,520
+interface. Okay, so you're expecting the
+
+1360
+00:46:21,920 --> 00:46:26,120
+model to imagine from first principles
+
+1361
+00:46:24,521 --> 00:46:28,721
+all the tasks that people might want to
+
+1362
+00:46:26,121 --> 00:46:30,240
+do here instead of all the institutional
+
+1363
+00:46:28,721 --> 00:46:31,840
+knowledge and the learning and the pain
+
+1364
+00:46:30,240 --> 00:46:33,760
+that's gone through working out. No,
+
+1365
+00:46:31,840 --> 00:46:35,080
+those are the right things to have here
+
+1366
+00:46:33,760 --> 00:46:36,721
+and this is the thing that works and
+
+1367
+00:46:35,081 --> 00:46:40,240
+this is what we want people to be
+
+1368
+00:46:36,721 --> 00:46:41,400
+focusing on. I think the the the other
+
+1369
+00:46:40,240 --> 00:46:42,880
+side of this that I think is
+
+1370
+00:46:41,400 --> 00:46:44,201
+interesting, which has kind of been
+
+1371
+00:46:42,880 --> 00:46:47,400
+implicit in a bunch of things we've
+
+1372
+00:46:44,201 --> 00:46:50,001
+talked about is that you have some
+
+1373
+00:46:47,400 --> 00:46:51,880
+domains that are a closed loop. And
+
+1374
+00:46:50,001 --> 00:46:53,961
+obviously this is a live conversation.
+
+1375
+00:46:51,880 --> 00:46:55,480
+So maths and code, it's a closed loop.
+
+1376
+00:46:53,960 --> 00:46:58,001
+You the machine can do the thing and
+
+1377
+00:46:55,481 --> 00:47:00,802
+then it can test to see if it was right.
+
+1378
+00:46:58,001 --> 00:47:04,481
+You have some domains where we really
+
+1379
+00:47:00,802 --> 00:47:06,722
+don't have that, like um medicine. We
+
+1380
+00:47:04,481 --> 00:47:08,922
+don't have a good enough understanding
+
+1381
+00:47:06,722 --> 00:47:10,482
+of the biochemistry of the human body
+
+1382
+00:47:08,922 --> 00:47:12,083
+that you can make a simulation and you
+
+1383
+00:47:10,481 --> 00:47:13,601
+put a molecule in and the simulation
+
+1384
+00:47:12,083 --> 00:47:15,442
+will tell you what happens. Like
+
+1385
+00:47:13,601 --> 00:47:17,083
+theoretically you could do that, but we
+
+1386
+00:47:15,442 --> 00:47:18,322
+can't do it now or at any time in the
+
+1387
+00:47:17,083 --> 00:47:20,083
+foreseeable future. We just don't know
+
+1388
+00:47:18,322 --> 00:47:22,001
+enough about how the body works to be
+
+1389
+00:47:20,083 --> 00:47:23,402
+able to test a molecule in simulation
+
+1390
+00:47:22,001 --> 00:47:24,521
+completely. A little, a little bit, but
+
+1391
+00:47:23,402 --> 00:47:26,561
+not completely.
+
+1392
+00:47:24,521 --> 00:47:29,241
+And then there's a sort of mid case in
+
+1393
+00:47:26,561 --> 00:47:31,201
+the middle where you might know enough
+
+1394
+00:47:29,242 --> 00:47:33,882
+or maybe you can work out ways of
+
+1395
+00:47:31,202 --> 00:47:36,843
+telling getting people to tell you
+
+1396
+00:47:33,882 --> 00:47:39,362
+enough that you could learn that um or
+
+1397
+00:47:36,842 --> 00:47:41,601
+you could work out enough of a feedback
+
+1398
+00:47:39,362 --> 00:47:43,001
+loop to get something working.
+
+1399
+00:47:41,601 --> 00:47:44,922
+And I think there's like a fascinating
+
+1400
+00:47:43,001 --> 00:47:46,362
+like conceptual question of like how
+
+1401
+00:47:44,922 --> 00:47:48,601
+broad are the domains where you've got a
+
+1402
+00:47:46,362 --> 00:47:51,041
+close loop? What could you turn into a
+
+1403
+00:47:48,601 --> 00:47:53,241
+closed loop? And what things do you
+
+1404
+00:47:51,041 --> 00:47:55,083
+really, really not have a close loop?
+
+1405
+00:47:53,242 --> 00:47:57,242
+And that's and so you're in a kind of a
+
+1406
+00:47:55,083 --> 00:48:00,322
+different world of how well this is
+
+1407
+00:47:57,242 --> 00:48:01,882
+going to improve. Um it did strike me
+
+1408
+00:48:00,322 --> 00:48:03,442
+thinking about this the other day, it's
+
+1409
+00:48:01,882 --> 00:48:05,222
+interesting to look at dating apps
+
+1410
+00:48:03,442 --> 00:48:06,601
+before and after Tinder.
+
+1411
+00:48:05,222 --> 00:48:08,482
+Look at my brother at one point worked
+
+1412
+00:48:06,601 --> 00:48:09,961
+at one of these things. And you've got
+
+1413
+00:48:08,481 --> 00:48:12,442
+this sort of fundamental problem of how
+
+1414
+00:48:09,961 --> 00:48:13,762
+do we get people to tell us about enough
+
+1415
+00:48:12,442 --> 00:48:15,041
+about themselves that we can work out
+
+1416
+00:48:13,762 --> 00:48:16,762
+who would be a good match. And so all
+
+1417
+00:48:15,041 --> 00:48:18,601
+these companies are messing about with
+
+1418
+00:48:16,762 --> 00:48:21,028
+these 50 stage psychometric profiles and
+
+1419
+00:48:18,601 --> 00:48:22,521
+things and you can never it never works.
+
+1420
+00:48:21,027 --> 00:48:25,082
+[snorts] Tinder says, no, we've worked
+
+1421
+00:48:22,521 --> 00:48:26,721
+out this completely different mechanic.
+
+1422
+00:48:25,083 --> 00:48:28,922
+Um it's also in a sense well you could
+
+1423
+00:48:26,722 --> 00:48:31,722
+say that's what Google did with um with
+
+1424
+00:48:28,922 --> 00:48:33,481
+PageRank. We'll work out a way to turn
+
+1425
+00:48:31,722 --> 00:48:35,122
+people into a mechanical turk and pull
+
+1426
+00:48:33,481 --> 00:48:36,922
+the whole thing inside out.
+
+1427
+00:48:35,121 --> 00:48:38,241
+And they there's probably somebody's
+
+1428
+00:48:36,922 --> 00:48:40,402
+going to come up with people are going
+
+1429
+00:48:38,242 --> 00:48:43,002
+to come up with things like that for
+
+1430
+00:48:40,402 --> 00:48:45,041
+ways to turn what's implicit and not
+
+1431
+00:48:43,001 --> 00:48:46,521
+really in the training data into
+
+1432
+00:48:45,041 --> 00:48:47,521
+something that the machine can learn
+
+1433
+00:48:46,521 --> 00:48:49,561
+from.
+
+1434
+00:48:47,521 --> 00:48:53,561
+But that also gets to sort of Steven's
+
+1435
+00:48:49,561 --> 00:48:56,161
+point about the law or consulting or
+
+1436
+00:48:53,561 --> 00:48:57,801
+accounting. Like you can pay a bunch of
+
+1437
+00:48:56,161 --> 00:49:00,364
+McKinsey consultants to make you
+
+1438
+00:48:57,802 --> 00:49:03,844
+McKinsey decks, great.
+
+1439
+00:49:00,364 --> 00:49:06,244
+You're not also following the McKinsey
+
+1440
+00:49:03,844 --> 00:49:08,724
+case team around the client site for two
+
+1441
+00:49:06,244 --> 00:49:10,364
+weeks, recording everything that every
+
+1442
+00:49:08,724 --> 00:49:12,124
+member of that team says to anybody at
+
+1443
+00:49:10,364 --> 00:49:14,684
+the company and also recording the body
+
+1444
+00:49:12,123 --> 00:49:14,683
+language on video.
+
+1445
+00:49:14,724 --> 00:49:18,443
+You're not actually getting what
+
+1446
+00:49:15,884 --> 00:49:20,204
+McKinsey's doing.
+
+1447
+00:49:18,443 --> 00:49:21,764
+If you you can you can get a
+
+1448
+00:49:20,204 --> 00:49:24,004
+spreadsheet, you can get a financial
+
+1449
+00:49:21,764 --> 00:49:26,443
+model, you can get the text records of
+
+1450
+00:49:24,003 --> 00:49:29,483
+the audit that PWC did. That's not what
+
+1451
+00:49:26,443 --> 00:49:31,324
+PWC's audit team did. So you're getting
+
+1452
+00:49:29,483 --> 00:49:34,083
+like the work product, you're getting
+
+1453
+00:49:31,324 --> 00:49:36,443
+the tasks, but you're not necessarily
+
+1454
+00:49:34,083 --> 00:49:38,643
+getting what the actual job is, and
+
+1455
+00:49:36,443 --> 00:49:39,603
+that's not necessarily in the training
+
+1456
+00:49:38,643 --> 00:49:41,363
+data.
+
+1457
+00:49:39,603 --> 00:49:42,884
+Maybe it will be. Maybe you change it.
+
+1458
+00:49:41,364 --> 00:49:44,644
+If you hire McKinsey to do private
+
+1459
+00:49:42,884 --> 00:49:47,123
+equity due diligence, then yes, the
+
+1460
+00:49:44,643 --> 00:49:49,963
+deliverable is a deck. But generally,
+
+1461
+00:49:47,123 --> 00:49:52,763
+that's not what you're hiring them for.
+
+1462
+00:49:49,963 --> 00:49:55,563
+>> That is I mean, it it is really such an
+
+1463
+00:49:52,764 --> 00:49:57,764
+important point because it also gets to,
+
+1464
+00:49:55,563 --> 00:49:59,403
+you know, the medicine example earlier,
+
+1465
+00:49:57,764 --> 00:50:01,764
+you know, architecture. This week, there
+
+1466
+00:49:59,403 --> 00:50:03,364
+was a bunch of there's an Instagram reel
+
+1467
+00:50:01,764 --> 00:50:05,324
+that's being stolen and used over and
+
+1468
+00:50:03,364 --> 00:50:07,644
+over again, which is you can just drop a
+
+1469
+00:50:05,324 --> 00:50:09,244
+floor plan into Claude and it'll make a
+
+1470
+00:50:07,643 --> 00:50:11,283
+3D walkthrough.
+
+1471
+00:50:09,244 --> 00:50:12,764
+So I took our apartment and I cuz I
+
+1472
+00:50:11,284 --> 00:50:14,443
+happen to have the floor plan for it. I
+
+1473
+00:50:12,764 --> 00:50:16,963
+dropped it in and apparently my
+
+1474
+00:50:14,443 --> 00:50:18,963
+apartment has no doors. Like there were
+
+1475
+00:50:16,963 --> 00:50:20,724
+just no doors in the whole apartment.
+
+1476
+00:50:18,963 --> 00:50:22,284
+And yeah, I could walk through, but
+
+1477
+00:50:20,724 --> 00:50:23,544
+actually I couldn't cuz there were no
+
+1478
+00:50:22,284 --> 00:50:25,544
+doors.
+
+1479
+00:50:23,543 --> 00:50:28,583
+And but then you you you know, I I
+
+1480
+00:50:25,543 --> 00:50:31,583
+showed it to an architect friend and you
+
+1481
+00:50:28,583 --> 00:50:34,943
+know, it it turns out like there's just
+
+1482
+00:50:31,583 --> 00:50:37,103
+so much more to when you think about the
+
+1483
+00:50:34,943 --> 00:50:38,864
+flow of traffic and part of it is
+
+1484
+00:50:37,103 --> 00:50:40,823
+actually talking to the client you're
+
+1485
+00:50:38,864 --> 00:50:42,184
+designing it for. If you if you live in
+
+1486
+00:50:40,824 --> 00:50:44,104
+a rental apartment, they're going to try
+
+1487
+00:50:42,184 --> 00:50:45,984
+to find like a common denominator and
+
+1488
+00:50:44,103 --> 00:50:48,103
+sort of do the best that they can. But
+
+1489
+00:50:45,983 --> 00:50:49,344
+if you're doing a remodel of a bedroom,
+
+1490
+00:50:48,103 --> 00:50:50,864
+they're just going to ask you, what do
+
+1491
+00:50:49,344 --> 00:50:53,063
+you want to do?
+
+1492
+00:50:50,864 --> 00:50:55,824
+And those kind of things are very, very
+
+1493
+00:50:53,063 --> 00:50:58,384
+hard to encapsulate and I and I I feel
+
+1494
+00:50:55,824 --> 00:51:00,824
+like we also are at a point where people
+
+1495
+00:50:58,384 --> 00:51:03,023
+look at other the jobs other people do
+
+1496
+00:51:00,824 --> 00:51:05,445
+and just assume they're easy.
+
+1497
+00:51:03,023 --> 00:51:07,244
+And and I was certainly guilty of that.
+
+1498
+00:51:05,445 --> 00:51:09,125
+Like during the internet, I looked
+
+1499
+00:51:07,244 --> 00:51:10,684
+across all of Microsoft and I found all
+
+1500
+00:51:09,125 --> 00:51:14,005
+these people doing dumb stuff and I
+
+1501
+00:51:10,684 --> 00:51:15,965
+showed up with five tags in HTML and one
+
+1502
+00:51:14,005 --> 00:51:17,565
+server running on Windows and said, I
+
+1503
+00:51:15,965 --> 00:51:18,535
+think I've replaced you with this
+
+1504
+00:51:17,565 --> 00:51:20,485
+website.
+
+1505
+00:51:18,534 --> 00:51:23,884
+[snorts] And then I found out what it is
+
+1506
+00:51:20,485 --> 00:51:26,285
+that they they actually do every day.
+
+1507
+00:51:23,885 --> 00:51:29,085
+And so I I'm just fascinated by we're at
+
+1508
+00:51:26,284 --> 00:51:31,204
+this moment in time where every every
+
+1509
+00:51:29,085 --> 00:51:32,365
+job that you ask AI to do really is at a
+
+1510
+00:51:31,204 --> 00:51:34,364
+fork in the road, which is are you going
+
+1511
+00:51:32,364 --> 00:51:36,444
+to automate the old one or you're going
+
+1512
+00:51:34,364 --> 00:51:38,704
+to help the person who does the job
+
+1513
+00:51:36,445 --> 00:51:41,184
+think of a new job to go do.
+
+1514
+00:51:38,704 --> 00:51:43,585
+And I'm most excited about obviously
+
+1515
+00:51:41,184 --> 00:51:44,985
+thinking up new jobs to do. Like I I
+
+1516
+00:51:43,585 --> 00:51:48,304
+think everything that involves like a
+
+1517
+00:51:44,985 --> 00:51:50,025
+PDF and a word.doc,
+
+1518
+00:51:48,304 --> 00:51:51,864
+I I want to see the new way to do that
+
+1519
+00:51:50,025 --> 00:51:53,704
+because like I could tell you we worked
+
+1520
+00:51:51,864 --> 00:51:55,344
+on Word and our whole goal was to never
+
+1521
+00:51:53,704 --> 00:51:57,824
+see PDFs. And then the internet came
+
+1522
+00:51:55,344 --> 00:51:59,064
+along and all all I see are PDFs now. So
+
+1523
+00:51:57,824 --> 00:52:00,424
+somehow I feel like a whole bunch of
+
+1524
+00:51:59,065 --> 00:52:02,825
+time I worked on Word, I completely
+
+1525
+00:52:00,425 --> 00:52:05,125
+failed because we're just basically back
+
+1526
+00:52:02,824 --> 00:52:06,704
+dealing with printed pages.
+
+1527
+00:52:05,125 --> 00:52:09,344
+>> If my life is down my life is
+
+1528
+00:52:06,704 --> 00:52:11,304
+downloading a PDF and then um squirt
+
+1529
+00:52:09,344 --> 00:52:13,625
+somehow trying to extract a CSV so that
+
+1530
+00:52:11,304 --> 00:52:15,424
+I can put it into Excel and I'm like
+
+1531
+00:52:13,625 --> 00:52:17,985
+feels like that should have been fixed
+
+1532
+00:52:15,425 --> 00:52:19,785
+in the year of our Lord 2026. But
+
+1533
+00:52:17,985 --> 00:52:20,664
+somehow that's still the life of an
+
+1534
+00:52:19,784 --> 00:52:23,424
+analyst.
+
+1535
+00:52:20,664 --> 00:52:25,384
+>> Well, and but also it's neat how AI sort
+
+1536
+00:52:23,425 --> 00:52:27,745
+of solve like it one of these weird
+
+1537
+00:52:25,385 --> 00:52:30,545
+effects of of just the very basic free
+
+1538
+00:52:27,744 --> 00:52:31,864
+chat experience is that AI has solved
+
+1539
+00:52:30,545 --> 00:52:33,345
+that problem. And as long as you're
+
+1540
+00:52:31,864 --> 00:52:35,424
+willing to look at it and proof it
+
+1541
+00:52:33,344 --> 00:52:37,584
+because it makes some errors in tables
+
+1542
+00:52:35,425 --> 00:52:39,385
+and multi-pages, it's actually kind of
+
+1543
+00:52:37,585 --> 00:52:39,545
+wow, that's kind of nifty.
+
+1544
+00:52:39,385 --> 00:52:41,345
+>> Yeah.
+
+1545
+00:52:39,545 --> 00:52:42,784
+>> But that's like the old thing and
+
+1546
+00:52:41,344 --> 00:52:45,144
+hopefully there's only a finite amount
+
+1547
+00:52:42,784 --> 00:52:47,264
+of time where I have to keep doing that
+
+1548
+00:52:45,144 --> 00:52:49,864
+that same old thing. People say the same
+
+1549
+00:52:47,264 --> 00:52:51,184
+thing about, oh, it just now you can use
+
+1550
+00:52:49,864 --> 00:52:54,625
+one of the models to create your
+
+1551
+00:52:51,184 --> 00:52:56,985
+PowerPoint deck. And you get like 75
+
+1552
+00:52:54,625 --> 00:52:59,304
+slides in two minutes.
+
+1553
+00:52:56,985 --> 00:53:00,545
+And nobody is going to listen to all 75,
+
+1554
+00:52:59,304 --> 00:53:02,184
+but you didn't even read them. So now
+
+1555
+00:53:00,545 --> 00:53:04,264
+you have to go through and figure out
+
+1556
+00:53:02,184 --> 00:53:05,846
+and it ends up taking more time. And so
+
+1557
+00:53:04,264 --> 00:53:07,606
+the old way to do it isn't isn't quite
+
+1558
+00:53:05,847 --> 00:53:09,247
+right. So it's very it's very
+
+1559
+00:53:07,606 --> 00:53:11,047
+interesting. And I think Benedict asks a
+
+1560
+00:53:09,246 --> 00:53:12,926
+lot of really good questions in his deck
+
+1561
+00:53:11,047 --> 00:53:14,086
+about like, what are we going to do
+
+1562
+00:53:12,927 --> 00:53:16,207
+that's new? What are we going to do
+
+1563
+00:53:14,086 --> 00:53:18,539
+that's different? And and those are the
+
+1564
+00:53:16,206 --> 00:53:19,292
+questions that I I hope more founders
+
+1565
+00:53:18,539 --> 00:53:21,552
+start to ask.
+
+1566
+00:53:19,293 --> 00:53:24,036
+>> Yeah, my the final slide in the deck is
+
+1567
+00:53:21,552 --> 00:53:25,692
+a chart of recorded music revenue, which
+
+1568
+00:53:24,036 --> 00:53:28,025
+is, you may know, is a sort of a
+
+1569
+00:53:25,692 --> 00:53:29,166
+U-shaped curve since 20 since the year
+
+1570
+00:53:28,025 --> 00:53:30,726
+2000. So it went all the way down by
+
+1571
+00:53:29,166 --> 00:53:33,007
+about half and then it's come back up to
+
+1572
+00:53:30,726 --> 00:53:36,246
+about three quarters of where it was.
+
+1573
+00:53:33,007 --> 00:53:38,287
+And the the talk track on that slide is
+
+1574
+00:53:36,246 --> 00:53:40,527
+that the first half is people saying,
+
+1575
+00:53:38,286 --> 00:53:42,306
+hey, what if I don't have to spend $15
+
+1576
+00:53:40,527 --> 00:53:44,547
+to get that track?
+
+1577
+00:53:42,306 --> 00:53:47,306
+And to get that song. And the second
+
+1578
+00:53:44,547 --> 00:53:49,347
+half is people saying, what happens if
+
+1579
+00:53:47,306 --> 00:53:52,706
+$15 a month gets me all the music that
+
+1580
+00:53:49,347 --> 00:53:55,107
+there is? And just remember how weird
+
+1581
+00:53:52,706 --> 00:53:57,586
+Spotify seemed when it first turned up.
+
+1582
+00:53:55,106 --> 00:53:59,826
+And how your like default, your like
+
+1583
+00:53:57,586 --> 00:54:02,387
+instinctive reaction was like, wait, if
+
+1584
+00:53:59,827 --> 00:54:03,987
+I stop paying, I lose all my music. I'm
+
+1585
+00:54:02,387 --> 00:54:05,467
+not doing that. That's evil. Why would
+
+1586
+00:54:03,987 --> 00:54:07,706
+anyone do that? They want to steal my
+
+1587
+00:54:05,467 --> 00:54:09,067
+music. They want to own me and own my
+
+1588
+00:54:07,706 --> 00:54:10,706
+music and then if I stop giving them
+
+1589
+00:54:09,067 --> 00:54:13,106
+money, I've lost all my music. And it
+
+1590
+00:54:10,706 --> 00:54:15,146
+took like a while to realize, no, what's
+
+1591
+00:54:13,106 --> 00:54:18,626
+actually happening here is they're
+
+1592
+00:54:15,146 --> 00:54:20,146
+giving you all the music that there is.
+
+1593
+00:54:18,626 --> 00:54:23,226
+And you sort of have to let go of the
+
+1594
+00:54:20,146 --> 00:54:24,786
+old thing and embrace this new question
+
+1595
+00:54:23,226 --> 00:54:27,106
+that you couldn't have asked before that
+
+1596
+00:54:24,786 --> 00:54:28,706
+sounds really weird and crazy and
+
+1597
+00:54:27,106 --> 00:54:30,106
+unlocks a completely different way of
+
+1598
+00:54:28,706 --> 00:54:31,186
+thinking about it.
+
+1599
+00:54:30,106 --> 00:54:32,786
+It's, you know, it's kind of like, you
+
+1600
+00:54:31,186 --> 00:54:34,306
+know, our Salesforce comparison, instead
+
+1601
+00:54:32,786 --> 00:54:35,786
+of running the query, just ask the
+
+1602
+00:54:34,306 --> 00:54:37,866
+model, who should I call? And you kind
+
+1603
+00:54:35,786 --> 00:54:40,426
+of have to let go of thinking, yes, but
+
+1604
+00:54:37,867 --> 00:54:41,947
+the query would have shown me 700 rows
+
+1605
+00:54:40,427 --> 00:54:44,747
+and I would know they were the right 700
+
+1606
+00:54:41,947 --> 00:54:45,867
+rows. But no, you just know that it had
+
+1607
+00:54:44,746 --> 00:54:48,346
+answered your query. You wouldn't know
+
+1608
+00:54:45,867 --> 00:54:50,906
+if your query was right. And this the
+
+1609
+00:54:48,347 --> 00:54:52,787
+new way of doing it is better, but
+
+1610
+00:54:50,905 --> 00:54:54,467
+you're going to have to get used to it
+
+1611
+00:54:52,786 --> 00:54:55,866
+and work out what that is and how that
+
+1612
+00:54:54,467 --> 00:54:57,467
+gets built first.
+
+1613
+00:54:55,867 --> 00:54:59,227
+It isn't just going to happen. Someone
+
+1614
+00:54:57,467 --> 00:55:00,947
+has to create that. Someone had to
+
+1615
+00:54:59,226 --> 00:55:02,987
+invent Spotify, like a wild crazy
+
+1616
+00:55:00,947 --> 00:55:04,267
+Swedish guy with no hair had to invent
+
+1617
+00:55:02,987 --> 00:55:06,067
+Spotify.
+
+1618
+00:55:04,266 --> 00:55:07,367
+>> And now people are sharing their end of
+
+1619
+00:55:06,067 --> 00:55:08,288
+year genres.
+
+1620
+00:55:07,367 --> 00:55:10,688
+>> Yeah. Yeah.
+
+1621
+00:55:08,288 --> 00:55:12,407
+>> where that would have been weird and
+
+1622
+00:55:10,688 --> 00:55:14,608
+impossible and creepy all at the same
+
+1623
+00:55:12,407 --> 00:55:16,168
+time 10 years ago. Uh it's fascinating.
+
+1624
+00:55:14,608 --> 00:55:18,088
+>> Yeah. I think it's a good place to to
+
+1625
+00:55:16,168 --> 00:55:19,288
+wrap, no pun intended, [laughter] about
+
+1626
+00:55:18,088 --> 00:55:20,807
+the Spotify wrap.
+
+1627
+00:55:19,288 --> 00:55:22,608
+Benedict, uh another excellent
+
+1628
+00:55:20,807 --> 00:55:23,807
+presentation. Uh we'll have to have you
+
+1629
+00:55:22,608 --> 00:55:25,128
+back for the next one. Thank you so much
+
+1630
+00:55:23,807 --> 00:55:27,847
+for for coming on the podcast.
+
+1631
+00:55:25,128 --> 00:55:27,847
+>> Thank you. Thanks a lot.
