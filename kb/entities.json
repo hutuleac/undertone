@@ -611,6 +611,7 @@
   "jacob-coxon": {"name": "Jacob Coxon", "ticker": null, "kind": "person", "aliases": []},
   "jacob-this-week-in-startups": {"name": "Jacob @ This Week in Startups", "ticker": null, "kind": "person", "aliases": []},
   "jacobs": {"name": "Jacobs", "ticker": "J", "kind": "company", "aliases": ["jacobs (j)"]},
+  "james-currier": {"name": "James Currier", "ticker": null, "kind": "person", "aliases": []},
   "james-jo-bhakdi": {"name": "James @ Jo Bhakdi", "ticker": null, "kind": "person", "aliases": []},
   "james-manyika": {"name": "James Manyika", "ticker": null, "kind": "person", "aliases": []},
   "jane-street": {"name": "Jane Street", "ticker": null, "kind": "company", "aliases": []},
