@@ -1,0 +1,5627 @@
+1
+00:00:00,159 --> 00:00:03,480
+The fact that we all can create doesn't
+
+2
+00:00:02,200 --> 00:00:03,799
+mean that we all can create amazing
+
+3
+00:00:03,480 --> 00:00:05,078
+stuff.
+
+4
+00:00:03,798 --> 00:00:06,519
+>> With you can code everything, we're
+
+5
+00:00:05,078 --> 00:00:08,478
+getting kind of product slop in our
+
+6
+00:00:06,519 --> 00:00:09,800
+products. I think that taste is really
+
+7
+00:00:08,478 --> 00:00:11,478
+important. You've built great teams at
+
+8
+00:00:09,800 --> 00:00:12,118
+Google, you built incredible teams at
+
+9
+00:00:11,478 --> 00:00:14,078
+Roblox.
+
+10
+00:00:12,118 --> 00:00:16,399
+>> You got to develop the confidence to
+
+11
+00:00:14,079 --> 00:00:18,359
+trust your intuition. One of the biggest
+
+12
+00:00:16,399 --> 00:00:20,719
+roles of a product manager is to
+
+13
+00:00:18,359 --> 00:00:21,839
+anticipate what's going to happen based
+
+14
+00:00:20,719 --> 00:00:23,440
+on the decisions that you make.
+
+15
+00:00:21,839 --> 00:00:25,359
+>> I want to go back to like Xbox. You were
+
+16
+00:00:23,440 --> 00:00:26,839
+working on this thing, one versus 100.
+
+17
+00:00:25,359 --> 00:00:29,119
+It was like a live game show.
+
+18
+00:00:26,839 --> 00:00:30,958
+>> People thought I was crazy, and I did
+
+19
+00:00:29,120 --> 00:00:33,158
+feel that there was something powerful
+
+20
+00:00:30,958 --> 00:00:34,959
+when everybody [music] comes together
+
+21
+00:00:33,158 --> 00:00:36,638
+for an event. I think Jimmy Fallon gave
+
+22
+00:00:34,959 --> 00:00:37,720
+us a call to the show and said, you guys
+
+23
+00:00:36,639 --> 00:00:39,679
+are ahead of your time.
+
+24
+00:00:37,719 --> 00:00:40,839
+>> You were at Google very early working on
+
+25
+00:00:39,679 --> 00:00:42,519
+Google Assistant. I used to remember
+
+26
+00:00:40,840 --> 00:00:45,639
+coming to visit your office, and I feel
+
+27
+00:00:42,520 --> 00:00:47,000
+like those were so early and close to
+
+28
+00:00:45,639 --> 00:00:47,880
+right. Then all of a sudden, ChatGPT
+
+29
+00:00:47,000 --> 00:00:49,798
+comes out and you're like, oh, that
+
+30
+00:00:47,880 --> 00:00:51,240
+feels like it. Like, what do you think
+
+31
+00:00:49,798 --> 00:00:52,079
+we could have done differently? And what
+
+32
+00:00:51,240 --> 00:00:54,359
+do people really want?
+
+33
+00:00:52,079 --> 00:00:56,598
+>> Every vertical in some way, as we know,
+
+34
+00:00:54,359 --> 00:00:56,598
+can be
+
+35
+00:00:57,798 --> 00:01:01,039
+>> Hey, I'm Josh Elman, and I'm super
+
+36
+00:00:59,039 --> 00:01:03,000
+excited to be here with my friend Manuel
+
+37
+00:01:01,039 --> 00:01:04,638
+Bronstein. We've met, gosh, well over a
+
+38
+00:01:03,000 --> 00:01:06,638
+decade ago. I think we've really been
+
+39
+00:01:04,638 --> 00:01:08,838
+fellow travelers through this industry.
+
+40
+00:01:06,638 --> 00:01:13,000
+You know, you got to work at places like
+
+41
+00:01:08,838 --> 00:01:14,599
+Zynga and Xbox and Roblox and gaming.
+
+42
+00:01:13,000 --> 00:01:16,719
+You worked on Google Assistant and
+
+43
+00:01:14,599 --> 00:01:18,639
+YouTube in media. You're now on the
+
+44
+00:01:16,719 --> 00:01:21,918
+board of companies like the Match Group
+
+45
+00:01:18,638 --> 00:01:23,518
+and New York Times. Like this has just
+
+46
+00:01:21,918 --> 00:01:25,738
+been like such an incredible run of all
+
+47
+00:01:23,519 --> 00:01:27,219
+these things that I still use every day.
+
+48
+00:01:25,739 --> 00:01:28,819
+But everybody's talking about now feels
+
+49
+00:01:27,219 --> 00:01:30,179
+different. And how do you think about
+
+50
+00:01:28,819 --> 00:01:32,418
+this with all the stuff you've worked
+
+51
+00:01:30,180 --> 00:01:33,260
+on? What feels so exciting and different
+
+52
+00:01:32,418 --> 00:01:35,698
+right now?
+
+53
+00:01:33,260 --> 00:01:38,620
+>> I mean, it's it's been fun and it's been
+
+54
+00:01:35,698 --> 00:01:40,579
+amazing to be through all these years
+
+55
+00:01:38,620 --> 00:01:41,819
+sharing ideas with you, Josh.
+
+56
+00:01:40,579 --> 00:01:43,099
+Look, like everything, there are things
+
+57
+00:01:41,819 --> 00:01:44,778
+that are the same and there are things
+
+58
+00:01:43,099 --> 00:01:46,338
+that are different. And you've been
+
+59
+00:01:44,778 --> 00:01:48,018
+there, right? Every time what it's
+
+60
+00:01:46,338 --> 00:01:50,778
+defined as a new platform, as a new
+
+61
+00:01:48,019 --> 00:01:52,980
+environment to create and distribute has
+
+62
+00:01:50,778 --> 00:01:55,338
+emerged, there's so much opportunity for
+
+63
+00:01:52,980 --> 00:01:57,739
+something new. So we're all we have seen
+
+64
+00:01:55,338 --> 00:01:59,572
+it maybe three generations of this, so
+
+65
+00:01:57,739 --> 00:02:02,052
+we're all get excited when we see a new
+
+66
+00:01:59,572 --> 00:02:03,731
+and a new one that it's this massive.
+
+67
+00:02:02,052 --> 00:02:06,212
+Look, there there's the obvious part
+
+68
+00:02:03,731 --> 00:02:08,730
+which is it's getting a lot easier to
+
+69
+00:02:06,212 --> 00:02:09,991
+build. Uh almost anybody can build. You
+
+70
+00:02:08,730 --> 00:02:10,412
+just need to have the desire.
+
+71
+00:02:09,991 --> 00:02:13,051
+>> Yeah.
+
+72
+00:02:10,412 --> 00:02:15,572
+>> It's getting faster, cheaper, smaller
+
+73
+00:02:13,051 --> 00:02:18,292
+team. So that all creates a lot of
+
+74
+00:02:15,572 --> 00:02:21,491
+opportunity, right? I think that now you
+
+75
+00:02:18,292 --> 00:02:23,292
+can start thinking about products with
+
+76
+00:02:21,491 --> 00:02:25,611
+two elements that maybe people didn't
+
+77
+00:02:23,292 --> 00:02:28,051
+think about before, which is embedding
+
+78
+00:02:25,611 --> 00:02:29,572
+creation into the product and embedding
+
+79
+00:02:28,051 --> 00:02:30,971
+intelligence into the product, right?
+
+80
+00:02:29,572 --> 00:02:33,171
+There might have been forks of that
+
+81
+00:02:30,972 --> 00:02:34,652
+before, but now it's really there,
+
+82
+00:02:33,171 --> 00:02:37,171
+right? You can you can really think
+
+83
+00:02:34,651 --> 00:02:38,851
+about what is the creation track of this
+
+84
+00:02:37,171 --> 00:02:40,032
+idea? What is the intelligence track of
+
+85
+00:02:38,852 --> 00:02:41,872
+this idea?
+
+86
+00:02:40,032 --> 00:02:44,231
+And then of course, look, the interface
+
+87
+00:02:41,872 --> 00:02:46,112
+change a little bit. Uh it's more
+
+88
+00:02:44,231 --> 00:02:49,032
+multi-modal now. There's a combination
+
+89
+00:02:46,111 --> 00:02:51,711
+of speech, text, voice, touch. I mean, I
+
+90
+00:02:49,032 --> 00:02:53,832
+think that there's even opportunities. I
+
+91
+00:02:51,711 --> 00:02:56,311
+uh Google just introduced I think the
+
+92
+00:02:53,831 --> 00:02:58,192
+the latest version of uh image creation
+
+93
+00:02:56,312 --> 00:02:59,712
+and you know, one of the things that I
+
+94
+00:02:58,192 --> 00:03:03,391
+always struggle with and now they're
+
+95
+00:02:59,711 --> 00:03:04,391
+fixing is that describing image editing
+
+96
+00:03:03,391 --> 00:03:05,871
+is painful.
+
+97
+00:03:04,391 --> 00:03:07,871
+When you can actually touch the picture
+
+98
+00:03:05,872 --> 00:03:09,672
+and say remove this, which now is the
+
+99
+00:03:07,872 --> 00:03:11,312
+multimodality, I think there's going to
+
+100
+00:03:09,671 --> 00:03:11,752
+be a lot more opportunity with that as
+
+101
+00:03:11,312 --> 00:03:12,712
+well.
+
+102
+00:03:11,752 --> 00:03:15,472
+>> Yeah, I mean there's so much
+
+103
+00:03:12,711 --> 00:03:16,951
+intelligence, creativity, creation
+
+104
+00:03:15,472 --> 00:03:18,352
+coming into everything. But I actually
+
+105
+00:03:16,951 --> 00:03:19,512
+want to go back in history and like
+
+106
+00:03:18,352 --> 00:03:21,192
+let's talk about games a little bit
+
+107
+00:03:19,512 --> 00:03:23,271
+because you've had such an incredible
+
+108
+00:03:21,192 --> 00:03:25,032
+career building these incredible games
+
+109
+00:03:23,271 --> 00:03:26,951
+and gaming platforms. But I want to go
+
+110
+00:03:25,032 --> 00:03:28,892
+back to like Xbox. Like you were working
+
+111
+00:03:26,951 --> 00:03:30,371
+on this thing, one versus 100. It was
+
+112
+00:03:28,891 --> 00:03:32,412
+like a live game show and it was this
+
+113
+00:03:30,372 --> 00:03:34,172
+idea that like from our living rooms,
+
+114
+00:03:32,412 --> 00:03:36,451
+we're going to participate with each
+
+115
+00:03:34,171 --> 00:03:38,532
+other. Like what what do you see there
+
+116
+00:03:36,451 --> 00:03:40,292
+as like you can't even trying to just do
+
+117
+00:03:38,532 --> 00:03:41,572
+interesting things on the Xbox and
+
+118
+00:03:40,292 --> 00:03:42,652
+pushing stuff. And I know they're kind
+
+119
+00:03:41,572 --> 00:03:43,132
+of back at their own moment of
+
+120
+00:03:42,651 --> 00:03:44,851
+innovation.
+
+121
+00:03:43,132 --> 00:03:47,012
+>> Yeah, look, yeah, you're putting a smile
+
+122
+00:03:44,852 --> 00:03:50,212
+on my face. The the memories of uh of
+
+123
+00:03:47,012 --> 00:03:52,731
+that project are amazing. We at the
+
+124
+00:03:50,211 --> 00:03:55,931
+time, and I think this was back 2007,
+
+125
+00:03:52,731 --> 00:03:58,731
+2008 in context, we we push a lot of
+
+126
+00:03:55,931 --> 00:04:01,371
+things, right? Like uh there was no
+
+127
+00:03:58,731 --> 00:04:02,873
+games as a service on a gaming console
+
+128
+00:04:01,372 --> 00:04:06,034
+before. They everything need to be
+
+129
+00:04:02,873 --> 00:04:08,313
+signed for a security purpose. Uh, we
+
+130
+00:04:06,033 --> 00:04:10,513
+implemented the idea that you could, uh,
+
+131
+00:04:08,313 --> 00:04:12,274
+what what's called today live ops, that
+
+132
+00:04:10,514 --> 00:04:13,874
+you were improving the game every day or
+
+133
+00:04:12,274 --> 00:04:15,913
+every week so that the audience kept
+
+134
+00:04:13,873 --> 00:04:18,394
+coming back. That was completely novel
+
+135
+00:04:15,913 --> 00:04:20,353
+in the industry. We took a step back and
+
+136
+00:04:18,394 --> 00:04:21,992
+and at the time Xbox was known as a
+
+137
+00:04:20,353 --> 00:04:22,274
+hardcore gaming console.
+
+138
+00:04:21,992 --> 00:04:24,074
+>> Yeah.
+
+139
+00:04:22,274 --> 00:04:26,473
+>> And we wanted to broaden the appeal of
+
+140
+00:04:24,074 --> 00:04:29,314
+the console. So
+
+141
+00:04:26,473 --> 00:04:30,593
+go back in time, 2008, 2009, game shows
+
+142
+00:04:29,314 --> 00:04:32,593
+were huge. Who Wants to Be a
+
+143
+00:04:30,593 --> 00:04:36,233
+Millionaire, I think was top. Uh,
+
+144
+00:04:32,593 --> 00:04:37,873
+reality TV was huge. And I just observed
+
+145
+00:04:36,233 --> 00:04:40,913
+that a lot of people were watching this
+
+146
+00:04:37,874 --> 00:04:42,434
+content on TV and
+
+147
+00:04:40,913 --> 00:04:44,873
+these things fell in some ways like
+
+148
+00:04:42,434 --> 00:04:47,034
+games, but they were not gamers. They
+
+149
+00:04:44,874 --> 00:04:48,474
+would never define themselves as gamers.
+
+150
+00:04:47,033 --> 00:04:49,473
+Yet if you ask anybody who watched Who
+
+151
+00:04:48,473 --> 00:04:50,913
+Wants to Be a Millionaire, would you
+
+152
+00:04:49,473 --> 00:04:52,433
+want to participate in it? Everybody
+
+153
+00:04:50,913 --> 00:04:54,634
+would raise their hands. Yes, I yell the
+
+154
+00:04:52,434 --> 00:04:56,274
+answer to the TV when it happens. So we
+
+155
+00:04:54,634 --> 00:04:58,394
+took those insights and we said, what if
+
+156
+00:04:56,274 --> 00:05:02,473
+we build a service that takes the best
+
+157
+00:04:58,394 --> 00:05:04,033
+elements of production of TV and blends
+
+158
+00:05:02,473 --> 00:05:05,753
+it with interactivity?
+
+159
+00:05:04,033 --> 00:05:07,113
+And let's push the boundary once more
+
+160
+00:05:05,754 --> 00:05:09,153
+and let's say, and let's make it
+
+161
+00:05:07,113 --> 00:05:10,873
+schedule and social, right? People
+
+162
+00:05:09,153 --> 00:05:12,553
+thought I was crazy. Why are you going
+
+163
+00:05:10,874 --> 00:05:14,914
+to do something schedule when when
+
+164
+00:05:12,553 --> 00:05:15,793
+everybody can come whenever they want to
+
+165
+00:05:14,913 --> 00:05:17,913
+play?
+
+166
+00:05:15,793 --> 00:05:20,954
+And I did feel that there was something
+
+167
+00:05:17,913 --> 00:05:22,713
+powerful when everybody comes together
+
+168
+00:05:20,954 --> 00:05:24,514
+for an event. And and we see this in
+
+169
+00:05:22,713 --> 00:05:26,934
+real life. You see this in concerts, you
+
+170
+00:05:24,514 --> 00:05:28,894
+see this in live sports. So why not
+
+171
+00:05:26,934 --> 00:05:31,694
+bring that to gaming? So we decided to
+
+172
+00:05:28,894 --> 00:05:33,774
+schedule this game to happen live every
+
+173
+00:05:31,694 --> 00:05:35,734
+Friday and Saturday night. We used data
+
+174
+00:05:33,774 --> 00:05:39,014
+to know when the Xbox community was
+
+175
+00:05:35,733 --> 00:05:42,053
+online and brought a live host, uh,
+
+176
+00:05:39,014 --> 00:05:45,093
+added real prices and made it feel like
+
+177
+00:05:42,053 --> 00:05:47,613
+a true game show night with your avatar
+
+178
+00:05:45,093 --> 00:05:50,533
+participating. It was fantastic. We had
+
+179
+00:05:47,613 --> 00:05:52,733
+such a blast building that. Uh, uh, we
+
+180
+00:05:50,533 --> 00:05:54,694
+have good memories. I I think Jimmy
+
+181
+00:05:52,733 --> 00:05:56,253
+Fallon gave us a call to the show and
+
+182
+00:05:54,694 --> 00:05:58,614
+said, you guys are ahead of your time.
+
+183
+00:05:56,254 --> 00:06:00,854
+And and it was a it was a moment of of
+
+184
+00:05:58,613 --> 00:06:02,693
+of pride because we we really invented
+
+185
+00:06:00,853 --> 00:06:03,533
+something new at the time and it was
+
+186
+00:06:02,694 --> 00:06:04,975
+super fun to build.
+
+187
+00:06:03,533 --> 00:06:07,295
+>> Yeah, and I remember those things come
+
+188
+00:06:04,975 --> 00:06:09,655
+>> time and again. There was HQ Trivia had
+
+189
+00:06:07,295 --> 00:06:10,855
+a very similar kind of moment in time.
+
+190
+00:06:09,654 --> 00:06:13,174
+There's one I've been trying called
+
+191
+00:06:10,855 --> 00:06:14,095
+Savvy right now that kind of is still in
+
+192
+00:06:13,175 --> 00:06:15,694
+that same
+
+193
+00:06:14,095 --> 00:06:17,655
+same zone. Okay, so you're doing this
+
+194
+00:06:15,694 --> 00:06:19,694
+work at Xbox, and at the same time, the
+
+195
+00:06:17,654 --> 00:06:22,094
+iPhone's coming out. Mobile gaming,
+
+196
+00:06:19,694 --> 00:06:23,534
+social gaming were blowing up. Kind of
+
+197
+00:06:22,095 --> 00:06:26,535
+what did you see and what prompted you
+
+198
+00:06:23,535 --> 00:06:27,495
+to actually leave Microsoft and go jump
+
+199
+00:06:26,535 --> 00:06:29,814
+into that revolution?
+
+200
+00:06:27,495 --> 00:06:31,495
+>> It's crazy how, again, in hindsight, you
+
+201
+00:06:29,814 --> 00:06:34,055
+can connect the dots. But as I
+
+202
+00:06:31,495 --> 00:06:36,055
+mentioned, when we built One versus 100,
+
+203
+00:06:34,055 --> 00:06:38,134
+we were running it as a service, which
+
+204
+00:06:36,055 --> 00:06:40,375
+meant that I was looking at the metrics
+
+205
+00:06:38,134 --> 00:06:42,214
+of the game every day and figuring out
+
+206
+00:06:40,375 --> 00:06:44,154
+what I needed to do to bring more
+
+207
+00:06:42,214 --> 00:06:45,354
+audience the day later. That was not
+
+208
+00:06:44,154 --> 00:06:47,154
+traditionally in the gaming industry. In
+
+209
+00:06:45,355 --> 00:06:49,035
+the gaming industry, you bought a game
+
+210
+00:06:47,154 --> 00:06:51,074
+for 60 bucks. Maybe you got some
+
+211
+00:06:49,035 --> 00:06:53,035
+downloadable content, but if you play
+
+212
+00:06:51,074 --> 00:06:54,914
+100 times or 20 times, it didn't matter.
+
+213
+00:06:53,035 --> 00:06:57,314
+You already spent the money.
+
+214
+00:06:54,915 --> 00:06:59,955
+It turned out that social gaming was
+
+215
+00:06:57,314 --> 00:07:02,435
+beginning to behave in the same way. So
+
+216
+00:06:59,954 --> 00:07:04,675
+there was a lot of data driven analytics
+
+217
+00:07:02,435 --> 00:07:06,754
+behind social games. Uh, it started on
+
+218
+00:07:04,675 --> 00:07:08,754
+the web, started on Facebook, right?
+
+219
+00:07:06,754 --> 00:07:10,915
+And you realized that these people were
+
+220
+00:07:08,754 --> 00:07:12,754
+building games and they were using data
+
+221
+00:07:10,915 --> 00:07:14,795
+to see what's the next feature that I
+
+222
+00:07:12,754 --> 00:07:15,995
+need to bring? How do I grow engagement?
+
+223
+00:07:14,795 --> 00:07:17,835
+And how do I continue to bring an
+
+224
+00:07:15,995 --> 00:07:20,035
+audience back? So those ideas
+
+225
+00:07:17,834 --> 00:07:22,154
+immediately resonated with me. The pace
+
+226
+00:07:20,035 --> 00:07:23,675
+and the velocity compared to, you know,
+
+227
+00:07:22,154 --> 00:07:24,914
+what it took to build a console first,
+
+228
+00:07:23,675 --> 00:07:26,194
+what it take to build a console, but
+
+229
+00:07:24,915 --> 00:07:28,355
+then what it takes to build a console
+
+230
+00:07:26,194 --> 00:07:31,194
+game and release it versus weekly
+
+231
+00:07:28,355 --> 00:07:33,415
+releases and measuring the day later was
+
+232
+00:07:31,194 --> 00:07:35,454
+super appealing. So, you know, connected
+
+233
+00:07:33,415 --> 00:07:36,935
+with folks at uh the the top companies
+
+234
+00:07:35,454 --> 00:07:39,654
+at the time, I think were Zinga,
+
+235
+00:07:36,935 --> 00:07:41,415
+Playdom, and others. And ended up
+
+236
+00:07:39,654 --> 00:07:43,934
+finding a good connection with the Zinga
+
+237
+00:07:41,415 --> 00:07:46,175
+team and decided to move from Seattle to
+
+238
+00:07:43,935 --> 00:07:48,694
+the Bay Area. I wanted to be here and
+
+239
+00:07:46,175 --> 00:07:49,735
+and started working on Zinga Poker was
+
+240
+00:07:48,694 --> 00:07:52,814
+my first stop.
+
+241
+00:07:49,735 --> 00:07:54,254
+>> Oh, wow. So it's hard to think about
+
+242
+00:07:52,814 --> 00:07:56,175
+this world of games being this like
+
+243
+00:07:54,254 --> 00:07:57,935
+isolated package things because we all
+
+244
+00:07:56,175 --> 00:07:59,694
+take it for granted now. There's so many
+
+245
+00:07:57,935 --> 00:08:01,375
+games um that are just, you know, these
+
+246
+00:07:59,694 --> 00:08:03,175
+services and that they grow. But when
+
+247
+00:08:01,375 --> 00:08:04,735
+games were first coming on the phones,
+
+248
+00:08:03,175 --> 00:08:06,694
+like what was different there and how
+
+249
+00:08:04,735 --> 00:08:08,254
+did you have to think about making these
+
+250
+00:08:06,694 --> 00:08:09,896
+things work on the phone?
+
+251
+00:08:08,254 --> 00:08:12,016
+And like, you know, is there stuff that
+
+252
+00:08:09,896 --> 00:08:13,257
+you think is still just as relevant or
+
+253
+00:08:12,016 --> 00:08:14,976
+has it changed a lot since then?
+
+254
+00:08:13,257 --> 00:08:16,656
+>> Yeah. I mean, look, the phone the phone
+
+255
+00:08:14,976 --> 00:08:18,496
+added multiple things, right? There
+
+256
+00:08:16,656 --> 00:08:20,137
+there was this idea that, I mean, many
+
+257
+00:08:18,497 --> 00:08:22,537
+of these games became free to download,
+
+258
+00:08:20,137 --> 00:08:23,817
+so you didn't need to pay upfront. That
+
+259
+00:08:22,536 --> 00:08:26,056
+was already something that we were
+
+260
+00:08:23,817 --> 00:08:27,497
+seeing on the web, but but clearly the
+
+261
+00:08:26,057 --> 00:08:29,977
+phone amplified it.
+
+262
+00:08:27,497 --> 00:08:32,736
+Uh a lot more people had access to game.
+
+263
+00:08:29,976 --> 00:08:33,297
+People who didn't consider themselves
+
+264
+00:08:32,736 --> 00:08:34,177
+gamers
+
+265
+00:08:33,297 --> 00:08:35,817
+>> Yeah.
+
+266
+00:08:34,177 --> 00:08:37,057
+>> uh started playing games. And by the
+
+267
+00:08:35,817 --> 00:08:38,856
+way, it's funny. You still ask those
+
+268
+00:08:37,057 --> 00:08:39,997
+people if you're a gamer and they will
+
+269
+00:08:38,856 --> 00:08:41,241
+say no way.
+
+270
+00:08:39,996 --> 00:08:42,529
+Yet they play every day. They may play
+
+271
+00:08:41,241 --> 00:08:43,775
+Candy Crush, they may play Wordle, they
+
+272
+00:08:42,529 --> 00:08:46,896
+may play something else, but they are
+
+273
+00:08:43,775 --> 00:08:46,896
+not saying that they're a gamer. So
+
+274
+00:08:47,397 --> 00:08:51,757
+the phone enabled the opportunity to
+
+275
+00:08:49,756 --> 00:08:53,076
+reach a lot a bigger audience, a
+
+276
+00:08:51,756 --> 00:08:54,876
+worldwide audience. Not everybody had a
+
+277
+00:08:53,076 --> 00:08:57,277
+PC, not everybody had a console. Almost
+
+278
+00:08:54,876 --> 00:09:00,476
+everybody had a phone nowadays.
+
+279
+00:08:57,277 --> 00:09:02,637
+Uh they immediately of the download, the
+
+280
+00:09:00,476 --> 00:09:04,516
+ability to start playing for free, and
+
+281
+00:09:02,636 --> 00:09:06,636
+more importantly and conveniently,
+
+282
+00:09:04,517 --> 00:09:08,677
+playing anywhere, right? I'm on the bus,
+
+283
+00:09:06,636 --> 00:09:10,656
+I'm on the train, I'm I'm waiting on
+
+284
+00:09:08,677 --> 00:09:12,336
+Starbucks line for coffee.
+
+285
+00:09:10,657 --> 00:09:17,937
+So now you needed to think about games
+
+286
+00:09:12,336 --> 00:09:20,096
+in micro delivering goodness in small uh
+
+287
+00:09:17,937 --> 00:09:22,657
+chunks of time, right? What is a
+
+288
+00:09:20,096 --> 00:09:25,136
+successful and a satisfying game session
+
+289
+00:09:22,657 --> 00:09:27,297
+that lasts a minute, two minutes, 5
+
+290
+00:09:25,136 --> 00:09:29,416
+minutes versus maybe an hour sitting in
+
+291
+00:09:27,297 --> 00:09:31,137
+front of a console? And that, you know,
+
+292
+00:09:29,417 --> 00:09:32,297
+inspired a little bit of the design and
+
+293
+00:09:31,136 --> 00:09:33,816
+then, of course, you had the touch
+
+294
+00:09:32,297 --> 00:09:36,576
+screen, which also created noble
+
+295
+00:09:33,817 --> 00:09:38,736
+opportunities. I mean, a a game like Cut
+
+296
+00:09:36,576 --> 00:09:40,777
+the Rope wouldn't exist if you didn't
+
+297
+00:09:38,736 --> 00:09:42,776
+were doing something with your hand that
+
+298
+00:09:40,777 --> 00:09:44,777
+that resemble that. So so I think that
+
+299
+00:09:42,777 --> 00:09:47,697
+it it it created opportunities in
+
+300
+00:09:44,777 --> 00:09:50,336
+distribution, in bite size gaming, in
+
+301
+00:09:47,697 --> 00:09:51,336
+new interface and and a broader audience
+
+302
+00:09:50,336 --> 00:09:52,817
+to reach.
+
+303
+00:09:51,336 --> 00:09:54,557
+>> No, I think that's I think it's just
+
+304
+00:09:52,817 --> 00:09:56,197
+been such a we just take it for granted
+
+305
+00:09:54,557 --> 00:09:57,956
+now and I mean, you can just pay on your
+
+306
+00:09:56,197 --> 00:09:59,517
+phone and you download for free and you
+
+307
+00:09:57,956 --> 00:10:01,516
+you play in the game. But you talk about
+
+308
+00:09:59,517 --> 00:10:03,157
+these kind of gamers versus non gamers.
+
+309
+00:10:01,517 --> 00:10:05,637
+And I've seen games show up in places
+
+310
+00:10:03,157 --> 00:10:06,797
+like, you know, New York Times has a big
+
+311
+00:10:05,636 --> 00:10:09,156
+gaming business.
+
+312
+00:10:06,797 --> 00:10:10,697
+LinkedIn has games. Like so how do you
+
+313
+00:10:09,157 --> 00:10:12,858
+think about the world of games now? And
+
+314
+00:10:10,697 --> 00:10:14,217
+talk about the whole spectrum from the
+
+315
+00:10:12,857 --> 00:10:16,697
+the people who consider themselves
+
+316
+00:10:14,217 --> 00:10:18,457
+gamers through these games that we're
+
+317
+00:10:16,697 --> 00:10:20,217
+just playing every day and these, you
+
+318
+00:10:18,457 --> 00:10:21,137
+know, almost, you know, professional
+
+319
+00:10:20,217 --> 00:10:22,857
+platforms.
+
+320
+00:10:21,138 --> 00:10:26,498
+>> Yeah, look, I think I I'm going to
+
+321
+00:10:22,857 --> 00:10:29,937
+credit Mark Pincus of Zynga when he he
+
+322
+00:10:26,498 --> 00:10:32,018
+he talked about what are the verbs or
+
+323
+00:10:29,937 --> 00:10:35,138
+nouns that you want to own as a company
+
+324
+00:10:32,018 --> 00:10:37,138
+and play was one. The reality is that if
+
+325
+00:10:35,138 --> 00:10:39,298
+you think about play, it goes back in
+
+326
+00:10:37,138 --> 00:10:43,098
+ancient history. We have found ways to
+
+327
+00:10:39,298 --> 00:10:45,418
+play through our evolution, right? In
+
+328
+00:10:43,097 --> 00:10:48,617
+different forms. So I I think that most
+
+329
+00:10:45,418 --> 00:10:49,937
+people like and enjoy playing. That's
+
+330
+00:10:48,618 --> 00:10:51,458
+that's the reality.
+
+331
+00:10:49,937 --> 00:10:53,778
+And the definition and the breadth of
+
+332
+00:10:51,457 --> 00:10:55,617
+what play looks like today, it's it's
+
+333
+00:10:53,778 --> 00:10:57,457
+broad, but at the end of the day,
+
+334
+00:10:55,618 --> 00:10:59,778
+there's some objective, there's some
+
+335
+00:10:57,457 --> 00:11:01,097
+maybe competition or collaboration.
+
+336
+00:10:59,778 --> 00:11:03,858
+More often than not, you're doing it
+
+337
+00:11:01,097 --> 00:11:06,017
+with other people, right? So now the
+
+338
+00:11:03,857 --> 00:11:07,657
+second part is where there's community,
+
+339
+00:11:06,018 --> 00:11:11,298
+then there's the opportunity to add
+
+340
+00:11:07,658 --> 00:11:12,817
+play, right? If you are in in a product
+
+341
+00:11:11,298 --> 00:11:15,778
+like a chat group, maybe there's an
+
+342
+00:11:12,817 --> 00:11:17,977
+opportunity to add trivia or a quiz. If
+
+343
+00:11:15,778 --> 00:11:20,337
+you are all watching a live event on TV,
+
+344
+00:11:17,977 --> 00:11:22,777
+maybe you can add some predict to play.
+
+345
+00:11:20,337 --> 00:11:25,377
+Um if you're on LinkedIn, there might be
+
+346
+00:11:22,778 --> 00:11:29,337
+some thematic thing that makes sense to
+
+347
+00:11:25,378 --> 00:11:30,858
+play with a coworker, professional,
+
+348
+00:11:29,337 --> 00:11:31,997
+intellectual community, however you want
+
+349
+00:11:30,857 --> 00:11:33,637
+to define it.
+
+350
+00:11:31,998 --> 00:11:38,557
+I think that the important thing is not
+
+351
+00:11:33,638 --> 00:11:41,078
+that you uh randomly or or or in some
+
+352
+00:11:38,557 --> 00:11:42,957
+not thoughtful fashion, use latch games
+
+353
+00:11:41,077 --> 00:11:44,437
+into anywhere you're building.
+
+354
+00:11:42,957 --> 00:11:46,398
+But I think that if you're true to your
+
+355
+00:11:44,437 --> 00:11:48,837
+community, if you're true to the intent
+
+356
+00:11:46,398 --> 00:11:50,918
+of your product and to your brand, you
+
+357
+00:11:48,837 --> 00:11:52,918
+can actually create some form of
+
+358
+00:11:50,918 --> 00:11:55,437
+engagement that
+
+359
+00:11:52,918 --> 00:11:57,077
+that we would define as a game. And and
+
+360
+00:11:55,437 --> 00:11:59,117
+that's what you're seeing in the New
+
+361
+00:11:57,077 --> 00:12:00,398
+York Times that what's maybe what you're
+
+362
+00:11:59,118 --> 00:12:01,398
+seeing on LinkedIn, although I haven't
+
+363
+00:12:00,398 --> 00:12:02,598
+played there yet.
+
+364
+00:12:01,398 --> 00:12:03,957
+>> Oh, I play those every day.
+
+365
+00:12:02,597 --> 00:12:06,798
+>> Yeah, that's cool. That's that's
+
+366
+00:12:03,957 --> 00:12:08,398
+amazing. And and I presume that that's
+
+367
+00:12:06,798 --> 00:12:10,717
+something that you could see in
+
+368
+00:12:08,398 --> 00:12:11,878
+different types of communities uh as you
+
+369
+00:12:10,717 --> 00:12:12,658
+try to grow them.
+
+370
+00:12:11,878 --> 00:12:14,739
+>> No, I think that's
+
+371
+00:12:12,658 --> 00:12:16,178
+>> interesting as you talk about community
+
+372
+00:12:14,739 --> 00:12:17,859
+and games, and you've also spent a lot
+
+373
+00:12:16,178 --> 00:12:21,098
+of time in content with things like
+
+374
+00:12:17,859 --> 00:12:22,339
+YouTube and and, you know, other work
+
+375
+00:12:21,099 --> 00:12:24,019
+like that. How do you think about
+
+376
+00:12:22,339 --> 00:12:25,459
+community there? Is it kind of the same
+
+377
+00:12:24,019 --> 00:12:27,019
+type of thing or does it feel like a
+
+378
+00:12:25,458 --> 00:12:28,858
+different community? Cuz I think this
+
+379
+00:12:27,019 --> 00:12:30,499
+this idea, you know, we'll talk about AI
+
+380
+00:12:28,859 --> 00:12:31,778
+later, and as we think about AI,
+
+381
+00:12:30,499 --> 00:12:34,418
+everybody talks about, you know, is it
+
+382
+00:12:31,778 --> 00:12:36,538
+all just you and the intelligence now
+
+383
+00:12:34,418 --> 00:12:38,938
+and no longer you and other people? I
+
+384
+00:12:36,538 --> 00:12:40,578
+think people have been so important to
+
+385
+00:12:38,938 --> 00:12:44,058
+play and to places like content.
+
+386
+00:12:40,578 --> 00:12:46,178
+>> Yeah. Yeah, look, and now you made me uh
+
+387
+00:12:44,058 --> 00:12:49,578
+remember something back in the day when
+
+388
+00:12:46,178 --> 00:12:51,019
+I was at Xbox, uh little we know how big
+
+389
+00:12:49,578 --> 00:12:53,698
+Facebook was going to get, but but I
+
+390
+00:12:51,019 --> 00:12:55,558
+knew people uh uh that were beginning to
+
+391
+00:12:53,698 --> 00:12:58,958
+grow Facebook at the time.
+
+392
+00:12:55,558 --> 00:13:00,399
+And I remember flying from Seattle to to
+
+393
+00:12:58,958 --> 00:13:03,118
+the Bay Area and meeting with the team
+
+394
+00:13:00,399 --> 00:13:04,879
+and saying, hey, you guys have a
+
+395
+00:13:03,119 --> 00:13:06,199
+community of people. That's where I have
+
+396
+00:13:04,879 --> 00:13:08,038
+my friends.
+
+397
+00:13:06,198 --> 00:13:09,718
+I'm going to give you something that
+
+398
+00:13:08,038 --> 00:13:11,438
+they can do together. So it's kind of
+
+399
+00:13:09,719 --> 00:13:12,759
+like, hey, if you have the community,
+
+400
+00:13:11,438 --> 00:13:14,798
+play something that they can do
+
+401
+00:13:12,759 --> 00:13:16,599
+together. I mean, little I know I knew
+
+402
+00:13:14,798 --> 00:13:18,318
+that they were going to do what they did
+
+403
+00:13:16,599 --> 00:13:19,839
+and and grew a platform of of those
+
+404
+00:13:18,318 --> 00:13:22,158
+social casual games.
+
+405
+00:13:19,839 --> 00:13:24,999
+But the point was, look, whenever you
+
+406
+00:13:22,158 --> 00:13:26,399
+have a group of people, one of the
+
+407
+00:13:24,999 --> 00:13:28,158
+questions that you will ask yourself,
+
+408
+00:13:26,399 --> 00:13:30,798
+whether it's in a chat group or whether
+
+409
+00:13:28,158 --> 00:13:32,918
+it's in a in a large community like in
+
+410
+00:13:30,798 --> 00:13:34,119
+LinkedIn, is what are the things that
+
+411
+00:13:32,918 --> 00:13:34,598
+these people can do together?
+
+412
+00:13:34,119 --> 00:13:36,319
+>> Yeah.
+
+413
+00:13:34,599 --> 00:13:38,599
+>> And and one of those, as I mentioned, is
+
+414
+00:13:36,318 --> 00:13:40,639
+gaming and playing. Look, community,
+
+415
+00:13:38,599 --> 00:13:43,039
+community, it's interesting to think
+
+416
+00:13:40,639 --> 00:13:44,918
+about community when you build products,
+
+417
+00:13:43,038 --> 00:13:46,598
+right? When when I look at YouTube, when
+
+418
+00:13:44,918 --> 00:13:48,158
+I look at Roblox, we thought about the
+
+419
+00:13:46,599 --> 00:13:50,399
+community. I mean, that was the term,
+
+420
+00:13:48,158 --> 00:13:52,438
+right? We we still
+
+421
+00:13:50,399 --> 00:13:53,798
+talk about the Roblox community when
+
+422
+00:13:52,438 --> 00:13:56,519
+when we're in business. And when we
+
+423
+00:13:53,798 --> 00:13:58,558
+think about them, it's because they are
+
+424
+00:13:56,519 --> 00:14:00,798
+they are equally invested in your
+
+425
+00:13:58,558 --> 00:14:02,038
+product in some way, as a creator, as a
+
+426
+00:14:00,798 --> 00:14:03,318
+participant.
+
+427
+00:14:02,038 --> 00:14:05,678
+And and that creates a lot of
+
+428
+00:14:03,318 --> 00:14:07,278
+opportunity for
+
+429
+00:14:05,678 --> 00:14:09,078
+true
+
+430
+00:14:07,278 --> 00:14:11,038
+passionate people who will tell you
+
+431
+00:14:09,078 --> 00:14:13,198
+things about your product whether you
+
+432
+00:14:11,038 --> 00:14:15,540
+ask for them or not. And and and that's
+
+433
+00:14:13,198 --> 00:14:18,060
+good. I mean, you know, sometimes it it
+
+434
+00:14:15,541 --> 00:14:20,181
+has some challenges, but the reality is
+
+435
+00:14:18,061 --> 00:14:23,600
+that the the benefit is larger than any
+
+436
+00:14:20,181 --> 00:14:25,701
+challenge you present. And and
+
+437
+00:14:23,600 --> 00:14:29,100
+it's interesting how people get together
+
+438
+00:14:25,701 --> 00:14:31,380
+around common interests and
+
+439
+00:14:29,100 --> 00:14:33,821
+that in itself become a draw for more
+
+440
+00:14:31,380 --> 00:14:36,500
+people to come. So in many products you
+
+441
+00:14:33,821 --> 00:14:38,021
+say, you may come for the content, but
+
+442
+00:14:36,500 --> 00:14:39,780
+you'll stay for the community or you may
+
+443
+00:14:38,020 --> 00:14:41,860
+come for the games, I you stay for the
+
+444
+00:14:39,780 --> 00:14:44,540
+community. If I use Roblox as an
+
+445
+00:14:41,860 --> 00:14:46,660
+example, you know, when you ask someone,
+
+446
+00:14:44,541 --> 00:14:48,341
+sometimes the game is in the background
+
+447
+00:14:46,660 --> 00:14:50,900
+and what they're really there is a
+
+448
+00:14:48,341 --> 00:14:52,941
+continuation of their recess with their
+
+449
+00:14:50,900 --> 00:14:55,260
+friends, but now at home, right?
+
+450
+00:14:52,941 --> 00:14:56,581
+Uh during the pandemic, uh when my kids
+
+451
+00:14:55,260 --> 00:14:58,380
+were playing video games, you know, as
+
+452
+00:14:56,581 --> 00:15:00,901
+any parent, I was like, hey, is it too
+
+453
+00:14:58,380 --> 00:15:03,060
+much screen time or not? But the crazy
+
+454
+00:15:00,900 --> 00:15:04,380
+thing is that every time I ask them,
+
+455
+00:15:03,061 --> 00:15:06,341
+hey, what are you up to? What are you
+
+456
+00:15:04,380 --> 00:15:07,980
+doing? The answer was not I'm playing
+
+457
+00:15:06,341 --> 00:15:10,061
+games. The answer is I'm hanging out
+
+458
+00:15:07,980 --> 00:15:12,461
+with my friends. They just found another
+
+459
+00:15:10,061 --> 00:15:13,221
+way to hang out with them through play
+
+460
+00:15:12,461 --> 00:15:14,581
+at that point.
+
+461
+00:15:13,221 --> 00:15:16,780
+>> No, I think it's really interesting
+
+462
+00:15:14,581 --> 00:15:18,301
+about play and content and watching
+
+463
+00:15:16,780 --> 00:15:20,420
+really bringing us together. And as
+
+464
+00:15:18,301 --> 00:15:22,501
+you've talked about Roblox and YouTube,
+
+465
+00:15:20,421 --> 00:15:24,381
+you know, these are platforms that had a
+
+466
+00:15:22,500 --> 00:15:26,821
+very small set of creators and a very
+
+467
+00:15:24,380 --> 00:15:27,980
+large set of participants. You know, how
+
+468
+00:15:26,821 --> 00:15:29,941
+did you think about, I mean, these were
+
+469
+00:15:27,980 --> 00:15:31,821
+both obviously creator platforms where
+
+470
+00:15:29,941 --> 00:15:34,221
+creators made a lot of money as well.
+
+471
+00:15:31,821 --> 00:15:36,421
+How did you think about balancing that
+
+472
+00:15:34,221 --> 00:15:37,661
+between participant and creator? And
+
+473
+00:15:36,421 --> 00:15:39,581
+I'll I'll ask you in a second about how
+
+474
+00:15:37,660 --> 00:15:41,620
+that's changing, but I'm really curious
+
+475
+00:15:39,581 --> 00:15:44,021
+like these were really pioneering this
+
+476
+00:15:41,620 --> 00:15:44,980
+notion of user generated content and
+
+477
+00:15:44,020 --> 00:15:47,780
+these communities.
+
+478
+00:15:44,980 --> 00:15:49,461
+>> Yeah, look, I I think that there was not
+
+479
+00:15:47,780 --> 00:15:51,820
+it's it's slightly different than an
+
+480
+00:15:49,461 --> 00:15:53,901
+Uber like product where you say, if I
+
+481
+00:15:51,821 --> 00:15:54,901
+don't have enough drivers in a city,
+
+482
+00:15:53,900 --> 00:15:56,140
+then you're not going to be able to
+
+483
+00:15:54,900 --> 00:15:58,140
+deliver your service.
+
+484
+00:15:56,140 --> 00:16:00,740
+It is true that you need creators to be
+
+485
+00:15:58,140 --> 00:16:03,180
+creating content for people to consume
+
+486
+00:16:00,740 --> 00:16:06,020
+uh or for people to engage. I think that
+
+487
+00:16:03,181 --> 00:16:09,341
+the reality is that at some point, if
+
+488
+00:16:06,020 --> 00:16:11,900
+you do this right, the supply of content
+
+489
+00:16:09,341 --> 00:16:12,661
+explodes and you're lucky to ride waves,
+
+490
+00:16:11,900 --> 00:16:15,180
+right?
+
+491
+00:16:12,660 --> 00:16:16,900
+YouTube went from I need a camera and a
+
+492
+00:16:15,181 --> 00:16:20,581
+setup like this room with multiple
+
+493
+00:16:16,900 --> 00:16:23,301
+cameras to record I may have a portable
+
+494
+00:16:20,581 --> 00:16:25,782
+camera to undoing it from my phone. And
+
+495
+00:16:23,302 --> 00:16:27,382
+at that point, the amount of content
+
+496
+00:16:25,782 --> 00:16:29,622
+being created exploded. We can talk
+
+497
+00:16:27,381 --> 00:16:30,021
+about now AI accelerating even that.
+
+498
+00:16:29,621 --> 00:16:32,861
+>> Mhm.
+
+499
+00:16:30,022 --> 00:16:34,182
+>> When that happens now, as as a platform,
+
+500
+00:16:32,861 --> 00:16:35,942
+you need to be ready for that, all
+
+501
+00:16:34,182 --> 00:16:37,302
+right? And you need to say, wow, I'm
+
+502
+00:16:35,942 --> 00:16:38,822
+going to have the ability, the
+
+503
+00:16:37,302 --> 00:16:42,062
+infrastructure to absorb all that
+
+504
+00:16:38,822 --> 00:16:43,741
+content to recommend those that content
+
+505
+00:16:42,062 --> 00:16:45,981
+so that you get the content that you
+
+506
+00:16:43,741 --> 00:16:48,341
+like. So the personalization component,
+
+507
+00:16:45,981 --> 00:16:51,021
+and these things go hand in hand, right?
+
+508
+00:16:48,341 --> 00:16:52,701
+Large supply of content uh with a
+
+509
+00:16:51,022 --> 00:16:54,502
+receiving audience needs to have
+
+510
+00:16:52,701 --> 00:16:56,621
+something in the middle where it's a
+
+511
+00:16:54,501 --> 00:16:58,861
+great search or recommendations to for
+
+512
+00:16:56,621 --> 00:16:59,661
+people to then find the right content
+
+513
+00:16:58,861 --> 00:17:02,261
+for them.
+
+514
+00:16:59,662 --> 00:17:03,622
+Uh you always when you launch in a given
+
+515
+00:17:02,261 --> 00:17:05,140
+market, you want to make sure that you
+
+516
+00:17:03,621 --> 00:17:07,221
+have local creators. That's the other
+
+517
+00:17:05,141 --> 00:17:09,582
+part of the equation. So both at YouTube
+
+518
+00:17:07,221 --> 00:17:11,740
+and at Roblox, we could see in the map,
+
+519
+00:17:09,582 --> 00:17:14,302
+hey, where is the content coming from?
+
+520
+00:17:11,740 --> 00:17:16,061
+If we want to further develop a market,
+
+521
+00:17:14,301 --> 00:17:18,182
+do we need more local creation? And it's
+
+522
+00:17:16,061 --> 00:17:20,260
+funny, right? Because in content, there
+
+523
+00:17:18,182 --> 00:17:21,942
+are countries that are universal
+
+524
+00:17:20,260 --> 00:17:24,461
+exporters of content.
+
+525
+00:17:21,942 --> 00:17:26,500
+There are there are countries where they
+
+526
+00:17:24,461 --> 00:17:29,142
+mostly consume, but there are countries
+
+527
+00:17:26,500 --> 00:17:30,622
+where local content matters. And if you
+
+528
+00:17:29,142 --> 00:17:32,542
+don't have it, your platform is not
+
+529
+00:17:30,622 --> 00:17:34,022
+going to do well there. So those are the
+
+530
+00:17:32,541 --> 00:17:36,541
+kind of things where you invested and
+
+531
+00:17:34,021 --> 00:17:37,621
+and balance the content economy.
+
+532
+00:17:36,541 --> 00:17:39,261
+>> Oh, that's I mean, that's really
+
+533
+00:17:37,622 --> 00:17:40,942
+fascinating. And it's just incredible
+
+534
+00:17:39,261 --> 00:17:42,662
+how much these have now become take for
+
+535
+00:17:40,942 --> 00:17:44,622
+granted. I know kids these days want to
+
+536
+00:17:42,662 --> 00:17:46,501
+be creators is one of their like top
+
+537
+00:17:44,622 --> 00:17:48,221
+jobs. And if you think about it 15, 20
+
+538
+00:17:46,501 --> 00:17:50,662
+years ago, that wasn't even a word that
+
+539
+00:17:48,221 --> 00:17:51,942
+that anybody used. But let's talk about
+
+540
+00:17:50,662 --> 00:17:53,741
+these creators because now anybody can
+
+541
+00:17:51,942 --> 00:17:55,261
+be a creator. We've talked about gaming
+
+542
+00:17:53,741 --> 00:17:57,501
+and you said at the very beginning, like
+
+543
+00:17:55,261 --> 00:17:58,981
+being able to create games is now
+
+544
+00:17:57,501 --> 00:18:00,981
+something that people can do. How does
+
+545
+00:17:58,981 --> 00:18:02,461
+that change play when you actually do
+
+546
+00:18:00,981 --> 00:18:04,461
+that? You know, we had Jacob Sansbury
+
+547
+00:18:02,461 --> 00:18:06,662
+from Spawn on the podcast a couple weeks
+
+548
+00:18:04,461 --> 00:18:09,541
+ago and we actually made a game live
+
+549
+00:18:06,662 --> 00:18:11,822
+when we were actually doing the podcast.
+
+550
+00:18:09,541 --> 00:18:13,061
+And that was part of the joy, too. But
+
+551
+00:18:11,821 --> 00:18:13,261
+I'm curious, you know, when you think
+
+552
+00:18:13,061 --> 00:18:13,701
+about
+
+553
+00:18:13,261 --> 00:18:15,221
+>> Amazing.
+
+554
+00:18:13,701 --> 00:18:17,301
+>> you know, the Roblox community has these
+
+555
+00:18:15,221 --> 00:18:18,422
+incredible game creators, but if anybody
+
+556
+00:18:17,301 --> 00:18:18,981
+can create one, how's that going to
+
+557
+00:18:18,422 --> 00:18:20,556
+shift?
+
+558
+00:18:18,981 --> 00:18:22,343
+>> Yeah, look, I I
+
+559
+00:18:20,556 --> 00:18:24,023
+>> I want to
+
+560
+00:18:22,343 --> 00:18:26,743
+first say something that is maybe
+
+561
+00:18:24,022 --> 00:18:28,502
+stating the obvious. Uh the fact that we
+
+562
+00:18:26,742 --> 00:18:30,903
+all can create doesn't mean that we all
+
+563
+00:18:28,502 --> 00:18:32,942
+can create amazing stuff, right? And and
+
+564
+00:18:30,903 --> 00:18:34,262
+and look, when Sora came out and you
+
+565
+00:18:32,942 --> 00:18:36,863
+could actually type something and create
+
+566
+00:18:34,262 --> 00:18:39,822
+a video, I presumed that I was going to
+
+567
+00:18:36,863 --> 00:18:42,823
+do less of a good job creating an
+
+568
+00:18:39,823 --> 00:18:45,143
+amazing video that someone that knows
+
+569
+00:18:42,823 --> 00:18:47,263
+how to develop a character, knows to how
+
+570
+00:18:45,143 --> 00:18:49,103
+to describe a scene better than me. Now,
+
+571
+00:18:47,262 --> 00:18:50,982
+it will get better, but what I'm saying
+
+572
+00:18:49,103 --> 00:18:54,343
+is that there's still there's still some
+
+573
+00:18:50,982 --> 00:18:56,022
+art and science behind creating a game.
+
+574
+00:18:54,343 --> 00:18:57,823
+Now, prompting something that you're
+
+575
+00:18:56,022 --> 00:19:00,542
+familiar with and you know, like if I
+
+576
+00:18:57,823 --> 00:19:01,983
+say I want to create a game like X,
+
+577
+00:19:00,542 --> 00:19:03,822
+that's going to be easier.
+
+578
+00:19:01,982 --> 00:19:06,062
+And then you can create a pick your
+
+579
+00:19:03,823 --> 00:19:08,703
+favorite game or pick a, I don't know,
+
+580
+00:19:06,063 --> 00:19:11,663
+let's let's Mortal Kombat, but I want to
+
+581
+00:19:08,702 --> 00:19:13,663
+do Mortal Kombat with X, right? Yeah,
+
+582
+00:19:11,663 --> 00:19:16,222
+with Teddy bears. Now you can do that.
+
+583
+00:19:13,663 --> 00:19:18,663
+Creating original games is still going
+
+584
+00:19:16,222 --> 00:19:20,383
+to require that you think about game
+
+585
+00:19:18,663 --> 00:19:22,222
+design, you think about progression, you
+
+586
+00:19:20,383 --> 00:19:24,002
+think about what are the mechanics, what
+
+587
+00:19:22,222 --> 00:19:25,822
+is the objective of the game.
+
+588
+00:19:24,002 --> 00:19:27,182
+And and I presume, by the way, it's
+
+589
+00:19:25,823 --> 00:19:28,783
+opening the market to more people
+
+590
+00:19:27,182 --> 00:19:31,022
+because in the past, even the people who
+
+591
+00:19:28,782 --> 00:19:32,542
+could do that, they needed to find a job
+
+592
+00:19:31,022 --> 00:19:34,102
+at a gaming company or they needed to
+
+593
+00:19:32,542 --> 00:19:36,423
+get the funding to do it.
+
+594
+00:19:34,103 --> 00:19:39,423
+Now, if if you're a game designer, you
+
+595
+00:19:36,423 --> 00:19:42,022
+can just sit down and write and prompt
+
+596
+00:19:39,423 --> 00:19:43,022
+and get to a to a good game. So that's
+
+597
+00:19:42,022 --> 00:19:44,423
+number one.
+
+598
+00:19:43,022 --> 00:19:45,782
+I think that the second part of the
+
+599
+00:19:44,423 --> 00:19:48,462
+question is exactly what you're bringing
+
+600
+00:19:45,782 --> 00:19:52,102
+up to the table, which is creation
+
+601
+00:19:48,462 --> 00:19:53,903
+becomes as fun as playing.
+
+602
+00:19:52,103 --> 00:19:57,023
+And I think that that may be true for a
+
+603
+00:19:53,903 --> 00:19:58,903
+lot of users or think about games where
+
+604
+00:19:57,022 --> 00:20:01,942
+part of the game is creation, right? I
+
+605
+00:19:58,903 --> 00:20:05,103
+mean, in a in a subtle form, I could be,
+
+606
+00:20:01,942 --> 00:20:06,663
+hey, I'm doing a car racing game and
+
+607
+00:20:05,103 --> 00:20:08,583
+part of the game feature is that you can
+
+608
+00:20:06,663 --> 00:20:11,222
+create your car or that you can create
+
+609
+00:20:08,583 --> 00:20:12,863
+the tracks. That's a subset of creation
+
+610
+00:20:11,222 --> 00:20:14,942
+that can happen inside the game now that
+
+611
+00:20:12,863 --> 00:20:16,663
+it's a lot easier than it was in the
+
+612
+00:20:14,942 --> 00:20:19,502
+past. And of course, there's a whole
+
+613
+00:20:16,663 --> 00:20:20,823
+notion that co-creation becomes
+
+614
+00:20:19,502 --> 00:20:22,903
+something interesting. I think that we
+
+615
+00:20:20,823 --> 00:20:25,085
+saw the beginnings of that maybe with
+
+616
+00:20:22,903 --> 00:20:27,444
+games like Minecraft where people were
+
+617
+00:20:25,085 --> 00:20:29,245
+creating a world together and just the
+
+618
+00:20:27,444 --> 00:20:31,564
+fun of putting bricks and blocks in
+
+619
+00:20:29,244 --> 00:20:34,644
+different places uh made it really fun.
+
+620
+00:20:31,565 --> 00:20:35,805
+Roblox was a lot of a community building
+
+621
+00:20:34,644 --> 00:20:37,845
+together.
+
+622
+00:20:35,805 --> 00:20:39,685
+So, I think that just to bring it down
+
+623
+00:20:37,845 --> 00:20:43,404
+to your point, I think that now we're
+
+624
+00:20:39,684 --> 00:20:45,884
+going to see people who find as much joy
+
+625
+00:20:43,404 --> 00:20:48,444
+in the creation process and that itself
+
+626
+00:20:45,884 --> 00:20:50,724
+can become uh entertaining and a
+
+627
+00:20:48,444 --> 00:20:52,764
+business model as the people who are
+
+628
+00:20:50,724 --> 00:20:53,804
+also playing uh with the content.
+
+629
+00:20:52,765 --> 00:20:55,605
+>> You know, and I think we're having this
+
+630
+00:20:53,805 --> 00:20:57,404
+conversation when, you know, just within
+
+631
+00:20:55,605 --> 00:20:59,605
+the last couple weeks, Grand Theft Auto,
+
+632
+00:20:57,404 --> 00:21:01,524
+you know, six launched and it was the
+
+633
+00:20:59,605 --> 00:21:03,125
+biggest game ever and had this massive
+
+634
+00:21:01,525 --> 00:21:05,485
+adoption. It was, you know, they'd spent
+
+635
+00:21:03,125 --> 00:21:06,684
+billions of dollars making it.
+
+636
+00:21:05,484 --> 00:21:08,324
+And are we still going to be going for
+
+637
+00:21:06,684 --> 00:21:09,524
+these like blockbuster games or do you
+
+638
+00:21:08,325 --> 00:21:11,485
+think it's going to diffuse? I mean at
+
+639
+00:21:09,525 --> 00:21:13,205
+Roblox, you know, people never commented
+
+640
+00:21:11,484 --> 00:21:15,084
+on the high quality of the games, they
+
+641
+00:21:13,204 --> 00:21:16,764
+commented on the joy and the community
+
+642
+00:21:15,085 --> 00:21:19,085
+and being able to play together. How do
+
+643
+00:21:16,765 --> 00:21:20,565
+you think this sort of coexists as we
+
+644
+00:21:19,085 --> 00:21:21,204
+move forward, especially when everyone
+
+645
+00:21:20,565 --> 00:21:23,045
+can create?
+
+646
+00:21:21,204 --> 00:21:26,764
+>> Yeah. Look, I I think that the reality
+
+647
+00:21:23,045 --> 00:21:29,605
+is that one, the the consumption pie or
+
+648
+00:21:26,765 --> 00:21:30,805
+the entertaining pie will just increase
+
+649
+00:21:29,605 --> 00:21:32,644
+because you're going to give people more
+
+650
+00:21:30,805 --> 00:21:34,445
+opportunities to be entertained in
+
+651
+00:21:32,644 --> 00:21:37,004
+different ways and different forms.
+
+652
+00:21:34,444 --> 00:21:40,884
+Look, you can use the video analogy as a
+
+653
+00:21:37,005 --> 00:21:44,165
+predecessor of this, right? Um I watch
+
+654
+00:21:40,884 --> 00:21:46,125
+YouTube content, I watch Netflix shows,
+
+655
+00:21:44,164 --> 00:21:49,224
+I go to the movie theater to watch
+
+656
+00:21:46,125 --> 00:21:50,904
+movies, I watch shorts or reels.
+
+657
+00:21:49,224 --> 00:21:53,664
+Uh maybe some I do more often than
+
+658
+00:21:50,904 --> 00:21:57,224
+others, but the reality is that there's
+
+659
+00:21:53,664 --> 00:21:59,865
+still a scenario where I want something
+
+660
+00:21:57,224 --> 00:22:01,424
+quote-unquote highly produced.
+
+661
+00:21:59,865 --> 00:22:04,904
+Uh there's a scenario where I just want
+
+662
+00:22:01,424 --> 00:22:06,865
+to be mindlessly entertained for 5, 10
+
+663
+00:22:04,904 --> 00:22:08,704
+minutes and I think that now we have
+
+664
+00:22:06,865 --> 00:22:09,505
+entertainment content for each of these
+
+665
+00:22:08,704 --> 00:22:12,024
+things.
+
+666
+00:22:09,505 --> 00:22:15,185
+Um one may steal market share from the
+
+667
+00:22:12,025 --> 00:22:16,384
+other in in a whole. I think that first
+
+668
+00:22:15,184 --> 00:22:16,865
+the pie is growing.
+
+669
+00:22:16,384 --> 00:22:18,585
+>> Got it.
+
+670
+00:22:16,865 --> 00:22:21,144
+>> Secondly, there's a question of, you
+
+671
+00:22:18,585 --> 00:22:23,704
+know, how much of your time will go to
+
+672
+00:22:21,144 --> 00:22:26,205
+highly produced two hour, one hour.
+
+673
+00:22:23,704 --> 00:22:28,685
+I I think that the entertainment
+
+674
+00:22:26,205 --> 00:22:31,605
+the production values could support the
+
+675
+00:22:28,685 --> 00:22:33,525
+entertainment value many times. It's not
+
+676
+00:22:31,605 --> 00:22:35,286
+the only thing that makes a game fun,
+
+677
+00:22:33,526 --> 00:22:37,486
+but I think that what you're going to be
+
+678
+00:22:35,286 --> 00:22:40,246
+thinking about is, I'm playing on my
+
+679
+00:22:37,486 --> 00:22:42,766
+phone versus my PC versus my TV. Am I
+
+680
+00:22:40,246 --> 00:22:44,526
+playing for 2 hours versus for 5 minutes
+
+681
+00:22:42,766 --> 00:22:46,206
+versus for 10 minutes? Am I playing
+
+682
+00:22:44,526 --> 00:22:48,526
+alone versus am I playing with other
+
+683
+00:22:46,205 --> 00:22:50,765
+people? I think all of those scenarios,
+
+684
+00:22:48,526 --> 00:22:52,645
+all of all of those play scenarios will
+
+685
+00:22:50,766 --> 00:22:54,726
+continue to matter and different
+
+686
+00:22:52,645 --> 00:22:55,526
+products will fit uh different of those
+
+687
+00:22:54,726 --> 00:22:57,726
+scenarios better.
+
+688
+00:22:55,526 --> 00:22:59,365
+>> Yeah. I mean, I think there's I think
+
+689
+00:22:57,726 --> 00:23:01,486
+it's amazing to be at this dawn of
+
+690
+00:22:59,365 --> 00:23:04,566
+creation and there's so much that AI is
+
+691
+00:23:01,486 --> 00:23:05,926
+going to do and we haven't even seen yet
+
+692
+00:23:04,566 --> 00:23:07,346
+sort of what's going to happen in these
+
+693
+00:23:05,925 --> 00:23:08,985
+new platforms. That's why, as I said,
+
+694
+00:23:07,346 --> 00:23:10,826
+you know, building that game with Jacob
+
+695
+00:23:08,986 --> 00:23:11,586
+was so much fun. And yet in a moment,
+
+696
+00:23:10,826 --> 00:23:13,226
+you know, we're trying to do that as
+
+697
+00:23:11,586 --> 00:23:14,826
+we're having a podcast, and you start to
+
+698
+00:23:13,226 --> 00:23:16,386
+see that was actually fun, even if the
+
+699
+00:23:14,826 --> 00:23:17,865
+game may or may not have been the most
+
+700
+00:23:16,385 --> 00:23:19,185
+exciting thing. And so I think we're
+
+701
+00:23:17,865 --> 00:23:21,625
+going to get a lot of people powering on
+
+702
+00:23:19,185 --> 00:23:23,346
+that. But talking about AI, I want to
+
+703
+00:23:21,625 --> 00:23:25,586
+bring it over to the other big part of
+
+704
+00:23:23,346 --> 00:23:27,306
+AI, which is agents and assistance. And
+
+705
+00:23:25,586 --> 00:23:28,986
+I know, you know, you were at Google
+
+706
+00:23:27,306 --> 00:23:30,306
+very early working on Google Assistant.
+
+707
+00:23:28,986 --> 00:23:32,826
+I used to remember coming to visit your
+
+708
+00:23:30,306 --> 00:23:33,865
+office occasionally and we would talk
+
+709
+00:23:32,826 --> 00:23:35,945
+about what you're doing and, you know, I
+
+710
+00:23:33,865 --> 00:23:36,826
+got to work on Siri for a few years
+
+711
+00:23:35,945 --> 00:23:39,785
+myself.
+
+712
+00:23:36,826 --> 00:23:43,425
+And and I feel like those were so early
+
+713
+00:23:39,786 --> 00:23:44,426
+and close to right, and we never quite
+
+714
+00:23:43,425 --> 00:23:45,425
+hit the mark. Like
+
+715
+00:23:44,425 --> 00:23:47,025
+>> Yeah.
+
+716
+00:23:45,425 --> 00:23:48,066
+>> What what then then all of a sudden
+
+717
+00:23:47,026 --> 00:23:49,666
+ChatTV comes out and you're like, oh,
+
+718
+00:23:48,066 --> 00:23:51,506
+that feels like it. Like, what went
+
+719
+00:23:49,665 --> 00:23:53,945
+through your head and and looking back
+
+720
+00:23:51,506 --> 00:23:54,986
+like what do you think we could have
+
+721
+00:23:53,945 --> 00:23:55,805
+done differently and what do people
+
+722
+00:23:54,986 --> 00:23:57,966
+really want?
+
+723
+00:23:55,806 --> 00:24:00,246
+>> Yeah, look, uh clearly there was a lot
+
+724
+00:23:57,965 --> 00:24:02,325
+of introspection as I saw a product like
+
+725
+00:24:00,246 --> 00:24:04,646
+ChatGPT coming out and seeing the things
+
+726
+00:24:02,326 --> 00:24:07,566
+that I think we got right and also the
+
+727
+00:24:04,645 --> 00:24:10,205
+things that either we missed or or the
+
+728
+00:24:07,566 --> 00:24:12,046
+technology wasn't there for us, right?
+
+729
+00:24:10,205 --> 00:24:14,445
+I think that as we were building a
+
+730
+00:24:12,046 --> 00:24:16,846
+Google Assistant in the early days, we
+
+731
+00:24:14,445 --> 00:24:19,285
+we probably hit the limits of what
+
+732
+00:24:16,846 --> 00:24:21,125
+statistical models could do for you.
+
+733
+00:24:19,286 --> 00:24:22,926
+And, you know, Transformers were in
+
+734
+00:24:21,125 --> 00:24:24,925
+development. I mean, uh we should have
+
+735
+00:24:22,925 --> 00:24:28,846
+adopted it sooner. I would have said
+
+736
+00:24:24,925 --> 00:24:31,067
+that. But the reality is that um we were
+
+737
+00:24:28,846 --> 00:24:33,707
+building we were building on on top of a
+
+738
+00:24:31,067 --> 00:24:36,106
+technology that our entire goal was can
+
+739
+00:24:33,707 --> 00:24:39,107
+we understand what you're saying? Can we
+
+740
+00:24:36,106 --> 00:24:41,426
+parse an intent from what you're saying
+
+741
+00:24:39,106 --> 00:24:43,186
+and can we fulfill that intent? That was
+
+742
+00:24:41,426 --> 00:24:44,666
+the workflow, right? And to fulfill that
+
+743
+00:24:43,186 --> 00:24:46,706
+intent, sometimes you needed to connect
+
+744
+00:24:44,666 --> 00:24:48,666
+with other partners in the ecosystem and
+
+745
+00:24:46,707 --> 00:24:50,507
+so forth. I think that that model in
+
+746
+00:24:48,666 --> 00:24:52,666
+general, we got it right. It was more of
+
+747
+00:24:50,507 --> 00:24:53,346
+what was the underlying tech supported
+
+748
+00:24:52,666 --> 00:24:55,426
+it.
+
+749
+00:24:53,346 --> 00:25:00,247
+The second part, I think look, I think
+
+750
+00:24:55,426 --> 00:25:02,546
+that we um anchored or or overindexed it
+
+751
+00:25:00,247 --> 00:25:05,127
+in voice at the time because the speaker
+
+752
+00:25:02,547 --> 00:25:06,967
+devices were a thing for the home. It's
+
+753
+00:25:05,126 --> 00:25:08,126
+not to say voice is super useful. I I
+
+754
+00:25:06,967 --> 00:25:09,927
+talk to the assistant all the time in
+
+755
+00:25:08,126 --> 00:25:10,966
+the car or when I'm walking, but the
+
+756
+00:25:09,926 --> 00:25:12,807
+reality is that there are a lot of
+
+757
+00:25:10,967 --> 00:25:15,086
+scenarios where typing is a lot easier
+
+758
+00:25:12,807 --> 00:25:18,047
+and better. We had the ability to type,
+
+759
+00:25:15,086 --> 00:25:19,727
+but but we really overindexed uh on
+
+760
+00:25:18,047 --> 00:25:21,567
+voice. I think that's something that we
+
+761
+00:25:19,727 --> 00:25:23,487
+could have seen better. I think it's
+
+762
+00:25:21,567 --> 00:25:25,767
+funny. I think that by being at Google
+
+763
+00:25:23,487 --> 00:25:28,846
+at the time, I felt that information was
+
+764
+00:25:25,767 --> 00:25:31,086
+a solved problem. Uh and so we went
+
+765
+00:25:28,846 --> 00:25:33,126
+straight to actions, which is not a bad
+
+766
+00:25:31,086 --> 00:25:35,446
+thing. I mean, a lot of the I I think
+
+767
+00:25:33,126 --> 00:25:37,166
+that actions is where the action is. But
+
+768
+00:25:35,446 --> 00:25:37,926
+but the reality is that we
+
+769
+00:25:37,166 --> 00:25:40,446
+>> Yeah.
+
+770
+00:25:37,926 --> 00:25:41,926
+>> I don't think we double down on is there
+
+771
+00:25:40,446 --> 00:25:43,366
+a lot more than you can do in
+
+772
+00:25:41,926 --> 00:25:45,206
+information?
+
+773
+00:25:43,366 --> 00:25:47,126
+And the one that we completely didn't
+
+774
+00:25:45,207 --> 00:25:48,967
+see, and probably this is because of
+
+775
+00:25:47,126 --> 00:25:51,047
+what we could do with the model, the
+
+776
+00:25:48,967 --> 00:25:52,927
+whole generation track of can you
+
+777
+00:25:51,047 --> 00:25:55,287
+generate image, can you generate images,
+
+778
+00:25:52,926 --> 00:25:57,567
+documents, videos, code.
+
+779
+00:25:55,287 --> 00:25:59,967
+We skipped that. We went straight to can
+
+780
+00:25:57,567 --> 00:26:01,686
+I fulfill an action? Now, where I think
+
+781
+00:25:59,967 --> 00:26:04,967
+we got it right and it's similar to what
+
+782
+00:26:01,686 --> 00:26:06,486
+you're seeing today is
+
+783
+00:26:04,967 --> 00:26:08,647
+our position was we want to build a
+
+784
+00:26:06,487 --> 00:26:11,047
+product that gives you time back.
+
+785
+00:26:08,646 --> 00:26:12,646
+I remember our our mantra was the Google
+
+786
+00:26:11,047 --> 00:26:13,126
+Assistant is the best way to get things
+
+787
+00:26:12,646 --> 00:26:13,486
+done
+
+788
+00:26:13,126 --> 00:26:15,126
+>> Mhm.
+
+789
+00:26:13,487 --> 00:26:16,967
+>> so that you can have more time to do the
+
+790
+00:26:15,126 --> 00:26:18,686
+things that you want to do. And and that
+
+791
+00:26:16,967 --> 00:26:19,807
+I think resonates probably with most of
+
+792
+00:26:18,686 --> 00:26:20,926
+the companies today.
+
+793
+00:26:19,807 --> 00:26:21,487
+>> And we talked about that a lot with
+
+794
+00:26:20,926 --> 00:26:23,726
+Siri, too.
+
+795
+00:26:21,487 --> 00:26:26,167
+>> Yeah. Then we added things, you know,
+
+796
+00:26:23,727 --> 00:26:27,887
+our operating principles were it needs
+
+797
+00:26:26,166 --> 00:26:30,406
+to understand you, it needs to be
+
+798
+00:26:27,886 --> 00:26:33,489
+agentic, it needs to be proactive, it
+
+799
+00:26:30,406 --> 00:26:35,608
+needs to have memory. Uh it needs to be
+
+800
+00:26:33,489 --> 00:26:37,449
+trustworthy. It needs to be able to
+
+801
+00:26:35,608 --> 00:26:39,928
+fulfill. Again, I don't think those
+
+802
+00:26:37,449 --> 00:26:42,568
+things are very different right now. Uh
+
+803
+00:26:39,929 --> 00:26:44,969
+it's just that probably we were not as
+
+804
+00:26:42,568 --> 00:26:47,848
+reliable as we needed to be. We even
+
+805
+00:26:44,969 --> 00:26:49,009
+even came up with a a north star metric
+
+806
+00:26:47,848 --> 00:26:51,128
+because at the time people were
+
+807
+00:26:49,009 --> 00:26:52,009
+measuring uh the product based on the
+
+808
+00:26:51,128 --> 00:26:52,808
+number of queries.
+
+809
+00:26:52,009 --> 00:26:54,649
+>> Mhm.
+
+810
+00:26:52,808 --> 00:26:56,009
+>> But queries, look, if you really want to
+
+811
+00:26:54,648 --> 00:26:57,968
+measure the success of the product, you
+
+812
+00:26:56,009 --> 00:26:59,249
+say, how much time is it giving you
+
+813
+00:26:57,969 --> 00:27:01,328
+back? How much money is it giving you
+
+814
+00:26:59,249 --> 00:27:02,969
+back? It's a little bit hard to get to
+
+815
+00:27:01,328 --> 00:27:05,688
+that metric. You can do it by proxy
+
+816
+00:27:02,969 --> 00:27:07,849
+sometimes. So then we went and say, can
+
+817
+00:27:05,689 --> 00:27:10,769
+we measure the number of times that when
+
+818
+00:27:07,848 --> 00:27:12,428
+you issue a query, you get a satisfying
+
+819
+00:27:10,769 --> 00:27:14,189
+response or action.
+
+820
+00:27:12,429 --> 00:27:15,869
+And even today, I hope that they're
+
+821
+00:27:14,189 --> 00:27:18,028
+doing that because I even today, the
+
+822
+00:27:15,868 --> 00:27:18,428
+fact that I interact multi-turn
+
+823
+00:27:18,028 --> 00:27:20,429
+>> Yeah.
+
+824
+00:27:18,429 --> 00:27:21,629
+>> 10 times doesn't necessarily mean that I
+
+825
+00:27:20,429 --> 00:27:21,909
+got to the answer I want.
+
+826
+00:27:21,628 --> 00:27:23,308
+>> Yeah.
+
+827
+00:27:21,909 --> 00:27:24,629
+>> And and that's at the end of the day,
+
+828
+00:27:23,308 --> 00:27:26,229
+that's the value that the product is
+
+829
+00:27:24,628 --> 00:27:28,148
+delivering. Is it fulfilling for you? Is
+
+830
+00:27:26,229 --> 00:27:31,429
+it getting to the answer for you? And
+
+831
+00:27:28,148 --> 00:27:31,908
+the the the golden path is always easy.
+
+832
+00:27:31,429 --> 00:27:33,829
+>> Yeah.
+
+833
+00:27:31,909 --> 00:27:35,389
+>> Uh think about a dinner reservation at
+
+834
+00:27:33,828 --> 00:27:37,908
+7:00 in your favorite restaurant for
+
+835
+00:27:35,388 --> 00:27:40,508
+two. What happens if they come back and
+
+836
+00:27:37,909 --> 00:27:42,028
+say, well, we have it at 7:45?
+
+837
+00:27:40,509 --> 00:27:43,989
+What what what should the assistant do?
+
+838
+00:27:42,028 --> 00:27:45,189
+Should it call you back, text you and
+
+839
+00:27:43,989 --> 00:27:46,828
+tell you, which is what we're seeing
+
+840
+00:27:45,189 --> 00:27:48,548
+these days, and say, hey, would you take
+
+841
+00:27:46,828 --> 00:27:51,229
+the 7:45 or should we look for another
+
+842
+00:27:48,548 --> 00:27:52,888
+restaurant? So, look, again, I think we
+
+843
+00:27:51,229 --> 00:27:54,749
+got a few things right. I think we got a
+
+844
+00:27:52,888 --> 00:27:56,548
+a bunch of things wrong. I think that
+
+845
+00:27:54,749 --> 00:27:58,788
+seeing the technology play out, it's
+
+846
+00:27:56,548 --> 00:28:00,388
+amazing and seeing how different
+
+847
+00:27:58,788 --> 00:28:04,108
+companies are building on those initial
+
+848
+00:28:00,388 --> 00:28:04,988
+ideas of getting things done is is super
+
+849
+00:28:04,108 --> 00:28:06,068
+validating.
+
+850
+00:28:04,989 --> 00:28:07,548
+>> Yeah, I mean, I think you were
+
+851
+00:28:06,068 --> 00:28:09,108
+predicting a lot of the stuff that we're
+
+852
+00:28:07,548 --> 00:28:10,509
+used to with agents. I remember there
+
+853
+00:28:09,108 --> 00:28:12,188
+was a blog post, I think that you even
+
+854
+00:28:10,509 --> 00:28:13,749
+put out with the assistant booking a
+
+855
+00:28:12,189 --> 00:28:15,509
+rental car using all the information in
+
+856
+00:28:13,749 --> 00:28:17,629
+your Gmail about a trip.
+
+857
+00:28:15,509 --> 00:28:19,308
+And, you know, I guess it was in some
+
+858
+00:28:17,628 --> 00:28:21,188
+ways maybe it was a technology
+
+859
+00:28:19,308 --> 00:28:22,428
+challenge, but were we just overselling
+
+860
+00:28:21,189 --> 00:28:24,509
+things? Like, so how do you think about
+
+861
+00:28:22,429 --> 00:28:26,788
+that as a product builder now? Like,
+
+862
+00:28:24,509 --> 00:28:28,828
+sell what's there, sell the promise?
+
+863
+00:28:26,788 --> 00:28:30,709
+>> Yeah, look, I think you always have to
+
+864
+00:28:28,828 --> 00:28:33,749
+do a little bit of that, right? You you
+
+865
+00:28:30,709 --> 00:28:35,490
+you got to be, you know, real about what
+
+866
+00:28:33,749 --> 00:28:36,930
+the product can really but you also want
+
+867
+00:28:35,490 --> 00:28:39,289
+to sell the vision of where the product
+
+868
+00:28:36,930 --> 00:28:41,090
+is and the technology is going. And and
+
+869
+00:28:39,289 --> 00:28:43,329
+I look, again, what we realized with the
+
+870
+00:28:41,089 --> 00:28:45,609
+assistant, going back to measuring, was
+
+871
+00:28:43,329 --> 00:28:47,449
+that the higher the success rate of the
+
+872
+00:28:45,609 --> 00:28:47,849
+assistant, the more you would use the
+
+873
+00:28:47,450 --> 00:28:48,210
+feature.
+
+874
+00:28:47,849 --> 00:28:50,049
+>> Yeah.
+
+875
+00:28:48,210 --> 00:28:51,450
+>> And it's funny, of course, that led to
+
+876
+00:28:50,049 --> 00:28:53,569
+very basic features being used, like
+
+877
+00:28:51,450 --> 00:28:55,610
+setting an alarm, uh turning off the
+
+878
+00:28:53,569 --> 00:28:58,490
+lights, playing music, volume up, volume
+
+879
+00:28:55,609 --> 00:29:00,049
+down, some basic questions, right?
+
+880
+00:28:58,490 --> 00:29:02,970
+Uh the things where the assistant, the
+
+881
+00:29:00,049 --> 00:29:04,809
+error rate became higher, you stopped
+
+882
+00:29:02,970 --> 00:29:06,210
+using, right? And and when you give
+
+883
+00:29:04,809 --> 00:29:08,450
+someone a product that says it can do
+
+884
+00:29:06,210 --> 00:29:09,890
+anything and everything, people very
+
+885
+00:29:08,450 --> 00:29:11,509
+quickly test the boundaries of that
+
+886
+00:29:09,890 --> 00:29:12,990
+product, right? And we saw that. So
+
+887
+00:29:11,509 --> 00:29:14,750
+look, with this technology again, we
+
+888
+00:29:12,990 --> 00:29:17,630
+were looking at the screen, we were
+
+889
+00:29:14,750 --> 00:29:20,269
+reading where the text boxes were and
+
+890
+00:29:17,630 --> 00:29:22,030
+trying kind of like the operator type
+
+891
+00:29:20,269 --> 00:29:24,150
+model and saying, okay, if you need to
+
+892
+00:29:22,029 --> 00:29:25,990
+insert something here, do we have the
+
+893
+00:29:24,150 --> 00:29:28,269
+information? Then we can insert it for
+
+894
+00:29:25,990 --> 00:29:31,589
+you. If we don't have it, can we prompt
+
+895
+00:29:28,269 --> 00:29:34,750
+you to do it? That wasn't as fast and as
+
+896
+00:29:31,589 --> 00:29:36,389
+productive as doing everything behind,
+
+897
+00:29:34,750 --> 00:29:38,589
+you know, through APIs and communication
+
+898
+00:29:36,390 --> 00:29:39,950
+of either agents or agent on a website
+
+899
+00:29:38,589 --> 00:29:43,109
+and getting it done.
+
+900
+00:29:39,950 --> 00:29:44,990
+So it was good, but it was not good
+
+901
+00:29:43,109 --> 00:29:46,469
+enough to change a habit, right?
+
+902
+00:29:44,990 --> 00:29:48,349
+>> And so what do you use today?
+
+903
+00:29:46,470 --> 00:29:50,990
+>> So on the building side, I've been
+
+904
+00:29:48,349 --> 00:29:52,209
+prototyping some games, uh which has
+
+905
+00:29:50,990 --> 00:29:54,210
+been very fun.
+
+906
+00:29:52,210 --> 00:29:55,610
+Uh I the other day I woke up and said
+
+907
+00:29:54,210 --> 00:29:57,289
+like, oh, I haven't done a personal
+
+908
+00:29:55,609 --> 00:30:00,049
+website. Can I do that? And I did it in
+
+909
+00:29:57,289 --> 00:30:02,529
+like five minutes, which is I am just
+
+910
+00:30:00,049 --> 00:30:04,450
+need to launch it. Uh but it it was
+
+911
+00:30:02,529 --> 00:30:07,690
+amazing. Like and and it was so good. I
+
+912
+00:30:04,450 --> 00:30:10,250
+I even asked, can you find videos where
+
+913
+00:30:07,690 --> 00:30:12,289
+I uh gave a conference, participated in
+
+914
+00:30:10,250 --> 00:30:15,410
+a conference. Not only found the videos,
+
+915
+00:30:12,289 --> 00:30:17,730
+it actually marked them the minute that
+
+916
+00:30:15,410 --> 00:30:19,210
+I started speaking. So it got way ahead
+
+917
+00:30:17,730 --> 00:30:21,769
+of me. I didn't even ask for that and it
+
+918
+00:30:19,210 --> 00:30:24,809
+got it done. So pretty amazing. I I love
+
+919
+00:30:21,769 --> 00:30:26,369
+health. I I'm a I I'm a sucker for
+
+920
+00:30:24,809 --> 00:30:29,369
+healthcare information, longevity,
+
+921
+00:30:26,369 --> 00:30:31,169
+wellness. So I you know, remove the
+
+922
+00:30:29,369 --> 00:30:33,689
+barrier of trust and I gave it all my
+
+923
+00:30:31,170 --> 00:30:37,072
+records and everything, my whoop data,
+
+924
+00:30:33,690 --> 00:30:39,432
+my uh Apple data and I asking the
+
+925
+00:30:37,071 --> 00:30:41,990
+question, planning nutrition, planning
+
+926
+00:30:39,432 --> 00:30:43,391
+exercise, looking at anything that I
+
+927
+00:30:41,990 --> 00:30:46,230
+need to do from a preventative health
+
+928
+00:30:43,391 --> 00:30:47,711
+standpoint. Um and I try the of course,
+
+929
+00:30:46,230 --> 00:30:49,510
+I try the agents.
+
+930
+00:30:47,711 --> 00:30:52,871
+Uh you know, the basic stuff. Can can I
+
+931
+00:30:49,510 --> 00:30:55,151
+get a reservation? Uh a funny scenario
+
+932
+00:30:52,871 --> 00:30:57,552
+the other day, I had a suit that I
+
+933
+00:30:55,151 --> 00:30:59,592
+needed to take to the dry cleaner and I
+
+934
+00:30:57,551 --> 00:31:02,711
+didn't know which dry cleaner in the
+
+935
+00:30:59,592 --> 00:31:04,631
+area would have it ready in 48 hours. So
+
+936
+00:31:02,711 --> 00:31:07,110
+that was a task. And the assistant
+
+937
+00:31:04,631 --> 00:31:08,031
+called because again, most of these
+
+938
+00:31:07,111 --> 00:31:09,230
+laundries did it
+
+939
+00:31:08,030 --> 00:31:12,551
+>> Which assistant were you using?
+
+940
+00:31:09,230 --> 00:31:14,471
+>> At at that point, I was using um was it
+
+941
+00:31:12,551 --> 00:31:15,711
+was Instinct. I actually, by the way, I
+
+942
+00:31:14,471 --> 00:31:18,551
+I started running everything through
+
+943
+00:31:15,711 --> 00:31:21,592
+multiple just to see velocity. So I used
+
+944
+00:31:18,551 --> 00:31:23,692
+Muse, I use Instinct. But the point was
+
+945
+00:31:21,592 --> 00:31:26,251
+it was super interesting because I
+
+946
+00:31:23,692 --> 00:31:28,092
+I saw the product uh making the phone
+
+947
+00:31:26,250 --> 00:31:30,530
+calls, showing me recordings of the
+
+948
+00:31:28,092 --> 00:31:32,291
+phone calls, and you see this distress
+
+949
+00:31:30,530 --> 00:31:34,370
+laundry service listening to the call
+
+950
+00:31:32,290 --> 00:31:36,490
+and saying, I mean, the introduction is,
+
+951
+00:31:34,371 --> 00:31:38,011
+I'm a I'm an automated assistant. I'm
+
+952
+00:31:36,490 --> 00:31:39,932
+recording this call. Because the person
+
+953
+00:31:38,010 --> 00:31:41,932
+hung up. It's like there's a little bit
+
+954
+00:31:39,932 --> 00:31:43,651
+of the human factor that was missing,
+
+955
+00:31:41,932 --> 00:31:47,010
+but I think we'll get there.
+
+956
+00:31:43,651 --> 00:31:48,411
+>> Oh, that's that's fascinating. And
+
+957
+00:31:47,010 --> 00:31:49,932
+as we look at all this stuff, like
+
+958
+00:31:48,411 --> 00:31:51,932
+context matters so much. You talk about
+
+959
+00:31:49,932 --> 00:31:53,611
+giving up your health and your other
+
+960
+00:31:51,932 --> 00:31:55,490
+data into these, you know, Google and
+
+961
+00:31:53,611 --> 00:31:56,971
+Apple and our devices have so much of
+
+962
+00:31:55,490 --> 00:31:58,371
+this. You know, a lot of this is moving
+
+963
+00:31:56,971 --> 00:31:59,932
+into messaging. We invested in Link,
+
+964
+00:31:58,371 --> 00:32:01,131
+which kind of powers that messaging
+
+965
+00:31:59,932 --> 00:32:02,451
+infrastructure.
+
+966
+00:32:01,131 --> 00:32:04,052
+How do you think this game plays out?
+
+967
+00:32:02,451 --> 00:32:05,932
+Are we going to give all of our stuff to
+
+968
+00:32:04,051 --> 00:32:07,890
+a service we do or don't trust? Do you
+
+969
+00:32:05,932 --> 00:32:09,852
+think, you know, Google and Apple have a
+
+970
+00:32:07,891 --> 00:32:11,131
+good edge here still, even though they
+
+971
+00:32:09,852 --> 00:32:12,531
+don't necessarily have the assistance
+
+972
+00:32:11,131 --> 00:32:15,611
+we're using every day?
+
+973
+00:32:12,530 --> 00:32:18,211
+>> Look, I I do think that as a user, you
+
+974
+00:32:15,611 --> 00:32:20,291
+don't want to be repeating flows of
+
+975
+00:32:18,211 --> 00:32:20,770
+giving information to too many products.
+
+976
+00:32:20,290 --> 00:32:22,250
+>> Yeah.
+
+977
+00:32:20,770 --> 00:32:23,610
+>> And I think that by the way, we didn't
+
+978
+00:32:22,250 --> 00:32:26,331
+talk a lot about it, but I think that
+
+979
+00:32:23,611 --> 00:32:27,371
+trust is something that still needs to
+
+980
+00:32:26,332 --> 00:32:31,011
+be built.
+
+981
+00:32:27,371 --> 00:32:33,092
+Uh I'm a tech adopter. I still worry
+
+982
+00:32:31,010 --> 00:32:35,851
+what data
+
+983
+00:32:33,092 --> 00:32:37,092
+for how long, who do I give it to? And
+
+984
+00:32:35,852 --> 00:32:38,971
+and by the way, it's not because I
+
+985
+00:32:37,092 --> 00:32:39,332
+mistrust the company.
+
+986
+00:32:38,971 --> 00:32:41,633
+>> Yeah.
+
+987
+00:32:39,332 --> 00:32:44,433
+>> It be that their systems are not robust
+
+988
+00:32:41,633 --> 00:32:46,633
+enough to safeguard it. It may be that
+
+989
+00:32:44,432 --> 00:32:47,952
+the agents may go rogue and I'm
+
+990
+00:32:46,633 --> 00:32:49,606
+concerned about what they will do with
+
+991
+00:32:47,952 --> 00:32:51,873
+my data. And I still feel that the
+
+992
+00:32:49,606 --> 00:32:55,032
+[snorts] general population will need a
+
+993
+00:32:51,873 --> 00:32:58,153
+lot more assurance or explanation to get
+
+994
+00:32:55,032 --> 00:33:00,673
+there. Now, having said that, utility
+
+995
+00:32:58,153 --> 00:33:02,873
+trunks privacy safety for a lot of
+
+996
+00:33:00,673 --> 00:33:04,032
+people. And the reality is that at the
+
+997
+00:33:02,873 --> 00:33:06,192
+moment that you're beginning to feel
+
+998
+00:33:04,032 --> 00:33:08,712
+behind or you're feeling like I'm less
+
+999
+00:33:06,192 --> 00:33:11,073
+productive than the person next to me,
+
+1000
+00:33:08,712 --> 00:33:12,712
+you're probably going to be compelled to
+
+1001
+00:33:11,073 --> 00:33:14,153
+give it more information.
+
+1002
+00:33:12,712 --> 00:33:16,032
+You know, in the past I have thought
+
+1003
+00:33:14,153 --> 00:33:18,913
+about should there be a vault, a single
+
+1004
+00:33:16,032 --> 00:33:21,032
+vault where all my data is, and then I
+
+1005
+00:33:18,913 --> 00:33:22,353
+decide what gets permissions to it or
+
+1006
+00:33:21,032 --> 00:33:24,112
+not. I don't know if someone is building
+
+1007
+00:33:22,353 --> 00:33:26,113
+it. That would be great.
+
+1008
+00:33:24,113 --> 00:33:28,033
+Uh I do think that the products that
+
+1009
+00:33:26,113 --> 00:33:32,753
+have context and already have my
+
+1010
+00:33:28,032 --> 00:33:34,312
+information, I will be more okay sharing
+
+1011
+00:33:32,752 --> 00:33:36,272
+more with the system because in one way
+
+1012
+00:33:34,313 --> 00:33:38,473
+I'm already trusting the company who has
+
+1013
+00:33:36,272 --> 00:33:39,792
+the data with my data, want it or not,
+
+1014
+00:33:38,472 --> 00:33:42,992
+but I'm trusting it.
+
+1015
+00:33:39,792 --> 00:33:45,312
+Uh and I do think that you need to
+
+1016
+00:33:42,992 --> 00:33:47,312
+remove the barriers for people to adopt.
+
+1017
+00:33:45,313 --> 00:33:49,993
+Now, having said that, Josh, I do think
+
+1018
+00:33:47,313 --> 00:33:51,753
+that going back to utility, it's very
+
+1019
+00:33:49,992 --> 00:33:54,992
+different if I upfront, and we know this
+
+1020
+00:33:51,752 --> 00:33:56,752
+from uh onboarding flows. If upfront I
+
+1021
+00:33:54,992 --> 00:33:58,352
+ask you for 20 data points, you're
+
+1022
+00:33:56,752 --> 00:33:58,633
+probably going to be like, uh, why?
+
+1023
+00:33:58,353 --> 00:34:00,633
+>> Yeah.
+
+1024
+00:33:58,633 --> 00:34:02,553
+>> Whereas if I ask you for the information
+
+1025
+00:34:00,633 --> 00:34:04,833
+that I need to fulfill the task that you
+
+1026
+00:34:02,553 --> 00:34:06,493
+want to fulfill, that's the moment,
+
+1027
+00:34:04,833 --> 00:34:07,613
+that's the golden moment to ask for it.
+
+1028
+00:34:06,492 --> 00:34:09,612
+And if after you give me that
+
+1029
+00:34:07,613 --> 00:34:11,572
+information, maybe I prompt you and say,
+
+1030
+00:34:09,612 --> 00:34:13,731
+hey, I can store this information for
+
+1031
+00:34:11,572 --> 00:34:15,211
+future use. That's the way in which the
+
+1032
+00:34:13,731 --> 00:34:16,773
+products that give you utility are going
+
+1033
+00:34:15,211 --> 00:34:17,251
+to get more and more information from
+
+1034
+00:34:16,773 --> 00:34:18,533
+you.
+
+1035
+00:34:17,251 --> 00:34:20,251
+>> I hope everybody listens to you. There's
+
+1036
+00:34:18,532 --> 00:34:21,893
+still way too many apps I start that's
+
+1037
+00:34:20,251 --> 00:34:23,532
+like, give me all your permission, give
+
+1038
+00:34:21,893 --> 00:34:24,853
+me all your data, connect your email and
+
+1039
+00:34:23,532 --> 00:34:25,853
+everything else. And if you don't, it
+
+1040
+00:34:24,853 --> 00:34:27,813
+won't work at all.
+
+1041
+00:34:25,853 --> 00:34:28,613
+>> And for speed and testing, it's probably
+
+1042
+00:34:27,813 --> 00:34:30,211
+fine.
+
+1043
+00:34:28,612 --> 00:34:33,413
+I mean, I can advise all of those
+
+1044
+00:34:30,211 --> 00:34:34,893
+companies that assuming success, at some
+
+1045
+00:34:33,413 --> 00:34:36,572
+point you're going to go back to all the
+
+1046
+00:34:34,893 --> 00:34:38,413
+data that you collected when you were
+
+1047
+00:34:36,572 --> 00:34:40,612
+not doing it right, and you're going to
+
+1048
+00:34:38,413 --> 00:34:41,853
+have to do something about it. Now, is
+
+1049
+00:34:40,612 --> 00:34:44,532
+that something that you need to slow
+
+1050
+00:34:41,853 --> 00:34:46,012
+down for right now? Maybe not. To prove
+
+1051
+00:34:44,532 --> 00:34:46,453
+product market fit, probably not.
+
+1052
+00:34:46,012 --> 00:34:47,653
+>> Yeah.
+
+1053
+00:34:46,454 --> 00:34:49,693
+>> But the moment that you're beginning to
+
+1054
+00:34:47,653 --> 00:34:52,213
+see scale, you you better know how
+
+1055
+00:34:49,693 --> 00:34:54,114
+you're treating data and permissions and
+
+1056
+00:34:52,213 --> 00:34:55,893
+all those things.
+
+1057
+00:34:54,114 --> 00:34:57,693
+>> You advise a lot of companies right now
+
+1058
+00:34:55,893 --> 00:35:00,293
+and we're kind of in this era of
+
+1059
+00:34:57,693 --> 00:35:01,974
+building fast and we're in this era of
+
+1060
+00:35:00,293 --> 00:35:04,493
+um, you know, trying to figure these
+
+1061
+00:35:01,974 --> 00:35:06,134
+things out. What is the thing that the
+
+1062
+00:35:04,494 --> 00:35:07,454
+companies that are really finding their
+
+1063
+00:35:06,134 --> 00:35:09,014
+way and and doing stuff working, what
+
+1064
+00:35:07,454 --> 00:35:11,534
+are they doing differently?
+
+1065
+00:35:09,014 --> 00:35:14,173
+>> Look, I think I I mean, the the the
+
+1066
+00:35:11,534 --> 00:35:17,614
+first thing is that we talk about a
+
+1067
+00:35:14,173 --> 00:35:20,693
+bunch of things. Like one is the the
+
+1068
+00:35:17,614 --> 00:35:23,293
+roles or the the lines that define every
+
+1069
+00:35:20,693 --> 00:35:24,793
+role are becoming more blur or
+
+1070
+00:35:23,293 --> 00:35:26,953
+collapsing. It's not to say that you're
+
+1071
+00:35:24,793 --> 00:35:28,913
+not going to need designers or engineers
+
+1072
+00:35:26,954 --> 00:35:33,314
+or product managers, but the expectation
+
+1073
+00:35:28,914 --> 00:35:36,874
+is that I can go from idea or quote
+
+1074
+00:35:33,313 --> 00:35:39,233
+unquote PRD to
+
+1075
+00:35:36,873 --> 00:35:42,113
+prototype very quickly, right? And and
+
+1076
+00:35:39,233 --> 00:35:44,153
+that velocity is there. And look, you
+
+1077
+00:35:42,114 --> 00:35:44,753
+and I have both reviewed product.
+
+1078
+00:35:44,153 --> 00:35:46,673
+>> Yeah.
+
+1079
+00:35:44,753 --> 00:35:48,793
+>> Seeing the product, touching the
+
+1080
+00:35:46,673 --> 00:35:52,434
+product, interacting with the product,
+
+1081
+00:35:48,793 --> 00:35:54,673
+it's a lot sometimes faster, better to
+
+1082
+00:35:52,434 --> 00:35:56,834
+get to decision than reading a five,
+
+1083
+00:35:54,673 --> 00:35:58,474
+six, seven page talk, right?
+
+1084
+00:35:56,833 --> 00:36:00,513
+Uh so now we're getting faster. Like
+
+1085
+00:35:58,474 --> 00:36:02,754
+you're reversing a little bit to first
+
+1086
+00:36:00,514 --> 00:36:04,474
+see the prototype, then we can discuss
+
+1087
+00:36:02,753 --> 00:36:06,634
+the go to market and all the strategy
+
+1088
+00:36:04,474 --> 00:36:08,274
+behind it and all those things. I think,
+
+1089
+00:36:06,634 --> 00:36:10,273
+you know, as we all know it, teams are
+
+1090
+00:36:08,273 --> 00:36:13,034
+getting more compact so that decision
+
+1091
+00:36:10,273 --> 00:36:15,993
+making that can happen faster and and
+
+1092
+00:36:13,034 --> 00:36:18,193
+you don't need very large teams. And and
+
+1093
+00:36:15,994 --> 00:36:19,834
+it's not that large teams are are costly
+
+1094
+00:36:18,193 --> 00:36:22,233
+just because you're paying more people,
+
+1095
+00:36:19,833 --> 00:36:23,553
+it's also because communication it's
+
+1096
+00:36:22,233 --> 00:36:26,313
+it's harder when you're trying to
+
+1097
+00:36:23,554 --> 00:36:28,614
+communicate the simple idea to 20 people
+
+1098
+00:36:26,313 --> 00:36:31,273
+versus five versus 100.
+
+1099
+00:36:28,614 --> 00:36:33,874
+I do think that and and I emphasize this
+
+1100
+00:36:31,273 --> 00:36:36,393
+a lot and when I talk to these companies
+
+1101
+00:36:33,873 --> 00:36:39,873
+that are building a lot of things. The
+
+1102
+00:36:36,393 --> 00:36:41,513
+fact that we can build a lot and faster
+
+1103
+00:36:39,873 --> 00:36:44,275
+doesn't mean that a lot needs to be
+
+1104
+00:36:41,514 --> 00:36:47,276
+built or a lot is needed or everything
+
+1105
+00:36:44,275 --> 00:36:49,515
+that you're building is good. So still
+
+1106
+00:36:47,275 --> 00:36:52,715
+understanding what you're going to be
+
+1107
+00:36:49,516 --> 00:36:56,635
+good at, still having a point of view
+
+1108
+00:36:52,715 --> 00:36:58,675
+and a vision, uh still having taste and
+
+1109
+00:36:56,635 --> 00:36:59,076
+quote-unquote the ability to edit, edit.
+
+1110
+00:36:58,675 --> 00:37:00,915
+>> Yeah.
+
+1111
+00:36:59,076 --> 00:37:03,275
+>> All of this is going to important
+
+1112
+00:37:00,916 --> 00:37:05,836
+because there's a cognitive load both
+
+1113
+00:37:03,275 --> 00:37:08,594
+for the organization and for the users.
+
+1114
+00:37:05,835 --> 00:37:11,035
+If I release 300 features in a given
+
+1115
+00:37:08,594 --> 00:37:12,715
+week, you and I know it, how many users
+
+1116
+00:37:11,036 --> 00:37:15,316
+are going to discover every feature, try
+
+1117
+00:37:12,715 --> 00:37:16,795
+every feature, adopt every feature?
+
+1118
+00:37:15,315 --> 00:37:17,955
+You're not even going to be able to AB
+
+1119
+00:37:16,795 --> 00:37:20,795
+test because you're going to have so
+
+1120
+00:37:17,956 --> 00:37:22,036
+many people looking at uh uh a small
+
+1121
+00:37:20,795 --> 00:37:24,634
+number of people looking at so many
+
+1122
+00:37:22,036 --> 00:37:26,036
+things. So I do think that the fact that
+
+1123
+00:37:24,635 --> 00:37:27,756
+we can build everything doesn't mean
+
+1124
+00:37:26,036 --> 00:37:28,796
+that we should build everything and
+
+1125
+00:37:27,755 --> 00:37:31,235
+anything.
+
+1126
+00:37:28,795 --> 00:37:32,394
+Uh and that judgment, that criteria
+
+1127
+00:37:31,235 --> 00:37:33,875
+still matters a lot.
+
+1128
+00:37:32,394 --> 00:37:35,835
+>> No, I think about this a lot as like
+
+1129
+00:37:33,875 --> 00:37:38,235
+product slot. Like we talk about AI slot
+
+1130
+00:37:35,835 --> 00:37:39,515
+for content or images, but with you can
+
+1131
+00:37:38,235 --> 00:37:41,275
+code everything, we're getting kind of
+
+1132
+00:37:39,516 --> 00:37:43,155
+product slot in our products. I think
+
+1133
+00:37:41,275 --> 00:37:44,835
+that taste is really important. And
+
+1134
+00:37:43,155 --> 00:37:46,235
+look, you've been a product management,
+
+1135
+00:37:44,835 --> 00:37:48,035
+a great leader. You've built great teams
+
+1136
+00:37:46,235 --> 00:37:50,114
+at Google. You built incredible teams at
+
+1137
+00:37:48,036 --> 00:37:52,115
+Roblox. I meet a lot of like Manuel
+
+1138
+00:37:50,114 --> 00:37:53,555
+disciples who kind of talk about what
+
+1139
+00:37:52,114 --> 00:37:55,515
+they've learned from you and seen over
+
+1140
+00:37:53,556 --> 00:37:57,316
+the years. You know, what's the advice
+
+1141
+00:37:55,516 --> 00:37:59,836
+that you used to give a product manager
+
+1142
+00:37:57,315 --> 00:38:01,076
+to really help them become great? And
+
+1143
+00:37:59,835 --> 00:38:03,235
+how do you change that a little bit now
+
+1144
+00:38:01,076 --> 00:38:04,836
+to still retain that sense of taste, but
+
+1145
+00:38:03,235 --> 00:38:06,675
+maybe some things that need to change?
+
+1146
+00:38:04,835 --> 00:38:08,634
+>> Yeah, look, I there are a few things
+
+1147
+00:38:06,675 --> 00:38:12,915
+that I tell people very consistently.
+
+1148
+00:38:08,635 --> 00:38:15,756
+One is you got to develop the confidence
+
+1149
+00:38:12,916 --> 00:38:19,155
+to trust your intuition, but not
+
+1150
+00:38:15,755 --> 00:38:20,955
+necessarily be insanely stubborn about
+
+1151
+00:38:19,155 --> 00:38:23,235
+the solution, right?
+
+1152
+00:38:20,956 --> 00:38:25,155
+Uh Mark also used to say this where
+
+1153
+00:38:23,235 --> 00:38:27,516
+Pinkus where he said, hey, get married
+
+1154
+00:38:25,155 --> 00:38:29,114
+to your insights, not to the solution.
+
+1155
+00:38:27,516 --> 00:38:31,195
+And I think it's a general good idea,
+
+1156
+00:38:29,114 --> 00:38:33,675
+which is for a given insight, they can
+
+1157
+00:38:31,195 --> 00:38:36,394
+be 10 different product versions of what
+
+1158
+00:38:33,675 --> 00:38:37,875
+could uh address that insight.
+
+1159
+00:38:36,394 --> 00:38:39,634
+But I do think that having a point of
+
+1160
+00:38:37,875 --> 00:38:42,476
+view and conviction where you want to
+
+1161
+00:38:39,635 --> 00:38:44,395
+go, uh uh going back to one versus 100,
+
+1162
+00:38:42,476 --> 00:38:47,237
+we're talking to it more than 20 years
+
+1163
+00:38:44,394 --> 00:38:50,277
+ago or close to 20 years ago.
+
+1164
+00:38:47,237 --> 00:38:52,677
+I didn't have any data that said people
+
+1165
+00:38:50,277 --> 00:38:54,797
+want to play a game show on a console
+
+1166
+00:38:52,677 --> 00:38:55,817
+from their house with a live host or
+
+1167
+00:38:54,797 --> 00:38:57,356
+whatever.
+
+1168
+00:38:55,817 --> 00:38:59,757
+I had a point of view, I had an
+
+1169
+00:38:57,356 --> 00:39:02,516
+intuition, I had some insights that
+
+1170
+00:38:59,757 --> 00:39:04,476
+people were raving, going crazy for this
+
+1171
+00:39:02,516 --> 00:39:06,876
+content, and I wanted to create
+
+1172
+00:39:04,476 --> 00:39:08,876
+something similar on a console, right?
+
+1173
+00:39:06,876 --> 00:39:11,157
+And find the attributes. I actually did
+
+1174
+00:39:08,876 --> 00:39:12,996
+a lot of analysis of what makes a great
+
+1175
+00:39:11,157 --> 00:39:15,237
+TV show great and what do I need to
+
+1176
+00:39:12,996 --> 00:39:16,956
+bring to the console to make it great.
+
+1177
+00:39:15,237 --> 00:39:19,157
+That's not, I mean, there's a lot of
+
+1178
+00:39:16,956 --> 00:39:21,156
+insights and maybe discussion with smart
+
+1179
+00:39:19,157 --> 00:39:22,957
+people to get to those answers, but
+
+1180
+00:39:21,157 --> 00:39:24,137
+there was no data necessarily that was
+
+1181
+00:39:22,956 --> 00:39:25,777
+going to say that.
+
+1182
+00:39:24,137 --> 00:39:28,417
+Um, so the insights is very important.
+
+1183
+00:39:25,777 --> 00:39:30,777
+The second part is I say one of the
+
+1184
+00:39:28,416 --> 00:39:33,737
+biggest roles or most important roles of
+
+1185
+00:39:30,777 --> 00:39:35,456
+a product manager is to anticipate
+
+1186
+00:39:33,737 --> 00:39:36,777
+what's going to happen based on the
+
+1187
+00:39:35,456 --> 00:39:37,976
+decisions that you made.
+
+1188
+00:39:36,777 --> 00:39:40,577
+And some people are really good at
+
+1189
+00:39:37,976 --> 00:39:41,896
+looking at the first derivative. I say,
+
+1190
+00:39:40,577 --> 00:39:44,337
+no, you need to look at the second and
+
+1191
+00:39:41,896 --> 00:39:45,136
+third derivative. And the more you can
+
+1192
+00:39:44,336 --> 00:39:45,777
+anticipate
+
+1193
+00:39:45,137 --> 00:39:47,417
+>> Right.
+
+1194
+00:39:45,777 --> 00:39:48,936
+>> whether there's going to be a regulatory
+
+1195
+00:39:47,416 --> 00:39:51,656
+issue with this, whether there's going
+
+1196
+00:39:48,936 --> 00:39:53,616
+to be privacy concerns, or whether this
+
+1197
+00:39:51,657 --> 00:39:56,777
+is going to create good economic value
+
+1198
+00:39:53,617 --> 00:39:58,657
+or good ROI or not, the better, again,
+
+1199
+00:39:56,777 --> 00:40:01,237
+goes back to your intuition, the better
+
+1200
+00:39:58,657 --> 00:40:03,197
+your initial proposal is going to be.
+
+1201
+00:40:01,237 --> 00:40:05,157
+The you're going to be often more right
+
+1202
+00:40:03,197 --> 00:40:06,717
+than wrong and and you're going to get
+
+1203
+00:40:05,157 --> 00:40:09,037
+those things right. I don't think those
+
+1204
+00:40:06,717 --> 00:40:10,356
+things change. Uh, as I mentioned, the
+
+1205
+00:40:09,036 --> 00:40:11,916
+fact that I can create a lot of things
+
+1206
+00:40:10,356 --> 00:40:13,797
+doesn't mean that I don't need to
+
+1207
+00:40:11,916 --> 00:40:15,616
+understand how the market is going to
+
+1208
+00:40:13,797 --> 00:40:16,916
+receive it and what's going to happen.
+
+1209
+00:40:15,617 --> 00:40:18,477
+It's kind of can you anticipate when you
+
+1210
+00:40:16,916 --> 00:40:19,596
+put that feature out, what's going to
+
+1211
+00:40:18,476 --> 00:40:21,356
+happen? What's going to happen to in in
+
+1212
+00:40:19,597 --> 00:40:22,437
+a two-sided marketplace? What's going to
+
+1213
+00:40:21,356 --> 00:40:24,717
+happen to creators? What's going to
+
+1214
+00:40:22,436 --> 00:40:26,317
+happen to consumers? Uh, uh, is a
+
+1215
+00:40:24,717 --> 00:40:28,717
+regulator going to have an issue with
+
+1216
+00:40:26,317 --> 00:40:30,157
+it? Is does it work in every market?
+
+1217
+00:40:28,717 --> 00:40:31,757
+Like all of those things, of course, you
+
+1218
+00:40:30,157 --> 00:40:34,437
+can throw everything to the wall and see
+
+1219
+00:40:31,757 --> 00:40:37,717
+what happens, but that shouldn't take
+
+1220
+00:40:34,436 --> 00:40:40,516
+away from your ability to kind of look
+
+1221
+00:40:37,717 --> 00:40:41,396
+into the future and see uh and see
+
+1222
+00:40:40,516 --> 00:40:43,076
+what's going to happen.
+
+1223
+00:40:41,396 --> 00:40:44,916
+It reminds me that when, you know, when
+
+1224
+00:40:43,077 --> 00:40:45,757
+we got really good at AB testing
+
+1225
+00:40:44,916 --> 00:40:47,876
+>> Yeah.
+
+1226
+00:40:45,757 --> 00:40:49,758
+>> and and and it was a novel concept to AB
+
+1227
+00:40:47,876 --> 00:40:51,237
+test every feature. There were people
+
+1228
+00:40:49,757 --> 00:40:53,518
+who just wanted to A/B test everything
+
+1229
+00:40:51,237 --> 00:40:55,117
+and you said like, why? I mean, you need
+
+1230
+00:40:53,518 --> 00:40:57,798
+to have a point of view. We cannot
+
+1231
+00:40:55,117 --> 00:40:59,317
+discuss ad nauseam the color palette and
+
+1232
+00:40:57,797 --> 00:41:00,837
+say, now we're going to A/B test it.
+
+1233
+00:40:59,318 --> 00:41:02,478
+Like have a point of view and go with
+
+1234
+00:41:00,838 --> 00:41:04,238
+that. It's not going to change
+
+1235
+00:41:02,478 --> 00:41:05,717
+everything so dramatically. So you need
+
+1236
+00:41:04,237 --> 00:41:07,637
+to know what to test and what not to
+
+1237
+00:41:05,717 --> 00:41:08,837
+test. You need to have confidence and
+
+1238
+00:41:07,637 --> 00:41:09,478
+you need to anticipate what's going to
+
+1239
+00:41:08,838 --> 00:41:10,918
+happen.
+
+1240
+00:41:09,478 --> 00:41:12,838
+>> No, I like that really really good. That
+
+1241
+00:41:10,918 --> 00:41:14,038
+point about A/B testing is so right.
+
+1242
+00:41:12,838 --> 00:41:15,478
+People started to get so data driven
+
+1243
+00:41:14,038 --> 00:41:17,518
+that we're like, oh, we'll just follow
+
+1244
+00:41:15,478 --> 00:41:18,758
+exactly what the metric says and we'll
+
+1245
+00:41:17,518 --> 00:41:21,038
+follow, you know, now maybe just what
+
+1246
+00:41:18,757 --> 00:41:22,717
+the AI says and you won't retain that
+
+1247
+00:41:21,038 --> 00:41:24,157
+human point of view and taste. And you
+
+1248
+00:41:22,717 --> 00:41:24,717
+really need to be data informed, not not
+
+1249
+00:41:24,157 --> 00:41:26,757
+data driven.
+
+1250
+00:41:24,717 --> 00:41:28,237
+>> 100%. I use that term a lot. I say data
+
+1251
+00:41:26,757 --> 00:41:31,397
+informed versus data driven. And to your
+
+1252
+00:41:28,237 --> 00:41:33,538
+point with AI, we need to still, I mean,
+
+1253
+00:41:31,398 --> 00:41:35,778
+it's still not perfect. You still need
+
+1254
+00:41:33,538 --> 00:41:37,898
+to be willing to question the
+
+1255
+00:41:35,777 --> 00:41:39,777
+suggestion, the recommendation, maybe
+
+1256
+00:41:37,898 --> 00:41:41,658
+double check one number it give it gave
+
+1257
+00:41:39,777 --> 00:41:43,777
+you to see if you trust all the data
+
+1258
+00:41:41,657 --> 00:41:45,697
+that it give you uh that you're getting
+
+1259
+00:41:43,777 --> 00:41:50,377
+from it. So so I think that it shouldn't
+
+1260
+00:41:45,697 --> 00:41:53,817
+remove our ability to have judgment, to
+
+1261
+00:41:50,378 --> 00:41:54,418
+make informed decisions and and then do
+
+1262
+00:41:53,818 --> 00:41:55,698
+the right thing.
+
+1263
+00:41:54,418 --> 00:41:57,178
+>> So you've had this incredible career
+
+1264
+00:41:55,697 --> 00:41:58,857
+spanning all these different companies.
+
+1265
+00:41:57,177 --> 00:42:00,458
+If you go back to one or two things that
+
+1266
+00:41:58,858 --> 00:42:02,458
+you worked on where you had this
+
+1267
+00:42:00,458 --> 00:42:03,538
+judgment, maybe even against all odds,
+
+1268
+00:42:02,458 --> 00:42:05,057
+that you just look back and you're like,
+
+1269
+00:42:03,538 --> 00:42:06,538
+I'm really glad we did that. What would
+
+1270
+00:42:05,057 --> 00:42:09,018
+one or two of those be?
+
+1271
+00:42:06,538 --> 00:42:10,858
+>> Uh there there's a bunch of those. I
+
+1272
+00:42:09,018 --> 00:42:13,137
+think look, uh, I mean, we talk a lot
+
+1273
+00:42:10,858 --> 00:42:14,978
+about this one, but I I think One versus
+
+1274
+00:42:13,137 --> 00:42:17,297
+100 was a very proud moment because it
+
+1275
+00:42:14,978 --> 00:42:19,818
+was it was a...
+
+1276
+00:42:17,297 --> 00:42:21,697
+it went from an inside to "no one
+
+1277
+00:42:19,818 --> 00:42:24,738
+believed this could be done or should be
+
+1278
+00:42:21,697 --> 00:42:27,737
+done" to, I don't know, stubbornness and
+
+1279
+00:42:24,737 --> 00:42:30,097
+and high conviction, but also a ton of
+
+1280
+00:42:27,737 --> 00:42:32,018
+passion and willing to make it happen
+
+1281
+00:42:30,097 --> 00:42:34,697
+and releasing something that, when it
+
+1282
+00:42:32,018 --> 00:42:36,577
+came out, it was insanely novel.
+
+1283
+00:42:34,697 --> 00:42:39,458
+People loved it. I I think that you if
+
+1284
+00:42:36,577 --> 00:42:40,978
+you type one versus 100 Xbox or next
+
+1285
+00:42:39,458 --> 00:42:42,858
+today, there're going to be people
+
+1286
+00:42:40,978 --> 00:42:44,458
+saying bring it back. And that gives me
+
+1287
+00:42:42,858 --> 00:42:46,057
+joy, right? Like like I'm very proud of
+
+1288
+00:42:44,458 --> 00:42:47,657
+that and it it was fun.
+
+1289
+00:42:46,057 --> 00:42:50,297
+Look, there were moments at YouTube and
+
+1290
+00:42:47,657 --> 00:42:52,860
+at Roblox. There's an interesting one.
+
+1291
+00:42:50,297 --> 00:42:54,339
+Uh you know, coming from YouTube, I knew
+
+1292
+00:42:52,860 --> 00:42:56,099
+a lot about personalization and
+
+1293
+00:42:54,340 --> 00:42:59,100
+recommendations and the power that they
+
+1294
+00:42:56,099 --> 00:43:01,900
+had. And Roblox as a user generated
+
+1295
+00:42:59,099 --> 00:43:04,920
+content platform also uh has an amazing
+
+1296
+00:43:01,900 --> 00:43:06,900
+discovery and recommendation system.
+
+1297
+00:43:04,920 --> 00:43:08,579
+And there were things that I had to
+
+1298
+00:43:06,900 --> 00:43:11,019
+quickly figure out that were not
+
+1299
+00:43:08,579 --> 00:43:13,579
+analogous between video and gaming. So
+
+1300
+00:43:11,019 --> 00:43:16,259
+for example, when you watch a video on
+
+1301
+00:43:13,579 --> 00:43:18,059
+YouTube, more often than not, you watch
+
+1302
+00:43:16,260 --> 00:43:19,180
+it and you're done. Unless it's a music
+
+1303
+00:43:18,059 --> 00:43:21,420
+video or something that you want to
+
+1304
+00:43:19,179 --> 00:43:23,379
+share with other people, you most likely
+
+1305
+00:43:21,420 --> 00:43:25,300
+will only watch it once. Whereas when
+
+1306
+00:43:23,380 --> 00:43:27,700
+you find a game that you like, you may
+
+1307
+00:43:25,300 --> 00:43:30,380
+play that game for a year. How do you
+
+1308
+00:43:27,699 --> 00:43:32,579
+factor that into a recommendation
+
+1309
+00:43:30,380 --> 00:43:35,220
+algorithm? The other part is if you
+
+1310
+00:43:32,579 --> 00:43:36,739
+watch a video by yourself, you may share
+
+1311
+00:43:35,219 --> 00:43:37,779
+it with other people to have a, you
+
+1312
+00:43:36,739 --> 00:43:39,939
+know, what we used to call a water
+
+1313
+00:43:37,780 --> 00:43:41,500
+cooler moment. But it doesn't matter.
+
+1314
+00:43:39,940 --> 00:43:42,420
+You're going to find joy watching that
+
+1315
+00:43:41,500 --> 00:43:44,739
+video when you're doing it with
+
+1316
+00:43:42,420 --> 00:43:47,099
+yourself. If every person in Roblox
+
+1317
+00:43:44,739 --> 00:43:48,899
+played a different game, that probably
+
+1318
+00:43:47,099 --> 00:43:50,900
+wouldn't be as fun because they are not
+
+1319
+00:43:48,900 --> 00:43:53,579
+playing together. So how do you factor
+
+1320
+00:43:50,900 --> 00:43:55,300
+in the momentum that the community have?
+
+1321
+00:43:53,579 --> 00:43:56,900
+And and it's it's all about going back
+
+1322
+00:43:55,300 --> 00:43:58,260
+to first principles where you say, hey,
+
+1323
+00:43:56,900 --> 00:44:00,220
+there are similarities between two
+
+1324
+00:43:58,260 --> 00:44:02,580
+things, but there's nuance. And you need
+
+1325
+00:44:00,219 --> 00:44:04,819
+to actually identify what is it what's
+
+1326
+00:44:02,579 --> 00:44:05,940
+different about a game than a video when
+
+1327
+00:44:04,820 --> 00:44:08,000
+you're thinking about recommendation
+
+1328
+00:44:05,940 --> 00:44:09,599
+systems. And that was a good moment of
+
+1329
+00:44:08,000 --> 00:44:10,000
+insights and and development within
+
+1330
+00:44:09,599 --> 00:44:10,960
+Roblox.
+
+1331
+00:44:10,000 --> 00:44:12,400
+>> That's really cool. And that really
+
+1332
+00:44:10,960 --> 00:44:15,320
+powers probably a lot of what the Roblox
+
+1333
+00:44:12,400 --> 00:44:17,039
+recommendation system is today. Um this
+
+1334
+00:44:15,320 --> 00:44:18,920
+has been so awesome. Just very last
+
+1335
+00:44:17,039 --> 00:44:20,543
+question for you is, if you just think
+
+1336
+00:44:18,920 --> 00:44:22,119
+forward, kind of what are a couple of
+
+1337
+00:44:20,543 --> 00:44:23,400
+the things that you're looking at, that
+
+1338
+00:44:22,119 --> 00:44:24,799
+you're getting really excited about,
+
+1339
+00:44:23,400 --> 00:44:26,200
+where you think there's going to be a
+
+1340
+00:44:24,800 --> 00:44:27,240
+lot of change and opportunity in the
+
+1341
+00:44:26,199 --> 00:44:29,759
+next couple years?
+
+1342
+00:44:27,239 --> 00:44:31,479
+>> Yeah, look, I I I do think, I mean, it's
+
+1343
+00:44:29,760 --> 00:44:35,080
+interesting, right? Every vertical in
+
+1344
+00:44:31,480 --> 00:44:37,599
+some way, as we know, can be redefined
+
+1345
+00:44:35,079 --> 00:44:38,840
+or improved with what we're seeing, both
+
+1346
+00:44:37,599 --> 00:44:40,920
+with the interface model and with the
+
+1347
+00:44:38,840 --> 00:44:42,960
+AI. There's some people that feel, and I
+
+1348
+00:44:40,920 --> 00:44:45,159
+agree with this, that, you know, in the
+
+1349
+00:44:42,960 --> 00:44:46,720
+in the in the current world, a lot of
+
+1350
+00:44:45,159 --> 00:44:48,319
+these services are called concierge.
+
+1351
+00:44:46,719 --> 00:44:51,039
+You're paying a premium, you're paying a
+
+1352
+00:44:48,320 --> 00:44:52,000
+retainer to get this type, this level of
+
+1353
+00:44:51,039 --> 00:44:53,759
+service.
+
+1354
+00:44:52,000 --> 00:44:56,280
+And now you can actually get everything
+
+1355
+00:44:53,760 --> 00:44:58,801
+concierge to everybody, which is pretty
+
+1356
+00:44:56,280 --> 00:45:01,360
+fantastic. And what I mean by that is a
+
+1357
+00:44:58,800 --> 00:45:04,201
+travel agent or or or or a financial
+
+1358
+00:45:01,360 --> 00:45:06,201
+advisor or even a decorator. The uh
+
+1359
+00:45:04,201 --> 00:45:08,280
+yesterday, I I took some pictures of a
+
+1360
+00:45:06,201 --> 00:45:10,280
+place in my house. I went and I gave it
+
+1361
+00:45:08,280 --> 00:45:12,320
+some ideas of what I wanted to do. It
+
+1362
+00:45:10,280 --> 00:45:15,121
+rendered some images for me. It made a
+
+1363
+00:45:12,320 --> 00:45:17,240
+plan. Now I can go to a builder with a
+
+1364
+00:45:15,121 --> 00:45:19,521
+lot more information about what I'm
+
+1365
+00:45:17,240 --> 00:45:22,161
+going to build. I It's fascinating. Like
+
+1366
+00:45:19,521 --> 00:45:24,401
+if if you're willing to do the work,
+
+1367
+00:45:22,161 --> 00:45:27,001
+you're going to be able to advance your
+
+1368
+00:45:24,400 --> 00:45:28,520
+life in so so many ways. So verticals
+
+1369
+00:45:27,001 --> 00:45:30,281
+and concierge are interesting. I do
+
+1370
+00:45:28,521 --> 00:45:31,441
+think and people we're seeing a trend
+
+1371
+00:45:30,280 --> 00:45:31,641
+back to IRL,
+
+1372
+00:45:31,440 --> 00:45:33,560
+>> Yeah.
+
+1373
+00:45:31,641 --> 00:45:35,161
+>> which I love because we all love, I
+
+1374
+00:45:33,561 --> 00:45:37,081
+mean, as much as I love the products
+
+1375
+00:45:35,161 --> 00:45:38,760
+that we have built and I think they're
+
+1376
+00:45:37,081 --> 00:45:40,001
+great for people,
+
+1377
+00:45:38,760 --> 00:45:41,960
+I also think that it's important that
+
+1378
+00:45:40,001 --> 00:45:44,641
+people spend time with other people
+
+1379
+00:45:41,960 --> 00:45:47,400
+outside, with family, with friends. And
+
+1380
+00:45:44,641 --> 00:45:51,201
+and I think that going back to this
+
+1381
+00:45:47,400 --> 00:45:53,800
+notion that live interactive event
+
+1382
+00:45:51,201 --> 00:45:56,240
+driven things are going to be more
+
+1383
+00:45:53,800 --> 00:45:58,081
+appealing for people in a world where we
+
+1384
+00:45:56,240 --> 00:46:00,800
+may end up more I don't want to call it
+
+1385
+00:45:58,081 --> 00:46:02,881
+isolated. That's too doomsday, but look,
+
+1386
+00:46:00,800 --> 00:46:04,520
+if you have a complete personal feed of
+
+1387
+00:46:02,880 --> 00:46:06,641
+content and I have a completely personal
+
+1388
+00:46:04,521 --> 00:46:08,240
+feed of content and it's completely
+
+1389
+00:46:06,641 --> 00:46:10,041
+different,
+
+1390
+00:46:08,240 --> 00:46:11,521
+we may lose the opportunity to talk
+
+1391
+00:46:10,041 --> 00:46:12,841
+about joint things.
+
+1392
+00:46:11,521 --> 00:46:15,760
+And so I think that people are going to
+
+1393
+00:46:12,840 --> 00:46:17,440
+crave moments where they come together
+
+1394
+00:46:15,760 --> 00:46:18,161
+and enjoy something together. And I
+
+1395
+00:46:17,440 --> 00:46:19,280
+think that there's going to be
+
+1396
+00:46:18,161 --> 00:46:20,441
+opportunities in that space.
+
+1397
+00:46:19,280 --> 00:46:21,960
+>> No, I love that. And I love the idea
+
+1398
+00:46:20,440 --> 00:46:23,160
+that maybe AI can actually be the tool
+
+1399
+00:46:21,960 --> 00:46:23,960
+that helps us get back out into the
+
+1400
+00:46:23,161 --> 00:46:24,800
+world together.
+
+1401
+00:46:23,960 --> 00:46:25,920
+>> 100%.
+
+1402
+00:46:24,800 --> 00:46:27,201
+>> Well, I'm glad that this brought us
+
+1403
+00:46:25,920 --> 00:46:28,040
+together. It's great to see you and
+
+1404
+00:46:27,201 --> 00:46:29,201
+thank you so much.
+
+1405
+00:46:28,041 --> 00:46:29,801
+>> Thank you, Josh. Enjoyed very much the
+
+1406
+00:46:29,201 --> 00:46:31,920
+conversation.
+
+1407
+00:46:29,800 --> 00:46:31,920
+>> Awesome.
