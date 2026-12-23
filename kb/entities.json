@@ -261,6 +261,7 @@
   "china": {"name": "China", "ticker": null, "kind": "country", "aliases": ["china (state)"]},
   "chipotle": {"name": "Chipotle", "ticker": "CMG", "kind": "company", "aliases": ["chipotle (cmg)"]},
   "chris-camillo": {"name": "Chris Camillo", "ticker": null, "kind": "person", "aliases": ["chris @ dumb money live"]},
+  "chris-doyle": {"name": "Chris Doyle", "ticker": null, "kind": "person", "aliases": []},
   "chris-koerner": {"name": "Chris Koerner", "ticker": null, "kind": "person", "aliases": []},
   "christian-garrett": {"name": "Christian Garrett", "ticker": null, "kind": "person", "aliases": []},
   "christopher-waller": {"name": "Christopher Waller", "ticker": null, "kind": "person", "aliases": []},
