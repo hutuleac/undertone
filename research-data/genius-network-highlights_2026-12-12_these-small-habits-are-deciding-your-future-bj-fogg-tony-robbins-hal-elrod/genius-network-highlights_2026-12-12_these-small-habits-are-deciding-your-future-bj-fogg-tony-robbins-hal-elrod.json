@@ -1,0 +1,450 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "These Small Habits Are Deciding Your Future | BJ Fogg, Tony Robbins & Hal Elrod",
+  "channel": "Genius Network Highlights",
+  "speakers": "BJ Fogg, Tony Robbins, Hal Elrod, Nir Eyal, Darren Hardy, Keith Cunningham, Brian Tracy, Eben Pagan, Paul Hoffman, Steven Crane, Jason Campbell, Natalie Jill, Benjamin Hardy, Robin Sharma, Verne Harnish, Joe Polish (host)",
+  "date": "2026-12-12",
+  "video_url": "https://www.youtube.com/watch?v=X3KS7XFHoAU",
+  "thread_line": "9 threads · start tiny · emotion vs repetition · design for ease · discipline vs design · mornings · focus and learning · how apps hook you · untangling bad habits · identity",
+  "category": "life",
+  "region": ""
+ },
+ "snapshot": [
+  "A nearly three-hour mashup of Genius Network talks from 2014 to 2025. Stanford behavior scientist BJ Fogg fills about half of it, with 15 other voices around him.",
+  "**Fogg's core advice:** make the new habit so small you can't fail, attach it to something you already do, and celebrate right after. Then keep the bar low.",
+  "What makes a habit stick is disputed. Fogg says emotion, not repetition; Hal Elrod and Eben Pagan both work with 30 days.",
+  "So is discipline. Brian Tracy calls it the most important quality you can build; Fogg says don't blame your willpower, redesign the habit.",
+  "Tony Robbins, Elrod and Benjamin Hardy each protect the start of the day, with routines that take from 10 minutes to an hour.",
+  "Darren Hardy, Tracy and Verne Harnish push focus and reading: do the few things that matter, and learn every day.",
+  "Nir Eyal shows how apps use the same mechanics on you: a bad feeling, an easy action, an unpredictable reward.",
+  "Bad habits are a tangle, not a single thing to break. Start with the easiest strand, and expect to face what the habit was covering."
+ ],
+ "themes": [
+  {
+   "id": "start-tiny",
+   "tags": [
+    "mindset",
+    "health"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "BJ FOGG · STEVEN CRANE · JASON CAMPBELL",
+   "title": "Start so small you can't fail, and never raise the bar",
+   "lead": "Shrink the habit to one sentence, one tooth or one second; doing more is always optional.",
+   "bullets": [
+    "**The recipe:** after an anchor you already do reliably, do the tiny behavior, then celebrate. Crane's examples: floss one tooth, or put your running shoes by the door and stop there.",
+    "To finish a book, Fogg's habit was only to open it when he sat down on the patio. His bookmark was a yellow Post-it with a smiley face, so the reward was built in.",
+    "To write one, he does a sentence a day. He also leaves a few easy fixes undone and lists them, so the next session starts with quick wins.",
+    "**People get the method wrong** by going from 12 pushups to 15 to 20. You'll naturally do more on good days, but the minimum stays the minimum.",
+    "It still has to mean something: looking at the floss container is too small to count.",
+    "Campbell tells people who can't meditate for 10 minutes to do it for 1 second and congratulate themselves. He says more people have ended up meditating beyond 10 minutes a day this way.",
+    "Campbell's own rule is one burpee before any meal or snack. He now does 30 to 50 a day."
+   ],
+   "quote": {
+    "text": "You start small, you set the bar low, and you keep it low.",
+    "cite": "— BJ Fogg"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "emotion-vs-repetition",
+   "tags": [
+    "mindset",
+    "health"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "FOGG · ELROD · PAGAN",
+   "title": "What makes a habit stick: a good feeling, or 30 days of repeating it?",
+   "lead": "Fogg says the 21-day and 66-day rules are wrong because emotion wires in a habit; Elrod and Pagan still plan around 30 days.",
+   "bullets": [
+    "**Fogg: repetition goes along with habit strength but doesn't cause it.** He took a restless-leg pill nightly for 20 to 25 years and still had to remember it, until he tied it to stepping out of the evening shower.",
+    "Other habits form in one go: the special guitar he bought in Nashville, the classroom seat you pick on day one, the walk from the hotel elevator to your room.",
+    "He calls the feeling of success *shine*. You can trigger it with a quick \"good for me\" or by linking the act to a bigger purpose. In 2003 his lab tried chocolate for every deleted email, which wasn't practical.",
+    "Celebration must feel authentic. If it feels awkward or stupid it backfires, so pick a habit with visible results, such as tidying.",
+    "**Elrod: three 10-day phases,** unbearable, uncomfortable, then unstoppable. Knowing the first 10 days are the worst makes them easier to get through.",
+    "Elrod cites the 66-day figure from *The One Thing* but thinks your belief sets the timeline. Thirty days is his sweet spot.",
+    "**Pagan: a fixed ritual,** the same steps at the exact same time every day for 30 days, using willpower only until it runs by itself."
+   ],
+   "quote": {
+    "text": "Repetition does not create the habit. It's not causal.",
+    "cite": "— BJ Fogg"
+   },
+   "watch": "Fogg teaches and certifies coaches in his own method, and says research on celebration is still at the forefront. Elrod says there is no exact science behind his three phases.",
+   "names": null
+  },
+  {
+   "id": "design-for-ease",
+   "tags": [
+    "mindset",
+    "health"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "BJ FOGG",
+   "title": "Make it easier instead of trying to want it more",
+   "lead": "If a behavior is easy enough, motivation can sag and you'll still do it.",
+   "bullets": [
+    "**B = MAP:** a behavior happens when motivation, ability and a prompt meet at the same moment. He renamed \"trigger\" to \"prompt\" because people confused it with motivation.",
+    "**Three steps:** pick a precise behavior you already want, make it easy, and make sure something prompts it. Two pushups survive a bad day; 20 don't.",
+    "Be concrete. In his frog-and-monkey story, a glass of water on the desk beats a resolution to drink more, and starting easy with kettlebells beats starting hard.",
+    "**When it isn't working,** check in order: is it tiny enough, is the prompt specific (\"after I start the dishwasher\", not \"after breakfast\"), have you rehearsed the celebration, do you actually want it? If not, drop it.",
+    "His sister writes her current habit on the bathroom mirror in whiteboard marker, so it's visible and easy to revise.",
+    "**Super fridge:** he and his partner Denny stopped keeping bread and ice cream at home and prepped containers of food they could eat freely. The fridge's job became keeping them on plan.",
+    "Travel breaks habits because the context changed. Design a separate set for the road; only a few \"super habits\", like brushing your teeth, happen everywhere."
+   ],
+   "quote": {
+    "text": "Instead, take that energy and say, how can I make this easier to do?",
+    "cite": "— BJ Fogg"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "discipline-vs-design",
+   "tags": [
+    "mindset",
+    "career"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "CUNNINGHAM · TRACY · PAGAN · FOGG · B. HARDY",
+   "title": "Discipline or design? The speakers split on willpower and goals",
+   "lead": "Tracy and Cunningham say discipline is what moves you forward; Fogg says relying on it sets most people up to fail.",
+   "bullets": [
+    "**Cunningham: habits keep you where you are, discipline improves you.** He got there on a walk around the block, after a lunch companion in Austin asked him for the difference.",
+    "**Tracy: self-discipline comes first.** Kop Kopmeyer, who collected 1,000 success principles over 54 years, told him so. He quotes Elbert Hubbard: do what you should, when you should, whether you feel like it or not.",
+    "Tracy's exercise is to write your top 10 goals from memory on a blank page every morning for a month, without looking back at earlier pages.",
+    "**Fogg: goals and tracking only help some people.** For others, a specific goal just confirms they're failing. He asked the fitness body ACE to stop promoting readiness for change, and has doubts about its SMART goals advice.",
+    "His two tests for any technique: does it help you do what you already want to do, and does it help you feel successful?",
+    "**Pagan sits between them.** Willpower is limited and gets burned up by decisions and inner conflict, so spend it on building the ritual. He credits Jim Loehr and Tony Schwartz.",
+    "Benjamin Hardy, author of *Willpower Doesn't Work*, sees willpower as a framing problem: change how you see the food or yourself and you probably won't need it."
+   ],
+   "quote": {
+    "text": "I think habits maintain and I think discipline improves.",
+    "cite": "— Keith Cunningham"
+   },
+   "watch": "Cunningham offers this as his perspective, not a rule, and agrees some habits do help you improve.",
+   "names": null
+  },
+  {
+   "id": "mornings",
+   "tags": [
+    "mindset",
+    "health"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "ROBBINS · ELROD · B. HARDY · FOGG",
+   "title": "Win the morning, starting the night before",
+   "lead": "Each of them decides how the day starts instead of waiting to feel ready.",
+   "bullets": [
+    "**Robbins, body first:** about 60 seconds in 56-degree water (the river in Sun Valley was 38), then three sets of 10 explosive breaths.",
+    "Then about 10 minutes: 3 on things he's grateful for, 3 on a blessing for himself and others, 3 on three outcomes he pictures as already done. One gratitude is always small; after interviewing Buzz Aldrin and others, he says many astronauts struggled after the moon because they forgot to find adventure in a smile.",
+    "He calls it priming, and cites a study where 80% of people who had held a hot coffee later described a story's character as warm, while those given iced coffee said cold.",
+    "**Elrod's SAVERS:** silence, affirmations, visualization, exercise, reading, scribing. It began in the 2008 crash, when his friend John Berghoff sent him out running with a Jim Rohn audio. He couldn't choose between six practices, so he did 10 minutes of each.",
+    "In a survey of his community, 72% said they had never been a morning person. His fixes: set your intention before bed, put the alarm in the bathroom, drink a full glass of water before coffee.",
+    "**Benjamin Hardy** commits the night before to produce something before 8:00 a.m., with one idea ready. Ten minutes of outlining is enough to get him writing freely.",
+    "**Fogg's one prescribed habit:** when your feet touch the floor, say \"it's going to be a great day\", even if you don't believe it."
+   ],
+   "quote": {
+    "text": "If you don't have 10 minutes for yourself, you don't have a life.",
+    "cite": "— Tony Robbins"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "focus-and-learning",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "D. HARDY · TRACY · PAGAN · SHARMA · HARNISH · CUNNINGHAM",
+   "title": "Do the few things that matter, and read every day",
+   "lead": "Successful people, in these accounts, say no to almost everything and make learning a daily routine.",
+   "bullets": [
+    "**Darren Hardy** asked a wealthy 100-year-old, who came from Soviet Ukraine and never went to high school, to write down all he'd learned. It filled two-thirds of one sheet, and the first line was that only a few things matter to anything. Not feeling smart, the man simply repeated what worked until he mastered it.",
+    "Darren Hardy's other examples: Dr. Oz did only the two or three steps of a heart operation that decide survival, Steve Jobs was as proud of what Apple didn't do, and Warren Buffett turns down 99 of every 100 great opportunities.",
+    "**Tracy:** start your most important task first and finish it before opening email. He says each email check costs 17 minutes of refocusing.",
+    "**Pagan** took uninterrupted blocks of at least a couple of hours from Peter Drucker's *The Effective Executive*. Get interrupted every 20 minutes and nothing gets done.",
+    "**Harnish** ran an executive program for 15 years and says he could predict who would build the biggest, fastest companies: those hungriest to learn. His examples include Mark Cuban's 3 hours of reading a day, Buffett's 500 pages, and Bill Gates's Think Weeks, with a record of 112 books and papers.",
+    "Learning needs action. Harnish says Tom Peters thinks only one of the eight traits in *In Search of Excellence* still holds: a bias for action.",
+    "**Smaller tools:** Robin Sharma sets five yearly must-haves and five little wins a day, or 150 a month. Cunningham blocks time just to think, as Buffett does, though it never feels productive."
+   ],
+   "quote": {
+    "text": "Your days are your life in miniature.",
+    "cite": "— Robin Sharma"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "how-apps-hook-you",
+   "tags": [
+    "consumer",
+    "mindset"
+   ],
+   "color": "amber",
+   "badge": "Framework",
+   "status": "NIR EYAL · JOE POLISH",
+   "title": "The apps on your phone are built to become habits",
+   "lead": "Eyal's Hook runs in four steps, trigger, action, reward and investment, and each loop makes the product harder to leave.",
+   "bullets": [
+    "**About 40% of what you do each day** is habit, Eyal says, done with little or no conscious thought.",
+    "**The strongest triggers are bad feelings:** bored, lonely, unsure. He cites a study in which people with depression checked email more, to lift their mood.",
+    "The action is the easiest thing that promises relief: a scroll, a search, a play button. He builds this step on Fogg's model.",
+    "**The reward has to be unpredictable.** The brain's nucleus accumbens is most active before the reward arrives, not after. B. F. Skinner called it variable reward, and scrolling Twitter works like pulling a slot machine.",
+    "Rewards come in three kinds: the tribe (likes, comments), the hunt (feeds, information) and the self (levels, cleared notifications, an empty inbox).",
+    "**Investment locks you in.** Your files, followers and your reputation on Airbnb or eBay grow with use, so you stay even when something better appears.",
+    "Polish calls cell phones masters of the Fogg model: no motivation needed, all the prompts built in. Ask which notifications are pulling you toward things that aren't good for you."
+   ],
+   "quote": {
+    "text": "There's no rule that says the best product has to win.",
+    "cite": "— Nir Eyal"
+   },
+   "watch": "Eyal is teaching companies how to build these hooks, drawing on his years in advertising and gaming.",
+   "names": null
+  },
+  {
+   "id": "untangling",
+   "tags": [
+    "health",
+    "mindset"
+   ],
+   "color": "amber",
+   "badge": "Counterintuitive take",
+   "status": "FOGG · POLISH · HOFFMAN",
+   "title": "You don't break a bad habit, you untangle it",
+   "lead": "All habits form the same way, but there is no single way to get rid of them.",
+   "bullets": [
+    "**Think of a knotted phone cord.** Yanking does nothing. Free the easiest strand, then the next. June, from his book, worked on her sugar habit this way and could quit before every knot was undone.",
+    "**Remove one of the three parts.** Kill motivation: his little sister Becky doused her fries in pepper so she wouldn't finish them. Cut ability: put your phone in the trunk before driving. Cut the prompt: charge it in another room.",
+    "His book lists 20 such recipes on page 304, including bitter polish on one nail after shaving.",
+    "**A hypothesis he's still working on:** habits may root in the brain in 8 to 12 ways, as plants do. A taproot comes out in one pull; Bermuda grass doesn't.",
+    "**Polish, on addiction:** getting sober is a heroic feat, but many people stop there. Then you're left with the feelings that drove the habit, and that is second stage recovery.",
+    "**Hoffman's turning point:** in 1988, after making $650,000 a year on the \"Have You Driven a Ford Lately\" ads and spending it on drink and drugs, he hallucinated a man with no legs and ended up in a psych ward. He says he never drank or used again.",
+    "Hoffman now asks which people and environments drain you, and who you need to let go of."
+   ],
+   "quote": {
+    "text": "It's a tangle of behaviors. And you're not going to get rid of all of them at once.",
+    "cite": "— BJ Fogg"
+   },
+   "watch": "Fogg makes no claim that his method works for addiction, and the plant idea was cut from his book as speculative.",
+   "names": null
+  },
+  {
+   "id": "identity",
+   "tags": [
+    "mindset",
+    "health"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "FOGG · NATALIE JILL",
+   "title": "Small wins change who you think you are",
+   "lead": "Feel successful at something tiny and you start to see yourself as a person who can change.",
+   "bullets": [
+    "**The size of the win barely matters.** Floss one tooth and you become someone who looks after their teeth, then their health, then someone who can change.",
+    "His imagined example: Denny only waters the pepper plants, sees them grow, and years later is a master gardener. Start tiny to go big.",
+    "One caller meant to tidy a bit of her closet and cleaned all of it. Within a week of his 5-day program she was back on her PhD.",
+    "**Natalie Jill works the other way round, from the future self.** In 2007 she was divorcing, losing her house and 60 lbs overweight with a new baby. After seeing Lisa Nichols on Oprah talk about vision, she made a board of fit women and asked each day what the woman on it would eat and do.",
+    "She says new habits don't work from a broken place. First find your *driving core motivator*, the reason behind the reason; someone else wanting it for you isn't enough.",
+    "**Changing is a skill,** so practice on easy things. You don't start piano with Rachmaninoff. When Fogg catches himself in self-criticism he says, \"you learn things when you learn things\".",
+    "**Treat habits as a garden.** If you hate running, pull it out and try dancing or biking. Habits have different lifespans and seasons."
+   ],
+   "quote": {
+    "text": "I would say the most reliable way to go big is to start tiny.",
+    "cite": "— BJ Fogg"
+   },
+   "watch": null,
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "icon": "🌱",
+   "tag": "Habits",
+   "title": "Pick one habit you want and write it as \"after I ___, I will ___\", in a version that takes under a minute"
+  },
+  {
+   "icon": "🎉",
+   "tag": "Mindset",
+   "title": "Find a two-second celebration that feels natural and use it right after the habit, not at the end of the week"
+  },
+  {
+   "icon": "🧊",
+   "tag": "Health",
+   "title": "Rearrange the fridge, the alarm clock and the phone charger once, so the better choice is the easy one"
+  },
+  {
+   "icon": "📵",
+   "tag": "Attention",
+   "title": "Go through your notifications and turn off the ones that serve the app more than you"
+  },
+  {
+   "icon": "🎯",
+   "tag": "Work",
+   "title": "Choose tomorrow's most important task tonight and finish it before you open email"
+  },
+  {
+   "icon": "🤝",
+   "tag": "Meetings",
+   "title": "Open a flat meeting by having everyone share one good habit that's working for them"
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "Repetition correlates with strength of habit. Repetition does not create the habit.",
+   "cite": "— BJ Fogg",
+   "why": "rejects the 21/66-day rules"
+  },
+  {
+   "take": "First of all, readiness for change. That theory does not work, people.",
+   "cite": "— BJ Fogg",
+   "why": "dismisses a widely taught model"
+  },
+  {
+   "take": "So that's why if somebody puts on the cover of the book, a proven way to break bad habits, that's just simply not true.",
+   "cite": "— BJ Fogg",
+   "why": "a dig at rival habit books"
+  },
+  {
+   "take": "Nothing in the world can stop you from being rich if you read an hour a day, one book a week, 50 books a year",
+   "cite": "— Brian Tracy",
+   "why": "a flat guarantee"
+  },
+  {
+   "take": "But if you can't do that, by the way, you'll always have to work for someone else who can discipline you to do it.",
+   "cite": "— Brian Tracy",
+   "why": "ties one habit to your whole career"
+  },
+  {
+   "take": "In fact, it's the product that can capture a monopoly of the mind that can hold onto the market.",
+   "cite": "— Nir Eyal",
+   "why": "habit beats quality"
+  }
+ ],
+ "claims": [
+  {
+   "who": "Brian Tracy",
+   "claim": "Rewriting your 10 goals from memory every morning will change your whole life within a month",
+   "metric": "daily rewriting of 10 goals",
+   "target": "life visibly changed",
+   "by": "1 month",
+   "condition": "if done every morning on a blank page",
+   "entity": null
+  },
+  {
+   "who": "Brian Tracy",
+   "claim": "Reading in your field for an hour a day will make you rich",
+   "metric": "books read a year",
+   "target": "50",
+   "by": null,
+   "condition": "if you read one hour every day",
+   "entity": null
+  },
+  {
+   "who": "BJ Fogg",
+   "claim": "Habits root in the brain in a limited number of ways that map to how plants root",
+   "metric": "distinct rooting strategies",
+   "target": "8 to 12",
+   "by": null,
+   "condition": "his hypothesis, not yet studied",
+   "entity": null
+  },
+  {
+   "who": "BJ Fogg",
+   "claim": "Most people who complete his five-day program end it with one habit automatic or very automatic",
+   "metric": "habits that become automatic",
+   "target": "at least one for most people",
+   "by": "5 days",
+   "condition": null,
+   "entity": null
+  },
+  {
+   "who": "Hal Elrod",
+   "claim": "A new habit moves through unbearable and uncomfortable phases and becomes effortless",
+   "metric": "time to an effortless habit",
+   "target": "three 10-day phases",
+   "by": "30 days",
+   "condition": "if you commit to the full block",
+   "entity": null
+  }
+ ],
+ "relations": [],
+ "other_news": [
+  {
+   "icon": "📚",
+   "title": "**Tracy's two habits of the very rich:** up before 6:00 a.m. and an hour or more of reading in their field each day. He says 87% of billionaires are self-made, reads 3 hours a day himself, underlines in two colors, and points to Bill Gates's two books a week.",
+   "tag": "Careers"
+  },
+  {
+   "icon": "✍️",
+   "title": "**Benjamin Hardy on writing:** prolific beats perfect, a line he credits to Joe Polish. His most viral articles were ones he didn't overthink, and reader Michael Morelli told him the book he keeps criticizing changed his life. He credits Ryan Holiday with the idea that you see your work differently later.",
+   "tag": "Creativity"
+  },
+  {
+   "icon": "🧠",
+   "title": "**Hoffman's genius day:** be dedicated, determined, driven, disciplined, devoted and dependable. Set one chief aim, then review the day without beating yourself up. He has interviewed over 65 people about their daily success habit, and cites Edison's 10,000 failed bulbs and da Vinci's parachute.",
+   "tag": "Mindset"
+  },
+  {
+   "icon": "🏥",
+   "title": "**Tiny Habits at work:** emergency nurses at a research hospital took three calming breaths after parking the car, and Fogg reports lower stress over four months. He began in 2011 with 60 people and has coached over 40,000. He has also started a separate Tiny Habits Research Lab.",
+   "tag": "Health"
+  },
+  {
+   "icon": "📖",
+   "title": "**More from Harnish's list of learners, as of 2015:** Mark Zuckerberg was reading a book every two weeks, Eric Schmidt switched off his BlackBerry at weekends to read, and golfer Jordan Spieth's breakout year came from routine, not accident.",
+   "tag": "Careers"
+  },
+  {
+   "icon": "🗣️",
+   "title": "**Other sources named:** Robert Kiyosaki had read *The Miracle Morning* three times when he interviewed Elrod. Darren Hardy cites Stephen Hawking's *The Grand Design* on simple rules governing complex systems, and Tracy cites Julie Morgenstern on skipping morning email.",
+   "tag": "Sources"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Tiny Habits recipe",
+   "def": "Anchor moment, tiny behavior, celebration: after I do X, I will do Y, then feel good about it."
+  },
+  {
+   "term": "Shine",
+   "def": "Fogg's name for the feeling of success that wires in a habit."
+  },
+  {
+   "term": "B = MAP",
+   "def": "Fogg's model: behavior happens when motivation, ability and a prompt come together."
+  },
+  {
+   "term": "Action line",
+   "def": "The threshold in Fogg's model; with enough motivation and ability to be above it, a prompt works."
+  },
+  {
+   "term": "Golden behaviors",
+   "def": "The behaviors that best match a person, which Fogg suggests finding instead of pushing motivation."
+  },
+  {
+   "term": "SAVERS",
+   "def": "Elrod's six morning practices, named after his wife suggested using a thesaurus to build an acronym."
+  },
+  {
+   "term": "Priming",
+   "def": "Setting up your emotional state on purpose before the day shapes it for you."
+  },
+  {
+   "term": "Variable reward",
+   "def": "A reward you can't predict, which holds attention better than a certain one."
+  },
+  {
+   "term": "Second stage recovery",
+   "def": "Dealing with the feelings that caused an addiction, once the substance or behavior has stopped."
+  }
+ ]
+}
