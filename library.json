@@ -2,6 +2,22 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "ai-news-strategy-daily-nate-b-jones_2026-12-23_3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model.html",
+   "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-23",
+   "speakers": "Nate B Jones",
+   "thread_line": "5 threads · the frozen-model test · ambitious prompting · writing for readers who lack the context · hill climbing on your own judgment · testing it without fooling yourself",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "software"
+   ],
+   "entities": []
+  },
+  {
    "html": "genius-network-highlights_2026-12-23_every-white-collar-job-will-change-what-ai-means-for-your-job-diamandis-kurzweil-rowe.html",
    "title": "Every White Collar Job Will Change: What AI Means for Your Job | Diamandis, Kurzweil & Rowe",
    "channel": "Genius Network Highlights",
