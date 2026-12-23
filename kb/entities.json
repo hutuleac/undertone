@@ -1108,6 +1108,7 @@
   "starmine": {"name": "Starmine", "ticker": null, "kind": "product", "aliases": []},
   "starstone": {"name": "Starstone", "ticker": null, "kind": "company", "aliases": []},
   "state-street": {"name": "State Street", "ticker": "STT", "kind": "company", "aliases": ["state street (stt)"]},
+  "stefan-wissenbach": {"name": "Stefan Wissenbach", "ticker": null, "kind": "person", "aliases": []},
   "steph-guild": {"name": "Steph Guild", "ticker": null, "kind": "person", "aliases": []},
   "stephen-ross": {"name": "Stephen Ross", "ticker": null, "kind": "person", "aliases": []},
   "steven-bartlett": {"name": "Steven Bartlett", "ticker": null, "kind": "person", "aliases": []},
