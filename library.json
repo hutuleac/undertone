@@ -31,6 +31,60 @@
    ]
   },
   {
+   "html": "my-first-million_2026-12-23_how-to-stay-dangerous-in-the-ai-era.html",
+   "title": "How to stay dangerous in the AI era",
+   "channel": "My First Million",
+   "date": "2026-12-23",
+   "speakers": "Shaan Puri, Sam Parr",
+   "thread_line": "6 threads · interns who changed the world · the five levels of talent · founders who won't sell · small media and being late · expertise losing value · open loops and ego",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "career",
+    "consumer",
+    "mindset",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "cognition",
+     "ticker": null,
+     "display": "Cognition",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "whop",
+     "ticker": null,
+     "display": "Whop",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ramp",
+     "ticker": null,
+     "display": "Ramp",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "mostly-metrics",
+     "ticker": null,
+     "display": "Mostly Metrics",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "it-school_2026-12-22_sfarsitul-programarii-clasice-ce-trebuie-sa-stii-acum-cristian-ionesi.html",
    "title": "Sfârșitul programării clasice? Ce trebuie să știi acum | Cristian Ionesi",
    "channel": "IT School",
