@@ -2397,6 +2397,172 @@
    "entities": []
   },
   {
+   "html": "growyourwealth_2026-12-18_am-vandut-ultimele-meta-si-am-cumparat-nvidia.html",
+   "title": "Am vândut ultimele META și am cumpărat Nvidia",
+   "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
+   "date": "2026-12-18",
+   "speakers": "GrowYourWealth",
+   "thread_line": "6 threads · META sold for Nvidia · Lutnick clears Jensen Huang · shorts against low multiples · Micron's cycle question · six stages to euphoria · why the best days come early",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "finance",
+    "geopolitics",
+    "macro-rates",
+    "mindset",
+    "policy",
+    "robotics",
+    "semis"
+   ],
+   "entities": [
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "BUYING-ADDING",
+     "conviction": "High",
+     "horizon": "coming months, until euphoria",
+     "color": "green"
+    },
+    {
+     "key": "meta",
+     "ticker": "META",
+     "display": "Meta",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "megaspeed",
+     "ticker": null,
+     "display": "Megaspeed",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "until euphoria",
+     "color": "green"
+    },
+    {
+     "key": "broadcom",
+     "ticker": "AVGO",
+     "display": "Broadcom",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "until euphoria",
+     "color": "green"
+    },
+    {
+     "key": "rocket-lab",
+     "ticker": "RKLB",
+     "display": "Rocket Lab",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ondas",
+     "ticker": "ONDS",
+     "display": "Ondas",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ast-spacemobile",
+     "ticker": "ASTS",
+     "display": "AST SpaceMobile",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "nebius",
+     "ticker": "NBIS",
+     "display": "Nebius",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "sofi",
+     "ticker": "SOFI",
+     "display": "SoFi",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "robinhood",
+     "ticker": "HOOD",
+     "display": "Robinhood",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "the-wolf-of-all-streets_2026-12-18_is-bitcoin-s-bottom-finally-in-benjamin-cowen.html",
    "title": "Is Bitcoin's Bottom Finally IN? | Benjamin Cowen",
    "channel": "The Wolf Of All Streets",

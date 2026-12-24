@@ -571,6 +571,7 @@
   "hock-tan": {"name": "Hock Tan", "ticker": null, "kind": "person", "aliases": []},
   "howard-hughes": {"name": "Howard Hughes", "ticker": "HHH", "kind": "company", "aliases": ["howard hughes (hhh)"]},
   "howard-hughes-medical-institute": {"name": "Howard Hughes Medical Institute", "ticker": null, "kind": "org", "aliases": []},
+  "howard-lutnick": {"name": "Howard Lutnick", "ticker": null, "kind": "person", "aliases": []},
   "huawei": {"name": "Huawei", "ticker": null, "kind": "company", "aliases": []},
   "hubbell": {"name": "Hubbell", "ticker": "HUBB", "kind": "company", "aliases": ["hubbell (hubb)"]},
   "hubspot": {"name": "HubSpot", "ticker": "HUBS", "kind": "company", "aliases": ["hubspot (hubs)"]},
