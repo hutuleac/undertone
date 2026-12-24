@@ -2,6 +2,217 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "growyourwealth_2026-12-24_semiconductorii-revin-iar-eu-imi-schimb-strategia-din-2027.html",
+   "title": "Semiconductorii revin, iar eu îmi schimb strategia din 2027",
+   "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
+   "date": "2026-12-24",
+   "speakers": "GrowYourWealth",
+   "thread_line": "6 threads · the 2027 sell-euphoria, buy-panic rule · Taiwan as the shared weak point · the chip-led rebound · rates and the Santa rally · Starlink and space names · portfolio levels",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "energy",
+    "finance",
+    "geopolitics",
+    "macro-rates",
+    "mindset",
+    "semis",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "iren",
+     "ticker": "IREN",
+     "display": "IREN",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tsmc",
+     "ticker": "TSM",
+     "display": "TSMC",
+     "stance": "UNCERTAIN",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "qualcomm",
+     "ticker": "QCOM",
+     "display": "Qualcomm",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "intel",
+     "ticker": "INTC",
+     "display": "Intel",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "jpmorgan",
+     "ticker": "JPM",
+     "display": "JPMorgan",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "long term",
+     "color": "green"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "broadcom",
+     "ticker": "AVGO",
+     "display": "Broadcom",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "coming quarters",
+     "color": "amber"
+    },
+    {
+     "key": "rocket-lab",
+     "ticker": "RKLB",
+     "display": "Rocket Lab",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "ast-spacemobile",
+     "ticker": "ASTS",
+     "display": "AST SpaceMobile",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "nebius",
+     "ticker": "NBIS",
+     "display": "Nebius",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ondas",
+     "ticker": "ONDS",
+     "display": "Ondas",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "robinhood",
+     "ticker": "HOOD",
+     "display": "Robinhood",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "sofi",
+     "ticker": "SOFI",
+     "display": "SoFi",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "centrus-energy",
+     "ticker": "LEU",
+     "display": "Centrus Energy",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "the-diary-of-a-ceo_2026-12-24_child-psychologist-s-warning-we-re-raising-a-generation-that-s-too-soft-dr-becky-kennedy.html",
    "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
    "channel": "The Diary Of A CEO",
