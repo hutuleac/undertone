@@ -1,0 +1,192 @@
+Am anunțat deja că am în plan să ies de pe AMD, NVDA și AVGO, dar și de pe NBIS și IREN, până în a doua parte a anului, pe un eventual moment de EUFORIE de care am putea avea parte pana în iunie-iulie. Ieri a apărut un argument în plus pentru acest plan, venit de la firma de cercetare FundaAI, și vreau să vi-l explic pe îndelete.
+
+Mai mult decât atât, v-am spus în ultimul timp că, atunci când portofoliul va ajunge la un nivel ridicat de profitabilitate, va depăși ATH-ul precedent, iar VIX va fi sub 14 și sentimentul pieței va fi de lăcomie extremă, iau în calcul să vând tot portofoliul. Apoi aștept un alt moment foarte bun pentru reconstrucție: frică extremă, panică și disperare, cu VIX peste 20.
+
+De ce? Pentru că dinamica pieței de capital s-a schimbat. Ajung imediat și acolo.
+
+O notă de administrare, valabilă din această ediție: META a ieșit din portofoliul GrowYourWealth săptămâna precedentă, iar NVIDIA a intrat în portofoliu. Nu mai tratăm META ca deținere. O vom menționa doar atunci când bugetele ei de investiții în AI influențează furnizorii noștri: AVGO, NVDA, AMD și NBIS.
+
+Trei lovituri au declanșat vânzarea de ieri
+
+Piața scade din nou după o săptămână magnifică, în care indicii și portofoliile noastre au mai recuperat din pierderile înregistrate după alegerile de la jumătatea mandatului. Ce s-a întâmplat ieri are trei explicații.
+
+Prima vine de la Washington. Congresul a adoptat unul dintre cele mai drastice pachete de control al exporturilor de semiconductori din istoria SUA, iar Camera Reprezentanților a votat cu 331 la 0. Dacă Trump îl promulgă, China va avea și mai puțin acces la cipuri avansate pentru AI și la echipamente de fabricație. Nu va mai putea nici măcar să închirieze GPU-uri prin centre de date din străinătate. China a avertizat deja cu privire la posibile represalii. De aici presiunea la vânzare pe tot sectorul, de la NVDA și AMD până la MU și SNDK.
+
+A doua vine din Orientul Mijlociu. Există informații despre lovirea a patru petroliere în Strâmtoarea Ormuz și despre noi atacuri asupra infrastructurii energetice din Arabia Saudită, iar petrolul a crescut brusc. Îngrijorarea este simplă: un petrol scump susținut reaprinde inflația, îi leagă mâinile Fed-ului în privința reducerii dobânzilor în perspectiva lui 2027 și apasă atât pe marjele companiilor, cât și pe consum.
+
+A treia este cea care mă interesează cel mai mult.
+
+FundaAI ridică semne de întrebare cu privire la o posibilă încetinire a cererii pentru infrastructura AI după 2028. Cifrele din cercetarea lor:
+
+OpenAI a redus cu 72% costurile hardware pentru inferență (rularea modelelor)
+DeepSeek a redus cu 87,5% necesarul de stocare în cache pe termen lung
+creșterea cheltuielilor Anthropic pentru antrenare ar putea încetini de la 208% în 2027 la doar 6% în 2030
+
+Scenariul pesimist sună așa: modelele devin mult mai eficiente exact când se alocă sute de miliarde pentru infrastructură. Dacă cererea nu absoarbe toată capacitatea nouă, urmează o utilizare mai slabă a GPU-urilor, tarife de închiriere mai mici și o cerere mai slabă pentru memorie și stocare.
+
+Aici aduc totuși o nuanță. Faptul că scade costul rulării AI nu înseamnă automat că scade și cererea totală de putere de calcul. Cu cât AI devine mai ieftin, cu atât devine rentabil în aplicații care până acum nu aveau niciun sens financiar. Chiar cei de la FundaAI precizează că ritmul cererii laboratoarelor s-ar putea modera după 2028, cu excepția cazului în care noile sarcini de lucru plătite se extind suficient.
+
+Asta este, în opinia mea, întrebarea centrală a întregii teze AI pe măsură ce ne apropiem de 2027: pot adoptarea și monetizarea să crească suficient de repede încât să absoarbă volumul fără precedent de infrastructură construit acum? Nu știu răspunsul. Tocmai de aceea vreau să ies de pe aceste poziții pe euforie, nu pe panică.
+
+Ședința de marți, 22 decembrie, a întrerupt seria de patru zile de creștere:
+
+S&P 500: −0,42%, la 7.318,07 (−6,41% sub maximul istoric de 7.818,93 din 6 octombrie)
+Dow Jones: −0,04%, la 49.781,23
+Nasdaq Composite: −1,08%, la 24.745,98
+Nasdaq-100: −1,33%, la 27.528,26
+Russell 2000: −0,70%, la 2.676,87
+VIX: +2,06%, la 17,35
+US10Y: 5,02%; US2Y: 4,85%; US30Y: 5,41%
+WTI: 83,88$ (−0,56%); Brent: 90,70$ (−3,43%)
+Bitcoin: +4,40%, spre 46.964$
+
+A fost o rotație defensivă, nu panică. Atât S&P 500, cât și Nasdaq rămân în Confirmed Uptrend, cu zero zile de distribuție.
+
+Fed-ul nu mai poate salva totul deodată
+
+Mai avem o situație delicată, care nu va dispărea curând. SUA nu mai pot salva simultan piața bursieră, piața obligațiunilor și economia. Cel puțin unul dintre aceste elemente trebuie sacrificat pentru a le proteja pe celelalte.
+
+În ultimele patru zile, S&P 500 a avut cea mai bună evoluție pe trei zile din aprilie 2025 încoace, cu +5,9%. În aceeași săptămână, randamentul pe 10 ani a urcat din nou peste 5%. Acum cinci ani era de 1,46%.
+
+Acțiunile și randamentele cresc împreună. Asta e problema.
+
+Mecanismul e simplu. Când acțiunile urcă, investitorii vând obligațiuni ca să cumpere acțiuni, prețul obligațiunilor scade, randamentul crește, iar guvernul plătește mai mult ca să se împrumute. Și factura e deja uriașă:
+
+plățile nete de dobânzi în anul fiscal 2026: peste 1 trilion de dolari, pentru prima dată în istorie
+dobânzile plătite în ultimele 12 luni: 1,4 trilioane de dolari, față de 565 de miliarde acum cinci ani
+datoria SUA: 40,86 trilioane de dolari, +2,48 trilioane doar în ultimul an
+la o rată medie apropiată de 5%, factura anuală ar putea ajunge la aproximativ 2 trilioane de dolari
+
+Guvernul cheltuiește acum mai mult pe dobânzi decât pe armată. O piață bursieră puternică agravează, discret, problema datoriei Americii.
+
+Iar efectul ajunge direct la americanii de rând. Rata medie la un credit ipotecar pe 30 de ani este de 7,15%, față de 6,21% acum un an și 3,12% acum cinci ani. Pentru un credit de 400.000 de dolari, rata lunară a ajuns la aproximativ 2.702 dolari, de la 2.452 acum un an și 1.712 acum cinci ani. Creditele auto și cardurile merg pe același drum.
+
+Varianta cealaltă sunt randamentele mai mici. Cel mai rapid ajungi acolo când investitorii se sperie, vând acțiuni și fug în obligațiuni de stat. Exact asta s-a întâmplat la ultimul val de vânzări: între 4 noiembrie și 15 decembrie, S&P 500 a scăzut cu 10,3%, iar randamentul pe 10 ani a coborât de la 4,90% la 4,84%. Imediat ce acțiunile și-au revenit, randamentul a urcat la 5,02%.
+
+Doar că economia americană depinde acum masiv de bursă. Cei mai bogați 10% dintre americani generează aproape jumătate din consum, iar averea lor stă mai ales în acțiuni. Când bursa scade, ei cheltuiesc mai puțin, iar asta lovește și milioane de conturi de pensii 401(k). Piața muncii e deja fragilă: în noiembrie, SUA au pierdut 6.000 de locuri de muncă.
+
+Fed-ul a majorat deja dobânzile de două ori anul acesta, în septembrie și decembrie, până la intervalul de 4,00%–4,25%. Petrolul este la 84 de dolari pe baril, față de 58 acum un an, iar inflația este la 3,7%. O reducere ar putea accelera inflația, iar o nouă majorare ar lovi simultan acțiunile, obligațiunile și economia.
+
+Pe scurt, piața a lăsat Fed-ul fără o soluție bună: fie suferă acțiunile, fie crește costul îndatorării pentru guvern.
+
+Algoritmii mișcă prețurile înaintea fundamentelor
+
+Revin la întrebarea de la început: de ce m-aș gândi să vând tot portofoliul pe euforie?
+
+Potrivit Goldman Sachs, expunerea brută pe acțiuni a fondurilor de tip hedge a crescut de la 4,6 trilioane de dolari în 2024 la 8,7 trilioane în 2026. Uitați-vă însă de unde vine creșterea. Doar fondurile cantitative au acum o expunere brută de 4,4 trilioane de dolari, cu 124% mai mult în doar doi ani. Fondurile tradiționale, bazate pe analiză fundamentală, au doar 1,9 trilioane.
+
+Aceste fonduri tranzacționează pe baza algoritmilor, urmărind impulsul prețului, volatilitatea, corelațiile, poziționarea și mii de alte date.
+
+Imaginați-vă că dețineți o companie din AI care tocmai a raportat rezultate fenomenale, și-a ridicat estimările și a semnat un contract de miliarde. Acțiunea scade totuși cu 8%, iar dumneavoastră nu înțelegeți de ce. Explicația poate fi că volatilitatea a crescut brusc, că impulsul s-a inversat sau că tranzacția a devenit supraaglomerată. Atunci mai multe fonduri lichidează simultan aceleași poziții, indiferent de afacerea din spate. Alți algoritmi văd aceleași semnale și vând și ei.
+
+Așa ajungeți să vedeți tot sectorul de infrastructură AI căzând agresiv într-o zi de marți aparent banală, fără nicio știre despre companiile respective. Cu volumul de capital controlat acum de aceste strategii, mișcările pot fi foarte mari, în ambele direcții.
+
+De aceea cred că încercarea de a găsi o explicație fundamentală pentru fiecare mișcare de preț vă va aduce, pur și simplu, în pragul nebuniei.
+
+Nu vreau să spun că voi „bate” aceste fonduri și nici nu mă lupt cu ele. Încerc doar să profit de ce îmi oferă piața în anumite momente din cauza lor, iar la momentele respective vă voi explica de ce fac asta. Iar ca investitori individuali avem un avantaj uriaș: putem traversa 6–12 luni de volatilitate fără ca un manager de risc să ne oblige să lichidăm pozițiile.
+
+SpaceX a scris istorie și a închis pe roșu
+
+La Starbase, în Texas, SpaceX a reușit ceea ce nicio agenție spațială din istorie nu mai reușise. În misiunea Starship Flight 16, brațele turnului Mechazilla au prins atât boosterul Super Heavy (Booster 23), cât și treapta superioară Ship 43, după ce aceasta a plasat pe orbită 24 de sateliți Starlink V3. Boosterul a fost prins luni, la 6,5 minute de la decolare. Ship 43 a fost prins marți, la 21:46 ora României.
+
+Ambele trepte ale unei rachete orbitale, recuperate integral în aceeași misiune. Pentru prima dată!!!
+
+Elon Musk a confirmat pe X că ambele vehicule sunt în stare bună și vor fi relansate.
+
+SPCX a închis totuși la 150,35$ (−0,94%). De ce? Prinderea lui Ship 43 a venit exact în mijlocul vânzărilor sistematice pe Nasdaq-100, iar titlul venea deja după un raliu de la 113$ la 157$ în decembrie.
+
+Fundamental însă, cred că ecuația se schimbă radical pentru 2027–2028. Până acum, evaluarea se sprijinea pe monopolul Falcon 9, unde treapta a doua se aruncă la fiecare zbor, și pe creșterea Starlink. Reutilizarea completă prăbușește costul pe kilogram urcat pe orbită, ceea ce înseamnă desfășurare rapidă Starlink V3, mai mulți abonați (broadband, aviație, maritim, direct pe telefon) și marje mai bune. În plus, riscul pe contractele NASA Artemis scade mult.
+
+Piața ne-a livrat cea mai mare reducere a riscului tehnologic din istoria SpaceX la un preț cu aproape 1% mai jos decât luni. Ce urmăresc în T1 2027: cât de repede pot fi refolosite Booster 23 și Ship 43 și cadența lunară a lansărilor V3. Suportul imediat este la 146$–147$, rezistența la 153$–157$.
+
+Rocket Lab (RKLB) a scăzut cu 7,98%, la 56,24$, fără nicio veste negativă proprie. Pe 20 decembrie s-a închis tranzacția Iridium de 8 miliarde de dolari, un salt structural pentru Space Systems. Azi la 07:16, ora României, era programată lansarea Electron #104, misiunea LOXSAT pentru ETA Space și NASA Marshall, după o amânare meteo de 24 de ore. Suportul critic este la 54$–55$.
+
+AST SpaceMobile (ASTS) a cedat 8,25%, la 30,12$, după ce luni urcase cu 16,75% pe vestea că joint venture-ul AT&T, T-Mobile și Verizon a convenit în principiu să facă din ASTS primul său partener strategic pentru conectare directă la telefon. Rămâne liderul portofoliului pe ultima săptămână, cu +31,07%. Disciplina rămâne însă: acordul este „în principiu”, contractele definitive lipsesc, iar serviciul comercial e estimat pentru 2027.
+
+Ondas (ONDS) a pierdut 8,54%, la 4,71$, după +10,04% luni pe contractul-cadru counter-UAS al Armatei SUA pentru subsidiara DZYNE, cu plafon de 500 de milioane de dolari, numit de Oppenheimer o „victorie masivă” (target 18$). Un plafon nu înseamnă bani încasați. Nu cumpărăm targeturi de 18$. Urmărim comenzile efectiv finanțate, marja brută și diluarea.
+
+Semiconductorii au încasat o dublă lovitură
+
+AMD a avut cea mai dură scădere dintre cei mari: −5,80%, la 475,64$. A urcat cel mai agresiv pe speranța relaxării exporturilor către China, până la 504,94$ luni, iar votul 331–0 a spulberat-o. Pe săptămână rămâne pe +14,39%.
+
+Datele din lanțul de aprovizionare pentru 2027 arată cam 1,28 milioane de acceleratoare MI400, cu debutul MI500 în T1 2028, plus o rampă pe procesoarele EPYC de la 3,6 milioane în T1 2027 la 5,1 milioane în T4 2027. Pentru mine, reculul este o răcire tehnică. Variabila-cheie: capacitatea de ambalare avansată (CoWoS) în a doua jumătate a lui 2027.
+
+NVDA a încasat două lovituri simultan: legea din Congres și retrogradarea ratingului de credit de către S&P Global Ratings cu o treaptă, de la AA la AA−, cu perspectivă negativă. S&P a precizat că poziția de piață și forța financiară rămân solide și a sancționat deficiențele de control intern, fără erori în situațiile financiare raportate. Tot pe 21 decembrie, Michael Burry a anunțat ieșirea din opțiunile call pe NVDA.
+
+Acțiunea a închis la 134,93$ (−4,60%), pe un volum de circa 199 de milioane, cu aproximativ 11% sub media pe 3 luni. Fără capitulare.
+
+De ce am introdus NVDA? La o capitalizare de circa 3,39 trilioane de dolari, compania vine după un T3 FY2027 colosal:
+
+venituri: 115,8 miliarde$ (+103% a/a)
+Data Center: 107,6 miliarde$, pe rampa Vera Rubin
+marjă brută: 74,92%
+
+Discountul față de maximul de 52 de săptămâni (243,37$) reflectă riscuri deja cunoscute: competiția ASIC, unde suntem acoperiți prin AVGO, China, acum legiferată, și guvernanța. Un AA− nu scumpește semnificativ finanțarea unei companii care tipărește cash. O nouă retrogradare însă ar putea afecta partenerii și neo-cloud-urile finanțate cu sprijinul NVIDIA. Suportul imediat este la 130$–133$, cel major la 118$–122$.
+
+Broadcom (AVGO) a scăzut doar 2,71%, la 388,94$. Mai important este cum a scăzut: cumpărătorii au absorbit căderea de la 378,66$ și au dus acțiunea la doar 75 de cenți de maximul zilei. Asta, în ziua în care AMD pierdea 5,80%.
+
+Îi acord conștient o pondere mai mare în portofoliu pentru că cifrele din T4 FY2026 confirmă mutarea hyperscalerilor spre cipuri personalizate și rețele Ethernet pentru AI:
+
+venituri record: 35,44 miliarde$ (+96,7% a/a)
+venituri din semiconductori AI: 22,3 miliarde$, adică 62,9% din total
+guidance T1 FY2027: 38,7 miliarde$ (circa +100% a/a)
+
+Săptămâna trecută, Bernstein, Melius Research, Wells Fargo și Cantor Fitzgerald au numit-o top chip pick. Monitorizez însă riscul legat de Anthropic: Broadcom a acceptat să garanteze până la 72 de miliarde de dolari în structura de finanțare a capacității, iar acțiunile Anthropic au corectat cu circa 11% în două zile. Calitatea creditului clienților AI de top devine o variabilă reală pentru 2027–2028.
+
+Nebius cade în ziua unui contract suveran
+
+Marți înainte de deschidere, Nebius (NBIS) a anunțat un contract pe 6 ani, de 778 de milioane de dolari, cu guvernul Israelului, pentru capacitate de calcul AI suverană, cu livrare din noiembrie 2027. Acțiunea a căzut 6,38%, la 93,03$.
+
+A fost prinsă între vânzările pe infrastructura AI și ecoul retrogradării Cantor Fitzgerald din 21 decembrie, care semnala un venit unic de 325 de milioane de dolari în T3 și concentrarea: 3 clienți fac circa 70% din vânzări. Acordul cu Israelul reprezintă sub 2% din comenzile contractate, dar atacă exact riscul invocat de Cantor. Nebius a semnat 12 miliarde de dolari în contracte noi doar în T3 2026, iar contractele acoperă integral investițiile aferente.
+
+Adevăratul risc, în opinia mea, nu este cererea. Este construcția la timp a centrelor de date în 2027, accesul la energie și GPU-uri și finanțarea cu US10Y la 5,02%. Când o acțiune cade cu 6,38% în ziua unui contract suveran, prețul și valoarea s-au despărțit.
+
+IREN a avut cea mai mare corecție din portofoliu: −8,59%, la 12,34$, din cauza sensibilității la finanțare. T1 FY2027 a adus venituri AI Cloud de 200 de milioane de dolari (+182% a/a), marjă brută de 86% și comenzi contractate de 20,3 miliarde. Pe de altă parte, investițiile trimestriale au fost de 4,8 miliarde, iar ținta de 4 miliarde ARR s-a mutat din decembrie în ianuarie 2027. Asta urmăresc.
+
+Restul portofoliului a arătat o rezistență pe care nu o vezi într-o zi de panică:
+
+Tesla (TSLA): +0,16%, la 392,16$, susținută de un grant de 40M$ în Texas legat de o facilitate de cipuri de 8 miliarde$ la Giga Texas, de aproape 39.000 de vânzări în Europa și UK în noiembrie (+71% a/a) și de pornirea FSD (Supervised) în Germania. Piper Sandler a ridicat ținta la 490$.
+Robinhood (HOOD): +0,35%, la 75,31$, ajutată de Bitcoin.
+Palantir (PLTR): −0,62%, la 205,75$, deși Burry a redeschis un short în jur de 208$ și a numit „ridicolă” evaluarea de circa 492 de miliarde$.
+SoFi (SOFI): −0,61%, la 12,98$, fără știri majore.
+Oracle (ORCL): −2,41%, la 118,06$, după +25% în 7 ședințe, cu 263 miliarde$ în angajamente suplimentare de leasing pentru centre de date și o ardere de numerar raportată la 24 miliarde$.
+Centrus (LEU): −3,11%, la 77,36$, fără știri negative; teza HALEU rămâne intactă.
+
+Nu reacționăm la culoarea roșie. Reacționăm la informație.
+
+Peste 100 de ani de istorie arată ce durează mai mult
+
+Când piața scade, ne uităm la portofoliu zilnic și începem să ne îndoim de deciziile luate. De aceea vreau să privim dincolo de volatilitatea zilnică, la datele Hartford Funds / Ned Davis Research pentru S&P 500 din 1928 încoace, fără dividende:
+
+scăderea medie într-un Bear Market: −35%
+creșterea medie într-un Bull Market: +112%
+durata medie a unui Bear Market: 9,6 luni (289 de zile)
+durata medie a unui Bull Market: 2,7 ani (988 de zile)
+
+Un Bull Market durează, în medie, de circa 3,4 ori mai mult decât un Bear Market, iar amplitudinea creșterilor este de 3,2 ori mai mare.
+
+Socoteala pe un portofoliu de 100.000 USD care traversează un ciclu mediu arată așa: scade la 65.000 USD, apoi urcă la 137.800 USD. Rezultatul este +37,8%. Nu e o prognoză, e doar matematica de a rămâne în piață.
+
+Investitorii au trecut prin Marea Depresiune (−86%), prin criza din 2008 (−57%) și prin spargerea bulei Dot-com (−49%). După criza financiară din 2008 a urmat un Bull Market de 10,9 ani, iar după Black Monday, unul de 9,5 ani. Indicele a revenit la noi maxime după episoadele încheiate.
+
+Indicele, nu fiecare companie. Selecția rămâne esențială.
+
+Cea mai grea parte este psihologia. Mulți cumpără liniștiți aproape de maxime și ezită când aceleași companii sunt mult mai ieftine. Apoi, când piața își revine, așteaptă o nouă scădere, până când neîncrederea devine FOMO și cumpără mai sus. Piața nu așteaptă să ne simțim confortabil ca să înceapă un nou ciclu.
+
+Pentru portofoliile concentrate pe creștere, semiconductori, AI și industria spațială, contează și altceva: o companie poate trece prin propriul Bear Market chiar dacă indicele scade mult mai puțin. Ziua de ieri a arătat-o, cu −8% pe nume individuale și −0,42% pe S&P 500. Nu sunt consultant financiar, dar experiența mea spune că lichiditatea și evitarea levierului excesiv ne dau libertatea de a nu vinde în cel mai prost moment.
+
+Azi la 15:30 vine ultimul test macro al anului
+
+După ce guvernatorul Fed Christopher Waller a lăsat deschisă posibilitatea unei noi majorări de 25 pb în ianuarie, datele de azi contează enorm. La 15:30, ora României, vin:
+
+PCE noiembrie: consens +0,1% m/m, 3,7% a/a (față de 3,8%)
+Core PCE: +0,2% m/m, cu rata anuală estimată să urce la 3,4% de la 3,3%
+PIB-ul final pe T3 și cererile săptămânale de șomaj
+
+Scenariul constructiv: Core PCE la sau sub 0,2% m/m și 3,3% a/a. US10Y coboară sub 5,00%, iar NVDA, AVGO, AMD, NBIS, RKLB și IREN pot recupera o mare parte din reculul de marți. Ce facem: rămânem disciplinați pe pozițiile de bază și nu alergăm după +6%–8% la deschidere.
+
+Scenariul de risc: Core PCE de la 0,3% m/m în sus sau de la 3,5% a/a în sus. US10Y urcă spre 5,10%–5,15%, iar acțiunile cu beta ridicat își testează suporturile pe lichiditate subțire de Ajun. Ce facem: nu vindem panicat, păstrăm cash-ul ca opțiune și acumulăm selectiv doar pe dislocări pure de preț, cu atenție la NVDA 130$, AVGO 378$–380$, SPCX 146$ și NBIS 90$.
+
+Fereastra este scurtă. Mâine, în Ajunul Crăciunului, Wall Street închide devreme, la 20:00 ora României, iar vineri, 25 decembrie, piețele americane sunt închise. Ce se decide azi la 15:30 va da tonul ultimei săptămâni din an.
+ 
+Peste câțiva ani, este posibil să privim actuala corecție bursieră așa cum privim astăzi numeroasele corecții din trecut: ca pe o etapă dificilă, dar temporară, într-un proces mult mai amplu de dezvoltare economică și tehnologică.

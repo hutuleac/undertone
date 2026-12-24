@@ -359,6 +359,288 @@
    ]
   },
   {
+   "html": "growyourwealth_2026-12-23_pre-pce-morning-why-he-plans-to-leave-ai-chips-on-euphoria-the-331-0-export-vote-and-starship-s-double-catch.html",
+   "title": "Pre-PCE morning: why he plans to leave AI chips on euphoria, the 331-0 export vote and Starship's double catch",
+   "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
+   "date": "2026-12-23",
+   "speakers": "GrowYourWealth",
+   "thread_line": "6 threads · the exit plan and algorithmic markets · FundaAI's post-2028 demand question · rates, debt and today's PCE · Starship and space names · chips after the export vote · neoclouds and the rest",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "finance",
+    "macro-rates",
+    "policy",
+    "robotics",
+    "semis",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "goldman-sachs",
+     "ticker": "GS",
+     "display": "Goldman Sachs",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "meta",
+     "ticker": "META",
+     "display": "Meta",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "fundaai",
+     "ticker": null,
+     "display": "FundaAI",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "deepseek",
+     "ticker": null,
+     "display": "DeepSeek",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "UNCERTAIN",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "2027-2028",
+     "color": "green"
+    },
+    {
+     "key": "rocket-lab",
+     "ticker": "RKLB",
+     "display": "Rocket Lab",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ast-spacemobile",
+     "ticker": "ASTS",
+     "display": "AST SpaceMobile",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "iridium",
+     "ticker": "IRDM",
+     "display": "Iridium",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "at-t",
+     "ticker": "T",
+     "display": "AT&T",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "t-mobile",
+     "ticker": "TMUS",
+     "display": "T-Mobile",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "verizon",
+     "ticker": "VZ",
+     "display": "Verizon",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "exit on euphoria by mid-2027",
+     "color": "green"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "exit on euphoria by mid-2027",
+     "color": "green"
+    },
+    {
+     "key": "broadcom",
+     "ticker": "AVGO",
+     "display": "Broadcom",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "exit on euphoria by mid-2027",
+     "color": "green"
+    },
+    {
+     "key": "s-p-global",
+     "ticker": "SPGI",
+     "display": "S&P Global",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "sandisk",
+     "ticker": "SNDK",
+     "display": "SanDisk",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "nebius",
+     "ticker": "NBIS",
+     "display": "Nebius",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "exit on euphoria by mid-2027",
+     "color": "green"
+    },
+    {
+     "key": "iren",
+     "ticker": "IREN",
+     "display": "IREN",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "exit on euphoria by mid-2027",
+     "color": "green"
+    },
+    {
+     "key": "ondas",
+     "ticker": "ONDS",
+     "display": "Ondas",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "robinhood",
+     "ticker": "HOOD",
+     "display": "Robinhood",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "sofi",
+     "ticker": "SOFI",
+     "display": "SoFi",
+     "stance": "OWNS",
+     "conviction": "None",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "centrus-energy",
+     "ticker": "LEU",
+     "display": "Centrus Energy",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "my-first-million_2026-12-23_how-to-stay-dangerous-in-the-ai-era.html",
    "title": "How to stay dangerous in the AI era",
    "channel": "My First Million",
