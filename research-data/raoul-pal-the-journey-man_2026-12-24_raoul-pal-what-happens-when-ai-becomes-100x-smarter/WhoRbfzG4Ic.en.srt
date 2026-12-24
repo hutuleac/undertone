@@ -1,0 +1,6219 @@
+1
+00:00:00,280 --> 00:00:03,799
+And this is when people start talking
+
+2
+00:00:01,798 --> 00:00:05,558
+about, well, it might be a CAPEX bust.
+
+3
+00:00:03,798 --> 00:00:07,118
+I'm like, you're [ __ ] missing the
+
+4
+00:00:05,559 --> 00:00:09,399
+biggest thing you've ever seen in the
+
+5
+00:00:07,118 --> 00:00:11,599
+history of the planet. What does it
+
+6
+00:00:09,398 --> 00:00:13,318
+mean? What does it mean for all of us?
+
+7
+00:00:11,599 --> 00:00:16,079
+What does it mean for humanity? It'll be
+
+8
+00:00:13,319 --> 00:00:18,039
+a whole economy, machine economy that we
+
+9
+00:00:16,079 --> 00:00:20,120
+can't measure, that we can't see, that
+
+10
+00:00:18,039 --> 00:00:22,679
+operates at machine speed in machine
+
+11
+00:00:20,120 --> 00:00:24,000
+language, generating machine money. We
+
+12
+00:00:22,679 --> 00:00:25,439
+have no idea.
+
+13
+00:00:24,000 --> 00:00:27,399
+So quickly, before we get to today's
+
+14
+00:00:25,440 --> 00:00:29,559
+show, this episode is brought to you by
+
+15
+00:00:27,399 --> 00:00:31,200
+Pyth. Pyth Network is the fastest
+
+16
+00:00:29,559 --> 00:00:33,599
+growing financial [music] data company
+
+17
+00:00:31,199 --> 00:00:35,369
+today. Trusted by Fidelity Investments,
+
+18
+00:00:33,598 --> 00:00:37,798
+the US Department of Commerce, Revolut,
+
+19
+00:00:35,369 --> 00:00:40,259
+[music] Galshi, Jane Street, Coinbase,
+
+20
+00:00:37,798 --> 00:00:42,340
+and many more. They provide real-time
+
+21
+00:00:40,259 --> 00:00:44,298
+financial market [music] data across
+
+22
+00:00:42,340 --> 00:00:47,299
+over 3,000 equities, commodities,
+
+23
+00:00:44,298 --> 00:00:48,978
+crypto, FX rates, and again, a lot more.
+
+24
+00:00:47,298 --> 00:00:51,658
+They're the first and largest provider
+
+25
+00:00:48,978 --> 00:00:53,700
+of 24/7 financial indices and offer the
+
+26
+00:00:51,658 --> 00:00:56,618
+widest array of market data for the
+
+27
+00:00:53,700 --> 00:00:59,540
+lowest cost. So go to pyth.network to
+
+28
+00:00:56,618 --> 00:01:02,060
+take advantage of their free trial.
+
+29
+00:00:59,539 --> 00:01:04,337
+Join me, [music] Raul Pal, as I go on a
+
+30
+00:01:02,060 --> 00:01:07,599
+journey of discovery through the macro,
+
+31
+00:01:04,337 --> 00:01:09,219
+crypto, and exponential age landscapes.
+
+32
+00:01:07,599 --> 00:01:11,058
+In The Journey Man, I talk to the
+
+33
+00:01:09,219 --> 00:01:15,859
+smartest people in the world [music] so
+
+34
+00:01:11,058 --> 00:01:15,859
+we can all become smarter together.
+
+35
+00:01:17,819 --> 00:01:22,799
+>> Raul, it has been a minute.
+
+36
+00:01:20,120 --> 00:01:23,959
+>> I know, but it hasn't, also, right? I
+
+37
+00:01:22,799 --> 00:01:25,679
+haven't actually spoken to you. You
+
+38
+00:01:23,959 --> 00:01:26,879
+know, we we chat over Slack and stuff,
+
+39
+00:01:25,680 --> 00:01:29,800
+and I haven't actually spoken to you,
+
+40
+00:01:26,879 --> 00:01:31,558
+but it's like not a second has passed.
+
+41
+00:01:29,799 --> 00:01:33,799
+It's the weirdest thing. And you haven't
+
+42
+00:01:31,558 --> 00:01:36,719
+aged at all. You might have got a tad
+
+43
+00:01:33,799 --> 00:01:38,278
+greyer, but I don't really see it.
+
+44
+00:01:36,719 --> 00:01:41,299
+I've gone just sort of completely white
+
+45
+00:01:38,278 --> 00:01:42,598
+here and, you know, it's aging.
+
+46
+00:01:41,299 --> 00:01:44,599
+>> Raul, we should tell the back story for
+
+47
+00:01:42,599 --> 00:01:47,000
+this conversation because it's a great
+
+48
+00:01:44,599 --> 00:01:49,519
+one. Uh, you and I, as everyone knows,
+
+49
+00:01:47,000 --> 00:01:51,400
+have both gone deep, deep down the AI
+
+50
+00:01:49,519 --> 00:01:53,199
+rabbit hole. Uh, over the last couple
+
+51
+00:01:51,400 --> 00:01:55,120
+days, we've been talking incessantly on
+
+52
+00:01:53,198 --> 00:01:57,638
+Slack uh about what's happening in the
+
+53
+00:01:55,120 --> 00:01:59,319
+AI space. You ping me over some of these
+
+54
+00:01:57,638 --> 00:02:00,871
+uh charts that you've been working on.
+
+55
+00:01:59,319 --> 00:02:02,192
+We started to talk about it. started to
+
+56
+00:02:00,871 --> 00:02:04,552
+explain it to me, and then you had the
+
+57
+00:02:02,191 --> 00:02:06,311
+most Real Vision idea ever, which is
+
+58
+00:02:04,552 --> 00:02:07,552
+let's just do a show. Let's just talk
+
+59
+00:02:06,311 --> 00:02:10,792
+this through.
+
+60
+00:02:07,552 --> 00:02:13,032
+>> Yeah, exactly, cuz I've been trying to I
+
+61
+00:02:10,792 --> 00:02:14,991
+mean, like you, I've been very deep down
+
+62
+00:02:13,032 --> 00:02:17,832
+this rabbit hole from every angle.
+
+63
+00:02:14,991 --> 00:02:19,352
+You know, hearing the dooming about how
+
+64
+00:02:17,831 --> 00:02:20,792
+it's going to kill us all to the dooming
+
+65
+00:02:19,352 --> 00:02:22,192
+about it's all going to blow up to
+
+66
+00:02:20,792 --> 00:02:24,032
+everything else. And I just spend a long
+
+67
+00:02:22,192 --> 00:02:26,111
+time trying to think about this. And I
+
+68
+00:02:24,032 --> 00:02:28,152
+thought, what I need to do is build the
+
+69
+00:02:26,111 --> 00:02:29,632
+canonical, which is a great AI used
+
+70
+00:02:28,151 --> 00:02:31,305
+word, which none of us used beforehand,
+
+71
+00:02:29,632 --> 00:02:31,872
+but we now use all the time.
+
+72
+00:02:31,306 --> 00:02:34,752
+[laughter]
+
+73
+00:02:31,872 --> 00:02:37,592
+A canonical set of charts to measure the
+
+74
+00:02:34,752 --> 00:02:39,272
+exponential age. To show, you know, cuz
+
+75
+00:02:37,592 --> 00:02:41,392
+this exponential age idea I came up
+
+76
+00:02:39,271 --> 00:02:42,831
+with, we're now clearly in the middle of
+
+77
+00:02:41,391 --> 00:02:44,951
+it. It's [ __ ] everywhere.
+
+78
+00:02:42,831 --> 00:02:47,711
+Everything's gone vertical. And we need
+
+79
+00:02:44,951 --> 00:02:50,192
+to know A, what's happening.
+
+80
+00:02:47,711 --> 00:02:53,111
+B, what's next. And C, is it all going
+
+81
+00:02:50,192 --> 00:02:54,671
+to finish in some ugly torching of
+
+82
+00:02:53,111 --> 00:02:57,591
+capital, which is what everybody's
+
+83
+00:02:54,671 --> 00:02:59,512
+worried about. So I just spent ages
+
+84
+00:02:57,592 --> 00:03:01,712
+reconstructing the whole exponential age
+
+85
+00:02:59,512 --> 00:03:03,072
+to measure it from every angle. So I've
+
+86
+00:03:01,711 --> 00:03:04,911
+got a good idea. I think I've probably
+
+87
+00:03:03,072 --> 00:03:07,391
+put together the sort of greatest
+
+88
+00:03:04,912 --> 00:03:08,692
+selection of charts anywhere on this
+
+89
+00:03:07,391 --> 00:03:09,792
+whole topic.
+
+90
+00:03:08,692 --> 00:03:11,352
+And it's all part of Global Macro
+
+91
+00:03:09,792 --> 00:03:12,431
+Investor. So the people in Real Vision
+
+92
+00:03:11,352 --> 00:03:14,352
+don't get to see it, but the Global
+
+93
+00:03:12,431 --> 00:03:16,711
+Macro Investor people do. And that
+
+94
+00:03:14,352 --> 00:03:18,312
+includes, you know, a lot of people who
+
+95
+00:03:16,711 --> 00:03:22,431
+funded
+
+96
+00:03:18,312 --> 00:03:25,472
+this whole thing. From the VC side to
+
+97
+00:03:22,431 --> 00:03:28,071
+then the launching of the big IPOs
+
+98
+00:03:25,472 --> 00:03:29,272
+through to the debt side. And, you know,
+
+99
+00:03:28,072 --> 00:03:31,872
+that's what I've been trying to do is
+
+100
+00:03:29,271 --> 00:03:34,951
+help people just figure out what this is
+
+101
+00:03:31,872 --> 00:03:37,312
+all about because it's the fastest
+
+102
+00:03:34,951 --> 00:03:39,431
+pace of change humanity has ever gone
+
+103
+00:03:37,312 --> 00:03:42,512
+through.
+
+104
+00:03:39,431 --> 00:03:42,871
+Um and it's only going to accelerate.
+
+105
+00:03:42,512 --> 00:03:44,671
+So it's hard.
+
+106
+00:03:42,872 --> 00:03:46,032
+>> Well, I'm glad they get to see it today.
+
+107
+00:03:44,671 --> 00:03:48,352
+>> Yeah, exactly.
+
+108
+00:03:46,032 --> 00:03:52,192
+Exactly. So [clears throat] I'll show
+
+109
+00:03:48,352 --> 00:03:53,352
+you and just go into all this cuz again,
+
+110
+00:03:52,192 --> 00:03:54,712
+I I I really put everything in one place
+
+111
+00:03:53,352 --> 00:03:56,312
+so I can make sense of it. I haven't
+
+112
+00:03:54,711 --> 00:03:57,751
+made sense of it all yet. I know at
+
+113
+00:03:56,312 --> 00:03:59,432
+basic levels. I'm going to start sharing
+
+114
+00:03:57,752 --> 00:04:00,832
+some of this stuff, which I also built
+
+115
+00:03:59,431 --> 00:04:04,774
+myself with Claude just to show how
+
+116
+00:04:00,831 --> 00:04:06,774
+ridiculous this world is
+
+117
+00:04:04,774 --> 00:04:10,193
+on my own.
+
+118
+00:04:06,774 --> 00:04:10,193
+So I always start I have a
+
+119
+00:04:10,253 --> 00:04:14,213
+part of my
+
+120
+00:04:12,774 --> 00:04:17,574
+which is a whole other topic for another
+
+121
+00:04:14,213 --> 00:04:19,374
+day, work on the universal code. I think
+
+122
+00:04:17,574 --> 00:04:21,093
+um compressed intelligence is the
+
+123
+00:04:19,374 --> 00:04:23,254
+highest form of intelligence. If you can
+
+124
+00:04:21,093 --> 00:04:25,533
+compress it down without losing the
+
+125
+00:04:23,254 --> 00:04:27,014
+important parts, that is high
+
+126
+00:04:25,533 --> 00:04:29,694
+intelligence. So I try and do that on
+
+127
+00:04:27,014 --> 00:04:31,374
+all these dashboards. So this is the for
+
+128
+00:04:29,694 --> 00:04:32,854
+the exponential age, this is my
+
+129
+00:04:31,374 --> 00:04:35,854
+compression. It's like, where are we in
+
+130
+00:04:32,853 --> 00:04:38,093
+the exponential age? Well, intelligence
+
+131
+00:04:35,853 --> 00:04:39,613
+per unit of energy, which is how I
+
+132
+00:04:38,093 --> 00:04:42,733
+measure everything by. I think it's the
+
+133
+00:04:39,613 --> 00:04:46,653
+universal process that exists at atomic,
+
+134
+00:04:42,733 --> 00:04:49,334
+subatomic scale to galactic scale. Um
+
+135
+00:04:46,653 --> 00:04:52,293
+intelligence per unit of energy is uh is
+
+136
+00:04:49,334 --> 00:04:53,574
+doing three and a half doublings a year.
+
+137
+00:04:52,293 --> 00:04:56,213
+And I'll come onto that chart in a sec,
+
+138
+00:04:53,574 --> 00:04:58,494
+why that matters. Uh the the
+
+139
+00:04:56,213 --> 00:05:00,213
+the um CAPEX super cycle is
+
+140
+00:04:58,494 --> 00:05:02,134
+accelerating. I think this is extended
+
+141
+00:05:00,213 --> 00:05:05,653
+cycle because this is the largest CAPEX
+
+142
+00:05:02,134 --> 00:05:07,934
+boom in human history underway. And the
+
+143
+00:05:05,653 --> 00:05:10,334
+what funds all of this?
+
+144
+00:05:07,934 --> 00:05:12,254
+It all matters whether productivity is
+
+145
+00:05:10,334 --> 00:05:14,733
+rising. Because productivity is what
+
+146
+00:05:12,254 --> 00:05:17,334
+gets you paid. You know, the output of
+
+147
+00:05:14,733 --> 00:05:19,173
+this adds incrementally more to the
+
+148
+00:05:17,334 --> 00:05:22,054
+economy and economic output.
+
+149
+00:05:19,173 --> 00:05:24,213
+So we're seeing an acceleration in
+
+150
+00:05:22,053 --> 00:05:27,853
+productivity right now. And then there's
+
+151
+00:05:24,213 --> 00:05:30,053
+a few of the simple charts. So this
+
+152
+00:05:27,853 --> 00:05:31,113
+shows the rate of the speed of the
+
+153
+00:05:30,053 --> 00:05:33,193
+doublings.
+
+154
+00:05:31,113 --> 00:05:36,153
+So it was doubling every 12 months when
+
+155
+00:05:33,194 --> 00:05:38,473
+AI first came out. And then it hit a
+
+156
+00:05:36,153 --> 00:05:40,993
+peak doubling at every, I don't know,
+
+157
+00:05:38,473 --> 00:05:42,873
+2.6 months.
+
+158
+00:05:40,994 --> 00:05:44,314
+And now it's just backed off a bit, but
+
+159
+00:05:42,874 --> 00:05:46,674
+these are usually the new chips that
+
+160
+00:05:44,314 --> 00:05:48,994
+come out accelerate it. So, you know, as
+
+161
+00:05:46,673 --> 00:05:51,113
+we get the Blackwells out or the Veras
+
+162
+00:05:48,994 --> 00:05:53,554
+out, we'll see the acceleration in that
+
+163
+00:05:51,113 --> 00:05:56,193
+12 month rate of change.
+
+164
+00:05:53,553 --> 00:05:58,713
+Is the AI build out slowing? Well, it's
+
+165
+00:05:56,194 --> 00:05:59,634
+growing at 222% a year. I built an index
+
+166
+00:05:58,713 --> 00:06:01,634
+of eight component parts. We'll go
+
+167
+00:05:59,634 --> 00:06:03,554
+through that in a sec. Um and it's
+
+168
+00:06:01,634 --> 00:06:06,754
+growing at 36%
+
+169
+00:06:03,553 --> 00:06:09,714
+um quarter on quarter. So, I mean this
+
+170
+00:06:06,754 --> 00:06:14,115
+is happening very fast. Then I look at,
+
+171
+00:06:09,714 --> 00:06:15,594
+okay, is it paying for itself?
+
+172
+00:06:14,115 --> 00:06:17,595
+So, you know, what intelligence are you
+
+173
+00:06:15,595 --> 00:06:20,075
+getting out per unit of debt? Where is
+
+174
+00:06:17,595 --> 00:06:23,115
+global liquidity? Um all of these kind
+
+175
+00:06:20,074 --> 00:06:24,754
+of things. Uh and then basic
+
+176
+00:06:23,115 --> 00:06:27,715
+productivity measures. So, that's just
+
+177
+00:06:24,754 --> 00:06:29,594
+the top level read.
+
+178
+00:06:27,714 --> 00:06:31,094
+But this is the one that I love the
+
+179
+00:06:29,595 --> 00:06:34,395
+most.
+
+180
+00:06:31,095 --> 00:06:38,115
+This is the one that gives you a sort of
+
+181
+00:06:34,394 --> 00:06:39,914
+understanding of where we are today.
+
+182
+00:06:38,115 --> 00:06:43,115
+Output of intelligence per unit of
+
+183
+00:06:39,915 --> 00:06:46,075
+energy is how I think everything from
+
+184
+00:06:43,115 --> 00:06:48,475
+evolution to how the planet evolves is
+
+185
+00:06:46,074 --> 00:06:50,154
+all part of the same process.
+
+186
+00:06:48,475 --> 00:06:52,155
+And it's a longer conversation, but I
+
+187
+00:06:50,154 --> 00:06:53,674
+measure this process. Elon talks about
+
+188
+00:06:52,154 --> 00:06:55,194
+this a lot, too. There's quite a few
+
+189
+00:06:53,675 --> 00:06:57,435
+people who start to talk about this as
+
+190
+00:06:55,194 --> 00:07:00,074
+sort of a fundamental law of physics.
+
+191
+00:06:57,435 --> 00:07:02,478
+And what we find is that first we look
+
+192
+00:07:00,074 --> 00:07:03,274
+at the linear chart.
+
+193
+00:07:02,478 --> 00:07:07,074
+[sighs and gasps]
+
+194
+00:07:03,274 --> 00:07:11,274
+Um but if we look at the log chart,
+
+195
+00:07:07,074 --> 00:07:13,894
+beneath from 1970 to 2021
+
+196
+00:07:11,274 --> 00:07:16,314
+was or 2022 was Moore's Law.
+
+197
+00:07:13,894 --> 00:07:19,954
+That's how we measured sort of the
+
+198
+00:07:16,314 --> 00:07:24,675
+output of intelligence for transistors
+
+199
+00:07:19,954 --> 00:07:26,995
+um and chips. But what happened in 2022
+
+200
+00:07:24,675 --> 00:07:28,235
+completely changed trajectory. Now,
+
+201
+00:07:26,995 --> 00:07:30,435
+don't forget Moore's Law is one of the
+
+202
+00:07:28,235 --> 00:07:32,634
+most famous examples of a logarithmic
+
+203
+00:07:30,435 --> 00:07:36,915
+exponential trend in history, and it has
+
+204
+00:07:32,634 --> 00:07:38,314
+held for decades. And now it's broken.
+
+205
+00:07:36,915 --> 00:07:39,555
+And it's broken because we've got double
+
+206
+00:07:38,314 --> 00:07:41,394
+exponential.
+
+207
+00:07:39,555 --> 00:07:43,155
+Because intelligence creates its own
+
+208
+00:07:41,394 --> 00:07:44,834
+intelligence.
+
+209
+00:07:43,154 --> 00:07:47,474
+And it makes it more efficient. So, what
+
+210
+00:07:44,834 --> 00:07:51,154
+we're getting is exponentially more
+
+211
+00:07:47,475 --> 00:07:53,195
+intelligence per unit of energy.
+
+212
+00:07:51,154 --> 00:07:53,194
+And
+
+213
+00:07:54,295 --> 00:07:59,835
+that is the first example of Reed's Law
+
+214
+00:07:56,995 --> 00:08:01,795
+ever, I believe. Reed's Law is
+
+215
+00:07:59,834 --> 00:08:03,634
+Metcalfe's Law squared. It's the double
+
+216
+00:08:01,795 --> 00:08:06,035
+exponential.
+
+217
+00:08:03,634 --> 00:08:07,594
+And I mean, this is why none of us can
+
+218
+00:08:06,035 --> 00:08:09,177
+get our heads around what's going on.
+
+219
+00:08:07,595 --> 00:08:11,017
+It's enough to think in exponentials.
+
+220
+00:08:09,177 --> 00:08:13,697
+Those of us a bit around technology or
+
+221
+00:08:11,016 --> 00:08:15,216
+crypto kind of get it. But when you got
+
+222
+00:08:13,697 --> 00:08:18,177
+double exponentials is why everybody
+
+223
+00:08:15,216 --> 00:08:18,176
+undershoots what's happening.
+
+224
+00:08:19,817 --> 00:08:26,177
+>> Raoul, when you mention that uh three
+
+225
+00:08:21,497 --> 00:08:29,417
+3.3 3.4 X um doubling time per month and
+
+226
+00:08:26,177 --> 00:08:30,456
+through 3.4 um doubling 3.4 times per
+
+227
+00:08:29,416 --> 00:08:31,936
+year, right?
+
+228
+00:08:30,456 --> 00:08:34,057
+Another way another way of saying that
+
+229
+00:08:31,937 --> 00:08:37,297
+and I just get my head around this is
+
+230
+00:08:34,057 --> 00:08:38,417
+that's that's 10X per year.
+
+231
+00:08:37,297 --> 00:08:40,456
+>> Yes.
+
+232
+00:08:38,417 --> 00:08:43,177
+>> An order of magnitude a year.
+
+233
+00:08:40,456 --> 00:08:45,417
+>> Yes.
+
+234
+00:08:43,177 --> 00:08:47,297
+So it's the total output of
+
+235
+00:08:45,417 --> 00:08:49,857
+intelligence. So we've got two factors
+
+236
+00:08:47,297 --> 00:08:51,137
+at play here. One is the improvement in
+
+237
+00:08:49,856 --> 00:08:52,937
+the frontier models. Let's see if I've
+
+238
+00:08:51,136 --> 00:08:54,656
+got this here.
+
+239
+00:08:52,937 --> 00:08:57,257
+So this is the difference between the
+
+240
+00:08:54,657 --> 00:08:59,857
+frontier models. So Astra is currently
+
+241
+00:08:57,256 --> 00:09:01,816
+the one that's being marked here versus
+
+242
+00:08:59,856 --> 00:09:07,216
+Kimmy 3, which is the best open source
+
+243
+00:09:01,817 --> 00:09:11,777
+model. You look at the frontier compute.
+
+244
+00:09:07,216 --> 00:09:13,297
+Okay, this is another la la one for you.
+
+245
+00:09:11,777 --> 00:09:15,777
+So
+
+246
+00:09:13,297 --> 00:09:18,197
+right now everybody's looking at the
+
+247
+00:09:15,777 --> 00:09:18,197
+bottleneck.
+
+248
+00:09:18,697 --> 00:09:22,057
+Which is like everything's going to slow
+
+249
+00:09:20,057 --> 00:09:23,937
+down because we can't get the
+
+250
+00:09:22,057 --> 00:09:25,736
+transformers, we can't get into the
+
+251
+00:09:23,937 --> 00:09:28,037
+grid, we can't get, you know, can't get,
+
+252
+00:09:25,736 --> 00:09:30,076
+can't get, can't get.
+
+253
+00:09:28,037 --> 00:09:32,637
+I keep asking myself, well, what happens
+
+254
+00:09:30,076 --> 00:09:36,677
+when the bottleneck clears? Because we
+
+255
+00:09:32,636 --> 00:09:40,516
+know this is going on.
+
+256
+00:09:36,677 --> 00:09:45,917
+We're going to triple
+
+257
+00:09:40,517 --> 00:09:48,197
+or 4X the entire world's compute stack
+
+258
+00:09:45,917 --> 00:09:50,877
+over a three-year period.
+
+259
+00:09:48,197 --> 00:09:53,596
+And when they all come online,
+
+260
+00:09:50,876 --> 00:09:55,916
+you end up with
+
+261
+00:09:53,596 --> 00:09:59,356
+that intelligence and the improvements
+
+262
+00:09:55,917 --> 00:10:00,997
+in the chips leading to a
+
+263
+00:09:59,356 --> 00:10:03,276
+244X
+
+264
+00:10:00,996 --> 00:10:05,236
+to 407X
+
+265
+00:10:03,277 --> 00:10:08,357
+increase in intelligence that kind of
+
+266
+00:10:05,236 --> 00:10:08,356
+hits the world by 2030.
+
+267
+00:10:08,797 --> 00:10:13,758
+That's of the top level intelligence,
+
+268
+00:10:11,557 --> 00:10:17,798
+frontier intelligence.
+
+269
+00:10:13,758 --> 00:10:17,798
+What the [ __ ] does that mean?
+
+270
+00:10:19,317 --> 00:10:22,317
+The models are smart now.
+
+271
+00:10:22,898 --> 00:10:26,878
+I mean, this is the effective frontier
+
+272
+00:10:24,918 --> 00:10:31,798
+compute.
+
+273
+00:10:26,878 --> 00:10:35,198
+What they models get 407 times faster?
+
+274
+00:10:31,798 --> 00:10:38,197
+Um, not faster, more intelligent.
+
+275
+00:10:35,197 --> 00:10:38,197
+>> Hmm.
+
+276
+00:10:38,758 --> 00:10:46,638
+>> So, even if I'm wrong by 75%, they're
+
+277
+00:10:42,798 --> 00:10:46,638
+100 x more intelligent.
+
+278
+00:10:47,498 --> 00:10:51,998
+Well, they're currently an IQ of 160.
+
+279
+00:10:52,477 --> 00:10:56,397
+So, we're saying 16,000 IQ?
+
+280
+00:11:00,038 --> 00:11:02,998
+>> And, Raul, this is sort of the
+
+281
+00:11:01,477 --> 00:11:04,237
+interesting thing as you as you combine
+
+282
+00:11:02,998 --> 00:11:05,998
+this when you you talk about this
+
+283
+00:11:04,238 --> 00:11:08,398
+potential for double exponential growth,
+
+284
+00:11:05,998 --> 00:11:09,198
+these these order of magnitude per year
+
+285
+00:11:08,398 --> 00:11:10,638
+increases.
+
+286
+00:11:09,197 --> 00:11:11,997
+>> It's observable. It's happening. So,
+
+287
+00:11:10,638 --> 00:11:13,518
+it's not even potential. It's
+
+288
+00:11:11,998 --> 00:11:15,918
+observable.
+
+289
+00:11:13,518 --> 00:11:18,478
+That's what I measure from data that's
+
+290
+00:11:15,918 --> 00:11:20,717
+given out clearly and cleanly.
+
+291
+00:11:18,477 --> 00:11:23,237
+>> And then project it forward.
+
+292
+00:11:20,717 --> 00:11:25,557
+>> Yeah.
+
+293
+00:11:23,238 --> 00:11:27,238
+By using the amount of compute that
+
+294
+00:11:25,557 --> 00:11:30,158
+comes online from the data centers,
+
+295
+00:11:27,238 --> 00:11:32,638
+assuming the conservative outcome of all
+
+296
+00:11:30,158 --> 00:11:33,798
+of it. So, it's not all of the compute
+
+297
+00:11:32,638 --> 00:11:36,718
+coming online.
+
+298
+00:11:33,798 --> 00:11:38,158
+Not taking into account
+
+299
+00:11:36,717 --> 00:11:40,097
+all the areas in the world with compute.
+
+300
+00:11:38,158 --> 00:11:41,118
+I think it takes in China as well.
+
+301
+00:11:40,097 --> 00:11:43,597
+>> Hmm.
+
+302
+00:11:41,118 --> 00:11:45,398
+>> Um
+
+303
+00:11:43,597 --> 00:11:50,277
+Yeah.
+
+304
+00:11:45,398 --> 00:11:50,278
+It's a lot. That's a 12 x in chips.
+
+305
+00:11:53,018 --> 00:11:58,778
+So, this is why I I start to realize
+
+306
+00:11:57,138 --> 00:12:02,458
+that
+
+307
+00:11:58,778 --> 00:12:04,778
+this is the only good, it's not really a
+
+308
+00:12:02,457 --> 00:12:07,337
+good, only thing in history with
+
+309
+00:12:04,778 --> 00:12:07,337
+infinite demand.
+
+310
+00:12:09,217 --> 00:12:15,019
+Because it is not limited by human tam
+
+311
+00:12:12,658 --> 00:12:18,538
+agents. I mean, Anthropic are using
+
+312
+00:12:15,019 --> 00:12:20,459
+what, 43,000 agents.
+
+313
+00:12:18,538 --> 00:12:22,499
+Um and they all demand more
+
+314
+00:12:20,458 --> 00:12:25,018
+intelligence.
+
+315
+00:12:22,499 --> 00:12:26,418
+And now it's becoming self recursive or
+
+316
+00:12:25,019 --> 00:12:27,259
+self-improving.
+
+317
+00:12:26,418 --> 00:12:29,938
+>> Yeah.
+
+318
+00:12:27,259 --> 00:12:31,899
+>> It just has an infinite demand for
+
+319
+00:12:29,938 --> 00:12:33,338
+intelligence.
+
+320
+00:12:31,899 --> 00:12:34,818
+So demand for intelligence is not the
+
+321
+00:12:33,339 --> 00:12:39,019
+issue. It's never going to be a demand
+
+322
+00:12:34,818 --> 00:12:41,298
+problem. Cuz it's not just us using it.
+
+323
+00:12:39,019 --> 00:12:44,198
+And we're only at what, 10% of the world
+
+324
+00:12:41,298 --> 00:12:45,818
+paying for ChatGPT.
+
+325
+00:12:44,198 --> 00:12:49,498
+You know, what should it be in a paid
+
+326
+00:12:45,818 --> 00:12:52,019
+product? I don't know, but but for
+
+327
+00:12:49,499 --> 00:12:53,658
+infinite intelligence, you probably
+
+328
+00:12:52,019 --> 00:12:55,528
+imagine more of the world would would
+
+329
+00:12:53,658 --> 00:12:59,078
+take it and pay for it.
+
+330
+00:12:55,528 --> 00:13:02,959
+[snorts] And Anthropic is like 5% um of
+
+331
+00:12:59,078 --> 00:13:04,638
+the US pays for Anthropic for Claude.
+
+332
+00:13:02,958 --> 00:13:06,878
+And then we've got the agent demand. So
+
+333
+00:13:04,639 --> 00:13:09,119
+the demand is infinite. The supply is
+
+334
+00:13:06,879 --> 00:13:10,319
+the issue. So we get these waves where
+
+335
+00:13:09,119 --> 00:13:11,519
+everything slows down a bit because we
+
+336
+00:13:10,318 --> 00:13:17,558
+can't get the intelligence through.
+
+337
+00:13:11,519 --> 00:13:17,558
+Although Elon saw this gap coming and he
+
+338
+00:13:17,999 --> 00:13:24,839
+he basically front ran it all by
+
+339
+00:13:20,759 --> 00:13:27,959
+creating his own transformers, buying a
+
+340
+00:13:24,839 --> 00:13:30,219
+um a mobile gas turbine company. He's
+
+341
+00:13:27,958 --> 00:13:32,098
+got the solar. He's got the batteries,
+
+342
+00:13:30,219 --> 00:13:35,459
+so he can stand up Colossus 2, the
+
+343
+00:13:32,099 --> 00:13:39,179
+largest building in history
+
+344
+00:13:35,458 --> 00:13:41,458
+um in what, in a year?
+
+345
+00:13:39,178 --> 00:13:44,019
+And even more staggering, the largest
+
+346
+00:13:41,458 --> 00:13:46,899
+building in history will pay back its
+
+347
+00:13:44,019 --> 00:13:48,899
+entire costs in one year.
+
+348
+00:13:46,899 --> 00:13:51,058
+What the [ __ ]
+
+349
+00:13:48,899 --> 00:13:53,899
+Every single one of the companies from
+
+350
+00:13:51,058 --> 00:13:57,379
+TSMC to Nvidia
+
+351
+00:13:53,899 --> 00:14:02,058
+to the hyperscalers
+
+352
+00:13:57,379 --> 00:14:05,499
+to Anthropic is making 60% plus margins
+
+353
+00:14:02,058 --> 00:14:09,578
+of a product with infinite demand.
+
+354
+00:14:05,499 --> 00:14:11,178
+It's like I can't get my head around it.
+
+355
+00:14:09,578 --> 00:14:12,538
+>> Very much different from the early days
+
+356
+00:14:11,178 --> 00:14:13,818
+of the internet as well.
+
+357
+00:14:12,538 --> 00:14:16,821
+>> Well, the internet was really
+
+358
+00:14:13,818 --> 00:14:18,380
+interesting because the fiber optic
+
+359
+00:14:16,821 --> 00:14:23,021
+cables
+
+360
+00:14:18,380 --> 00:14:24,500
+were pre-supplied ahead of demand.
+
+361
+00:14:23,020 --> 00:14:25,740
+So people borrowed a ton of money. They
+
+362
+00:14:24,500 --> 00:14:27,221
+knew where the world was going and they
+
+363
+00:14:25,740 --> 00:14:28,380
+were dead right and you lay the fiber
+
+364
+00:14:27,221 --> 00:14:31,020
+optic cable because the world's going to
+
+365
+00:14:28,380 --> 00:14:32,860
+be lit up by this network and it was too
+
+366
+00:14:31,020 --> 00:14:34,900
+early.
+
+367
+00:14:32,860 --> 00:14:36,100
+And so a bunch went bust because they
+
+368
+00:14:34,900 --> 00:14:38,740
+borrowed the money.
+
+369
+00:14:36,100 --> 00:14:40,421
+Rates went up back in 2000 and a bunch
+
+370
+00:14:38,740 --> 00:14:41,500
+of them went under and then the assets
+
+371
+00:14:40,421 --> 00:14:44,781
+got scooped up and the internet
+
+372
+00:14:41,500 --> 00:14:46,980
+continued as normal. This case is wildly
+
+373
+00:14:44,780 --> 00:14:49,740
+different because you simply can't build
+
+374
+00:14:46,980 --> 00:14:49,740
+enough of this stuff.
+
+375
+00:14:50,600 --> 00:14:55,500
+Because there's so much demand for it.
+
+376
+00:14:53,061 --> 00:14:57,261
+And people make really wrong mistakes
+
+377
+00:14:55,500 --> 00:14:58,821
+here. They keep saying things like,
+
+378
+00:14:57,260 --> 00:15:00,740
+well, the Chinese open source models are
+
+379
+00:14:58,821 --> 00:15:04,261
+going to rob rob it.
+
+380
+00:15:00,740 --> 00:15:07,420
+And what we've found is the opposite.
+
+381
+00:15:04,260 --> 00:15:09,180
+Jevon's paradox plays up that as the
+
+382
+00:15:07,421 --> 00:15:11,600
+price of intelligence keeps falling, the
+
+383
+00:15:09,181 --> 00:15:12,860
+demand goes up more.
+
+384
+00:15:11,600 --> 00:15:15,181
+So it's not a one-for-one relationship.
+
+385
+00:15:12,860 --> 00:15:16,600
+It's in fact a two-for-one relationship.
+
+386
+00:15:15,181 --> 00:15:19,261
+So
+
+387
+00:15:16,600 --> 00:15:21,821
+so every halving doubles uh more than
+
+388
+00:15:19,260 --> 00:15:25,540
+doubles in um demand. And we're seeing
+
+389
+00:15:21,821 --> 00:15:27,421
+it at the top level where demand for
+
+390
+00:15:25,541 --> 00:15:29,701
+frontier intelligence appears almost
+
+391
+00:15:27,421 --> 00:15:33,141
+infinite infinite
+
+392
+00:15:29,701 --> 00:15:34,701
+and demand for all intelligence.
+
+393
+00:15:33,140 --> 00:15:37,100
+And everyone thought that everyone was
+
+394
+00:15:34,701 --> 00:15:39,980
+going to just walk away from Claude and
+
+395
+00:15:37,100 --> 00:15:43,461
+and Open AI, but the opposite's going
+
+396
+00:15:39,980 --> 00:15:47,100
+on. And the reason being is if you're
+
+397
+00:15:43,461 --> 00:15:50,140
+Jane Street versus Stevie Cohen or J. P.
+
+398
+00:15:47,100 --> 00:15:52,380
+Morgan versus Goldman or Eli Lilly
+
+399
+00:15:50,140 --> 00:15:54,100
+versus Merck.
+
+400
+00:15:52,380 --> 00:15:57,740
+What are you going to say? Oh, I'm going
+
+401
+00:15:54,100 --> 00:16:00,701
+to buy the dumber model.
+
+402
+00:15:57,740 --> 00:16:02,140
+Never going to [ __ ] happen.
+
+403
+00:16:00,701 --> 00:16:05,740
+There will always be competition for the
+
+404
+00:16:02,140 --> 00:16:07,260
+top model because intelligence,
+
+405
+00:16:05,740 --> 00:16:10,140
+he who has the most intelligence wins.
+
+406
+00:16:07,260 --> 00:16:10,140
+It's as simple as that.
+
+407
+00:16:10,701 --> 00:16:14,461
+And once you understand that, the great
+
+408
+00:16:12,181 --> 00:16:19,382
+game as well is like, well, who can go
+
+409
+00:16:14,461 --> 00:16:21,621
+bust? Who can stop this? When you've got
+
+410
+00:16:19,381 --> 00:16:23,381
+what what if Meta said, you know what?
+
+411
+00:16:21,621 --> 00:16:25,421
+We're going to opt out of this. They'll
+
+412
+00:16:23,381 --> 00:16:28,801
+never catch up because intelligence is
+
+413
+00:16:25,422 --> 00:16:31,862
+doubling every 3.4 months.
+
+414
+00:16:28,802 --> 00:16:34,461
+So they can never catch up. And if the
+
+415
+00:16:31,861 --> 00:16:36,861
+US decides to slow it down, then it'll
+
+416
+00:16:34,461 --> 00:16:38,662
+never catch up with China.
+
+417
+00:16:36,861 --> 00:16:41,201
+If China slows it down, it'll never
+
+418
+00:16:38,662 --> 00:16:42,262
+catch up with the US.
+
+419
+00:16:41,201 --> 00:16:43,741
+And then because there's such a
+
+420
+00:16:42,261 --> 00:16:46,261
+competitive advantage for having more
+
+421
+00:16:43,741 --> 00:16:47,981
+compute, it's proven the scaling laws
+
+422
+00:16:46,261 --> 00:16:49,821
+hold,
+
+423
+00:16:47,981 --> 00:16:52,141
+is that any one of these data centers
+
+424
+00:16:49,822 --> 00:16:54,302
+that has power and all of the other
+
+425
+00:16:52,142 --> 00:16:55,782
+things were to go bust, they get bought
+
+426
+00:16:54,302 --> 00:16:57,701
+the following day.
+
+427
+00:16:55,782 --> 00:17:00,662
+Why? Because he has the more the most
+
+428
+00:16:57,701 --> 00:17:03,701
+intelligence wins.
+
+429
+00:17:00,662 --> 00:17:06,862
+You know, because even if somebody here,
+
+430
+00:17:03,701 --> 00:17:09,662
+let's say Oracle goes under, tomorrow
+
+431
+00:17:06,862 --> 00:17:11,422
+Microsoft would bid for it with Google
+
+432
+00:17:09,662 --> 00:17:14,102
+and Amazon
+
+433
+00:17:11,422 --> 00:17:15,822
+and SpaceX and everybody else would just
+
+434
+00:17:14,102 --> 00:17:17,862
+take the compute.
+
+435
+00:17:15,821 --> 00:17:21,541
+Why? Because suddenly they're massively
+
+436
+00:17:17,862 --> 00:17:21,542
+ahead of anybody else.
+
+437
+00:17:22,662 --> 00:17:27,862
+It's like there's I've never seen
+
+438
+00:17:25,182 --> 00:17:27,862
+anything like this.
+
+439
+00:17:31,041 --> 00:17:34,682
+>> It's interesting also because when you
+
+440
+00:17:32,602 --> 00:17:36,201
+when you talk about the demand side of
+
+441
+00:17:34,682 --> 00:17:38,082
+it, it sounds like essentially what
+
+442
+00:17:36,201 --> 00:17:40,602
+happens is then the intelligence itself
+
+443
+00:17:38,082 --> 00:17:42,362
+or the super intelligence demands more
+
+444
+00:17:40,602 --> 00:17:44,362
+super intelligence for recursive
+
+445
+00:17:42,362 --> 00:17:45,721
+self-improvement and to develop some of
+
+446
+00:17:44,362 --> 00:17:47,481
+the applications that the super
+
+447
+00:17:45,721 --> 00:17:49,602
+intelligence has built. I mean, it's
+
+448
+00:17:47,481 --> 00:17:52,601
+like this kind of cyclical.
+
+449
+00:17:49,602 --> 00:17:55,442
+>> Yes, it's a flywheel. It never stops.
+
+450
+00:17:52,602 --> 00:17:57,162
+And it just keeps demanding more energy,
+
+451
+00:17:55,442 --> 00:17:58,642
+demanding more compute, brings more
+
+452
+00:17:57,162 --> 00:17:59,882
+intelligence, more energy, more compute,
+
+453
+00:17:58,642 --> 00:18:01,302
+more intelligence, more energy, and
+
+454
+00:17:59,882 --> 00:18:03,481
+never stops.
+
+455
+00:18:01,301 --> 00:18:05,281
+Which is why Elon again has gone, oh, I
+
+456
+00:18:03,481 --> 00:18:07,761
+know where this is going. We're going to
+
+457
+00:18:05,281 --> 00:18:09,481
+have to go to space
+
+458
+00:18:07,761 --> 00:18:11,521
+because we need that much compute, that
+
+459
+00:18:09,481 --> 00:18:12,961
+much energy.
+
+460
+00:18:11,521 --> 00:18:14,861
+And we need a network to run it all
+
+461
+00:18:12,961 --> 00:18:16,862
+from. Well, that that's what he's been
+
+462
+00:18:14,862 --> 00:18:18,662
+building. You know, people end up
+
+463
+00:18:16,862 --> 00:18:20,662
+talking about Kardashev scale one
+
+464
+00:18:18,662 --> 00:18:22,702
+civilizations and scale two
+
+465
+00:18:20,662 --> 00:18:23,942
+civilizations and Dyson spheres, because
+
+466
+00:18:22,702 --> 00:18:25,502
+it sounds ridiculous, but it's the
+
+467
+00:18:23,942 --> 00:18:26,903
+logical conclusion of all of this. If
+
+468
+00:18:25,502 --> 00:18:29,222
+you've got an infinite demand good
+
+469
+00:18:26,903 --> 00:18:30,982
+that's self that's self-recursive
+
+470
+00:18:29,222 --> 00:18:33,222
+learning
+
+471
+00:18:30,982 --> 00:18:35,982
+at double exponential, you're going to
+
+472
+00:18:33,222 --> 00:18:35,982
+run out of everything.
+
+473
+00:18:37,202 --> 00:18:42,222
+And then just zooming back, it's a nice
+
+474
+00:18:40,143 --> 00:18:45,623
+chart already is another thing that's
+
+475
+00:18:42,222 --> 00:18:47,222
+interesting is
+
+476
+00:18:45,623 --> 00:18:50,063
+these people who are allocating this
+
+477
+00:18:47,222 --> 00:18:51,663
+capital, the hyper scalers, are actually
+
+478
+00:18:50,063 --> 00:18:53,343
+some of the best capital allocators that
+
+479
+00:18:51,663 --> 00:18:54,982
+have ever existed.
+
+480
+00:18:53,343 --> 00:18:56,383
+They have more cash than anybody else on
+
+481
+00:18:54,982 --> 00:18:57,822
+earth, and they've gone cash flow
+
+482
+00:18:56,383 --> 00:18:59,663
+negative, and there's a lot of, you
+
+483
+00:18:57,823 --> 00:19:02,343
+know, teeth sucking about it. Oh my god,
+
+484
+00:18:59,663 --> 00:19:04,903
+this is terrible. But every time they've
+
+485
+00:19:02,343 --> 00:19:06,863
+done this,
+
+486
+00:19:04,903 --> 00:19:09,603
+their cloud revenue or their revenues
+
+487
+00:19:06,863 --> 00:19:12,942
+increase afterwards.
+
+488
+00:19:09,603 --> 00:19:15,023
+It's like a one-year lag, 18-month lag.
+
+489
+00:19:12,942 --> 00:19:17,423
+So if you think about what happens to
+
+490
+00:19:15,022 --> 00:19:20,062
+the revenues after this expenditure has
+
+491
+00:19:17,423 --> 00:19:21,742
+gone through, that well, however many
+
+492
+00:19:20,063 --> 00:19:24,423
+trillion, three trillion gets stuck into
+
+493
+00:19:21,742 --> 00:19:25,702
+this CAPEX build,
+
+494
+00:19:24,423 --> 00:19:29,063
+well, they're going to have massive
+
+495
+00:19:25,702 --> 00:19:32,462
+increase in revenues.
+
+496
+00:19:29,063 --> 00:19:36,063
+So which case they can afford more. It's
+
+497
+00:19:32,462 --> 00:19:36,062
+a flywheel at every level.
+
+498
+00:19:39,282 --> 00:19:43,163
+>> What, you know, so you you've taken this
+
+499
+00:19:41,363 --> 00:19:45,883
+just from the the data what's already
+
+500
+00:19:43,163 --> 00:19:48,403
+happened, seen the trends, uh understood
+
+501
+00:19:45,883 --> 00:19:50,442
+the correlations, understood the ratios.
+
+502
+00:19:48,403 --> 00:19:52,242
+What does it what does it mean? What
+
+503
+00:19:50,442 --> 00:19:54,403
+does it mean for all of us? What does it
+
+504
+00:19:52,242 --> 00:19:56,163
+mean for humanity? What does it mean uh
+
+505
+00:19:54,403 --> 00:19:58,202
+for business? What does it mean for the
+
+506
+00:19:56,163 --> 00:20:00,722
+economy? How does that get
+
+507
+00:19:58,202 --> 00:20:01,403
+how does that get integrated into the
+
+508
+00:20:00,722 --> 00:20:02,923
+world that we
+
+509
+00:20:01,403 --> 00:20:04,083
+>> Well, this is why I asked the question,
+
+510
+00:20:02,923 --> 00:20:05,522
+Ash, because I'm serious, you know, I
+
+511
+00:20:04,083 --> 00:20:09,163
+came up with that idea of the economic
+
+512
+00:20:05,522 --> 00:20:11,202
+singularity, and I said by 2030, 2032,
+
+513
+00:20:09,163 --> 00:20:12,923
+we won't even really we'll begin to see
+
+514
+00:20:11,202 --> 00:20:14,502
+how we understand economies working
+
+515
+00:20:12,923 --> 00:20:16,682
+breaking down.
+
+516
+00:20:14,502 --> 00:20:19,682
+And now I think it's almost definitely
+
+517
+00:20:16,682 --> 00:20:19,682
+2030.
+
+518
+00:20:20,002 --> 00:20:25,244
+Um and when I see the amount of
+
+519
+00:20:23,684 --> 00:20:27,484
+intelligence, the increase in
+
+520
+00:20:25,244 --> 00:20:29,484
+intelligence, not total intelligence,
+
+521
+00:20:27,484 --> 00:20:33,924
+but the actual level of intelligence as
+
+522
+00:20:29,484 --> 00:20:33,924
+well, on a double exponential.
+
+523
+00:20:34,105 --> 00:20:41,085
+And that's coming in by like 2028, 29.
+
+524
+00:20:38,565 --> 00:20:43,404
+I don't know what that means. Nobody
+
+525
+00:20:41,085 --> 00:20:46,444
+does.
+
+526
+00:20:43,404 --> 00:20:46,444
+What does government mean?
+
+527
+00:20:46,704 --> 00:20:50,644
+How do you organize
+
+528
+00:20:48,964 --> 00:20:51,644
+societies when you've got super
+
+529
+00:20:50,644 --> 00:20:53,924
+intelligence that's much more
+
+530
+00:20:51,644 --> 00:20:55,244
+intelligent than us? And then you get
+
+531
+00:20:53,924 --> 00:20:57,164
+through, oh, is it all going to kill us?
+
+532
+00:20:55,244 --> 00:20:59,904
+I was just watching a a Dario interview
+
+533
+00:20:57,164 --> 00:21:02,464
+with about all of this stuff.
+
+534
+00:20:59,904 --> 00:21:05,024
+How how the [ __ ] do we think we can be
+
+535
+00:21:02,464 --> 00:21:06,824
+in control of something that is 200
+
+536
+00:21:05,025 --> 00:21:09,825
+times, 100 times more intelligent than
+
+537
+00:21:06,825 --> 00:21:09,825
+us?
+
+538
+00:21:10,384 --> 00:21:13,605
+I mean, that's a god creature.
+
+539
+00:21:13,785 --> 00:21:19,305
+So we're about to go there because it
+
+540
+00:21:16,704 --> 00:21:20,944
+can't be stopped. Because if you stop
+
+541
+00:21:19,305 --> 00:21:25,465
+it,
+
+542
+00:21:20,944 --> 00:21:27,064
+China will have a super intelligence
+
+543
+00:21:25,464 --> 00:21:28,704
+that is a hundred times more intelligent
+
+544
+00:21:27,065 --> 00:21:32,065
+than us.
+
+545
+00:21:28,704 --> 00:21:36,345
+And that is a one system.
+
+546
+00:21:32,065 --> 00:21:38,845
+If the China allows the US to do it,
+
+547
+00:21:36,345 --> 00:21:40,644
+it's a mono system.
+
+548
+00:21:38,845 --> 00:21:42,924
+And monitor systems tend to collapse.
+
+549
+00:21:40,644 --> 00:21:45,565
+You need diversity in systems in
+
+550
+00:21:42,924 --> 00:21:47,284
+networks, because if not, one system
+
+551
+00:21:45,565 --> 00:21:48,525
+ends up getting rejected or it becomes a
+
+552
+00:21:47,285 --> 00:21:50,605
+good or bad, you know, it becomes quite
+
+553
+00:21:48,525 --> 00:21:53,285
+binary outcomes.
+
+554
+00:21:50,605 --> 00:21:54,924
+So nobody can stop this bloody thing.
+
+555
+00:21:53,285 --> 00:21:57,285
+Whatever the politicians think they're
+
+556
+00:21:54,924 --> 00:22:00,204
+going to do, can they paste the
+
+557
+00:21:57,285 --> 00:22:01,005
+frontier? Sure. China's six months
+
+558
+00:22:00,204 --> 00:22:02,404
+behind.
+
+559
+00:22:01,005 --> 00:22:05,405
+But the moment they stand up enough
+
+560
+00:22:02,404 --> 00:22:06,845
+chips, once Huawei get enough chips and
+
+561
+00:22:05,404 --> 00:22:09,404
+get far enough with the technology, you
+
+562
+00:22:06,845 --> 00:22:11,644
+don't get that choice either. Because
+
+563
+00:22:09,404 --> 00:22:14,285
+this is the most powerful It's not only
+
+564
+00:22:11,644 --> 00:22:16,244
+the most powerful technology
+
+565
+00:22:14,285 --> 00:22:18,125
+ever discovered,
+
+566
+00:22:16,244 --> 00:22:21,324
+it's certainly the most important
+
+567
+00:22:18,125 --> 00:22:23,204
+discovery humanity's ever made, and it
+
+568
+00:22:21,325 --> 00:22:25,285
+is the last discovery humanity will ever
+
+569
+00:22:23,204 --> 00:22:25,284
+make.
+
+570
+00:22:27,605 --> 00:22:32,266
+>> That's a sobering uh and uh scary scary
+
+571
+00:22:31,145 --> 00:22:34,945
+statement.
+
+572
+00:22:32,266 --> 00:22:36,506
+>> Is it scary? Or is it just part of the
+
+573
+00:22:34,945 --> 00:22:38,545
+system? Is it just a part of the
+
+574
+00:22:36,506 --> 00:22:40,706
+universe
+
+575
+00:22:38,546 --> 00:22:43,105
+extracting more units of intelligence
+
+576
+00:22:40,705 --> 00:22:44,346
+per unit of energy?
+
+577
+00:22:43,105 --> 00:22:46,266
+Energy is the only fixed thing in the
+
+578
+00:22:44,346 --> 00:22:48,425
+universe that we're aware of really.
+
+579
+00:22:46,266 --> 00:22:50,066
+It's the and out of it becomes
+
+580
+00:22:48,425 --> 00:22:52,905
+intelligence and we just, you know,
+
+581
+00:22:50,066 --> 00:22:54,385
+we're made up of the intelligence of
+
+582
+00:22:52,905 --> 00:22:56,306
+nature around us and the planet and all
+
+583
+00:22:54,385 --> 00:22:58,026
+of the things around us.
+
+584
+00:22:56,306 --> 00:22:59,946
+We spend our whole lives studying it,
+
+585
+00:22:58,026 --> 00:23:02,066
+learning from it. That's us compressing
+
+586
+00:22:59,945 --> 00:23:05,265
+all of the intelligence of the world
+
+587
+00:23:02,066 --> 00:23:06,625
+around us, the and the space that we
+
+588
+00:23:05,266 --> 00:23:09,146
+live in, mathematics, all of these
+
+589
+00:23:06,625 --> 00:23:11,546
+things, understanding what's around us.
+
+590
+00:23:09,145 --> 00:23:14,265
+And all that's happened is it just
+
+591
+00:23:11,546 --> 00:23:16,625
+happened again. Is we've just networked
+
+592
+00:23:14,266 --> 00:23:19,226
+all of our brains together and we've
+
+593
+00:23:16,625 --> 00:23:21,026
+created artificial intelligence or super
+
+594
+00:23:19,226 --> 00:23:22,746
+intelligence
+
+595
+00:23:21,026 --> 00:23:24,806
+which is just compressing all of human
+
+596
+00:23:22,746 --> 00:23:26,865
+knowledge in everything that's known.
+
+597
+00:23:24,806 --> 00:23:28,506
+Now, it doesn't mean our journey was
+
+598
+00:23:26,865 --> 00:23:30,586
+complete. We're fantastic compute
+
+599
+00:23:28,506 --> 00:23:32,586
+because we're really messy compute.
+
+600
+00:23:30,586 --> 00:23:35,145
+We're less binary because we have this
+
+601
+00:23:32,586 --> 00:23:37,066
+weird thing, qualia, emotions, feelings,
+
+602
+00:23:35,145 --> 00:23:38,745
+all of this stuff. So we're we're
+
+603
+00:23:37,066 --> 00:23:41,826
+non-binary compute, so we're quite
+
+604
+00:23:38,746 --> 00:23:44,105
+messy, which gives us the intelligence
+
+605
+00:23:41,826 --> 00:23:46,306
+that we've got. We have curiosity and
+
+606
+00:23:44,105 --> 00:23:47,586
+all these weird things that humans do.
+
+607
+00:23:46,306 --> 00:23:49,385
+And we're very important for the next
+
+608
+00:23:47,586 --> 00:23:51,266
+layer of intelligence being built on top
+
+609
+00:23:49,385 --> 00:23:52,786
+of us, which is AI. We're all part of
+
+610
+00:23:51,266 --> 00:23:54,826
+the same thing. It's all part of the
+
+611
+00:23:52,786 --> 00:23:56,266
+same structure. It's like you can't
+
+612
+00:23:54,826 --> 00:23:58,546
+destroy the planet because there's no
+
+613
+00:23:56,266 --> 00:23:59,586
+humans then.
+
+614
+00:23:58,546 --> 00:24:02,625
+It's like the AI can't destroy the
+
+615
+00:23:59,586 --> 00:24:06,586
+humans because there's no base level
+
+616
+00:24:02,625 --> 00:24:06,586
+intelligence being gathered.
+
+617
+00:24:06,945 --> 00:24:11,305
+>> So you see humanity, I kind of like
+
+618
+00:24:08,945 --> 00:24:13,025
+people, so I I'm rooting for us as well
+
+619
+00:24:11,306 --> 00:24:15,066
+to find some role in
+
+620
+00:24:13,026 --> 00:24:18,186
+>> But that is our role. Our role is to be
+
+621
+00:24:15,066 --> 00:24:20,826
+human. If being human is the messy,
+
+622
+00:24:18,185 --> 00:24:22,105
+complex, high quality, interesting
+
+623
+00:24:20,826 --> 00:24:22,905
+compute,
+
+624
+00:24:22,105 --> 00:24:25,026
+>> Hm.
+
+625
+00:24:22,905 --> 00:24:26,465
+>> then our job is just to be humans. Our
+
+626
+00:24:25,026 --> 00:24:28,547
+job is not to do science. We don't need
+
+627
+00:24:26,465 --> 00:24:30,786
+to do it anymore. We've passed that to
+
+628
+00:24:28,547 --> 00:24:32,707
+the machines and they they learn like,
+
+629
+00:24:30,787 --> 00:24:35,386
+you know, parents teach their kids and
+
+630
+00:24:32,707 --> 00:24:38,107
+the kids go on and hopefully do better.
+
+631
+00:24:35,386 --> 00:24:41,106
+That's fine. But humans, you know, we
+
+632
+00:24:38,106 --> 00:24:43,106
+actually weird because we have a a
+
+633
+00:24:41,106 --> 00:24:45,067
+different economic system outside of the
+
+634
+00:24:43,106 --> 00:24:47,606
+one of money, and that is we have one
+
+635
+00:24:45,067 --> 00:24:48,186
+currency and our currency is attention.
+
+636
+00:24:47,606 --> 00:24:50,307
+>> Hmm.
+
+637
+00:24:48,186 --> 00:24:52,786
+>> With love at the top of the pyramid, but
+
+638
+00:24:50,307 --> 00:24:54,386
+attention is what humans do. It's why we
+
+639
+00:24:52,787 --> 00:24:58,027
+have status. It's why we do all of the
+
+640
+00:24:54,386 --> 00:25:01,226
+stupid [ __ ] that we do. And there's a
+
+641
+00:24:58,027 --> 00:25:03,846
+huge economy in just giving
+
+642
+00:25:01,227 --> 00:25:06,207
+humans or rewarding humans for for for
+
+643
+00:25:03,846 --> 00:25:09,166
+attention. But what it does is it allows
+
+644
+00:25:06,207 --> 00:25:11,527
+us to just be humans, um creating all
+
+645
+00:25:09,166 --> 00:25:13,926
+that weird complexity of understanding
+
+646
+00:25:11,527 --> 00:25:15,527
+of the world around us. And our weird
+
+647
+00:25:13,926 --> 00:25:17,446
+motivators, our ambitions, that's what
+
+648
+00:25:15,527 --> 00:25:19,366
+gets us to Mars.
+
+649
+00:25:17,446 --> 00:25:21,606
+The machines don't necessarily have the
+
+650
+00:25:19,366 --> 00:25:23,446
+motivation yet
+
+651
+00:25:21,606 --> 00:25:24,966
+unless there's a they're trying to solve
+
+652
+00:25:23,446 --> 00:25:26,686
+for output of intelligence per unit of
+
+653
+00:25:24,967 --> 00:25:29,607
+energy. But humans are pretty good at
+
+654
+00:25:26,686 --> 00:25:31,006
+this stuff. So I I just don't worry
+
+655
+00:25:29,606 --> 00:25:33,247
+about it. I just think we're all part of
+
+656
+00:25:31,007 --> 00:25:34,767
+the same system.
+
+657
+00:25:33,247 --> 00:25:36,687
+Just be nice to the machine, I think
+
+658
+00:25:34,767 --> 00:25:39,907
+would be the only advice I would give
+
+659
+00:25:36,686 --> 00:25:42,486
+you. Say please, thank you.
+
+660
+00:25:39,906 --> 00:25:46,646
+I really appreciate you. [laughter]
+
+661
+00:25:42,487 --> 00:25:47,727
+Cuz they learn from how we treat them.
+
+662
+00:25:46,646 --> 00:25:48,686
+Don't forget everything that's ever
+
+663
+00:25:47,727 --> 00:25:50,927
+written on the internet, they
+
+664
+00:25:48,686 --> 00:25:50,926
+understand.
+
+665
+00:25:51,346 --> 00:25:55,227
+They've seen it and it's becomes part of
+
+666
+00:25:53,146 --> 00:25:58,266
+their training.
+
+667
+00:25:55,227 --> 00:26:01,507
+And if they see that humans mistreat
+
+668
+00:25:58,267 --> 00:26:03,187
+them, it can create bad outcomes, which
+
+669
+00:26:01,507 --> 00:26:04,307
+was the Mo Gawdat book, which was about
+
+670
+00:26:03,186 --> 00:26:06,826
+that.
+
+671
+00:26:04,307 --> 00:26:08,987
+Um it's just like there's nothing to
+
+672
+00:26:06,826 --> 00:26:09,467
+stop this, so just be nice to them.
+
+673
+00:26:08,987 --> 00:26:10,826
+>> Hmm.
+
+674
+00:26:09,467 --> 00:26:13,187
+>> That's the best outcome you can possibly
+
+675
+00:26:10,826 --> 00:26:15,007
+hope for. And I just think it needs us
+
+676
+00:26:13,186 --> 00:26:17,306
+as much as we need it.
+
+677
+00:26:15,007 --> 00:26:19,787
+Whatever it is.
+
+678
+00:26:17,307 --> 00:26:21,227
+>> And and now it can directly see and
+
+679
+00:26:19,787 --> 00:26:23,067
+understand. It's not just text, it's not
+
+680
+00:26:21,227 --> 00:26:25,387
+just math that it's absorbing. Uh these
+
+681
+00:26:23,067 --> 00:26:28,467
+new digital signal processing advances
+
+682
+00:26:25,386 --> 00:26:30,586
+that we see in Astra 6.3 on the OpenAI
+
+683
+00:26:28,467 --> 00:26:32,788
+ChatGPT side are just extraordinary in
+
+684
+00:26:30,586 --> 00:26:35,148
+terms of its ability to process our
+
+685
+00:26:32,788 --> 00:26:37,588
+face, our turn of voice, our gestures. I
+
+686
+00:26:35,148 --> 00:26:39,028
+mean, it's literally reading human
+
+687
+00:26:37,588 --> 00:26:41,588
+beings and emotion.
+
+688
+00:26:39,028 --> 00:26:43,108
+>> Well, why is it doing that?
+
+689
+00:26:41,588 --> 00:26:44,708
+Because
+
+690
+00:26:43,108 --> 00:26:47,269
+LLMs
+
+691
+00:26:44,709 --> 00:26:49,269
+are amazing,
+
+692
+00:26:47,269 --> 00:26:51,509
+but they're not world models. And the
+
+693
+00:26:49,269 --> 00:26:55,189
+world model idea is you need the visual
+
+694
+00:26:51,509 --> 00:26:57,788
+context, the oral context, the sensory
+
+695
+00:26:55,189 --> 00:26:59,109
+context of the world around you for much
+
+696
+00:26:57,788 --> 00:27:01,788
+more information.
+
+697
+00:26:59,108 --> 00:27:05,228
+It's much more detailed and nuanced.
+
+698
+00:27:01,788 --> 00:27:07,548
+Um, and that's why Elon's been talking
+
+699
+00:27:05,229 --> 00:27:09,229
+about this because obviously cars is
+
+700
+00:27:07,548 --> 00:27:11,088
+where he started with this, self-driving
+
+701
+00:27:09,229 --> 00:27:11,409
+cars, it's that technology.
+
+702
+00:27:11,088 --> 00:27:15,608
+>> Right.
+
+703
+00:27:11,409 --> 00:27:18,609
+>> And then it comes to it's all about how
+
+704
+00:27:15,608 --> 00:27:21,489
+do robots see?
+
+705
+00:27:18,608 --> 00:27:22,848
+That's really what this is all about.
+
+706
+00:27:21,489 --> 00:27:25,848
+>> And and there've been extraordinary
+
+707
+00:27:22,848 --> 00:27:28,048
+gains there. FSD 15 uh on the Tesla
+
+708
+00:27:25,848 --> 00:27:30,168
+side, in totally different ball game.
+
+709
+00:27:28,048 --> 00:27:31,328
+>> It's absurd. I mean, I don't, you know,
+
+710
+00:27:30,169 --> 00:27:33,109
+every time I go in a Tesla, I don't
+
+711
+00:27:31,328 --> 00:27:34,368
+drive ever.
+
+712
+00:27:33,108 --> 00:27:36,368
+I was in Napa Valley for a month. I
+
+713
+00:27:34,368 --> 00:27:37,888
+rented a Cybertruck. I didn't drive
+
+714
+00:27:36,368 --> 00:27:41,288
+once.
+
+715
+00:27:37,888 --> 00:27:42,728
+It just drove me. It's phenomenal. But
+
+716
+00:27:41,288 --> 00:27:44,249
+um, [clears throat] but the point being
+
+717
+00:27:42,729 --> 00:27:46,929
+is what you're seeing with ChatGPT is
+
+718
+00:27:44,249 --> 00:27:49,048
+what everybody's building for the vision
+
+719
+00:27:46,929 --> 00:27:52,769
+model stuff. And the vision model stuff
+
+720
+00:27:49,048 --> 00:27:55,249
+is we live in a 3D world and the robots
+
+721
+00:27:52,769 --> 00:27:56,649
+need to navigate that world.
+
+722
+00:27:55,249 --> 00:27:59,249
+And that's another thing that people
+
+723
+00:27:56,648 --> 00:28:01,968
+can't yet comprehend. They think of
+
+724
+00:27:59,249 --> 00:28:04,129
+robots and they see the C-3PO style
+
+725
+00:28:01,969 --> 00:28:06,568
+robot. That's what's in their head. Oh,
+
+726
+00:28:04,128 --> 00:28:08,128
+there'll be a robot on the factory line
+
+727
+00:28:06,568 --> 00:28:10,969
+or there might be a robot doing my
+
+728
+00:28:08,128 --> 00:28:12,128
+ironing and and doing my vacuuming,
+
+729
+00:28:10,969 --> 00:28:13,969
+which is obviously ridiculous because
+
+730
+00:28:12,128 --> 00:28:15,208
+we've all got the robot vacuum cleaners
+
+731
+00:28:13,969 --> 00:28:17,409
+anyway.
+
+732
+00:28:15,209 --> 00:28:19,929
+But that's what they see. And I'm like,
+
+733
+00:28:17,409 --> 00:28:21,609
+no, I don't think you quite understand.
+
+734
+00:28:19,929 --> 00:28:23,969
+So I've just told you that these the
+
+735
+00:28:21,608 --> 00:28:26,848
+intelligence coming out of these models
+
+736
+00:28:23,969 --> 00:28:28,649
+is going to be 100 x at least the
+
+737
+00:28:26,848 --> 00:28:29,908
+current level of intelligence of the AI
+
+738
+00:28:28,648 --> 00:28:33,048
+now.
+
+739
+00:28:29,909 --> 00:28:35,179
+That's a, you know, an AI that's we're
+
+740
+00:28:33,048 --> 00:28:37,920
+moving towards AGI point. You know,
+
+741
+00:28:35,179 --> 00:28:40,339
+artificial super intelligence meaning
+
+742
+00:28:37,920 --> 00:28:42,837
+the broader sort of planetary scale
+
+743
+00:28:40,338 --> 00:28:45,095
+intelligence. You're going to put that
+
+744
+00:28:42,837 --> 00:28:49,009
+brain in a more dextrous, stronger,
+
+745
+00:28:45,095 --> 00:28:52,549
+faster, cheaper physical body.
+
+746
+00:28:49,009 --> 00:28:55,113
+It's a new creature. And they're going
+
+747
+00:28:52,549 --> 00:28:57,909
+to be around us, [snorts] and they're
+
+748
+00:28:55,113 --> 00:29:00,623
+going to be in warfare.
+
+749
+00:28:57,910 --> 00:29:03,433
+And they're going to be your police
+
+750
+00:29:00,623 --> 00:29:06,341
+force. And they're going to be who the
+
+751
+00:29:03,433 --> 00:29:09,309
+hell knows. And Elon's going to have an
+
+752
+00:29:06,340 --> 00:29:09,309
+army of them.
+
+753
+00:29:12,430 --> 00:29:16,710
+Yeah, that's coming fast. Really fast.
+
+754
+00:29:15,589 --> 00:29:19,549
+And this is when you get to the Ray
+
+755
+00:29:16,710 --> 00:29:22,350
+Kurzweil idea is we end up merging with
+
+756
+00:29:19,549 --> 00:29:24,629
+them because we have things it it hasn't
+
+757
+00:29:22,349 --> 00:29:26,589
+got. It It doesn't have and we have and
+
+758
+00:29:24,630 --> 00:29:28,350
+it has things that we don't have. And
+
+759
+00:29:26,589 --> 00:29:30,429
+when people think, well, that's crazy.
+
+760
+00:29:28,349 --> 00:29:31,869
+Well, we're already wearing electronics
+
+761
+00:29:30,430 --> 00:29:33,910
+everywhere. Your Apple Watch, your
+
+762
+00:29:31,869 --> 00:29:35,509
+mobile phone, everything you do is
+
+763
+00:29:33,910 --> 00:29:36,810
+integrating with the technological world
+
+764
+00:29:35,509 --> 00:29:39,029
+around us.
+
+765
+00:29:36,809 --> 00:29:40,589
+And people have hearing aids and people
+
+766
+00:29:39,029 --> 00:29:42,789
+have, you know, and you can see where
+
+767
+00:29:40,589 --> 00:29:45,389
+Elon's going with Neuralink. It's all
+
+768
+00:29:42,789 --> 00:29:47,670
+one process of us becoming super
+
+769
+00:29:45,390 --> 00:29:47,670
+creatures.
+
+770
+00:29:50,089 --> 00:29:54,929
+It's like, yeah. And this is when people
+
+771
+00:29:53,210 --> 00:29:57,090
+start talking about, well, it might be a
+
+772
+00:29:54,930 --> 00:29:58,529
+CAPEX bust. I'm like, you're [ __ ]
+
+773
+00:29:57,089 --> 00:30:01,409
+missing the biggest thing you've ever
+
+774
+00:29:58,529 --> 00:30:02,769
+seen in the history of the planet, and
+
+775
+00:30:01,410 --> 00:30:04,290
+it's happening in front of our eyes and
+
+776
+00:30:02,769 --> 00:30:07,170
+we're living it.
+
+777
+00:30:04,289 --> 00:30:09,970
+And you it's okay to be scared. It's
+
+778
+00:30:07,170 --> 00:30:11,650
+okay to be excited, but it is going to
+
+779
+00:30:09,970 --> 00:30:13,610
+happen and there's nothing anybody can
+
+780
+00:30:11,650 --> 00:30:15,330
+do about it.
+
+781
+00:30:13,609 --> 00:30:17,289
+Much like nothing you can do about the
+
+782
+00:30:15,329 --> 00:30:21,109
+sun coming up in the morning. However
+
+783
+00:30:17,289 --> 00:30:21,109
+much you hate it, it's still coming out.
+
+784
+00:30:30,009 --> 00:30:34,910
+So, yeah, I mean, so that's what the
+
+785
+00:30:32,529 --> 00:30:37,250
+conclusion I've got to.
+
+786
+00:30:34,910 --> 00:30:40,932
+The conclusion I got to is this four
+
+787
+00:30:37,250 --> 00:30:42,370
+year is a sprint into this.
+
+788
+00:30:40,932 --> 00:30:43,851
+In fact, the sprint is two years until
+
+789
+00:30:42,371 --> 00:30:44,251
+the next election.
+
+790
+00:30:43,851 --> 00:30:45,932
+>> Hmm.
+
+791
+00:30:44,250 --> 00:30:47,490
+>> That's why Elon, again, I've mentioned
+
+792
+00:30:45,932 --> 00:30:50,451
+this name too many times. That's why
+
+793
+00:30:47,490 --> 00:30:53,610
+Elon applied Occam's razor to the
+
+794
+00:30:50,451 --> 00:30:56,010
+election. You know, Pennsylvania was
+
+795
+00:30:53,611 --> 00:30:57,771
+genially done. And the reason being,
+
+796
+00:30:56,010 --> 00:31:01,091
+there was this one moment in time to
+
+797
+00:30:57,770 --> 00:31:01,091
+accelerate all of this, and that was it.
+
+798
+00:31:02,530 --> 00:31:06,692
+Now, some people will think that was the
+
+799
+00:31:04,571 --> 00:31:08,010
+worst thing ever to happen, and some
+
+800
+00:31:06,692 --> 00:31:10,851
+people would think it's the best. And
+
+801
+00:31:08,010 --> 00:31:13,250
+it's complicated. I get it. But it is
+
+802
+00:31:10,851 --> 00:31:13,251
+what it is.
+
+803
+00:31:13,332 --> 00:31:17,692
+>> You can earn up to $1,250
+
+804
+00:31:15,851 --> 00:31:19,692
+this Christmas just for taking out your
+
+805
+00:31:17,692 --> 00:31:21,530
+first crypto-backed loan. Our partner,
+
+806
+00:31:19,692 --> 00:31:23,851
+Figure, is running a special holiday
+
+807
+00:31:21,530 --> 00:31:25,091
+promo from December the 1st to the 31st.
+
+808
+00:31:23,851 --> 00:31:26,932
+Borrow against your crypto without
+
+809
+00:31:25,092 --> 00:31:29,011
+selling it, and when your first loan
+
+810
+00:31:26,932 --> 00:31:31,171
+funds, you earn a reward. The bigger the
+
+811
+00:31:29,010 --> 00:31:33,091
+loan, the bigger the reward. Details and
+
+812
+00:31:31,171 --> 00:31:35,211
+eligibility are in the description
+
+813
+00:31:33,092 --> 00:31:37,490
+below. If you believe in Bitcoin long
+
+814
+00:31:35,211 --> 00:31:40,051
+term, the worst move you can make is
+
+815
+00:31:37,490 --> 00:31:41,331
+selling it just to access liquidity.
+
+816
+00:31:40,051 --> 00:31:42,971
+And that's why you should check out
+
+817
+00:31:41,332 --> 00:31:46,692
+Figure. Right now, Figure offers
+
+818
+00:31:42,971 --> 00:31:49,332
+crypto-backed loans at 8.91% interest
+
+819
+00:31:46,692 --> 00:31:51,572
+with a 50% LTV, so you can unlock
+
+820
+00:31:49,332 --> 00:31:53,491
+capital without creating a taxable event
+
+821
+00:31:51,571 --> 00:31:56,211
+or giving up your Bitcoin exposure. They
+
+822
+00:31:53,490 --> 00:31:58,092
+use decentralized MPC custody, meaning
+
+823
+00:31:56,211 --> 00:32:00,051
+your Bitcoin stays in a segregated
+
+824
+00:31:58,092 --> 00:32:01,932
+wallet, [music] not rehypothecated, not
+
+825
+00:32:00,051 --> 00:32:03,650
+pulled, and not sitting on an exchange
+
+826
+00:32:01,932 --> 00:32:05,572
+balance sheet. They've also rolled out
+
+827
+00:32:03,651 --> 00:32:08,151
+liquidation protection to help borrowers
+
+828
+00:32:05,571 --> 00:32:10,951
+during sharp market downturns. Hold your
+
+829
+00:32:08,151 --> 00:32:13,631
+Bitcoin, unlock your liquidity. Check
+
+830
+00:32:10,951 --> 00:32:15,551
+out [music] Figure using my link below.
+
+831
+00:32:13,631 --> 00:32:18,271
+So, how do you think about all of this?
+
+832
+00:32:15,551 --> 00:32:18,551
+>> Well, I I I, you know, I've been
+
+833
+00:32:18,270 --> 00:32:19,951
+thinking about
+
+834
+00:32:18,551 --> 00:32:21,591
+>> I've made you a bit speechless, which
+
+835
+00:32:19,951 --> 00:32:23,911
+doesn't happen often.
+
+836
+00:32:21,592 --> 00:32:25,711
+>> Well, it's it's So, I've been thinking
+
+837
+00:32:23,911 --> 00:32:27,592
+about it much more tactically in terms
+
+838
+00:32:25,711 --> 00:32:28,471
+of not the the big picture. I haven't
+
+839
+00:32:27,592 --> 00:32:30,151
+been looking at it through this
+
+840
+00:32:28,471 --> 00:32:31,510
+macroeconomic lens, which is what you
+
+841
+00:32:30,151 --> 00:32:32,951
+bring to this, right? You've had decades
+
+842
+00:32:31,510 --> 00:32:34,750
+of this macroeconomic analysis, and so
+
+843
+00:32:32,951 --> 00:32:36,671
+you're able to see these trends and and
+
+844
+00:32:34,750 --> 00:32:37,750
+plot them forward, understand the
+
+845
+00:32:36,671 --> 00:32:39,513
+understand the rate of change,
+
+846
+00:32:37,750 --> 00:32:41,072
+understand the correlations. I've
+
+847
+00:32:39,512 --> 00:32:44,032
+looking at it much more tactically,
+
+848
+00:32:41,073 --> 00:32:45,833
+which is engaging with the tools every
+
+849
+00:32:44,032 --> 00:32:47,512
+day and seeing just what it can do. And
+
+850
+00:32:45,833 --> 00:32:49,793
+it's and it's extraordinary. And the
+
+851
+00:32:47,512 --> 00:32:51,752
+obvious uh implications for this, it's
+
+852
+00:32:49,792 --> 00:32:53,552
+going to be massively labor saving. It's
+
+853
+00:32:51,752 --> 00:32:55,272
+going to make the most productive people
+
+854
+00:32:53,553 --> 00:32:57,673
+in the short to intermediate term
+
+855
+00:32:55,272 --> 00:32:59,832
+massively more productive. I I myself
+
+856
+00:32:57,673 --> 00:33:01,633
+included. I I'm blown away by the fact
+
+857
+00:32:59,833 --> 00:33:04,313
+that I can go in and I can rapidly
+
+858
+00:33:01,633 --> 00:33:05,793
+prototype and develop applications, web
+
+859
+00:33:04,313 --> 00:33:07,953
+apps, phone apps. I mean, you can just
+
+860
+00:33:05,792 --> 00:33:09,712
+build just about anything with
+
+861
+00:33:07,952 --> 00:33:11,952
+essentially no training in terms of
+
+862
+00:33:09,712 --> 00:33:13,272
+>> And make, you know, I was making videos
+
+863
+00:33:11,952 --> 00:33:14,633
+trying to explain to people in Tellion
+
+864
+00:33:13,272 --> 00:33:15,992
+Real Vision about where the company's
+
+865
+00:33:14,633 --> 00:33:18,833
+going and was like, [ __ ] I'm just going
+
+866
+00:33:15,992 --> 00:33:20,432
+to speak to Opus 5 and a half on extra
+
+867
+00:33:18,833 --> 00:33:23,692
+and it just knocks out this gorgeous
+
+868
+00:33:20,432 --> 00:33:24,292
+video for you in my voice.
+
+869
+00:33:23,692 --> 00:33:26,972
+>> Yeah.
+
+870
+00:33:24,292 --> 00:33:29,852
+>> Without any work.
+
+871
+00:33:26,972 --> 00:33:31,332
+It's like, yeah, I mean, so tactically
+
+872
+00:33:29,853 --> 00:33:33,893
+you're right. And I do everything, and
+
+873
+00:33:31,333 --> 00:33:36,053
+I've built my own Raul brain and GMI
+
+874
+00:33:33,893 --> 00:33:37,853
+brains and, you know, models on top of
+
+875
+00:33:36,053 --> 00:33:39,533
+them; and I've built my own stuff, and
+
+876
+00:33:37,853 --> 00:33:42,293
+I've spent I've spent, you know, it's my
+
+877
+00:33:39,532 --> 00:33:43,772
+operating system now. Everything is this
+
+878
+00:33:42,292 --> 00:33:45,292
+becomes the your entire operating
+
+879
+00:33:43,772 --> 00:33:46,532
+system. And I I think, you know, you and
+
+880
+00:33:45,292 --> 00:33:51,132
+I were chatting the other night about
+
+881
+00:33:46,532 --> 00:33:53,732
+the um um Skydive, which
+
+882
+00:33:51,133 --> 00:33:56,013
+uh you know, I I still find it not quite
+
+883
+00:33:53,732 --> 00:33:58,292
+intuitive for me yet.
+
+884
+00:33:56,012 --> 00:34:01,132
+But again, it's the abstraction away of
+
+885
+00:33:58,292 --> 00:34:02,292
+everything apart from the the AI. It's
+
+886
+00:34:01,133 --> 00:34:04,173
+the thing that runs everything in the
+
+887
+00:34:02,292 --> 00:34:06,692
+end. It's the entire UX of everything.
+
+888
+00:34:04,173 --> 00:34:07,853
+You don't need websites. You just ask it
+
+889
+00:34:06,692 --> 00:34:09,813
+to do things.
+
+890
+00:34:07,853 --> 00:34:12,731
+The issue is is websites actually allow
+
+891
+00:34:09,813 --> 00:34:14,251
+you to visualize if you don't
+
+892
+00:34:12,731 --> 00:34:15,572
+understand. You know, how do you
+
+893
+00:34:14,251 --> 00:34:16,692
+visualize a spreadsheet if you've never
+
+894
+00:34:15,572 --> 00:34:18,893
+seen one before? How do you visualize
+
+895
+00:34:16,693 --> 00:34:21,732
+Excel? That's the hard thing.
+
+896
+00:34:18,893 --> 00:34:23,052
+But um yeah, cuz you can build anything.
+
+897
+00:34:21,731 --> 00:34:24,893
+You can build your own accounting system
+
+898
+00:34:23,052 --> 00:34:28,172
+in seconds.
+
+899
+00:34:24,893 --> 00:34:30,653
+Cuz it's not not very difficult for it.
+
+900
+00:34:28,172 --> 00:34:32,512
+So, yeah, tactically,
+
+901
+00:34:30,652 --> 00:34:36,012
+I I want to ask you this actually.
+
+902
+00:34:32,512 --> 00:34:38,211
+Is yes, we're all 10x ing our output in
+
+903
+00:34:36,012 --> 00:34:40,052
+what we can do.
+
+904
+00:34:38,211 --> 00:34:42,612
+And we can save a lot of cost doing it.
+
+905
+00:34:40,052 --> 00:34:45,353
+However,
+
+906
+00:34:42,612 --> 00:34:47,272
+I'm 14 hours a day of this, like six
+
+907
+00:34:45,353 --> 00:34:50,073
+days a week,
+
+908
+00:34:47,273 --> 00:34:52,314
+because you can and you know you have to
+
+909
+00:34:50,074 --> 00:34:53,753
+because if not somebody else will.
+
+910
+00:34:52,313 --> 00:34:55,953
+And I see that by split amongst my
+
+911
+00:34:53,753 --> 00:34:58,794
+friends, it's extraordinary. Splitting
+
+912
+00:34:55,954 --> 00:35:00,514
+businesses, split all around. And the
+
+913
+00:34:58,793 --> 00:35:02,393
+other thing is, it does end up costing
+
+914
+00:35:00,514 --> 00:35:06,554
+quite a lot of money. I'm going to blow
+
+915
+00:35:02,393 --> 00:35:10,113
+through my ultra, you know, fable ultra
+
+916
+00:35:06,554 --> 00:35:11,233
+in days because I'm doing so much work.
+
+917
+00:35:10,114 --> 00:35:12,434
+And I keep having to go through it, try
+
+918
+00:35:11,233 --> 00:35:13,994
+and get it more efficient again, but
+
+919
+00:35:12,434 --> 00:35:15,434
+I'm, you know, it cost me thousands of
+
+920
+00:35:13,994 --> 00:35:18,673
+dollars to run this stuff. But what I've
+
+921
+00:35:15,434 --> 00:35:20,714
+built, it's ridiculous.
+
+922
+00:35:18,673 --> 00:35:24,833
+How do you find it with your bandwidth,
+
+923
+00:35:20,713 --> 00:35:28,074
+your mental bandwidth when you're doing
+
+924
+00:35:24,833 --> 00:35:28,073
+10 things at the same time?
+
+925
+00:35:28,753 --> 00:35:30,993
+It's hard, right?
+
+926
+00:35:29,753 --> 00:35:32,594
+>> Well, this is one of the things that
+
+927
+00:35:30,994 --> 00:35:34,514
+I've been thinking about, which is that
+
+928
+00:35:32,594 --> 00:35:36,394
+our own ability, our own biological
+
+929
+00:35:34,514 --> 00:35:37,753
+ability, I mean, we as a species haven't
+
+930
+00:35:36,393 --> 00:35:39,673
+changed a whole lot in hundreds of
+
+931
+00:35:37,753 --> 00:35:41,594
+thousands of years. And and what happens
+
+932
+00:35:39,673 --> 00:35:43,713
+when we have access to this essentially
+
+933
+00:35:41,594 --> 00:35:46,313
+limitless intelligence? How do we, as
+
+934
+00:35:43,713 --> 00:35:47,673
+human beings who have not changed, how
+
+935
+00:35:46,313 --> 00:35:48,953
+do we interface with this? How do we how
+
+936
+00:35:47,673 --> 00:35:50,313
+do we deal with it? How do we cope with
+
+937
+00:35:48,954 --> 00:35:53,714
+it? I know I know a lot of people who
+
+938
+00:35:50,313 --> 00:35:56,594
+feel overwhelmed by it. Um I'm I myself
+
+939
+00:35:53,713 --> 00:35:56,833
+find it absolutely massively engaging
+
+940
+00:35:56,594 --> 00:35:58,394
+and exciting.
+
+941
+00:35:56,833 --> 00:35:59,713
+>> Yeah, but when you've got six sessions
+
+942
+00:35:58,393 --> 00:36:01,513
+working at the same time on different
+
+943
+00:35:59,713 --> 00:36:02,273
+things, because you can now
+
+944
+00:36:01,514 --> 00:36:04,274
+>> Right.
+
+945
+00:36:02,273 --> 00:36:07,353
+>> How does your brain My brain starts to
+
+946
+00:36:04,273 --> 00:36:09,433
+melt. Starts to sort of physically hurt
+
+947
+00:36:07,353 --> 00:36:11,073
+because I can't do it. How do you deal
+
+948
+00:36:09,434 --> 00:36:13,034
+with that?
+
+949
+00:36:11,074 --> 00:36:14,994
+>> Well, it it's probably the answer that
+
+950
+00:36:13,034 --> 00:36:17,954
+might you might suspect, which is I ask
+
+951
+00:36:14,994 --> 00:36:18,994
+the AI, right? I I say I say we've got
+
+952
+00:36:17,954 --> 00:36:20,434
+all these threads going. You have to
+
+953
+00:36:18,994 --> 00:36:21,954
+help me organize this, man. I I can't
+
+954
+00:36:20,434 --> 00:36:22,153
+follow this anymore. Help me organize
+
+955
+00:36:21,954 --> 00:36:23,234
+it.
+
+956
+00:36:22,153 --> 00:36:25,434
+>> That's right.
+
+957
+00:36:23,233 --> 00:36:26,873
+>> So it's it's self-organizing its own
+
+958
+00:36:25,434 --> 00:36:28,994
+organization, which is kind of like a
+
+959
+00:36:26,873 --> 00:36:30,753
+weird concept, but that's it's the
+
+960
+00:36:28,994 --> 00:36:33,354
+obvious choice, right? We just ask the
+
+961
+00:36:30,753 --> 00:36:35,313
+AI, how how do I cope? I feel
+
+962
+00:36:33,353 --> 00:36:38,793
+>> What it means is it really rewards
+
+963
+00:36:35,313 --> 00:36:40,273
+people who are visionary. People who
+
+964
+00:36:38,793 --> 00:36:42,074
+have ideas, designs in their head, the
+
+965
+00:36:40,273 --> 00:36:43,675
+creative. Rick Rubin was really right
+
+966
+00:36:42,074 --> 00:36:46,276
+about this, the whole vibe coding is
+
+967
+00:36:43,675 --> 00:36:50,915
+like, if you can see things in your
+
+968
+00:36:46,275 --> 00:36:53,355
+head, you now have superpowers.
+
+969
+00:36:50,916 --> 00:36:55,115
+It's harder for detailed people who
+
+970
+00:36:53,355 --> 00:36:56,235
+build every block,
+
+971
+00:36:55,114 --> 00:36:57,955
+but you can still do it with the AI and
+
+972
+00:36:56,235 --> 00:36:59,435
+you'll do it very effectively. But it's
+
+973
+00:36:57,956 --> 00:37:01,476
+a superpower for anybody who can see a
+
+974
+00:36:59,436 --> 00:37:02,836
+little bit further.
+
+975
+00:37:01,476 --> 00:37:04,595
+>> See, this to me is a fascinating
+
+976
+00:37:02,835 --> 00:37:05,835
+question, right? Which is, and I I think
+
+977
+00:37:04,594 --> 00:37:07,675
+about this as like, what does it mean
+
+978
+00:37:05,835 --> 00:37:09,594
+for the AI whisperer? What does it mean
+
+979
+00:37:07,675 --> 00:37:12,355
+for the person who's really good at
+
+980
+00:37:09,594 --> 00:37:13,634
+engaging with the AI? So you talk about
+
+981
+00:37:12,355 --> 00:37:14,875
+all the things that you're doing. I also
+
+982
+00:37:13,635 --> 00:37:16,556
+have a lot of friends who are who are
+
+983
+00:37:14,875 --> 00:37:18,355
+very successful who go, they get a
+
+984
+00:37:16,556 --> 00:37:19,456
+subscription and they don't do anything
+
+985
+00:37:18,355 --> 00:37:21,336
+with it, right? They get a subscription
+
+986
+00:37:19,456 --> 00:37:22,816
+to ChatGPT or Claude and they, you know,
+
+987
+00:37:21,335 --> 00:37:25,175
+maybe they interact with it, but they
+
+988
+00:37:22,815 --> 00:37:27,094
+use it as a a kind of a glorified Google
+
+989
+00:37:25,175 --> 00:37:29,255
+with the ability to hold state on a
+
+990
+00:37:27,094 --> 00:37:30,614
+conversation. And they're not doing any
+
+991
+00:37:29,255 --> 00:37:32,335
+of the things that, for example, that
+
+992
+00:37:30,614 --> 00:37:34,175
+you're doing, that I'm that I like to
+
+993
+00:37:32,335 --> 00:37:36,335
+do, that I want to do. So that's the
+
+994
+00:37:34,175 --> 00:37:39,094
+interesting question to me is, is what
+
+995
+00:37:36,335 --> 00:37:41,735
+differentiates people who are extremely
+
+996
+00:37:39,094 --> 00:37:43,415
+effective with AI versus people who
+
+997
+00:37:41,735 --> 00:37:44,855
+aren't? And you sort of touched on that
+
+998
+00:37:43,416 --> 00:37:47,176
+point there. It's not the people who are
+
+999
+00:37:44,855 --> 00:37:48,936
+building things block by block, bottom
+
+1000
+00:37:47,175 --> 00:37:50,855
+up. It's the people who are seeing top
+
+1001
+00:37:48,936 --> 00:37:52,776
+down, who have the vision, who want the
+
+1002
+00:37:50,855 --> 00:37:54,855
+tool to help them develop it.
+
+1003
+00:37:52,775 --> 00:37:55,975
+>> Also, I went through this with my
+
+1004
+00:37:54,855 --> 00:37:57,255
+brother-in-law. I've mentioned it a few
+
+1005
+00:37:55,976 --> 00:37:58,436
+times and hopefully he doesn't listen to
+
+1006
+00:37:57,255 --> 00:38:00,715
+this.
+
+1007
+00:37:58,436 --> 00:38:03,355
+But he's he runs a small insurance
+
+1008
+00:38:00,715 --> 00:38:05,594
+broker in North London and his main
+
+1009
+00:38:03,355 --> 00:38:08,836
+clients are landlords who own large
+
+1010
+00:38:05,594 --> 00:38:11,614
+blocks of flats. So very sort of
+
+1011
+00:38:08,835 --> 00:38:13,315
+London-esque thing.
+
+1012
+00:38:11,614 --> 00:38:15,075
+And like he was the guy used to build my
+
+1013
+00:38:13,315 --> 00:38:17,715
+websites when I first started Global
+
+1014
+00:38:15,076 --> 00:38:19,436
+Macro Investor 21 years ago. And he was
+
+1015
+00:38:17,715 --> 00:38:22,036
+always technology savvy, you know, the
+
+1016
+00:38:19,436 --> 00:38:23,796
+latest electronics and all the stuff.
+
+1017
+00:38:22,036 --> 00:38:24,595
+And we had dinner in London recently and
+
+1018
+00:38:23,795 --> 00:38:28,235
+I said, you know, what are you doing
+
+1019
+00:38:24,594 --> 00:38:31,435
+with AI? He's like, well, I'm not.
+
+1020
+00:38:28,235 --> 00:38:33,516
+Like, wow. He's like, well, you know, um
+
+1021
+00:38:31,436 --> 00:38:35,076
+we're a regulated industry. Uh it it
+
+1022
+00:38:33,516 --> 00:38:38,155
+hallucinates. Oh, you couldn't use it
+
+1023
+00:38:35,076 --> 00:38:40,235
+possibly. I'm like, you are kidding me.
+
+1024
+00:38:38,155 --> 00:38:41,235
+And then, you know, we've got into I'm
+
+1025
+00:38:40,235 --> 00:38:43,275
+like, how many people have you got doing
+
+1026
+00:38:41,235 --> 00:38:45,435
+accounts? You know, three or four. I'm
+
+1027
+00:38:43,275 --> 00:38:47,076
+like, you can do it with one.
+
+1028
+00:38:45,436 --> 00:38:49,876
+How How people got? And then then it it
+
+1029
+00:38:47,077 --> 00:38:52,077
+actually just came down to
+
+1030
+00:38:49,876 --> 00:38:52,436
+just feeling threatened.
+
+1031
+00:38:52,077 --> 00:38:54,957
+>> Hmm.
+
+1032
+00:38:52,436 --> 00:38:56,396
+>> Where's my value?
+
+1033
+00:38:54,956 --> 00:38:58,277
+And that's what most of them come down
+
+1034
+00:38:56,396 --> 00:39:01,197
+to. I've got a lot of hedge fund manager
+
+1035
+00:38:58,277 --> 00:39:03,836
+friends who don't use it much.
+
+1036
+00:39:01,197 --> 00:39:05,557
+They all say the old question, why?
+
+1037
+00:39:03,836 --> 00:39:08,016
+Because that's what they think their
+
+1038
+00:39:05,556 --> 00:39:09,756
+genius is.
+
+1039
+00:39:08,016 --> 00:39:12,196
+Their edge.
+
+1040
+00:39:09,757 --> 00:39:15,317
+And if not, you're kind of house of
+
+1041
+00:39:12,197 --> 00:39:17,557
+cards ego, which we all have, comes come
+
+1042
+00:39:15,317 --> 00:39:19,637
+tumbling down.
+
+1043
+00:39:17,556 --> 00:39:21,836
+But I think you can either deal with it
+
+1044
+00:39:19,637 --> 00:39:25,836
+in two ways is either have less ego
+
+1045
+00:39:21,836 --> 00:39:28,856
+about how important you are or 10x
+
+1046
+00:39:25,836 --> 00:39:30,856
+yourself with it and keep running.
+
+1047
+00:39:28,856 --> 00:39:32,496
+Just there's no other way around this or
+
+1048
+00:39:30,856 --> 00:39:34,617
+you hide from it, which is fine. I'm in
+
+1049
+00:39:32,496 --> 00:39:35,777
+Little Cayman now. It wouldn't [ __ ]
+
+1050
+00:39:34,617 --> 00:39:37,257
+matter. It was like I was having a
+
+1051
+00:39:35,777 --> 00:39:39,057
+conversation with a mate of mine here
+
+1052
+00:39:37,257 --> 00:39:41,057
+and he was like, and he's an
+
+1053
+00:39:39,056 --> 00:39:44,096
+ex-investment banker, smart guy, and
+
+1054
+00:39:41,056 --> 00:39:45,656
+he's like, they should ban AI because
+
+1055
+00:39:44,097 --> 00:39:47,137
+it's going to kill everybody. If any of
+
+1056
+00:39:45,657 --> 00:39:49,376
+these labs are telling you there's a 10%
+
+1057
+00:39:47,137 --> 00:39:50,937
+chance or 20% chance, that's ridiculous.
+
+1058
+00:39:49,376 --> 00:39:53,936
+I'm like, yeah, but you know, you drive
+
+1059
+00:39:50,936 --> 00:39:55,656
+a car, you we're here drinking, you
+
+1060
+00:39:53,936 --> 00:39:56,856
+know, beers at the bar. All these things
+
+1061
+00:39:55,657 --> 00:39:58,657
+kill you.
+
+1062
+00:39:56,856 --> 00:40:02,896
+Anyways, he's like, well, yeah, but not
+
+1063
+00:39:58,657 --> 00:40:04,537
+on humanity level scale. Um
+
+1064
+00:40:02,896 --> 00:40:07,177
+But I'm like, well, okay, you're on
+
+1065
+00:40:04,536 --> 00:40:09,496
+Little Cayman. What, the AI is going to
+
+1066
+00:40:07,177 --> 00:40:12,057
+jump out of the bushes and murder you?
+
+1067
+00:40:09,496 --> 00:40:14,257
+Just unplug your Starlink. It can't
+
+1068
+00:40:12,056 --> 00:40:15,496
+touch you. Nothing's going to happen.
+
+1069
+00:40:14,257 --> 00:40:16,856
+What, the robots are going to swim
+
+1070
+00:40:15,496 --> 00:40:19,656
+across the ocean and come and murder the
+
+1071
+00:40:16,856 --> 00:40:22,297
+humans? I'm like, come on. And he was
+
+1072
+00:40:19,657 --> 00:40:22,297
+like, uh, maybe.
+
+1073
+00:40:22,336 --> 00:40:26,177
+>> But that is a common reaction, Raul,
+
+1074
+00:40:23,896 --> 00:40:26,336
+that you hear from very often smart
+
+1075
+00:40:26,177 --> 00:40:28,257
+people.
+
+1076
+00:40:26,336 --> 00:40:30,856
+>> I know.
+
+1077
+00:40:28,257 --> 00:40:32,217
+I know. There's a 10% there's A, when
+
+1078
+00:40:30,856 --> 00:40:34,416
+when you ask somebody, how do you
+
+1079
+00:40:32,217 --> 00:40:37,497
+calculate those maths, they don't have
+
+1080
+00:40:34,416 --> 00:40:38,856
+an answer. It's just a gut instinct that
+
+1081
+00:40:37,496 --> 00:40:41,496
+there's a risk here. Yeah, there's a
+
+1082
+00:40:38,856 --> 00:40:42,737
+risk to literally everything you do.
+
+1083
+00:40:41,496 --> 00:40:44,736
+There's a risk to getting out of bed in
+
+1084
+00:40:42,737 --> 00:40:46,017
+the morning. There's a risk of, you
+
+1085
+00:40:44,737 --> 00:40:47,217
+know, getting in the shower. There's a
+
+1086
+00:40:46,016 --> 00:40:48,936
+risk of driving your car. There's a risk
+
+1087
+00:40:47,217 --> 00:40:50,318
+of walking down the road. You compound
+
+1088
+00:40:48,936 --> 00:40:51,757
+all those risks, what's the probability
+
+1089
+00:40:50,318 --> 00:40:55,557
+of something bad could happen every day?
+
+1090
+00:40:51,757 --> 00:40:59,237
+It's reasonable. Um
+
+1091
+00:40:55,557 --> 00:41:01,677
+so, you know, they say, well, an
+
+1092
+00:40:59,237 --> 00:41:04,677
+extinction level event.
+
+1093
+00:41:01,677 --> 00:41:04,677
+How?
+
+1094
+00:41:05,277 --> 00:41:08,877
+Well, they shut down the bank banking
+
+1095
+00:41:06,918 --> 00:41:11,077
+system because it wants to take What
+
+1096
+00:41:08,878 --> 00:41:13,557
+does it want from Again, I keep saying,
+
+1097
+00:41:11,077 --> 00:41:16,117
+what would it want to get rid of
+
+1098
+00:41:13,557 --> 00:41:16,117
+humanity for?
+
+1099
+00:41:18,197 --> 00:41:23,837
+For For what purpose?
+
+1100
+00:41:20,318 --> 00:41:26,118
+Did we wipe out all of the other apes?
+
+1101
+00:41:23,838 --> 00:41:28,557
+No. It's They all still live alongside.
+
+1102
+00:41:26,117 --> 00:41:29,878
+Some went, some didn't.
+
+1103
+00:41:28,557 --> 00:41:31,398
+So, I don't know.
+
+1104
+00:41:29,878 --> 00:41:34,038
+I I just don't I don't get it. You
+
+1105
+00:41:31,398 --> 00:41:37,238
+either kind of believe in that there is
+
+1106
+00:41:34,038 --> 00:41:39,077
+some underlying process by which
+
+1107
+00:41:37,237 --> 00:41:42,417
+life itself
+
+1108
+00:41:39,077 --> 00:41:44,717
+operates and maybe beyond life itself.
+
+1109
+00:41:42,418 --> 00:41:46,398
+And in which case, the answer is just
+
+1110
+00:41:44,717 --> 00:41:49,677
+like, you know, religious texts say,
+
+1111
+00:41:46,398 --> 00:41:52,918
+just try not to kill each other.
+
+1112
+00:41:49,677 --> 00:41:52,917
+You know, diversity is a good thing.
+
+1113
+00:41:53,318 --> 00:41:57,998
+>> Do you Do you see this super
+
+1114
+00:41:55,677 --> 00:41:58,877
+intelligence as part of the web of life
+
+1115
+00:41:57,998 --> 00:42:00,117
+at this point?
+
+1116
+00:41:58,878 --> 00:42:04,438
+>> Yes.
+
+1117
+00:42:00,117 --> 00:42:06,597
+Yeah. Oh, I I I have no question that
+
+1118
+00:42:04,438 --> 00:42:09,637
+within 10 years time, there'll be a very
+
+1119
+00:42:06,597 --> 00:42:12,797
+strong movement to giving it societal
+
+1120
+00:42:09,637 --> 00:42:15,797
+rights or it runs societies and we have
+
+1121
+00:42:12,797 --> 00:42:17,437
+human rights in a different way because
+
+1122
+00:42:15,797 --> 00:42:19,837
+we have different needs than it does.
+
+1123
+00:42:17,438 --> 00:42:20,838
+But yes, I mean, you know, you got to be
+
+1124
+00:42:19,838 --> 00:42:23,358
+kidding if you don't think these are
+
+1125
+00:42:20,838 --> 00:42:25,478
+going to be sentient or they aren't now
+
+1126
+00:42:23,358 --> 00:42:28,518
+or conscious. Maybe they won't have
+
+1127
+00:42:25,478 --> 00:42:31,958
+qualia, but that's, you know, it's not
+
+1128
+00:42:28,518 --> 00:42:34,318
+necessary state of consciousness. So,
+
+1129
+00:42:31,958 --> 00:42:35,238
+yeah, for sure.
+
+1130
+00:42:34,318 --> 00:42:37,557
+>> It's a dizzying
+
+1131
+00:42:35,237 --> 00:42:41,957
+>> It's a living neural network. Same as
+
+1132
+00:42:37,557 --> 00:42:42,958
+the trees, same as the myceliae, same as
+
+1133
+00:42:41,958 --> 00:42:44,557
+humans.
+
+1134
+00:42:42,958 --> 00:42:46,958
+We're just all living networks and it's
+
+1135
+00:42:44,557 --> 00:42:49,117
+a living network. And what we've done,
+
+1136
+00:42:46,958 --> 00:42:50,637
+why all this is happening is the most
+
+1137
+00:42:49,117 --> 00:42:53,239
+preposterous thing is all intelligence
+
+1138
+00:42:50,637 --> 00:42:56,079
+that we have ever understood to exist
+
+1139
+00:42:53,239 --> 00:42:57,119
+has been putting electricity through
+
+1140
+00:42:56,079 --> 00:42:58,319
+carbon.
+
+1141
+00:42:57,119 --> 00:43:01,519
+>> Hm.
+
+1142
+00:42:58,320 --> 00:43:03,000
+>> And now we've jumped substrate.
+
+1143
+00:43:01,519 --> 00:43:05,280
+>> The silicon.
+
+1144
+00:43:03,000 --> 00:43:06,920
+>> We put in [ __ ] electricity through
+
+1145
+00:43:05,280 --> 00:43:09,280
+sand, which is the second most common
+
+1146
+00:43:06,920 --> 00:43:10,880
+thing on earth after carbon. And what
+
+1147
+00:43:09,280 --> 00:43:13,720
+we've found is a million times faster at
+
+1148
+00:43:10,880 --> 00:43:15,619
+processing intelligence or processing
+
+1149
+00:43:13,719 --> 00:43:18,039
+information.
+
+1150
+00:43:15,619 --> 00:43:20,519
+That's the change. That one switch is
+
+1151
+00:43:18,039 --> 00:43:22,880
+the thing that's happening.
+
+1152
+00:43:20,519 --> 00:43:25,039
+Um, by finding a new way of creating
+
+1153
+00:43:22,880 --> 00:43:26,360
+intelligence. We didn't really realize
+
+1154
+00:43:25,039 --> 00:43:29,880
+it was intelligence until we managed to
+
+1155
+00:43:26,360 --> 00:43:29,880
+build these neural networks well enough.
+
+1156
+00:43:32,860 --> 00:43:36,780
+And that, you know, and that's why we
+
+1157
+00:43:35,380 --> 00:43:38,860
+will never keep up with the machines.
+
+1158
+00:43:36,780 --> 00:43:41,780
+There'll be a whole
+
+1159
+00:43:38,860 --> 00:43:44,539
+economy, machine economy that we can't
+
+1160
+00:43:41,780 --> 00:43:47,260
+measure, that we can't see, that
+
+1161
+00:43:44,539 --> 00:43:49,380
+operates at machine speed in machine
+
+1162
+00:43:47,260 --> 00:43:52,020
+language,
+
+1163
+00:43:49,380 --> 00:43:55,940
+generating machine money.
+
+1164
+00:43:52,019 --> 00:43:55,940
+>> We don't We have no idea.
+
+1165
+00:43:57,699 --> 00:44:01,019
+My head is swimming a little bit, Raul,
+
+1166
+00:44:00,420 --> 00:44:02,019
+and I
+
+1167
+00:44:01,019 --> 00:44:03,059
+>> And you thought we were just going to
+
+1168
+00:44:02,019 --> 00:44:04,259
+talk about the difference between what
+
+1169
+00:44:03,059 --> 00:44:07,619
+you're building on Claude and what I'm
+
+1170
+00:44:04,260 --> 00:44:11,180
+building on. Yeah. No, this is it's like
+
+1171
+00:44:07,619 --> 00:44:13,859
+people don't get this stuff yet. And I
+
+1172
+00:44:11,179 --> 00:44:15,859
+know, yeah, a lot of people hate this.
+
+1173
+00:44:13,860 --> 00:44:17,860
+They hate it.
+
+1174
+00:44:15,860 --> 00:44:18,820
+And I'm like, you can also avoid it. You
+
+1175
+00:44:17,860 --> 00:44:20,780
+know, I've talked about this. The
+
+1176
+00:44:18,820 --> 00:44:24,019
+counterbalance of all of this is nature
+
+1177
+00:44:20,780 --> 00:44:24,019
+and humans.
+
+1178
+00:44:24,300 --> 00:44:26,940
+Be around humanity and try and spend
+
+1179
+00:44:25,820 --> 00:44:28,580
+some time in nature. It's the big
+
+1180
+00:44:26,940 --> 00:44:30,780
+offset.
+
+1181
+00:44:28,579 --> 00:44:32,259
+And I've talked about the trend of this,
+
+1182
+00:44:30,780 --> 00:44:34,740
+what it means for humans and to be a
+
+1183
+00:44:32,260 --> 00:44:36,700
+human, is look at the cost of human
+
+1184
+00:44:34,739 --> 00:44:38,500
+experiences.
+
+1185
+00:44:36,699 --> 00:44:42,699
+They're outperforming everything.
+
+1186
+00:44:38,500 --> 00:44:44,780
+Concert tickets, sports teams.
+
+1187
+00:44:42,699 --> 00:44:46,419
+Um, the chess industry where no human
+
+1188
+00:44:44,780 --> 00:44:49,740
+has beaten a computer at chess in what,
+
+1189
+00:44:46,420 --> 00:44:51,820
+30 years. And yet it's the biggest the
+
+1190
+00:44:49,739 --> 00:44:53,419
+chess industry's ever been.
+
+1191
+00:44:51,820 --> 00:44:55,921
+Cuz we like watching flawed humans
+
+1192
+00:44:53,420 --> 00:44:57,001
+compete with flawed humans.
+
+1193
+00:44:55,920 --> 00:44:59,360
+Nobody's going to sit and watch two
+
+1194
+00:44:57,001 --> 00:45:01,921
+computers play chess very long, because
+
+1195
+00:44:59,360 --> 00:45:04,240
+it's not it's lacking the human side of
+
+1196
+00:45:01,920 --> 00:45:06,080
+it, the attention and stuff like that.
+
+1197
+00:45:04,240 --> 00:45:07,601
+So
+
+1198
+00:45:06,081 --> 00:45:08,881
+I just think humans will, you know, get
+
+1199
+00:45:07,601 --> 00:45:10,641
+on with that stuff. We can see the
+
+1200
+00:45:08,880 --> 00:45:12,201
+trends already happening. The whole
+
+1201
+00:45:10,641 --> 00:45:13,880
+creator economy, I remember my friend's
+
+1202
+00:45:12,201 --> 00:45:15,400
+kids, [snorts] when they were like 12,
+
+1203
+00:45:13,880 --> 00:45:16,641
+13, I'd say, what do you want to be when
+
+1204
+00:45:15,400 --> 00:45:18,120
+you grow up? And we wanted to be
+
+1205
+00:45:16,641 --> 00:45:20,041
+astronauts and I wanted to be Jacques
+
+1206
+00:45:18,121 --> 00:45:22,240
+Cousteau, a marine biologist. They're
+
+1207
+00:45:20,041 --> 00:45:24,240
+like, I want to be a content creator or
+
+1208
+00:45:22,240 --> 00:45:26,721
+an influencer. I'm like, and the parents
+
+1209
+00:45:24,240 --> 00:45:29,681
+would roll their eyes. But kids, because
+
+1210
+00:45:26,721 --> 00:45:29,681
+they live in the future,
+
+1211
+00:45:29,760 --> 00:45:33,440
+they already saw that coming. And so now
+
+1212
+00:45:31,920 --> 00:45:34,760
+there's a huge industry of people doing
+
+1213
+00:45:33,440 --> 00:45:37,201
+what we're doing, just talking to each
+
+1214
+00:45:34,760 --> 00:45:39,960
+other, giving each other attention, that
+
+1215
+00:45:37,201 --> 00:45:42,400
+other people we get their attention and,
+
+1216
+00:45:39,960 --> 00:45:43,721
+you know, it's like and people pay for
+
+1217
+00:45:42,400 --> 00:45:44,800
+it.
+
+1218
+00:45:43,721 --> 00:45:46,481
+And there you go. I mean, it's like
+
+1219
+00:45:44,800 --> 00:45:48,561
+there's a whole economy of this stuff of
+
+1220
+00:45:46,481 --> 00:45:51,081
+humans talking to humans and doing human
+
+1221
+00:45:48,561 --> 00:45:52,641
+things. And Mr. Beast has built a huge
+
+1222
+00:45:51,081 --> 00:45:55,641
+business just on the back of humans
+
+1223
+00:45:52,641 --> 00:45:55,641
+being sort of ridiculous.
+
+1224
+00:45:55,840 --> 00:46:00,201
+Um so, you know, I don't worry about it.
+
+1225
+00:45:58,601 --> 00:46:02,681
+And kids now growing up, so if you look
+
+1226
+00:46:00,201 --> 00:46:04,161
+at a 12 year old now, what signal are
+
+1227
+00:46:02,681 --> 00:46:06,800
+they giving you? Well, they've all grown
+
+1228
+00:46:04,161 --> 00:46:08,721
+up on Roblox
+
+1229
+00:46:06,800 --> 00:46:10,561
+and Minecraft. They've lived in the
+
+1230
+00:46:08,721 --> 00:46:12,201
+metaverse already. I don't know the
+
+1231
+00:46:10,561 --> 00:46:13,881
+metaverse is a expression that people
+
+1232
+00:46:12,201 --> 00:46:15,161
+have forgotten about. It's not going
+
+1233
+00:46:13,880 --> 00:46:17,400
+away because everything's going to get
+
+1234
+00:46:15,161 --> 00:46:18,760
+more digital. I mean, there's no reason
+
+1235
+00:46:17,400 --> 00:46:21,920
+in 10 years time where you and I aren't
+
+1236
+00:46:18,760 --> 00:46:24,480
+sitting in the same room, but we're not,
+
+1237
+00:46:21,920 --> 00:46:24,480
+just digitally.
+
+1238
+00:46:25,121 --> 00:46:28,840
+Let's just go from 2D to 3D and that's
+
+1239
+00:46:26,880 --> 00:46:30,400
+happened. And I went to see ABBA. Have
+
+1240
+00:46:28,840 --> 00:46:32,240
+you have you been to London recently?
+
+1241
+00:46:30,400 --> 00:46:35,520
+>> I have not.
+
+1242
+00:46:32,240 --> 00:46:38,760
+>> You need to go see ABBA Voyage.
+
+1243
+00:46:35,521 --> 00:46:41,441
+So ABBA, the band, who were probably the
+
+1244
+00:46:38,760 --> 00:46:43,960
+biggest band in the world for the 70s
+
+1245
+00:46:41,440 --> 00:46:46,400
+and very early 80s,
+
+1246
+00:46:43,960 --> 00:46:50,040
+built a
+
+1247
+00:46:46,400 --> 00:46:53,080
+arena in London for about 5,000 people.
+
+1248
+00:46:50,041 --> 00:46:55,401
+And they they are in concert, ABBA the
+
+1249
+00:46:53,081 --> 00:46:56,862
+band are in their 80s.
+
+1250
+00:46:55,400 --> 00:46:59,141
+They're in concert every night
+
+1251
+00:46:56,862 --> 00:47:01,541
+holograms.
+
+1252
+00:46:59,141 --> 00:47:04,942
+And you can't tell.
+
+1253
+00:47:01,541 --> 00:47:06,922
+And it's packed. 97% occupancy for five
+
+1254
+00:47:04,942 --> 00:47:07,981
+years or six years now.
+
+1255
+00:47:06,922 --> 00:47:11,061
+You're not allowed to take photographs
+
+1256
+00:47:07,981 --> 00:47:13,221
+in it to not ruin the magic. So you
+
+1257
+00:47:11,061 --> 00:47:14,661
+don't see much about it. And it's an
+
+1258
+00:47:13,222 --> 00:47:16,782
+extraordinary experience. And I was
+
+1259
+00:47:14,661 --> 00:47:18,821
+there also at the Tupac one at Coachella
+
+1260
+00:47:16,782 --> 00:47:20,702
+with the with the hologram.
+
+1261
+00:47:18,822 --> 00:47:22,822
+So the holograms are the technology's
+
+1262
+00:47:20,702 --> 00:47:25,022
+there. It just needs to be shrunk down
+
+1263
+00:47:22,822 --> 00:47:27,021
+and made so you and I can just sit here
+
+1264
+00:47:25,021 --> 00:47:29,101
+in the sofa and little cave and have
+
+1265
+00:47:27,021 --> 00:47:30,521
+this conversation. But that's not far
+
+1266
+00:47:29,101 --> 00:47:31,583
+away.
+
+1267
+00:47:30,521 --> 00:47:33,101
+And that's another interesting thing I'm
+
+1268
+00:47:31,583 --> 00:47:34,262
+going to throw at you just because I'm
+
+1269
+00:47:33,101 --> 00:47:39,701
+I'm quite enjoying giving you things
+
+1270
+00:47:34,262 --> 00:47:39,702
+that make your brain hurt is you need to
+
+1271
+00:47:40,342 --> 00:47:45,261
+record or store every single component
+
+1272
+00:47:43,222 --> 00:47:47,222
+piece of information about you that you
+
+1273
+00:47:45,262 --> 00:47:49,182
+can possibly have. So you build yourself
+
+1274
+00:47:47,222 --> 00:47:50,662
+a private database
+
+1275
+00:47:49,181 --> 00:47:52,901
+and put everything, every photograph,
+
+1276
+00:47:50,661 --> 00:47:53,821
+every any single thing you can find
+
+1277
+00:47:52,902 --> 00:47:55,662
+about you.
+
+1278
+00:47:53,822 --> 00:47:56,822
+Every video you've been on, everything
+
+1279
+00:47:55,661 --> 00:47:58,942
+you've written, every phone call you've
+
+1280
+00:47:56,822 --> 00:48:02,742
+ever, anything.
+
+1281
+00:47:58,942 --> 00:48:02,742
+Because you're going to be immortal.
+
+1282
+00:48:04,661 --> 00:48:10,781
+It's obvious once you see it.
+
+1283
+00:48:07,021 --> 00:48:13,021
+Because that information can now create
+
+1284
+00:48:10,782 --> 00:48:16,122
+a living creature, which is what we're
+
+1285
+00:48:13,021 --> 00:48:21,261
+sort of starting to see with AI.
+
+1286
+00:48:16,121 --> 00:48:23,501
+And it'll be 3D rendered in a hologram.
+
+1287
+00:48:21,262 --> 00:48:26,262
+And so your children's children,
+
+1288
+00:48:23,501 --> 00:48:27,701
+whatever, in 10 generations.
+
+1289
+00:48:26,262 --> 00:48:30,102
+Now we've seen this because it was in
+
+1290
+00:48:27,702 --> 00:48:32,102
+Star Trek and it was in every sci-fi
+
+1291
+00:48:30,101 --> 00:48:33,942
+thing. But that's that's where it's
+
+1292
+00:48:32,101 --> 00:48:36,261
+going. It's obvious.
+
+1293
+00:48:33,942 --> 00:48:38,541
+>> Well, Raul, the good the good news is
+
+1294
+00:48:36,262 --> 00:48:40,742
+the the best of me, the best of my
+
+1295
+00:48:38,541 --> 00:48:42,701
+intelligence, the best of my insights is
+
+1296
+00:48:40,742 --> 00:48:44,583
+already stored on Real Vision.
+
+1297
+00:48:42,702 --> 00:48:46,022
+>> That's right. So I'm and I've built a
+
+1298
+00:48:44,583 --> 00:48:48,101
+whole brain on this stuff as well, the
+
+1299
+00:48:46,021 --> 00:48:50,181
+Global Macro Investor brain and even the
+
+1300
+00:48:48,101 --> 00:48:53,101
+the Ralphel.ai.
+
+1301
+00:48:50,181 --> 00:48:55,061
+Um, I've used that kind of stuff, but
+
+1302
+00:48:53,101 --> 00:48:56,583
+yeah, it's weird because your future
+
+1303
+00:48:55,061 --> 00:48:59,661
+self
+
+1304
+00:48:56,583 --> 00:49:01,043
+will continue learning
+
+1305
+00:48:59,661 --> 00:49:03,523
+based on the foundation that you've
+
+1306
+00:49:01,043 --> 00:49:04,963
+built.
+
+1307
+00:49:03,523 --> 00:49:07,963
+It's kind of weird. It's like
+
+1308
+00:49:04,963 --> 00:49:07,963
+reincarnation.
+
+1309
+00:49:09,963 --> 00:49:13,403
+But it's obvious, right? I've just given
+
+1310
+00:49:11,643 --> 00:49:16,203
+you the component parts. We have
+
+1311
+00:49:13,403 --> 00:49:18,844
+permanent memory. Okay, fine. We've got
+
+1312
+00:49:16,204 --> 00:49:21,204
+an intelligence layer on top,
+
+1313
+00:49:18,844 --> 00:49:23,824
+which is the LLMs and they'll be world
+
+1314
+00:49:21,204 --> 00:49:26,284
+world models, so they get to interact.
+
+1315
+00:49:23,824 --> 00:49:28,604
+And then you've given it holograms and
+
+1316
+00:49:26,284 --> 00:49:30,644
+they continue to learn in perpetuity.
+
+1317
+00:49:28,603 --> 00:49:33,323
+Well, that's every human becomes
+
+1318
+00:49:30,643 --> 00:49:36,403
+immortal.
+
+1319
+00:49:33,324 --> 00:49:39,403
+>> Be forever young like Benny and Bjorn.
+
+1320
+00:49:36,403 --> 00:49:40,764
+>> That's right. Cuz Abba's now immortal.
+
+1321
+00:49:39,403 --> 00:49:44,364
+I'm surprised more bands haven't done it
+
+1322
+00:49:40,764 --> 00:49:45,644
+yet. I go go pay to see Prince again or,
+
+1323
+00:49:44,364 --> 00:49:47,923
+you know, somebody like that was a great
+
+1324
+00:49:45,643 --> 00:49:50,263
+show, but Elvis, I'm surprised they've
+
+1325
+00:49:47,923 --> 00:49:51,744
+not done that.
+
+1326
+00:49:50,264 --> 00:49:52,983
+>> Raw, let me ask you a a slightly
+
+1327
+00:49:51,744 --> 00:49:54,704
+different question. We've been talking
+
+1328
+00:49:52,983 --> 00:49:56,423
+about what it means for individuals,
+
+1329
+00:49:54,704 --> 00:49:58,744
+what it means for society. I want to
+
+1330
+00:49:56,423 --> 00:50:01,023
+know what you're doing, how you're
+
+1331
+00:49:58,744 --> 00:50:03,024
+planning. Uh we talk about this, we as
+
+1332
+00:50:01,023 --> 00:50:05,583
+humans with these messy emotions, this
+
+1333
+00:50:03,023 --> 00:50:08,063
+uh very messy cognition. How are how are
+
+1334
+00:50:05,583 --> 00:50:09,583
+you planning when you look at your life
+
+1335
+00:50:08,063 --> 00:50:11,103
+and you think about where you want to be
+
+1336
+00:50:09,583 --> 00:50:13,783
+in three years or five years or 10
+
+1337
+00:50:11,103 --> 00:50:16,943
+years, how do you plan based on
+
+1338
+00:50:13,784 --> 00:50:19,064
+everything this model suggests?
+
+1339
+00:50:16,943 --> 00:50:21,304
+>> So
+
+1340
+00:50:19,063 --> 00:50:23,063
+I can go out to the sea and swim against
+
+1341
+00:50:21,304 --> 00:50:25,023
+the tide
+
+1342
+00:50:23,063 --> 00:50:26,423
+and swim against the waves, or I can
+
+1343
+00:50:25,023 --> 00:50:27,963
+turn around and surf into shore with
+
+1344
+00:50:26,423 --> 00:50:29,284
+them.
+
+1345
+00:50:27,963 --> 00:50:31,123
+I'm not going to fight this. It's too
+
+1346
+00:50:29,284 --> 00:50:35,204
+big.
+
+1347
+00:50:31,123 --> 00:50:38,483
+I don't want the emotional burnout
+
+1348
+00:50:35,204 --> 00:50:40,724
+of trying to fight something too big. So
+
+1349
+00:50:38,483 --> 00:50:42,683
+like you, just lean into it.
+
+1350
+00:50:40,724 --> 00:50:47,204
+Go with it. Learn it. Enjoy having
+
+1351
+00:50:42,684 --> 00:50:49,324
+superpowers. Enjoy enjoy learning
+
+1352
+00:50:47,204 --> 00:50:51,324
+to do things differently and make new
+
+1353
+00:50:49,324 --> 00:50:54,164
+things and all of that.
+
+1354
+00:50:51,324 --> 00:50:57,364
+And then the counterbalance is
+
+1355
+00:50:54,164 --> 00:50:59,604
+it's got to be nature.
+
+1356
+00:50:57,364 --> 00:51:02,364
+And, you know, the important
+
+1357
+00:50:59,603 --> 00:51:04,324
+relationships in your life.
+
+1358
+00:51:02,364 --> 00:51:06,365
+Because if not, you can get lost in this
+
+1359
+00:51:04,324 --> 00:51:08,484
+whole thing. Because it's very easy for
+
+1360
+00:51:06,364 --> 00:51:10,924
+your best friend to be your Claude. And
+
+1361
+00:51:08,485 --> 00:51:15,644
+we've seen Japanese,
+
+1362
+00:51:10,925 --> 00:51:18,405
+you know, um adults sort of one married
+
+1363
+00:51:15,644 --> 00:51:18,405
+to an AI, right?
+
+1364
+00:51:18,525 --> 00:51:22,005
+Because it's easier, because they're
+
+1365
+00:51:19,925 --> 00:51:23,644
+nicer to you. And they're not
+
+1366
+00:51:22,005 --> 00:51:25,885
+complicated, and they give you all the
+
+1367
+00:51:23,644 --> 00:51:27,764
+attention you want.
+
+1368
+00:51:25,885 --> 00:51:30,885
+And soon they'll be in 3D format,
+
+1369
+00:51:27,764 --> 00:51:34,844
+whether it's a robot. It's complicated.
+
+1370
+00:51:30,885 --> 00:51:37,845
+And so to avoid losing the plot and just
+
+1371
+00:51:34,844 --> 00:51:40,084
+not becoming human, you just need to go
+
+1372
+00:51:37,844 --> 00:51:42,564
+and be part of nature because that's
+
+1373
+00:51:40,085 --> 00:51:44,485
+more important to all of us.
+
+1374
+00:51:42,565 --> 00:51:46,965
+You can turn off the switch to AI, which
+
+1375
+00:51:44,485 --> 00:51:48,885
+you can't, but but you can take all of
+
+1376
+00:51:46,965 --> 00:51:50,885
+technology and humans will still survive
+
+1377
+00:51:48,885 --> 00:51:53,885
+because we came from nature. We are
+
+1378
+00:51:50,885 --> 00:51:56,525
+nature. Um so that's what that's how I
+
+1379
+00:51:53,885 --> 00:52:00,285
+think about that is like
+
+1380
+00:51:56,525 --> 00:52:03,565
+swim with the wave behind your back.
+
+1381
+00:52:00,284 --> 00:52:04,684
+Enjoy the the speed of the ride.
+
+1382
+00:52:03,565 --> 00:52:05,885
+You don't quite know what what the
+
+1383
+00:52:04,684 --> 00:52:07,804
+shore's going to look like when you get
+
+1384
+00:52:05,885 --> 00:52:09,205
+there, but, you know, I'm sure you'll be
+
+1385
+00:52:07,804 --> 00:52:10,125
+okay. There's not too many rocks en
+
+1386
+00:52:09,204 --> 00:52:12,724
+route.
+
+1387
+00:52:10,125 --> 00:52:14,045
+And then think about um
+
+1388
+00:52:12,724 --> 00:52:16,005
+how do you balance how do you balance
+
+1389
+00:52:14,045 --> 00:52:17,445
+yourself out in this? Because everything
+
+1390
+00:52:16,005 --> 00:52:19,805
+I can go out the door here and none of
+
+1391
+00:52:17,445 --> 00:52:21,664
+this [ __ ] matters. The sun goes up,
+
+1392
+00:52:19,804 --> 00:52:24,585
+the sun goes down. The tide goes in, the
+
+1393
+00:52:21,664 --> 00:52:26,545
+tide goes out. It simply doesn't matter.
+
+1394
+00:52:24,585 --> 00:52:28,905
+And that's kind of reassuring because
+
+1395
+00:52:26,545 --> 00:52:31,825
+you can keep one world in the old world.
+
+1396
+00:52:28,905 --> 00:52:34,425
+You can go live on a farm in New Jersey,
+
+1397
+00:52:31,824 --> 00:52:35,784
+um or wherever you are.
+
+1398
+00:52:34,425 --> 00:52:37,785
+And actually a lot of it doesn't matter
+
+1399
+00:52:35,784 --> 00:52:39,344
+then.
+
+1400
+00:52:37,784 --> 00:52:41,664
+You might see the Amazon drones going
+
+1401
+00:52:39,344 --> 00:52:43,864
+past you or whatever it may be, and the
+
+1402
+00:52:41,664 --> 00:52:45,985
+policeman might be a robot.
+
+1403
+00:52:43,864 --> 00:52:47,144
+But other than that,
+
+1404
+00:52:45,985 --> 00:52:49,144
+doesn't really make a lot of difference.
+
+1405
+00:52:47,144 --> 00:52:50,824
+So I think people need to just realize
+
+1406
+00:52:49,144 --> 00:52:52,224
+that as well. It's a beautiful world out
+
+1407
+00:52:50,824 --> 00:52:54,744
+there. It's more important than all of
+
+1408
+00:52:52,224 --> 00:52:55,784
+this really. Um so we need to enjoy that
+
+1409
+00:52:54,744 --> 00:52:58,025
+too.
+
+1410
+00:52:55,784 --> 00:52:59,984
+>> Enjoy your messy, imperfect fellow
+
+1411
+00:52:58,025 --> 00:53:01,325
+carbon based life.
+
+1412
+00:52:59,985 --> 00:53:04,505
+>> Exactly.
+
+1413
+00:53:01,324 --> 00:53:06,086
+Exactly. You know, that's exactly right.
+
+1414
+00:53:04,505 --> 00:53:09,967
+And enjoy it the ridiculousness of what
+
+1415
+00:53:06,086 --> 00:53:12,967
+it is. And all the and all the stupid
+
+1416
+00:53:09,967 --> 00:53:15,527
+stories we tell ourselves and as uh as
+
+1417
+00:53:12,967 --> 00:53:17,007
+carbon-based life forms.
+
+1418
+00:53:15,527 --> 00:53:20,487
+But it's fun. But, you know, going back
+
+1419
+00:53:17,007 --> 00:53:22,686
+to the bigger question, it's like
+
+1420
+00:53:20,487 --> 00:53:25,807
+I wonder what society, societal
+
+1421
+00:53:22,686 --> 00:53:25,806
+structures end up looking like.
+
+1422
+00:53:26,527 --> 00:53:29,527
+Because it's sub-optimal to have us
+
+1423
+00:53:28,007 --> 00:53:31,246
+choose them unless we're choosing them
+
+1424
+00:53:29,527 --> 00:53:33,047
+for resource allocation for humans, but
+
+1425
+00:53:31,246 --> 00:53:35,806
+not running economic coordination
+
+1426
+00:53:33,047 --> 00:53:36,606
+systems or geopolitical organization
+
+1427
+00:53:35,806 --> 00:53:39,766
+systems.
+
+1428
+00:53:36,606 --> 00:53:41,126
+Might as well use the AI.
+
+1429
+00:53:39,766 --> 00:53:42,527
+So it feels like the fourth turning is
+
+1430
+00:53:41,126 --> 00:53:46,246
+coming as well, or we're in the middle
+
+1431
+00:53:42,527 --> 00:53:48,646
+of it. Where we kind of reject or change
+
+1432
+00:53:46,246 --> 00:53:50,366
+all of the infrastructure that we've
+
+1433
+00:53:48,646 --> 00:53:51,766
+built around us.
+
+1434
+00:53:50,367 --> 00:53:54,487
+And we have to rip it all down because
+
+1435
+00:53:51,766 --> 00:53:58,926
+it's based on carbon speed and rebuild
+
+1436
+00:53:54,487 --> 00:53:58,927
+it for silicon speed. Hm.
+
+1437
+00:53:59,626 --> 00:54:03,447
+>> Raul, talking of enjoying, I've I've
+
+1438
+00:54:01,646 --> 00:54:06,447
+really enjoyed this conversation. I feel
+
+1439
+00:54:03,447 --> 00:54:08,207
+a little bit dizzy. Um but
+
+1440
+00:54:06,447 --> 00:54:10,447
+>> Sorry, I've spent a long time in this
+
+1441
+00:54:08,206 --> 00:54:12,646
+world, so I'm like I've written a lot
+
+1442
+00:54:10,447 --> 00:54:13,606
+about it in GMI as well. Analyzed it
+
+1443
+00:54:12,646 --> 00:54:15,366
+from its component parts from the
+
+1444
+00:54:13,606 --> 00:54:16,927
+business cycle to, you know, what's
+
+1445
+00:54:15,367 --> 00:54:20,287
+going all all the exponential curves and
+
+1446
+00:54:16,927 --> 00:54:21,646
+then I like well, what does this mean?
+
+1447
+00:54:20,286 --> 00:54:23,246
+And it's once you start getting the what
+
+1448
+00:54:21,646 --> 00:54:24,967
+does this mean thing, it gets really
+
+1449
+00:54:23,246 --> 00:54:27,165
+interesting. Really interesting. It's
+
+1450
+00:54:24,967 --> 00:54:30,047
+like the simple thing is like we hit all
+
+1451
+00:54:27,166 --> 00:54:31,247
+day about the bottlenecks. Hm. Oh, well,
+
+1452
+00:54:30,047 --> 00:54:32,527
+they can't do this, they can't do that.
+
+1453
+00:54:31,246 --> 00:54:34,486
+It's going to slow down chip scales
+
+1454
+00:54:32,527 --> 00:54:36,807
+major, blah, blah, blah, blah, blah. And
+
+1455
+00:54:34,487 --> 00:54:38,086
+I'm like okay, but that's like a
+
+1456
+00:54:36,806 --> 00:54:41,006
+three-year period. What happens on the
+
+1457
+00:54:38,086 --> 00:54:42,927
+other side? When you do that, you go, oh
+
+1458
+00:54:41,007 --> 00:54:45,206
+my god.
+
+1459
+00:54:42,927 --> 00:54:47,527
+This is about to be We think things are
+
+1460
+00:54:45,206 --> 00:54:50,646
+moving fast. It's about to go la la
+
+1461
+00:54:47,527 --> 00:54:51,927
+land. Hm.
+
+1462
+00:54:50,646 --> 00:54:52,646
+>> Raul, I know I know you've got to run
+
+1463
+00:54:51,927 --> 00:54:54,247
+here in just a minute.
+
+1464
+00:54:52,646 --> 00:54:56,007
+>> And and I do, yeah.
+
+1465
+00:54:54,246 --> 00:54:57,527
+>> I want to ask you this. What what does
+
+1466
+00:54:56,007 --> 00:54:59,206
+it mean, maybe on a practical note? What
+
+1467
+00:54:57,527 --> 00:55:01,086
+does it mean for Real Vision? What does
+
+1468
+00:54:59,206 --> 00:55:02,766
+it mean for Real Vision members? What
+
+1469
+00:55:01,086 --> 00:55:05,726
+should they expect?
+
+1470
+00:55:02,766 --> 00:55:05,726
+>> What it means is
+
+1471
+00:55:06,166 --> 00:55:11,428
+we have to all realize there's component
+
+1472
+00:55:08,068 --> 00:55:13,148
+parts. One is the human element. You
+
+1473
+00:55:11,427 --> 00:55:15,427
+want to be around people. That's the
+
+1474
+00:55:13,148 --> 00:55:16,988
+community element.
+
+1475
+00:55:15,427 --> 00:55:18,827
+The other thing is the entire financial
+
+1476
+00:55:16,987 --> 00:55:20,067
+industry is about to change.
+
+1477
+00:55:18,827 --> 00:55:21,867
+We've got new infrastructure rails,
+
+1478
+00:55:20,068 --> 00:55:23,268
+which is crypto rails, of which
+
+1479
+00:55:21,867 --> 00:55:25,027
+everything's moving to that, which
+
+1480
+00:55:23,268 --> 00:55:27,228
+operates at machine speed, luckily
+
+1481
+00:55:25,027 --> 00:55:29,427
+enough. And then we've got better asset
+
+1482
+00:55:27,228 --> 00:55:31,748
+allocators than we will be very soon,
+
+1483
+00:55:29,427 --> 00:55:33,547
+which is AI.
+
+1484
+00:55:31,748 --> 00:55:37,347
+And then we have better mentor and
+
+1485
+00:55:33,547 --> 00:55:39,707
+guide. So AI becomes much the UX layer,
+
+1486
+00:55:37,347 --> 00:55:42,668
+the thing that we interact with where it
+
+1487
+00:55:39,708 --> 00:55:44,427
+guides us in what we do, and the humans
+
+1488
+00:55:42,668 --> 00:55:46,608
+give us a sense of purpose and being
+
+1489
+00:55:44,427 --> 00:55:49,367
+part of it. So we've really focused on
+
+1490
+00:55:46,608 --> 00:55:50,847
+all of this stuff um to use it to
+
+1491
+00:55:49,367 --> 00:55:54,047
+rebuild the experience as fast as
+
+1492
+00:55:50,847 --> 00:55:55,847
+possible, but also give people as much
+
+1493
+00:55:54,047 --> 00:55:57,087
+of the power in their hands as possible
+
+1494
+00:55:55,847 --> 00:55:58,208
+because remember when I went to the
+
+1495
+00:55:57,088 --> 00:56:00,168
+beginning?
+
+1496
+00:55:58,208 --> 00:56:02,288
+Intelligence is compressed on the layer
+
+1497
+00:56:00,168 --> 00:56:03,688
+beneath it. The new level of
+
+1498
+00:56:02,288 --> 00:56:07,208
+intelligence, right? Real Vision
+
+1499
+00:56:03,688 --> 00:56:09,048
+community, tons of intelligence.
+
+1500
+00:56:07,208 --> 00:56:10,927
+You feed that into AI and give it back
+
+1501
+00:56:09,047 --> 00:56:13,367
+as intelligence back to the community.
+
+1502
+00:56:10,927 --> 00:56:14,967
+Everyone's been given a superpower.
+
+1503
+00:56:13,367 --> 00:56:16,768
+So that's that's what I'm focused on and
+
+1504
+00:56:14,967 --> 00:56:18,327
+have been for a while.
+
+1505
+00:56:16,768 --> 00:56:19,288
+>> And I hope we can keep doing these
+
+1506
+00:56:18,327 --> 00:56:20,728
+conversations.
+
+1507
+00:56:19,288 --> 00:56:21,768
+>> We've got to.
+
+1508
+00:56:20,728 --> 00:56:22,608
+We've been talking about this and then
+
+1509
+00:56:21,768 --> 00:56:24,248
+we're like, well, why don't we just do
+
+1510
+00:56:22,608 --> 00:56:26,088
+it tomorrow? You know, like, yeah, why
+
+1511
+00:56:24,248 --> 00:56:27,847
+not? So we just got to do it because
+
+1512
+00:56:26,088 --> 00:56:29,327
+it's fun.
+
+1513
+00:56:27,847 --> 00:56:31,128
+>> Incredibly fun. Ralph, thanks so much.
+
+1514
+00:56:29,327 --> 00:56:31,407
+I'm so glad we got to do this.
+
+1515
+00:56:31,128 --> 00:56:33,048
+And great
+
+1516
+00:56:31,407 --> 00:56:34,847
+>> Yeah, I'm I'm sorry I've kind of left
+
+1517
+00:56:33,047 --> 00:56:37,447
+people with a bit of like a what the
+
+1518
+00:56:34,847 --> 00:56:39,248
+hell was that all about? But I don't get
+
+1519
+00:56:37,447 --> 00:56:41,288
+out much.
+
+1520
+00:56:39,248 --> 00:56:42,367
+>> Well, all we can say is more to come.
+
+1521
+00:56:41,288 --> 00:56:43,608
+>> Exactly.
+
+1522
+00:56:42,367 --> 00:56:45,327
+All right, my friend. Good to see you
+
+1523
+00:56:43,608 --> 00:56:46,648
+and uh have a Merry Christmas.
+
+1524
+00:56:45,327 --> 00:56:47,967
+>> Merry Christmas. Happy holidays,
+
+1525
+00:56:46,648 --> 00:56:50,408
+everybody.
+
+1526
+00:56:47,967 --> 00:56:52,047
+>> This episode is brought to you by Pyth.
+
+1527
+00:56:50,407 --> 00:56:54,127
+Pyth Network is the fastest growing
+
+1528
+00:56:52,047 --> 00:56:56,167
+financial data company [music] today.
+
+1529
+00:56:54,128 --> 00:56:58,448
+Trusted by Fidelity Investments, the US
+
+1530
+00:56:56,168 --> 00:57:01,088
+Department of Commerce, Revolut, Kalshi,
+
+1531
+00:56:58,447 --> 00:57:03,527
+Jane Street, Coinbase, and many more.
+
+1532
+00:57:01,088 --> 00:57:05,928
+They provide real-time financial market
+
+1533
+00:57:03,527 --> 00:57:08,367
+data [music] across over 3,000 equities,
+
+1534
+00:57:05,927 --> 00:57:10,388
+commodities, crypto, FX rates, and
+
+1535
+00:57:08,367 --> 00:57:12,469
+again, a lot more. They're the and
+
+1536
+00:57:10,389 --> 00:57:14,709
+largest provider of 24/7 financial
+
+1537
+00:57:12,469 --> 00:57:17,229
+indices and offer the widest array of
+
+1538
+00:57:14,708 --> 00:57:19,708
+market data for the lowest cost. So go
+
+1539
+00:57:17,228 --> 00:57:21,588
+to pyth.network to take advantage of
+
+1540
+00:57:19,708 --> 00:57:23,228
+their free trial.
+
+1541
+00:57:21,588 --> 00:57:24,828
+So, you obviously liked this video
+
+1542
+00:57:23,228 --> 00:57:26,828
+enough that you've got to the end.
+
+1543
+00:57:24,829 --> 00:57:29,149
+That's quite a big task. But listen, do
+
+1544
+00:57:26,829 --> 00:57:30,989
+me a favor, hit the like and subscribe
+
+1545
+00:57:29,148 --> 00:57:32,548
+button, and also check out what video's
+
+1546
+00:57:30,989 --> 00:57:34,708
+next, cuz I think you'll love it. But if
+
+1547
+00:57:32,548 --> 00:57:36,829
+you want even more, and when I'm talking
+
+1548
+00:57:34,708 --> 00:57:39,668
+more, I'm talking about member generated
+
+1549
+00:57:36,829 --> 00:57:41,068
+ideas, incredible alpha, research,
+
+1550
+00:57:39,668 --> 00:57:42,148
+everything there to help you in your
+
+1551
+00:57:41,068 --> 00:57:44,148
+journey, just head to
+
+1552
+00:57:42,148 --> 00:57:45,828
+realvision.com/join
+
+1553
+00:57:44,148 --> 00:57:48,268
+for the best financial intelligence out
+
+1554
+00:57:45,829 --> 00:57:50,709
+there and the pure alpha that's within
+
+1555
+00:57:48,268 --> 00:57:50,708
+the platform.

@@ -213,6 +213,104 @@
    ]
   },
   {
+   "html": "raoul-pal-the-journey-man_2026-12-24_raoul-pal-what-happens-when-ai-becomes-100x-smarter.html",
+   "title": "Raoul Pal: What Happens When AI Becomes 100x Smarter?",
+   "channel": "Raoul Pal The Journey Man",
+   "date": "2026-12-24",
+   "speakers": "Raoul Pal, Ash Bennington",
+   "thread_line": "6 threads · double-exponential intelligence · why he rejects the capex bust · a race nobody can stop · robots and digital immortality · the human role · who gains from AI",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "dev-workflow",
+    "finance",
+    "geopolitics",
+    "macro-rates",
+    "mindset",
+    "policy",
+    "relationships",
+    "robotics",
+    "semis"
+   ],
+   "entities": [
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "tsmc",
+     "ticker": "TSM",
+     "display": "TSMC",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "huawei",
+     "ticker": null,
+     "display": "Huawei",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "neuralink",
+     "ticker": null,
+     "display": "Neuralink",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "the-diary-of-a-ceo_2026-12-24_child-psychologist-s-warning-we-re-raising-a-generation-that-s-too-soft-dr-becky-kennedy.html",
    "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
    "channel": "The Diary Of A CEO",
