@@ -348,6 +348,7 @@
   "dasani": {"name": "Dasani", "ticker": null, "kind": "product", "aliases": []},
   "databricks": {"name": "Databricks", "ticker": null, "kind": "company", "aliases": []},
   "datadog": {"name": "DataDog", "ticker": "DDOG", "kind": "company", "aliases": ["datadog (ddog)"]},
+  "dataone": {"name": "DataOne", "ticker": null, "kind": "company", "aliases": []},
   "dave": {"name": "Dave", "ticker": "DAVE", "kind": "company", "aliases": ["dave (dave)"]},
   "dave-asprey": {"name": "Dave Asprey", "ticker": null, "kind": "person", "aliases": []},
   "dave-blundin": {"name": "Dave Blundin", "ticker": null, "kind": "person", "aliases": []},

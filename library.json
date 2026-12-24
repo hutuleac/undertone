@@ -695,6 +695,208 @@
    ]
   },
   {
+   "html": "growyourwealth_2026-12-22_taurii-castiga-teren-dar-nu-toate-actiunile-urca-in-aceeasi-zi.html",
+   "title": "Taurii câștigă teren, dar nu toate acțiunile urcă în aceeași zi",
+   "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
+   "date": "2026-12-22",
+   "speakers": "GrowYourWealth",
+   "thread_line": "6 threads · the best three-day rally since April 2025 · Nebius after two downgrades · Super Heavy caught and the 10X SpaceX call · AST, Ondas and Rocket Lab · Nvidia, AMD and Broadcom targets · discipline and the rest of the book",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "energy",
+    "finance",
+    "macro-rates",
+    "mindset",
+    "robotics",
+    "semis",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "nebius",
+     "ticker": "NBIS",
+     "display": "Nebius",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "long term",
+     "color": "green"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "bloom-energy",
+     "ticker": "BE",
+     "display": "Bloom Energy",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "dataone",
+     "ticker": null,
+     "display": "DataOne",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "5-10 years",
+     "color": "green"
+    },
+    {
+     "key": "ast-spacemobile",
+     "ticker": "ASTS",
+     "display": "AST SpaceMobile",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "ondas",
+     "ticker": "ONDS",
+     "display": "Ondas",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "rocket-lab",
+     "ticker": "RKLB",
+     "display": "Rocket Lab",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "broadcom",
+     "ticker": "AVGO",
+     "display": "Broadcom",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "centrus-energy",
+     "ticker": "LEU",
+     "display": "Centrus Energy",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "vistra",
+     "ticker": "VST",
+     "display": "Vistra",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "WATCHING",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "WATCHING",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "WATCHING",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "sofi",
+     "ticker": "SOFI",
+     "display": "SoFi",
+     "stance": "WATCHING",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "robinhood",
+     "ticker": "HOOD",
+     "display": "Robinhood",
+     "stance": "WATCHING",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "iren",
+     "ticker": "IREN",
+     "display": "IREN",
+     "stance": "WATCHING",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "it-school_2026-12-22_sfarsitul-programarii-clasice-ce-trebuie-sa-stii-acum-cristian-ionesi.html",
    "title": "Sfârșitul programării clasice? Ce trebuie să știi acum | Cristian Ionesi",
    "channel": "IT School",
