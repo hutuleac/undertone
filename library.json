@@ -1609,7 +1609,7 @@
      "color": "green"
     },
     {
-     "key": "instinct",
+     "key": "instinct-ai",
      "ticker": null,
      "display": "Instinct",
      "stance": "UNCERTAIN",
@@ -3631,9 +3631,9 @@
      "color": "amber"
     },
     {
-     "key": "thinking-machines-lab",
+     "key": "thinking-machines",
      "ticker": null,
-     "display": "Thinking Machines Lab",
+     "display": "Thinking Machines",
      "stance": "POSITIVE VIEW",
      "conviction": "Medium",
      "horizon": null,
@@ -3762,7 +3762,7 @@
      "color": "amber"
     },
     {
-     "key": "figure-ai",
+     "key": "figure",
      "ticker": null,
      "display": "Figure AI",
      "stance": "CASUAL MENTION",
@@ -6071,7 +6071,7 @@
     {
      "key": "figure",
      "ticker": null,
-     "display": "Figure",
+     "display": "Figure AI",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -6538,7 +6538,7 @@
     {
      "key": "figure",
      "ticker": null,
-     "display": "Figure",
+     "display": "Figure AI",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -7748,7 +7748,7 @@
    ],
    "entities": [
     {
-     "key": "figure-ai",
+     "key": "figure",
      "ticker": null,
      "display": "Figure AI",
      "stance": "POSITIVE VIEW",
@@ -9339,7 +9339,7 @@
     {
      "key": "figure",
      "ticker": null,
-     "display": "Figure",
+     "display": "Figure AI",
      "stance": "POSITIVE VIEW",
      "conviction": "Medium",
      "horizon": null,
@@ -12097,7 +12097,7 @@
      "color": "green"
     },
     {
-     "key": "figure-ai",
+     "key": "figure",
      "ticker": null,
      "display": "Figure AI",
      "stance": "CASUAL MENTION",
@@ -13878,7 +13878,7 @@
      "color": "amber"
     },
     {
-     "key": "instinct",
+     "key": "instinct-ai",
      "ticker": null,
      "display": "Instinct",
      "stance": "CASUAL MENTION",
@@ -19625,7 +19625,7 @@
     {
      "key": "figure",
      "ticker": null,
-     "display": "Figure",
+     "display": "Figure AI",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -24243,9 +24243,9 @@
      "color": "green"
     },
     {
-     "key": "bitmine",
-     "ticker": null,
-     "display": "Bitmine",
+     "key": "bitmine-immersion",
+     "ticker": "BMNR",
+     "display": "BitMine Immersion",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -24975,7 +24975,7 @@
      "color": "red"
     },
     {
-     "key": "instinct",
+     "key": "instinct-ai",
      "ticker": null,
      "display": "Instinct",
      "stance": "POSITIVE VIEW",
@@ -26750,7 +26750,7 @@
     {
      "key": "instinct-ai",
      "ticker": null,
-     "display": "Instinct AI",
+     "display": "Instinct",
      "stance": "POSITIVE VIEW",
      "conviction": "Low",
      "horizon": null,
@@ -27275,7 +27275,7 @@
     {
      "key": "instinct-ai",
      "ticker": null,
-     "display": "Instinct AI",
+     "display": "Instinct",
      "stance": "POSITIVE VIEW",
      "conviction": "Medium",
      "horizon": null,
@@ -27997,7 +27997,7 @@
     {
      "key": "figure",
      "ticker": null,
-     "display": "Figure",
+     "display": "Figure AI",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -29478,7 +29478,7 @@
     {
      "key": "instinct-ai",
      "ticker": null,
-     "display": "Instinct AI",
+     "display": "Instinct",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -30386,7 +30386,7 @@
     {
      "key": "instinct-ai",
      "ticker": null,
-     "display": "Instinct AI",
+     "display": "Instinct",
      "stance": "POSITIVE VIEW",
      "conviction": "Medium",
      "horizon": null,
@@ -30440,7 +30440,7 @@
     {
      "key": "instinct-ai",
      "ticker": null,
-     "display": "Instinct AI",
+     "display": "Instinct",
      "stance": "POSITIVE VIEW",
      "conviction": "Medium",
      "horizon": null,
@@ -30711,7 +30711,7 @@
     {
      "key": "figure",
      "ticker": null,
-     "display": "Figure",
+     "display": "Figure AI",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -32636,9 +32636,9 @@
      "color": "green"
     },
     {
-     "key": "sequoia",
+     "key": "sequoia-capital",
      "ticker": null,
-     "display": "Sequoia",
+     "display": "Sequoia Capital",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -32984,7 +32984,7 @@
     {
      "key": "instinct-ai",
      "ticker": null,
-     "display": "Instinct AI",
+     "display": "Instinct",
      "stance": "NEGATIVE VIEW",
      "conviction": "Medium",
      "horizon": null,
@@ -33018,9 +33018,9 @@
      "color": "amber"
     },
     {
-     "key": "sequoia",
+     "key": "sequoia-capital",
      "ticker": null,
-     "display": "Sequoia",
+     "display": "Sequoia Capital",
      "stance": "CASUAL MENTION",
      "conviction": "None",
      "horizon": null,
@@ -34000,9 +34000,9 @@
      "color": "amber"
     },
     {
-     "key": "ami",
+     "key": "ami-labs",
      "ticker": null,
-     "display": "AMI",
+     "display": "AMI Labs",
      "stance": "CASUAL MENTION",
      "conviction": null,
      "horizon": null,
@@ -34393,7 +34393,7 @@
     {
      "key": "instinct-ai",
      "ticker": null,
-     "display": "Instinct AI",
+     "display": "Instinct",
      "stance": "POSITIVE VIEW",
      "conviction": "High",
      "horizon": null,
@@ -34746,7 +34746,7 @@
     {
      "key": "figure",
      "ticker": null,
-     "display": "Figure",
+     "display": "Figure AI",
      "stance": "POSITIVE VIEW",
      "conviction": "Medium",
      "horizon": "by end of 2026",
@@ -40386,9 +40386,9 @@
      "color": "green"
     },
     {
-     "key": "figure",
-     "ticker": null,
-     "display": "Figure",
+     "key": "figure-technologies",
+     "ticker": "FIGR",
+     "display": "Figure Technologies",
      "stance": "High conviction, still emerging",
      "conviction": null,
      "horizon": null,

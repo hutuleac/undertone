@@ -156,7 +156,7 @@ THEMES = [
         "watch": "Visser explicitly stakes his own credibility on this being his newest and least-tested thesis, rather than presenting it as settled.",
         "names": [
             {"name": "Bitcoin (BTC)", "blurb": "Framed by Visser as 'the S&P 500 of the future'; anchor of his new ~45-name crypto ecosystem index.", "stance": "POSITIVE VIEW", "conviction": "High", "horizon": None},
-            {"name": "Figure", "blurb": "Reported $4.3B in consumer loan marketplace volume this week, up 132% YoY, with Figure Connect nearing 70% of volume."},
+            {"name": "Figure Technologies (FIGR)", "blurb": "Reported $4.3B in consumer loan marketplace volume this week, up 132% YoY, with Figure Connect nearing 70% of volume."},
         ],
     },
     {
