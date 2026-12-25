@@ -21,15 +21,31 @@ LEADS_PATH = os.path.join("kb", "leads_backfill.json")
 
 # Phrases that usually announce a stake, or a company the speaker describes but does not name.
 # start.py lists the paragraphs so the brief can't miss them; most hits still need a human read.
+_ME = r"\b(?:I|we|I'm|we're|I've|we've|I'd|my|our)\b"
 LEAD_CUES = re.compile(
-    r"\b(?:full|quick) disclosure\b|\b(?:I'm|I am|we're|we are|been) (?:\w+ ){0,3}(?:investors? in|shareholders? (?:in|of)|invest(?:ed|ing) in|advising|an? advis[eo]r to)"
-    r"|\bboth investors\b|\byou(?:'re| are) an investor in\b|\bfull transparency\b|\bangel (?:check|invest)|\bcompany (?:that )?(?:I'm|I am|we're) involved (?:with|in)\b"
-    r"|\b(?:I|we) (?:\w+ ){0,3}(?:invested in|set up an? (?:\w+ )?company|have an? (?:\w+ ){0,2}company)\b"
-    r"|\bI (?:won't|can't) say (?:which|who)\b|\bearliest \w+ investor"
-    r"|\b(?:I|we) (?:\w+ ){0,2}(?:invest(?:ed)? in (?:a|an|this|one|the company)|backed|seeded|funded|incubated|led the (?:seed|round|series))\b"
-    r"|\bportfolio compan(?:y|ies)\b|\bone of (?:my|our) (?:companies|investments|startups)\b|\bon the board of\b"
-    r"|\bstealth\b|\b(?:can't|cannot|won't|shouldn't|not going to|don't want to) (?:say|name|mention|tell you)\b[^.?]{0,30}\b(?:name|compan\w+|startup|which|who)"
+    # first person, then a tie within a few words: "I'm blessed to be an investor in", "we have our company X"
+    _ME + r"(?:\W+[\w'-]+){0,7}?\W+(?:investors? (?:in|on)|(?:early|earliest|seed|small|angel) (?:\w+ )?investors?|shareholders?"
+    r"|invest(?:ed|ing) (?:in|so|early|twice|three)|investments? in (?:a|an|this|that|one|some|the)|(?:invest|investments?|made) in (?:\w+ ){0,3}compan\w+|advis(?:ing|er to|or to|ers? (?:at|for))"
+    r"|incubated|co-?founded|(?:helped found|founded) \w+|financial interest|(?:angel|first|small) check|led the (?:first|seed|series|round)"
+    r"|involved (?:with|in) (?:a|an|this|one|it)|on the board of|have (?:our|a|an) (?:\w+ ){0,2}company|bought an? (?:\w+ ){0,2}(?:plant|company|business)"
+    r"|(?:made|make) (?:\w+ ){0,2}investments?)\b"
+    r"|\b(?:full|quick|personal) disclosure\b|\bfull transparency\b|\bboth investors\b|\byou(?:'re| are) an investor in\b"
+    r"|\b(?:my|our) portfolio\b|\bportfolio (?:compan|CEO|founder)\w*|\bportfolio company of (?:mine|ours)\b"
+    r"|\b(?:one of|another) (?:my|our) (?:companies|investments|startups)\b|\bcompany (?:that )?(?:I|we)(?:'m| am|'re| are)? (?:recently |got |very )*(?:involved|founded|helped|backed|funded)\b"
+    r"|\binvestor in a company\b|\bthat I am involved\b|\bstealth\b|\b(?:I|we) (?:\w+ ){0,2}(?:backed|seeded|funded) (?:a|an|this|one|the)\b|\bearliest \w+ investor"
+    r"|\b(?:can't|cannot|won't|shouldn't|not going to|don't want to) (?:say|name|mention|tell you)\b(?=[^.?]{0,30}(?:\b(?:name|compan\w+|startup|which|who|them|here)|[.,]))"
     r"|\bam (?:mai )?investit [iî]n\b|\bnu (?:pot|vreau|o) s[aă] (?:spun|zic|dau)[^.]{0,20}(?:nume|compani)", re.I)
+FILLERS = re.compile(r"\b(?:uh|um)\b,? ?|\b(\w+) (?=\1\b)", re.I)
+
+
+def lead_spots(text):
+    """Snippets around each cue, one per 300 characters, with fillers and doubled words removed first."""
+    text, out, last = FILLERS.sub("", re.sub(r"\s+", " ", text)), [], -300
+    for m in LEAD_CUES.finditer(text):
+        if m.start() - last >= 300:
+            out.append(text[max(0, m.start() - 80):m.end() + 140].strip())
+            last = m.start()
+    return out
 
 
 @functools.lru_cache

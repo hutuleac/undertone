@@ -3,7 +3,12 @@
   "LUFJE5QkINg": [
     {"name": null, "what": "Proton-boron-11 (p-B11) fusion company out of Caltech, not public yet; the speaker declined to name it.", "who": null, "tie": "invested", "sector": "energy", "quote": "portfolio companies is a PB11 company out of Caltech"},
     {"name": null, "what": "Nuclear startup that plans to build reactors in fleets, so the learning cost is spread; Naam backed one of the founders' previous companies, not this one.", "who": "Ramez Naam", "tie": "invested", "sector": "energy", "quote": "the nuclear company I invested in one of the founders previous companies"},
-    {"name": null, "what": "Company working on getting around Nvidia's CUDA lock-in; a panelist's portfolio company, met at Abundance 360.", "who": null, "tie": "invested", "sector": "semis", "quote": "One of my portfolio companies, Lamorian, I met them at Abundance 360", "heard": "Lamorian"}],
+    {"name": null, "what": "Company working on getting around Nvidia's CUDA lock-in; a panelist's portfolio company, met at Abundance 360.", "who": null, "tie": "invested", "sector": "semis", "quote": "One of my portfolio companies, Lamorian, I met them at Abundance 360", "heard": "Lamorian"},
+    {"name": null, "what": "Startup that puts battery packs at data centers: charge at midnight, skip the grid at peak. Has about 10 GW of suitable sites and pushed for the new Texas flexibility rule. Naam has invested three times.", "who": "Ramez Naam", "tie": "invested", "sector": "energy", "quote": "I've made three investments in this same startup"},
+    {"name": "WeaveGrid", "what": "Utility-managed EV charging that takes load off neighborhood transformers.", "who": "Ramez Naam", "tie": "invested", "sector": "energy", "quote": "I'm blessed to be an investor in them", "heard": "Weave Grid"},
+    {"name": null, "what": "Floating data centers cooled and powered by the ocean, shaped like a bobby pin; three in the water. Peter Thiel led the latest round, and Naam invested twice this year after passing on the seed.", "who": "Ramez Naam", "tie": "invested", "sector": "energy", "quote": "I said no to these guys 5 years ago"},
+    {"name": null, "what": "Fission startup that would work without a coolant; he would not say more.", "who": "Ramez Naam", "tie": "knows_of", "sector": "energy", "quote": "maybe there's one startup but I'm not going to mention them"},
+    {"name": null, "what": "Company using Icelandic geothermal power to make sustainable aviation fuel for export.", "who": "Ramez Naam", "tie": "knows_of", "sector": "energy", "quote": "I've got a company I've been talking to right now that's using Icelandic geothermal"}],
   "ILQwMvCA2_o": [
     {"name": null, "what": "Stealth company working on mapping the human connectome.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "I just backed a a amazing company"},
     {"name": null, "what": "Robotics company his side has set up, still in stealth.", "who": "Emad Mostaque", "tie": "founded", "sector": "robotics", "quote": "we even set up a robotics company"}],
@@ -14,15 +19,19 @@
   "x09f_BuJsoY": [
     {"name": null, "what": "Kevin Weil's new company: a fully automated biotech research loop with the human bottlenecks taken out. Two of the panelists are investors.", "who": null, "tie": "invested", "sector": "biotech", "quote": "you and I are both investors in in Kevin's new company"}],
   "yHMU5ql7O6o": [
-    {"name": null, "what": "Laser maker in a panelist's portfolio; says whoever has pure graphene above a millimeter 'owns the world'.", "who": null, "tie": "invested", "sector": "semis", "quote": "one of our portfolio companies, Pirates Labs, that makes lasers", "heard": "Pirates Labs"}],
+    {"name": null, "what": "Laser maker in a panelist's portfolio; says whoever has pure graphene above a millimeter 'owns the world'.", "who": null, "tie": "invested", "sector": "semis", "quote": "one of our portfolio companies, Pirates Labs, that makes lasers", "heard": "Pirates Labs"},
+    {"name": "Anduril", "what": "Defense technology; the episode covers its rugged computers made with Qualcomm.", "who": "Peter Diamandis", "tie": "invested", "sector": "geopolitics", "quote": "Full disclosure, I'm an investor in", "heard": "Anderrol"}],
   "XCunMF6frio": [
     {"name": null, "what": "Startup whose AI drafts patent applications, replacing a legal bill of about $100,000.", "who": null, "tie": "invested", "sector": "software", "quote": "one of our companies constructs writes the patent"}],
   "JywXvB8PpTs": [
-    {"name": null, "what": "Company that lets buyers price how many GPU hours a dollar should purchase.", "who": null, "tie": "invested", "sector": "ai-infra", "quote": "portfolio companies will enable you to price how many GPU hours"}],
+    {"name": null, "what": "Company that lets buyers price how many GPU hours a dollar should purchase.", "who": null, "tie": "invested", "sector": "ai-infra", "quote": "portfolio companies will enable you to price how many GPU hours"},
+    {"name": "Architect Labs", "what": "AI that designs a custom chip per workload; its Redwood chip worked on first silicon. Also in the Link Ventures portfolio.", "who": "Alex Wissner-Gross", "tie": "advises", "sector": "semis", "quote": "I'm an adviser to architect"}],
   "AxzcWOxzkiw": [
-    {"name": null, "what": "AI plus synthetic biology to design the genotype that gives a wanted trait: faster-growing or drought-resistant plants, engineered animals.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "another portfolio company called Neoenesis", "heard": "Neoenesis"},
+    {"name": "Neo-Genesis", "what": "His $200M fund with Yanni Palis, on AI plus synthetic biology: designing the genotype that gives a wanted trait. It backs Colossal and its spinouts.", "who": "Peter Diamandis", "tie": "founded", "sector": "biotech", "quote": "another portfolio company called Neoenesis", "heard": "Neoenesis"},
     {"name": "Insilico Medicine", "what": "Generative AI for drug design; its Chemistry42 platform invents new molecules. He was an early investor and adviser.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "Incilico is one of my portfolio companies"},
-    {"name": null, "what": "Large company that spun its data into a subsidiary valued at $32B, against about $8B for the parent.", "who": "Salim Ismail", "tie": "knows_of", "sector": "finance", "quote": "the data subsidiary got valued at $32 billion"}],
+    {"name": null, "what": "Large company that spun its data into a subsidiary valued at $32B, against about $8B for the parent.", "who": "Salim Ismail", "tie": "knows_of", "sector": "finance", "quote": "the data subsidiary got valued at $32 billion"},
+    {"name": null, "what": "Tracks the hourly price of renting Nvidia chips (the H100 index). Held through the AI venture fund he shares with Dave Blundin; Alex Wissner-Gross advises.", "who": "Peter Diamandis", "tie": "invested", "sector": "ai-infra", "quote": "It's a link ventures portfolio company", "heard": "Orin"},
+    {"name": "Vestmark", "what": "Wealth-management software he started in 2001 and still controls; being sold to Envestnet.", "who": "Dave Blundin", "tie": "founded", "sector": "finance", "quote": "Vesmark's a company I founded in 2001", "heard": "Vesmark"}],
   "O70Ff5xBnYo": [
     {"name": "Science Corp", "what": "Brain-computer interface company run by ex-Neuralink president Max Hodak; its Prima implant restores central vision.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "Full disclosure, it's one of my portfolio companies"}],
   "qPMhduk1qUs": [
@@ -30,11 +39,17 @@
   "Blyb1D927pM": [
     {"name": "Lila Sciences", "what": "\"Scientific superintelligence\" that runs a million square feet of robotic lab space.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "I'm an investor in a company called Laya", "heard": "Laya"},
     {"name": "Workhelix", "what": "Measures how companies adopt AI and which tasks it helps; co-founded by economist Erik Brynjolfsson.", "who": null, "tie": "invested", "sector": "software", "quote": "work helix which we're a proud investor in", "heard": "work helix"},
-    {"name": "LifeBankUSA", "what": "Banks placental cells (stem cells, NK cells, T cells) at birth for later therapies.", "who": "Peter Diamandis", "tie": "invested", "sector": "health", "quote": "portfolio companies called LifeBank USA", "heard": "LifeBank USA"}],
+    {"name": "LifeBankUSA", "what": "Banks placental cells (stem cells, NK cells, T cells) at birth for later therapies.", "who": "Peter Diamandis", "tie": "invested", "sector": "health", "quote": "portfolio companies called LifeBank USA", "heard": "LifeBank USA"},
+    {"name": "Recursive", "what": "Richard Socher's lab for self-improving AI, after a $670M raise; he was in the seed round.", "who": "Peter Diamandis", "tie": "invested", "sector": "software", "quote": "I'm very proud to be a seed investor in Recursive"}],
   "LeSIe50WfLI": [
-    {"name": "Jetson", "what": "Single-seat electric aircraft (Jetson ONE), in the final stages of FAA approval; police orders moved to the top of a three-year waiting list.", "who": "Peter Diamandis", "tie": "advises", "sector": "robotics", "quote": "Full disclosure, I'm an adviser to Jetsons"}],
+    {"name": "Jetson", "what": "Single-seat electric aircraft (Jetson ONE), in the final stages of FAA approval; police orders moved to the top of a three-year waiting list.", "who": "Peter Diamandis", "tie": "advises", "sector": "robotics", "quote": "Full disclosure, I'm an adviser to Jetsons"},
+    {"name": "SpaceX", "what": "Early investor; calls it a huge personal position and his largest holding.", "who": "Peter Diamandis", "tie": "invested", "sector": "space", "quote": "I'm an early SpaceX investor"}],
   "kAwG9E1W_ME": [
-    {"name": "Digital Currency Group", "what": "He seeded it with Bitcoin and got stock in return; it is his whole crypto exposure.", "who": "Chamath Palihapitiya", "tie": "invested", "sector": "crypto", "quote": "through a company called Digital Currency Group"}],
+    {"name": "Digital Currency Group", "what": "He seeded it with Bitcoin and got stock in return; it is his whole crypto exposure.", "who": "Chamath Palihapitiya", "tie": "invested", "sector": "crypto", "quote": "through a company called Digital Currency Group"},
+    {"name": null, "what": "Chip company he groups with others cutting the cost and power of data centers.", "who": "Dave Blundin", "tie": "invested", "sector": "semis", "quote": "we have our company LightWave", "heard": "LightWave"},
+    {"name": "Groq", "what": "Inference chips: he wrote the first check before the company existed; Nvidia later bought it for $20B.", "who": "Chamath Palihapitiya", "tie": "invested", "sector": "semis", "quote": "The company didn't exist when I wrote the first check", "heard": "Grok"},
+    {"name": "Idealab", "what": "The venture behind idealab.ai, Bill Gross's free list of 1.2 million startup ideas for AI to run; he says more is coming.", "who": "Alex Wissner-Gross", "tie": "invested", "sector": "software", "quote": "I have a financial interest in the venture behind this"},
+    {"name": null, "what": "Export-controlled (ITAR) company that was hacked and lost everything.", "who": null, "tie": "invested", "sector": "geopolitics", "quote": "an investor in a company that had their stuff was supervised by ITAR"}],
   "plPZrzlf_6s": [
     {"name": null, "what": "Bio manufacturing and commercialization (not discovery) from an MIT team; in stealth, round led by Menlo Ventures.", "who": "Lisa Dolan", "tie": "invested", "sector": "biotech", "quote": "the one that I invested in is called LRA Labs", "heard": "LRA Labs"},
     {"name": null, "what": "MIT robotics company that automates rock crushing for mining and cement, now working with cement makers.", "who": "Lisa Dolan", "tie": "invested", "sector": "robotics", "quote": "this is a robotics company out of MIT"},
@@ -42,7 +57,8 @@
   "1Q_7yU7FZ1k": [
     {"name": null, "what": "Memory company he has just backed, still in stealth; he expects new materials such as ferroelectrics to matter.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "memory company as well that's still a stealth"},
     {"name": null, "what": "Vertical GaN power company: converts 800V to 48, 12 or 5V in one step for data centers.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a couple of companies, one of those vertical"},
-    {"name": "Snowcap", "what": "Superconducting compute, aimed at about 1,000x better power performance.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a superconducting company snowcap", "heard": "snowcap"}],
+    {"name": "Snowcap", "what": "Superconducting compute, aimed at about 1,000x better power performance.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a superconducting company snowcap", "heard": "snowcap"},
+    {"name": "d-Matrix", "what": "Inference chips that stack memory on compute to get past the bandwidth limits of HBM.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a company Dmatrix", "heard": "Dmatrix"}],
   "WbqaKKLNlaI": [
     {"name": null, "what": "One of a handful of AI prediction companies trying to forecast markets; he would not say which.", "who": "Chris Camillo", "tie": "advises", "sector": "finance", "quote": "I'm advising one of the large uh prediction AI companies"}],
   "ipR3gsHE9U0": [
@@ -69,9 +85,11 @@
     {"name": "Zipline", "what": "Drone delivery of food, groceries and prescriptions.", "who": "Jason Calacanis", "tie": "invested", "sector": "robotics", "quote": "we're investors in Zipline"}],
   "YxbEVUH_4w8": [
     {"name": "Dust", "what": "Dream engineering: helps people change dream content, for example for PTSD; from Adam Haar Horowitz's MIT and Harvard research.", "who": "Tim Ferriss", "tie": "invested", "sector": "health", "quote": "he has a startup called Dust"},
-    {"name": "OneSkin", "what": "Peptide skincare; a small angel check after it worked for him.", "who": "Kevin Rose", "tie": "invested", "sector": "health", "quote": "I did put a small angel check into into one skin", "heard": "one skin"}],
+    {"name": "OneSkin", "what": "Peptide skincare; a small angel check after it worked for him.", "who": "Kevin Rose", "tie": "invested", "sector": "health", "quote": "I did put a small angel check into into one skin", "heard": "one skin"},
+    {"name": "Author's Equity", "what": "Book publisher backed by James Clear; he may publish his next book with it.", "who": "Tim Ferriss", "tie": "invested", "sector": "consumer", "quote": "I'm a small investor in that company", "heard": "author's equity"}],
   "JW3Q8Qd4Xxc": [
-    {"name": "Maui Nui Venison", "what": "Wild-harvested venison from Hawaii, sold at a premium price.", "who": "Tim Ferriss", "tie": "works_with", "sector": "consumer", "quote": "there's a company that I'm involved with", "heard": "Maui Nui"}],
+    {"name": "Maui Nui Venison", "what": "Wild-harvested venison from Hawaii, sold at a premium price.", "who": "Tim Ferriss", "tie": "works_with", "sector": "consumer", "quote": "there's a company that I'm involved with", "heard": "Maui Nui"},
+    {"name": "Mentava", "what": "Teaches children to read early, through software at a premium price.", "who": "Tim Ferriss", "tie": "invested", "sector": "software", "quote": "why I invested so long ago", "heard": "Mntaba"}],
   "uOjgVxOfxXo": [
     {"name": "Virta Health", "what": "Diabetes care company co-founded by Sami Inkinen.", "who": "Max Levchin", "tie": "invested", "sector": "health", "quote": "I know you're an investor in Verta Health", "heard": "Verta Health"}],
   "8KrSnQMZtqY": [
@@ -81,5 +99,57 @@
   "L75ZRZXfRNQ": [
     {"name": null, "what": "Reads Zoom calls (pupillometry, biometrics) for a team's trust, psychological safety and flow.", "who": null, "tie": "works_with", "sector": "software", "quote": "is a new company that I'm involved with", "heard": "Synergy"}],
   "zNfQ2xl3M1M": [
-    {"name": null, "what": "His new AI startup, in stealth, built from Silicon Valley.", "who": "Beniamin Mincu", "tie": "founded", "sector": "software", "quote": "un nou startup în stealth"}]
+    {"name": null, "what": "His new AI startup, in stealth, built from Silicon Valley.", "who": "Beniamin Mincu", "tie": "founded", "sector": "software", "quote": "un nou startup în stealth"}],
+  "TaJH0D2FKN8": [
+    {"name": null, "what": "AI inference company built on the idea that model weights should stop moving between memory and chip. The speaker spells it Q-N-M.", "who": null, "tie": "founded", "sector": "semis", "quote": "This is literally exactly why we founded", "heard": "Quantum.ai"},
+    {"name": "Mercor", "what": "Expert-made training data for AI labs; the speaker expects its value to keep climbing.", "who": null, "tie": "invested", "sector": "ai-infra", "quote": "every investment we've made in a company like Meror", "heard": "Meror"}],
+  "DrV4WwNEAZE": [
+    {"name": "Eon Systems", "what": "Whole-brain emulation: announced a fruit fly upload with several behaviors, months before Google.", "who": "Alex Wissner-Gross", "tie": "founded", "sector": "biotech", "quote": "a company that I helped found Eon Systems"}],
+  "LRdb8UmPnh0": [
+    {"name": "Physical Super Intelligence", "what": "AI for advances in fundamental physics, not only its applications.", "who": "Alex Wissner-Gross", "tie": "founded", "sector": "software", "quote": "I co-founded Physical Superintelligence", "heard": "physical superintelligence"}],
+  "WXELsIk4o0g": [
+    {"name": "Warhound", "what": "Colossal spinout with Palmer Luckey: gene-edited, cloned working dogs, with first clones due early next year. Held through his Neo-Genesis fund.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "the next story is one that I'm personally invested in through"},
+    {"name": "Colossal Biosciences", "what": "De-extinction company; his $200M Neo-Genesis fund backs it and all its spinouts.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "It's investing in Colossal and all the spinouts", "heard": "Colossal"}],
+  "E864U582FVY": [
+    {"name": "Figure AI", "what": "Humanoid robots for home and work; early investor who backed Brett Adcock and the team.", "who": "Peter Diamandis", "tie": "invested", "sector": "robotics", "quote": "I am a investor in figure", "heard": "Figure"}],
+  "muRIXCDw-k0": [
+    {"name": "Micro1", "what": "Expert training data for AI labs; the founder chose not to sell to China.", "who": "Jason Calacanis", "tie": "invested", "sector": "ai-infra", "quote": "I have investments in a couple of these companies", "heard": "Micro 1"}],
+  "1u5dMAKl_ks": [
+    {"name": "Grammarly", "what": "AI writing assistant.", "who": "Jason Calacanis", "tie": "invested", "sector": "software", "quote": "I'm a shareholder in Gram"}],
+  "yZR8QW4qQmM": [
+    {"name": "Core Automation", "what": "A friend's startup, from the person he credits with OpenAI's reasoning model; part of the plan is AI that starts businesses.", "who": "Martin Shkreli", "tie": "knows_of", "sector": "software", "quote": "started a company called core automation"}],
+  "1dsTfXILUsM": [
+    {"name": "The Way", "what": "Meditation app taught step by step by Henry Shukman; elsewhere he calls himself a small investor.", "who": "Tim Ferriss", "tie": "works_with", "sector": "health", "quote": "I use the way all the time", "heard": "the way"}],
+  "-UetKKxKqKU": [
+    {"name": "Lila Sciences", "what": "Automated wet labs run by AI from hypothesis to result, producing proprietary data.", "who": "Tim Ferriss", "tie": "invested", "sector": "biotech", "quote": "an investor in a company called Laya", "heard": "Laya Sciences"}],
+  "NRjgAC-EcsY": [
+    {"name": "Ampa Health", "what": "Brain stimulation (TMS) device with a one-day protocol for depression, primed with an old antibiotic.", "who": "Tim Ferriss", "tie": "works_with", "sector": "health", "quote": "There is a company that I recently got involved with", "heard": "Ampa"},
+    {"name": "Neko Health", "what": "Preventive health scans, co-founded by Daniel Ek; in the UK and Sweden, coming to the US.", "who": "Tim Ferriss", "tie": "works_with", "sector": "health", "quote": "very heavily involved in a startup called Neko Health"},
+    {"name": "Jocasta Neuroscience", "what": "Injectable klotho, a protein studied for cognition.", "who": "Tim Ferriss", "tie": "invested", "sector": "biotech", "quote": "I invested in a company called", "heard": "Jikcasta Neuroscience"},
+    {"name": "Duolingo", "what": "Language learning; one of the earliest investors, and expects it to be the one that cracks AI for languages.", "who": "Tim Ferriss", "tie": "invested", "sector": "software", "quote": "I was one of the earliest investors"}],
+  "j774AFDJqFg": [
+    {"name": "Valar Atomics", "what": "Small modular nuclear reactors; his firm went in at a $20M valuation, last marked at $6B.", "who": "Kevin Ryan", "tie": "invested", "sector": "energy", "quote": "It was at a $20 million valuation 3 years ago", "heard": "Valor"},
+    {"name": "Portal", "what": "Moves satellites from one orbit to another.", "who": "Kevin Ryan", "tie": "invested", "sector": "space", "quote": "we have an investment in space company called Portal"},
+    {"name": null, "what": "Robot massage, aimed at a shortage of about 17,000 therapists.", "who": "Kevin Ryan", "tie": "invested", "sector": "robotics", "quote": "we were an investor in escape", "heard": "escape"}],
+  "SH5b_drlotY": [
+    {"name": "Oryx", "what": "Software that trains near vision; after 30 days at 8 minutes a day he could read a menu again.", "who": "Tim Ferriss", "tie": "invested", "sector": "health", "quote": "I'm an investor in this company which only happened after I tested it", "heard": "Oric"}],
+  "f4r3aUiWpQY": [
+    {"name": null, "what": "AI built for learning: it generates projects and lessons on any topic you name.", "who": "Tim Ferriss", "tie": "works_with", "sector": "software", "quote": "called Obo that I am involved with", "heard": "Obo"},
+    {"name": null, "what": "Company working on behavior change for health, the piece he says is missing; he would not name it.", "who": "Tim Ferriss", "tie": "works_with", "sector": "health", "quote": "a company that I probably shouldn't name"}],
+  "HutNi2cNsCg": [
+    {"name": "Perplexity", "what": "AI search; he led the very first round after the founder messaged him on LinkedIn.", "who": "Elad Gil", "tie": "invested", "sector": "software", "quote": "when I led the first round of Perplexity"},
+    {"name": "Anduril", "what": "Defense startup he backed when Google dropped its Maven project.", "who": "Elad Gil", "tie": "invested", "sector": "geopolitics", "quote": "the way I ended up investing in Anduril"},
+    {"name": "Harvey", "what": "Early legal AI.", "who": "Elad Gil", "tie": "invested", "sector": "software", "quote": "that's when I funded Harvey"}],
+  "ekK8urKHPMQ": [
+    {"name": "OpenRouter", "what": "One API over many AI models, to avoid vendor lock-in; a16z was the biggest shareholder when it was acquired, and Replit's Amjad Masad also invested.", "who": null, "tie": "invested", "sector": "ai-infra", "quote": "We're also of course an investor", "heard": "Open Router"}],
+  "aCvrzhwUxg0": [
+    {"name": null, "what": "Consumer AI company run by Eugenia, built on people wanting ways to spend time, not save it.", "who": null, "tie": "invested", "sector": "consumer", "quote": "who's one of our portfolio CEOs", "heard": "Wabby"}],
+  "-UcrbIE1Mu0": [
+    {"name": "Manas AI", "what": "Drug discovery with AI; he says trials still set the pace.", "who": "Reid Hoffman", "tie": "founded", "sector": "biotech", "quote": "kind of co-founded Manus AI", "heard": "Manus AI"}],
+  "3lLpaKWWtYQ": [
+    {"name": "Kavak", "what": "Used-car marketplace in Latin America, rebuilt around AI by its founder.", "who": "David George", "tie": "invested", "sector": "consumer", "quote": "So Kavak in our portfolio"}],
+  "LPNei_RVVKA": [
+    {"name": "Serato", "what": "DJ software tied to mixing hardware, which protects it from AI clones.", "who": "Andrew Wilkinson", "tie": "invested", "sector": "software", "quote": "which is DJ software", "heard": "Sorado"}],
+  "ipoLo_2kf-c": [
+    {"name": null, "what": "West Virginia power plant of 1.3 GW, bought with partners before the data center boom; about 8% of the state's electricity.", "who": "Tony Robbins", "tie": "invested", "sector": "energy", "quote": "I bought a power plant myself there"}]
 }
