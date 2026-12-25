@@ -7384,6 +7384,201 @@
    "entities": []
   },
   {
+   "html": "my-first-million_2026-11-30_how-i-would-make-100m-when-ai-eats-jobs.html",
+   "title": "How I would make $100M when AI eats jobs",
+   "channel": "My First Million",
+   "date": "2026-11-30",
+   "speakers": "Andrew Wilkinson (Tiny, guest), Sam Parr and Shaan Puri (hosts)",
+   "thread_line": "6 threads · software margins to zero, AI toll roads, self-improving AI, what Shaan would build, a costly lesson on advice, why Wilkinson is calmer",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "energy",
+    "finance",
+    "health",
+    "mindset",
+    "robotics",
+    "semis",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "adobe",
+     "ticker": "ADBE",
+     "display": "Adobe",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "vercel",
+     "ticker": null,
+     "display": "Vercel",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "supabase",
+     "ticker": null,
+     "display": "Supabase",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "webflow",
+     "ticker": null,
+     "display": "Webflow",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "bending-spoons",
+     "ticker": "BSP",
+     "display": "Bending Spoons",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "iren",
+     "ticker": "IREN",
+     "display": "IREN",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "coreweave",
+     "ticker": "CRWV",
+     "display": "CoreWeave",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "poolside",
+     "ticker": null,
+     "display": "Poolside",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "letterboxd",
+     "ticker": null,
+     "display": "Letterboxd",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "serato",
+     "ticker": null,
+     "display": "Serato",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "airbnb",
+     "ticker": "ABNB",
+     "display": "Airbnb",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "hampton",
+     "ticker": null,
+     "display": "Hampton",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "alpha-school",
+     "ticker": null,
+     "display": "Alpha School",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "neko-health",
+     "ticker": null,
+     "display": "Neko Health",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "higgsfield",
+     "ticker": null,
+     "display": "Higgsfield",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tiny",
+     "ticker": "TINY",
+     "display": "Tiny",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "the-pragmatic-engineer_2026-11-25_how-anthropic-builds-software-in-2026-with-katelyn-lesse.html",
    "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
    "channel": "The Pragmatic Engineer",

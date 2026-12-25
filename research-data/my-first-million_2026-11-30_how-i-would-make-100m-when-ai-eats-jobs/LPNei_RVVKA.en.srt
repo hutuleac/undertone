@@ -1,0 +1,9815 @@
+1
+00:00:00,159 --> 00:00:04,158
+I feel like everyone called me crazy for
+
+2
+00:00:02,079 --> 00:00:07,759
+a long time and now
+
+3
+00:00:04,158 --> 00:00:07,759
+I'm screaming even louder.
+
+4
+00:00:11,759 --> 00:00:14,798
+All right, so we should do a little bit
+
+5
+00:00:13,519 --> 00:00:16,158
+of an introduction. It's been a year
+
+6
+00:00:14,798 --> 00:00:18,558
+since you've been on. Andrew has been on
+
+7
+00:00:16,158 --> 00:00:22,079
+MFM many, many, many times. You are
+
+8
+00:00:18,559 --> 00:00:23,679
+based out of uh the 51st state, Canada.
+
+9
+00:00:22,079 --> 00:00:25,359
+Do the Canadians even know that it's
+
+10
+00:00:23,679 --> 00:00:26,878
+Thanksgiving tomorrow?
+
+11
+00:00:25,359 --> 00:00:29,039
+>> Right. You know what's funny? my robot
+
+12
+00:00:26,879 --> 00:00:31,039
+vacuum. I have a Madic robot vacuum and
+
+13
+00:00:29,039 --> 00:00:32,719
+they always like on holidays it says
+
+14
+00:00:31,039 --> 00:00:35,370
+something. So it said happy Thanksgiving
+
+15
+00:00:32,719 --> 00:00:36,719
+and I was like what the So I
+
+16
+00:00:35,369 --> 00:00:39,519
+[laughter] that's the only reason I know
+
+17
+00:00:36,719 --> 00:00:42,478
+my housekeeper saw the Madic robot and
+
+18
+00:00:39,520 --> 00:00:45,200
+it was the most visceral like AI is not
+
+19
+00:00:42,478 --> 00:00:46,079
+going to take my job moment. She started
+
+20
+00:00:45,200 --> 00:00:48,399
+just
+
+21
+00:00:46,079 --> 00:00:49,599
+cleaning that house. Bro, she was not
+
+22
+00:00:48,399 --> 00:00:51,520
+she was not having she's like you better
+
+23
+00:00:49,598 --> 00:00:54,000
+go back to your dock. We don't need your
+
+24
+00:00:51,520 --> 00:00:55,675
+services around here.
+
+25
+00:00:54,000 --> 00:00:57,599
+>> Are we going to have some beef?
+
+26
+00:00:55,674 --> 00:00:59,439
+[laughter] I was at that big um AI
+
+27
+00:00:57,598 --> 00:01:02,078
+conference. There's a big AI conference
+
+28
+00:00:59,439 --> 00:01:04,477
+in Austin called Tomorrow X. Tomorrow X
+
+29
+00:01:02,079 --> 00:01:07,198
+was like uh Antonio Gracias, who's like
+
+30
+00:01:04,477 --> 00:01:10,000
+Elon Musk's longtime
+
+31
+00:01:07,198 --> 00:01:13,359
+like main investor or early investor and
+
+32
+00:01:10,000 --> 00:01:16,239
+collaborator. Um and Gavin Baker, the
+
+33
+00:01:13,359 --> 00:01:18,000
+guy who's um been big in Nvidia and
+
+34
+00:01:16,239 --> 00:01:20,400
+stuff did this event. It was I mean it
+
+35
+00:01:18,000 --> 00:01:22,239
+was a really amazing set of speakers.
+
+36
+00:01:20,400 --> 00:01:24,080
+They had the guy who runs Goldman Sachs
+
+37
+00:01:22,239 --> 00:01:25,439
+and Brad Gersonner and all sorts of
+
+38
+00:01:24,079 --> 00:01:27,359
+interesting people there. Did you pick
+
+39
+00:01:25,438 --> 00:01:28,638
+up any insights? I mean, was there
+
+40
+00:01:27,359 --> 00:01:30,879
+something you were buying or selling,
+
+41
+00:01:28,638 --> 00:01:31,359
+you know, as an idea off the back of
+
+42
+00:01:30,879 --> 00:01:33,919
+that?
+
+43
+00:01:31,359 --> 00:01:35,278
+>> Brad Gersonner was on stage and he, you
+
+44
+00:01:33,918 --> 00:01:36,719
+know, I've heard everything he says, so
+
+45
+00:01:35,278 --> 00:01:38,319
+I kind of was like, okay, I know what
+
+46
+00:01:36,719 --> 00:01:40,638
+you're going to say, but he had this
+
+47
+00:01:38,319 --> 00:01:43,918
+really good line. Um, he said, "You want
+
+48
+00:01:40,638 --> 00:01:47,118
+to own businesses that get better as the
+
+49
+00:01:43,918 --> 00:01:48,719
+models get smarter." And I actually
+
+50
+00:01:47,118 --> 00:01:50,000
+thought that was really interesting
+
+51
+00:01:48,719 --> 00:01:52,719
+because I think a lot of people are
+
+52
+00:01:50,000 --> 00:01:54,000
+missing that. like they're like um
+
+53
+00:01:52,719 --> 00:01:55,519
+you know they look at a business like
+
+54
+00:01:54,000 --> 00:01:57,359
+Whisper Flow or something and they're
+
+55
+00:01:55,519 --> 00:01:59,680
+like oh my god this is an amazing
+
+56
+00:01:57,359 --> 00:02:01,519
+product for right now. Right now it is
+
+57
+00:01:59,680 --> 00:02:03,839
+the best way to dictate on your phone
+
+58
+00:02:01,519 --> 00:02:05,599
+and oh my god they have $300 million of
+
+59
+00:02:03,838 --> 00:02:08,159
+revenue and it's growing like crazy and
+
+60
+00:02:05,599 --> 00:02:10,479
+stuff but they forget that the mo once
+
+61
+00:02:08,159 --> 00:02:12,799
+the models are smart enough dictation
+
+62
+00:02:10,479 --> 00:02:13,919
+will just be an expectation built into
+
+63
+00:02:12,800 --> 00:02:15,679
+everything. It's a feature. You've been
+
+64
+00:02:13,919 --> 00:02:17,599
+on a you had something really
+
+65
+00:02:15,679 --> 00:02:19,439
+interesting here where you said you were
+
+66
+00:02:17,598 --> 00:02:21,519
+sitting around in a circle of guys and
+
+67
+00:02:19,439 --> 00:02:23,439
+everyone thinks that AI will disrupt
+
+68
+00:02:21,520 --> 00:02:25,919
+everyone else's business except their
+
+69
+00:02:23,439 --> 00:02:28,000
+own. And then you go on this long rant
+
+70
+00:02:25,919 --> 00:02:30,319
+about your prediction of AI
+
+71
+00:02:28,000 --> 00:02:32,318
+and I just I've only skimmed it but it
+
+72
+00:02:30,318 --> 00:02:34,159
+sounds very intelligent and smart and
+
+73
+00:02:32,318 --> 00:02:35,598
+something that actually gives me more
+
+74
+00:02:34,159 --> 00:02:37,198
+anxiety which we are talking about
+
+75
+00:02:35,598 --> 00:02:39,118
+reducing anxiety but can you speak to
+
+76
+00:02:37,199 --> 00:02:42,160
+that? Yeah. I mean, there's this great
+
+77
+00:02:39,118 --> 00:02:44,479
+Upton Sinclair quote, um, never expect a
+
+78
+00:02:42,159 --> 00:02:46,159
+man to understand something that his
+
+79
+00:02:44,479 --> 00:02:48,479
+paycheck depends on him not
+
+80
+00:02:46,159 --> 00:02:50,159
+understanding, right? So, it's like you
+
+81
+00:02:48,479 --> 00:02:51,039
+can't process
+
+82
+00:02:50,159 --> 00:02:53,758
+that
+
+83
+00:02:51,038 --> 00:02:55,838
+AI, the AI steamroller is going to go
+
+84
+00:02:53,758 --> 00:02:57,838
+over you, but it's very clear to
+
+85
+00:02:55,838 --> 00:02:59,278
+everyone else, right? And so we, I
+
+86
+00:02:57,838 --> 00:03:01,118
+remember I was sitting for lunch and
+
+87
+00:02:59,278 --> 00:03:03,439
+this group of very, very successful,
+
+88
+00:03:01,118 --> 00:03:05,278
+smart guys, and it was like one guy was
+
+89
+00:03:03,439 --> 00:03:07,519
+an oncologist, and he's like, "Oh my
+
+90
+00:03:05,278 --> 00:03:09,278
+god, like, you know, GPs?
+
+91
+00:03:07,519 --> 00:03:12,080
+They're screwed. Like, you know, it's
+
+92
+00:03:09,278 --> 00:03:13,918
+all game over for them, but oncology?
+
+93
+00:03:12,080 --> 00:03:16,000
+No, that's too complicated, and we, you
+
+94
+00:03:13,919 --> 00:03:17,519
+know we do, we do specialized training,
+
+95
+00:03:16,000 --> 00:03:19,439
+and you know, all this stuff." And I
+
+96
+00:03:17,519 --> 00:03:21,759
+just think everyone kind of feels that
+
+97
+00:03:19,439 --> 00:03:23,919
+way, and so you'll see this with people
+
+98
+00:03:21,758 --> 00:03:26,318
+even people like I've got a friend who
+
+99
+00:03:23,919 --> 00:03:28,239
+owns a HVAC business, and he's just
+
+100
+00:03:26,318 --> 00:03:30,079
+like, "Oh yeah, like you you
+
+101
+00:03:28,239 --> 00:03:31,838
+tech bros are all paranoid and worried
+
+102
+00:03:30,080 --> 00:03:34,239
+about this." You guys might be screwed,
+
+103
+00:03:31,838 --> 00:03:35,919
+but I'll be fine. And my answer to him
+
+104
+00:03:34,239 --> 00:03:37,679
+is, where do you think all these people
+
+105
+00:03:35,919 --> 00:03:39,679
+that are going to get laid off, the
+
+106
+00:03:37,679 --> 00:03:41,199
+accountants, the lawyers, where do you
+
+107
+00:03:39,679 --> 00:03:43,278
+think they're going when they get laid
+
+108
+00:03:41,199 --> 00:03:45,759
+off? They're going to go start HVAC
+
+109
+00:03:43,278 --> 00:03:47,598
+businesses and become HVAC technicians.
+
+110
+00:03:45,758 --> 00:03:49,439
+They're traumatized by the fact that
+
+111
+00:03:47,598 --> 00:03:50,638
+they went to school for 10 years and
+
+112
+00:03:49,439 --> 00:03:52,639
+this happened. Now they have to
+
+113
+00:03:50,639 --> 00:03:53,679
+guarantee that won't happen again. So,
+
+114
+00:03:52,639 --> 00:03:55,599
+they're going to go do something with
+
+115
+00:03:53,679 --> 00:03:57,519
+their hands. I just feel like it is
+
+116
+00:03:55,598 --> 00:03:59,918
+coming for everybody. So, you want to
+
+117
+00:03:57,519 --> 00:04:02,479
+own businesses that are that get better
+
+118
+00:03:59,919 --> 00:04:04,000
+as the models get smarter. And I would
+
+119
+00:04:02,479 --> 00:04:07,439
+challenge you guys to think of
+
+120
+00:04:04,000 --> 00:04:09,360
+businesses where that is true because I
+
+121
+00:04:07,438 --> 00:04:11,278
+can't think of many. You know, there's
+
+122
+00:04:09,360 --> 00:04:13,759
+this whole Mark Andre
+
+123
+00:04:11,278 --> 00:04:16,478
+uh idea of like software eats the world
+
+124
+00:04:13,758 --> 00:04:18,478
+from like 10 or 15 years ago and now I
+
+125
+00:04:16,478 --> 00:04:21,837
+think it's like literally open AI and
+
+126
+00:04:18,478 --> 00:04:24,079
+anthropic eat everything. I think we
+
+127
+00:04:21,838 --> 00:04:26,559
+understand this right now with like
+
+128
+00:04:24,079 --> 00:04:28,478
+calorie tracking apps, fitness apps,
+
+129
+00:04:26,559 --> 00:04:31,040
+to-do software, right? There's a lot of
+
+130
+00:04:28,478 --> 00:04:32,959
+these apps that used to be five bucks to
+
+131
+00:04:31,040 --> 00:04:35,040
+10 bucks a month on the app store and we
+
+132
+00:04:32,959 --> 00:04:37,679
+go, "Oh yeah, those guys are screwed."
+
+133
+00:04:35,040 --> 00:04:41,119
+But we dismiss that it could go up the
+
+134
+00:04:37,678 --> 00:04:44,000
+chain, right? And so like an example is
+
+135
+00:04:41,119 --> 00:04:46,639
+two years ago I spent $3,000 a month on
+
+136
+00:04:44,000 --> 00:04:49,040
+Web Flow. We hosted every single website
+
+137
+00:04:46,639 --> 00:04:52,000
+across all of our companies on Web Flow.
+
+138
+00:04:49,040 --> 00:04:54,959
+Now I spend $200 a month on Verscell
+
+139
+00:04:52,000 --> 00:04:56,959
+because Claude is able to deal with
+
+140
+00:04:54,959 --> 00:05:00,720
+Verscell and all the complexity and take
+
+141
+00:04:56,959 --> 00:05:03,918
+that away, right? But how long until
+
+142
+00:05:00,720 --> 00:05:06,559
+chat I go on chat GBT and I say um I
+
+143
+00:05:03,918 --> 00:05:08,879
+want to host a web app or or a website
+
+144
+00:05:06,559 --> 00:05:11,359
+or whatever and it just goes oh yeah
+
+145
+00:05:08,879 --> 00:05:14,159
+I've rebuilt Verscell. You don't even
+
+146
+00:05:11,358 --> 00:05:16,238
+need Versel. Like the the the thing that
+
+147
+00:05:14,160 --> 00:05:20,160
+blew my mind recently was
+
+148
+00:05:16,238 --> 00:05:22,319
+Fable 5.2 two can perfectly rebuild
+
+149
+00:05:20,160 --> 00:05:24,880
+Microsoft Excel perfectly feature
+
+150
+00:05:22,319 --> 00:05:27,038
+complete in approximately 50 hours right
+
+151
+00:05:24,879 --> 00:05:28,319
+now. Right? That's a long time, right?
+
+152
+00:05:27,038 --> 00:05:29,599
+Imagine you're like, "Okay, I can use
+
+153
+00:05:28,319 --> 00:05:31,358
+Microsoft Excel right now."
+
+154
+00:05:29,600 --> 00:05:33,519
+>> I mean, it's not that long.
+
+155
+00:05:31,358 --> 00:05:35,678
+In a work week, I will clone the most
+
+156
+00:05:33,519 --> 00:05:37,278
+successful product of all time.
+
+157
+00:05:35,678 --> 00:05:38,879
+>> Did you actually use it? Like, does it
+
+158
+00:05:37,278 --> 00:05:39,358
+does it actually is it actually just
+
+159
+00:05:38,879 --> 00:05:41,038
+Excel?
+
+160
+00:05:39,358 --> 00:05:41,358
+>> But it's perfect. But that's not the
+
+161
+00:05:41,038 --> 00:05:44,238
+point.
+
+162
+00:05:41,358 --> 00:05:45,678
+>> Is this a stable? Is that uh GPT? Is
+
+163
+00:05:44,238 --> 00:05:47,358
+that CHP or Claude?
+
+164
+00:05:45,678 --> 00:05:48,719
+>> That's Fable 5.2. too, but they're
+
+165
+00:05:47,358 --> 00:05:50,000
+they're I mean they're neck and neck,
+
+166
+00:05:48,720 --> 00:05:52,959
+right? They they'll be able to do it in
+
+167
+00:05:50,000 --> 00:05:55,038
+a month. So So anyway, perfect perfect
+
+168
+00:05:52,959 --> 00:05:57,038
+recreation of Excel, right? But you
+
+169
+00:05:55,038 --> 00:05:59,199
+don't want to wait 50 hours, right? But
+
+170
+00:05:57,038 --> 00:06:01,678
+if you just model based on the current
+
+171
+00:05:59,199 --> 00:06:05,199
+rate of improvement, it's going to go
+
+172
+00:06:01,678 --> 00:06:07,439
+50 hours, 7 hours in 2027,
+
+173
+00:06:05,199 --> 00:06:09,439
+57 minutes in 2028,
+
+174
+00:06:07,439 --> 00:06:12,160
+8 minutes in 2029,
+
+175
+00:06:09,439 --> 00:06:14,959
+2030 it'll be 1 minute, and then in 2031
+
+176
+00:06:12,160 --> 00:06:16,880
+it'll be 8 seconds. Right? Think about
+
+177
+00:06:14,959 --> 00:06:19,439
+the implications of that. So, right now,
+
+178
+00:06:16,879 --> 00:06:22,798
+if you go on chat GBT and you say, "Show
+
+179
+00:06:19,439 --> 00:06:24,719
+me restaurants in uh Manhattan that are
+
+180
+00:06:22,798 --> 00:06:26,238
+whatever," it'll generate its own
+
+181
+00:06:24,720 --> 00:06:28,239
+interface, right? I don't have you guys
+
+182
+00:06:26,238 --> 00:06:30,318
+seen this in the search results. So, it
+
+183
+00:06:28,238 --> 00:06:32,558
+it'll basically render an entire custom
+
+184
+00:06:30,319 --> 00:06:35,278
+web page that's perfect to whatever
+
+185
+00:06:32,559 --> 00:06:38,000
+you're asking. My belief is like it's
+
+186
+00:06:35,278 --> 00:06:39,838
+going to be generating full software for
+
+187
+00:06:38,000 --> 00:06:41,918
+everything. Like Sean, I was listening
+
+188
+00:06:39,838 --> 00:06:43,439
+to an episode from, like, a couple,
+
+189
+00:06:41,918 --> 00:06:45,439
+maybe last week or whatever, and you
+
+190
+00:06:43,439 --> 00:06:46,959
+were saying, like, you know, Claude is
+
+191
+00:06:45,439 --> 00:06:48,719
+building, they're cloning all these
+
+192
+00:06:46,959 --> 00:06:50,639
+things, but how are they going to have
+
+193
+00:06:48,720 --> 00:06:52,479
+the product marketing and all, you know,
+
+194
+00:06:50,639 --> 00:06:53,679
+all the stuff to distribute this to get
+
+195
+00:06:52,478 --> 00:06:54,719
+people to know that they're the
+
+196
+00:06:53,678 --> 00:06:56,159
+everything store?
+
+197
+00:06:54,720 --> 00:06:57,919
+>> We were talking about their new personal
+
+198
+00:06:56,160 --> 00:06:59,519
+finance thing and their new other thing
+
+199
+00:06:57,918 --> 00:07:01,118
+and their new other thing and they they
+
+200
+00:06:59,519 --> 00:07:03,598
+have so many different tools,
+
+201
+00:07:01,119 --> 00:07:05,359
+>> but there won't be tools. This is the
+
+202
+00:07:03,598 --> 00:07:06,959
+thing. They will just be generated,
+
+203
+00:07:05,358 --> 00:07:08,959
+right? So you're going to go into cloud
+
+204
+00:07:06,959 --> 00:07:10,399
+and you're going to say, "Hey, I need to
+
+205
+00:07:08,959 --> 00:07:11,519
+do this thing." And it'll just go,
+
+206
+00:07:10,399 --> 00:07:13,358
+"Okay,
+
+207
+00:07:11,519 --> 00:07:14,798
+I just did it. I just generated the
+
+208
+00:07:13,358 --> 00:07:16,879
+software you need for it."
+
+209
+00:07:14,798 --> 00:07:18,959
+>> But make this the sentiment is not
+
+210
+00:07:16,879 --> 00:07:21,278
+useful other than the sense of you're
+
+211
+00:07:18,959 --> 00:07:23,119
+saying something's coming and it's going
+
+212
+00:07:21,278 --> 00:07:25,118
+to change everything. But now make it
+
+213
+00:07:23,119 --> 00:07:25,839
+useful by tell me what can I do about
+
+214
+00:07:25,119 --> 00:07:29,279
+it?
+
+215
+00:07:25,838 --> 00:07:32,160
+>> Do not invest in software unless there's
+
+216
+00:07:29,278 --> 00:07:34,399
+hardware or some kind of moat. there's
+
+217
+00:07:32,160 --> 00:07:36,880
+got to be something that is like makes
+
+218
+00:07:34,399 --> 00:07:38,319
+it impossible to compete with or where
+
+219
+00:07:36,879 --> 00:07:39,918
+Claude cannot do this.
+
+220
+00:07:38,319 --> 00:07:42,399
+>> So, so for example, you guys did
+
+221
+00:07:39,918 --> 00:07:45,118
+Serorado, you did Sorado, which is DJ
+
+222
+00:07:42,399 --> 00:07:47,439
+software, but I think you would say
+
+223
+00:07:45,119 --> 00:07:49,199
+that might actually be in the the thin
+
+224
+00:07:47,439 --> 00:07:50,639
+class of software that might survive
+
+225
+00:07:49,199 --> 00:07:53,199
+because it's I I think it's integrated
+
+226
+00:07:50,639 --> 00:07:54,959
+with the DJ mixing hardware. There's a
+
+227
+00:07:53,199 --> 00:07:56,799
+network effect maybe. I'm not I'm not
+
+228
+00:07:54,959 --> 00:07:57,439
+sure what what is would that count or
+
+229
+00:07:56,798 --> 00:07:59,678
+No.
+
+230
+00:07:57,439 --> 00:08:01,519
+>> So, it's it's better it's better than
+
+231
+00:07:59,678 --> 00:08:03,118
+others, right? It's not perfect. The
+
+232
+00:08:01,519 --> 00:08:04,239
+reason we invest in that business is
+
+233
+00:08:03,119 --> 00:08:06,639
+because they have deep hardware
+
+234
+00:08:04,238 --> 00:08:08,719
+integration. People have invested in all
+
+235
+00:08:06,639 --> 00:08:10,799
+the hardware and it all works with
+
+236
+00:08:08,720 --> 00:08:13,119
+Sorado. And then it also is like
+
+237
+00:08:10,798 --> 00:08:15,519
+critical infrastructure for DJs. So if
+
+238
+00:08:13,119 --> 00:08:18,399
+you go on stage, you trust that Sorado
+
+239
+00:08:15,519 --> 00:08:20,798
+will not up versus some kid, you know,
+
+240
+00:08:18,399 --> 00:08:22,559
+vibe codes something or whatever. You're
+
+241
+00:08:20,798 --> 00:08:24,478
+not going to risk being on stage and
+
+242
+00:08:22,559 --> 00:08:26,559
+your your decks just stop working or
+
+243
+00:08:24,478 --> 00:08:28,798
+whatever, right? But I still don't think
+
+244
+00:08:26,559 --> 00:08:30,959
+that is like a perfect mode because
+
+245
+00:08:28,798 --> 00:08:32,718
+claude can actually flash firmware and
+
+246
+00:08:30,959 --> 00:08:34,558
+rewrite hardware and do all these things
+
+247
+00:08:32,719 --> 00:08:36,479
+now, right? And it goes back to that
+
+248
+00:08:34,558 --> 00:08:38,558
+thing of 2 years ago that's an
+
+249
+00:08:36,479 --> 00:08:40,399
+impenetrable mode. That mode is still
+
+250
+00:08:38,558 --> 00:08:42,238
+there, but it is getting washed away.
+
+251
+00:08:40,399 --> 00:08:44,239
+All software emotes are getting washed
+
+252
+00:08:42,239 --> 00:08:47,200
+away right now. So if you're if you're
+
+253
+00:08:44,239 --> 00:08:49,278
+buying software with a 10-year horizon,
+
+254
+00:08:47,200 --> 00:08:51,440
+I just think it's lunacy. You just
+
+255
+00:08:49,278 --> 00:08:53,439
+cannot do that. I think, like Bending
+
+256
+00:08:51,440 --> 00:08:56,959
+Spoons, like these guys that are buying
+
+257
+00:08:53,440 --> 00:08:59,440
+these kind of like uh cigar butt but big
+
+258
+00:08:56,958 --> 00:09:01,918
+startups and stuff, they'll probably be
+
+259
+00:08:59,440 --> 00:09:04,000
+okay because they can harvest back; they
+
+260
+00:09:01,918 --> 00:09:05,918
+buy it for three times, they cut cost,
+
+261
+00:09:04,000 --> 00:09:08,320
+they get paid back in a year or two
+
+262
+00:09:05,918 --> 00:09:10,558
+probably safe. But most software, I
+
+263
+00:09:08,320 --> 00:09:12,879
+think, is just completely cooked. By the
+
+264
+00:09:10,558 --> 00:09:14,639
+way, Sam, did you see this Adobe thing
+
+265
+00:09:12,879 --> 00:09:17,599
+that that happened?
+
+266
+00:09:14,639 --> 00:09:19,598
+>> like perfect perfect clone of creative
+
+267
+00:09:17,599 --> 00:09:20,719
+suite so they they took the Adobe suite
+
+268
+00:09:19,599 --> 00:09:23,519
+So, just like you talked about Excel,
+
+269
+00:09:20,719 --> 00:09:25,599
+they did a a full clone of the Adobe
+
+270
+00:09:23,519 --> 00:09:27,678
+suite, put it out as open- source free
+
+271
+00:09:25,599 --> 00:09:28,719
+software. Just how many downloads it
+
+272
+00:09:27,678 --> 00:09:31,598
+has?
+
+273
+00:09:28,719 --> 00:09:33,679
+>> Uh, hundreds of thousands. 100,000.
+
+274
+00:09:31,599 --> 00:09:35,119
+>> 50 million downloads.
+
+275
+00:09:33,678 --> 00:09:36,079
+>> 50 million downloads.
+
+276
+00:09:35,119 --> 00:09:37,678
+>> This is like in a [laughter] month,
+
+277
+00:09:36,080 --> 00:09:40,080
+right? When did this happen? This was
+
+278
+00:09:37,678 --> 00:09:42,798
+very recent. 50 days ago, we launched
+
+279
+00:09:40,080 --> 00:09:44,320
+Artcraft, open sourcing the Adobe suite.
+
+280
+00:09:42,798 --> 00:09:45,759
+>> Since [snorts] then, 51 million
+
+281
+00:09:44,320 --> 00:09:47,359
+downloads, 310
+
+282
+00:09:45,759 --> 00:09:50,080
+GitHub.
+
+283
+00:09:47,359 --> 00:09:51,200
+It has 18 apps. You know, this is
+
+284
+00:09:50,080 --> 00:09:52,799
+insane.
+
+285
+00:09:51,200 --> 00:09:54,799
+We will not stop until every single
+
+286
+00:09:52,798 --> 00:09:55,759
+application you use is free and open
+
+287
+00:09:54,798 --> 00:09:57,838
+source.
+
+288
+00:09:55,759 --> 00:09:58,798
+>> Yeah, they're trying to destroy just B2B
+
+289
+00:09:57,839 --> 00:10:00,719
+SAS.
+
+290
+00:09:58,798 --> 00:10:02,879
+Yeah, that's crazy. Um,
+
+291
+00:10:00,719 --> 00:10:04,640
+>> so this this this is just the early
+
+292
+00:10:02,879 --> 00:10:05,759
+phase, right? I think and even those
+
+293
+00:10:04,639 --> 00:10:07,838
+guys are
+
+294
+00:10:05,759 --> 00:10:09,599
+even those guys are right because what's
+
+295
+00:10:07,839 --> 00:10:11,760
+going to happen? You're just going to do
+
+296
+00:10:09,599 --> 00:10:14,559
+everything in chat GPT and Claude.
+
+297
+00:10:11,759 --> 00:10:17,439
+>> But I want to be useful to myself, but
+
+298
+00:10:14,558 --> 00:10:20,078
+also to the listener. what is not
+
+299
+00:10:17,440 --> 00:10:22,799
+what is useful. You know, I think like
+
+300
+00:10:20,078 --> 00:10:23,918
+you could argue and one would say, well,
+
+301
+00:10:22,798 --> 00:10:25,278
+you're doing the same thing by saying
+
+302
+00:10:23,918 --> 00:10:26,958
+everyone else's businesses are screwed
+
+303
+00:10:25,278 --> 00:10:28,719
+except for yours. But like letter box,
+
+304
+00:10:26,958 --> 00:10:30,639
+that's a network effect thing. So
+
+305
+00:10:28,719 --> 00:10:33,278
+network effect businesses, marketplaces,
+
+306
+00:10:30,639 --> 00:10:35,439
+I think are are like within the realm of
+
+307
+00:10:33,278 --> 00:10:36,479
+like AI modes. But what do you
+
+308
+00:10:35,440 --> 00:10:38,479
+>> say? Yeah, I mean real world
+
+309
+00:10:36,479 --> 00:10:40,320
+marketplaces like Airbnb
+
+310
+00:10:38,479 --> 00:10:42,239
+I think letter boxed. I mean, if you
+
+311
+00:10:40,320 --> 00:10:43,839
+think about it, it's like you can clone
+
+312
+00:10:42,239 --> 00:10:47,359
+letter box. You've been able to clone
+
+313
+00:10:43,839 --> 00:10:49,519
+letter boxed in a week or two for five
+
+314
+00:10:47,359 --> 00:10:51,519
+years, right? And now you can probably
+
+315
+00:10:49,519 --> 00:10:53,519
+do it in like three hours. Actually
+
+316
+00:10:51,519 --> 00:10:55,359
+clone the social network and all the
+
+317
+00:10:53,519 --> 00:10:57,918
+screens and stuff, but you're not going
+
+318
+00:10:55,359 --> 00:10:59,679
+to go to an empty place. The reason
+
+319
+00:10:57,918 --> 00:11:01,519
+people post on Instagram is cuz all
+
+320
+00:10:59,678 --> 00:11:03,519
+their friends are there, right? So, as
+
+321
+00:11:01,519 --> 00:11:06,639
+long as people are
+
+322
+00:11:03,519 --> 00:11:07,918
+going to a community um and and
+
+323
+00:11:06,639 --> 00:11:09,598
+you know, they're locked into that
+
+324
+00:11:07,918 --> 00:11:12,478
+community, they're not going anywhere.
+
+325
+00:11:09,599 --> 00:11:14,640
+Whereas a tool like Photoshop gets used
+
+326
+00:11:12,479 --> 00:11:16,320
+in isolation, you know, you don't care.
+
+327
+00:11:14,639 --> 00:11:18,798
+You're just going, "Well, man, why am I
+
+328
+00:11:16,320 --> 00:11:20,159
+spending $2,000 a year paying Adobe all
+
+329
+00:11:18,798 --> 00:11:22,798
+this money when I can get the same
+
+330
+00:11:20,158 --> 00:11:24,639
+result with this other tool?" The other
+
+331
+00:11:22,798 --> 00:11:26,078
+mistake a lot of people are making right
+
+332
+00:11:24,639 --> 00:11:27,439
+now is, "Hey, I want to tell you about
+
+333
+00:11:26,078 --> 00:11:29,439
+something pretty cool. We have a
+
+334
+00:11:27,440 --> 00:11:30,559
+database of all of the business ideas
+
+335
+00:11:29,440 --> 00:11:32,479
+that have been discussed on this
+
+336
+00:11:30,558 --> 00:11:34,158
+podcast." So, hundreds of episodes the
+
+337
+00:11:32,479 --> 00:11:37,119
+team at HubSpot went through. They
+
+338
+00:11:34,158 --> 00:11:39,359
+pulled out all the simple, relatable,
+
+339
+00:11:37,119 --> 00:11:40,798
+interesting, profitable uh ideas that we
+
+340
+00:11:39,359 --> 00:11:42,719
+have brainstormed and they're all
+
+341
+00:11:40,798 --> 00:11:44,239
+available for download for free. Just
+
+342
+00:11:42,719 --> 00:11:45,919
+click the link in the description below.
+
+343
+00:11:44,239 --> 00:11:47,359
+Thank you to our friends at HubSpot for
+
+344
+00:11:45,918 --> 00:11:48,958
+sponsoring this podcast and putting
+
+345
+00:11:47,359 --> 00:11:51,519
+together this free resource for you
+
+346
+00:11:48,958 --> 00:11:54,238
+guys. Back to the show. They're saying,
+
+347
+00:11:51,519 --> 00:11:57,119
+"Okay, well, in this agent world
+
+348
+00:11:54,239 --> 00:11:58,479
+or in the chat DBT world, we need to
+
+349
+00:11:57,119 --> 00:12:01,200
+build APIs.
+
+350
+00:11:58,479 --> 00:12:04,320
+That's the secret, right?" So there's
+
+351
+00:12:01,200 --> 00:12:06,479
+all these APIs that provide data or do
+
+352
+00:12:04,320 --> 00:12:08,320
+certain services or that sort of thing.
+
+353
+00:12:06,479 --> 00:12:11,359
+And there's a lot of businesses like
+
+354
+00:12:08,320 --> 00:12:13,839
+Verscell um and Supabase that have
+
+355
+00:12:11,359 --> 00:12:15,278
+benefited a lot because chat GBPT goes
+
+356
+00:12:13,839 --> 00:12:17,359
+it's like water. It's like trying to
+
+357
+00:12:15,278 --> 00:12:19,200
+find the most efficient path and the
+
+358
+00:12:17,359 --> 00:12:21,038
+most efficient path right now because it
+
+359
+00:12:19,200 --> 00:12:22,639
+has the best API is like Versell and
+
+360
+00:12:21,038 --> 00:12:26,558
+these guys. So they've benefited a lot,
+
+361
+00:12:22,639 --> 00:12:28,320
+right? But over time, agents,
+
+362
+00:12:26,558 --> 00:12:30,238
+if you're assigning agents to do
+
+363
+00:12:28,320 --> 00:12:32,719
+everything, they are also going to
+
+364
+00:12:30,239 --> 00:12:35,519
+optimize for the cheapest path.
+
+365
+00:12:32,719 --> 00:12:37,440
+And over time, they will start choosing
+
+366
+00:12:35,519 --> 00:12:39,038
+if there's five API providers, they'll
+
+367
+00:12:37,440 --> 00:12:41,359
+choose the cheapest, which drives down
+
+368
+00:12:39,038 --> 00:12:43,439
+the price of all of them. And then they
+
+369
+00:12:41,359 --> 00:12:44,959
+may even go, you know what, I'm actually
+
+370
+00:12:43,440 --> 00:12:46,880
+smart enough now that I can just build
+
+371
+00:12:44,958 --> 00:12:49,678
+this API. I can just replace this. We
+
+372
+00:12:46,879 --> 00:12:52,239
+don't need this anymore. And so I just
+
+373
+00:12:49,678 --> 00:12:54,798
+believe like even those businesses are
+
+374
+00:12:52,239 --> 00:12:56,320
+not defensible. It's like do you guys
+
+375
+00:12:54,798 --> 00:12:59,038
+know about aluminum? Do you guys know
+
+376
+00:12:56,320 --> 00:13:01,359
+like aluminum? Aluminum used to be like
+
+377
+00:12:59,038 --> 00:13:03,918
+a rare luxury metal. It was like more
+
+378
+00:13:01,359 --> 00:13:06,559
+valuable than platinum. And kings would
+
+379
+00:13:03,918 --> 00:13:09,359
+get served on aluminum plates. Um you'd
+
+380
+00:13:06,558 --> 00:13:11,598
+have aluminum artisans. And then one day
+
+381
+00:13:09,359 --> 00:13:12,959
+in like I think it was the 1800s someone
+
+382
+00:13:11,599 --> 00:13:16,079
+discovered that aluminum could be
+
+383
+00:13:12,958 --> 00:13:17,678
+extracted from boxite using electricity.
+
+384
+00:13:16,078 --> 00:13:19,838
+And all of a sudden, aluminum basically
+
+385
+00:13:17,678 --> 00:13:21,439
+became free overnight. Now we wrap our
+
+386
+00:13:19,839 --> 00:13:23,039
+sandwiches in it. Imagine someone
+
+387
+00:13:21,440 --> 00:13:24,320
+telling you in a hundred years we're
+
+388
+00:13:23,038 --> 00:13:27,519
+just going to wrap our sandwiches in
+
+389
+00:13:24,320 --> 00:13:29,919
+gold. Right now the aluminum industry is
+
+390
+00:13:27,519 --> 00:13:32,639
+way bigger than it was back then. But
+
+391
+00:13:29,918 --> 00:13:34,000
+aluminum artisans and kings eating on
+
+392
+00:13:32,639 --> 00:13:36,000
+aluminum plates that doesn't exist
+
+393
+00:13:34,000 --> 00:13:38,078
+anymore. So the only way to make money
+
+394
+00:13:36,000 --> 00:13:40,719
+from aluminum is using cheap electricity
+
+395
+00:13:38,078 --> 00:13:43,519
+and massive scale. And only like Alcon
+
+396
+00:13:40,719 --> 00:13:45,039
+or whatever makes money. So that exact
+
+397
+00:13:43,519 --> 00:13:47,678
+thing is happening in software right
+
+398
+00:13:45,038 --> 00:13:49,278
+now. And I think the people say stuff
+
+399
+00:13:47,678 --> 00:13:51,119
+like there'll be more software than
+
+400
+00:13:49,278 --> 00:13:52,958
+ever. Yes, of course there will be, but
+
+401
+00:13:51,119 --> 00:13:55,519
+the margins will be zero.
+
+402
+00:13:52,958 --> 00:13:57,759
+>> What are two or three or four or five
+
+403
+00:13:55,519 --> 00:14:00,158
+smallalish meaning sub 100 million in
+
+404
+00:13:57,759 --> 00:14:02,718
+revenue privately held companies or
+
+405
+00:14:00,158 --> 00:14:04,479
+products that you wish I had started
+
+406
+00:14:02,719 --> 00:14:06,399
+this or I wish I could I wish I could
+
+407
+00:14:04,479 --> 00:14:07,199
+own this. What's on your like dream
+
+408
+00:14:06,399 --> 00:14:09,359
+list?
+
+409
+00:14:07,198 --> 00:14:11,598
+>> I think like certification businesses
+
+410
+00:14:09,359 --> 00:14:13,599
+like you know lead. So it's like
+
+411
+00:14:11,599 --> 00:14:15,119
+building certification green, and it
+
+412
+00:14:13,599 --> 00:14:16,239
+becomes the standard. When you're doing
+
+413
+00:14:15,119 --> 00:14:18,559
+a building, you want to say it's
+
+414
+00:14:16,239 --> 00:14:20,559
+leadcertified. Those sorts of businesses
+
+415
+00:14:18,558 --> 00:14:23,038
+are incredible, and because they're like
+
+416
+00:14:20,558 --> 00:14:24,718
+kind of regulatory, I think those I
+
+417
+00:14:23,038 --> 00:14:26,639
+would love to own something like that.
+
+418
+00:14:24,719 --> 00:14:28,399
+But the list, it's more just the list is
+
+419
+00:14:26,639 --> 00:14:30,719
+just getting smaller and smaller and
+
+420
+00:14:28,399 --> 00:14:33,599
+smaller, and the world is becoming more
+
+421
+00:14:30,719 --> 00:14:35,839
+and more unpredictable. Like, if I was
+
+422
+00:14:33,599 --> 00:14:38,639
+to tell you what to invest in right now,
+
+423
+00:14:35,839 --> 00:14:41,760
+I would literally be like: try and own
+
+424
+00:14:38,639 --> 00:14:44,239
+the one road out of town that AI has to
+
+425
+00:14:41,759 --> 00:14:46,558
+travel over and make it a toll road. And
+
+426
+00:14:44,239 --> 00:14:49,918
+I think those toll roads are like iron.
+
+427
+00:14:46,558 --> 00:14:53,519
+I talked about iron before Corewave, New
+
+428
+00:14:49,918 --> 00:14:55,838
+Era, Poolside, SpaceX, OpenAI.
+
+429
+00:14:53,519 --> 00:14:57,198
+>> Uh Sean, do you have a list?
+
+430
+00:14:55,839 --> 00:14:59,839
+>> Um well, I had a slightly different
+
+431
+00:14:57,198 --> 00:15:01,278
+angle. So I talked about how if you can
+
+432
+00:14:59,839 --> 00:15:03,279
+I'm more I more think about create
+
+433
+00:15:01,278 --> 00:15:05,519
+versus own existing because tend the
+
+434
+00:15:03,278 --> 00:15:06,958
+ones I want to own tend to get bigger.
+
+435
+00:15:05,519 --> 00:15:08,479
+But like you said about certification,
+
+436
+00:15:06,958 --> 00:15:10,558
+like I talked about this as well, like
+
+437
+00:15:08,479 --> 00:15:12,799
+anything in standardized standard ed,
+
+438
+00:15:10,558 --> 00:15:15,198
+right? So like if you can own the SAT,
+
+439
+00:15:12,798 --> 00:15:16,798
+the ACT, like my friend uh Martin just
+
+440
+00:15:15,198 --> 00:15:19,358
+bought basically basically just acquired
+
+441
+00:15:16,798 --> 00:15:20,798
+TOEFL, which is the like test you take
+
+442
+00:15:19,359 --> 00:15:22,559
+if you're an international student who
+
+443
+00:15:20,798 --> 00:15:25,358
+needs to like show English proficiency
+
+444
+00:15:22,558 --> 00:15:26,399
+and get into universities. And so, you
+
+445
+00:15:25,359 --> 00:15:28,399
+know, those are really interesting
+
+446
+00:15:26,399 --> 00:15:30,158
+businesses to own. I I've talked about
+
+447
+00:15:28,399 --> 00:15:31,678
+doing this on the athletic side. I'm
+
+448
+00:15:30,158 --> 00:15:33,599
+still looking for an operator who's
+
+449
+00:15:31,678 --> 00:15:35,759
+super credible that I can put a few
+
+450
+00:15:33,599 --> 00:15:37,278
+million dollars into that will build the
+
+451
+00:15:35,759 --> 00:15:40,078
+youth sports
+
+452
+00:15:37,278 --> 00:15:42,239
+combine. So, go city to city and test
+
+453
+00:15:40,078 --> 00:15:44,718
+all kids in their athletic speed,
+
+454
+00:15:42,239 --> 00:15:46,479
+jumping, uh strength, uh you know,
+
+455
+00:15:44,719 --> 00:15:48,399
+coordination, all those things. And
+
+456
+00:15:46,479 --> 00:15:49,759
+every year do it because I think that
+
+457
+00:15:48,399 --> 00:15:52,798
+youth sports
+
+458
+00:15:49,759 --> 00:15:54,798
+is this absolute phenomenon of
+
+459
+00:15:52,798 --> 00:15:57,038
+of a category where parents are willing
+
+460
+00:15:54,798 --> 00:15:59,038
+to spend and kids love doing it and it's
+
+461
+00:15:57,038 --> 00:16:01,038
+it's the professionalization of youth
+
+462
+00:15:59,038 --> 00:16:03,038
+sports. I'm a big believer in. So, what
+
+463
+00:16:01,038 --> 00:16:04,798
+is the SATs for athletics for for youth
+
+464
+00:16:03,038 --> 00:16:05,759
+sports kids? Um, is is something I'm
+
+465
+00:16:04,798 --> 00:16:07,598
+really interested in,
+
+466
+00:16:05,759 --> 00:16:09,038
+>> but those are like net new things more
+
+467
+00:16:07,599 --> 00:16:10,158
+than more than existing. I think Hampton
+
+468
+00:16:09,038 --> 00:16:11,918
+is a good really good one. Like, I don't
+
+469
+00:16:10,158 --> 00:16:13,278
+know how about you guys now, but like,
+
+470
+00:16:11,918 --> 00:16:15,678
+you know, I think it's a perfect type of
+
+471
+00:16:13,278 --> 00:16:18,879
+business for guys like us where our
+
+472
+00:16:15,678 --> 00:16:20,238
+network, our brand is suited to attract
+
+473
+00:16:18,879 --> 00:16:21,599
+founders. Founders want to be in a
+
+474
+00:16:20,239 --> 00:16:23,038
+community. There's a network effect of
+
+475
+00:16:21,599 --> 00:16:24,639
+people, you know, you want to join the
+
+476
+00:16:23,038 --> 00:16:26,798
+club that has the cool kids, so that's
+
+477
+00:16:24,639 --> 00:16:28,158
+going to survive. It's IRL. You meet in
+
+478
+00:16:26,798 --> 00:16:30,000
+person. like I think Hampton's a great
+
+479
+00:16:28,158 --> 00:16:32,158
+business to own in in the kind of coming
+
+480
+00:16:30,000 --> 00:16:32,719
+days. Um those are things that come to
+
+481
+00:16:32,158 --> 00:16:36,000
+mind for me.
+
+482
+00:16:32,719 --> 00:16:38,239
+>> I have I have one um there's a business
+
+483
+00:16:36,000 --> 00:16:40,558
+um I won't say where it is but it's
+
+484
+00:16:38,239 --> 00:16:43,759
+basically located in a ge geographical
+
+485
+00:16:40,558 --> 00:16:45,519
+region where these guys have a paving
+
+486
+00:16:43,759 --> 00:16:48,959
+company and
+
+487
+00:16:45,519 --> 00:16:50,879
+they control all of the production of
+
+488
+00:16:48,958 --> 00:16:52,478
+gravel and all the materials they need
+
+489
+00:16:50,879 --> 00:16:55,359
+in that region.
+
+490
+00:16:52,479 --> 00:16:58,000
+And the only way for anyone else to get
+
+491
+00:16:55,359 --> 00:17:00,719
+those materials there is very expensive
+
+492
+00:16:58,000 --> 00:17:02,798
+shipping. And so what they do is they
+
+493
+00:17:00,719 --> 00:17:05,599
+bid on all the government contracts for
+
+494
+00:17:02,798 --> 00:17:07,437
+all the highways. And they always can
+
+495
+00:17:05,598 --> 00:17:09,358
+just slightly under bid because they
+
+496
+00:17:07,438 --> 00:17:11,918
+know exactly how much it costs people to
+
+497
+00:17:09,358 --> 00:17:13,437
+ship there so that their competitors can
+
+498
+00:17:11,917 --> 00:17:15,838
+never make margin and never win
+
+499
+00:17:13,438 --> 00:17:18,000
+anything. And they just have a monopoly.
+
+500
+00:17:15,838 --> 00:17:20,318
+I think something like that or like a a
+
+501
+00:17:18,000 --> 00:17:22,719
+dry dock. If you own like a bunch of dry
+
+502
+00:17:20,318 --> 00:17:24,719
+docks somewhere where there's just no
+
+503
+00:17:22,719 --> 00:17:26,959
+new dry docks that can be built or it
+
+504
+00:17:24,719 --> 00:17:29,038
+would take 10 or 20 years to have one
+
+505
+00:17:26,959 --> 00:17:31,038
+built, I think stuff like that is
+
+506
+00:17:29,038 --> 00:17:32,239
+amazing. It's just they don't come along
+
+507
+00:17:31,038 --> 00:17:34,640
+very often.
+
+508
+00:17:32,239 --> 00:17:37,279
+>> Yeah. Yeah. Exactly. You you go to like
+
+509
+00:17:34,640 --> 00:17:39,679
+physical geographic constraints um
+
+510
+00:17:37,279 --> 00:17:41,199
+because it is much harder to to make
+
+511
+00:17:39,679 --> 00:17:43,439
+irrelevant compared to software.
+
+512
+00:17:41,199 --> 00:17:45,279
+>> I'm I'm worried. I'm worried like I
+
+513
+00:17:43,439 --> 00:17:46,959
+sound I feel like I've been wearing a
+
+514
+00:17:45,279 --> 00:17:49,598
+straight jacket for the last three years
+
+515
+00:17:46,959 --> 00:17:52,318
+and screaming and and everyone called me
+
+516
+00:17:49,598 --> 00:17:54,000
+crazy for a long time and now
+
+517
+00:17:52,318 --> 00:17:57,199
+some of these things are starting to
+
+518
+00:17:54,000 --> 00:17:58,558
+happen. Um and now I'm I'm screaming
+
+519
+00:17:57,199 --> 00:18:00,558
+even louder because
+
+520
+00:17:58,558 --> 00:18:01,918
+>> what what what claim did you make 3
+
+521
+00:18:00,558 --> 00:18:03,199
+years ago that you think was not
+
+522
+00:18:01,919 --> 00:18:05,759
+listened to because everything you've
+
+523
+00:18:03,199 --> 00:18:08,719
+said now seems very much like
+
+524
+00:18:05,759 --> 00:18:10,959
+man. I mean like um you know I had a
+
+525
+00:18:08,719 --> 00:18:13,838
+bunch of tweets two years ago about this
+
+526
+00:18:10,959 --> 00:18:15,759
+stuff about um this talking about iron.
+
+527
+00:18:13,838 --> 00:18:17,838
+I remember t, you know, on the on the
+
+528
+00:18:15,759 --> 00:18:20,479
+pod actually talking about iron and and
+
+529
+00:18:17,838 --> 00:18:22,239
+the implications of some of that, um, of
+
+530
+00:18:20,479 --> 00:18:25,038
+some of the looming disruption and
+
+531
+00:18:22,239 --> 00:18:26,959
+stuff, but mostly internally, like I
+
+532
+00:18:25,038 --> 00:18:29,358
+was, you know, at the company I, I just
+
+533
+00:18:26,959 --> 00:18:31,359
+was like, "We need to sell this, we need
+
+534
+00:18:29,358 --> 00:18:33,838
+to sell that, and" and we would argue
+
+535
+00:18:31,358 --> 00:18:35,519
+and argue and argue. And Chris and I
+
+536
+00:18:33,838 --> 00:18:38,159
+kept having this argument about some of
+
+537
+00:18:35,519 --> 00:18:39,679
+our businesses where he would say, um,
+
+538
+00:18:38,160 --> 00:18:42,558
+you know, people people thought
+
+539
+00:18:39,679 --> 00:18:45,038
+newspapers were in 1995, but it took
+
+540
+00:18:42,558 --> 00:18:46,879
+until 2008 for them to die,
+
+541
+00:18:45,038 --> 00:18:48,798
+right? And I would get into this kind of
+
+542
+00:18:46,880 --> 00:18:49,839
+this time it's different thing. And
+
+543
+00:18:48,798 --> 00:18:51,598
+right now
+
+544
+00:18:49,838 --> 00:18:53,678
+I keep that's the argument I always get
+
+545
+00:18:51,598 --> 00:18:56,239
+back for all this stuff. People say
+
+546
+00:18:53,679 --> 00:18:58,400
+things like coordination problems,
+
+547
+00:18:56,239 --> 00:19:00,400
+humans take time to adjust, you know,
+
+548
+00:18:58,400 --> 00:19:02,798
+all that stuff. But
+
+549
+00:19:00,400 --> 00:19:04,559
+are you guys familiar with RSI,
+
+550
+00:19:02,798 --> 00:19:05,918
+recursive self-improvement?
+
+551
+00:19:04,558 --> 00:19:06,318
+>> Oh, yeah. Yeah.
+
+552
+00:19:05,919 --> 00:19:07,599
+>> So,
+
+553
+00:19:06,318 --> 00:19:09,199
+>> it's like it's like the charts are
+
+554
+00:19:07,598 --> 00:19:11,918
+showing now that it's actually real. No.
+
+555
+00:19:09,199 --> 00:19:14,719
+>> A year ago was a hundred it was 100% of
+
+556
+00:19:11,919 --> 00:19:17,199
+AI research was done by human AI
+
+557
+00:19:14,719 --> 00:19:19,599
+researchers running experiments. Over
+
+558
+00:19:17,199 --> 00:19:21,279
+the last year, if you look at a graph,
+
+559
+00:19:19,598 --> 00:19:23,198
+it basically has been growing and
+
+560
+00:19:21,279 --> 00:19:25,118
+growing and growing where AI, it's doing
+
+561
+00:19:23,199 --> 00:19:27,679
+its own AI research and it's
+
+562
+00:19:25,118 --> 00:19:29,519
+accelerating. So, not only is it making
+
+563
+00:19:27,679 --> 00:19:32,239
+the humans more efficient, it's kind of
+
+564
+00:19:29,519 --> 00:19:35,279
+like uh a human alone versus a human
+
+565
+00:19:32,239 --> 00:19:38,558
+plus AI equals a good chess player, but
+
+566
+00:19:35,279 --> 00:19:41,439
+the best actually is still all AI.
+
+567
+00:19:38,558 --> 00:19:43,519
+So, once that chart fills, which should
+
+568
+00:19:41,439 --> 00:19:46,319
+happen sometime in the next 6 to 12
+
+569
+00:19:43,519 --> 00:19:49,918
+months, then what you get is a massive
+
+570
+00:19:46,318 --> 00:19:51,838
+acceleration in progress. And so I think
+
+571
+00:19:49,919 --> 00:19:54,799
+like you know we're starting to see like
+
+572
+00:19:51,838 --> 00:19:57,118
+the the all these crazy like 160 year
+
+573
+00:19:54,798 --> 00:19:59,519
+old math breakthroughs and stuff getting
+
+574
+00:19:57,118 --> 00:20:01,118
+solved by Claude. I think that is going
+
+575
+00:19:59,519 --> 00:20:03,759
+to accelerate and it's going to go
+
+576
+00:20:01,118 --> 00:20:06,000
+across the entire economy. I think like
+
+577
+00:20:03,759 --> 00:20:08,160
+we'll have PhD level intelligence in
+
+578
+00:20:06,000 --> 00:20:10,078
+every single field basically within
+
+579
+00:20:08,160 --> 00:20:13,439
+>> I don't think most people appreciate or
+
+580
+00:20:10,078 --> 00:20:15,519
+understand what RSI really means. So you
+
+581
+00:20:13,439 --> 00:20:16,959
+know for a long time there was this idea
+
+582
+00:20:15,519 --> 00:20:18,318
+of the singularity. Most people didn't
+
+583
+00:20:16,959 --> 00:20:21,439
+know it's very this is all very like
+
+584
+00:20:18,318 --> 00:20:22,719
+niche nerd dumb type stuff. But I
+
+585
+00:20:21,439 --> 00:20:24,880
+remember back in
+
+586
+00:20:22,719 --> 00:20:26,160
+2013 a guy gave a presentation at my
+
+587
+00:20:24,880 --> 00:20:28,159
+office and he was talking about the
+
+588
+00:20:26,160 --> 00:20:30,880
+singularity. I I forgot what's the
+
+589
+00:20:28,159 --> 00:20:32,400
+famous guy who coined the term like
+
+590
+00:20:30,880 --> 00:20:34,159
+>> Yeah. Ray Chris. So he's he was
+
+591
+00:20:32,400 --> 00:20:37,280
+explaining this and he's like well the
+
+592
+00:20:34,159 --> 00:20:40,079
+thing is once it gets to the point where
+
+593
+00:20:37,279 --> 00:20:41,678
+the programs can program themselves it's
+
+594
+00:20:40,078 --> 00:20:43,438
+hard for the human brain to fathom that
+
+595
+00:20:41,679 --> 00:20:45,519
+the line just goes vertical because it
+
+596
+00:20:43,439 --> 00:20:47,199
+happens in an instant, right? like the
+
+597
+00:20:45,519 --> 00:20:48,078
+the software codes the next software
+
+598
+00:20:47,199 --> 00:20:49,519
+which codes the next software which
+
+599
+00:20:48,078 --> 00:20:51,759
+codes the next software and it can go at
+
+600
+00:20:49,519 --> 00:20:54,078
+the rate of software it's sort of like
+
+601
+00:20:51,759 --> 00:20:57,598
+imagine if I took out a calculator today
+
+602
+00:20:54,078 --> 00:20:58,399
+and I said Sam what's um 9 * 5
+
+603
+00:20:57,598 --> 00:20:59,198
+>> Sam what's 9
+
+604
+00:20:58,400 --> 00:21:02,640
+>> 45
+
+605
+00:20:59,199 --> 00:21:04,880
+>> All right, now do times 9 again,
+
+606
+00:21:02,640 --> 00:21:06,880
+9 again, times 9 again, 9 again, 9
+
+607
+00:21:04,880 --> 00:21:08,159
+again, and so you will take a certain
+
+608
+00:21:06,880 --> 00:21:09,760
+amount of... humans will take a certain
+
+609
+00:21:08,159 --> 00:21:11,439
+amount of time. You could do it; it's
+
+610
+00:21:09,759 --> 00:21:12,798
+possible you could do that. But with the
+
+611
+00:21:11,439 --> 00:21:14,159
+calculator, I'm just pushing enter,
+
+612
+00:21:12,798 --> 00:21:15,918
+enter.
+
+613
+00:21:14,159 --> 00:21:17,679
+So, the speed of improvement happens.
+
+614
+00:21:15,919 --> 00:21:20,559
+And if you look at AI,
+
+615
+00:21:17,679 --> 00:21:22,159
+you know ,chat GPT, you know, OpenAI and
+
+616
+00:21:20,558 --> 00:21:24,158
+Anthropic, they were releasing models
+
+617
+00:21:22,159 --> 00:21:26,400
+like once a year, and then it was like
+
+618
+00:21:24,159 --> 00:21:28,239
+every kind of like seven months or so
+
+619
+00:21:26,400 --> 00:21:30,479
+they were releasing a new model that had
+
+620
+00:21:28,239 --> 00:21:32,239
+some incremental benefits.
+
+621
+00:21:30,479 --> 00:21:34,400
+They're releasing new models like
+
+622
+00:21:32,239 --> 00:21:36,159
+monthly now, almost. It's the rate of
+
+623
+00:21:34,400 --> 00:21:38,079
+the new models releasing is going so
+
+624
+00:21:36,159 --> 00:21:40,079
+much faster, and the reason why is like
+
+625
+00:21:38,078 --> 00:21:41,678
+Andrew saying: that the percentage of
+
+626
+00:21:40,078 --> 00:21:42,879
+research done by AI
+
+627
+00:21:41,679 --> 00:21:45,199
+is going up.
+
+628
+00:21:42,880 --> 00:21:47,439
+And this is why Zuck was willing to pay
+
+629
+00:21:45,199 --> 00:21:49,439
+$100 million or a billion dollars for an
+
+630
+00:21:47,439 --> 00:21:51,679
+AI researcher 'cuz he knew, "I'm not
+
+631
+00:21:49,439 --> 00:21:54,079
+paying this cost forever." It's just a
+
+632
+00:21:51,679 --> 00:21:56,079
+race. Who can get the smartest humans to
+
+633
+00:21:54,078 --> 00:21:58,158
+make the smartest program that can then
+
+634
+00:21:56,078 --> 00:21:59,838
+make the next program itself? And once
+
+635
+00:21:58,159 --> 00:22:02,640
+you do that, we're there. And you we get
+
+636
+00:21:59,838 --> 00:22:04,879
+the runaway freight train of of u of AI
+
+637
+00:22:02,640 --> 00:22:07,679
+progress. And that's what's happening
+
+638
+00:22:04,880 --> 00:22:09,760
+right now. That this isn't like some
+
+639
+00:22:07,679 --> 00:22:12,159
+future forecast. It is like we are in
+
+640
+00:22:09,759 --> 00:22:14,078
+the the the liftoff stage of that exact
+
+641
+00:22:12,159 --> 00:22:16,079
+thing happening right now. There's good
+
+642
+00:22:14,078 --> 00:22:18,000
+examples. If you ever watch that one um
+
+643
+00:22:16,078 --> 00:22:19,678
+deep mind documentary that happened uh
+
+644
+00:22:18,000 --> 00:22:20,239
+Dennis Hassibus or whatever they were
+
+645
+00:22:19,679 --> 00:22:22,719
+explain
+
+646
+00:22:20,239 --> 00:22:25,439
+>> has a new book out by the way.
+
+647
+00:22:22,719 --> 00:22:26,719
+>> Uh yeah I haven't read it. Is it good?
+
+648
+00:22:25,439 --> 00:22:28,239
+>> I I
+
+649
+00:22:26,719 --> 00:22:29,519
+it read like Financial Times book of the
+
+650
+00:22:28,239 --> 00:22:31,679
+year. I haven't read it either.
+
+651
+00:22:29,519 --> 00:22:33,838
+>> Yeah. So in it they show how it got good
+
+652
+00:22:31,679 --> 00:22:36,079
+at chess and they were like well we gave
+
+653
+00:22:33,838 --> 00:22:37,838
+it like a thousand games to go study
+
+654
+00:22:36,078 --> 00:22:39,118
+like human games to go study and it
+
+655
+00:22:37,838 --> 00:22:40,958
+learned a thousand games and it became
+
+656
+00:22:39,118 --> 00:22:42,639
+like pretty good. And then it was like,
+
+657
+00:22:40,959 --> 00:22:44,798
+"Okay, let's just give it like 10,000
+
+658
+00:22:42,640 --> 00:22:46,559
+games." And it gave it 10,000 games. And
+
+659
+00:22:44,798 --> 00:22:49,358
+it took more time and more compute. Then
+
+660
+00:22:46,558 --> 00:22:51,358
+it spit out like a grandmaster level
+
+661
+00:22:49,358 --> 00:22:53,118
+could beat almost every human at chess
+
+662
+00:22:51,358 --> 00:22:54,639
+because it just didn't make mistakes. It
+
+663
+00:22:53,118 --> 00:22:56,558
+could find it could do the optimal move
+
+664
+00:22:54,640 --> 00:22:58,000
+using the library. And then they created
+
+665
+00:22:56,558 --> 00:22:59,838
+what was called like Alpha Zero where
+
+666
+00:22:58,000 --> 00:23:02,159
+they gave it no games. They just said,
+
+667
+00:22:59,838 --> 00:23:03,678
+"Play yourself
+
+668
+00:23:02,159 --> 00:23:05,599
+like you don't even just here's the
+
+669
+00:23:03,679 --> 00:23:07,359
+rules of chess. Play yourself like a
+
+670
+00:23:05,598 --> 00:23:09,598
+like from a a preschooler playing
+
+671
+00:23:07,358 --> 00:23:10,718
+chess." And they just left it on like
+
+672
+00:23:09,598 --> 00:23:12,399
+overnight. Somebody got, you know, he
+
+673
+00:23:10,719 --> 00:23:16,078
+just left the computer on for like two
+
+674
+00:23:12,400 --> 00:23:18,719
+days. And that thing smoked even the
+
+675
+00:23:16,078 --> 00:23:20,558
+best grand masters plus the best old AI.
+
+676
+00:23:18,719 --> 00:23:23,119
+And that was the holy [ __ ] moment. And
+
+677
+00:23:20,558 --> 00:23:25,279
+it's this idea of self-play. If you can
+
+678
+00:23:23,118 --> 00:23:27,279
+let the thing just run cycles on itself,
+
+679
+00:23:25,279 --> 00:23:29,838
+just run experiments on itself, it gets
+
+680
+00:23:27,279 --> 00:23:31,598
+ridiculously absurdly good. And so
+
+681
+00:23:29,838 --> 00:23:32,558
+what's happened now is they're like Elon
+
+682
+00:23:31,598 --> 00:23:34,078
+has talked about doing this with
+
+683
+00:23:32,558 --> 00:23:36,558
+Optimus. So people are like, when is
+
+684
+00:23:34,078 --> 00:23:37,358
+Optimus coming? Optimus is the uh the
+
+685
+00:23:36,558 --> 00:23:39,358
+the robot.
+
+686
+00:23:37,358 --> 00:23:41,519
+>> Tesla robots. The Tesla robot. And today
+
+687
+00:23:39,358 --> 00:23:42,958
+you watch a super slow. All the robots,
+
+688
+00:23:41,519 --> 00:23:44,639
+they're super slow. They look like, you
+
+689
+00:23:42,959 --> 00:23:46,078
+know, they look cool, but they move like
+
+690
+00:23:44,640 --> 00:23:47,520
+1 mile an hour. They're trying to like
+
+691
+00:23:46,078 --> 00:23:49,279
+pick up a thing clumsily with their
+
+692
+00:23:47,519 --> 00:23:51,279
+hands. But I don't know if you've heard
+
+693
+00:23:49,279 --> 00:23:53,598
+what he's building. He's built a like
+
+694
+00:23:51,279 --> 00:23:55,439
+10,000 square foot uh
+
+695
+00:23:53,598 --> 00:23:57,438
+>> parkour for robots.
+
+696
+00:23:55,439 --> 00:23:59,359
+>> Yeah. It's just a playground and they're
+
+697
+00:23:57,439 --> 00:24:00,959
+just putting not 10,000 square foot.
+
+698
+00:23:59,358 --> 00:24:02,558
+It's much bigger than that. It's 10,000
+
+699
+00:24:00,959 --> 00:24:03,679
+robots in it. I forgot how much it's
+
+700
+00:24:02,558 --> 00:24:05,199
+maybe it's 100,000 square feet or
+
+701
+00:24:03,679 --> 00:24:07,599
+200,000 square feet. It's just like an
+
+702
+00:24:05,199 --> 00:24:08,959
+airplane hanger and it's got blocks over
+
+703
+00:24:07,598 --> 00:24:10,479
+here and it's got like a ramp over
+
+704
+00:24:08,959 --> 00:24:12,959
+there. It's got some shelves and boxes
+
+705
+00:24:10,479 --> 00:24:14,159
+over here and it's and they're just he's
+
+706
+00:24:12,959 --> 00:24:15,359
+just going to have it do selfplay. So,
+
+707
+00:24:14,159 --> 00:24:16,880
+it's going to have to learn how to walk
+
+708
+00:24:15,358 --> 00:24:18,318
+around, not bump into things, not fall
+
+709
+00:24:16,880 --> 00:24:20,079
+over if it falls over, how to get back
+
+710
+00:24:18,318 --> 00:24:22,479
+up, how to stack things up, how to make
+
+711
+00:24:20,078 --> 00:24:24,158
+things organized. And it and that is the
+
+712
+00:24:22,479 --> 00:24:26,078
+the whole game is like get to that
+
+713
+00:24:24,159 --> 00:24:28,559
+self-play moment. And what's happening
+
+714
+00:24:26,078 --> 00:24:30,639
+right now with AI is it's the AI coding
+
+715
+00:24:28,558 --> 00:24:32,318
+stuff in terms of the the next models is
+
+716
+00:24:30,640 --> 00:24:33,759
+in self-play mode where they're it's
+
+717
+00:24:32,318 --> 00:24:36,399
+running its own experiments to try to
+
+718
+00:24:33,759 --> 00:24:37,598
+figure out what creates an explosion,
+
+719
+00:24:36,400 --> 00:24:38,479
+you know, a leap forward of
+
+720
+00:24:37,598 --> 00:24:40,718
+intelligence.
+
+721
+00:24:38,479 --> 00:24:42,640
+>> With all this going on, Andrew, are you
+
+722
+00:24:40,719 --> 00:24:44,318
+like, "Okay, so Sean just gave us like a
+
+723
+00:24:42,640 --> 00:24:46,719
+burst of energy where in my head I'm
+
+724
+00:24:44,318 --> 00:24:48,239
+like, I'm behind. I got to keep up." Uh,
+
+725
+00:24:46,719 --> 00:24:50,000
+and but there's really no use telling
+
+726
+00:24:48,239 --> 00:24:51,038
+you the plane is going down.
+
+727
+00:24:50,000 --> 00:24:53,118
+>> Yeah. Like I'm like,
+
+728
+00:24:51,038 --> 00:24:54,479
+>> it's going to be so sick. [laughter]
+
+729
+00:24:53,118 --> 00:24:57,198
+like you're talking about the importance
+
+730
+00:24:54,479 --> 00:24:59,278
+of doing like you know like ver um like
+
+731
+00:24:57,199 --> 00:25:00,558
+doing like buyouts of huge companies and
+
+732
+00:24:59,278 --> 00:25:02,959
+yet I'm just like a retail investor
+
+733
+00:25:00,558 --> 00:25:04,719
+where I'm like I got to just hang on. Uh
+
+734
+00:25:02,959 --> 00:25:07,439
+do are you working extra hard right now
+
+735
+00:25:04,719 --> 00:25:09,439
+Andrew or are you where's your work week
+
+736
+00:25:07,439 --> 00:25:11,679
+at right now given that we are at this
+
+737
+00:25:09,439 --> 00:25:13,359
+inflection point of opportunity.
+
+738
+00:25:11,679 --> 00:25:15,199
+>> Well I think there's getting there's
+
+739
+00:25:13,358 --> 00:25:16,718
+that great Jay Abraham line getting
+
+740
+00:25:15,199 --> 00:25:17,359
+everything you can out of all you've
+
+741
+00:25:16,719 --> 00:25:18,959
+got.
+
+742
+00:25:17,358 --> 00:25:22,158
+>> Have you read that book Sean? It's it's
+
+743
+00:25:18,959 --> 00:25:23,439
+like the best title ever. I got I just
+
+744
+00:25:22,159 --> 00:25:24,799
+met him actually. I talked to him on the
+
+745
+00:25:23,439 --> 00:25:27,119
+phone. He's a really interesting guy
+
+746
+00:25:24,798 --> 00:25:27,439
+that he's like he's like in his 80s now,
+
+747
+00:25:27,118 --> 00:25:29,118
+right?
+
+748
+00:25:27,439 --> 00:25:30,558
+>> Yeah. Amazing book though. I highly
+
+749
+00:25:29,118 --> 00:25:32,238
+recommend it. Um
+
+750
+00:25:30,558 --> 00:25:33,358
+but we're doing a lot of that with AI,
+
+751
+00:25:32,239 --> 00:25:35,038
+right? So we're going through a lot of
+
+752
+00:25:33,358 --> 00:25:37,358
+our businesses and we are basically
+
+753
+00:25:35,038 --> 00:25:39,439
+putting AI pilled people in to run them
+
+754
+00:25:37,358 --> 00:25:41,838
+and optimizing margin and increasing
+
+755
+00:25:39,439 --> 00:25:43,839
+cash flow and stuff. But
+
+756
+00:25:41,838 --> 00:25:46,558
+honestly, like, I
+
+757
+00:25:43,838 --> 00:25:49,118
+am kind of sitting on my hands
+
+758
+00:25:46,558 --> 00:25:52,639
+other than investing in data centers and
+
+759
+00:25:49,118 --> 00:25:55,038
+semiconductors. Like, I don't know
+
+760
+00:25:52,640 --> 00:25:56,799
+what's going to come, which is not a
+
+761
+00:25:55,038 --> 00:25:58,640
+very exciting, not a very "my first
+
+762
+00:25:56,798 --> 00:26:00,558
+million" kind of attitude, right I? I
+
+763
+00:25:58,640 --> 00:26:01,919
+want to come here and say like, "This is
+
+764
+00:26:00,558 --> 00:26:03,118
+the best time to build, and you know,
+
+765
+00:26:01,919 --> 00:26:04,799
+it's awesome." And it is the best time
+
+766
+00:26:03,118 --> 00:26:05,278
+to build; it's just not the best time to
+
+767
+00:26:04,798 --> 00:26:06,879
+make money.
+
+768
+00:26:05,278 --> 00:26:08,959
+>> Can I give you three ideas that I think
+
+769
+00:26:06,880 --> 00:26:11,199
+do get better as the models get better.
+
+770
+00:26:08,959 --> 00:26:14,078
+So, one I've seen it is personalized
+
+771
+00:26:11,199 --> 00:26:16,239
+education. So, the idea that every every
+
+772
+00:26:14,078 --> 00:26:17,918
+kid plus adult has
+
+773
+00:26:16,239 --> 00:26:19,519
+personalized tutors
+
+774
+00:26:17,919 --> 00:26:21,199
+that can teach them. Now, you you might
+
+775
+00:26:19,519 --> 00:26:23,598
+say that's going to be chat GBT. And
+
+776
+00:26:21,199 --> 00:26:25,359
+>> are you shaking your head no as in no
+
+777
+00:26:23,598 --> 00:26:25,759
+like you're totally right or no, you're
+
+778
+00:26:25,358 --> 00:26:27,118
+wrong.
+
+779
+00:26:25,759 --> 00:26:27,519
+>> No, you're wrong.
+
+780
+00:26:27,118 --> 00:26:28,958
+>> Okay.
+
+781
+00:26:27,519 --> 00:26:30,639
+>> Okay. Okay. Well, let me just finish
+
+782
+00:26:28,959 --> 00:26:32,798
+what [laughter] I'm saying.
+
+783
+00:26:30,640 --> 00:26:35,278
+Then you can tell me how wrong I am. Um,
+
+784
+00:26:32,798 --> 00:26:37,838
+so I believe that this technology
+
+785
+00:26:35,278 --> 00:26:39,759
+enables hyperpersonal personalization of
+
+786
+00:26:37,838 --> 00:26:41,598
+everything. Uh, it used to be really
+
+787
+00:26:39,759 --> 00:26:43,038
+expensive to personalize anything and
+
+788
+00:26:41,598 --> 00:26:45,759
+now it's actually really cheap to
+
+789
+00:26:43,038 --> 00:26:47,838
+personalize things. And so personalized
+
+790
+00:26:45,759 --> 00:26:49,278
+content is one area of it. You see this
+
+791
+00:26:47,838 --> 00:26:51,278
+with Tik Tok. Your algorithm and my
+
+792
+00:26:49,278 --> 00:26:52,719
+algorithm are completely different. Um,
+
+793
+00:26:51,278 --> 00:26:54,239
+this is going further with these uh
+
+794
+00:26:52,719 --> 00:26:55,759
+short form drama apps. I don't know if
+
+795
+00:26:54,239 --> 00:26:57,278
+you've seen these. They're doing like
+
+796
+00:26:55,759 --> 00:26:59,519
+hundreds of millions a year in revenue
+
+797
+00:26:57,278 --> 00:27:02,000
+because they make micro series one
+
+798
+00:26:59,519 --> 00:27:04,400
+minute long episodes of content. They
+
+799
+00:27:02,000 --> 00:27:06,400
+filled a long tale of content that
+
+800
+00:27:04,400 --> 00:27:08,239
+turns out there was demand for. I think
+
+801
+00:27:06,400 --> 00:27:11,278
+that's going, you know, to infinity
+
+802
+00:27:08,239 --> 00:27:12,640
+where uh I might want micro, my wife
+
+803
+00:27:11,278 --> 00:27:15,118
+might want micro dramas that are about
+
+804
+00:27:12,640 --> 00:27:16,559
+romance and, you know, this hunky, I
+
+805
+00:27:15,118 --> 00:27:18,558
+don't know, chess player and I want
+
+806
+00:27:16,558 --> 00:27:20,959
+something about basketball and whatever
+
+807
+00:27:18,558 --> 00:27:22,158
+else. And so using AI and the better the
+
+808
+00:27:20,959 --> 00:27:24,239
+models get, the better you're going to
+
+809
+00:27:22,159 --> 00:27:26,159
+be at creating that type of content. So
+
+810
+00:27:24,239 --> 00:27:28,159
+like these micro drama apps, I think
+
+811
+00:27:26,159 --> 00:27:29,679
+will be will be very successful. And I
+
+812
+00:27:28,159 --> 00:27:31,919
+don't think that you're going to open up
+
+813
+00:27:29,679 --> 00:27:33,119
+CL Claude and Chad GPD and go watch
+
+814
+00:27:31,919 --> 00:27:34,719
+micro dramas. I don't believe that
+
+815
+00:27:33,118 --> 00:27:37,038
+that's what's going to happen. And then
+
+816
+00:27:34,719 --> 00:27:40,078
+same thing with education. I think that
+
+817
+00:27:37,038 --> 00:27:41,358
+um teaching people anything is now able
+
+818
+00:27:40,078 --> 00:27:43,278
+to you're now able to make that
+
+819
+00:27:41,358 --> 00:27:46,078
+hyperpersonalized and things like Alpha
+
+820
+00:27:43,278 --> 00:27:47,278
+School where it's a physical place. You
+
+821
+00:27:46,078 --> 00:27:49,438
+send your kids, they're going to be
+
+822
+00:27:47,278 --> 00:27:51,358
+around other kids, but AI is the center.
+
+823
+00:27:49,439 --> 00:27:52,798
+It's the hyperpersonalized teacher is
+
+824
+00:27:51,358 --> 00:27:54,000
+going to work. And so Andrew, I don't
+
+825
+00:27:52,798 --> 00:27:55,838
+know if you disagree with that, but I
+
+826
+00:27:54,000 --> 00:27:57,519
+agree. I believe that that's true.
+
+827
+00:27:55,838 --> 00:27:58,879
+>> No, I agree with that. I think having an
+
+828
+00:27:57,519 --> 00:28:00,959
+alpha school or something like that
+
+829
+00:27:58,880 --> 00:28:02,640
+makes a lot of sense. I think what I
+
+830
+00:28:00,959 --> 00:28:04,640
+would disagree with is
+
+831
+00:28:02,640 --> 00:28:07,119
+building any custom software around that
+
+832
+00:28:04,640 --> 00:28:08,239
+or educational curriculum because I I I
+
+833
+00:28:07,118 --> 00:28:10,639
+think like have you guys seen the
+
+834
+00:28:08,239 --> 00:28:11,439
+Chinese video models like Sea Dance?
+
+835
+00:28:10,640 --> 00:28:13,599
+>> Yeah.
+
+836
+00:28:11,439 --> 00:28:15,038
+>> Like like I remember I was on X like two
+
+837
+00:28:13,598 --> 00:28:16,718
+weeks ago and I was scrolling and
+
+838
+00:28:15,038 --> 00:28:18,158
+there's this movie trailer and I was
+
+839
+00:28:16,719 --> 00:28:20,000
+like oh my god this is like the new
+
+840
+00:28:18,159 --> 00:28:21,520
+Christopher Nolan movie. I got to the
+
+841
+00:28:20,000 --> 00:28:22,640
+end of it and I was like wait this is
+
+842
+00:28:21,519 --> 00:28:24,158
+just some AI
+
+843
+00:28:22,640 --> 00:28:26,640
+thing that a guy made. It was called
+
+844
+00:28:24,159 --> 00:28:29,039
+Nermberg. It's unbelievable how good
+
+845
+00:28:26,640 --> 00:28:31,278
+they've got. I I was with uh I was with
+
+846
+00:28:29,038 --> 00:28:33,038
+a group of guys and uh we were talking
+
+847
+00:28:31,278 --> 00:28:34,719
+about the Chinese video models and how
+
+848
+00:28:33,038 --> 00:28:36,879
+impressive they are. Like what I've been
+
+849
+00:28:34,719 --> 00:28:39,439
+doing is I take photos of my kids'
+
+850
+00:28:36,880 --> 00:28:41,520
+faces, I put them into Chat GBC
+
+851
+00:28:39,439 --> 00:28:43,199
+and then I connected Higsfield and I
+
+852
+00:28:41,519 --> 00:28:45,519
+say, "Hey, can you make like a you know
+
+853
+00:28:43,199 --> 00:28:48,159
+a funny movie with them or whatever and
+
+854
+00:28:45,519 --> 00:28:50,078
+it's it's like Hollywood level." But I
+
+855
+00:28:48,159 --> 00:28:52,640
+was sitting in this group of guys and I
+
+856
+00:28:50,078 --> 00:28:54,398
+was telling them about this and uh my
+
+857
+00:28:52,640 --> 00:28:56,000
+buddy goes, "Oh, I I don't know how to I
+
+858
+00:28:54,398 --> 00:28:58,478
+don't know how to do this." And so he
+
+859
+00:28:56,000 --> 00:29:00,880
+goes, "Here, send me a photo um of your
+
+860
+00:28:58,479 --> 00:29:03,278
+girlfriend." And so he goes on his phone
+
+861
+00:29:00,880 --> 00:29:04,880
+for a second and then like 2 minutes
+
+862
+00:29:03,278 --> 00:29:07,278
+later he shows him and it's a video of
+
+863
+00:29:04,880 --> 00:29:09,439
+him making out with his girlfriend. Like
+
+864
+00:29:07,278 --> 00:29:11,679
+like the guy his friend making out with
+
+865
+00:29:09,439 --> 00:29:13,519
+the other guy's girlfriend, but it looks
+
+866
+00:29:11,679 --> 00:29:15,599
+real. Like if you saw this 2 years ago,
+
+867
+00:29:13,519 --> 00:29:17,038
+you'd be like, "Oh, this is like this is
+
+868
+00:29:15,598 --> 00:29:21,278
+insane. This is going to ruin this guy's
+
+869
+00:29:17,038 --> 00:29:23,759
+life." And my argument is basically soon
+
+870
+00:29:21,278 --> 00:29:26,239
+that level of quality will be generated
+
+871
+00:29:23,759 --> 00:29:27,838
+on the fly, right? It won't have to take
+
+872
+00:29:26,239 --> 00:29:29,679
+2 minutes to get generated. And when
+
+873
+00:29:27,838 --> 00:29:32,479
+that happens, you will have digital
+
+874
+00:29:29,679 --> 00:29:34,880
+people. So, we will have a teacher who's
+
+875
+00:29:32,479 --> 00:29:36,399
+just on a screen who looks like a real
+
+876
+00:29:34,880 --> 00:29:38,239
+kindergarten teacher and is just
+
+877
+00:29:36,398 --> 00:29:40,478
+teaching your kids on the screen. And I
+
+878
+00:29:38,239 --> 00:29:42,880
+think when that happens that like all
+
+879
+00:29:40,479 --> 00:29:45,439
+the educational businesses and
+
+880
+00:29:42,880 --> 00:29:47,199
+universities and stuff are in trouble,
+
+881
+00:29:45,439 --> 00:29:48,640
+but I agree, you still need a pl a
+
+882
+00:29:47,199 --> 00:29:50,479
+physical place to send your kids where
+
+883
+00:29:48,640 --> 00:29:52,959
+they're safe to look at that screen.
+
+884
+00:29:50,479 --> 00:29:55,278
+>> My last two were um Have you seen Neco
+
+885
+00:29:52,959 --> 00:29:57,599
+Health?
+
+886
+00:29:55,278 --> 00:29:59,519
+So, Neco Health, I think uh Daniel Ek
+
+887
+00:29:57,598 --> 00:30:01,438
+from Spotify kind of seeded this,
+
+888
+00:29:59,519 --> 00:30:04,078
+created this, started in Europe. It's
+
+889
+00:30:01,439 --> 00:30:06,479
+basically um new age
+
+890
+00:30:04,078 --> 00:30:08,639
+concierge health experience. So, you go
+
+891
+00:30:06,479 --> 00:30:10,640
+in, you have all your scans, you have a
+
+892
+00:30:08,640 --> 00:30:12,959
+a person in there, and
+
+893
+00:30:10,640 --> 00:30:15,119
+um they have like a 100,000 more than
+
+894
+00:30:12,959 --> 00:30:17,038
+100,000 person weight list go into like
+
+895
+00:30:15,118 --> 00:30:18,478
+each physical location they have right
+
+896
+00:30:17,038 --> 00:30:20,000
+now. And then, you know, you're paying
+
+897
+00:30:18,479 --> 00:30:21,679
+tens of thousand dollars for, you know,
+
+898
+00:30:20,000 --> 00:30:23,358
+for I don't know what their pricing is,
+
+899
+00:30:21,679 --> 00:30:25,599
+but I'm saying like I think they're like
+
+900
+00:30:23,358 --> 00:30:27,918
+$500 or something like that, but people
+
+901
+00:30:25,598 --> 00:30:29,918
+will pay for health. Um, you know, the
+
+902
+00:30:27,919 --> 00:30:32,159
+average American is paying thousands of
+
+903
+00:30:29,919 --> 00:30:34,719
+dollars a year. And so I think again
+
+904
+00:30:32,159 --> 00:30:36,880
+physical place using AI to be more
+
+905
+00:30:34,719 --> 00:30:38,318
+efficient, creating a new brand. It's
+
+906
+00:30:36,880 --> 00:30:40,000
+kind of like,
+
+907
+00:30:38,318 --> 00:30:42,318
+you know, the the wave of startup
+
+908
+00:30:40,000 --> 00:30:45,519
+winners in the 2000s were all these like
+
+909
+00:30:42,318 --> 00:30:48,479
+search engines, marketplaces, and social
+
+910
+00:30:45,519 --> 00:30:50,000
+networks. And then in the 2010s it was
+
+911
+00:30:48,479 --> 00:30:52,000
+like mobile. Okay. So then you got these
+
+912
+00:30:50,000 --> 00:30:53,919
+kind of like apps that work, you know,
+
+913
+00:30:52,000 --> 00:30:55,358
+on the go. You would get like, you know,
+
+914
+00:30:53,919 --> 00:30:57,038
+Instagram, you're taking photos around
+
+915
+00:30:55,358 --> 00:30:58,558
+you. Same sort of thing. But then it
+
+916
+00:30:57,038 --> 00:31:01,199
+started to bleed into physical stuff.
+
+917
+00:30:58,558 --> 00:31:03,519
+Uber, order a cab, Airbnb, find a place
+
+918
+00:31:01,199 --> 00:31:05,919
+to stay. And there was these like hybrid
+
+919
+00:31:03,519 --> 00:31:07,118
+digital physical businesses that was
+
+920
+00:31:05,919 --> 00:31:08,319
+different than what we had seen in the
+
+921
+00:31:07,118 --> 00:31:10,078
+past 10 years. And some the
+
+922
+00:31:08,318 --> 00:31:12,398
+entrepreneurs needed to have a flexible
+
+923
+00:31:10,078 --> 00:31:14,398
+mind to move to where the opportunity
+
+924
+00:31:12,398 --> 00:31:16,078
+was, which was like using your phone as
+
+925
+00:31:14,398 --> 00:31:17,358
+a magic wand to make things happen in
+
+926
+00:31:16,078 --> 00:31:18,719
+the real world. You get Door Dash and
+
+927
+00:31:17,358 --> 00:31:21,038
+you get Airbnb and you get Uber and you
+
+928
+00:31:18,719 --> 00:31:23,838
+get all these things. And
+
+929
+00:31:21,038 --> 00:31:26,558
+now it seems like it's this kind of like
+
+930
+00:31:23,838 --> 00:31:29,278
+even even more hardware software almost
+
+931
+00:31:26,558 --> 00:31:30,879
+geographic thing you need to do as an
+
+932
+00:31:29,278 --> 00:31:32,239
+entrepreneur if you really want to win.
+
+933
+00:31:30,880 --> 00:31:34,000
+And it's things like Alpha School, it's
+
+934
+00:31:32,239 --> 00:31:36,000
+things like Neco Health. It's things
+
+935
+00:31:34,000 --> 00:31:38,798
+where you have this component of
+
+936
+00:31:36,000 --> 00:31:40,398
+real life interaction
+
+937
+00:31:38,798 --> 00:31:41,759
+that's made better through technology
+
+938
+00:31:40,398 --> 00:31:44,639
+and AI,
+
+939
+00:31:41,759 --> 00:31:46,640
+that maybe also has like a local or
+
+940
+00:31:44,640 --> 00:31:48,159
+geographic
+
+941
+00:31:46,640 --> 00:31:49,839
+constraint to it where it wouldn't make
+
+942
+00:31:48,159 --> 00:31:51,119
+sense to just, you know, it only makes
+
+943
+00:31:49,838 --> 00:31:52,078
+sense to send your kids to the one
+
+944
+00:31:51,118 --> 00:31:53,598
+that's 5 minutes away.
+
+945
+00:31:52,078 --> 00:31:55,838
+>> You got to go somewhere in a phabotamus
+
+946
+00:31:53,598 --> 00:31:57,838
+test to stab you and you got to go in an
+
+947
+00:31:55,838 --> 00:31:59,118
+MRI machine and all that stuff. I do
+
+948
+00:31:57,838 --> 00:32:00,558
+wonder like,
+
+949
+00:31:59,118 --> 00:32:04,078
+you know, you what you're really talking
+
+950
+00:32:00,558 --> 00:32:06,078
+about is like Chipotle but applied to
+
+951
+00:32:04,078 --> 00:32:08,078
+health clinics or, you know, it's like
+
+952
+00:32:06,078 --> 00:32:10,398
+something that is like going to go in
+
+953
+00:32:08,078 --> 00:32:12,158
+every single city. Uh, you know, maybe
+
+954
+00:32:10,398 --> 00:32:14,000
+maybe dozens of them in every single
+
+955
+00:32:12,159 --> 00:32:15,839
+city. The problem with those businesses
+
+956
+00:32:14,000 --> 00:32:18,078
+is usually that they're just incredibly
+
+957
+00:32:15,838 --> 00:32:20,719
+capital intensive. Like you can start a
+
+958
+00:32:18,078 --> 00:32:22,000
+Chipotle for a million dollars. They can
+
+959
+00:32:20,719 --> 00:32:23,919
+earn a million dollars in the first
+
+960
+00:32:22,000 --> 00:32:27,038
+year. I wonder what the buildout cost
+
+961
+00:32:23,919 --> 00:32:29,519
+for every single Nikico Health facility
+
+962
+00:32:27,038 --> 00:32:31,759
+is and then how many patients they can
+
+963
+00:32:29,519 --> 00:32:34,000
+serve and then how aggressively that can
+
+964
+00:32:31,759 --> 00:32:36,000
+scale at high quality. But I agree those
+
+965
+00:32:34,000 --> 00:32:38,719
+sorts of businesses are great. I think
+
+966
+00:32:36,000 --> 00:32:42,239
+anything like to your point Hampton like
+
+967
+00:32:38,719 --> 00:32:45,199
+anything that is inerson connection um
+
+968
+00:32:42,239 --> 00:32:46,719
+physical activity all that I do go like
+
+969
+00:32:45,199 --> 00:32:48,399
+if all these businesses are getting
+
+970
+00:32:46,719 --> 00:32:50,558
+disrupted like where is all of our money
+
+971
+00:32:48,398 --> 00:32:51,918
+coming from to pay for all these things?
+
+972
+00:32:50,558 --> 00:32:53,598
+But that's a question for another
+
+973
+00:32:51,919 --> 00:32:55,359
+episode.
+
+974
+00:32:53,598 --> 00:32:56,639
+>> Yeah, I do think by the way one more is
+
+975
+00:32:55,358 --> 00:32:57,759
+I think that there are going to be
+
+976
+00:32:56,640 --> 00:33:00,799
+digital
+
+977
+00:32:57,759 --> 00:33:03,358
+first things that work that are not just
+
+978
+00:33:00,798 --> 00:33:04,719
+eaten by anthropic or or chat. So for
+
+979
+00:33:03,358 --> 00:33:07,278
+example, I think video games like you
+
+980
+00:33:04,719 --> 00:33:08,798
+see right now GTA 6 launches, it does
+
+981
+00:33:07,278 --> 00:33:11,519
+three and a half billion dollars or
+
+982
+00:33:08,798 --> 00:33:13,278
+whatever it does in in you know uh first
+
+983
+00:33:11,519 --> 00:33:16,318
+48 hour sales.
+
+984
+00:33:13,278 --> 00:33:17,598
+And that idea of like why is GTA so so
+
+985
+00:33:16,318 --> 00:33:20,479
+amazing? It's this like incredible
+
+986
+00:33:17,598 --> 00:33:22,078
+immersive world that's like you can just
+
+987
+00:33:20,479 --> 00:33:23,919
+get lost in it and you can have so much
+
+988
+00:33:22,078 --> 00:33:26,158
+fun. There's this kind of infinite play
+
+989
+00:33:23,919 --> 00:33:28,479
+mentality with GTA
+
+990
+00:33:26,159 --> 00:33:29,919
+and you're starting to see this where
+
+991
+00:33:28,479 --> 00:33:31,759
+there's now video games where you can
+
+992
+00:33:29,919 --> 00:33:33,439
+talk to the you know the NPCs talk to
+
+993
+00:33:31,759 --> 00:33:35,278
+you just like C TV talk. It's like it's
+
+994
+00:33:33,439 --> 00:33:36,880
+like playing with other humans which
+
+995
+00:33:35,278 --> 00:33:39,118
+opens up a whole new
+
+996
+00:33:36,880 --> 00:33:41,439
+world a new genre of video games that's
+
+997
+00:33:39,118 --> 00:33:43,198
+possible like these kind of like um the
+
+998
+00:33:41,439 --> 00:33:45,199
+map is generated as you play. It's
+
+999
+00:33:43,199 --> 00:33:46,719
+personalized to you. the AI
+
+1000
+00:33:45,199 --> 00:33:48,318
+characters feel like you're playing
+
+1001
+00:33:46,719 --> 00:33:49,919
+multiplayer with friends, but you're not
+
+1002
+00:33:48,318 --> 00:33:50,879
+playing with friends. And it solves this
+
+1003
+00:33:49,919 --> 00:33:52,640
+problem of not having your friends
+
+1004
+00:33:50,880 --> 00:33:54,239
+online at the same time. And I think
+
+1005
+00:33:52,640 --> 00:33:57,199
+that those experiences are going to be
+
+1006
+00:33:54,239 --> 00:33:58,798
+built by artists and creators more than
+
+1007
+00:33:57,199 --> 00:34:01,119
+uh I don't think the big labs are going
+
+1008
+00:33:58,798 --> 00:34:03,759
+to be the ones who are creating the next
+
+1009
+00:34:01,118 --> 00:34:06,558
+hit video games is is my guess.
+
+1010
+00:34:03,759 --> 00:34:08,000
+>> I think I I don't know about that. Um I
+
+1011
+00:34:06,558 --> 00:34:09,679
+think like you know it might be like
+
+1012
+00:34:08,000 --> 00:34:12,157
+Snow White. You know, Snow White, I
+
+1013
+00:34:09,679 --> 00:34:14,157
+think, was all handdrawn, every single
+
+1014
+00:34:12,157 --> 00:34:15,519
+cell. And then you look at like Beauty
+
+1015
+00:34:14,157 --> 00:34:17,039
+and the Beast, and it was like, you
+
+1016
+00:34:15,519 --> 00:34:18,398
+know, the computer fills in the
+
+1017
+00:34:17,039 --> 00:34:20,398
+background and does some of the
+
+1018
+00:34:18,398 --> 00:34:22,559
+animation. And then finally, in Pixar,
+
+1019
+00:34:20,398 --> 00:34:25,519
+it's like all digitally generated, but
+
+1020
+00:34:22,559 --> 00:34:27,599
+it's still artists defining what's
+
+1021
+00:34:25,519 --> 00:34:28,320
+happening. I agree that there will still
+
+1022
+00:34:27,599 --> 00:34:29,358
+be
+
+1023
+00:34:28,320 --> 00:34:31,679
+humans
+
+1024
+00:34:29,358 --> 00:34:33,839
+giving the feedback on what they enjoy
+
+1025
+00:34:31,679 --> 00:34:35,599
+and adding taste into the system and
+
+1026
+00:34:33,838 --> 00:34:38,478
+stuff, but like have you seen some of
+
+1027
+00:34:35,599 --> 00:34:40,719
+the Google world models they have? Like
+
+1028
+00:34:38,478 --> 00:34:42,239
+it it will literally it is this already.
+
+1029
+00:34:40,719 --> 00:34:44,637
+They've kind of created this infinite
+
+1030
+00:34:42,239 --> 00:34:46,157
+world that is all of Google Maps and all
+
+1031
+00:34:44,637 --> 00:34:49,679
+of Google Street View and you can walk
+
+1032
+00:34:46,157 --> 00:34:51,039
+around in it. And and I I just I just
+
+1033
+00:34:49,679 --> 00:34:53,117
+don't know.
+
+1034
+00:34:51,039 --> 00:34:55,117
+I I wonder right now if you said, "Okay,
+
+1035
+00:34:53,117 --> 00:34:57,679
+I'm going to take $20 million of
+
+1036
+00:34:55,117 --> 00:34:58,478
+credits. I'm going to
+
+1037
+00:34:57,679 --> 00:35:00,800
+um
+
+1038
+00:34:58,478 --> 00:35:01,678
+study GTA and what what people love
+
+1039
+00:35:00,800 --> 00:35:02,560
+about it
+
+1040
+00:35:01,679 --> 00:35:04,800
+and
+
+1041
+00:35:02,559 --> 00:35:06,398
+I'm going to create a world uh and go
+
+1042
+00:35:04,800 --> 00:35:08,560
+off and create a world, you know, go and
+
+1043
+00:35:06,398 --> 00:35:10,398
+think for two months and and build it
+
+1044
+00:35:08,559 --> 00:35:12,078
+out. I wonder what the result would be."
+
+1045
+00:35:10,398 --> 00:35:13,598
+And it would probably be kind of sloppy
+
+1046
+00:35:12,079 --> 00:35:15,599
+right now, but I bet in a year it would
+
+1047
+00:35:13,599 --> 00:35:17,760
+be pretty damn good. But that but that's
+
+1048
+00:35:15,599 --> 00:35:19,119
+what I'm saying. I'm saying it it fits
+
+1049
+00:35:17,760 --> 00:35:20,800
+the criteria of
+
+1050
+00:35:19,119 --> 00:35:23,599
+the business gets better as the models
+
+1051
+00:35:20,800 --> 00:35:25,439
+get better. The the the video game
+
+1052
+00:35:23,599 --> 00:35:26,159
+studio business will get better as the
+
+1053
+00:35:25,438 --> 00:35:28,319
+models get better.
+
+1054
+00:35:26,159 --> 00:35:31,280
+>> Oh, okay. So, that's our new bet. So, I
+
+1055
+00:35:28,320 --> 00:35:32,239
+would argue like GTA is one of the last,
+
+1056
+00:35:31,280 --> 00:35:34,159
+um, that's probably one [clears throat]
+
+1057
+00:35:32,239 --> 00:35:36,159
+of the last big
+
+1058
+00:35:34,159 --> 00:35:38,479
+franchises like that that's going to
+
+1059
+00:35:36,159 --> 00:35:40,959
+actually make money, because I think in
+
+1060
+00:35:38,478 --> 00:35:43,118
+the future um, now know maybe, maybe
+
+1061
+00:35:40,958 --> 00:35:45,598
+they will be able to use the GTA license
+
+1062
+00:35:43,119 --> 00:35:47,199
+and spend a lot less money to build GTA.
+
+1063
+00:35:45,599 --> 00:35:47,599
+Is it GTA 6
+
+1064
+00:35:47,199 --> 00:35:48,639
+right now?
+
+1065
+00:35:47,599 --> 00:35:50,800
+>> That's what's out now. Yeah.
+
+1066
+00:35:48,639 --> 00:35:53,358
+>> So, maybe they'll build GTA 7
+
+1067
+00:35:50,800 --> 00:35:54,479
+a lot cheaper and still make billions of
+
+1068
+00:35:53,358 --> 00:35:56,398
+dollars because people love the
+
+1069
+00:35:54,478 --> 00:35:59,519
+franchise or whatever. But I think the
+
+1070
+00:35:56,398 --> 00:36:01,199
+era of big huge video game studios with
+
+1071
+00:35:59,519 --> 00:36:02,559
+thousands and thousands of people or
+
+1072
+00:36:01,199 --> 00:36:03,599
+tens of thousands of people. I think
+
+1073
+00:36:02,559 --> 00:36:05,918
+those
+
+1074
+00:36:03,599 --> 00:36:08,000
+popular video games made by companies.
+
+1075
+00:36:05,918 --> 00:36:10,158
+>> I'm saying, will there be
+
+1076
+00:36:08,000 --> 00:36:11,838
+20 more things like GTA? Like more
+
+1077
+00:36:10,159 --> 00:36:13,039
+options? Like, you know, maybe GTA is
+
+1078
+00:36:11,838 --> 00:36:15,199
+great for for a lot of people, right?
+
+1079
+00:36:13,039 --> 00:36:17,279
+It's a, you know, common denominator
+
+1080
+00:36:15,199 --> 00:36:19,519
+type of thing. But me personally, like,
+
+1081
+00:36:17,280 --> 00:36:22,879
+what if I want, you know, some variant
+
+1082
+00:36:19,519 --> 00:36:24,639
+of a GTA like game that is different in
+
+1083
+00:36:22,878 --> 00:36:26,319
+these five ways? Well, there's no studio
+
+1084
+00:36:24,639 --> 00:36:28,079
+that can afford to build a, you know,
+
+1085
+00:36:26,320 --> 00:36:29,919
+the variance of GTA.
+
+1086
+00:36:28,079 --> 00:36:32,399
+If AI is this good, we're going to get
+
+1087
+00:36:29,918 --> 00:36:35,039
+way more games. And I think video games
+
+1088
+00:36:32,398 --> 00:36:37,759
+is going to be an industry that gets
+
+1089
+00:36:35,039 --> 00:36:39,438
+better and more lucrative to be in,
+
+1090
+00:36:37,760 --> 00:36:41,199
+because you're going to have
+
+1091
+00:36:39,438 --> 00:36:42,799
+people with a point of view of what the
+
+1092
+00:36:41,199 --> 00:36:45,199
+fun game would be, who create a brand
+
+1093
+00:36:42,800 --> 00:36:46,800
+and a and a a set of constraints that
+
+1094
+00:36:45,199 --> 00:36:48,239
+make the game fun
+
+1095
+00:36:46,800 --> 00:36:49,599
+that are able to do it cheaper. Maybe
+
+1096
+00:36:48,239 --> 00:36:50,878
+those people couldn't even build video
+
+1097
+00:36:49,599 --> 00:36:53,199
+games before cuz they're just non-code,
+
+1098
+00:36:50,878 --> 00:36:54,559
+nontechnical, non, you know, whatever.
+
+1099
+00:36:53,199 --> 00:36:55,918
+um or they're able to start out by
+
+1100
+00:36:54,559 --> 00:36:57,438
+tinkering in their garage and it gets
+
+1101
+00:36:55,918 --> 00:36:59,279
+popular and then boom and then they can
+
+1102
+00:36:57,438 --> 00:37:02,239
+build the company around it. Um I think
+
+1103
+00:36:59,280 --> 00:37:04,959
+that's the type of business that can
+
+1104
+00:37:02,239 --> 00:37:07,438
+work and survive and make money. But the
+
+1105
+00:37:04,958 --> 00:37:09,279
+the question is like is it
+
+1106
+00:37:07,438 --> 00:37:10,638
+is that category
+
+1107
+00:37:09,280 --> 00:37:12,800
+going to
+
+1108
+00:37:10,639 --> 00:37:14,399
+be a good category to be in? Because
+
+1109
+00:37:12,800 --> 00:37:16,959
+what you're talking about is
+
+1110
+00:37:14,398 --> 00:37:19,199
+some let's say that like right now 100
+
+1111
+00:37:16,958 --> 00:37:20,878
+GTA style video games can be produced in
+
+1112
+00:37:19,199 --> 00:37:23,599
+a year. in
+
+1113
+00:37:20,878 --> 00:37:25,358
+five years that might be um a hundred
+
+1114
+00:37:23,599 --> 00:37:27,439
+thousand, right? Every eight-year-old's
+
+1115
+00:37:25,358 --> 00:37:28,799
+building their own GTA or video game or
+
+1116
+00:37:27,438 --> 00:37:30,799
+whatever it is.
+
+1117
+00:37:28,800 --> 00:37:32,479
+Now, obviously, a few people are going
+
+1118
+00:37:30,800 --> 00:37:34,639
+to hit it big, right? Everyone's going
+
+1119
+00:37:32,478 --> 00:37:36,799
+to talk about, "Oh my god, if you played
+
+1120
+00:37:34,639 --> 00:37:38,559
+Sean's video game, it's unreal and Shawn
+
+1121
+00:37:36,800 --> 00:37:41,599
+will make a billion dollars or whatever
+
+1122
+00:37:38,559 --> 00:37:43,358
+it is." But I don't think on average the
+
+1123
+00:37:41,599 --> 00:37:45,679
+average if most video games, if there's
+
+1124
+00:37:43,358 --> 00:37:48,478
+a hundred video games, on average they
+
+1125
+00:37:45,679 --> 00:37:50,559
+make a billion dollars each.
+
+1126
+00:37:48,478 --> 00:37:52,878
+There there are very few categories
+
+1127
+00:37:50,559 --> 00:37:55,358
+where the average does really well,
+
+1128
+00:37:52,878 --> 00:37:57,598
+>> right? Yeah. Podcasts, venture capital,
+
+1129
+00:37:55,358 --> 00:37:59,438
+you know, private equity, where does the
+
+1130
+00:37:57,599 --> 00:38:01,519
+average of anything do really well,
+
+1131
+00:37:59,438 --> 00:38:03,358
+right? So, I think it's always that the,
+
+1132
+00:38:01,519 --> 00:38:04,719
+you know, these things gets they get
+
+1133
+00:38:03,358 --> 00:38:06,239
+very popular, or that, you know, once
+
+1134
+00:38:04,719 --> 00:38:07,760
+you can win in a category, a lot of
+
+1135
+00:38:06,239 --> 00:38:09,438
+people flood in and it becomes a sort of
+
+1136
+00:38:07,760 --> 00:38:12,079
+power law, you know, a stack of power
+
+1137
+00:38:09,438 --> 00:38:14,958
+laws where, you know, Rogan makes more
+
+1138
+00:38:12,079 --> 00:38:16,639
+than the next, then, then all of us, but
+
+1139
+00:38:14,958 --> 00:38:17,918
+then the top, you know, 200 make more
+
+1140
+00:38:16,639 --> 00:38:20,719
+than the, you know, and there's these
+
+1141
+00:38:17,918 --> 00:38:22,398
+like concentric circles of success. I
+
+1142
+00:38:20,719 --> 00:38:25,119
+wonder if we're thinking about it like
+
+1143
+00:38:22,398 --> 00:38:27,039
+um movies and Blockbuster, right? Where
+
+1144
+00:38:25,119 --> 00:38:28,399
+it's like right now we're in Blockbuster
+
+1145
+00:38:27,039 --> 00:38:30,878
+mode where it's like yeah, you still go
+
+1146
+00:38:28,398 --> 00:38:32,478
+to the movie store and you you find a
+
+1147
+00:38:30,878 --> 00:38:34,559
+movie and there's anyone that's in the
+
+1148
+00:38:32,478 --> 00:38:36,239
+movie store can can get discovered or
+
+1149
+00:38:34,559 --> 00:38:38,398
+whatever. And what we're really talking
+
+1150
+00:38:36,239 --> 00:38:40,320
+about is a world where you know you're
+
+1151
+00:38:38,398 --> 00:38:42,878
+playing a video game and it just gets
+
+1152
+00:38:40,320 --> 00:38:46,000
+generate. You're talking to the video
+
+1153
+00:38:42,878 --> 00:38:48,078
+game or you're giving feedback and it
+
+1154
+00:38:46,000 --> 00:38:50,079
+just iterates and becomes something new
+
+1155
+00:38:48,079 --> 00:38:53,119
+like this. This may be a new category
+
+1156
+00:38:50,079 --> 00:38:55,439
+where you don't download a video game.
+
+1157
+00:38:53,119 --> 00:38:57,519
+The video game just becomes or the TV
+
+1158
+00:38:55,438 --> 00:39:00,078
+show you're watching just becomes
+
+1159
+00:38:57,519 --> 00:39:02,239
+whatever stimulates your dopamine in the
+
+1160
+00:39:00,079 --> 00:39:04,879
+best possible way for you. And I think
+
+1161
+00:39:02,239 --> 00:39:06,800
+that that's just like a it's it's impo
+
+1162
+00:39:04,878 --> 00:39:09,598
+almost impossible to contemplate because
+
+1163
+00:39:06,800 --> 00:39:11,359
+it seems so sci-fi. But but seeing some
+
+1164
+00:39:09,599 --> 00:39:14,239
+of these video models and how things are
+
+1165
+00:39:11,358 --> 00:39:16,639
+evolving like I can see a world where
+
+1166
+00:39:14,239 --> 00:39:19,119
+things are just generated just like the
+
+1167
+00:39:16,639 --> 00:39:20,719
+software aluminum example where they're
+
+1168
+00:39:19,119 --> 00:39:23,519
+just generated magically for us
+
+1169
+00:39:20,719 --> 00:39:25,918
+immediately. Um but anyway I'm with you
+
+1170
+00:39:23,519 --> 00:39:28,559
+like I think now is the best time to be
+
+1171
+00:39:25,918 --> 00:39:30,719
+a filmmaker, a creator, a writer, any of
+
+1172
+00:39:28,559 --> 00:39:32,719
+these things because suddenly all the
+
+1173
+00:39:30,719 --> 00:39:34,239
+confusion and cost is just taken out of
+
+1174
+00:39:32,719 --> 00:39:35,679
+them.
+
+1175
+00:39:34,239 --> 00:39:36,800
+>> All right let's go to a different topic.
+
+1176
+00:39:35,679 --> 00:39:38,639
+I want to
+
+1177
+00:39:36,800 --> 00:39:40,159
+Andrew, you sent all this all this stuff
+
+1178
+00:39:38,639 --> 00:39:41,199
+that is it's actually all really
+
+1179
+00:39:40,159 --> 00:39:42,479
+interesting. Sean, do you have a
+
+1180
+00:39:41,199 --> 00:39:42,959
+preference on which one you want to go
+
+1181
+00:39:42,478 --> 00:39:44,000
+with?
+
+1182
+00:39:42,958 --> 00:39:46,078
+>> I've heard a lot of your stories before.
+
+1183
+00:39:44,000 --> 00:39:48,000
+One I didn't know was you said you said
+
+1184
+00:39:46,079 --> 00:39:49,679
+something very interesting. So you said
+
+1185
+00:39:48,000 --> 00:39:51,039
+you cold called Warren Buffett
+
+1186
+00:39:49,679 --> 00:39:53,119
+essentially you got Warren's Buffett I
+
+1187
+00:39:51,039 --> 00:39:54,559
+think from somebody else and with no
+
+1188
+00:39:53,119 --> 00:39:56,959
+time to prepare it's like call your
+
+1189
+00:39:54,559 --> 00:39:58,478
+hero. And you said something about how
+
+1190
+00:39:56,958 --> 00:40:00,398
+Warren Buffett asked you a lot of
+
+1191
+00:39:58,478 --> 00:40:02,559
+questions which you and I have both
+
+1192
+00:40:00,398 --> 00:40:04,078
+talked about how rare it is when when
+
+1193
+00:40:02,559 --> 00:40:06,000
+you meet these sort of super successful
+
+1194
+00:40:04,079 --> 00:40:07,919
+billionaires. It's a convers. It's a
+
+1195
+00:40:06,000 --> 00:40:08,958
+very one-way one-sided conversation. Can
+
+1196
+00:40:07,918 --> 00:40:10,958
+you tell the story?
+
+1197
+00:40:08,958 --> 00:40:13,118
+>> Yeah. I was just sitting with um your
+
+1198
+00:40:10,958 --> 00:40:14,319
+business partner Ben actually in Austin
+
+1199
+00:40:13,119 --> 00:40:15,679
+talking about this because I feel like
+
+1200
+00:40:14,320 --> 00:40:18,159
+you guys have been on this journey that
+
+1201
+00:40:15,679 --> 00:40:19,599
+Chris and I were on 5 years ago of okay,
+
+1202
+00:40:18,159 --> 00:40:21,358
+I want to go meet all my heroes. I want
+
+1203
+00:40:19,599 --> 00:40:22,800
+to meet all the billionaires. And one of
+
+1204
+00:40:21,358 --> 00:40:25,438
+the things you realize when you meet all
+
+1205
+00:40:22,800 --> 00:40:27,599
+these super successful people is they
+
+1206
+00:40:25,438 --> 00:40:30,000
+have a talk track. And so you sit down
+
+1207
+00:40:27,599 --> 00:40:31,439
+with them and they start talking and you
+
+1208
+00:40:30,000 --> 00:40:32,958
+know, you ask them questions, but
+
+1209
+00:40:31,438 --> 00:40:35,279
+usually it's a one-way street. They
+
+1210
+00:40:32,958 --> 00:40:36,878
+don't ask you anything. I would compare
+
+1211
+00:40:35,280 --> 00:40:38,800
+it a little bit to
+
+1212
+00:40:36,878 --> 00:40:41,118
+talking to a professional athlete
+
+1213
+00:40:38,800 --> 00:40:42,639
+actually. Like they have a professional
+
+1214
+00:40:41,119 --> 00:40:44,479
+athlete. If you talk to Michael Phelps
+
+1215
+00:40:42,639 --> 00:40:46,079
+about swimming, they're incredibly
+
+1216
+00:40:44,478 --> 00:40:48,638
+interesting, but that's all they can
+
+1217
+00:40:46,079 --> 00:40:50,320
+talk about. And um and most of these
+
+1218
+00:40:48,639 --> 00:40:51,919
+guys don't have any EQ.
+
+1219
+00:40:50,320 --> 00:40:55,599
+And one of the things that shocked me
+
+1220
+00:40:51,918 --> 00:40:59,279
+about Buffett was that he actually has
+
+1221
+00:40:55,599 --> 00:41:01,280
+EQ. And I struggled to even ask him
+
+1222
+00:40:59,280 --> 00:41:03,679
+anything. When I got off the phone with
+
+1223
+00:41:01,280 --> 00:41:05,280
+him, I hung up and I went, "What did I
+
+1224
+00:41:03,679 --> 00:41:06,959
+learn?" I don't think I I don't know
+
+1225
+00:41:05,280 --> 00:41:08,959
+that I learned anything. He just asked
+
+1226
+00:41:06,958 --> 00:41:11,039
+me everything. He got everything out of
+
+1227
+00:41:08,958 --> 00:41:13,438
+my head. And ba, basically what happened
+
+1228
+00:41:11,039 --> 00:41:15,759
+was in 2021,
+
+1229
+00:41:13,438 --> 00:41:17,519
+I was on the phone with Bill Aman and I
+
+1230
+00:41:15,760 --> 00:41:20,560
+was asking him about philanthropy and he
+
+1231
+00:41:17,519 --> 00:41:21,838
+goes, "Um, hey, I got to go, but um you
+
+1232
+00:41:20,559 --> 00:41:24,000
+know, you should really sign the giving
+
+1233
+00:41:21,838 --> 00:41:26,239
+pledge. Um, I just sent you an email."
+
+1234
+00:41:24,000 --> 00:41:29,280
+And then he click hangs up and I look at
+
+1235
+00:41:26,239 --> 00:41:31,438
+my email and it's an email to Bill Gates
+
+1236
+00:41:29,280 --> 00:41:32,959
+and Warren Buffett and it says, "Hey,
+
+1237
+00:41:31,438 --> 00:41:35,598
+um, Andrew should sign the giving
+
+1238
+00:41:32,958 --> 00:41:37,358
+pledge." And then shortly after Warren
+
+1239
+00:41:35,599 --> 00:41:39,359
+Buffett's assistant emails and says,
+
+1240
+00:41:37,358 --> 00:41:41,279
+"Hey, Warren's free. He's just in the
+
+1241
+00:41:39,358 --> 00:41:43,598
+office this morning. Give him a call."
+
+1242
+00:41:41,280 --> 00:41:45,119
+And so I'm just like, "This is insane."
+
+1243
+00:41:43,599 --> 00:41:47,439
+Like, cannot believe what's happening
+
+1244
+00:41:45,119 --> 00:41:49,039
+right now. And I call him up. And at
+
+1245
+00:41:47,438 --> 00:41:51,838
+this point, I've already met Charlie
+
+1246
+00:41:49,039 --> 00:41:54,639
+Munger quite a bit. And Charlie Munger,
+
+1247
+00:41:51,838 --> 00:41:56,799
+he's like, the way I put it is like
+
+1248
+00:41:54,639 --> 00:41:58,159
+Warren Buffett is like 12 bar blues,
+
+1249
+00:41:56,800 --> 00:41:59,919
+right? You kind of know what he's gonna
+
+1250
+00:41:58,159 --> 00:42:01,358
+say. He he says a lot of the same things
+
+1251
+00:41:59,918 --> 00:42:03,918
+over and over and over again if you've
+
+1252
+00:42:01,358 --> 00:42:07,279
+heard him speak. And Charlie Mer
+
+1253
+00:42:03,918 --> 00:42:10,239
+was like uh crazy jazz. He would just
+
+1254
+00:42:07,280 --> 00:42:12,079
+say random insane things. You know,
+
+1255
+00:42:10,239 --> 00:42:13,599
+you'd bring up some, you know, you say,
+
+1256
+00:42:12,079 --> 00:42:16,318
+"What do you think about ex person?" And
+
+1257
+00:42:13,599 --> 00:42:18,239
+he'd say, "He's an absolute piece of
+
+1258
+00:42:16,318 --> 00:42:21,358
+[ __ ] You know, he just he'd just be
+
+1259
+00:42:18,239 --> 00:42:23,838
+real about stuff. But he also had no EQ.
+
+1260
+00:42:21,358 --> 00:42:26,078
+He was a one-way street. He, in fact, I
+
+1261
+00:42:23,838 --> 00:42:28,159
+would say he's probably on the spectrum.
+
+1262
+00:42:26,079 --> 00:42:30,000
+And the only way for him to know
+
+1263
+00:42:28,159 --> 00:42:31,679
+anything about you was to write him
+
+1264
+00:42:30,000 --> 00:42:33,519
+letters. So Chris and I would always
+
+1265
+00:42:31,679 --> 00:42:34,800
+write him a letter before we'd go. And
+
+1266
+00:42:33,519 --> 00:42:36,079
+he would he would always remember all
+
+1267
+00:42:34,800 --> 00:42:37,760
+the details in the letter, but he'd
+
+1268
+00:42:36,079 --> 00:42:39,839
+never think to ask us any questions.
+
+1269
+00:42:37,760 --> 00:42:41,599
+>> Well, he's notoriously kind of a I think
+
+1270
+00:42:39,838 --> 00:42:42,958
+like he made jokes about how his wives
+
+1271
+00:42:41,599 --> 00:42:45,199
+like always disliked him. I mean, he
+
+1272
+00:42:42,958 --> 00:42:47,118
+he's not like the most
+
+1273
+00:42:45,199 --> 00:42:48,959
+easy to get along with person. I think
+
+1274
+00:42:47,119 --> 00:42:51,280
+that's kind of a shick. Yeah, [snorts]
+
+1275
+00:42:48,958 --> 00:42:53,598
+for sure. I think um he got he said the
+
+1276
+00:42:51,280 --> 00:42:54,959
+things Buffett felt but uh wasn't
+
+1277
+00:42:53,599 --> 00:42:56,639
+comfortable sharing.
+
+1278
+00:42:54,958 --> 00:42:58,478
+>> Are you saying he was just is it just
+
+1279
+00:42:56,639 --> 00:43:00,079
+that he was more unfiltered? That's why
+
+1280
+00:42:58,478 --> 00:43:02,398
+he's like jazz or was he more of a
+
+1281
+00:43:00,079 --> 00:43:03,679
+polymath and that he just knew different
+
+1282
+00:43:02,398 --> 00:43:05,199
+things from different things and so he
+
+1283
+00:43:03,679 --> 00:43:06,159
+could take one idea and end up in a
+
+1284
+00:43:05,199 --> 00:43:07,599
+totally different place.
+
+1285
+00:43:06,159 --> 00:43:09,679
+>> Totally. I mean he was a he was a
+
+1286
+00:43:07,599 --> 00:43:12,318
+fascinating guy. I remember one time
+
+1287
+00:43:09,679 --> 00:43:14,239
+Chris and I went and um you know he had
+
+1288
+00:43:12,318 --> 00:43:16,159
+this huge library. So his assistant
+
+1289
+00:43:14,239 --> 00:43:18,398
+brings us into this library filled with
+
+1290
+00:43:16,159 --> 00:43:20,318
+books and he's sitting under this really
+
+1291
+00:43:18,398 --> 00:43:22,318
+bright light and he's he's drawing
+
+1292
+00:43:20,318 --> 00:43:24,000
+something and we're like, "Oh, Charlie,
+
+1293
+00:43:22,318 --> 00:43:26,559
+what are you working on?" And he's he's
+
+1294
+00:43:24,000 --> 00:43:30,239
+talking about he goes, "I own this strip
+
+1295
+00:43:26,559 --> 00:43:32,239
+mall and I'm building uh an upstairs
+
+1296
+00:43:30,239 --> 00:43:34,559
+restaurant and upstairs restaurants
+
+1297
+00:43:32,239 --> 00:43:37,119
+always fail." And so I'm trying to
+
+1298
+00:43:34,559 --> 00:43:39,759
+architect the the perfect upstairs
+
+1299
+00:43:37,119 --> 00:43:41,439
+restaurant that will not fail. And he's
+
+1300
+00:43:39,760 --> 00:43:44,000
+drafting, you know, he he loved
+
+1301
+00:43:41,438 --> 00:43:46,158
+architecture. Uh and in fact his house
+
+1302
+00:43:44,000 --> 00:43:49,838
+he designed his entire house. So he was
+
+1303
+00:43:46,159 --> 00:43:52,079
+a very broad interesting um guy very he
+
+1304
+00:43:49,838 --> 00:43:54,958
+he read everything basically.
+
+1305
+00:43:52,079 --> 00:43:57,039
+>> Well and he he was a genius. He knew he
+
+1306
+00:43:54,958 --> 00:43:58,158
+was a genius and he did something and
+
+1307
+00:43:57,039 --> 00:43:59,358
+Buffett was the same way. He was a
+
+1308
+00:43:58,159 --> 00:44:00,959
+genius. He knew he was a genius except
+
+1309
+00:43:59,358 --> 00:44:03,838
+what they differed was Buffett didn't
+
+1310
+00:44:00,958 --> 00:44:05,039
+act like one and Mer did like he
+
+1311
+00:44:03,838 --> 00:44:07,679
+let everyone know.
+
+1312
+00:44:05,039 --> 00:44:09,519
+>> Yeah. Yeah. His favorite line is um uh
+
+1313
+00:44:07,679 --> 00:44:10,239
+oh what is it? It's so good. It's like
+
+1314
+00:44:09,519 --> 00:44:12,639
+um
+
+1315
+00:44:10,239 --> 00:44:15,119
+if you're debating with someone, you say
+
+1316
+00:44:12,639 --> 00:44:17,519
+uh you you'll come around because
+
+1317
+00:44:15,119 --> 00:44:19,358
+um you're smart and I'm right. You know,
+
+1318
+00:44:17,519 --> 00:44:21,519
+that's kind of his that's kind of his
+
+1319
+00:44:19,358 --> 00:44:23,519
+vibe, right? He's pretty pretty blunt
+
+1320
+00:44:21,519 --> 00:44:25,358
+and opinionated.
+
+1321
+00:44:23,519 --> 00:44:26,000
+>> I had a guy recently with a great one.
+
+1322
+00:44:25,358 --> 00:44:27,918
+He goes,
+
+1323
+00:44:26,000 --> 00:44:30,465
+>> "You're a really smart guy. I suggest
+
+1324
+00:44:27,918 --> 00:44:32,638
+you don't be ignorant about this."
+
+1325
+00:44:30,465 --> 00:44:34,000
+[laughter] I was like, "Whoa, that was I
+
+1326
+00:44:32,639 --> 00:44:35,439
+don't know what just happened, but I
+
+1327
+00:44:34,000 --> 00:44:37,838
+think you win."
+
+1328
+00:44:35,438 --> 00:44:39,039
+>> That's awesome. And uh what year was
+
+1329
+00:44:37,838 --> 00:44:40,719
+that when you talked to him?
+
+1330
+00:44:39,039 --> 00:44:42,159
+>> Uh 2021.
+
+1331
+00:44:40,719 --> 00:44:43,760
+>> So you're kind of taking two different
+
+1332
+00:44:42,159 --> 00:44:45,599
+you're talking out two different sides
+
+1333
+00:44:43,760 --> 00:44:47,520
+of your mouth because you're sort of
+
+1334
+00:44:45,599 --> 00:44:49,119
+implying that Buffett's a great guy to
+
+1335
+00:44:47,519 --> 00:44:51,438
+learn from this and that get advice
+
+1336
+00:44:49,119 --> 00:44:53,199
+from. But then on here you said don't
+
+1337
+00:44:51,438 --> 00:44:55,279
+listen to advice. Some of the worst
+
+1338
+00:44:53,199 --> 00:44:56,800
+decisions of all time have been from
+
+1339
+00:44:55,280 --> 00:44:58,879
+when I've listened to older more
+
+1340
+00:44:56,800 --> 00:45:00,399
+experienced entrepreneurs.
+
+1341
+00:44:58,878 --> 00:45:02,639
+For example, they say here's the numbers
+
+1342
+00:45:00,398 --> 00:45:05,199
+I use to win the lottery. They rarely
+
+1343
+00:45:02,639 --> 00:45:06,079
+give context and the experience is often
+
+1344
+00:45:05,199 --> 00:45:08,878
+outdated.
+
+1345
+00:45:06,079 --> 00:45:11,919
+>> Yeah. So, um I've lost huge sums of
+
+1346
+00:45:08,878 --> 00:45:15,519
+money listening to advice. Problem is
+
+1347
+00:45:11,918 --> 00:45:17,358
+that everybody um a everyone has a bias
+
+1348
+00:45:15,519 --> 00:45:20,079
+and everybody has
+
+1349
+00:45:17,358 --> 00:45:22,398
+um has incentives that will work against
+
+1350
+00:45:20,079 --> 00:45:24,560
+you and they have their own context. So,
+
+1351
+00:45:22,398 --> 00:45:26,559
+if you go to a an older
+
+1352
+00:45:24,559 --> 00:45:28,799
+uh mentor or something like that, their
+
+1353
+00:45:26,559 --> 00:45:30,478
+advice is from when they were running a
+
+1354
+00:45:28,800 --> 00:45:32,399
+business of your scale and now they're
+
+1355
+00:45:30,478 --> 00:45:33,598
+at a at a totally different scale. And
+
+1356
+00:45:32,398 --> 00:45:36,318
+so, it's a little bit like going to
+
+1357
+00:45:33,599 --> 00:45:38,239
+someone who's a SAS entrepreneur in 2010
+
+1358
+00:45:36,318 --> 00:45:40,398
+and being like, give me your marketing
+
+1359
+00:45:38,239 --> 00:45:42,478
+playbook today, right? Obviously, that
+
+1360
+00:45:40,398 --> 00:45:44,318
+will not work. And then on top of that,
+
+1361
+00:45:42,478 --> 00:45:46,318
+you got to remember the people you go to
+
+1362
+00:45:44,318 --> 00:45:47,519
+for advice. Uh, you know, you might go
+
+1363
+00:45:46,318 --> 00:45:49,358
+to like a VC
+
+1364
+00:45:47,519 --> 00:45:51,838
+and a VC is looking at you and going,
+
+1365
+00:45:49,358 --> 00:45:54,478
+"Okay, you're one of 20 bets and you're
+
+1366
+00:45:51,838 --> 00:45:55,838
+either a zero or 1 billion outcome and
+
+1367
+00:45:54,478 --> 00:45:57,838
+all I care about is billion dollar
+
+1368
+00:45:55,838 --> 00:46:00,398
+outcomes." So the VC is always going to
+
+1369
+00:45:57,838 --> 00:46:02,318
+say, "Grow at all costs." Uh, maybe
+
+1370
+00:46:00,398 --> 00:46:04,478
+you're a public company and you have
+
+1371
+00:46:02,318 --> 00:46:06,000
+board members who are independent. They
+
+1372
+00:46:04,478 --> 00:46:07,918
+just are going in their head, I don't
+
+1373
+00:46:06,000 --> 00:46:09,679
+want to get sued. So, all their advice
+
+1374
+00:46:07,918 --> 00:46:11,759
+is going to be through the lens of not
+
+1375
+00:46:09,679 --> 00:46:12,800
+wanting to get sued. Or maybe you've got
+
+1376
+00:46:11,760 --> 00:46:14,079
+like a
+
+1377
+00:46:12,800 --> 00:46:15,679
+you could have a co-founder who's
+
+1378
+00:46:14,079 --> 00:46:17,439
+already rich. I've see this all the time
+
+1379
+00:46:15,679 --> 00:46:20,559
+where you've got two people start a
+
+1380
+00:46:17,438 --> 00:46:22,398
+business. One, it's like they're they ha
+
+1381
+00:46:20,559 --> 00:46:23,918
+it's all or nothing. They have to pull
+
+1382
+00:46:22,398 --> 00:46:25,519
+it off. It's the first money they've
+
+1383
+00:46:23,918 --> 00:46:27,039
+ever made. And then you've got another
+
+1384
+00:46:25,519 --> 00:46:28,639
+co-founder who's kind of like, "Oh yeah,
+
+1385
+00:46:27,039 --> 00:46:30,478
+this is like one of five things I'm
+
+1386
+00:46:28,639 --> 00:46:32,719
+doing or I'm already rich or whatever it
+
+1387
+00:46:30,478 --> 00:46:34,718
+is." We took a business called We
+
+1388
+00:46:32,719 --> 00:46:35,918
+Commerce Public. It was a spin out of
+
+1389
+00:46:34,719 --> 00:46:37,838
+Tiny
+
+1390
+00:46:35,918 --> 00:46:40,078
+um in 2021
+
+1391
+00:46:37,838 --> 00:46:41,679
+and it was our first time ever doing a
+
+1392
+00:46:40,079 --> 00:46:42,399
+public company.
+
+1393
+00:46:41,679 --> 00:46:44,479
+We
+
+1394
+00:46:42,398 --> 00:46:46,478
+we bought the business or the businesses
+
+1395
+00:46:44,478 --> 00:46:47,598
+that were within it for about $25
+
+1396
+00:46:46,478 --> 00:46:50,559
+million
+
+1397
+00:46:47,599 --> 00:46:52,959
+and we took it public at a $250 million
+
+1398
+00:46:50,559 --> 00:46:56,398
+valuation. So that in and of itself was
+
+1399
+00:46:52,958 --> 00:46:57,678
+crazy to me. And then um that business
+
+1400
+00:46:56,398 --> 00:47:00,478
+traded up
+
+1401
+00:46:57,679 --> 00:47:02,479
+to like a billion dollar valuation. And
+
+1402
+00:47:00,478 --> 00:47:04,799
+so investors are going crazy for this
+
+1403
+00:47:02,478 --> 00:47:06,559
+company. Um we're getting we're getting
+
+1404
+00:47:04,800 --> 00:47:07,439
+all sorts of investment bankers calling
+
+1405
+00:47:06,559 --> 00:47:10,239
+us
+
+1406
+00:47:07,438 --> 00:47:12,478
+and one day uh this investment bank
+
+1407
+00:47:10,239 --> 00:47:14,800
+calls us up and they say hey we will
+
+1408
+00:47:12,478 --> 00:47:15,918
+give you a $100 million bot deal. Do you
+
+1409
+00:47:14,800 --> 00:47:18,800
+guys know what that is?
+
+1410
+00:47:15,918 --> 00:47:20,799
+>> No. So it's basically like they they say
+
+1411
+00:47:18,800 --> 00:47:22,159
+we have so much investor interest in
+
+1412
+00:47:20,800 --> 00:47:24,000
+your name
+
+1413
+00:47:22,159 --> 00:47:27,358
+that we are going to we are going to
+
+1414
+00:47:24,000 --> 00:47:30,958
+basically sign a document at 5:00
+
+1415
+00:47:27,358 --> 00:47:32,398
+and tomorrow you will have $100 million.
+
+1416
+00:47:30,958 --> 00:47:35,118
+So overnight we're going to give you
+
+1417
+00:47:32,398 --> 00:47:36,719
+$100 million. There's no risk in terms
+
+1418
+00:47:35,119 --> 00:47:36,959
+of whether or not it gets delivered or
+
+1419
+00:47:36,719 --> 00:47:38,318
+whatever.
+
+1420
+00:47:36,958 --> 00:47:38,958
+>> In exchange for what are they getting? I
+
+1421
+00:47:38,318 --> 00:47:40,639
+don't understand.
+
+1422
+00:47:38,958 --> 00:47:44,078
+>> Shares. Shares. So they're going to get
+
+1423
+00:47:40,639 --> 00:47:45,679
+shares in the business right
+
+1424
+00:47:44,079 --> 00:47:47,519
+>> at a billion dollar valuation. We're
+
+1425
+00:47:45,679 --> 00:47:49,280
+going to issue $100 million of equity
+
+1426
+00:47:47,519 --> 00:47:51,119
+and tomorrow we're going to haveund $100
+
+1427
+00:47:49,280 --> 00:47:53,119
+million in the bank, right? And we're
+
+1428
+00:47:51,119 --> 00:47:54,800
+going to have $100 million worth of new
+
+1429
+00:47:53,119 --> 00:47:56,399
+shares. So,
+
+1430
+00:47:54,800 --> 00:47:57,919
+uh, this happens and it's really good
+
+1431
+00:47:56,398 --> 00:47:59,838
+timing. We actually have an acquisition
+
+1432
+00:47:57,918 --> 00:48:02,078
+we want to make that's about $100
+
+1433
+00:47:59,838 --> 00:48:03,438
+million acquisition. So, we're thinking,
+
+1434
+00:48:02,079 --> 00:48:05,519
+okay, perfect. We're going to do this
+
+1435
+00:48:03,438 --> 00:48:06,878
+with this equity. And right before we're
+
+1436
+00:48:05,519 --> 00:48:09,759
+going to sign,
+
+1437
+00:48:06,878 --> 00:48:11,759
+we we're still moving this deal forward.
+
+1438
+00:48:09,760 --> 00:48:13,359
+We're getting closer to to getting it
+
+1439
+00:48:11,760 --> 00:48:16,159
+done. And right before we signed, we
+
+1440
+00:48:13,358 --> 00:48:18,398
+talked to one of our investors and
+
+1441
+00:48:16,159 --> 00:48:19,439
+he's uh you know, he he's at a huge
+
+1442
+00:48:18,398 --> 00:48:22,719
+fund.
+
+1443
+00:48:19,438 --> 00:48:24,719
+Um and for him, this is like a pretty
+
+1444
+00:48:22,719 --> 00:48:27,599
+small investment, but he usually does
+
+1445
+00:48:24,719 --> 00:48:29,838
+like billion-dollar deals. And he goes,
+
+1446
+00:48:27,599 --> 00:48:31,760
+"Look, I don't like the dilution. This
+
+1447
+00:48:29,838 --> 00:48:33,358
+is a rocket ship. I think this business
+
+1448
+00:48:31,760 --> 00:48:35,520
+could be way, way, way bigger. Look at
+
+1449
+00:48:33,358 --> 00:48:37,759
+your stock performance so far. I don't
+
+1450
+00:48:35,519 --> 00:48:39,759
+like the idea of diluting it before the
+
+1451
+00:48:37,760 --> 00:48:41,760
+market knows about this great deal you
+
+1452
+00:48:39,760 --> 00:48:44,319
+guys are about to do." So he pitches us.
+
+1453
+00:48:41,760 --> 00:48:46,959
+He says, "Look, I'll introduce you to
+
+1454
+00:48:44,318 --> 00:48:48,958
+this banker. The banker will give you uh
+
+1455
+00:48:46,958 --> 00:48:50,158
+$60 million of debt. That's all you need
+
+1456
+00:48:48,958 --> 00:48:51,838
+to close the deal because we already
+
+1457
+00:48:50,159 --> 00:48:54,000
+have $40 million.
+
+1458
+00:48:51,838 --> 00:48:55,119
+And what we'll do is we'll announce the
+
+1459
+00:48:54,000 --> 00:48:56,958
+deal.
+
+1460
+00:48:55,119 --> 00:48:59,519
+The market will go crazy
+
+1461
+00:48:56,958 --> 00:49:01,118
+and then at a higher valuation, we'll
+
+1462
+00:48:59,519 --> 00:49:03,519
+raise the money and we'll pay off the
+
+1463
+00:49:01,119 --> 00:49:05,519
+debt. And then we'll have uh we'll have
+
+1464
+00:49:03,519 --> 00:49:07,679
+done it in a way the market is informed
+
+1465
+00:49:05,519 --> 00:49:09,280
+as to what the money is being used for."
+
+1466
+00:49:07,679 --> 00:49:10,559
+And it's just that's how you do it.
+
+1467
+00:49:09,280 --> 00:49:13,199
+That's how you do it in public
+
+1468
+00:49:10,559 --> 00:49:15,199
+companies. The problem is this guy works
+
+1469
+00:49:13,199 --> 00:49:17,679
+at a massive fund and he's talking about
+
+1470
+00:49:15,199 --> 00:49:19,358
+meggaap businesses. If you're in a megga
+
+1471
+00:49:17,679 --> 00:49:20,959
+cap business, maybe that is how it
+
+1472
+00:49:19,358 --> 00:49:23,358
+works. But that's not how it works when
+
+1473
+00:49:20,958 --> 00:49:25,438
+you're a small public company in Canada.
+
+1474
+00:49:23,358 --> 00:49:27,438
+And so we have never used debt like
+
+1475
+00:49:25,438 --> 00:49:29,838
+this. We cons we've always been super
+
+1476
+00:49:27,438 --> 00:49:31,918
+conservative. We've used um you know at
+
+1477
+00:49:29,838 --> 00:49:34,078
+most like one turn of debt on a few
+
+1478
+00:49:31,918 --> 00:49:36,398
+deals and very small numbers. So, we
+
+1479
+00:49:34,079 --> 00:49:38,719
+take out this debt, we use $40 million
+
+1480
+00:49:36,398 --> 00:49:40,878
+of cash, and we do this $und00 million
+
+1481
+00:49:38,719 --> 00:49:42,719
+deal, and we announce the deal. The
+
+1482
+00:49:40,878 --> 00:49:45,039
+market hates it, and the market falls
+
+1483
+00:49:42,719 --> 00:49:47,918
+apart. So, we went from a billion dollar
+
+1484
+00:49:45,039 --> 00:49:49,918
+valuation right back down to 250 million
+
+1485
+00:49:47,918 --> 00:49:52,478
+where we started, except now we have 60
+
+1486
+00:49:49,918 --> 00:49:54,318
+bill $60 million of debt. And so,
+
+1487
+00:49:52,478 --> 00:49:55,039
+>> which which company was this? Which deal
+
+1488
+00:49:54,318 --> 00:49:56,239
+you're referring to?
+
+1489
+00:49:55,039 --> 00:49:56,958
+>> This is WCommerce.
+
+1490
+00:49:56,239 --> 00:49:59,119
+>> Got it.
+
+1491
+00:49:56,958 --> 00:50:00,398
+>> So, the and and you'll see this if you
+
+1492
+00:49:59,119 --> 00:50:02,159
+look at the tiny stock chart, we
+
+1493
+00:50:00,398 --> 00:50:04,398
+actually merged into WCommerce. So you
+
+1494
+00:50:02,159 --> 00:50:05,919
+can see we go public. You don't actually
+
+1495
+00:50:04,398 --> 00:50:07,759
+see where we went public, but because
+
+1496
+00:50:05,918 --> 00:50:11,199
+the stock spikes so much, we went
+
+1497
+00:50:07,760 --> 00:50:14,000
+public. Um, it spikes up and then it
+
+1498
+00:50:11,199 --> 00:50:17,760
+goes right back down. And so the problem
+
+1499
+00:50:14,000 --> 00:50:20,318
+is his advice was true for him, his
+
+1500
+00:50:17,760 --> 00:50:23,599
+context, his scale, his types of
+
+1501
+00:50:20,318 --> 00:50:25,679
+businesses, but it's not appropriate for
+
+1502
+00:50:23,599 --> 00:50:27,439
+us, right? And so because we don't know
+
+1503
+00:50:25,679 --> 00:50:30,719
+any better, because we're new to this
+
+1504
+00:50:27,438 --> 00:50:32,318
+industry, we we listen. You just
+
+1505
+00:50:30,719 --> 00:50:33,599
+shouldn't you shouldn't listen to advice
+
+1506
+00:50:32,318 --> 00:50:36,478
+like this.
+
+1507
+00:50:33,599 --> 00:50:38,399
+You want to ask for stories, not advice.
+
+1508
+00:50:36,478 --> 00:50:40,799
+>> Growing up, my father I have a very
+
+1509
+00:50:38,398 --> 00:50:42,159
+Midwestern family and one of the phrases
+
+1510
+00:50:40,800 --> 00:50:43,599
+my father used to tell me all the time
+
+1511
+00:50:42,159 --> 00:50:44,719
+was the best advice is to not take
+
+1512
+00:50:43,599 --> 00:50:46,559
+advice.
+
+1513
+00:50:44,719 --> 00:50:47,838
+And uh I've always thought about that
+
+1514
+00:50:46,559 --> 00:50:49,715
+because I'm like, well, that sounds
+
+1515
+00:50:47,838 --> 00:50:50,239
+really challenging advice to follow
+
+1516
+00:50:49,715 --> 00:50:51,679
+[laughter]
+
+1517
+00:50:50,239 --> 00:50:54,398
+because how am I supposed to actually
+
+1518
+00:50:51,679 --> 00:50:55,519
+learn and get better? And so with this
+
+1519
+00:50:54,398 --> 00:50:57,279
+story,
+
+1520
+00:50:55,519 --> 00:50:58,000
+you're sort of saying the best advice is
+
+1521
+00:50:57,280 --> 00:51:00,800
+to
+
+1522
+00:50:58,000 --> 00:51:03,199
+be careful of which advice you take, but
+
+1523
+00:51:00,800 --> 00:51:05,679
+what how do you decide whose advice is
+
+1524
+00:51:03,199 --> 00:51:08,239
+worthy of listening to? Well, I think I
+
+1525
+00:51:05,679 --> 00:51:10,559
+think reading and I mean Charlie Munger
+
+1526
+00:51:08,239 --> 00:51:12,878
+calls it building a a lattice work of
+
+1527
+00:51:10,559 --> 00:51:14,559
+mental models in your head and then
+
+1528
+00:51:12,878 --> 00:51:16,159
+eventually you'll have a problem and
+
+1529
+00:51:14,559 --> 00:51:18,559
+you'll go, "Oh, this reminds me of that
+
+1530
+00:51:16,159 --> 00:51:20,000
+time that Andrew Carnegie was doing this
+
+1531
+00:51:18,559 --> 00:51:23,599
+thing and this is what happened." And
+
+1532
+00:51:20,000 --> 00:51:26,559
+maybe so I like stories or I like lines,
+
+1533
+00:51:23,599 --> 00:51:28,479
+right? Like that Brad Gersonner line of
+
+1534
+00:51:26,559 --> 00:51:30,239
+what was it again? It's uh you want to
+
+1535
+00:51:28,478 --> 00:51:32,878
+own businesses that get better as the
+
+1536
+00:51:30,239 --> 00:51:35,599
+models get smarter. That is a really
+
+1537
+00:51:32,878 --> 00:51:37,039
+valuable line to keep in your head. But
+
+1538
+00:51:35,599 --> 00:51:38,879
+I don't know that I would go to Brad
+
+1539
+00:51:37,039 --> 00:51:41,119
+Gersonner, someone with completely
+
+1540
+00:51:38,878 --> 00:51:42,719
+different context, and say, "Brad, tell
+
+1541
+00:51:41,119 --> 00:51:45,519
+me the next business I need to buy in
+
+1542
+00:51:42,719 --> 00:51:48,000
+tiny cuz he doesn't know, right?" So I I
+
+1543
+00:51:45,519 --> 00:51:50,398
+want I want to use his wisdom, not his
+
+1544
+00:51:48,000 --> 00:51:52,958
+advice. Yeah. It seems like a tricky
+
+1545
+00:51:50,398 --> 00:51:54,878
+thing to follow cuz even if you're
+
+1546
+00:51:52,958 --> 00:51:56,878
+looking for their stories and you're
+
+1547
+00:51:54,878 --> 00:51:58,878
+trying to relate um
+
+1548
+00:51:56,878 --> 00:52:01,039
+you know what Andrew Carnegie did versus
+
+1549
+00:51:58,878 --> 00:52:02,958
+what you're doing in 2021 or whatever,
+
+1550
+00:52:01,039 --> 00:52:03,759
+forget the time difference. What I mean
+
+1551
+00:52:02,958 --> 00:52:05,118
+is
+
+1552
+00:52:03,760 --> 00:52:07,839
+it seems like you could have a pretty
+
+1553
+00:52:05,119 --> 00:52:10,239
+strong selection bias towards finding
+
+1554
+00:52:07,838 --> 00:52:11,679
+cherrypicking examples of the thing you
+
+1555
+00:52:10,239 --> 00:52:13,199
+kind of want to do, right? It's like,
+
+1556
+00:52:11,679 --> 00:52:15,280
+oh, I kind of want to get this $100
+
+1557
+00:52:13,199 --> 00:52:17,918
+million, so let me go kind of find some
+
+1558
+00:52:15,280 --> 00:52:18,879
+find an excuse, some air cover as to
+
+1559
+00:52:17,918 --> 00:52:21,679
+where
+
+1560
+00:52:18,878 --> 00:52:22,799
+that would be reasonable or justified. I
+
+1561
+00:52:21,679 --> 00:52:24,639
+have this phrase that, you know,
+
+1562
+00:52:22,800 --> 00:52:26,399
+emotions commit the crime and logic does
+
+1563
+00:52:24,639 --> 00:52:28,639
+the cover up, which is that most of our
+
+1564
+00:52:26,398 --> 00:52:31,279
+decision-m is emotional and then most of
+
+1565
+00:52:28,639 --> 00:52:33,838
+our rationalizing comes after the fact
+
+1566
+00:52:31,280 --> 00:52:36,399
+and is we try to wrap it in layers of
+
+1567
+00:52:33,838 --> 00:52:38,239
+logic and rationality. There's a great
+
+1568
+00:52:36,398 --> 00:52:39,759
+uh scientific study
+
+1569
+00:52:38,239 --> 00:52:41,280
+someone was on the podcast talking about
+
+1570
+00:52:39,760 --> 00:52:42,879
+there's a book called Dickart's error
+
+1571
+00:52:41,280 --> 00:52:44,800
+and it talked about this this guy who
+
+1572
+00:52:42,878 --> 00:52:46,078
+had had a had brain damage to part of
+
+1573
+00:52:44,800 --> 00:52:47,280
+his brain that was the emotional center
+
+1574
+00:52:46,079 --> 00:52:48,959
+of the brain. They thought okay he might
+
+1575
+00:52:47,280 --> 00:52:51,040
+have trouble with his relationships or
+
+1576
+00:52:48,958 --> 00:52:53,039
+relating to people and dealing with his
+
+1577
+00:52:51,039 --> 00:52:54,639
+emotions and instead he couldn't pick
+
+1578
+00:52:53,039 --> 00:52:57,119
+out what color shirt to wear in the
+
+1579
+00:52:54,639 --> 00:52:58,559
+morning. His his decision-m got nuked
+
+1580
+00:52:57,119 --> 00:52:59,838
+and the scientists were puzzled because
+
+1581
+00:52:58,559 --> 00:53:01,679
+it was only the emotional part of his
+
+1582
+00:52:59,838 --> 00:53:03,199
+brain that was that was affected his
+
+1583
+00:53:01,679 --> 00:53:04,959
+logic and rational. You could ask him a
+
+1584
+00:53:03,199 --> 00:53:07,358
+math question. he can answer it, but he
+
+1585
+00:53:04,958 --> 00:53:09,678
+could not make decisions for his life.
+
+1586
+00:53:07,358 --> 00:53:11,918
+And they've realized that the decision-m
+
+1587
+00:53:09,679 --> 00:53:13,599
+at its core is an emotional thing. And
+
+1588
+00:53:11,918 --> 00:53:15,358
+then, you know, logic is sort of, you
+
+1589
+00:53:13,599 --> 00:53:15,760
+know, at best a wingman uh along the
+
+1590
+00:53:15,358 --> 00:53:17,039
+way.
+
+1591
+00:53:15,760 --> 00:53:18,559
+>> One of the one of the most fascinating
+
+1592
+00:53:17,039 --> 00:53:21,918
+ones is they'll stimulate people's
+
+1593
+00:53:18,559 --> 00:53:23,919
+brains in a way that causes them to
+
+1594
+00:53:21,918 --> 00:53:25,279
+um want to pick something up, right? And
+
+1595
+00:53:23,918 --> 00:53:27,118
+then they'll pick something up and then
+
+1596
+00:53:25,280 --> 00:53:28,800
+they ask, "Why did you pick that up?"
+
+1597
+00:53:27,119 --> 00:53:30,800
+And they have a story. They go, "Oh,
+
+1598
+00:53:28,800 --> 00:53:32,159
+well, you know, I wanted this and I
+
+1599
+00:53:30,800 --> 00:53:33,760
+wanted to move it closer cuz I thought
+
+1600
+00:53:32,159 --> 00:53:35,760
+it looked better." But but you just made
+
+1601
+00:53:33,760 --> 00:53:37,760
+that up because it was all electrical
+
+1602
+00:53:35,760 --> 00:53:40,479
+stimulation. I think I think it's like
+
+1603
+00:53:37,760 --> 00:53:42,399
+um there's a Paul Ki is a therapist who
+
+1604
+00:53:40,478 --> 00:53:44,558
+I really love. He's been on Huberman a
+
+1605
+00:53:42,398 --> 00:53:46,878
+few times and he says the most important
+
+1606
+00:53:44,559 --> 00:53:49,199
+job of a good therapist is to rewrite
+
+1607
+00:53:46,878 --> 00:53:51,438
+someone's narrative about themselves.
+
+1608
+00:53:49,199 --> 00:53:53,679
+And I feel like that is we all rewrite
+
+1609
+00:53:51,438 --> 00:53:55,598
+our narrative. And you'll notice that in
+
+1610
+00:53:53,679 --> 00:53:57,519
+your narrative you're never the villain.
+
+1611
+00:53:55,599 --> 00:53:57,919
+Other people are always the villain, you
+
+1612
+00:53:57,519 --> 00:54:00,398
+know.
+
+1613
+00:53:57,918 --> 00:54:03,118
+>> Yeah. 100%. There's also, you know,
+
+1614
+00:54:00,398 --> 00:54:05,279
+here's how I kind of square the idea of
+
+1615
+00:54:03,119 --> 00:54:08,318
+well, clearly taking no advice from
+
+1616
+00:54:05,280 --> 00:54:09,599
+nobody seems suboptimal. But then you're
+
+1617
+00:54:08,318 --> 00:54:11,039
+you're right about what you're saying,
+
+1618
+00:54:09,599 --> 00:54:12,719
+which is that everybody's advice comes
+
+1619
+00:54:11,039 --> 00:54:14,958
+with their perspective, their context,
+
+1620
+00:54:12,719 --> 00:54:16,159
+their histo
+
+1621
+00:54:14,958 --> 00:54:17,759
+played out for them and their current
+
+1622
+00:54:16,159 --> 00:54:19,439
+incentives. And so that could be very
+
+1623
+00:54:17,760 --> 00:54:21,199
+tricky as well to just blindly take the
+
+1624
+00:54:19,438 --> 00:54:22,000
+advice. So how do you do discernment?
+
+1625
+00:54:21,199 --> 00:54:23,838
+And I
+
+1626
+00:54:22,000 --> 00:54:25,599
+my my take would be you could tell me if
+
+1627
+00:54:23,838 --> 00:54:27,838
+you think this is right or wrong. I
+
+1628
+00:54:25,599 --> 00:54:29,679
+think that stories and advice from other
+
+1629
+00:54:27,838 --> 00:54:31,838
+people are great for broadening your
+
+1630
+00:54:29,679 --> 00:54:34,239
+aperture. So when you hear other
+
+1631
+00:54:31,838 --> 00:54:36,398
+people's perspectives, it adds things to
+
+1632
+00:54:34,239 --> 00:54:38,559
+the menu. So it changes what you thought
+
+1633
+00:54:36,398 --> 00:54:40,638
+was possible. It adds more more
+
+1634
+00:54:38,559 --> 00:54:43,199
+variables, more more possibilities, more
+
+1635
+00:54:40,639 --> 00:54:45,039
+examples that give you more width. And
+
+1636
+00:54:43,199 --> 00:54:46,159
+so the cone gets wider. But when you
+
+1637
+00:54:45,039 --> 00:54:48,239
+want to make a decision, you need to
+
+1638
+00:54:46,159 --> 00:54:49,760
+narrow the cone and come to the one. And
+
+1639
+00:54:48,239 --> 00:54:51,918
+so how do you do that? And I think that
+
+1640
+00:54:49,760 --> 00:54:54,239
+that's where you know there's the idea
+
+1641
+00:54:51,918 --> 00:54:55,279
+of first principles thinking which is
+
+1642
+00:54:54,239 --> 00:54:58,239
+to
+
+1643
+00:54:55,280 --> 00:55:00,879
+try to reason from ground up from one
+
+1644
+00:54:58,239 --> 00:55:01,760
+axiomatic truth at a time into what you
+
+1645
+00:55:00,878 --> 00:55:03,838
+should do
+
+1646
+00:55:01,760 --> 00:55:05,280
+versus reasoning by analogy. Oh well he
+
+1647
+00:55:03,838 --> 00:55:06,719
+did this at this time and that's kind of
+
+1648
+00:55:05,280 --> 00:55:08,319
+like it kind of rhymes with what we're
+
+1649
+00:55:06,719 --> 00:55:09,918
+doing so let's do it that way. And I
+
+1650
+00:55:08,318 --> 00:55:11,679
+think the reasoning by analogy is the
+
+1651
+00:55:09,918 --> 00:55:13,118
+one that gets us in trouble and when so
+
+1652
+00:55:11,679 --> 00:55:15,599
+advice is interesting because it puts
+
+1653
+00:55:13,119 --> 00:55:17,439
+more it gives us more data points but if
+
+1654
+00:55:15,599 --> 00:55:18,959
+we then try to reason by analogy I think
+
+1655
+00:55:17,438 --> 00:55:20,558
+you can get in trouble. you looked like
+
+1656
+00:55:18,958 --> 00:55:22,799
+you were going to disagree. Maybe
+
+1657
+00:55:20,559 --> 00:55:25,519
+>> using other people's EQ can be really
+
+1658
+00:55:22,800 --> 00:55:27,119
+valuable. So, for example, uh, I was at
+
+1659
+00:55:25,519 --> 00:55:29,119
+this conference and I went to this
+
+1660
+00:55:27,119 --> 00:55:31,919
+dinner and
+
+1661
+00:55:29,119 --> 00:55:33,919
+I, you know, you guys know there's like
+
+1662
+00:55:31,918 --> 00:55:36,158
+these weird circles within tech and
+
+1663
+00:55:33,918 --> 00:55:38,000
+business where there's people that you
+
+1664
+00:55:36,159 --> 00:55:40,318
+kind of have a weird gut feeling about,
+
+1665
+00:55:38,000 --> 00:55:42,800
+or they don't feel right, but they're
+
+1666
+00:55:40,318 --> 00:55:45,759
+interesting, right? These contrarian
+
+1667
+00:55:42,800 --> 00:55:47,439
+types or Peter Teal types or whatever.
+
+1668
+00:55:45,760 --> 00:55:49,439
+And we go out for dinner and there's
+
+1669
+00:55:47,438 --> 00:55:51,838
+there's someone at this dinner and and
+
+1670
+00:55:49,438 --> 00:55:53,678
+we walk out and my girlfriend Zoe was
+
+1671
+00:55:51,838 --> 00:55:55,358
+with me and she goes, "That guy is a
+
+1672
+00:55:53,679 --> 00:55:57,519
+little weasel man."
+
+1673
+00:55:55,358 --> 00:55:59,119
+And and [laughter] I I was like, "Oh,
+
+1674
+00:55:57,519 --> 00:56:01,280
+no." Like, you know, they're kind of
+
+1675
+00:55:59,119 --> 00:56:03,199
+interesting and you know, I like I like
+
+1676
+00:56:01,280 --> 00:56:04,559
+these aspects of this person. Well, I
+
+1677
+00:56:03,199 --> 00:56:05,918
+ended up realizing, you know, it was
+
+1678
+00:56:04,559 --> 00:56:07,199
+like two or three years later, I did
+
+1679
+00:56:05,918 --> 00:56:08,958
+business with this person and I was
+
+1680
+00:56:07,199 --> 00:56:11,760
+like, "Oh, that's a little weasel man."
+
+1681
+00:56:08,958 --> 00:56:14,000
+So, it's like you got to and now Zoe is
+
+1682
+00:56:11,760 --> 00:56:15,839
+also someone where when she when we if
+
+1683
+00:56:14,000 --> 00:56:17,679
+we got a new housekeeper, she won't
+
+1684
+00:56:15,838 --> 00:56:19,759
+trust them for the first 3 months. So,
+
+1685
+00:56:17,679 --> 00:56:21,280
+it's like she's overc calibrated, but
+
+1686
+00:56:19,760 --> 00:56:21,919
+you got to listen. There's some signal
+
+1687
+00:56:21,280 --> 00:56:23,199
+there, you know.
+
+1688
+00:56:21,918 --> 00:56:24,719
+>> Was he a little weasel man?
+
+1689
+00:56:23,199 --> 00:56:26,559
+>> Yeah, he was a little weasel man.
+
+1690
+00:56:24,719 --> 00:56:28,159
+>> Yeah, she [laughter] was right.
+
+1691
+00:56:26,559 --> 00:56:30,000
+>> Paul Graham says that about his wife. He
+
+1692
+00:56:28,159 --> 00:56:32,000
+says Jessica was the kind of the the the
+
+1693
+00:56:30,000 --> 00:56:34,239
+[ __ ] detector, the radar I think he
+
+1694
+00:56:32,000 --> 00:56:36,318
+calls her for for YC in the early days
+
+1695
+00:56:34,239 --> 00:56:38,559
+that, you know, she would sniff out when
+
+1696
+00:56:36,318 --> 00:56:40,079
+someone was either really genuine about
+
+1697
+00:56:38,559 --> 00:56:41,199
+their mission and they were there was
+
+1698
+00:56:40,079 --> 00:56:42,159
+something in them that was going to make
+
+1699
+00:56:41,199 --> 00:56:43,519
+it, or
+
+1700
+00:56:42,159 --> 00:56:45,358
+they were a little weasel man. And he's
+
+1701
+00:56:43,519 --> 00:56:47,679
+like, I learned to listen to that. But
+
+1702
+00:56:45,358 --> 00:56:49,759
+you're right, Andrew, like sometimes
+
+1703
+00:56:47,679 --> 00:56:52,398
+that person is over overcalibrated
+
+1704
+00:56:49,760 --> 00:56:53,839
+towards paranoia or distrust and that
+
+1705
+00:56:52,398 --> 00:56:55,039
+also had comes with, you know,
+
+1706
+00:56:53,838 --> 00:56:56,719
+disadvantages.
+
+1707
+00:56:55,039 --> 00:56:58,398
+>> Well, that's I mean that's how I live my
+
+1708
+00:56:56,719 --> 00:57:00,079
+life. I I'm very good at spotting I
+
+1709
+00:56:58,398 --> 00:57:01,199
+think people who are full of [ __ ] And
+
+1710
+00:57:00,079 --> 00:57:02,798
+one of the reasons why I'm very good at
+
+1711
+00:57:01,199 --> 00:57:04,878
+it is I assume most everyone's full of
+
+1712
+00:57:02,798 --> 00:57:05,759
+[ __ ] uh until proven otherwise.
+
+1713
+00:57:04,878 --> 00:57:07,918
+>> I'm always right.
+
+1714
+00:57:05,760 --> 00:57:10,000
+>> So yeah, it's so it's that's not
+
+1715
+00:57:07,918 --> 00:57:11,598
+particularly the best trait because you
+
+1716
+00:57:10,000 --> 00:57:13,519
+miss out on like opportunities and
+
+1717
+00:57:11,599 --> 00:57:15,039
+things like that. Um like I trust my
+
+1718
+00:57:13,519 --> 00:57:16,798
+cleaning lady because for the first
+
+1719
+00:57:15,039 --> 00:57:17,838
+three months I would hide $5 bills all
+
+1720
+00:57:16,798 --> 00:57:19,443
+over the place and I go and check on
+
+1721
+00:57:17,838 --> 00:57:20,639
+them and see if they're still there. Uh,
+
+1722
+00:57:19,443 --> 00:57:22,398
+[laughter]
+
+1723
+00:57:20,639 --> 00:57:25,199
+and then at the end like and like the
+
+1724
+00:57:22,398 --> 00:57:26,638
+best cleaner would stack them up.
+
+1725
+00:57:25,199 --> 00:57:28,479
+>> Well, they would stack them up on a
+
+1726
+00:57:26,639 --> 00:57:30,159
+kitchen table like, "Oh, you I found
+
+1727
+00:57:28,478 --> 00:57:31,678
+this money. Like, you should like keep
+
+1728
+00:57:30,159 --> 00:57:33,679
+this somewhere else." I'm like,
+
+1729
+00:57:31,679 --> 00:57:34,798
+>> boom. Thank you. You You are wonderful.
+
+1730
+00:57:33,679 --> 00:57:35,358
+I will keep I will work with you
+
+1731
+00:57:34,798 --> 00:57:37,280
+forever.
+
+1732
+00:57:35,358 --> 00:57:38,318
+>> The Ronald Reagan line, trust but
+
+1733
+00:57:37,280 --> 00:57:41,280
+verify. Yeah,
+
+1734
+00:57:38,318 --> 00:57:42,719
+>> I think that's the best way to live.
+
+1735
+00:57:41,280 --> 00:57:44,719
+Can I let me ask you a question, Andrew,
+
+1736
+00:57:42,719 --> 00:57:46,000
+because this is going to sound this is
+
+1737
+00:57:44,719 --> 00:57:48,239
+going to sound very backhand
+
+1738
+00:57:46,000 --> 00:57:50,398
+complimenty, but you just said that uh
+
+1739
+00:57:48,239 --> 00:57:52,318
+the the stock was a billion dollars or
+
+1740
+00:57:50,398 --> 00:57:55,838
+north of a billion dollars. The market
+
+1741
+00:57:52,318 --> 00:57:58,318
+cap today is not that. And yet you seem
+
+1742
+00:57:55,838 --> 00:57:59,519
+very happy. I think you told us you are
+
+1743
+00:57:58,318 --> 00:58:01,918
+the le
+
+1744
+00:57:59,519 --> 00:58:04,159
+least stressed that you've ever been.
+
+1745
+00:58:01,918 --> 00:58:06,158
+Can you kind of walk through what has
+
+1746
+00:58:04,159 --> 00:58:08,639
+allowed you to because I would not
+
+1747
+00:58:06,159 --> 00:58:10,159
+classify you as a naturally happy person
+
+1748
+00:58:08,639 --> 00:58:12,798
+like a lot of entrepreneurs, but you
+
+1749
+00:58:10,159 --> 00:58:14,639
+seem quite happy even though the stock
+
+1750
+00:58:12,798 --> 00:58:16,000
+is not at an all-time high. What's
+
+1751
+00:58:14,639 --> 00:58:18,159
+what's going through your head?
+
+1752
+00:58:16,000 --> 00:58:21,519
+>> I remember I remember I was at a
+
+1753
+00:58:18,159 --> 00:58:24,318
+um tech conference in like 20
+
+1754
+00:58:21,519 --> 00:58:26,878
+2012 2013 and I'm sitting you know those
+
+1755
+00:58:24,318 --> 00:58:29,199
+big horrible banquet tables in like a
+
+1756
+00:58:26,878 --> 00:58:31,358
+big hotel ballroom and I'm sitting next
+
+1757
+00:58:29,199 --> 00:58:33,438
+to this venture capitalist. It's a
+
+1758
+00:58:31,358 --> 00:58:36,000
+famous name, someone you would know. And
+
+1759
+00:58:33,438 --> 00:58:38,158
+I'm kind of excited to talk to him. And
+
+1760
+00:58:36,000 --> 00:58:39,760
+uh he says, "So, oh, what is what does
+
+1761
+00:58:38,159 --> 00:58:40,878
+your business do? What does your startup
+
+1762
+00:58:39,760 --> 00:58:42,799
+do?" And I said, "Well, I don't I don't
+
+1763
+00:58:40,878 --> 00:58:45,598
+have a startup. I have a profitable
+
+1764
+00:58:42,798 --> 00:58:46,798
+business. I run an agency." And he just
+
+1765
+00:58:45,599 --> 00:58:48,559
+goes, "Oh,
+
+1766
+00:58:46,798 --> 00:58:51,119
+a lifestyle business." And he kind of
+
+1767
+00:58:48,559 --> 00:58:52,959
+chuckles and he literally just turns his
+
+1768
+00:58:51,119 --> 00:58:55,039
+back on me and he goes and talks to the
+
+1769
+00:58:52,958 --> 00:58:58,478
+guy on the other side. And I'll never
+
+1770
+00:58:55,039 --> 00:59:00,719
+forget that feeling. Uh, I in that
+
+1771
+00:58:58,478 --> 00:59:02,478
+moment wanted to throttle the guy
+
+1772
+00:59:00,719 --> 00:59:04,318
+because we were actually making a lot of
+
+1773
+00:59:02,478 --> 00:59:06,398
+money. We were growing like crazy and I
+
+1774
+00:59:04,318 --> 00:59:07,438
+was making millions of dollars a year
+
+1775
+00:59:06,398 --> 00:59:10,558
+and
+
+1776
+00:59:07,438 --> 00:59:13,039
+I just felt so dismissed. And
+
+1777
+00:59:10,559 --> 00:59:16,239
+stupidly I let that guy live rentree in
+
+1778
+00:59:13,039 --> 00:59:18,719
+my head for the next 15 years.
+
+1779
+00:59:16,239 --> 00:59:20,798
+And I had this chip on my shoulder about
+
+1780
+00:59:18,719 --> 00:59:22,719
+wanting to be recognized. And you know,
+
+1781
+00:59:20,798 --> 00:59:23,599
+if you think about what me and Chris
+
+1782
+00:59:22,719 --> 00:59:25,358
+did,
+
+1783
+00:59:23,599 --> 00:59:28,559
+I started in 2006
+
+1784
+00:59:25,358 --> 00:59:29,519
+as a barista, started making websites,
+
+1785
+00:59:28,559 --> 00:59:31,919
+and
+
+1786
+00:59:29,519 --> 00:59:34,159
+21 years later, we have a business that
+
+1787
+00:59:31,918 --> 00:59:35,759
+does hundreds of millions of dollars of
+
+1788
+00:59:34,159 --> 00:59:38,559
+revenue and,
+
+1789
+00:59:35,760 --> 00:59:41,679
+you know, 50 million plus of
+
+1790
+00:59:38,559 --> 00:59:44,879
+profit. Like that is an astounding
+
+1791
+00:59:41,679 --> 00:59:46,398
+thing that we did. But the problem was I
+
+1792
+00:59:44,878 --> 00:59:49,519
+would go to these conferences and I'd
+
+1793
+00:59:46,398 --> 00:59:52,000
+still feel like, oh, why am I not, you
+
+1794
+00:59:49,519 --> 00:59:55,199
+know, notable? Uh, I haven't raised at
+
+1795
+00:59:52,000 --> 00:59:56,639
+a, you know, a $500 million valuation.
+
+1796
+00:59:55,199 --> 00:59:58,159
+But I look at these founders and I go,
+
+1797
+00:59:56,639 --> 01:00:00,000
+they have no liquidity. They've never
+
+1798
+00:59:58,159 --> 01:00:02,079
+made a dollar. These are made up
+
+1799
+01:00:00,000 --> 01:00:03,519
+numbers, you know, etc. Or or you hear
+
+1800
+01:00:02,079 --> 01:00:05,919
+from people where they've raised other
+
+1801
+01:00:03,519 --> 01:00:09,039
+people's money and used it, um,
+
+1802
+01:00:05,918 --> 01:00:11,279
+etc. And so starting in, you know, 2019,
+
+1803
+01:00:09,039 --> 01:00:14,398
+I started coming on MFM. I started
+
+1804
+01:00:11,280 --> 01:00:15,679
+writing on Twitter. Um, and it it felt
+
+1805
+01:00:14,398 --> 01:00:18,318
+really good. I felt like I got the
+
+1806
+01:00:15,679 --> 01:00:20,479
+world's pat on the head and
+
+1807
+01:00:18,318 --> 01:00:22,159
+I loved that attention and it was really
+
+1808
+01:00:20,478 --> 01:00:24,478
+positive. I would meet so many amazing
+
+1809
+01:00:22,159 --> 01:00:26,398
+people and I got invited to, you know,
+
+1810
+01:00:24,478 --> 01:00:28,000
+all the coolest events and parties and
+
+1811
+01:00:26,398 --> 01:00:30,958
+dinners and all that kind of stuff. And
+
+1812
+01:00:28,000 --> 01:00:33,199
+so I only received the good side of it.
+
+1813
+01:00:30,958 --> 01:00:35,918
+But I think like everyone else,
+
+1814
+01:00:33,199 --> 01:00:37,838
+I was so terrified of
+
+1815
+01:00:35,918 --> 01:00:39,358
+falling from grace. You know, there's
+
+1816
+01:00:37,838 --> 01:00:40,958
+that terrible,
+
+1817
+01:00:39,358 --> 01:00:43,039
+uh, Warren Buffett quote which I
+
+1818
+01:00:40,958 --> 01:00:44,958
+actually don't agree with which is,
+
+1819
+01:00:43,039 --> 01:00:46,558
+or or maybe it's true, but but I don't,
+
+1820
+01:00:44,958 --> 01:00:49,039
+I don't think you should live your life
+
+1821
+01:00:46,559 --> 01:00:51,199
+by it. But he says, uh, "It takes 50
+
+1822
+01:00:49,039 --> 01:00:53,039
+years to build a reputation and 15
+
+1823
+01:00:51,199 --> 01:00:54,639
+minutes to lose it." And so, I'd always
+
+1824
+01:00:53,039 --> 01:00:57,759
+be thinking about that. I'd never want
+
+1825
+01:00:54,639 --> 01:00:59,599
+to be perceived the wrong way. And then
+
+1826
+01:00:57,760 --> 01:01:02,479
+about two years ago,
+
+1827
+01:00:59,599 --> 01:01:04,719
+we had uh there was this moment where
+
+1828
+01:01:02,478 --> 01:01:06,798
+two things happened. There was we'd
+
+1829
+01:01:04,719 --> 01:01:09,039
+taken Tiny Public and we'd merged into
+
+1830
+01:01:06,798 --> 01:01:12,398
+Wcommerce and you know it was going
+
+1831
+01:01:09,039 --> 01:01:15,119
+fine. My stock was worth six or $700
+
+1832
+01:01:12,398 --> 01:01:17,358
+million on paper and I had another
+
+1833
+01:01:15,119 --> 01:01:18,959
+hund00 million of investments outside.
+
+1834
+01:01:17,358 --> 01:01:20,878
+You know, I was feeling very good about
+
+1835
+01:01:18,958 --> 01:01:21,678
+how everything was going.
+
+1836
+01:01:20,878 --> 01:01:23,358
+And
+
+1837
+01:01:21,679 --> 01:01:25,439
+Chris and I, we had been having
+
+1838
+01:01:23,358 --> 01:01:27,119
+conversations about how we were not
+
+1839
+01:01:25,438 --> 01:01:29,039
+enjoying running the business because we
+
+1840
+01:01:27,119 --> 01:01:31,119
+were just being mobbed by
+
+1841
+01:01:29,039 --> 01:01:32,639
+all the CEOs and all the operational
+
+1842
+01:01:31,119 --> 01:01:34,479
+problems, and it was totally preventing
+
+1843
+01:01:32,639 --> 01:01:36,798
+us from actually investing the thing we
+
+1844
+01:01:34,478 --> 01:01:38,398
+love and that we're great at. And so, in
+
+1845
+01:01:36,798 --> 01:01:39,679
+an effort to try and figure that out, we
+
+1846
+01:01:38,398 --> 01:01:40,798
+decided that we were going to step down
+
+1847
+01:01:39,679 --> 01:01:42,559
+as CEOs
+
+1848
+01:01:40,798 --> 01:01:45,519
+and we're going to become chairman and
+
+1849
+01:01:42,559 --> 01:01:47,919
+vice chairman. Now, we still owned
+
+1850
+01:01:45,519 --> 01:01:49,679
+70 or 80% of the business. We're not
+
+1851
+01:01:47,918 --> 01:01:51,358
+going anywhere. We still want to we have
+
+1852
+01:01:49,679 --> 01:01:53,199
+a death grip on the business and we're
+
+1853
+01:01:51,358 --> 01:01:54,878
+still going to do all the things we do.
+
+1854
+01:01:53,199 --> 01:01:57,438
+We just want to do the things that we're
+
+1855
+01:01:54,878 --> 01:01:58,719
+actually good at. So, we make that
+
+1856
+01:01:57,438 --> 01:02:00,558
+decision.
+
+1857
+01:01:58,719 --> 01:02:01,918
+And unfortunately, the same week that we
+
+1858
+01:02:00,559 --> 01:02:03,839
+announced that,
+
+1859
+01:02:01,918 --> 01:02:07,199
+I also, because I'd signed the giving
+
+1860
+01:02:03,838 --> 01:02:11,918
+pledge with Buffett, I moved I think it
+
+1861
+01:02:07,199 --> 01:02:14,000
+was $16 million about 2% of my stake
+
+1862
+01:02:11,918 --> 01:02:16,158
+into my foundation. And when you do
+
+1863
+01:02:14,000 --> 01:02:18,159
+that, you just put in a filing and it's
+
+1864
+01:02:16,159 --> 01:02:20,798
+called a disposition. And so a
+
+1865
+01:02:18,159 --> 01:02:24,079
+disposition could be Andrew Wilkinson
+
+1866
+01:02:20,798 --> 01:02:26,079
+sold 2% of his stock or it can be,
+
+1867
+01:02:24,079 --> 01:02:27,919
+you know, you move it to another entity.
+
+1868
+01:02:26,079 --> 01:02:30,079
+So I move it to another entity and
+
+1869
+01:02:27,918 --> 01:02:32,318
+someone goes on Twitter and they say,
+
+1870
+01:02:30,079 --> 01:02:34,479
+"Oh my god, Andrew, uh, Andrew is
+
+1871
+01:02:32,318 --> 01:02:37,358
+selling 2 million shares or whatever it
+
+1872
+01:02:34,478 --> 01:02:38,239
+is." and a Bloomberg journalist sees
+
+1873
+01:02:37,358 --> 01:02:41,199
+this
+
+1874
+01:02:38,239 --> 01:02:43,760
+and the stock the stock drops 15% and a
+
+1875
+01:02:41,199 --> 01:02:44,639
+Bloomberg journalist writes uh something
+
+1876
+01:02:43,760 --> 01:02:47,119
+like
+
+1877
+01:02:44,639 --> 01:02:48,959
+entrepreneur known for building uh you
+
+1878
+01:02:47,119 --> 01:02:52,159
+know Warren Buffett inspired holding
+
+1879
+01:02:48,958 --> 01:02:55,198
+company uh steps down as CEO
+
+1880
+01:02:52,159 --> 01:02:58,798
+and uh disposes of stake or something
+
+1881
+01:02:55,199 --> 01:02:59,679
+like that and then our our stock dropped
+
+1882
+01:02:58,798 --> 01:03:01,199
+40%.
+
+1883
+01:02:59,679 --> 01:03:02,719
+And there was there was all sorts of
+
+1884
+01:03:01,199 --> 01:03:04,318
+people on Twitter just, you know,
+
+1885
+01:03:02,719 --> 01:03:07,039
+there's there's this saying, the tallest
+
+1886
+01:03:04,318 --> 01:03:09,199
+blade of grass is the first to get cut.
+
+1887
+01:03:07,039 --> 01:03:11,358
+And or or another one I like is whales
+
+1888
+01:03:09,199 --> 01:03:13,519
+only get harpooned when they surface.
+
+1889
+01:03:11,358 --> 01:03:15,759
+And I had been surfacing a lot and I'd
+
+1890
+01:03:13,519 --> 01:03:17,280
+been slapping my tail on the on the
+
+1891
+01:03:15,760 --> 01:03:19,039
+surface trying to impress all the
+
+1892
+01:03:17,280 --> 01:03:21,280
+fishermen. And let me just tell you,
+
+1893
+01:03:19,039 --> 01:03:23,439
+they came for me with the harpoons. I
+
+1894
+01:03:21,280 --> 01:03:25,919
+mean, it got it got crazy and there was
+
+1895
+01:03:23,438 --> 01:03:28,719
+all sorts of misinformation and, you
+
+1896
+01:03:25,918 --> 01:03:30,000
+know, crazy [ __ ] on Twitter. And I I
+
+1897
+01:03:28,719 --> 01:03:31,918
+basically got to this point where I
+
+1898
+01:03:30,000 --> 01:03:34,639
+couldn't say anything without just
+
+1899
+01:03:31,918 --> 01:03:36,558
+misery, just so much negativity. I had
+
+1900
+01:03:34,639 --> 01:03:38,878
+my investors calling me thinking all
+
+1901
+01:03:36,559 --> 01:03:40,639
+these things are are are wrong. And you
+
+1902
+01:03:38,878 --> 01:03:42,478
+know, Chris and I have dumped all our
+
+1903
+01:03:40,639 --> 01:03:44,559
+shares and all this stuff. So
+
+1904
+01:03:42,478 --> 01:03:45,519
+I got publicly shamed
+
+1905
+01:03:44,559 --> 01:03:47,359
+and
+
+1906
+01:03:45,519 --> 01:03:50,239
+it was probably one of the best things
+
+1907
+01:03:47,358 --> 01:03:53,119
+that's ever happened to me because
+
+1908
+01:03:50,239 --> 01:03:56,719
+I I realized very quickly that nothing
+
+1909
+01:03:53,119 --> 01:03:57,519
+changed. So, you know, yes, online I was
+
+1910
+01:03:56,719 --> 01:03:59,358
+a
+
+1911
+01:03:57,519 --> 01:04:01,759
+pariah and people are saying all this
+
+1912
+01:03:59,358 --> 01:04:03,598
+stuff and the stock price was down, but
+
+1913
+01:04:01,760 --> 01:04:05,199
+in my day-to-day life, you know, the
+
+1914
+01:04:03,599 --> 01:04:07,679
+people I actually wanted to spend time
+
+1915
+01:04:05,199 --> 01:04:09,438
+with, my friends, my family, everything
+
+1916
+01:04:07,679 --> 01:04:10,798
+continued. And I think for a long time,
+
+1917
+01:04:09,438 --> 01:04:13,199
+I had built up
+
+1918
+01:04:10,798 --> 01:04:16,079
+the importance of this whole
+
+1919
+01:04:13,199 --> 01:04:18,398
+version of Andrew that is perfect or,
+
+1920
+01:04:16,079 --> 01:04:21,199
+you know, strategically disclosing my
+
+1921
+01:04:18,398 --> 01:04:22,478
+imperfections or whatever. And it was
+
+1922
+01:04:21,199 --> 01:04:25,199
+really powerful. it made me feel
+
+1923
+01:04:22,478 --> 01:04:26,798
+unbreakable, you know, cuz like at the
+
+1924
+01:04:25,199 --> 01:04:28,798
+end of the day it didn't affect me. And
+
+1925
+01:04:26,798 --> 01:04:32,000
+so that I think there was a lot of
+
+1926
+01:04:28,798 --> 01:04:33,119
+anxiety from that. And then second to
+
+1927
+01:04:32,000 --> 01:04:35,358
+that,
+
+1928
+01:04:33,119 --> 01:04:37,280
+um, I got diagnosed with ADHD,
+
+1929
+01:04:35,358 --> 01:04:39,438
+which, you know, when I got diagnosed,
+
+1930
+01:04:37,280 --> 01:04:41,280
+they were or when my doctor mentioned
+
+1931
+01:04:39,438 --> 01:04:43,199
+it, I was like, "That's [ __ ] You
+
+1932
+01:04:41,280 --> 01:04:44,879
+know, that's that's for like the kids
+
+1933
+01:04:43,199 --> 01:04:47,358
+that are in the special class that
+
+1934
+01:04:44,878 --> 01:04:49,759
+can't, you know, can't function. I run a
+
+1935
+01:04:47,358 --> 01:04:51,438
+business, you know, all this stuff. And
+
+1936
+01:04:49,760 --> 01:04:53,280
+um when I started reading the symptoms,
+
+1937
+01:04:51,438 --> 01:04:55,118
+I was like, "Oh my god, this is
+
+1938
+01:04:53,280 --> 01:04:57,280
+literally all of my
+
+1939
+01:04:55,119 --> 01:04:59,280
+biggest problems." And so I got
+
+1940
+01:04:57,280 --> 01:05:02,239
+medicated for ADHD
+
+1941
+01:04:59,280 --> 01:05:05,199
+and my brain went from Times Square to a
+
+1942
+01:05:02,239 --> 01:05:06,478
+quiet library. My anxiety dropped. And
+
+1943
+01:05:05,199 --> 01:05:08,719
+then also
+
+1944
+01:05:06,478 --> 01:05:11,038
+uh I basically
+
+1945
+01:05:08,719 --> 01:05:13,199
+changed my job so that I only do things
+
+1946
+01:05:11,039 --> 01:05:14,559
+that I'm great at and love doing. You
+
+1947
+01:05:13,199 --> 01:05:16,639
+know, there's this you guys know the
+
+1948
+01:05:14,559 --> 01:05:17,760
+quadrant of like I forget what it's
+
+1949
+01:05:16,639 --> 01:05:19,439
+called. It's like a
+
+1950
+01:05:17,760 --> 01:05:22,079
+Eisenhower matrix or something. But
+
+1951
+01:05:19,438 --> 01:05:24,000
+anyway, the top left quadrant is things
+
+1952
+01:05:22,079 --> 01:05:26,639
+you're great at and you love doing. The
+
+1953
+01:05:24,000 --> 01:05:29,119
+next is things you're great at but you
+
+1954
+01:05:26,639 --> 01:05:31,439
+don't enjoy. And then it's things you're
+
+1955
+01:05:29,119 --> 01:05:33,919
+bad at but you love doing. And then
+
+1956
+01:05:31,438 --> 01:05:36,558
+things you're bad at and don't enjoy.
+
+1957
+01:05:33,918 --> 01:05:38,558
+And I stripped out these three. So I
+
+1958
+01:05:36,559 --> 01:05:40,798
+only do things that I'm great at and I
+
+1959
+01:05:38,559 --> 01:05:42,559
+love doing. And I let other people do
+
+1960
+01:05:40,798 --> 01:05:44,079
+everything else. And that's that's
+
+1961
+01:05:42,559 --> 01:05:45,599
+actually pretty new for me. I think I
+
+1962
+01:05:44,079 --> 01:05:47,439
+was doing a lot of things that, you
+
+1963
+01:05:45,599 --> 01:05:48,000
+know, I felt I should be doing, but I
+
+1964
+01:05:47,438 --> 01:05:49,438
+wasn't actually doing.
+
+1965
+01:05:48,000 --> 01:05:51,838
+>> What's in the what's in the quadrant
+
+1966
+01:05:49,438 --> 01:05:54,798
+that you've kept great at and love
+
+1967
+01:05:51,838 --> 01:05:56,878
+doing? And what's an example of
+
+1968
+01:05:54,798 --> 01:05:57,759
+um great at but hate doing that you got
+
+1969
+01:05:56,878 --> 01:05:59,759
+rid of?
+
+1970
+01:05:57,760 --> 01:06:01,679
+>> So, uh you know, I love reading and
+
+1971
+01:05:59,760 --> 01:06:03,359
+learning. I love
+
+1972
+01:06:01,679 --> 01:06:06,000
+meeting new people and connecting with
+
+1973
+01:06:03,358 --> 01:06:08,239
+them. I love storytelling. I love
+
+1974
+01:06:06,000 --> 01:06:09,438
+thinking through people's incentives and
+
+1975
+01:06:08,239 --> 01:06:12,159
+biases.
+
+1976
+01:06:09,438 --> 01:06:14,478
+Uh I love doing deals, you know. I love
+
+1977
+01:06:12,159 --> 01:06:16,559
+finding the opportunity in a deal or how
+
+1978
+01:06:14,478 --> 01:06:18,638
+we make money and then structuring it.
+
+1979
+01:06:16,559 --> 01:06:21,039
+But I have hyperfixation and then I'm
+
+1980
+01:06:18,639 --> 01:06:22,798
+done. You know, my my focus I think like
+
+1981
+01:06:21,039 --> 01:06:26,719
+you Sean based on my conversation with
+
+1982
+01:06:22,798 --> 01:06:28,878
+Ben, I can I can laser in, but my laser
+
+1983
+01:06:26,719 --> 01:06:30,878
+is it's it burns bright and runs out of
+
+1984
+01:06:28,878 --> 01:06:33,679
+batteries very quickly. In terms of
+
+1985
+01:06:30,878 --> 01:06:35,598
+things I'm great at and stop doing, uh I
+
+1986
+01:06:33,679 --> 01:06:38,479
+mean investor relations and stuff,
+
+1987
+01:06:35,599 --> 01:06:40,719
+right? It's like that doesn't spark joy,
+
+1988
+01:06:38,478 --> 01:06:42,000
+but I can do it. When you when you do
+
+1989
+01:06:40,719 --> 01:06:44,239
+things that you're great at but you
+
+1990
+01:06:42,000 --> 01:06:46,398
+don't enjoy, you have to wear a mask,
+
+1991
+01:06:44,239 --> 01:06:48,159
+right? Because inside you're not happy.
+
+1992
+01:06:46,398 --> 01:06:51,279
+And John Updake has this great line
+
+1993
+01:06:48,159 --> 01:06:53,199
+about fame. He says, "Fame is a mask
+
+1994
+01:06:51,280 --> 01:06:56,319
+that you wear on your face, but it
+
+1995
+01:06:53,199 --> 01:06:58,719
+leaves a mark." And to me, when I do
+
+1996
+01:06:56,318 --> 01:07:00,398
+those things, I can do them, but it
+
+1997
+01:06:58,719 --> 01:07:02,398
+hurts me. It's not It's not not
+
+1998
+01:07:00,398 --> 01:07:04,719
+positive. I don't enjoy that.
+
+1999
+01:07:02,398 --> 01:07:06,318
+>> Hey, you made this thing that I think is
+
+2000
+01:07:04,719 --> 01:07:08,000
+actually the best thing that you ever
+
+2001
+01:07:06,318 --> 01:07:09,358
+made that I use on a regular basis. I
+
+2002
+01:07:08,000 --> 01:07:11,199
+mean, you own like cool companies like
+
+2003
+01:07:09,358 --> 01:07:13,038
+Litterbox and that's awesome, but you
+
+2004
+01:07:11,199 --> 01:07:14,878
+made this thing called deep personality
+
+2005
+01:07:13,039 --> 01:07:16,319
+and uh so basically what it is is you
+
+2006
+01:07:14,878 --> 01:07:17,918
+aggregated two or three of the most
+
+2007
+01:07:16,318 --> 01:07:19,759
+wellaccepted and popular like
+
+2008
+01:07:17,918 --> 01:07:21,199
+personality tests. So I think it's like
+
+2009
+01:07:19,760 --> 01:07:21,439
+the big five and a few others and you
+
+2010
+01:07:21,199 --> 01:07:22,398
+put it
+
+2011
+01:07:21,438 --> 01:07:23,759
+>> there's 30.
+
+2012
+01:07:22,398 --> 01:07:25,358
+>> Oh, there's 30.
+
+2013
+01:07:23,760 --> 01:07:26,799
+>> It's crazy. There's 30.
+
+2014
+01:07:25,358 --> 01:07:28,478
+>> And you put it into this thing where you
+
+2015
+01:07:26,798 --> 01:07:30,478
+like sit down. It was it takes a long
+
+2016
+01:07:28,478 --> 01:07:32,398
+time. You, it takes two hours and you
+
+2017
+01:07:30,478 --> 01:07:34,798
+like do this like personality test, and
+
+2018
+01:07:32,398 --> 01:07:36,638
+it gives you like this very in-depth it
+
+2019
+01:07:34,798 --> 01:07:39,038
+was like 10,000word
+
+2020
+01:07:36,639 --> 01:07:41,039
+uh, bit about like your personality. And
+
+2021
+01:07:39,039 --> 01:07:43,119
+like one argument against it is like
+
+2022
+01:07:41,039 --> 01:07:44,559
+this is just horoscopes for dudes, but I
+
+2023
+01:07:43,119 --> 01:07:46,479
+found it to be quite helpful. And, funny
+
+2024
+01:07:44,559 --> 01:07:49,919
+story, it has this link where you could
+
+2025
+01:07:46,478 --> 01:07:52,000
+share it with your partner, and my
+
+2026
+01:07:49,918 --> 01:07:53,598
+business partner thought partner was
+
+2027
+01:07:52,000 --> 01:07:55,438
+business partners, and so I got this
+
+2028
+01:07:53,599 --> 01:07:58,159
+thing and it's like, "You and Joe are
+
+2029
+01:07:55,438 --> 01:07:58,958
+not select uh sexually very uh a good
+
+2030
+01:07:58,159 --> 01:08:00,878
+match.
+
+2031
+01:07:58,958 --> 01:08:02,558
+He likes sex this way." I like it this
+
+2032
+01:08:00,878 --> 01:08:04,318
+way. And so that was kind of funny, but
+
+2033
+01:08:02,559 --> 01:08:05,760
+uh I I found it to be great. And you
+
+2034
+01:08:04,318 --> 01:08:06,958
+just talked about like masking and
+
+2035
+01:08:05,760 --> 01:08:10,000
+things like that. Those are all words
+
+2036
+01:08:06,958 --> 01:08:11,358
+from the the report I got. Long story uh
+
+2037
+01:08:10,000 --> 01:08:13,358
+long.
+
+2038
+01:08:11,358 --> 01:08:14,558
+How did you figure out what you loved?
+
+2039
+01:08:13,358 --> 01:08:16,318
+Because I think that's actually really
+
+2040
+01:08:14,559 --> 01:08:18,079
+hard. Sean, have you struggled with like
+
+2041
+01:08:16,318 --> 01:08:19,199
+or is that obvious to you what you love
+
+2042
+01:08:18,079 --> 01:08:21,359
+doing?
+
+2043
+01:08:19,198 --> 01:08:23,519
+>> Um I think it's obvious when you just
+
+2044
+01:08:21,359 --> 01:08:25,758
+ask a few people. So both me and Andrew
+
+2045
+01:08:23,520 --> 01:08:27,199
+have worked with this guy Dr. Jack Sche.
+
+2046
+01:08:25,757 --> 01:08:28,797
+And one one thing he does when he does
+
+2047
+01:08:27,198 --> 01:08:30,719
+his assessment is he talks to six people
+
+2048
+01:08:28,797 --> 01:08:32,158
+that know you really well. And he he and
+
+2049
+01:08:30,719 --> 01:08:34,238
+I thought it would be like a deep
+
+2050
+01:08:32,158 --> 01:08:36,559
+personality like you know tell me his
+
+2051
+01:08:34,238 --> 01:08:38,479
+strengths and his weaknesses and he
+
+2052
+01:08:36,560 --> 01:08:40,479
+wants you to answer in like one word.
+
+2053
+01:08:38,479 --> 01:08:42,159
+And really all he's looking for is like
+
+2054
+01:08:40,479 --> 01:08:43,600
+when have you seen this person shine?
+
+2055
+01:08:42,158 --> 01:08:45,599
+When are they at their happiest? You
+
+2056
+01:08:43,600 --> 01:08:47,199
+know what what are what is their gift?
+
+2057
+01:08:45,600 --> 01:08:48,879
+What are they great at? Uh what's the
+
+2058
+01:08:47,198 --> 01:08:50,398
+thing that makes them special? And just
+
+2059
+01:08:48,878 --> 01:08:52,479
+looking and then you know he tells you
+
+2060
+01:08:50,399 --> 01:08:53,838
+at the end like cool here's what people
+
+2061
+01:08:52,479 --> 01:08:55,359
+say. And it's when you hear it you're
+
+2062
+01:08:53,837 --> 01:08:57,757
+like oh yeah that's me.
+
+2063
+01:08:55,359 --> 01:08:59,278
+That's and so it's very, uh, validating.
+
+2064
+01:08:57,757 --> 01:09:00,958
+But also,
+
+2065
+01:08:59,278 --> 01:09:02,399
+sometimes other people who know you
+
+2066
+01:09:00,958 --> 01:09:04,238
+really well and love you and see, and
+
+2067
+01:09:02,399 --> 01:09:06,719
+see you all the time, it's just really
+
+2068
+01:09:04,238 --> 01:09:08,399
+easy for them to just articulate what it
+
+2069
+01:09:06,719 --> 01:09:10,318
+is that makes you unique,
+
+2070
+01:09:08,399 --> 01:09:12,560
+uh, in a way that for you sometimes
+
+2071
+01:09:10,318 --> 01:09:14,560
+there's an insecurity or a blindness to
+
+2072
+01:09:12,560 --> 01:09:16,238
+your own greatness. There's a thing of
+
+2073
+01:09:14,560 --> 01:09:17,600
+like, well, yeah, but I'm sure I'm sure
+
+2074
+01:09:16,238 --> 01:09:19,520
+everybody's like that. It's like, no,
+
+2075
+01:09:17,600 --> 01:09:22,719
+no, no, not everybody's like that. You
+
+2076
+01:09:19,520 --> 01:09:24,798
+are more like that than most people. And
+
+2077
+01:09:22,719 --> 01:09:26,878
+learning to take a compliment, I think,
+
+2078
+01:09:24,797 --> 01:09:29,198
+is is another another skill, right? It's
+
+2079
+01:09:26,878 --> 01:09:31,278
+a learning to take take a truth about
+
+2080
+01:09:29,198 --> 01:09:33,678
+yourself, good and bad, not just bad.
+
+2081
+01:09:31,278 --> 01:09:36,479
+>> Here's an example. Like, I have also low
+
+2082
+01:09:33,679 --> 01:09:37,757
+conscientiousness. And part of ADHD is
+
+2083
+01:09:36,479 --> 01:09:40,399
+working memory. Your working memory
+
+2084
+01:09:37,757 --> 01:09:42,079
+isn't good, right? So, in a meeting,
+
+2085
+01:09:40,399 --> 01:09:43,439
+they might say, "Oh, who's going to do
+
+2086
+01:09:42,079 --> 01:09:45,359
+that?" And you put up your hand. Yeah,
+
+2087
+01:09:43,439 --> 01:09:47,679
+sure. I'll do that. No problem. Well,
+
+2088
+01:09:45,359 --> 01:09:49,600
+when the meeting comes around in a week,
+
+2089
+01:09:47,679 --> 01:09:51,520
+5 minutes before because you're not
+
+2090
+01:09:49,600 --> 01:09:53,120
+conscientious, you didn't prepare. You
+
+2091
+01:09:51,520 --> 01:09:54,479
+look 5 minutes before, you go, "Oh my
+
+2092
+01:09:53,119 --> 01:09:56,640
+god, I didn't do that thing." You
+
+2093
+01:09:54,479 --> 01:09:58,560
+intended to do the thing, but you can't.
+
+2094
+01:09:56,640 --> 01:10:00,959
+You're not. Your brain is not capable of
+
+2095
+01:09:58,560 --> 01:10:04,159
+it. And so, for me, it's it was this
+
+2096
+01:10:00,958 --> 01:10:06,719
+realization of like, I have a peg leg
+
+2097
+01:10:04,158 --> 01:10:09,358
+and I'm trying to run a race. You know,
+
+2098
+01:10:06,719 --> 01:10:11,039
+I will not be able to run this race as
+
+2099
+01:10:09,359 --> 01:10:13,439
+good as someone who doesn't have a peg
+
+2100
+01:10:11,039 --> 01:10:15,519
+leg. And it actually hurts my leg to try
+
+2101
+01:10:13,439 --> 01:10:17,918
+and run it. So, I'm just gonna not run
+
+2102
+01:10:15,520 --> 01:10:19,679
+it, right? And I think before I had this
+
+2103
+01:10:17,918 --> 01:10:21,759
+like sense of like work ethic and
+
+2104
+01:10:19,679 --> 01:10:23,439
+responsibility instead of actually
+
+2105
+01:10:21,759 --> 01:10:24,878
+accepting limitations. And I think
+
+2106
+01:10:23,439 --> 01:10:26,479
+there's a million ways you can discover
+
+2107
+01:10:24,878 --> 01:10:28,878
+this. I mean, one is
+
+2108
+01:10:26,479 --> 01:10:30,319
+what do you hate? I think inverting is a
+
+2109
+01:10:28,878 --> 01:10:31,599
+lot more valuable than trying to think
+
+2110
+01:10:30,319 --> 01:10:33,439
+about, you know, it's like if you're
+
+2111
+01:10:31,600 --> 01:10:35,679
+trying to live a happy life, don't be
+
+2112
+01:10:33,439 --> 01:10:37,520
+like, oh, what do I love? Be like, what
+
+2113
+01:10:35,679 --> 01:10:40,000
+do I absolutely hate and how do I avoid
+
+2114
+01:10:37,520 --> 01:10:42,640
+those things? And so, for me, it's just
+
+2115
+01:10:40,000 --> 01:10:44,319
+anything that drains my battery. And all
+
+2116
+01:10:42,640 --> 01:10:46,719
+I'm doing is at the end of that meeting
+
+2117
+01:10:44,319 --> 01:10:48,959
+I'm going do I feel positive or negative
+
+2118
+01:10:46,719 --> 01:10:50,958
+and then I started writing out people. I
+
+2119
+01:10:48,958 --> 01:10:53,198
+would do this with people and types of
+
+2120
+01:10:50,958 --> 01:10:55,278
+meetings. And eventually I would just
+
+2121
+01:10:53,198 --> 01:10:57,278
+filter out all the things that I didn't
+
+2122
+01:10:55,279 --> 01:10:59,279
+enjoy and I would delegate all those to
+
+2123
+01:10:57,279 --> 01:11:01,199
+other people. Doing it with people is
+
+2124
+01:10:59,279 --> 01:11:02,879
+great. Actually Andrew me and Andrew did
+
+2125
+01:11:01,198 --> 01:11:05,519
+a phone call a couple weeks maybe a
+
+2126
+01:11:02,878 --> 01:11:07,519
+month ago or something like that and I
+
+2127
+01:11:05,520 --> 01:11:09,199
+was so like supercharged off it. I think
+
+2128
+01:11:07,520 --> 01:11:11,040
+I was sitting outside of some other
+
+2129
+01:11:09,198 --> 01:11:12,398
+meeting I was supposed to be in, and I
+
+2130
+01:11:11,039 --> 01:11:13,679
+was like 20 minutes late cuz I was just
+
+2131
+01:11:12,399 --> 01:11:15,119
+enjoying the phone call so much. And I
+
+2132
+01:11:13,679 --> 01:11:17,119
+remember telling Ben after the fact, I
+
+2133
+01:11:15,119 --> 01:11:18,878
+was like, "There's a small group of
+
+2134
+01:11:17,119 --> 01:11:20,559
+people who I get a lot of energy from
+
+2135
+01:11:18,878 --> 01:11:22,719
+when I talked to them. We need to
+
+2136
+01:11:20,560 --> 01:11:24,159
+architect our life so that we spend more
+
+2137
+01:11:22,719 --> 01:11:25,520
+time with those people and spend less
+
+2138
+01:11:24,158 --> 01:11:28,000
+time with the people where, after the
+
+2139
+01:11:25,520 --> 01:11:30,319
+fact, I feel like I just did my duty and
+
+2140
+01:11:28,000 --> 01:11:32,158
+I'm, I'm off shift now, and finally I
+
+2141
+01:11:30,319 --> 01:11:33,600
+can, yeah, you know, relax; but I come
+
+2142
+01:11:32,158 --> 01:11:35,278
+out drained on the other side of it."
+
+2143
+01:11:33,600 --> 01:11:36,719
+Well, the the one the one that's
+
+2144
+01:11:35,279 --> 01:11:39,040
+interesting is people that you're
+
+2145
+01:11:36,719 --> 01:11:41,279
+supposed to find interesting where on
+
+2146
+01:11:39,039 --> 01:11:42,958
+paper or you know you've studied them
+
+2147
+01:11:41,279 --> 01:11:44,640
+from a distance and then you meet them
+
+2148
+01:11:42,958 --> 01:11:47,438
+and you go, I'm supposed to find this
+
+2149
+01:11:44,640 --> 01:11:48,878
+person interesting, but you just don't.
+
+2150
+01:11:47,439 --> 01:11:50,239
+Sam, by the way, you know, you're saying
+
+2151
+01:11:48,878 --> 01:11:52,798
+like it's hard to know what your thing
+
+2152
+01:11:50,238 --> 01:11:55,438
+is. I actually screenshotted the like
+
+2153
+01:11:52,798 --> 01:11:58,000
+paragraph that the guy sent me and I
+
+2154
+01:11:55,439 --> 01:12:00,239
+just made it my wallpaper so I could see
+
+2155
+01:11:58,000 --> 01:12:02,238
+it because it's like, "Oh, let me let me
+
+2156
+01:12:00,238 --> 01:12:04,158
+at least like drill this in versus if I
+
+2157
+01:12:02,238 --> 01:12:06,398
+just read this report once and then I
+
+2158
+01:12:04,158 --> 01:12:07,918
+just move on with life." It's out of out
+
+2159
+01:12:06,399 --> 01:12:10,000
+of out of sight, out of mind, you know?
+
+2160
+01:12:07,918 --> 01:12:11,599
+I It's very easy to to let that drift.
+
+2161
+01:12:10,000 --> 01:12:12,560
+So, I just put it in a place I see it
+
+2162
+01:12:11,600 --> 01:12:14,239
+every single day.
+
+2163
+01:12:12,560 --> 01:12:15,120
+>> What did he like hone in?
+
+2164
+01:12:14,238 --> 01:12:16,718
+>> I don't want to say this because it
+
+2165
+01:12:15,119 --> 01:12:18,318
+sounds kind of braggy to read this, but
+
+2166
+01:12:16,719 --> 01:12:19,918
+this is Yeah. Well, I I've already
+
+2167
+01:12:18,319 --> 01:12:22,000
+talked about how I scored 110 on the
+
+2168
+01:12:19,918 --> 01:12:24,079
+narcissism scale. So, obviously, I do
+
+2169
+01:12:22,000 --> 01:12:26,000
+enjoy this. Um, all right. It says,
+
+2170
+01:12:24,079 --> 01:12:29,039
+"Your superpower is your ability to see
+
+2171
+01:12:26,000 --> 01:12:30,399
+the unique aspects of things, whether an
+
+2172
+01:12:29,039 --> 01:12:32,640
+idea, an experience, a business, a
+
+2173
+01:12:30,399 --> 01:12:34,000
+person, a piece of content. You you find
+
+2174
+01:12:32,640 --> 01:12:35,600
+what is unique and interesting about it
+
+2175
+01:12:34,000 --> 01:12:37,119
+and then can communicate that in an
+
+2176
+01:12:35,600 --> 01:12:39,039
+energizing, engaging way to other
+
+2177
+01:12:37,119 --> 01:12:41,119
+people. You turn complex things into
+
+2178
+01:12:39,039 --> 01:12:42,798
+stories that people want to hear. And in
+
+2179
+01:12:41,119 --> 01:12:44,878
+doing so, you teach, inspire, and make
+
+2180
+01:12:42,798 --> 01:12:46,878
+people feel special. uh people admire
+
+2181
+01:12:44,878 --> 01:12:49,439
+how you live your life, the balance you
+
+2182
+01:12:46,878 --> 01:12:50,958
+have between fun, family and and success
+
+2183
+01:12:49,439 --> 01:12:52,798
+as it seems that you have won the game
+
+2184
+01:12:50,958 --> 01:12:55,358
+that they are trying so hard to play.
+
+2185
+01:12:52,798 --> 01:12:57,759
+>> So when I hear that, I agree that that
+
+2186
+01:12:55,359 --> 01:12:59,359
+is you. And also I'm like,
+
+2187
+01:12:57,759 --> 01:13:00,479
+okay, so what's your job? Like what are
+
+2188
+01:12:59,359 --> 01:13:02,239
+you going to do? Like what do you how do
+
+2189
+01:13:00,479 --> 01:13:04,159
+you how do you spend all day doing that?
+
+2190
+01:13:02,238 --> 01:13:05,678
+Like what does that it's it's hard to
+
+2191
+01:13:04,158 --> 01:13:06,079
+actually put that into practice now,
+
+2192
+01:13:05,679 --> 01:13:08,079
+right?
+
+2193
+01:13:06,079 --> 01:13:09,759
+>> Well, kind of right. Like what is
+
+2194
+01:13:08,079 --> 01:13:12,079
+podcast? What is this podcast? This
+
+2195
+01:13:09,759 --> 01:13:14,238
+podcast is the thing that I've the the
+
+2196
+01:13:12,079 --> 01:13:16,238
+the work I have enjoyed the most in my
+
+2197
+01:13:14,238 --> 01:13:18,798
+life, the work I have stuck with the
+
+2198
+01:13:16,238 --> 01:13:20,398
+longest in life. Uh and the work that I
+
+2199
+01:13:18,798 --> 01:13:21,519
+would say has like
+
+2200
+01:13:20,399 --> 01:13:23,199
+been felt like the most natural
+
+2201
+01:13:21,520 --> 01:13:25,359
+extension of me. And so
+
+2202
+01:13:23,198 --> 01:13:27,599
+the thing he said that I I didn't know
+
+2203
+01:13:25,359 --> 01:13:29,520
+obviously was he would tell me a story
+
+2204
+01:13:27,600 --> 01:13:31,520
+or he would send me a book to read or I
+
+2205
+01:13:29,520 --> 01:13:34,000
+would tell him about this thing I read
+
+2206
+01:13:31,520 --> 01:13:36,239
+or whatever and I could remember and
+
+2207
+01:13:34,000 --> 01:13:38,079
+recall and pull out of like an hour of
+
+2208
+01:13:36,238 --> 01:13:39,759
+content. The two really interesting
+
+2209
+01:13:38,079 --> 01:13:41,359
+things and I could almost punch them up
+
+2210
+01:13:39,759 --> 01:13:42,798
+and make the story even more interesting
+
+2211
+01:13:41,359 --> 01:13:44,959
+than they were in the base material.
+
+2212
+01:13:42,798 --> 01:13:47,838
+Like, I could take first party material,
+
+2213
+01:13:44,958 --> 01:13:49,759
+that the source material, but my
+
+2214
+01:13:47,838 --> 01:13:52,000
+takeaway of it could be more interesting
+
+2215
+01:13:49,759 --> 01:13:53,838
+than the source material, which is rare.
+
+2216
+01:13:52,000 --> 01:13:55,279
+And so I didn't actually know that. And
+
+2217
+01:13:53,838 --> 01:13:56,958
+if you think about this podcast, is kind
+
+2218
+01:13:55,279 --> 01:13:59,279
+of what we do. We curate interesting
+
+2219
+01:13:56,958 --> 01:14:00,958
+things, people, whatever, and then we
+
+2220
+01:13:59,279 --> 01:14:02,640
+try to tell each other those things in a
+
+2221
+01:14:00,958 --> 01:14:04,559
+way that gets each other excited. And in
+
+2222
+01:14:02,640 --> 01:14:06,000
+doing so, okay, half a million other
+
+2223
+01:14:04,560 --> 01:14:08,080
+people listening to this might get
+
+2224
+01:14:06,000 --> 01:14:09,838
+excited or inspired or or take an
+
+2225
+01:14:08,079 --> 01:14:11,918
+insight out of it. And that's what I do
+
+2226
+01:14:09,838 --> 01:14:13,359
+dayto-day now. And so, obviously, he
+
+2227
+01:14:11,918 --> 01:14:15,198
+knew I did the podcast, right? So, it's
+
+2228
+01:14:13,359 --> 01:14:15,520
+not like a surprise that this came from
+
+2229
+01:14:15,198 --> 01:14:17,838
+that.
+
+2230
+01:14:15,520 --> 01:14:19,759
+>> So, have you dropped though? So, one of
+
+2231
+01:14:17,838 --> 01:14:22,399
+the one of the saddest things for me was
+
+2232
+01:14:19,759 --> 01:14:24,719
+realizing I love starting businesses and
+
+2233
+01:14:22,399 --> 01:14:27,600
+I think of myself as an entrepreneur,
+
+2234
+01:14:24,719 --> 01:14:30,640
+but I'm much better at
+
+2235
+01:14:27,600 --> 01:14:31,759
+buying businesses and not running them.
+
+2236
+01:14:30,640 --> 01:14:34,079
+And I've made [snorts] a lot more money
+
+2237
+01:14:31,759 --> 01:14:36,158
+and been way more successful doing that
+
+2238
+01:14:34,079 --> 01:14:38,079
+than being an entrepreneur and starting.
+
+2239
+01:14:36,158 --> 01:14:39,838
+When you hear this, do you go, I'm I'm a
+
+2240
+01:14:38,079 --> 01:14:40,719
+teacher. I'm a teacher, not an
+
+2241
+01:14:39,838 --> 01:14:44,000
+entrepreneur.
+
+2242
+01:14:40,719 --> 01:14:45,119
+>> Yeah, actually. And so I have I used to
+
+2243
+01:14:44,000 --> 01:14:46,958
+you know we have this portfolio of
+
+2244
+01:14:45,119 --> 01:14:48,318
+companies. I used to spend a good amount
+
+2245
+01:14:46,958 --> 01:14:50,318
+of time
+
+2246
+01:14:48,319 --> 01:14:51,839
+diving in rolling up my sleeves looking
+
+2247
+01:14:50,319 --> 01:14:54,399
+at the data coming up with like an
+
+2248
+01:14:51,838 --> 01:14:56,000
+operating plan writing the document out
+
+2249
+01:14:54,399 --> 01:14:57,600
+setting an ambitious goal being like all
+
+2250
+01:14:56,000 --> 01:15:00,079
+right let's check in every Friday. Let's
+
+2251
+01:14:57,600 --> 01:15:01,919
+let's let's march towards this goal.
+
+2252
+01:15:00,079 --> 01:15:03,519
+And I could do that.
+
+2253
+01:15:01,918 --> 01:15:05,358
+And I took pride in that cuz that felt
+
+2254
+01:15:03,520 --> 01:15:07,040
+like real work. And the whole like
+
+2255
+01:15:05,359 --> 01:15:10,239
+reading learning talking thing felt like
+
+2256
+01:15:07,039 --> 01:15:12,079
+fluffy nonsense like side work. And what
+
+2257
+01:15:10,238 --> 01:15:13,759
+I've realized is
+
+2258
+01:15:12,079 --> 01:15:15,679
+my battery's drained after I do the
+
+2259
+01:15:13,759 --> 01:15:17,279
+first that first bit and my battery is
+
+2260
+01:15:15,679 --> 01:15:18,958
+never drained after the second bit. And
+
+2261
+01:15:17,279 --> 01:15:20,239
+what if I fully leaned into doing the
+
+2262
+01:15:18,958 --> 01:15:22,559
+second bit? You know, this podcast
+
+2263
+01:15:20,238 --> 01:15:24,878
+started very much as a side project and
+
+2264
+01:15:22,560 --> 01:15:27,279
+it stayed a side project for a very long
+
+2265
+01:15:24,878 --> 01:15:29,119
+time. And even if I would blog or write
+
+2266
+01:15:27,279 --> 01:15:30,719
+my newsletter, stuff like that came easy
+
+2267
+01:15:29,119 --> 01:15:32,640
+to me, but almost so easy that I could
+
+2268
+01:15:30,719 --> 01:15:34,399
+just keep treating it like this. Like,
+
+2269
+01:15:32,640 --> 01:15:35,520
+huh, on a whim, if I feel like doing it,
+
+2270
+01:15:34,399 --> 01:15:37,919
+I'll do it.
+
+2271
+01:15:35,520 --> 01:15:39,919
+And I think he encouraged of like what
+
+2272
+01:15:37,918 --> 01:15:41,679
+if you took the simple idea seriously?
+
+2273
+01:15:39,918 --> 01:15:43,918
+Like what if you took that that skill
+
+2274
+01:15:41,679 --> 01:15:45,600
+set more seriously? What do you think
+
+2275
+01:15:43,918 --> 01:15:47,519
+you could do with it? And what if you
+
+2276
+01:15:45,600 --> 01:15:49,039
+carved if you cut off this time you're
+
+2277
+01:15:47,520 --> 01:15:50,319
+spending doing these other things? You
+
+2278
+01:15:49,039 --> 01:15:51,918
+know, would you be happier? And would
+
+2279
+01:15:50,319 --> 01:15:53,439
+you actually be more
+
+2280
+01:15:51,918 --> 01:15:55,119
+uh impactful in the world?
+
+2281
+01:15:53,439 --> 01:15:56,319
+>> Did he do the thing where he goes,
+
+2282
+01:15:55,119 --> 01:15:58,399
+"Sean,
+
+2283
+01:15:56,319 --> 01:16:00,879
+are you a good boy?" And then he just
+
+2284
+01:15:58,399 --> 01:16:02,719
+goes silent. He's like, "Are you a great
+
+2285
+01:16:00,878 --> 01:16:06,399
+Are you a great man? Are you a great
+
+2286
+01:16:02,719 --> 01:16:07,918
+king? [laughter] Are you a good boy?
+
+2287
+01:16:06,399 --> 01:16:09,119
+And then yeah, he paused and I'd laugh
+
+2288
+01:16:07,918 --> 01:16:11,439
+and I'd be like, "Oh [ __ ] he wants me
+
+2289
+01:16:09,119 --> 01:16:15,282
+to answer." And then I be I'm a I guess
+
+2290
+01:16:11,439 --> 01:16:15,282
+I'm I guess I'm a good boy. [laughter]
+
+2291
+01:16:16,319 --> 01:16:21,039
+>> It's a I mean, I highly recommend it's
+
+2292
+01:16:18,479 --> 01:16:23,119
+so my my deep personality thing. It's
+
+2293
+01:16:21,039 --> 01:16:25,519
+very evidence-based. It's clinical.
+
+2294
+01:16:23,119 --> 01:16:27,039
+These are clinical tests that like if
+
+2295
+01:16:25,520 --> 01:16:28,959
+you went to a psychologist, they would
+
+2296
+01:16:27,039 --> 01:16:30,719
+give you a sheet of paper and you'd fill
+
+2297
+01:16:28,958 --> 01:16:32,719
+it out and it would take 10 minutes or
+
+2298
+01:16:30,719 --> 01:16:33,679
+whatever. and I've just taken like 30 of
+
+2299
+01:16:32,719 --> 01:16:35,759
+those
+
+2300
+01:16:33,679 --> 01:16:37,520
+uh and combined them. Um but yeah, it
+
+2301
+01:16:35,759 --> 01:16:38,878
+was it was really impactful.
+
+2302
+01:16:37,520 --> 01:16:40,479
+>> Adrian, you you had something I thought
+
+2303
+01:16:38,878 --> 01:16:42,738
+was kind of related and interesting. You
+
+2304
+01:16:40,479 --> 01:16:46,239
+said money isn't the answer, therapy is.
+
+2305
+01:16:42,738 --> 01:16:48,159
+[laughter] And I didn't know what the
+
+2306
+01:16:46,238 --> 01:16:50,158
+My guess is that you were saying you
+
+2307
+01:16:48,158 --> 01:16:52,318
+thought being more successful, getting
+
+2308
+01:16:50,158 --> 01:16:53,438
+more money, hitting a certain number
+
+2309
+01:16:52,319 --> 01:16:55,120
+would
+
+2310
+01:16:53,439 --> 01:16:57,199
+make things go away, make, you know,
+
+2311
+01:16:55,119 --> 01:16:59,119
+make you feel better and it didn't. And
+
+2312
+01:16:57,198 --> 01:17:00,478
+instead doing this kind of selfwork did.
+
+2313
+01:16:59,119 --> 01:17:02,079
+Is that is that the summary of that?
+
+2314
+01:17:00,479 --> 01:17:02,719
+that idea or is there something else to
+
+2315
+01:17:02,079 --> 01:17:05,278
+it?
+
+2316
+01:17:02,719 --> 01:17:08,079
+>> Yeah, absolutely. I think, um, what,
+
+2317
+01:17:05,279 --> 01:17:09,040
+what the saddest, the saddest fact to me
+
+2318
+01:17:08,079 --> 01:17:10,559
+was,
+
+2319
+01:17:09,039 --> 01:17:12,000
+you know, when I, when I was a kid, I
+
+2320
+01:17:10,560 --> 01:17:14,080
+remember my parents would fight about
+
+2321
+01:17:12,000 --> 01:17:16,238
+money a lot. And when I was 8 years old,
+
+2322
+01:17:14,079 --> 01:17:18,158
+we're sitting at the dinner table and I,
+
+2323
+01:17:16,238 --> 01:17:20,158
+I heard about the idea of retirement,
+
+2324
+01:17:18,158 --> 01:17:22,639
+and I said to my dad, "Dad, what's your
+
+2325
+01:17:20,158 --> 01:17:26,478
+plan for retirement?" And he goes, "You
+
+2326
+01:17:22,640 --> 01:17:28,399
+are." As a joke, I think. And that stuck
+
+2327
+01:17:26,479 --> 01:17:30,560
+with me, right? So, I I just went,
+
+2328
+01:17:28,399 --> 01:17:32,079
+"Okay, if I'm going to be happy, I got
+
+2329
+01:17:30,560 --> 01:17:34,319
+to make a bunch of money. I got to
+
+2330
+01:17:32,079 --> 01:17:35,439
+retire my parents. Uh, you know, then
+
+2331
+01:17:34,319 --> 01:17:36,719
+everyone will stop fighting and
+
+2332
+01:17:35,439 --> 01:17:39,759
+everything will be good and I won't feel
+
+2333
+01:17:36,719 --> 01:17:42,560
+this way." And, you know, I did all that
+
+2334
+01:17:39,759 --> 01:17:44,319
+and then I had a total meltdown because
+
+2335
+01:17:42,560 --> 01:17:46,560
+it didn't change anything. And in fact,
+
+2336
+01:17:44,319 --> 01:17:48,879
+I was actually more anxious than ever.
+
+2337
+01:17:46,560 --> 01:17:51,199
+And the sad realization was
+
+2338
+01:17:48,878 --> 01:17:54,479
+taking a little tiny pink pill every
+
+2339
+01:17:51,198 --> 01:17:58,079
+morning. the my ADHD medication and and
+
+2340
+01:17:54,479 --> 01:18:00,798
+an SSRI before that had way more impact
+
+2341
+01:17:58,079 --> 01:18:03,519
+than any other accomplishment or
+
+2342
+01:18:00,798 --> 01:18:06,158
+anything else, right? Like this was just
+
+2343
+01:18:03,520 --> 01:18:07,600
+biological anxiety almost.
+
+2344
+01:18:06,158 --> 01:18:09,838
+>> Were you always
+
+2345
+01:18:07,600 --> 01:18:13,039
+like that even when you were 18?
+
+2346
+01:18:09,838 --> 01:18:14,640
+>> Yeah. I I' I've been so
+
+2347
+01:18:13,039 --> 01:18:16,798
+You know, there's that great Andy Grove
+
+2348
+01:18:14,640 --> 01:18:19,759
+quote, only the paranoid survive. I
+
+2349
+01:18:16,798 --> 01:18:21,759
+lived by that. Like every time every
+
+2350
+01:18:19,759 --> 01:18:24,158
+time something good would happen, I
+
+2351
+01:18:21,759 --> 01:18:26,079
+would just move on to the next problem.
+
+2352
+01:18:24,158 --> 01:18:27,679
+And you know, it was like it was like
+
+2353
+01:18:26,079 --> 01:18:28,958
+first it was money, so I made a bunch of
+
+2354
+01:18:27,679 --> 01:18:30,399
+money. Then it was, "Oh my god, I'm
+
+2355
+01:18:28,958 --> 01:18:32,398
+going to I have all this money, but I
+
+2356
+01:18:30,399 --> 01:18:34,399
+might die of cancer, so then I optimize
+
+2357
+01:18:32,399 --> 01:18:36,479
+my health." And then I go, "Oh my god,
+
+2358
+01:18:34,399 --> 01:18:38,798
+you know, um now I'm going to be healthy
+
+2359
+01:18:36,479 --> 01:18:40,239
+and I can live for a long time, but um
+
+2360
+01:18:38,798 --> 01:18:42,399
+oh my god, what if the United States
+
+2361
+01:18:40,238 --> 01:18:44,798
+invades Canada?" So I get my New Zealand
+
+2362
+01:18:42,399 --> 01:18:46,719
+citizenship and I buy guns and gold and
+
+2363
+01:18:44,798 --> 01:18:48,878
+whatever then. And it just keeps going
+
+2364
+01:18:46,719 --> 01:18:50,958
+and going and going. And I just don't
+
+2365
+01:18:48,878 --> 01:18:52,479
+feel that way anymore. Like I literally
+
+2366
+01:18:50,958 --> 01:18:54,398
+don't relate to that. I'll still think
+
+2367
+01:18:52,479 --> 01:18:55,838
+about it. I'll be like, "Oh, what if you
+
+2368
+01:18:54,399 --> 01:18:57,919
+know what if that happened? What would I
+
+2369
+01:18:55,838 --> 01:18:59,838
+do?" But I'm not in it. I'm not living
+
+2370
+01:18:57,918 --> 01:19:02,479
+that nightmare. I was living in a
+
+2371
+01:18:59,838 --> 01:19:03,918
+Cormack McCarthy novel 24/7.
+
+2372
+01:19:02,479 --> 01:19:05,199
+>> I don't think Sean, you can relate to
+
+2373
+01:19:03,918 --> 01:19:07,519
+that at all.
+
+2374
+01:19:05,198 --> 01:19:08,958
+>> No. Uh, in fact, I wrote [laughter]
+
+2375
+01:19:07,520 --> 01:19:09,839
+Only the Paranoid Survive. Question
+
+2376
+01:19:08,958 --> 01:19:11,119
+mark, question mark, question mark.
+
+2377
+01:19:09,838 --> 01:19:12,878
+Like, what are these guys talking about?
+
+2378
+01:19:11,119 --> 01:19:15,119
+And then my takeaway of that is only the
+
+2379
+01:19:12,878 --> 01:19:17,119
+paranoid survive. But they never thrive.
+
+2380
+01:19:15,119 --> 01:19:19,119
+Like I never meet paranoid. I meet a lot
+
+2381
+01:19:17,119 --> 01:19:21,439
+of successful people who are wired that
+
+2382
+01:19:19,119 --> 01:19:23,519
+way. So successful, yes.
+
+2383
+01:19:21,439 --> 01:19:24,798
+But um I don't look at them and say
+
+2384
+01:19:23,520 --> 01:19:26,959
+they're thriving because it seems like
+
+2385
+01:19:24,798 --> 01:19:29,519
+they're always paranoid. They're always
+
+2386
+01:19:26,958 --> 01:19:31,198
+like problem solving and and in order to
+
+2387
+01:19:29,520 --> 01:19:33,040
+problem solve, they keep creating bigger
+
+2388
+01:19:31,198 --> 01:19:35,039
+problems. And I'm not I'm just not sure
+
+2389
+01:19:33,039 --> 01:19:37,198
+that that that that wasn't naturally who
+
+2390
+01:19:35,039 --> 01:19:38,719
+I was. And I'm glad I'm glad because
+
+2391
+01:19:37,198 --> 01:19:40,719
+that sounds like a pretty hard thing to
+
+2392
+01:19:38,719 --> 01:19:42,798
+debug. I think you guys are both more
+
+2393
+01:19:40,719 --> 01:19:44,479
+like that than I am for sure. But I
+
+2394
+01:19:42,798 --> 01:19:47,278
+think, by the way, I think both of you
+
+2395
+01:19:44,479 --> 01:19:49,119
+will be far more successful in
+
+2396
+01:19:47,279 --> 01:19:50,959
+business or or any achievement. You
+
+2397
+01:19:49,119 --> 01:19:53,759
+said, you know, Sam, if Sam decides he
+
+2398
+01:19:50,958 --> 01:19:55,918
+wants to go, you know, run in the the,
+
+2399
+01:19:53,759 --> 01:19:57,198
+you know, over 40 Olympics someday, he
+
+2400
+01:19:55,918 --> 01:19:58,719
+could do that. He could literally become
+
+2401
+01:19:57,198 --> 01:20:00,559
+like top.1%
+
+2402
+01:19:58,719 --> 01:20:02,319
+at anything he puts his mind to. I don't
+
+2403
+01:20:00,560 --> 01:20:04,159
+think I can really do that. I think I
+
+2404
+01:20:02,319 --> 01:20:05,600
+might only be able to do it in like one
+
+2405
+01:20:04,158 --> 01:20:07,599
+thing I'm naturally inclined to, whereas
+
+2406
+01:20:05,600 --> 01:20:09,919
+I think you could do it on anything you
+
+2407
+01:20:07,600 --> 01:20:11,679
+decide to do. I think though it's like
+
+2408
+01:20:09,918 --> 01:20:13,838
+um you know the concept of like
+
+2409
+01:20:11,679 --> 01:20:15,039
+self-medication, right? So you'll talk
+
+2410
+01:20:13,838 --> 01:20:16,719
+to people and they'll be like, well, I
+
+2411
+01:20:15,039 --> 01:20:18,719
+don't want to take I don't want to go to
+
+2412
+01:20:16,719 --> 01:20:20,158
+therapy or I don't want to take a pill,
+
+2413
+01:20:18,719 --> 01:20:21,759
+but then they'll like drink a bottle of
+
+2414
+01:20:20,158 --> 01:20:23,759
+wine every night, right? And I think
+
+2415
+01:20:21,759 --> 01:20:25,520
+people do that with work, too. And I
+
+2416
+01:20:23,759 --> 01:20:27,918
+think a lot of these founders, they're
+
+2417
+01:20:25,520 --> 01:20:29,439
+just self-medicating with work. Um I
+
+2418
+01:20:27,918 --> 01:20:31,519
+remember I had this therapist and she
+
+2419
+01:20:29,439 --> 01:20:32,959
+goes, I'm I'm telling her, you know, oh
+
+2420
+01:20:31,520 --> 01:20:35,040
+god, I got all these businesses and
+
+2421
+01:20:32,958 --> 01:20:36,958
+problems and I'm I'm freaking out. And
+
+2422
+01:20:35,039 --> 01:20:39,119
+she goes, "Andrew, what would be left
+
+2423
+01:20:36,958 --> 01:20:40,479
+over to feel if all of this wasn't
+
+2424
+01:20:39,119 --> 01:20:42,079
+happening?" You know, and I was like,
+
+2425
+01:20:40,479 --> 01:20:44,958
+"Oh my god, yeah, I'd be really, really
+
+2426
+01:20:42,079 --> 01:20:46,958
+anxious with all my uh mental health
+
+2427
+01:20:44,958 --> 01:20:49,039
+and, you know, chaos in my brain or
+
+2428
+01:20:46,958 --> 01:20:50,719
+whatever it is." I This is all very
+
+2429
+01:20:49,039 --> 01:20:52,560
+distracting, right? And I think a lot of
+
+2430
+01:20:50,719 --> 01:20:54,239
+people just self-medicate with work.
+
+2431
+01:20:52,560 --> 01:20:56,159
+Like, it's it's really Have you ever had
+
+2432
+01:20:54,238 --> 01:20:58,000
+like a really really horrible
+
+2433
+01:20:56,158 --> 01:21:00,478
+relationship with someone who's like
+
+2434
+01:20:58,000 --> 01:21:01,918
+very mentally ill or messed up? Have
+
+2435
+01:21:00,479 --> 01:21:03,759
+either of you guys?
+
+2436
+01:21:01,918 --> 01:21:04,398
+I think I was the mentally ill one, but
+
+2437
+01:21:03,759 --> 01:21:06,079
+yeah,
+
+2438
+01:21:04,399 --> 01:21:08,319
+>> it's weirdly [laughter] comforting
+
+2439
+01:21:06,079 --> 01:21:09,759
+because they're in such a crisis that
+
+2440
+01:21:08,319 --> 01:21:11,520
+all of your problems don't seem like
+
+2441
+01:21:09,759 --> 01:21:13,759
+that big of a deal, right? And I think
+
+2442
+01:21:11,520 --> 01:21:15,359
+it's like it's it's a weird work can be
+
+2443
+01:21:13,759 --> 01:21:17,279
+that, you know, if there's a crisis at
+
+2444
+01:21:15,359 --> 01:21:18,239
+work, you don't have to think about
+
+2445
+01:21:17,279 --> 01:21:20,000
+yourself.
+
+2446
+01:21:18,238 --> 01:21:22,318
+>> All right, Andrew, this has been great.
+
+2447
+01:21:20,000 --> 01:21:23,520
+Um, thanks for coming on. People should
+
+2448
+01:21:22,319 --> 01:21:25,199
+uh subscribe to your newsletter. Your
+
+2449
+01:21:23,520 --> 01:21:26,879
+newsletter is fun. Uh, what is it? Never
+
+2450
+01:21:25,198 --> 01:21:28,478
+enough.com. Is that the domain?
+
+2451
+01:21:26,878 --> 01:21:29,759
+>> Never never enough.com. That's right.
+
+2452
+01:21:28,479 --> 01:21:31,520
+That's that's where I've mostly been
+
+2453
+01:21:29,759 --> 01:21:35,039
+doing my writing. All right, buddy. Good
+
+2454
+01:21:31,520 --> 01:21:35,040
+to see you. Until next time.
