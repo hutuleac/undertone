@@ -141,6 +141,11 @@ Key things baked into the current skill that aren't obvious from a first read:
     summary only.
 
 ## Backlog (agreed, not built — Oct 2026)
+- **NEXT, 2026-12-27: pick a new name** (still exploring, nothing renamed). Favourite: Undertone. Also liked:
+  Murmuration, Earshot, Murmuritan, MurmurIT. Rejected: Early Tape, Signal Tape, Who Said What. Decide before
+  creating the memo routine, which links to the repo by name. A rename covers the GitHub repo, local folder, skill
+  symlinks, Claude project memory, `SITE_NAME` and the site URL in ~450 pages (regenerate). GitHub redirects the
+  repo but not the Pages URL, so keep a small redirect repo at the old address.
 - **NEXT, 2026-12-27: scheduled memo routine** (approved, not created yet). User creates it in claude.ai >
   Claude Code, then we run it once as a test and check the result. Fridays 07:00 UTC, prompt = "Follow
   skill/yt-stocks-brain/ref/scheduled-memo.md". Creating it needs a claude.ai cloud environment with push access to this repo.
