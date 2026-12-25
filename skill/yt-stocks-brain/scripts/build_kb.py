@@ -19,6 +19,9 @@ import json
 import os
 import re
 import sqlite3
+from collections import Counter
+
+import enrich
 
 DB_PATH = os.path.join("kb", "brain.db")
 OUTCOMES_PATH = os.path.join("kb", "claim_outcomes.json")
@@ -33,16 +36,25 @@ CREATE TABLE themes (brief_id TEXT, theme_id TEXT, title TEXT, color TEXT, badge
                      status TEXT, lead TEXT);
 CREATE TABLE theme_tags (brief_id TEXT, theme_id TEXT, tag TEXT);
 CREATE TABLE mentions (brief_id TEXT, theme_id TEXT, entity_key TEXT, stance TEXT,
-                       conviction TEXT, horizon TEXT, blurb TEXT, raw TEXT);
+                       conviction TEXT, horizon TEXT, blurb TEXT, raw TEXT,
+                       stance_norm TEXT,           -- stance from the fixed set, NULL = none stated
+                       who_key TEXT, who_basis TEXT);  -- holder; stated|solo|named|interview
 CREATE TABLE claims (claim_id TEXT PRIMARY KEY, brief_id TEXT, who TEXT, who_note TEXT,
                      claim TEXT, metric TEXT, target TEXT, by_when TEXT, due_date TEXT,
-                     condition TEXT, entity_raw TEXT,
+                     condition TEXT, entity_raw TEXT, theme_id TEXT,
                      status TEXT, resolved_on TEXT, evidence TEXT);
 CREATE TABLE claim_entities (claim_id TEXT, entity_key TEXT);
 CREATE TABLE claim_speakers (claim_id TEXT, entity_key TEXT);
 CREATE TABLE relations (brief_id TEXT, src_key TEXT, rel TEXT, dst_key TEXT, note TEXT,
                         src_raw TEXT, dst_raw TEXT);
-CREATE TABLE takes (brief_id TEXT, take TEXT, cite TEXT);
+CREATE TABLE takes (brief_id TEXT, take TEXT, cite TEXT, theme_id TEXT, who_key TEXT, t_sec INTEGER);
+CREATE TABLE quotes (brief_id TEXT, theme_id TEXT, quote TEXT, cite TEXT, who_key TEXT, t_sec INTEGER);
+CREATE TABLE topics (topic TEXT PRIMARY KEY, name TEXT);
+CREATE TABLE theme_topics (brief_id TEXT, theme_id TEXT, topic TEXT);
+CREATE TABLE levels (brief_id TEXT, theme_id TEXT, entity_key TEXT, who_key TEXT, type TEXT, value TEXT, date TEXT);
+CREATE TABLE refs (brief_id TEXT, kind TEXT, name TEXT, who_key TEXT, note TEXT);
+CREATE TABLE playbooks (brief_id TEXT, name TEXT, cadence TEXT, steps TEXT);
+CREATE INDEX mentions_who ON mentions(who_key);
 CREATE INDEX mentions_entity ON mentions(entity_key);
 CREATE INDEX claim_entities_key ON claim_entities(entity_key);
 CREATE INDEX claim_speakers_key ON claim_speakers(entity_key);
@@ -73,6 +85,7 @@ CREATE VIEW speaker_claims AS
 _VIDEO_ID = re.compile(r"(?:v=|youtu\.be/|shorts/|embed/)([\w-]{11})")
 _MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m}
 _MONTHS.update({m.lower(): i for i, m in enumerate(calendar.month_abbr) if m})
+_MONTHS["sept"] = 9
 _UNIT = r"(day|week|month|quarter|year|decade)s?"
 _WORDNUM = {"a": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "ten": 10,
             "few": 3, "a few": 3, "couple": 2, "a couple": 2, "couple of": 2, "a couple of": 2,
@@ -133,7 +146,7 @@ def due_date(by, brief_date):
     m = re.search(r"\b(20\d\d)-(\d\d)\b", s)
     if m and 1 <= int(m.group(2)) <= 12:
         return _eom(int(m.group(1)), int(m.group(2))).isoformat()
-    m = re.search(r"\bq([1-4])\s*(?:of\s*)?'?(20\d\d)\b", s) or re.search(r"\b(20\d\d)\s*q([1-4])\b", s)
+    m = re.search(r"\bq([1-4])\s*(?:of\s*)?'?(20\d\d)\b", s) or re.search(r"\b(20\d\d)[\s-]*q([1-4])\b", s)
     if m:
         q, y = (m.group(1), m.group(2)) if len(m.group(1)) == 1 else (m.group(2), m.group(1))
         return _eom(int(y), int(q) * 3).isoformat()
@@ -153,7 +166,7 @@ def due_date(by, brief_date):
     return None
 
 
-def build(briefs, reg, path=DB_PATH):
+def build(briefs, reg, path=DB_PATH, stances=()):
     """briefs: generate.py brief dicts (entities carry registry "key", source JSON in "_raw").
     reg: the entities.Registry used for the index. Returns warning strings."""
     warnings = []
@@ -171,6 +184,14 @@ def build(briefs, reg, path=DB_PATH):
     db.executescript(SCHEMA)
     seen_claims, seen_briefs = set(), set()
     n_by = n_due = 0
+    topics, times = enrich.load_topics(), enrich.Times()
+
+    def cite_key(cite, b):  # "— Lyn Alden, on rates" -> 'lyn-alden'; never registers anyone
+        name = re.sub(r"^[\s—–-]+", "", re.sub(r"\s*\([^()]*\)", "", cite or "")).split(",")[0].strip()
+        hits = [n for n, _ in enrich.people(b["speakers"], b["channel"]) if name.lower() in n.lower().split()]
+        return reg.find(hits[0] if len(hits) == 1 else name)
+
+    db.executemany("INSERT INTO topics VALUES (?,?)", [(k, v["name"]) for k, v in topics.items()])
 
     for b in briefs:
         d = b["_raw"]
@@ -190,9 +211,23 @@ def build(briefs, reg, path=DB_PATH):
                         t.get("status"), t.get("lead")))
             db.executemany("INSERT INTO theme_tags VALUES (?,?,?)",
                            [(bid, t.get("id"), tag) for tag in t.get("tags") or []])
-        db.executemany("INSERT INTO mentions VALUES (?,?,?,?,?,?,?,?)",
-                       [(bid, e.get("theme_id"), e["key"], e["stance_label"], e["conviction"],
-                         e.get("horizon"), e.get("blurb"), e["raw"]) for e in b["entities"]])
+            db.executemany("INSERT INTO theme_topics VALUES (?,?,?)",
+                           [(bid, t.get("id"), k) for k in enrich.theme_topics(t, topics)])
+        ppl = enrich.people(b["speakers"], b["channel"])
+        claim_who = Counter(k for c in d.get("claims") or []
+                            for k in reg.resolve_who(c.get("who"), b["speakers"], b["channel"])[0])
+        for e in b["entities"]:
+            holders = [(k, "stated") for k in e.get("who_keys") or []] \
+                or [enrich.attribute(e.get("blurb"), ppl, claim_who, reg.find)]
+            conv = None if e["conviction"] == "None" else e["conviction"]
+            for who, basis in holders:
+                db.execute("INSERT INTO mentions VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                           (bid, e.get("theme_id"), e["key"], e["stance_label"], conv, e.get("horizon"),
+                            e.get("blurb"), e["raw"], enrich.norm_stance(e["stance_label"], stances), who, basis))
+            db.executemany("INSERT INTO levels VALUES (?,?,?,?,?,?,?)",
+                           [(bid, e.get("theme_id"), e["key"], holders[0][0], x.get("type"), x.get("value"), x.get("date"))
+                            for x in e.get("levels") or []])
+        bags = [(t.get("id"), set(enrich.tokens(enrich.theme_text(t)))) for t in d.get("themes") or []]
         for c in d.get("claims") or []:
             cid = claim_id(bid, c.get("who"), c.get("claim"))
             while cid in seen_claims:
@@ -203,9 +238,10 @@ def build(briefs, reg, path=DB_PATH):
             n_due += bool(due)
             speakers, note = reg.resolve_who(c.get("who"), b["speakers"], b["channel"])
             o = outcomes.get(cid) or {}
-            db.execute("INSERT INTO claims VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            db.execute("INSERT INTO claims VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                        (cid, bid, c.get("who"), note, c.get("claim"), c.get("metric"),
                         c.get("target"), c.get("by"), due, c.get("condition"), c.get("entity"),
+                        c.get("theme") or enrich.match_theme(" ".join(str(c.get(k) or "") for k in ("claim", "metric", "entity")), bags),
                         o.get("status"), o.get("resolved_on"), o.get("evidence")))
             db.executemany("INSERT INTO claim_entities VALUES (?,?)",
                            [(cid, k) for k in dict.fromkeys(reg.resolve_list(c.get("entity")))])
@@ -216,8 +252,22 @@ def build(briefs, reg, path=DB_PATH):
                 for dst in reg.resolve_list(r.get("to")):
                     db.execute("INSERT INTO relations VALUES (?,?,?,?,?,?,?)",
                                (bid, src, r.get("rel"), dst, r.get("note"), r.get("from"), r.get("to")))
-        db.executemany("INSERT INTO takes VALUES (?,?,?)",
-                       [(bid, h.get("take"), h.get("cite")) for h in d.get("hot_takes") or []])
+        takes = d.get("hot_takes") or []
+        quotes = [(t.get("id"), t["quote"]) for t in d.get("themes") or [] if t.get("quote")]
+        at = times.get(bid, os.path.join("research-data", slug),
+                       [h.get("take") for h in takes] + [q.get("text") for _, q in quotes])
+        db.executemany("INSERT INTO takes VALUES (?,?,?,?,?,?)",
+                       [(bid, h.get("take"), h.get("cite"), h.get("theme") or enrich.match_theme(h.get("take"), bags),
+                         cite_key(h.get("cite"), b), at.get(h.get("take"))) for h in takes])
+        db.executemany("INSERT INTO quotes VALUES (?,?,?,?,?,?)",
+                       [(bid, tid, q.get("text"), q.get("cite"), cite_key(q.get("cite"), b), at.get(q.get("text")))
+                        for tid, q in quotes])
+        db.executemany("INSERT INTO refs VALUES (?,?,?,?,?)",
+                       [(bid, x.get("kind"), x.get("name"), cite_key(x.get("by"), b), x.get("note"))
+                        for x in d.get("references") or []])
+        db.executemany("INSERT INTO playbooks VALUES (?,?,?,?)",
+                       [(bid, x.get("name"), x.get("when"), json.dumps(x.get("steps") or [], ensure_ascii=False))
+                        for x in d.get("playbook") or []])
 
     db.executemany("INSERT INTO entities VALUES (?,?,?,?)",
                    [(k, e["name"], e.get("ticker"), e.get("kind")) for k, e in sorted(reg.ents.items())])
@@ -225,6 +275,7 @@ def build(briefs, reg, path=DB_PATH):
     db.commit()
     db.close()
     os.replace(tmp, path)
+    times.save()
 
     orphans = sorted(set(outcomes) - seen_claims)
     if orphans:
@@ -240,7 +291,8 @@ def _selftest():
              "end of 2026": "2026-12-31", "2030": "2030-12-31", "~2046": "2046-12-31",
              "12-18 months": "2028-01-31", "next 6 months from mid-July 2026": "2027-01-31",
              "next few weeks": "2026-08-05", "September 2026": "2026-09-30", "mid-2027": "2027-06-30",
-             "2030s": "2039-12-31", "2030-2032": "2032-12-31", "by 2026-10-30": "2026-10-30", "short order": None, None: None}
+             "2030s": "2039-12-31", "2030-2032": "2032-12-31", "by 2026-10-30": "2026-10-30", "short order": None, None: None,
+             "Sept 2027": "2027-09-30", "2026-Q4": "2026-12-31", "2027-Q1": "2027-03-31"}
     for by, want in cases.items():
         got = due_date(by, b)
         assert got == want, (by, got, want)

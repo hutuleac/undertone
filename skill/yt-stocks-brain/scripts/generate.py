@@ -91,7 +91,7 @@ sys.dont_write_bytecode = True  # don't litter the working directory with __pyca
 REQUIRED_FIELDS = ["META", "SNAPSHOT", "THEMES", "TAKEAWAYS", "OTHER_NEWS", "GLOSSARY"]
 # HOT_TAKES / CLAIMS / RELATIONS are optional so data files written before they existed still
 # regenerate. RISKS (removed) is silently ignored if an old data file still defines it.
-OPTIONAL_LISTS = ["HOT_TAKES", "CLAIMS", "RELATIONS", "PLAYBOOK"]
+OPTIONAL_LISTS = ["HOT_TAKES", "CLAIMS", "RELATIONS", "PLAYBOOK", "REFERENCES"]
 
 # Knowledge-graph vocabularies. Data files must draw from these — unknown values print a
 # warning (not a hard fail) so an old brief can never be blocked from regenerating.
@@ -106,8 +106,10 @@ REL_VERBS = {
 }
 STANCES = {
     "OWNS", "BUYING-ADDING", "WATCHING", "POSITIVE VIEW", "NEGATIVE VIEW", "CASUAL MENTION",
-    "UNCERTAIN",
+    "UNCERTAIN", "SELLING-REDUCING",
 }
+LEVEL_TYPES = {"entry", "target", "exit", "sold", "support", "fair_value"}
+REF_KINDS = {"book", "article", "show", "person", "tool", "product", "study"}
 
 
 def load_data(path):
@@ -127,6 +129,16 @@ def load_data(path):
             st = n.get("stance")
             if st and st not in STANCES:
                 print(f"warning: '{n.get('name')}' has unknown stance '{st}' (STANCES in generate.py)")
+            for x in n.get("levels") or []:
+                if x.get("type") not in LEVEL_TYPES:
+                    print(f"warning: '{n.get('name')}' has unknown level type '{x.get('type')}' (LEVEL_TYPES in generate.py)")
+    ids = {t.get("id") for t in mod.THEMES}
+    for row in [*mod.CLAIMS, *mod.HOT_TAKES]:
+        if row.get("theme") and row["theme"] not in ids:
+            print(f"warning: theme '{row['theme']}' on '{(row.get('claim') or row.get('take'))[:50]}' is not a theme id")
+    for x in mod.REFERENCES:
+        if x.get("kind") not in REF_KINDS:
+            print(f"warning: reference '{x.get('name')}' has unknown kind '{x.get('kind')}' (REF_KINDS in generate.py)")
     for r in mod.RELATIONS:
         if r.get("rel") not in REL_VERBS:
             print(f"warning: relation {r.get('from')} -> {r.get('to')} has unknown rel '{r.get('rel')}'")
@@ -502,7 +514,11 @@ def render_theme(t):
             bits = [x for x in (n.get("stance"), n.get("conviction"), n.get("horizon")) if x and x != "None"]
             chip = (f'<span class="stance" style="background:{STANCE_COLORS[_stance_color(n.get("stance"))]};">'
                     f'{esc(" · ".join(bits))}</span>') if bits else ""
-            chips.append(f'<div class="namechip"><b>{esc(n["name"])}{chip}</b><span>{emph(n["blurb"], auto=False)}</span></div>')
+            who = f'{esc(n["who"])}: ' if n.get("who") else ""
+            levels = " · ".join(esc(" ".join(str(v) for v in (x["type"].replace("_", " "), x.get("value"), x.get("date")) if v))
+                                for x in n.get("levels") or [])
+            chips.append(f'<div class="namechip"><b>{esc(n["name"])}{chip}</b><span>{who}{emph(n["blurb"], auto=False)}'
+                         + (f'<br><i>{levels}</i>' if levels else "") + '</span></div>')
         chips = "".join(chips)
         names_html = (
             f'<div class="sidecard" style="--sc-accent:{NAMES_ACCENT};">'
@@ -572,6 +588,19 @@ def render_playbook(items):
     )
     return (f'<section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div>'
             f'<h2>The Playbook</h2><div class="playbook">{cards}</div></section>')
+
+
+def render_references(items):
+    """Optional REFERENCES: [{"kind", "name", "by", "note"}] -- what the speakers cite or recommend."""
+    if not items:
+        return ""
+    rows = "".join(
+        f'<div class="ritem"><b>{esc(x["name"])}</b> <span class="rel">{esc(x["kind"])}</span>'
+        + (f' &mdash; {emph(x["note"], auto=False)}' if x.get("note") else "")
+        + (f' <span class="tag">{esc(x["by"])}</span>' if x.get("by") else "") + '</div>' for x in items)
+    return (f'<section class="sec" id="references"><div class="sec-eye">Cited or recommended</div>'
+            f'<h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;">'
+            f'<div class="riskbox" style="--box-accent:#3b5b8c;">{rows}</div></div></section>')
 
 
 def render_icards(items, icon_default="\U0001F4CC", with_tag_detail=False, inline_tag=False):
@@ -726,6 +755,8 @@ def build_html(data):
       <div style="margin-top:16px;">{render_icards(data.OTHER_NEWS, with_tag_detail=True)}</div>
     </section>
 
+    {render_references(data.REFERENCES)}
+
     <section class="sec" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
@@ -754,6 +785,7 @@ def build_json(data):
         "other_news": data.OTHER_NEWS,
         "glossary": data.GLOSSARY,
         **({"playbook": data.PLAYBOOK} if data.PLAYBOOK else {}),
+        **({"references": data.REFERENCES} if data.REFERENCES else {}),
     }
 
 
@@ -816,7 +848,7 @@ def _entities_from_theme(theme):
                 "stance_label": stance or theme.get("badge", ""),
                 "conviction": n.get("conviction"), "horizon": n.get("horizon"),
                 "color": _stance_color(stance) if stance else theme.get("color", "gray"),
-                "blurb": blurb,
+                "blurb": blurb, "who": n.get("who"), "levels": n.get("levels"),
             })
     return out
 
@@ -889,6 +921,8 @@ def _content_hits(d):
             add("Relation", f'{r.get("from","")} {r.get("rel","").replace("_"," ")} {r.get("to","")}' + (f' — {r["note"]}' if r.get("note") else ""))
         for it in d.get("other_news", []) or []:
             add("News", it.get("title", ""), it.get("tag", ""))
+        for x in d.get("references", []) or []:
+            add("Reference", " — ".join(v for v in (x.get("name"), x.get("note")) if v), x.get("by", ""))
         for g in d.get("glossary", []) or []:
             add("Glossary", f'{g.get("term","")}: {g.get("def","")}')
     elif "metadata" in d:  # legacy fixed-table schema — no theme anchors
@@ -1326,6 +1360,8 @@ def _canonicalize_entities(briefs):
             e["key"] = reg.resolve(e["raw"])
         for c in claims:
             reg.resolve_who(c.get("who"), b["speakers"], b["channel"])
+        for e in b["entities"]:
+            e["who_keys"] = reg.resolve_who(e.get("who"), b["speakers"], b["channel"])[0]
     for b in briefs:
         for e in b["entities"]:
             ent = reg.get(e["key"])
@@ -1337,7 +1373,7 @@ def build_index():
     briefs = [b for b in (_load_brief(p) for p in sorted(glob.glob(os.path.join("research-data", "*", "*.json")))) if b]
     briefs.sort(key=lambda b: _date_sort_key(b["date"]))
     reg = _canonicalize_entities(briefs)
-    kb_warnings = build_kb(briefs, reg)
+    kb_warnings = build_kb(briefs, reg, stances=STANCES)
     memos = [(f'{m.get("week") or m["month"]} · {m.get("title") or "memo"}', p[:-5] + ".html")
              for m, p in ((json.load(open(p, encoding="utf-8")), p) for p in memo.month_paths() + memo.memo_paths())
              if os.path.exists(p[:-5] + ".html")]

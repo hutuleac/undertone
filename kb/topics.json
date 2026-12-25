@@ -1,0 +1,8 @@
+{
+  "_doc": "Second-level topics under the TAGS set in generate.py. terms = regex alternatives matched on word boundaries, case-insensitive, against theme headline/lead (one hit) or bullets (two hits). See scripts/enrich.py.",
+  "memory": {"name": "Memory chips", "terms": ["memory (?:chips?|stocks?|prices?|names?|makers?|trade|demand|supply|cycle|semis?|shortage|crunch|supercycle)", "HBM\\d?", "DRAM", "NAND", "Micron", "SK Hynix", "SanDisk", "Sandisk"]},
+  "ai-power": {"name": "Power for AI", "terms": ["behind[- ]the[- ]meter", "SMRs?", "nuclear (?:power|plants?|reactors?|energy)", "gas turbines?", "power (?:grid|demand|shortage|bottleneck|supply|constraints?)", "grid", "gigawatts?", "Bloom Energy", "Vistra", "Constellation Energy", "GE Vernova"]},
+  "neoclouds": {"name": "Neoclouds", "terms": ["neo-?clouds?", "CoreWeave", "Nebius", "IREN", "Lambda Labs", "GPU cloud"]},
+  "stablecoins": {"name": "Stablecoins and tokenization", "terms": ["stablecoins?", "tokeniz(?:ed|ation|ing)", "USDC", "Tether", "GENIUS Act", "CLARITY Act"]},
+  "agents": {"name": "AI agents", "terms": ["agents", "agentic", "AI agent", "agent (?:swarms?|harness|loops?|workflows?)", "harness(?:es)?"]}
+}

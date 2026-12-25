@@ -27,6 +27,8 @@ import re
 import sys
 import unicodedata
 
+from enrich import people
+
 INLINE = re.compile(r'[“"]([^“”"]+)[”"]')
 SKIP_KEYS = {"icon", "tag", "id", "color", "badge", "status", "tags", "names", "quote"}
 
@@ -101,6 +103,24 @@ def check_names(slug_dir, tw):
     return bad
 
 
+def check_who(brief):
+    """With 2+ speakers, every real stance needs its holder: two views on one company are two rows."""
+    meta = brief.get("meta", {})
+    if len(people(meta.get("speakers"), meta.get("channel"))) < 2:
+        return 0
+    bad = [n["name"] for t in brief.get("themes", []) for n in t.get("names") or []
+           if n.get("stance") not in (None, "CASUAL MENTION") and not n.get("who")]
+    if bad:
+        print(f"who: {len(bad)} stances without a holder (names.who): {', '.join(bad[:12])}")
+    return len(bad)
+
+
+def garbled_numbers(text):
+    """Captions drop digits ("from 200 to,400"). Printed for review, never blocking."""
+    for m in list(re.finditer(r"(?<![\d,.]),\d{3}\b", text))[:8]:
+        print(f"garbled number in captions, don't guess it: ...{text[max(0, m.start() - 50):m.end() + 30]!r}")
+
+
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -109,7 +129,9 @@ def main():
     if not os.path.exists(js) or not glob.glob(os.path.join(d, "*.txt")):
         sys.exit("need the brief .json and the cleaned transcript .txt in the folder")
     brief = json.load(open(js, encoding="utf-8"))
-    tw = words(transcript(d, brief.get("meta", {}).get("region")))
+    text = transcript(d, brief.get("meta", {}).get("region"))
+    garbled_numbers(text)
+    tw = words(text)
     corpus = grams(tw)
 
     items = []
@@ -123,14 +145,14 @@ def main():
         items += [("inline", 0.5, q) for q in INLINE.findall(s) if len(words(q)) >= 6]
 
     bad = 0
-    for kind, floor, text in items:
-        g = grams(words(text))
+    for kind, floor, line in items:
+        g = grams(words(line))
         score = len(g & corpus) / len(g) if g else 1
         if score < floor:
             bad += 1
-            print(f"{score:.0%} {kind}: {text[:110]}")
+            print(f"{score:.0%} {kind}: {line[:110]}")
     print(f"{len(items)} quotes/takes checked, {bad} flagged")
-    bad += check_names(d, tw)
+    bad += check_names(d, tw) + check_who(brief)
     sys.exit(1 if bad else 0)
 
 

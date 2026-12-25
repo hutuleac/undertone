@@ -1,6 +1,6 @@
 ---
 name: yt-stocks-brain
-version: 1.2.0
+version: 1.3.0
 metadata:
   author: Peter <peter@example.com>
   tags: [youtube, research, transcript, brief, investing, knowledge-graph]
@@ -134,9 +134,13 @@ For each theme, capture:
   (`unverified`, `uncorroborated`) and never tell the reader to go verify; label, don't grade.
 - `names` (optional) — see the category-conditional rules below; omit entirely (`None`) when a
   theme has no company/product/person worth naming, which is common and fine outside `market`.
-  Each entry is `{"name", "blurb", "stance", "conviction", "horizon"}`. `stance` is one of
-  `OWNS` / `BUYING-ADDING` / `WATCHING` / `POSITIVE VIEW` / `NEGATIVE VIEW` / `CASUAL MENTION` /
-  `UNCERTAIN`, `conviction` is `High` / `Medium` / `Low` / `None`, `horizon` is short text
+  Each entry is `{"name", "blurb", "who", "stance", "conviction", "horizon", "levels"}`. `who` is the
+  full name of the person holding that view, required whenever the video has 2+ speakers; two people
+  with different views on one company are **two entries**, never one blended blurb. Omit it for a
+  view nobody in particular owns. `levels` (optional) holds prices they stated:
+  `[{"type": "entry|target|exit|sold|support|fair_value", "value": "$90", "date": None}]`. `stance` is one of
+  `OWNS` / `BUYING-ADDING` / `SELLING-REDUCING` / `WATCHING` / `POSITIVE VIEW` / `NEGATIVE VIEW` /
+  `CASUAL MENTION` / `UNCERTAIN`; a stated sale or trim is `SELLING-REDUCING`, not a casual mention, `conviction` is `High` / `Medium` / `Low` / `None`, `horizon` is short text
   (`"12-18 months"`, `"by 2030"`) or `None`. **This per-entity stance is what the ticker index and
   the graph read** — the theme's `color`/`badge` describe the thread, not each name in it, and a
   bullish name can sit inside a red-flag theme. Only label what's explicitly said; a name merely
@@ -167,8 +171,7 @@ name as someone they follow/trust/recommend (e.g. "I heard this on the All-In po
 reported," "this is the Joshua Kushner framework"). If the reference is central to a theme (it's
 where that theme's key fact or figure came from), fold it into that theme's bullets or `quote` —
 don't create a parallel section for something that already has a home. If several small references
-don't anchor to any one theme, group them into a single `OTHER_NEWS` entry (e.g. "Sources referenced
-this episode: ..."). A show naming zero outside sources is common and fine — say so briefly rather
+don't anchor to any one theme, give each its own `REFERENCES` row (Section 5), never one lumped string. A show naming zero outside sources is common and fine — say so briefly rather
 than leaving the reader to wonder if you missed something; never pad this out with vague "as
 reported elsewhere" hand-waving when no specific source was named. Vague attributions ("some
 people," "you often hear") are opinions to capture in bullets, not references — only capture a
@@ -227,6 +230,12 @@ sponsor material and continue capturing the surrounding content normally.
   no-duplicate rule does NOT apply to it — a line can be a theme's `quote` and a hot take. Do not
   invent a separate theme bullet just to host one. If a video is pure reporting with no
   neck-out opinions, leave it empty and let the placeholder say so.
+- `theme` on every `CLAIMS` and `HOT_TAKES` row — the id of the theme it belongs to (`None` if it
+  truly has none). This is what makes claims and takes findable by topic.
+- `REFERENCES` — one row per book, article, show, person, tool, product or study a speaker cites, uses
+  or recommends: `{"kind", "name", "by", "note"}`. `note` is why it came up. Never a sponsor.
+- `PLAYBOOK` — `{"name", "when", "steps"}` for every method a speaker lays out as steps. Expected in
+  `dev` and `life` briefs, where the workflow is the main yield; leave it empty when none is given.
 - `OTHER_NEWS` — only items that don't fit inside any theme. If everything folds into a theme,
   it's fine for this section to end up short or empty — never pad it.
 - `GLOSSARY` — compact term/definition pairs, tightened to one sentence each.

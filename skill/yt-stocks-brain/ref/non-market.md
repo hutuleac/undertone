@@ -1,5 +1,8 @@
 # Non-market briefs (`dev` and `life`)
 
+**The yield here is `PLAYBOOK` and `REFERENCES`:** workflows with their steps, tools, books and
+recommendations go there as rows, not only into bullets.
+
 Load when there is no investable angle.
 
 - **Any other `category`** (e.g. `"dev"` — dev/systems/knowledge/AI-workflow content, `"life"` —

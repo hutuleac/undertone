@@ -108,6 +108,11 @@ class Registry:
     def get(self, key):
         return self.ents.get(key)
 
+    def find(self, name):
+        """Existing key for a name, or None. Unlike resolve(), never registers anything."""
+        s = (name or "").strip().lower()
+        return self.alias.get(s) or self.alias.get(split_name(s)[0]) if s else None
+
     def resolve(self, raw, kind="unknown"):
         """raw entity string -> permanent key (registering it if new), or None for empty."""
         if not raw or not raw.strip():

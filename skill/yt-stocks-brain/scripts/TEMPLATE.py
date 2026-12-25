@@ -46,9 +46,15 @@ THEMES = [
         "quote": None,         # {"text": "...", "cite": "— speaker"} or None
         "watch": None,         # str caveat ("this isn't settled") or None
         "names": None,         # [{"name": "Nvidia (NVDA)", "blurb": "...",
+                               #   "who": "Valentin Dragu",     # who holds this view: full name, required with
+                               #                                # 2+ speakers; two views = two entries
                                #   "stance": "POSITIVE VIEW",   # OWNS | BUYING-ADDING | WATCHING |
                                #                                # POSITIVE VIEW | NEGATIVE VIEW |
-                               #                                # CASUAL MENTION | UNCERTAIN
+                               #                                # CASUAL MENTION | UNCERTAIN |
+                               #                                # SELLING-REDUCING
+                               #   "levels": [{"type": "entry", "value": "$90", "date": None}],
+                               #                                # optional, only prices they stated: entry |
+                               #                                # target | exit | sold | support | fair_value
                                #   "conviction": "High",        # High | Medium | Low | None
                                #   "horizon": "by 2030"}]       # short text or None
                                # or None. stance/conviction only as explicitly stated — never inferred.
@@ -64,7 +70,8 @@ TAKEAWAYS = [
 ]
 
 HOT_TAKES = [
-    # {"take": "...", "cite": "— Speaker", "why": "short context: what makes it a take"} × 0-6
+    # {"take": "...", "cite": "— Speaker", "theme": "theme-id", "why": "what makes it a take"} × 0-6
+    # theme = id of the theme it belongs to, or None
     # only take + cite render (cite inline, end of the same line) — why is a drafting aid only
     # Verbatim-or-near-verbatim opinions the speaker owns: hot takes, unpopular/contrarian calls,
     # personal convictions, predictions with a number or date, dismissals. See SKILL.md Section 5.
@@ -74,7 +81,7 @@ CLAIMS = [
     # One row per dated or numeric call — the graph's checkable predictions layer.
     # {"who": "Jensen Huang", "claim": "China reaches native advanced lithography",
     #  "metric": "lithography capability", "target": "native/advanced", "by": "2030",
-    #  "condition": None, "entity": "China"}
+    #  "condition": None, "entity": "China", "theme": "theme-id"}
     # who + claim required; at least one of metric/target/by; entity = ticker/company/asset or None.
 ]
 
@@ -85,6 +92,11 @@ RELATIONS = [
     #       owns_stake | endorses | criticizes
 ]
 
+REFERENCES = [
+    # What speakers cite, use or recommend. {"kind": "book", "name": "...", "by": "Speaker", "note": "why"}
+    # kind ∈ book | article | show | person | tool | product | study. Never a sponsor.
+]
+
 OTHER_NEWS = [
     # {"icon": "...", "title": "...", "tag": "..."} or leave as [] if everything folded into a theme
 ]
@@ -93,6 +105,10 @@ GLOSSARY = [
     # {"term": "...", "def": "..."} × as needed, one tightened sentence each
 ]
 
+PLAYBOOK = [
+    # Every method the speaker lays out as steps (expected in dev/life briefs, rare in market ones):
+    # {"name": "...", "when": "daily", "steps": ["..."]}
+]
+
 # Optional, long-form/masterclass briefs only (omit otherwise):
 #   theme["part"] = "Part I · Create"  -> part divider + jump links
-# PLAYBOOK = [{"name": "...", "when": "daily", "steps": ["..."]}]  -> exercise cards
