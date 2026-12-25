@@ -53,16 +53,19 @@
   "plPZrzlf_6s": [
     {"name": null, "what": "Bio manufacturing and commercialization (not discovery) from an MIT team; in stealth, round led by Menlo Ventures.", "who": "Lisa Dolan", "tie": "invested", "sector": "biotech", "quote": "the one that I invested in is called LRA Labs", "heard": "LRA Labs"},
     {"name": null, "what": "MIT robotics company that automates rock crushing for mining and cement, now working with cement makers.", "who": "Lisa Dolan", "tie": "invested", "sector": "robotics", "quote": "this is a robotics company out of MIT"},
-    {"name": null, "what": "AI-for-construction company moving from large builders to the mid-market.", "who": "Lisa Dolan", "tie": "invested", "sector": "software", "quote": "one of my companies that is um AI to construction"}],
+    {"name": null, "what": "AI-for-construction company moving from large builders to the mid-market.", "who": "Lisa Dolan", "tie": "invested", "sector": "software", "quote": "one of my companies that is um AI to construction"},
+    {"name": "Mercor", "what": "Recruits experts who label data for OpenAI, Nvidia and Meta, now moving into physical-world data; seed investor in a company now put at $20B.", "who": "Lisa Dolan", "tie": "invested", "sector": "ai-infra", "quote": "one of my biggest wins was investing in Merkore at Seed", "heard": "Merkore"}],
   "1Q_7yU7FZ1k": [
     {"name": null, "what": "Memory company he has just backed, still in stealth; he expects new materials such as ferroelectrics to matter.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "memory company as well that's still a stealth"},
     {"name": null, "what": "Vertical GaN power company: converts 800V to 48, 12 or 5V in one step for data centers.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a couple of companies, one of those vertical"},
     {"name": "Snowcap", "what": "Superconducting compute, aimed at about 1,000x better power performance.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a superconducting company snowcap", "heard": "snowcap"},
     {"name": "d-Matrix", "what": "Inference chips that stack memory on compute to get past the bandwidth limits of HBM.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a company Dmatrix", "heard": "Dmatrix"}],
   "WbqaKKLNlaI": [
-    {"name": null, "what": "One of a handful of AI prediction companies trying to forecast markets; he would not say which.", "who": "Chris Camillo", "tie": "advises", "sector": "finance", "quote": "I'm advising one of the large uh prediction AI companies"}],
+    {"name": null, "what": "One of a handful of AI prediction companies trying to forecast markets; he would not say which.", "who": "Chris Camillo", "tie": "advises", "sector": "finance", "quote": "I'm advising one of the large uh prediction AI companies"},
+    {"name": "Anthropic", "what": "Claude maker; holds a stake but thinks a $30-40T valuation would run into governments, unlike Amazon.", "who": "Chris Camillo", "tie": "invested", "sector": "ai-infra", "quote": "I'm invested in Anthropic"}],
   "ipR3gsHE9U0": [
-    {"name": null, "what": "One of \"the big three\" humanoid robot companies, backed eight years ago.", "who": "Chris Camillo", "tie": "invested", "sector": "robotics", "quote": "the founders of one of the big three robot companies"}],
+    {"name": null, "what": "One of \"the big three\" humanoid robot companies, backed eight years ago.", "who": "Chris Camillo", "tie": "invested", "sector": "robotics", "quote": "the founders of one of the big three robot companies"},
+    {"name": null, "what": "A couple of Japanese companies, one making the scanning equipment that tests chips before they go into the rack.", "who": "Chris Camillo", "tie": "invested", "sector": "semis", "quote": "I'm invested in a couple foreign companies in Japan"}],
   "6czo-C3FU7I": [
     {"name": null, "what": "One of the largest US banks cut its AWS and Google Cloud spend and built six data centers of its own.", "who": null, "tie": "knows_of", "sector": "finance", "quote": "six completely independent ground-up data centers"},
     {"name": "Obliteration AI", "what": "Provides models with the guardrails removed, for red teams.", "who": "Jason Calacanis", "tie": "incubated", "sector": "software", "quote": "We incubated a company Obliteration AI"}],
@@ -79,7 +82,9 @@
   "4zvicsf1bJQ": [
     {"name": null, "what": "A testosterone-replacement (TRT) business the hosts backed instead of building their own.", "who": null, "tie": "invested", "sector": "health", "quote": "we invested in one that that worked"}],
   "IRirdwG8t3U": [
-    {"name": null, "what": "Fintech-for-healthcare startup: told no on its Series A, bridging with about $3M mostly from insiders.", "who": "Jenny Fielding", "tie": "invested", "sector": "finance", "quote": "18 months ago I would have gotten a series A done"}],
+    {"name": null, "what": "Fintech-for-healthcare startup: told no on its Series A, bridging with about $3M mostly from insiders.", "who": "Jenny Fielding", "tie": "invested", "sector": "finance", "quote": "18 months ago I would have gotten a series A done"},
+    {"name": "Loft Orbital", "what": "Shared satellite missions and AI computing in orbit, with a $1B investment from Abu Dhabi; on the board for about seven years.", "who": "Jeff Clavier", "tie": "invested", "sector": "space", "quote": "I've invested in the company and been on the on the on the board for about seven years now"},
+    {"name": "DroneDeploy", "what": "Drone mapping software backed 13 years ago; the sale at about 10x revenue returned half the fund.", "who": "Jeff Clavier", "tie": "invested", "sector": "software", "quote": "drone deploy which is a company I invested in", "heard": "drone deploy"}],
   "UjSfp3lmj9c": [
     {"name": "Ollama", "what": "Runs AI models locally; about 10 million users.", "who": "Tomasz Tunguz", "tie": "invested", "sector": "ai-infra", "quote": "We're investors in a company called Ollama"},
     {"name": "Zipline", "what": "Drone delivery of food, groceries and prescriptions.", "who": "Jason Calacanis", "tie": "invested", "sector": "robotics", "quote": "we're investors in Zipline"}],
@@ -151,5 +156,103 @@
   "LPNei_RVVKA": [
     {"name": "Serato", "what": "DJ software tied to mixing hardware, which protects it from AI clones.", "who": "Andrew Wilkinson", "tie": "invested", "sector": "software", "quote": "which is DJ software", "heard": "Sorado"}],
   "ipoLo_2kf-c": [
-    {"name": null, "what": "West Virginia power plant of 1.3 GW, bought with partners before the data center boom; about 8% of the state's electricity.", "who": "Tony Robbins", "tie": "invested", "sector": "energy", "quote": "I bought a power plant myself there"}]
+    {"name": null, "what": "West Virginia power plant of 1.3 GW, bought with partners before the data center boom; about 8% of the state's electricity.", "who": "Tony Robbins", "tie": "invested", "sector": "energy", "quote": "I bought a power plant myself there"},
+    {"name": null, "what": "AI-agent implementation company: it analyzes what each employee does, finds the 40-60% that is routine and hands it to a digital assistant.", "who": "Tony Robbins", "tie": "works_with", "sector": "software", "quote": "so I have a company that does implementation"}],
+  "y2-O5g-4qzQ": [
+    {"name": "Figure Technologies", "what": "Blockchain lending and settlement, first pitched as a decentralized DTCC; the stake came through Morgan Creek, and founder Mike Cagney then originated loans directly to prove it works.", "who": "Anthony Pompliano", "tie": "invested", "sector": "finance", "quote": "when I first uh invested in um Figure I was uh through Morgan Creek", "heard": "Figure"}],
+  "0Xz5_SQTkcU": [
+    {"name": null, "what": "A young investor's venture fund that got into Instinct early; the speaker calls the exposure minuscule next to a direct stake.", "who": null, "tie": "invested", "sector": "finance", "quote": "I invested in his fund"}],
+  "MbKlEvW9YAQ": [
+    {"name": "Silvia", "what": "AI that reads all of a person's accounts and private holdings and answers questions about them; it belongs to Pompliano's public company.", "who": "Eric Jackson", "tie": "board", "sector": "finance", "quote": "before I joined the board of Sylvia", "heard": "Sylvia"}],
+  "NcEnNQRVKx8": [
+    {"name": "Silvia", "what": "AI product of Pompliano's public company: attach every account, private investments included, and ask about the whole picture.", "who": "Anthony Pompliano", "tie": "founded", "sector": "finance", "quote": "The public company that we have has an AI product called Sylvia", "heard": "Sylvia"},
+    {"name": null, "what": "Platform that tells the stories of people who got past gambling addiction; a minority stake, bought on the view that gambling is a national crisis.", "who": "Anthony Pompliano", "tie": "invested", "sector": "health", "quote": "we acquired a minority stake in what I think is probably the leading platform"}],
+  "NRRTQLR1P1w": [
+    {"name": null, "what": "Mortgage servicing company for Fannie, Freddie and Ginnie loans, kept separate from NEXA so loan officers can be paid to retain their own borrowers.", "who": "Mike Kortes", "tie": "founded", "sector": "finance", "quote": "I now have a company called Evoland", "heard": "Evoland"}],
+  "pV36rrUAHUM": [
+    {"name": "Unity", "what": "Game engine the hosts backed privately when it was small and sold at the IPO; now back as a trade on AI-made games.", "who": null, "tie": "invested", "sector": "software", "quote": "this is a company that we invested in privately when it was a pretty small company"}],
+  "6TguPg4Fy1w": [
+    {"name": null, "what": "Pokemon trade show: about $600,000 for a minority stake, grown from one hotel room in Frisco to 20 shows and 700,000 attendees, then sold.", "who": "Chris Camillo", "tie": "invested", "sector": "consumer", "quote": "I took a minority but massive stake in the company"}],
+  "-DmX1TkPHnM": [
+    {"name": "Agile Robots", "what": "German robotics company; Nvidia moved from partner to shareholder.", "who": "Jensen Huang", "tie": "invested", "sector": "robotics", "quote": "which led to our partnership with Agile Robots. We just made an investment in them"},
+    {"name": "Reflex Aerospace", "what": "German satellite builder in which Nvidia took a stake this year.", "who": "Jensen Huang", "tie": "invested", "sector": "space", "quote": "made an investment in uh Murilla uh made an investment in um uh uh reflex aerospace", "heard": "reflex aerospace"},
+    {"name": "Black Forest Labs", "what": "German image-generation lab; Nvidia invested last year.", "who": "Jensen Huang", "tie": "invested", "sector": "ai-infra", "quote": "Last year we made an investment in Black Forest Labs"}],
+  "z3TmPxdbs00": [
+    {"name": "Facebook", "what": "All personal savings, about $200,000, went into Facebook and Twitter at 33, before starting VaynerMedia.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "consumer", "quote": "I had invested all my savings into Facebook and Twitter"},
+    {"name": "Twitter", "what": "Part of the same $200,000 savings bet, made before starting VaynerMedia.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "consumer", "quote": "I had invested all my savings into Facebook and Twitter"}],
+  "ZFMTKhqhTOU": [
+    {"name": "Gowalla", "what": "Check-in app that competed with Foursquare; clients were still told to use Foursquare, because Gowalla was not innovating.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "consumer", "quote": "I was an investor in Koala", "heard": "Koala"},
+    {"name": "Uber", "what": "Ride hailing; passed on the angel round and got in soon after.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "consumer", "quote": "I passed in the angel angel but I got in pretty quickly after that"},
+    {"name": "Snapchat", "what": "Early stake in the messaging app, described as a good outcome.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "consumer", "quote": "Snapchat was good"},
+    {"name": "Venmo", "what": "Payments app; made less than possible because it was sold before the big exit.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "finance", "quote": "Venmo was remarkable"},
+    {"name": "Liquid Death", "what": "Canned-water brand started by Mike, a former employee; a big exit is expected.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "consumer", "quote": "Liquid death is going to be a big one", "heard": "Liquid death"},
+    {"name": "VCR Group", "what": "Restaurant group run by friend David Rodolitz (Flyfish, Capon's Chophouse, Capon's Burgers); also backed Rodolitz's two earlier restaurant groups.", "who": "Gary Vaynerchuk", "tie": "invested", "sector": "consumer", "quote": "VCR group, my restaurant group"},
+    {"name": "VaynerWatt", "what": "TV production company with Eric Wattenberg, making shows for ABC and Hulu.", "who": "Gary Vaynerchuk", "tie": "founded", "sector": "consumer", "quote": "I have a TV production company that no one on earth knows about called Veinner Watt", "heard": "Veinner Watt"}],
+  "WY9TXuYhJmQ": [
+    {"name": null, "what": "Martine Rothblatt's company, which prints organs and has installed them in primates; on the board for 20 years.", "who": "Ray Kurzweil", "tie": "board", "sector": "biotech", "quote": "I've been on her board of directors for 20 years"}],
+  "aZNSQxfPmqE": [
+    {"name": "Human Longevity", "what": "Genome sequencing at scale combined with microbiome, full-body MRI and blood chemistry; co-founded with Craig Venter and Bob Hariri.", "who": "Peter Diamandis", "tie": "founded", "sector": "health", "quote": "Bob Hariri and I founded it together"}],
+  "M-2o9YhXp-E": [
+    {"name": null, "what": "Weapons company that also runs tactical training, from a speaker with a special operations background.", "who": null, "tie": "works_with", "sector": "geopolitics", "quote": "I have a a weapons company"}],
+  "bQPU6UJ4iCw": [
+    {"name": "Minimal Company", "what": "Phones for people who do not want to scroll, started by a friend; millions of dollars on Kickstarter.", "who": "Greg Isenberg", "tie": "knows_of", "sector": "consumer", "quote": "our friend of mine started something called the Minimal Company"}],
+  "Jb9useQG_TE": [
+    {"name": "Corgi", "what": "Insurance company that also opens cafes, where YC put its office-hour simulators; about 100 planned.", "who": "Jared Friedman", "tie": "invested", "sector": "finance", "quote": "So Corgi, this insurance company that we funded"},
+    {"name": "Scale AI", "what": "Data labeling for AI; YC was in early enough to see the trend begin.", "who": "Jared Friedman", "tie": "invested", "sector": "ai-infra", "quote": "we invested in this company called Scale.ai", "heard": "Scale.ai"},
+    {"name": "Deepgram", "what": "Speech AI, ten years old and working on it long before ChatGPT.", "who": "Jared Friedman", "tie": "invested", "sector": "ai-infra", "quote": "that's a YC company called Deepgram"},
+    {"name": "cmux", "what": "Terminal built for coding agents, after a pivot from another idea; Friedman uses it all the time.", "who": "Jared Friedman", "tie": "invested", "sector": "dev-workflow", "quote": "It's this YC company that wasn't originally working on this", "heard": "Seamux"},
+    {"name": null, "what": "Newer tool for running coding agents, described as the next generation of Conductor; many at YC now use it.", "who": "Jared Friedman", "tie": "invested", "sector": "dev-workflow", "quote": "a newer YC company called Cappy", "heard": "Cappy"},
+    {"name": "Agent Phone", "what": "Phone numbers for AI agents, which cannot easily get one themselves; from a recent YC batch.", "who": "Jared Friedman", "tie": "invested", "sector": "software", "quote": "There's this company called Agent Phone that was in a a recent batch"},
+    {"name": "Gecko Robotics", "what": "Robotics company YC backed ten years ago, one of the few early ones that worked.", "who": "Jared Friedman", "tie": "invested", "sector": "robotics", "quote": "we do have a company called Gecko Robotics from 10 years ago"},
+    {"name": null, "what": "Consumer fan-fiction app that post-trains open models to write better stories, since the labs focus on coding and work tasks.", "who": "Jared Friedman", "tie": "knows_of", "sector": "consumer", "quote": "this company that is post training models to be better at storytelling"}],
+  "h8P0ibXimwA": [
+    {"name": "LiveRail", "what": "Video advertising technology that grew out of Trilulilu; Biriș stayed a shareholder when it moved to London, until Facebook bought it.", "who": "Sergiu Biris", "tie": "founded", "sector": "software", "quote": "am rămas în continuare acționar în compania respectivă", "heard": "Live Railrail"}],
+  "9jyAYHFLEd0": [
+    {"name": "Cresta", "what": "AI for customer-service teams; sold to Salesforce the day before the interview.", "who": "Sebastian Thrun", "tie": "founded", "sector": "software", "quote": "we just sold Cresta to Salesforce yesterday"}],
+  "JEZVl3BkSLk": [
+    {"name": "Spotify", "what": "Music streaming; on the board for more than ten years, after an article on the subject caught Daniel Ek's attention.", "who": "Shishir Mehrotra", "tie": "board", "sector": "consumer", "quote": "I've been on the board of directors at Spotify for over ten years now"}],
+  "4J7tjyVCrqA": [
+    {"name": "SpaceX", "what": "Launch, Starlink and compute; 137 Ventures' largest position, held for 16 years.", "who": "Christian Garrett", "tie": "invested", "sector": "space", "quote": "it's a company we've obviously been invested in for 16 years"},
+    {"name": "Varta", "what": "Makes products in orbit for the drug and defense industries, made possible by cheaper launch.", "who": "Christian Garrett", "tie": "invested", "sector": "space", "quote": "We had companies that we've been investing in for a long time like Varta"},
+    {"name": "Cognition", "what": "AI coding; held because a third party that is not tied to one lab has an advantage.", "who": "Christian Garrett", "tie": "invested", "sector": "dev-workflow", "quote": "we've obviously invested quite a bit in Cognition"},
+    {"name": "Hex", "what": "Data-analysis software at the app layer; 137 just co-led the round.", "who": "Christian Garrett", "tie": "invested", "sector": "software", "quote": "We just co-led Hex's round"},
+    {"name": "Ramp", "what": "Pulls back-office finance work into one product; the original thesis is said to have played out.", "who": "Christian Garrett", "tie": "invested", "sector": "finance", "quote": "Ramp is a company we've been invested in for years"},
+    {"name": "Applied Intuition", "what": "Software for vehicles and other machines on wheels: cars, construction, mining, trucking.", "who": "Christian Garrett", "tie": "invested", "sector": "robotics", "quote": "They're a company that we've that we've been investing in", "heard": "applied intuition"},
+    {"name": "General Matter", "what": "Bringing uranium enrichment back to the US with newer technology and sensors.", "who": "Christian Garrett", "tie": "invested", "sector": "energy", "quote": "general matter which another company we're really excited about", "heard": "general matter"},
+    {"name": "Palantir", "what": "Data platform for government and industry; 137's team has held it for almost 20 years.", "who": "Christian Garrett", "tie": "invested", "sector": "software", "quote": "we've been invested in that company almost 20 years"},
+    {"name": null, "what": "European defense production company, built to fix slow and scattered manufacturing; Garrett is a minority co-founder, with two well-known Palantir people running it.", "who": "Christian Garrett", "tie": "founded", "sector": "geopolitics", "quote": "I'm glad to be a minority co-founder in the company", "heard": "owner"}],
+  "IPh6xED5lws": [
+    {"name": "SpaceX", "what": "Holds it for the share of world output space could reach, and for the ride with Musk; said as a disclaimer.", "who": "Hywel George", "tie": "invested", "sector": "space", "quote": "as a disclaimer I'm invested in"}],
+  "HnS4kP2gLNQ": [
+    {"name": "Eightco", "what": "Listed company that holds an OpenAI stake and the World token; part of Bitmine's holdings, called undervalued.", "who": "Tom Lee", "tie": "invested", "sector": "crypto", "quote": "We have Eight Co", "heard": "Eight Co"},
+    {"name": "Beast Industries", "what": "MrBeast's company; Bitmine holds a large stake and expects it to become the next financial services company.", "who": "Tom Lee", "tie": "invested", "sector": "finance", "quote": "we have a huge stake in Beast", "heard": "Beast"}],
+  "_IgOzpDCL7U": [
+    {"name": null, "what": "Buys small private businesses and holds them indefinitely, Berkshire-style, with an ex-Nvidia engineer as CTO modernizing their systems.", "who": "Lyn Alden", "tie": "works_with", "sector": "finance", "quote": "we have a company that buys private businesses", "heard": "orangejuice.com"}],
+  "x7fwBcHTbzE": [
+    {"name": "Aragon", "what": "Agentic operating system for enterprises: one prompt interface on top of existing tools.", "who": "Jason Calacanis", "tie": "invested", "sector": "software", "quote": "two of the three of them I've made an investment in"},
+    {"name": "Tax GPT / Taxfyle", "what": "AI operating system for accountants and tax professionals; came through the Launch accelerator.", "who": "Jason Calacanis", "tie": "invested", "sector": "software", "quote": "two of the three of them I've made an investment in", "heard": "Tax GPT"},
+    {"name": null, "what": "Watermarks every document inside a company to trace leaks; the new name was not recalled on air.", "who": "Jason Calacanis", "tie": "invested", "sector": "software", "quote": "I have an investment in a company"}],
+  "uIc_LjxKhOg": [
+    {"name": "Stillcore Capital", "what": "Fund that invests in the Bittensor (TAO) ecosystem and its 128 subnets; Calacanis is also a consulting partner.", "who": "Jason Calacanis", "tie": "invested", "sector": "crypto", "quote": "for which Jason is a consulting partner and investor"}],
+  "Mim2RU7zMqo": [
+    {"name": "Uber", "what": "Ride hailing; still holds some stake, next to stakes in self-driving companies.", "who": "Jason Calacanis", "tie": "invested", "sector": "consumer", "quote": "I still have some stake in that"}],
+  "-4NTVlaeveo": [
+    {"name": "Wisewell", "what": "Home water machine on subscription, with retention closer to a utility; Calacanis was negotiating a stake and not yet an investor.", "who": "Jason Calacanis", "tie": "knows_of", "sector": "consumer", "quote": "I'm negotiating a little slice for JCAL here", "heard": "Wise Well"}],
+  "axobPcuvUZg": [
+    {"name": "Hyperloop One", "what": "Shervin Pishevar's tube-transport startup, based on Musk's open idea; the whole investment was lost.", "who": "Jason Calacanis", "tie": "invested", "sector": "consumer", "quote": "Hyperloop I invested in", "heard": "Hyperloop"}],
+  "COAiuJr1n4w": [
+    {"name": "EvenUp", "what": "AI for personal-injury law, with an edge from private case and negotiation data the big models do not have.", "who": "Chris Farmer", "tie": "invested", "sector": "software", "quote": "we have a company called Evenup in the personal injury laws space", "heard": "Evenup"},
+    {"name": "Windborne", "what": "Weather modeling on data it collects itself in the atmosphere, which keeps it ahead of the labs.", "who": "Kanu Gulati", "tie": "invested", "sector": "software", "quote": "we have a a a weather modeling company called windborn", "heard": "windborn"},
+    {"name": null, "what": "Turns tax rules into formal logic so AI can prove its answers.", "who": "Kanu Gulati", "tie": "invested", "sector": "software", "quote": "PMAN labs would be one of them that is going after taxes", "heard": "PMAN labs"},
+    {"name": "Logos Research", "what": "Out of Imperial College London; formal verification for financial code.", "who": "Kanu Gulati", "tie": "invested", "sector": "software", "quote": "Logos research out of Imperial College in London", "heard": "Logos research"},
+    {"name": null, "what": "Chip design company about to release a chip with some 20 people, with agents doing much of the design work.", "who": null, "tie": "invested", "sector": "semis", "quote": "we investing in a a chip design company"},
+    {"name": null, "what": "Personal AI agent from the Khosla portfolio that runs errands on your behalf, a rival to Instinct.", "who": "Kanu Gulati", "tie": "invested", "sector": "software", "quote": "Vajjo, which is a KV portfolio company", "heard": "Vajjo"},
+    {"name": "Rabbit", "what": "Device you talk to instead of using apps; it overpromised, but the same early bet would be made again.", "who": "Kanu Gulati", "tie": "invested", "sector": "consumer", "quote": "I did make an investment in a company called Rabbit"},
+    {"name": "Factory", "what": "AI coding agents; Menlo put money in, though Das was not involved personally and rates rival Cognition too.", "who": "Deedy Das", "tie": "invested", "sector": "dev-workflow", "quote": "we invested in in one of them", "heard": "factory"},
+    {"name": null, "what": "Three accounting companies picked after the fund studied the field and interviewed executives; open to more.", "who": "Sheel Mohnot", "tie": "invested", "sector": "finance", "quote": "we invested in three companies"},
+    {"name": "OpenAI", "what": "ChatGPT maker; Khosla Ventures was one of the early investors.", "who": "Kanu Gulati", "tie": "invested", "sector": "ai-infra", "quote": "very proud early investors in open AI"},
+    {"name": "Micro1", "what": "Training and reinforcement-learning data for AI labs, expected to spread from labs to large companies.", "who": null, "tie": "invested", "sector": "ai-infra", "quote": "We're investors in in companies like Micro1"}],
+  "0XefSBzn7iM": [
+    {"name": "Density", "what": "Sensors that count people in offices, to show open desks and which rooms need cleaning; an investor for 10 years.", "who": "Jason Calacanis", "tie": "invested", "sector": "software", "quote": "Company Density IO that we've been investors in for 10 years", "heard": "Density IO"},
+    {"name": null, "what": "Cultivated-meat company; the experience left a view that regulation is hard and the sector is not doing well.", "who": "Yuki Shirato", "tie": "invested", "sector": "consumer", "quote": "angel invested in the cultivated meat company before"}]
 }

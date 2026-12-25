@@ -28,12 +28,14 @@ LEAD_CUES = re.compile(
     r"|invest(?:ed|ing) (?:in|so|early|twice|three)|investments? in (?:a|an|this|that|one|some|the)|(?:invest|investments?|made) in (?:\w+ ){0,3}compan\w+|advis(?:ing|er to|or to|ers? (?:at|for))"
     r"|incubated|co-?founded|(?:helped found|founded) \w+|financial interest|(?:angel|first|small) check|led the (?:first|seed|series|round)"
     r"|involved (?:with|in) (?:a|an|this|one|it)|on the board of|have (?:our|a|an) (?:\w+ ){0,2}company|bought an? (?:\w+ ){0,2}(?:plant|company|business)"
-    r"|(?:made|make) (?:\w+ ){0,2}investments?)\b"
+    r"|(?:made|make) (?:\w+ ){0,2}investments?|invested (?:\w+ ){1,4}(?:in|into)|been investing (?:in|for)|co-led"
+    r"|(?:minority|massive|huge|big|large|small) (?:\w+ ){0,2}stake in|(?:on|joined) (?:the|her|his|their) board of|minority co-?founder|just sold [A-Z]\w+)\b"
     r"|\b(?:full|quick|personal) disclosure\b|\bfull transparency\b|\bboth investors\b|\byou(?:'re| are) an investor in\b"
     r"|\b(?:my|our) portfolio\b|\bportfolio (?:compan|CEO|founder)\w*|\bportfolio company of (?:mine|ours)\b"
     r"|\b(?:one of|another) (?:my|our) (?:companies|investments|startups)\b|\bcompany (?:that )?(?:I|we)(?:'m| am|'re| are)? (?:recently |got |very )*(?:involved|founded|helped|backed|funded)\b"
     r"|\binvestor in a company\b|\bthat I am involved\b|\bstealth\b|\b(?:I|we) (?:\w+ ){0,2}(?:backed|seeded|funded) (?:a|an|this|one|the)\b|\bearliest \w+ investor"
     r"|\b(?:can't|cannot|won't|shouldn't|not going to|don't want to) (?:say|name|mention|tell you)\b(?=[^.?]{0,30}(?:\b(?:name|compan\w+|startup|which|who|them|here)|[.,]))"
+    r"|\b(?:sunt|r[aă]mas)[^.]{0,20} ac[tțţ]ionar [iî]n\b"
     r"|\bam (?:mai )?investit [iî]n\b|\bnu (?:pot|vreau|o) s[aă] (?:spun|zic|dau)[^.]{0,20}(?:nume|compani)", re.I)
 FILLERS = re.compile(r"\b(?:uh|um)\b,? ?|\b(\w+) (?=\1\b)", re.I)
 

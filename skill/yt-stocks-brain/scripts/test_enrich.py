@@ -41,6 +41,8 @@ for s in ("full disclosure, it's mine", "I'm an investor in a company called X",
 for s in ("investors are nervous", "I can't say I agree", "the company reported earnings"):
     assert not e.LEAD_CUES.search(s), s
 for s in ("like, I'm uh blessed to be an investor in in them", "an example of a company that I helped found Foo", "we have an investment in space company called Portal",
-          "there's a startup but I'm not going to mention them", "I bought a power plant myself"):
+          "there's a startup but I'm not going to mention them", "I bought a power plant myself",
+          "we acquired a minority stake in a platform", "I had invested all my savings into Facebook", "before I joined the board of Silvia",
+          "we just co-led the round", "am rămas în continuare acționar în compania respectivă"):
     assert e.lead_spots(s), s
 print("enrich ok")
