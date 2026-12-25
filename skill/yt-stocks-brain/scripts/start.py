@@ -17,6 +17,8 @@ import re
 import subprocess
 import sys
 
+from enrich import LEAD_CUES
+
 HERE = os.path.dirname(os.path.realpath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))  # skill/yt-stocks-brain/scripts -> repo root
 
@@ -63,6 +65,10 @@ def main():
     print(r.stdout.strip())
     txt = os.path.splitext(srt)[0] + ".txt"
     print("transcript:", txt)
+    if os.path.exists(txt):
+        for i, p in enumerate(open(txt, encoding="utf-8").read().split("\n"), 1):
+            for m in LEAD_CUES.finditer(p):
+                print(f"lead? line {i}: ...{p[max(0, m.start() - 60):m.end() + 120].strip()}...")
 
 
 if __name__ == "__main__":

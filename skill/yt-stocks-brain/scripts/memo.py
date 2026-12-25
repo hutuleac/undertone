@@ -219,6 +219,14 @@ def context():
             print(f"    · {r['date']} {r['channel']}: {' / '.join(r['notes'])} ({r['html']})")
         for c in i["claims"][:2]:
             print(f"    → {c['who']}: {c['claim']} ({c['by_when'] or 'no date'})")
+    import dossier
+    print("\n## changes of side in the new briefs (speaker, name, before -> after)")
+    for line in dossier.moves(db, [b["html"] for b in new]) or ["(none)"]:
+        print(f"- {line}")
+    print("\n## stakes disclosed and unnamed companies in the new briefs")
+    for r in db.execute(f"""SELECT l.*, b.html FROM leads l JOIN briefs b ON b.id = l.brief_id
+                            WHERE b.html IN ({','.join('?' * len(new)) or 'NULL'})""", [b["html"] for b in new]):
+        print(f"- {r['name'] or r['heard'] or 'not named'} ({r['tie']} by {r['who_key'] or 'a speaker'}): {r['what']} ({r['html']})")
     print("\n## hot takes in the new briefs")
     ids = [b["html"] for b in new]
     for t in db.execute(f"""SELECT t.take, t.cite, b.html FROM takes t JOIN briefs b ON b.id = t.brief_id

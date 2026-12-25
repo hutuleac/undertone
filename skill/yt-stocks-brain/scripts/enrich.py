@@ -5,6 +5,7 @@ fill the gap for briefs written before the fields existed. Anything ambiguous st
 """
 import glob
 import hashlib
+import functools
 import json
 import math
 import os
@@ -16,6 +17,25 @@ from entities import split_list
 
 TIMES_PATH = os.path.join("kb", "quote_times.json")
 TOPICS_PATH = os.path.join("kb", "topics.json")
+LEADS_PATH = os.path.join("kb", "leads_backfill.json")
+
+# Phrases that usually announce a stake, or a company the speaker describes but does not name.
+# start.py lists the paragraphs so the brief can't miss them; most hits still need a human read.
+LEAD_CUES = re.compile(
+    r"\b(?:full|quick) disclosure\b|\b(?:I'm|I am|we're|we are|been) (?:\w+ ){0,3}(?:investors? in|shareholders? (?:in|of)|invested in|an? advis[eo]r to)"
+    r"|\b(?:I|we) (?:\w+ ){0,2}(?:invest(?:ed)? in (?:a|an|this|one|the company)|backed|seeded|funded|incubated|led the (?:seed|round|series))\b"
+    r"|\bportfolio compan(?:y|ies)\b|\bone of (?:my|our) (?:companies|investments|startups)\b|\bon the board of\b"
+    r"|\bstealth\b|\b(?:can't|cannot|won't|shouldn't|not going to|don't want to) (?:say|name|mention|tell you)\b[^.?]{0,30}\b(?:name|compan\w+|startup|which|who)"
+    r"|\bam (?:mai )?investit [iî]n\b|\bnu (?:pot|vreau|o) s[aă] (?:spun|zic|dau)[^.]{0,20}(?:nume|compani)", re.I)
+
+
+@functools.lru_cache
+def load_leads():
+    """Curated LEADS rows for older briefs: {video id: [row]}."""
+    try:
+        return json.load(open(LEADS_PATH, encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
 
 # Labels written before the fixed STANCES set. Everything else outside the set is a theme badge
 # ("Contested", "Structural bet"), which says nothing about the entity, so it becomes None.

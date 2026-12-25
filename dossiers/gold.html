@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Commodity: Gold</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+
+.pos{list-style:none;margin:18px 0 0;padding:0;}
+.pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
+.d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
+.d::after{content:"";position:absolute;inset:-7px;}
+.d.c2{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;}.d.c3{width:14px;height:14px;margin:-7px 0 0 -7px;}
+.d.s2{top:16%;background:var(--pos);}.d.s1{top:50%;background:var(--mid);}.d.s0{top:84%;background:var(--neg);}
+.d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
+:root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
+.st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
+.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.dl a,.now a{color:var(--muted);text-underline-offset:3px;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ties small{display:inline;}
+.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#dossiers">&#8592; All dossiers</a></div>
+    <div class="kicker">Commodity</div>
+    <h1>Gold</h1>
+    <div class="byline">29 briefs, through 2026-12-23</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">Newest first</div>
+      <h2>Where people stand</h2>
+      <ul class="pos"><li class="axis" aria-hidden="true"><div class="who"></div><div class="track"><span style="left:4.37%">Jul</span><span style="left:21.31%">Aug</span><span style="left:38.25%">Sep</span><span style="left:54.64%">Oct</span><span style="left:71.58%">Nov</span><span style="left:87.98%">Dec</span></div><div class="now"></div></li><li><div class="who"><b>Lyn Alden</b></div><div class="track"><a class="d s2 c2" style="left:56.83%" href="../bitcoin-magazine_2026-10-05_lyn-alden-nothing-stops-this-train-btc-ai-equities-bond-market-analysis.html#gold-bitcoin" title="2026-10-05 · Owns: Holder; $4,000 reasonable, needs consolidation after the run."></a><a class="d s2 c3" style="left:64.48%" href="../wealthion_2026-10-19_the-treasurys-gold-revaluation-play-lyn-alden.html#gold-revaluation" title="2026-10-19 · Positive: Revaluation of official holdings would be a shock that likely pushes people toward gold."></a><a class="d s2 c3" style="left:100.0%" href="../vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html#gold-bitcoin" title="2026-12-23 · Owns: Long-term bull and holder; hopes the mid-$3,000s hold as the new range."></a></div><div class="now"><span class="st s2">Owns</span> <a href="../vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html#gold-bitcoin">2026-12-23</a><p>Long-term bull and holder; hopes the mid-$3,000s hold as the new range.</p></div></li><li><div class="who"><b>Jordi Visser</b></div><div class="track"><a class="d s2 c2" style="left:21.31%" href="../anthony-pompliano_2026-08-01_bitcoin-is-the-best-hedge-fund-that-s-ever-existed.html#bitcoin-best-hedge-fund" title="2026-08-01 · Owns: Chosen as his secondary store-of-value pick over other crypto assets given uncertainty about which altcoins survive 3 years out."></a><a class="d s2 c2" style="left:27.87%" href="../when-shift-happens_2026-08-13_the-smartest-investors-aren-t-chasing-ai-they-re-buying-bitcoin-jordi-visser-e182.html#eth-scarcity-book" title="2026-08-13 · Owns: Owned as a scarce asset."></a><a class="d s2 c3" style="left:29.51%" href="../jordi-visser_2026-08-16_ai-is-changing-time-those-who-can-t-compete-compute.html#macro-debasement" title="2026-08-16 · Positive: Already moved as part of the debasement trade; China added 20 tons in July, its largest monthly purchase since October 2023."></a><a class="d s2 c1" style="left:36.61%" href="../anthony-pompliano_2026-08-29_bitcoin-to-1-million.html#bitcoin-price-target" title="2026-08-29 · Positive: Bitcoin-gold correlation is at its highest ever; both framed as the market's chosen 'scarcity' assets."></a><a class="d s2 c2" style="left:74.86%" href="../anthony-pompliano_2026-11-07_the-midterms-just-destroyed-the-ai-trade.html#liquidity" title="2026-11-07 · Positive: Bouncing; correlated with Bitcoin."></a><a class="d s2 c2" style="left:93.99%" href="../anthony-pompliano_2026-12-12_will-bitcoin-survive-the-quantum-risk.html#outlook-2027" title="2026-12-12 · Positive: Expected to have a big 2027"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../anthony-pompliano_2026-12-12_will-bitcoin-survive-the-quantum-risk.html#outlook-2027">2026-12-12</a><p>Expected to have a big 2027</p></div></li><li><div class="who"><b>Kevin Paffrath</b></div><div class="track"><a class="d s0 c3" style="left:57.38%" href="../meet-kevin_2026-10-06_our-economy-is-about-to-explode-agentic-ai-shock.html#copper-gold" title="2026-10-06 · Negative: Top in per his Jan 30 call; eight-year bear market."></a><a class="d s0 c2" style="left:93.44%" href="../meet-kevin_2026-12-11_the-unthinkable-is-about-to-happen-to-stocks-emergency-update.html#warsh-positioning" title="2026-12-11 · Negative: Bearish, since he expects a Warsh Fed to be slow to ease."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../meet-kevin_2026-12-11_the-unthinkable-is-about-to-happen-to-stocks-emergency-update.html#warsh-positioning">2026-12-11</a><p>Bearish, since he expects a Warsh Fed to be slow to ease.</p></div></li><li><div class="who"><b>Hywel George</b></div><div class="track"><a class="d s2 c1" style="left:92.9%" href="../raoul-pal-the-journey-man_2026-12-10_the-race-to-2030-raoul-pal-the-journey-man.html#running-money" title="2026-12-10 · Positive: George can wait years for a recovery in his own money"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../raoul-pal-the-journey-man_2026-12-10_the-race-to-2030-raoul-pal-the-journey-man.html#running-money">2026-12-10</a><p>George can wait years for a recovery in his own money</p></div></li><li><div class="who"><b>Mike McGlone</b></div><div class="track"><a class="d s0 c3" style="left:91.26%" href="../the-wolf-of-all-streets_2026-12-07_bitcoin-s-record-panic-has-a-surprising-twist-jordi-visser.html#fed-macro" title="2026-12-07 · Negative: McGlone: volatility at twice the S&amp;P 500, sell rallies"></a></div><div class="now"><span class="st s0">Negative</span> <a href="../the-wolf-of-all-streets_2026-12-07_bitcoin-s-record-panic-has-a-surprising-twist-jordi-visser.html#fed-macro">2026-12-07</a><p>McGlone: volatility at twice the S&amp;P 500, sell rallies</p></div></li><li><div class="who"><b>The Iced Coffee Hour</b> <small>on the show</small></div><div class="track"><a class="d s2 c2" style="left:75.41%" href="../the-iced-coffee-hour_2026-11-08_the-bitcoin-expert-americas-40-trillion-financial-reset-has-begun-do-this-now.html#printing-thesis" title="2026-11-08 · Positive: His substitute alongside land if he couldn't own Bitcoin"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../the-iced-coffee-hour_2026-11-08_the-bitcoin-expert-americas-40-trillion-financial-reset-has-begun-do-this-now.html#printing-thesis">2026-11-08</a><p>His substitute alongside land if he couldn't own Bitcoin</p></div></li><li><div class="who"><b>Cathie Wood</b></div><div class="track"><a class="d s0 c2" style="left:53.55%" href="../peter-h-diamandis_2026-09-29_cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep-296-moonshots-live.html#bitcoin-million" title="2026-09-29 · Negative: Cathie expects the gold price to fall, freeing safe-haven flows for Bitcoin."></a><a class="d s0 c3" style="left:55.19%" href="../ark-invest_2026-10-02_bill-ackman-s-inflation-warning-cathie-wood-s-response-in-the-know.html#gold-oil-bitcoin" title="2026-10-02 · Negative: Peaked when Warsh was named Fed chair; expected to keep falling."></a><a class="d s0 c2" style="left:74.86%" href="../ark-invest_2026-11-07_cathie-wood-did-the-market-overreact-to-the-election-in-the-know.html#inflation-undershoot" title="2026-11-07 · Negative: Below $4,000 from ~$5,600; expected to keep falling as inflation risks fade under Warsh."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../ark-invest_2026-11-07_cathie-wood-did-the-market-overreact-to-the-election-in-the-know.html#inflation-undershoot">2026-11-07</a><p>Below $4,000 from ~$5,600; expected to keep falling as inflation risks fade under Warsh.</p></div></li><li><div class="who"><b>Raoul Pal</b></div><div class="track"><a class="d s2 c2" style="left:72.13%" href="../raoul-pal-the-journey-man_2026-11-02_what-s-next-for-crypto-drinks-with-raoul-pal-live-november-2-2026.html#liquidity-stalled" title="2026-11-02 · Positive: Moves with financial conditions; will rally as conditions ease."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../raoul-pal-the-journey-man_2026-11-02_what-s-next-for-crypto-drinks-with-raoul-pal-live-november-2-2026.html#liquidity-stalled">2026-11-02</a><p>Moves with financial conditions; will rally as conditions ease.</p></div></li><li><div class="who"><b>AM</b> <small>on the show</small></div><div class="track"><a class="d s0 c2" style="left:71.58%" href="../am_2026-11-01_materialul-video-de-duminica-by-am-1-11-2026.html#gold-silver-crypto" title="2026-11-01 · Negative: Expects a correction; would close positions."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../am_2026-11-01_materialul-video-de-duminica-by-am-1-11-2026.html#gold-silver-crypto">2026-11-01</a><p>Expects a correction; would close positions.</p></div></li><li><div class="who"><b>Alex Wissner-Gross</b></div><div class="track"><a class="d s0 c2" style="left:66.67%" href="../peter-h-diamandis_2026-10-23_spacexs-ai-business-up-830-openai-agents-lie-and-startup-turns-mercury-into-gold-ep-305.html#programmable-matter" title="2026-10-23 · Negative: Alex: unproductive capital, scarcity premium &quot;cooked&quot;."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../peter-h-diamandis_2026-10-23_spacexs-ai-business-up-830-openai-agents-lie-and-startup-turns-mercury-into-gold-ep-305.html#programmable-matter">2026-10-23</a><p>Alex: unproductive capital, scarcity premium "cooked".</p></div></li><li><div class="who"><b>Arthur Hayes</b></div><div class="track"><a class="d s2 c3" style="left:60.11%" href="../crypto-insider_2026-10-11_the-biggest-crypto-investors-are-all-buying-these-5-narratives.html#hayes-debt-collision" title="2026-10-11 · Positive: Hayes: the other asset to own when money gets printed."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../crypto-insider_2026-10-11_the-biggest-crypto-investors-are-all-buying-these-5-narratives.html#hayes-debt-collision">2026-10-11</a><p>Hayes: the other asset to own when money gets printed.</p></div></li><li><div class="who"><b>Phil Rosen</b> <small>on the show</small></div><div class="track"><a class="d s2 c2" style="left:58.47%" href="../phil-rosen_2026-10-08_anthony-pompliano-3-assets-to-buy-for-the-next-decade.html#three-evergreen-assets" title="2026-10-08 · Positive: Hedge on government printing, a smaller holding; blends volatility with Bitcoin."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../phil-rosen_2026-10-08_anthony-pompliano-3-assets-to-buy-for-the-next-decade.html#three-evergreen-assets">2026-10-08</a><p>Hedge on government printing, a smaller holding; blends volatility with Bitcoin.</p></div></li><li hidden><div class="who"><b>Tony Robbins</b></div><div class="track"><a class="d s1 c1" style="left:49.73%" href="../pbd-podcast_2026-09-22_tony-robbins-the-next-36-months-will-change-everything-pbd-podcast-860.html#buy-sell-hold" title="2026-09-22 · Watching: Hold; Robbins has very little exposure."></a></div><div class="now"><span class="st s1">Watching</span> <a href="../pbd-podcast_2026-09-22_tony-robbins-the-next-36-months-will-change-everything-pbd-podcast-860.html#buy-sell-hold">2026-09-22</a><p>Hold; Robbins has very little exposure.</p></div></li><li hidden><div class="who"><b>The Wolf Of All Streets</b> <small>on the show</small></div><div class="track"><a class="d s2 c2" style="left:49.73%" href="../the-wolf-of-all-streets_2026-09-22_bitcoin-hits-first-real-resistance-after-pumping-45-this-quarter-gary-cardone.html#scarce-assets-vs-cheap-services" title="2026-09-22 · Positive: Cited as a scarce hard asset benefiting from the same dynamic as Bitcoin — trading at $4,500 with ~60% producer margins."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../the-wolf-of-all-streets_2026-09-22_bitcoin-hits-first-real-resistance-after-pumping-45-this-quarter-gary-cardone.html#scarce-assets-vs-cheap-services">2026-09-22</a><p>Cited as a scarce hard asset benefiting from the same dynamic as Bitcoin — trading at $4,500 with ~60% producer margins.</p></div></li></ul><button class="more" onclick="this.previousElementSibling.querySelectorAll('[hidden]').forEach(e=>e.hidden=false);this.remove()">Show 2 more</button><p class="key">High on the track is positive, low is negative; a bigger dot is stronger conviction. Every dot opens its brief. In one-guest interviews with no name on a view, the view is counted as the guest's.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Latest briefs</div>
+      <h2>What is being said</h2>
+      <ul class="dl th"><li><a href="../vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html#gold-bitcoin">The Bitcoin cryptography scare is a point for gold, but she stays long both</a><p>Gold and Bitcoin have different weaknesses, which is her reason to own the two together.</p><small>VRIC Media, 2026-12-23</small></li><li><a href="../anthony-pompliano_2026-12-12_will-bitcoin-survive-the-quantum-risk.html#outlook-2027">2027: rallies to trade, gold, silver and Bitcoin to lead</a><p>Visser expects inflation to surprise lower and the Fed to stop hiking</p><small>Anthony Pompliano, 2026-12-12</small></li><li><a href="../meet-kevin_2026-12-11_the-unthinkable-is-about-to-happen-to-stocks-emergency-update.html#warsh-positioning">Don't count on Warsh; stay unlevered and get good at AI</a><p>He sees Fed chair Kevin Warsh as slow to rescue a downturn, and his defense is no debt, cash and AI skill.</p><small>Meet Kevin, 2026-12-11</small></li><li><a href="../raoul-pal-the-journey-man_2026-12-10_the-race-to-2030-raoul-pal-the-journey-man.html#running-money">What 40 years of running money taught George</a><p>Asset allocation beats stock picking, and temperament beats both</p><small>Raoul Pal The Journey Man, 2026-12-10</small></li><li><a href="../the-wolf-of-all-streets_2026-12-07_bitcoin-s-record-panic-has-a-surprising-twist-jordi-visser.html#fed-macro">A hawkish Fed, 5% yields and everything below the 200-day</a><p>High real rates and a strong dollar are draining risk assets while money supply still grows.</p><small>The Wolf Of All Streets, 2026-12-07</small></li><li><a href="../the-iced-coffee-hour_2026-11-08_the-bitcoin-expert-americas-40-trillion-financial-reset-has-begun-do-this-now.html#printing-thesis">Bitcoin as the purest bet on money printing</a><p>Pompliano rests the whole case on one variable: as long as governments print, Bitcoin moves first and most.</p><small>The Iced Coffee Hour, 2026-11-08</small></li><li><a href="../anthony-pompliano_2026-11-07_the-midterms-just-destroyed-the-ai-trade.html#liquidity">Falling oil, DRAM and real yields turn liquidity back in Bitcoin's favour</a><p>The headwinds that hurt Bitcoin and gold this year are fading, and the midterms removed bubble risk by pushing out capex.</p><small>Anthony Pompliano, 2026-11-07</small></li><li><a href="../ark-invest_2026-11-07_cathie-wood-did-the-market-overreact-to-the-election-in-the-know.html#inflation-undershoot">Inflation will undershoot: AI deflation, cheap gas, falling oil and gold</a><p>Wood sees disinflation hiding in mismeasured software prices, falling energy costs and productivity, and wants Fed Chair Warsh to see it.</p><small>ARK Invest, 2026-11-07</small></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">From the newest briefs, by deadline</div>
+      <h2>Calls with a date ahead</h2>
+      <ul class="dl next"><li data-due="2034-12-31"><span class="by">2034</span><div>Gold enters an eight-year bear market with Kevin Warsh as Fed chair <i>If Warsh at the Fed.</i><small>Kevin Paffrath, <a href="../meet-kevin_2026-10-06_our-economy-is-about-to-explode-agentic-ai-shock.html#copper-gold">2026-10-06</a></small></div></li></ul>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Play opens the video at that second</div>
+      <h2>In their words</h2>
+      <ul class="dl "><li><q>that's the golden moment to ask for it.</q><small>Manuel Bronstein, <a href="../a16z_2026-12-21_what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai.html#trust-data">2026-12-21</a> <a class="play" href="https://www.youtube.com/watch?v=8KrSnQMZtqY&amp;t=2042s" target="_blank" rel="noopener">&#9654; 0:34:04</a></small></li><li><q>That's why I've been bearish gold.</q><small>Kevin Paffrath, <a href="../meet-kevin_2026-12-11_the-unthinkable-is-about-to-happen-to-stocks-emergency-update.html#warsh-positioning">2026-12-11</a> <a class="play" href="https://www.youtube.com/watch?v=DLXD36Rx5tw&amp;t=1914s" target="_blank" rel="noopener">&#9654; 0:31:56</a></small></li><li><q>The magic is in the comments. The gold is in the comments.</q><small>Chris Camillo, <a href="../decoded-genius_2026-11-04_80m-investor-you-have-5-years-left-to-get-rich.html#method">2026-11-04</a> <a class="play" href="https://www.youtube.com/watch?v=ipR3gsHE9U0&amp;t=3318s" target="_blank" rel="noopener">&#9654; 0:55:20</a></small></li><li><q>I don't think there's any reason to invest in gold for the last 40 years.</q><small>Chris Camillo, <a href="../decoded-genius_2026-11-04_80m-investor-you-have-5-years-left-to-get-rich.html#wealth">2026-11-04</a> <a class="play" href="https://www.youtube.com/watch?v=ipR3gsHE9U0&amp;t=6016s" target="_blank" rel="noopener">&#9654; 1:40:18</a></small></li><li><q>You don't want to sell picks and shovels. You want to dig a gold mine with new gold mine technology.</q><small>Ethan Mollick, <a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#dig-the-gold-mine">2026-11-03</a> <a class="play" href="https://www.youtube.com/watch?v=sHHYVvG_C4Q&amp;t=425s" target="_blank" rel="noopener">&#9654; 0:07:07</a></small></li><li><q>I would love to see a transmutation industry drive all these gold bugs off the cliff through transmutation of mercury and other elements and make gold too cheap to meter.</q><small>Alex Wissner-Gross, <a href="../peter-h-diamandis_2026-10-23_spacexs-ai-business-up-830-openai-agents-lie-and-startup-turns-mercury-into-gold-ep-305.html#programmable-matter">2026-10-23</a> <a class="play" href="https://www.youtube.com/watch?v=LeSIe50WfLI&amp;t=7154s" target="_blank" rel="noopener">&#9654; 1:59:16</a></small></li><li><q>If I told my Goldman wealth manager that Bill Gates would give me a billion dollars tomorrow if I loaned him this pen, they'd say don't do that deal. Give us the pen instead.</q><small>Moiz Ali, <a href="../my-first-million_2026-10-19_wealth-guide-35-insights-from-top-investors.html">2026-10-19</a></small></li><li><q>We're only as weird as gold bugs or Tesla fanatics now.</q><small>Matt Hougan, <a href="../the-wolf-of-all-streets_2026-10-09_bitcoin-is-on-sale-and-wall-street-is-picking-these-altcoins-next-matt-hougan.html#institutional-mainstream">2026-10-09</a></small></li><li><q>Bitcoin is gold with wings.</q><small>Phil Rosen / Anthony Pompliano, <a href="../phil-rosen_2026-10-08_anthony-pompliano-3-assets-to-buy-for-the-next-decade.html#bitcoin-ai-agents">2026-10-08</a> <a class="play" href="https://www.youtube.com/watch?v=KXRy49UlI1U&amp;t=1251s" target="_blank" rel="noopener">&#9654; 0:20:53</a></small></li><li><q>I think gold is going to be in an eight-year bear market because Kevin Walsh is at the helm of the Fed.</q><small>Kevin Paffrath, <a href="../meet-kevin_2026-10-06_our-economy-is-about-to-explode-agentic-ai-shock.html#copper-gold">2026-10-06</a> <a class="play" href="https://www.youtube.com/watch?v=2G642xbFBig&amp;t=1032s" target="_blank" rel="noopener">&#9654; 0:17:14</a></small></li><li><q>I think 4,000 is a very reasonable number for gold to be at.</q><small>Lyn Alden, <a href="../bitcoin-magazine_2026-10-05_lyn-alden-nothing-stops-this-train-btc-ai-equities-bond-market-analysis.html#gold-bitcoin">2026-10-05</a> <a class="play" href="https://www.youtube.com/watch?v=g7ZRC7Bhc3I&amp;t=587s" target="_blank" rel="noopener">&#9654; 0:09:49</a></small></li><li><q>The gold price peaked the day or the day after President Trump appointed Kevin Warsh to be Fed chairman, and we would not be surprised to see it continue to decline.</q><small>Cathie Wood, <a href="../ark-invest_2026-10-02_bill-ackman-s-inflation-warning-cathie-wood-s-response-in-the-know.html#gold-oil-bitcoin">2026-10-02</a> <a class="play" href="https://www.youtube.com/watch?v=4Rir6HADnT8&amp;t=973s" target="_blank" rel="noopener">&#9654; 0:16:15</a></small></li></ul>
+    </section>
+  </div>
+</div>
+<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+</body>
+</html>

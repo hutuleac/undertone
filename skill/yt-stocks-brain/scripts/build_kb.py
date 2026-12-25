@@ -53,6 +53,9 @@ CREATE TABLE topics (topic TEXT PRIMARY KEY, name TEXT);
 CREATE TABLE theme_topics (brief_id TEXT, theme_id TEXT, topic TEXT, headline INTEGER);  -- 1 = the theme is about it
 CREATE TABLE levels (brief_id TEXT, theme_id TEXT, entity_key TEXT, who_key TEXT, type TEXT, value TEXT, date TEXT);
 CREATE TABLE refs (brief_id TEXT, kind TEXT, name TEXT, who_key TEXT, note TEXT);
+-- stakes a speaker disclosed, and companies they described: name NULL = not named, heard = caption spelling
+CREATE TABLE leads (brief_id TEXT, name TEXT, heard TEXT, entity_key TEXT, who_key TEXT, tie TEXT,
+                    sector TEXT, what TEXT, quote TEXT, theme_id TEXT, t_sec INTEGER);
 CREATE TABLE playbooks (brief_id TEXT, name TEXT, cadence TEXT, steps TEXT);
 CREATE INDEX mentions_who ON mentions(who_key);
 CREATE INDEX mentions_entity ON mentions(entity_key);
@@ -184,7 +187,7 @@ def build(briefs, reg, path=DB_PATH, stances=()):
     db.executescript(SCHEMA)
     seen_claims, seen_briefs = set(), set()
     n_by = n_due = 0
-    topics, times = enrich.load_topics(), enrich.Times()
+    topics, times, old_leads = enrich.load_topics(), enrich.Times(), enrich.load_leads()
 
     def cite_key(cite, b):  # "— Lyn Alden, on rates" -> 'lyn-alden'; never registers anyone
         name = re.sub(r"^[\s—–-]+", "", re.sub(r"\s*\([^()]*\)", "", cite or "")).split(",")[0].strip()
@@ -254,8 +257,13 @@ def build(briefs, reg, path=DB_PATH, stances=()):
                                (bid, src, r.get("rel"), dst, r.get("note"), r.get("from"), r.get("to")))
         takes = d.get("hot_takes") or []
         quotes = [(t.get("id"), t["quote"]) for t in d.get("themes") or [] if t.get("quote")]
+        leads = d.get("leads") or old_leads.get(bid) or []
         at = times.get(bid, os.path.join("research-data", slug),
-                       [h.get("take") for h in takes] + [q.get("text") for _, q in quotes])
+                       [h.get("take") for h in takes] + [q.get("text") for _, q in quotes] + [x.get("quote") for x in leads])
+        db.executemany("INSERT INTO leads VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                       [(bid, x.get("name"), x.get("heard"), reg.resolve(x["name"], kind="company") if x.get("name") else None,
+                         cite_key(x.get("who"), b), x.get("tie"), x.get("sector"), x.get("what"), x.get("quote"),
+                         x.get("theme") or enrich.match_theme(x.get("what"), bags), at.get(x.get("quote"))) for x in leads])
         db.executemany("INSERT INTO takes VALUES (?,?,?,?,?,?)",
                        [(bid, h.get("take"), h.get("cite"), h.get("theme") or enrich.match_theme(h.get("take"), bags),
                          cite_key(h.get("cite"), b), at.get(h.get("take"))) for h in takes])

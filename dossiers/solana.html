@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Crypto: Solana (SOL)</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+
+.pos{list-style:none;margin:18px 0 0;padding:0;}
+.pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
+.d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
+.d::after{content:"";position:absolute;inset:-7px;}
+.d.c2{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;}.d.c3{width:14px;height:14px;margin:-7px 0 0 -7px;}
+.d.s2{top:16%;background:var(--pos);}.d.s1{top:50%;background:var(--mid);}.d.s0{top:84%;background:var(--neg);}
+.d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
+:root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
+.st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
+.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.dl a,.now a{color:var(--muted);text-underline-offset:3px;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ties small{display:inline;}
+.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#dossiers">&#8592; All dossiers</a></div>
+    <div class="kicker">Crypto</div>
+    <h1>Solana (SOL)</h1>
+    <div class="byline">21 briefs, through 2026-12-20</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">Newest first</div>
+      <h2>Where people stand</h2>
+      <ul class="pos"><li class="axis" aria-hidden="true"><div class="who"></div><div class="track"><span style="left:6.01%">Jul</span><span style="left:22.95%">Aug</span><span style="left:39.89%">Sep</span><span style="left:56.28%">Oct</span><span style="left:73.22%">Nov</span><span style="left:89.62%">Dec</span></div><div class="now"></div></li><li><div class="who"><b>AM</b> <small>on the show</small></div><div class="track"><a class="d s1 c1" style="left:100.0%" href="../am_2026-12-20_materialul-video-de-duminica-by-am-20-12-2026.html#crypto" title="2026-12-20 · Undecided: Still going through the test of time."></a></div><div class="now"><span class="st s1">Undecided</span> <a href="../am_2026-12-20_materialul-video-de-duminica-by-am-20-12-2026.html#crypto">2026-12-20</a><p>Still going through the test of time.</p></div></li><li><div class="who"><b>Jordi Visser</b></div><div class="track"><a class="d s1 c1" style="left:29.51%" href="../when-shift-happens_2026-08-13_the-smartest-investors-aren-t-chasing-ai-they-re-buying-bitcoin-jordi-visser-e182.html#eth-scarcity-book" title="2026-08-13 · Undecided: Might outperform Ethereum; he is unsure."></a><a class="d s2 c2" style="left:38.25%" href="../anthony-pompliano_2026-08-29_bitcoin-to-1-million.html#eth-sol-rotation" title="2026-08-29 · Buying: Up 50% month-to-date, its biggest monthly move since 2024, recently outperforming Ethereum."></a><a class="d s2 c3" style="left:42.62%" href="../jordi-visser_2026-09-06_the-bond-market-crash-is-a-trap-ai-agents-are-about-to-ignite-crypto.html#ai-crypto-convergence" title="2026-09-06 · Owns: Up 38% quarter-to-date, 200-day moving average turned up, consolidating at current levels."></a><a class="d s2 c2" style="left:50.27%" href="../jordi-visser_2026-09-20_the-market-didn-t-crash-humanity-didn-t-die-but-crypto-just-broke-out.html#crypto-ai-trade" title="2026-09-20 · Buying: Up 38% quarter-to-date."></a><a class="d s2 c1" style="left:53.55%" href="../anthony-pompliano_2026-09-26_bitcoin-s-iphone-moment-will-trigger-wall-street-fomo.html#bitcoin-fundamentals-breakout" title="2026-09-26 · Positive: Trading at 121 and up 4% on the day, cited as money moving into the space."></a><a class="d s2 c2" style="left:57.92%" href="../jordi-visser_2026-10-04_are-rates-and-breadth-warning-about-a-bankpocalypse-crash.html#ethereum-trust" title="2026-10-04 · Positive: Big money coming to ETH, Solana and Bitcoin"></a><a class="d s2 c2" style="left:68.31%" href="../cointelegraph_2026-10-23_why-jordi-visser-is-buying-altcoins-now-wall-street-veteran-reveals-his-bets.html#altcoin-index" title="2026-10-23 · Owns: Third-largest holding"></a></div><div class="now"><span class="st s2">Owns</span> <a href="../cointelegraph_2026-10-23_why-jordi-visser-is-buying-altcoins-now-wall-street-veteran-reveals-his-bets.html#altcoin-index">2026-10-23</a><p>Third-largest holding</p></div></li><li><div class="who"><b>Raoul Pal</b></div><div class="track"><a class="d s2 c2" style="left:68.31%" href="../when-shift-happens_2026-10-23_raoul-pal-brutally-honest-advice-about-crypto-investing-that-nobody-wants-to-hear.html#expect-drawdowns" title="2026-10-23 · Positive: Fell 80% mid-bull in 2020 before multiplying"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../when-shift-happens_2026-10-23_raoul-pal-brutally-honest-advice-about-crypto-investing-that-nobody-wants-to-hear.html#expect-drawdowns">2026-10-23</a><p>Fell 80% mid-bull in 2020 before multiplying</p></div></li><li><div class="who"><b>Tom Lee</b></div><div class="track"><a class="d s2 c2" style="left:65.03%" href="../token2049_2026-10-17_tom-lee-crypto-spring-turning-into-full-blown-bull-market-token2049-singapore-2026.html#why-bigger" title="2026-10-17 · Positive: Wants max exposure; SOL DATs own 3%"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../token2049_2026-10-17_tom-lee-crypto-spring-turning-into-full-blown-bull-market-token2049-singapore-2026.html#why-bigger">2026-10-17</a><p>Wants max exposure; SOL DATs own 3%</p></div></li><li><div class="who"><b>Nick Ducoff</b></div><div class="track"><a class="d s2 c3" style="left:60.11%" href="../the-wolf-of-all-streets_2026-10-08_bitcoin-falls-to-82k-as-samsung-brings-crypto-to-82-million-people.html#samsung-usdc" title="2026-10-08 · Positive: Rail Samsung's flow settles on; the Foundation's guest frames it as most-used chain"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../the-wolf-of-all-streets_2026-10-08_bitcoin-falls-to-82k-as-samsung-brings-crypto-to-82-million-people.html#samsung-usdc">2026-10-08</a><p>Rail Samsung's flow settles on; the Foundation's guest frames it as most-used chain</p></div></li><li><div class="who"><b>Ran Neuner</b></div><div class="track"><a class="d s2 c3" style="left:56.28%" href="../raoul-pal-the-journey-man_2026-10-01_crypto-ai-agents-and-the-next-big-cycle-w-ran-neuner-raoul-pal-the-journey-man.html#layer1-and-fees" title="2026-10-01 · Owns: 'Basically won' the L1 war; core 'savings account' holding."></a></div><div class="now"><span class="st s2">Owns</span> <a href="../raoul-pal-the-journey-man_2026-10-01_crypto-ai-agents-and-the-next-big-cycle-w-ran-neuner-raoul-pal-the-journey-man.html#layer1-and-fees">2026-10-01</a><p>'Basically won' the L1 war; core 'savings account' holding.</p></div></li><li><div class="who"><b>Matt Hougan</b></div><div class="track"><a class="d s2 c3" style="left:54.64%" href="../ryan-rotolo_2026-09-28_own-these-cryptos-if-you-want-to-profit-from-tokenization-matt-hougan.html#own-the-rails" title="2026-09-28 · Positive: Second high-performance layer-1 named as a base layer for tokenization."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../ryan-rotolo_2026-09-28_own-these-cryptos-if-you-want-to-profit-from-tokenization-matt-hougan.html#own-the-rails">2026-09-28</a><p>Second high-performance layer-1 named as a base layer for tokenization.</p></div></li></ul><p class="key">High on the track is positive, low is negative; a bigger dot is stronger conviction. Every dot opens its brief. In one-guest interviews with no name on a view, the view is counted as the guest's.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Last change of side</div>
+      <h2>Who changed their mind</h2>
+      <ul class="dl "><li><b>Jordi Visser</b> <span class="st s1">Undecided</span> &rarr; <span class="st s2">Buying</span><p><a href="../when-shift-happens_2026-08-13_the-smartest-investors-aren-t-chasing-ai-they-re-buying-bitcoin-jordi-visser-e182.html#eth-scarcity-book">2026-08-13</a> Might outperform Ethereum; he is unsure.</p><p><a href="../anthony-pompliano_2026-08-29_bitcoin-to-1-million.html#eth-sol-rotation">2026-08-29</a> Up 50% month-to-date, its biggest monthly move since 2024, recently outperforming Ethereum.</p></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Latest briefs</div>
+      <h2>What is being said</h2>
+      <ul class="dl th"><li><a href="../am_2026-12-20_materialul-video-de-duminica-by-am-20-12-2026.html#crypto">Ethereum first: long-term trust, little faith in the current low</a><p>Bitcoin and Ethereum have proven themselves over time; AM is building Ethereum while doubting that crypto's present low will hold.</p><small>AM, 2026-12-20</small></li><li><a href="../cointelegraph_2026-10-23_why-jordi-visser-is-buying-altcoins-now-wall-street-veteran-reveals-his-bets.html#altcoin-index">Why he is now buying altcoins: retail leads and fundamentals drive</a><p>Visser held only Bitcoin, Ethereum and Solana until August, then began buying a 46-name token index he plans to hold in full.</p><small>Cointelegraph, 2026-10-23</small></li><li><a href="../when-shift-happens_2026-10-23_raoul-pal-brutally-honest-advice-about-crypto-investing-that-nobody-wants-to-hear.html#expect-drawdowns">Assume you will be down 50% at some point</a><p>Newcomers should accept that the day they buy is rarely the low and that large drawdowns happen even in winning trades.</p><small>When Shift Happens, 2026-10-23</small></li><li><a href="../token2049_2026-10-17_tom-lee-crypto-spring-turning-into-full-blown-bull-market-token2049-singapore-2026.html#why-bigger">Why this cycle is bigger: tokenization, wealth transfer, DATs and AI</a><p>Earlier booms were retail stories (ICOs, NFTs, stablecoins); this one has institutions, inheritance and treasuries behind it.</p><small>TOKEN2049, 2026-10-17</small></li><li><a href="../the-wolf-of-all-streets_2026-10-08_bitcoin-falls-to-82k-as-samsung-brings-crypto-to-82-million-people.html#samsung-usdc">Samsung puts USDC remittances inside the wallet of 82M Galaxy users</a><p>Stablecoin adoption is arriving as invisible plumbing, not as a crypto app people have to learn.</p><small>The Wolf Of All Streets, 2026-10-08</small></li><li><a href="../the-wolf-of-all-streets_2026-10-08_bitcoin-falls-to-82k-as-samsung-brings-crypto-to-82-million-people.html#bitcoin-retest">Bitcoin dips to $82K: a healthy retest, and Melker is buying</a><p>Melker reads the pullback as a retest of broken resistance, not a new bear leg.</p><small>The Wolf Of All Streets, 2026-10-08</small></li><li><a href="../jordi-visser_2026-10-04_are-rates-and-breadth-warning-about-a-bankpocalypse-crash.html#ethereum-trust">Ethereum as the trust commodity for agent-era finance</a><p>Agents need machine-verifiable trust and instant settlement, which he argues points to Ethereum, Solana and Bitcoin rather than bank rails.</p><small>Jordi Visser, 2026-10-04</small></li><li><a href="../raoul-pal-the-journey-man_2026-10-01_crypto-ai-agents-and-the-next-big-cycle-w-ran-neuner-raoul-pal-the-journey-man.html#layer1-and-fees">The layer-1 war: ETH and Solana won block space; the agentic and TradFi L1s are still open</a><p>Neuner says the L1 block-space debate is 'pretty much finished', but L1s still cannot capture the value built on them.</p><small>Raoul Pal The Journey Man, 2026-10-01</small></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">From the newest briefs, by deadline</div>
+      <h2>Calls with a date ahead</h2>
+      <ul class="dl next"><li data-due="2027-10-31"><span class="by">2027-10</span><div>Half of the 29 global systemically important banks will be building on Solana within a year.<small>Nick Ducoff, <a href="../the-wolf-of-all-streets_2026-10-08_bitcoin-falls-to-82k-as-samsung-brings-crypto-to-82-million-people.html#banks-consolidation">2026-10-08</a></small></div></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Play opens the video at that second</div>
+      <h2>In their words</h2>
+      <ul class="dl "><li><q>I think that Solana will be a winner regardless.</q><small>Nick Ducoff, <a href="../the-wolf-of-all-streets_2026-10-08_bitcoin-falls-to-82k-as-samsung-brings-crypto-to-82-million-people.html">2026-10-08</a></small></li><li><q>Seven of the 29 globally systemically important banks are building on Solana, and I expect half within a year.</q><small>Nick Ducoff, <a href="../the-wolf-of-all-streets_2026-10-08_bitcoin-falls-to-82k-as-samsung-brings-crypto-to-82-million-people.html#banks-consolidation">2026-10-08</a></small></li><li><q>I think that the layer one war is largely won... ETH and Solana have basically won.</q><small>Ran Neuner, <a href="../raoul-pal-the-journey-man_2026-10-01_crypto-ai-agents-and-the-next-big-cycle-w-ran-neuner-raoul-pal-the-journey-man.html#layer1-and-fees">2026-10-01</a></small></li><li><q>AI sucked a lot of the air out of the room — the marginal buyer of the SpaceX IPO is a Solana holder.</q><small>Blue Macellari, <a href="../raoul-pal-the-journey-man_2026-08-13_why-the-next-phase-of-crypto-is-bigger-than-you-think-w-blue-macellari.html#liquidity-stall-post-1010">2026-08-13</a> <a class="play" href="https://www.youtube.com/watch?v=q2TAHZIBpdE&amp;t=1055s" target="_blank" rel="noopener">&#9654; 0:17:37</a></small></li><li><q>I don't know if Ethereum is safe [as a 3-year store of value]. I don't know if Solana is. I don't know if Sui is. I don't know if BitTensor is.</q><small>Jordi Visser, <a href="../anthony-pompliano_2026-08-01_bitcoin-is-the-best-hedge-fund-that-s-ever-existed.html#bitcoin-best-hedge-fund">2026-08-01</a> <a class="play" href="https://www.youtube.com/watch?v=03S1ECNLBnA&amp;t=2495s" target="_blank" rel="noopener">&#9654; 0:41:37</a></small></li></ul>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">As stated in the videos</div>
+      <h2>Tied to</h2>
+      <ul class="dl ties"><li><b>Competes with</b> Ethereum</li><li><b>Endorsed by</b> Matt Hougan</li><li><b>Partners</b> Samsung</li><li><b>Customers</b> Western Union</li></ul>
+    </section>
+  </div>
+</div>
+<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+</body>
+</html>

@@ -156,7 +156,7 @@ vocabulary and no `names`.
   Warsh→"Worsh", KOSPI→"Cosby"). Resolving an obvious one is fine; guessing at a company you can't
   identify is not, because `names` and tickers are durable index data and a wrong entry is
   permanent damage. When you can't identify a company with confidence, describe it by spec in a
-  bullet ("a ~10 MW micro-reactor firm building five-unit pods") and leave it out of `names`,
+  bullet ("a ~10 MW micro-reactor firm building five-unit pods") and a `LEADS` row, and leave it out of `names`,
   `CLAIMS` and `RELATIONS` entirely.
 
 MANDATORY — capture non-investment signal too, wherever it fits best (inside a theme if it's
@@ -232,6 +232,15 @@ sponsor material and continue capturing the surrounding content normally.
   neck-out opinions, leave it empty and let the placeholder say so.
 - `theme` on every `CLAIMS` and `HOT_TAKES` row — the id of the theme it belongs to (`None` if it
   truly has none). This is what makes claims and takes findable by topic.
+- `LEADS` — early signals that otherwise vanish. One row for each (a) **disclosed stake**: a company,
+  product or industry a speaker says they invested in, founded, incubated, advise or sit on the board
+  of, above all small, private or new names; (b) **company described but not named**: "a stealth
+  company out of Caltech", "one of the largest banks". `what` says what it does in one concrete
+  sentence (product, customer, stage, location: the clues that would identify it later); `quote` is
+  the verbatim line; `who` is `None` if the speaker isn't clear. **Never guess the name.** A caption
+  spelling you can't confirm goes in `heard` with `name: None`. `start.py` prints `lead?` lines for
+  likely spots: read each in context, most are noise. A named company with a view on it still gets
+  its `names` entry. Never a sponsor, even one the host invested in.
 - `REFERENCES` — one row per book, article, show, person, tool, product or study a speaker cites, uses
   or recommends: `{"kind", "name", "by", "note"}`. `note` is why it came up. Never a sponsor.
 - `PLAYBOOK` — `{"name", "when", "steps"}` for every method a speaker lays out as steps. Expected in
@@ -297,7 +306,7 @@ Output layout, index tabs and correction passes: `ref/outputs.md`.
 
 ## Reporting back to the user
 After `finish.py` pushes, reply with one short paragraph (3-4 sentences): what the video is, the
-2-3 sharpest takeaways, and "committed and pushed." No theme-by-theme list, no check counts, and
+2-3 sharpest takeaways, any change of mind `finish.py` printed as `moved:`, any lead worth following, and "committed and pushed." No theme-by-theme list, no check counts, and
 never list what was excluded or dropped (sponsors, cut names, removed entries). Mention a problem
 only if the user must act on it. A duplicate (`EXISTS:` or a re-upload of an existing brief) gets
 one sentence naming the existing brief.

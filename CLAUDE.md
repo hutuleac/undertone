@@ -84,8 +84,15 @@ Key things baked into the current skill that aren't obvious from a first read:
   each stance (`mentions.who_key`, `who_basis` = stated/solo/named/interview; NULL when ambiguous),
   the theme of claims/takes, second-level topics (terms in `kb/topics.json`) and quote timestamps
   (cached in `kb/quote_times.json`, committed). Explicit brief fields always win. `scripts/dossier.py
-  <entity-key|topic:key>` writes `dossiers/<key>.html` from it; three model pages exist, not yet linked
-  from the index or rebuilt automatically. Dossiers show views side by side, never prediction scores.
+  --all` writes `dossiers/<key>.html` (topics: `topic-<key>.html`) for every company, person and topic
+  with 3+ briefs; every `generate.py` run does it, and the **Dossiers** tab and search link to them.
+  Dossiers show views side by side, never prediction scores.
+- **Leads (Dec 2026):** `LEADS` in a brief = stakes a speaker disclosed, and companies they described
+  without naming (never guess the name; an unconfirmed caption spelling goes in `heard`). `start.py`
+  prints `lead?` lines so they aren't missed. Older briefs: `kb/leads_backfill.json` (keyed by video id,
+  partial, built from phrase search). Table `leads` in `brain.db`, page `dossiers/leads.html`.
+- **Asking questions:** the `ask-brain` skill (`skill/ask-brain/`, symlinked from `~/.claude/skills`)
+  runs `scripts/ask.py --who --entity --topic --text --since --side`.
 - **Coverage is checked mechanically, not from memory:**
   `python3 <skill-folder>/check_coverage.py <inventory.md> <slug> --ignore=Surname`
   Point it at the slug, never at `library.json` — that's the manifest and has no bullets, so it

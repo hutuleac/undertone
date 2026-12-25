@@ -2,11 +2,13 @@
 """Dossier pages: everything the library holds on one company, person or topic.
 
     python3 dossier.py nvidia jordi-visser topic:memory     (repo root; reads kb/brain.db)
+    python3 dossier.py --all                                every dossier + leads.html
 
-Writes dossiers/<key>.html. One template for all three: positions over time (one row per person,
+generate.py runs --all on every rebuild. Writes dossiers/<key>.html (topics: topic-<key>.html),
+only when the content changed. One template for all three: positions over time (one row per person,
 or per company on a person/topic page), who changed sides, dated calls ahead, quotes linked to
-the second they are spoken. "Now" is the newest brief's date, so a rebuild with no new brief
-gives the same file.
+the second they are spoken. "Now" is the date of the newest brief about that subject, so a
+page changes only when its own subject gets a new brief; calls already past are hidden in the browser.
 """
 import datetime as dt
 import os
@@ -24,6 +26,7 @@ LABEL = {"OWNS": "Owns", "BUYING-ADDING": "Buying", "POSITIVE VIEW": "Positive",
 CONV = {"High": 3, "Medium": 2, "Low": 1}
 DAYS = 183   # width of the positions chart
 ROWS = 12    # rows shown before "show the rest"
+MIN_BRIEFS = 3  # fewer than this is not a track record worth a page
 
 
 def collapse(rows):
@@ -123,9 +126,9 @@ def changes(rows, now, esc):
 def ahead(db, where, args, now, esc):
     rows = db.execute(f"""SELECT DISTINCT c.claim, c.who, c.by_when, c.due_date, c.condition, b.date, b.html, c.theme_id
         FROM claims c JOIN briefs b ON b.id = c.brief_id WHERE {where} AND c.due_date >= ?
-        ORDER BY b.date DESC, c.due_date LIMIT 40""", (*args, now.isoformat())).fetchall()
-    rows = sorted(rows[:14], key=lambda r: (r["due_date"], r["date"]))
-    return "".join(f'<li><span class="by">{esc(r["by_when"])}</span><div>{esc(r["claim"])}'
+        ORDER BY b.date DESC, c.due_date LIMIT 14""", (*args, now.isoformat())).fetchall()
+    rows = sorted(rows, key=lambda r: (r["due_date"], r["date"]))
+    return "".join(f'<li data-due="{r["due_date"]}"><span class="by">{esc(r["by_when"])}</span><div>{esc(r["claim"])}'
                    + (f' <i>If {esc(r["condition"].removeprefix("if ").rstrip("."))}.</i>' if r["condition"] else "")
                    + f'<small>{esc(r["who"])}, <a href="{esc(link(r))}">{esc(r["date"])}</a></small></div></li>' for r in rows)
 
@@ -150,6 +153,26 @@ def quotes(db, where, args, esc):
         if len(out) == 12:
             break
     return "".join(out)
+
+
+def lead_items(rows, esc):
+    import generate as g
+    out = []
+    for r in rows:
+        who = r["who"] or f'A speaker on {r["channel"]}'
+        tie = {"knows_of": "describes it", "works_with": "works with it", "board": "is on the board"}.get(r["tie"], r["tie"])
+        t = r["t_sec"]
+        at = (f' <a class="play" href="https://www.youtube.com/watch?v={esc(r["brief_id"])}&amp;t={max(0, t - 2)}s" target="_blank" '
+              f'rel="noopener">&#9654; {t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}</a>') if t is not None else ""
+        out.append(f'<li><b>{g.lead_name(r)}</b><p>{esc(r["what"])}</p><small>{esc(who)} {esc(tie)}, '
+                   f'<a href="{esc(link(r))}">{esc(r["date"])}</a>{at}</small></li>')
+    return "".join(out)
+
+
+def leads(db, where, args):
+    return db.execute(f"""SELECT l.*, p.name AS who, b.date, b.channel, b.html FROM leads l
+        JOIN briefs b ON b.id = l.brief_id LEFT JOIN entities p ON p.key = l.who_key
+        WHERE {where} ORDER BY b.date DESC, l.t_sec""", args).fetchall()
 
 
 def threads(db, where, args, esc):
@@ -207,7 +230,6 @@ def page(db, arg):
     import generate as g
     import memo
     esc = g.esc
-    now = dt.date.fromisoformat(db.execute("SELECT MAX(date) FROM briefs").fetchone()[0])
     if arg.startswith("topic:"):
         key = arg[6:]
         name = db.execute("SELECT name FROM topics WHERE topic = ?", (key,)).fetchone()
@@ -219,7 +241,9 @@ def page(db, arg):
         # a theme on the topic also covers other things: a call or quote must itself be about it
         claim_w, quote_w = "about(c.claim || ' ' || coalesce(c.entity_raw, '')) AND ? != ''", "about(q.q) AND ? != ''"
         thread_w = "(t.brief_id, t.theme_id) IN (SELECT brief_id, theme_id FROM theme_topics WHERE topic = ? AND headline)"
-        n = db.execute("SELECT COUNT(DISTINCT brief_id) FROM theme_topics WHERE topic = ?", (key,)).fetchone()[0]
+        n, now = db.execute("""SELECT COUNT(DISTINCT brief_id), MAX(date) FROM theme_topics
+            JOIN briefs ON id = brief_id WHERE topic = ?""", (key,)).fetchone()
+        lead_w, label, file = "about(l.what) AND ? != ''", "Topic", f"topic-{key}"
         ticker, args = "", (key,)
     else:
         key = arg
@@ -228,14 +252,16 @@ def page(db, arg):
             sys.exit(f"no entity {key!r} in kb/brain.db")
         person, ticker, args = name["kind"] == "person", name["ticker"] or "", (key,)
         kind = "Person" if person else "Company"
+        label, file = name["kind"].capitalize(), key
+        lead_w = "l.who_key = ?" if person else "l.entity_key = ?"
         if person:
             rows = load(db, "m.who_key = ?", args)
             claim_w = "c.claim_id IN (SELECT claim_id FROM claim_speakers WHERE entity_key = ?)"
             quote_w = "q.who_key = ?"
             thread_w = "(t.brief_id, t.theme_id) IN (SELECT brief_id, theme_id FROM mentions WHERE who_key = ?)"
-            n = db.execute(f"""SELECT COUNT(DISTINCT brief_id) FROM (SELECT brief_id FROM mentions WHERE who_key = ?
-                UNION SELECT brief_id FROM claims c WHERE {claim_w} UNION SELECT brief_id FROM takes WHERE who_key = ?)""",
-                           args * 3).fetchone()[0]
+            n, now = db.execute(f"""SELECT COUNT(DISTINCT brief_id), MAX(date) FROM (SELECT brief_id FROM mentions WHERE who_key = ?
+                UNION SELECT brief_id FROM claims c WHERE {claim_w} UNION SELECT brief_id FROM takes WHERE who_key = ?)
+                JOIN briefs ON id = brief_id""", args * 3).fetchone()
         else:
             rows = load(db, "m.entity_key = ?", args)
             claim_w = "c.claim_id IN (SELECT claim_id FROM claim_entities WHERE entity_key = ?)"
@@ -243,8 +269,9 @@ def page(db, arg):
             quote_w = "' ' || lower(q.q) || ' ' LIKE '%' || lower(?) || '%'"
             thread_w = ("(t.brief_id, t.theme_id) IN (SELECT brief_id, theme_id FROM mentions WHERE entity_key = ? "
                         "AND stance_norm != 'CASUAL MENTION')")
-            n = db.execute("SELECT COUNT(DISTINCT brief_id) FROM mentions WHERE entity_key = ?", args).fetchone()[0]
-    title = name["name"]
+            n, now = db.execute("""SELECT COUNT(DISTINCT brief_id), MAX(date) FROM mentions
+                JOIN briefs ON id = brief_id WHERE entity_key = ?""", args).fetchone()
+    title, now = name["name"], dt.date.fromisoformat(now)
     rows_s = series(rows, by_person=kind == "Company")
     if kind != "Company":  # the names they come back to, not every name once
         rows_s.sort(key=lambda s: (-len(s[2]), s[0]))
@@ -258,6 +285,10 @@ def page(db, arg):
     ch = changes(rows_s, now, esc) if kind != "Topic" else ""
     if ch:
         secs.append(("Last change of side", "Who changed their mind" if kind == "Company" else "What they changed their mind on", dl(ch)))
+    ld = lead_items(leads(db, lead_w, args), esc)
+    if ld:
+        secs.append(("Said on air, with the moment in the video", {"Person": "Stakes and companies they mention"}.get(
+            kind, "Who has a stake" if kind == "Company" else "Early names and unnamed companies"), dl(ld)))
     th = threads(db, thread_w, args, esc)
     if th:
         secs.append(("Latest briefs", "What is being said" if kind != "Person" else "What they talk about", dl(th, "th")))
@@ -271,14 +302,88 @@ def page(db, arg):
     if t:
         secs.append(("As stated in the videos", "Tied to", dl(t, "ties")))
     secs = [s for s in secs if s[2]]
-    html = memo._page(kind, title + (f" ({ticker})" if ticker else ""), f"{n} briefs, through {now}", secs)
-    html = (html.replace("</style>", CSS + "</style>", 1)
-            .replace('<a href="../index.html#signals">&#8592; Signals</a>', '<a href="../index.html">&#8592; All Research Briefs</a>', 1))
+    return write(file, memo._page(label, title + (f" ({ticker})" if ticker else ""), f"{n} brief{'s' * (n != 1)}, through {now}", secs))
+
+
+HIDE_PAST = """<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+"""
+
+
+def write(name, html):
+    html = (html.replace("</style>", CSS + "</style>", 1).replace("</body>", HIDE_PAST + "</body>", 1)
+            .replace('<a href="../index.html#signals">&#8592; Signals</a>', '<a href="../index.html#dossiers">&#8592; All dossiers</a>', 1))
     os.makedirs(OUT, exist_ok=True)
-    path = os.path.join(OUT, f"{key}.html")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(html)
+    path = os.path.join(OUT, f"{name}.html")
+    if not os.path.exists(path) or open(path, encoding="utf-8").read() != html:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(html)
     return path
+
+
+def leads_page(db):
+    import generate as g
+    import memo
+    rows = leads(db, "1", ())
+    named = [r for r in rows if r["name"]]
+    hidden = [r for r in rows if not r["name"]]
+    dl = lambda rs: f'<ul class="dl">{lead_items(rs, g.esc)}</ul>'
+    return write("leads", memo._page(
+        "Off the radar", "Stakes and unnamed companies",
+        "Companies speakers say they back, and ones they describe without naming. Names in quotation marks are caption spellings, not confirmed.",
+        [("Described on air, name withheld or unclear", "Not named", dl(hidden)),
+         ("The speaker says they have a tie to it", "Disclosed stakes", dl(named))]))
+
+
+def catalog(db):
+    """What gets a page: [(group, key, name, ticker, briefs)], most covered first."""
+    out = [("Topics", f"topic:{r[0]}", r[1], "", r[2]) for r in db.execute(
+        """SELECT t.topic, t.name, COUNT(DISTINCT g.brief_id) AS n FROM topics t JOIN theme_topics g ON g.topic = t.topic
+           GROUP BY 1 HAVING n >= ? ORDER BY n DESC""", (MIN_BRIEFS,))]
+    out += [("People", r[0], r[1], "", r[2]) for r in db.execute(
+        """SELECT e.key, e.name, COUNT(DISTINCT x.b) AS n FROM entities e JOIN (
+             SELECT who_key AS k, brief_id AS b FROM mentions UNION SELECT who_key, brief_id FROM takes
+             UNION SELECT s.entity_key, c.brief_id FROM claim_speakers s JOIN claims c ON c.claim_id = s.claim_id) x ON x.k = e.key
+           WHERE e.kind = 'person' GROUP BY 1 HAVING n >= ? ORDER BY n DESC, e.name""", (MIN_BRIEFS,))]
+    out += [("Companies and assets", *r) for r in db.execute(
+        """SELECT e.key, e.name, COALESCE(e.ticker, ''), (SELECT COUNT(DISTINCT brief_id) FROM mentions WHERE entity_key = e.key) AS n
+           FROM entities e JOIN mentions m ON m.entity_key = e.key
+           WHERE e.kind IN ('company', 'fund', 'crypto', 'commodity') AND m.stance_norm != 'CASUAL MENTION'
+           GROUP BY 1 HAVING COUNT(DISTINCT m.brief_id) >= ? ORDER BY n DESC, e.name""", (MIN_BRIEFS,))]
+    return out
+
+
+def href(key):
+    return f"{OUT}/{key.replace('topic:', 'topic-')}.html"
+
+
+def build_all(db):
+    cat = catalog(db)
+    for c in cat:
+        page(db, c[1])
+    leads_page(db)
+    return cat
+
+
+def moves(db, htmls):
+    """Speakers in these briefs who now sit on another side of a name than in their previous brief."""
+    out = []
+    for h in htmls:
+        for k, w in db.execute("""SELECT DISTINCT m.entity_key, m.who_key FROM mentions m JOIN briefs b ON b.id = m.brief_id
+                WHERE b.html = ? AND m.who_key IS NOT NULL""", (h,)).fetchall():
+            pts = collapse(load(db, "m.entity_key = ? AND m.who_key = ?", (k, w)))
+            i = next((i for i, p in enumerate(pts) if p["html"] == h), 0)
+            if i and pts[i]["side"] != pts[i - 1]["side"]:
+                a, b = pts[i - 1], pts[i]
+                out.append(f'{b["who"]} on {b["entity"]}: {word(a)} ({a["date"]}) -> {word(b)} ({b["date"]}): {b["blurb"]}')
+    return out
+
+
+def connect():
+    con = sqlite3.connect("file:kb/brain.db?mode=ro", uri=True)
+    con.row_factory = sqlite3.Row
+    return con
 
 
 def _selftest():
@@ -298,7 +403,9 @@ if __name__ == "__main__":
     elif len(sys.argv) < 2:
         sys.exit(__doc__)
     else:
-        con = sqlite3.connect("file:kb/brain.db?mode=ro", uri=True)
-        con.row_factory = sqlite3.Row
-        for a in sys.argv[1:]:
-            print("Wrote", page(con, a))
+        con = connect()
+        if sys.argv[1:] == ["--all"]:
+            print(f"{len(build_all(con))} dossiers + leads.html")
+        else:
+            for a in sys.argv[1:]:
+                print("Wrote", page(con, a))

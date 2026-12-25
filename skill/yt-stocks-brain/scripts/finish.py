@@ -112,6 +112,11 @@ def main():
         if b["html"].startswith(slug):
             print("entities:", [e["display"] for e in b["entities"]])
 
+    sys.path.insert(0, HERE)
+    import dossier
+    for line in dossier.moves(dossier.connect(), [slug + ".html"]):
+        print("moved:", line)
+
     q = py("check_quotes.py", d)
     print("quotes:", q.stdout.strip() or q.stderr.strip())
     flagged = q.returncode != 0
@@ -142,7 +147,7 @@ def main():
 
     msg = f"Add brief: {meta['channel']} — {meta['title']} ({meta['date']})"
     body = "\n".join(f"- {t['title']}" for t in brief.get("themes", []) if t.get("title"))
-    paths = [p for p in ("index.html", "search-hits.json", "library.json", "kb", "research-data", "memos") if os.path.exists(p)]
+    paths = [p for p in ("index.html", "search-hits.json", "library.json", "kb", "research-data", "memos", "dossiers") if os.path.exists(p)]
     sh(["git", "add", "-A", "--", *paths, *glob.glob(slug + ".html")])
     c = sh(["git", "commit", "-q", *(["--amend"] if a.amend else []), "-m", msg, *(["-m", body] if body else [])])
     if c.returncode:

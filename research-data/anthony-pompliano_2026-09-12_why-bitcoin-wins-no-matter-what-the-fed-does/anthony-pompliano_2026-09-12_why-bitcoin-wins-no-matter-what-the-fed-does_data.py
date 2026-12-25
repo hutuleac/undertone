@@ -127,7 +127,7 @@ THEMES = [
             {"name": "OpenAI", "blurb": "Astra release and reported Navier-Stokes solve; also Jensen Huang's AGI claim about the company.", "stance": "CASUAL MENTION", "conviction": None, "horizon": None},
             {"name": "Anthropic (via Claude)", "blurb": "Reportedly flagged Iran's alleged attempt to use Claude for war planning; also the ex-employee doomer exit story.", "stance": "CASUAL MENTION", "conviction": None, "horizon": None},
             {"name": "Boston Scientific, Stryker", "blurb": "Boston Scientific hacked, warned on earnings; Stryker's stock affected in sympathy.", "stance": "NEGATIVE VIEW", "conviction": "Low", "horizon": None},
-            {"name": "Galvanic", "blurb": "Critical-infrastructure cybersecurity startup Jordi Visser is an investor in, founded by an ex-White House staffer.", "stance": "OWNS", "conviction": "Medium", "horizon": None},
+            {"name": "Galvanic", "blurb": "Critical-infrastructure cybersecurity startup Anthony Pompliano is an investor in, founded by an ex-White House staffer.", "stance": "OWNS", "conviction": "Medium", "horizon": None},
         ],
     },
     {

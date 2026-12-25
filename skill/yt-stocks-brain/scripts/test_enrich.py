@@ -35,4 +35,9 @@ tp = {"mem": {"re": e.re.compile(r"\b(?:DRAM|HBM)\b")}}
 assert e.theme_topics({"title": "DRAM is short"}, tp) == [("mem", 1)]
 assert e.theme_topics({"title": "Hedge funds", "bullets": ["DRAM up", "HBM up"]}, tp) == [("mem", 0)]
 assert e.theme_topics({"title": "Hedge funds", "bullets": ["DRAM up"]}, tp) == []
+for s in ("full disclosure, it's mine", "I'm an investor in a company called X", "one of our portfolio companies",
+          "it's still in stealth", "I can't say the name of the company", "am investit in"):
+    assert e.LEAD_CUES.search(s), s
+for s in ("investors are nervous", "I can't say I agree", "the company reported earnings"):
+    assert not e.LEAD_CUES.search(s), s
 print("enrich ok")

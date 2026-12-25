@@ -141,6 +141,7 @@ def main():
             items.append(("quote", 0.7, q["text"] if isinstance(q, dict) else q))
     for h in brief.get("hot_takes", []):
         items.append(("take", 0.7, h.get("take", "")))
+    items += [("lead", 0.7, x.get("quote") or "") for x in brief.get("leads", [])]
     for s in strings([brief.get(k) for k in ("themes", "snapshot", "takeaways", "other_news")]):
         items += [("inline", 0.5, q) for q in INLINE.findall(s) if len(words(q)) >= 6]
 

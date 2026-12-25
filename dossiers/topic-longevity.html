@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Topic: Longevity</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+
+.pos{list-style:none;margin:18px 0 0;padding:0;}
+.pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
+.d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
+.d::after{content:"";position:absolute;inset:-7px;}
+.d.c2{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;}.d.c3{width:14px;height:14px;margin:-7px 0 0 -7px;}
+.d.s2{top:16%;background:var(--pos);}.d.s1{top:50%;background:var(--mid);}.d.s0{top:84%;background:var(--neg);}
+.d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
+:root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
+.st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
+.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.dl a,.now a{color:var(--muted);text-underline-offset:3px;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ties small{display:inline;}
+.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#dossiers">&#8592; All dossiers</a></div>
+    <div class="kicker">Topic</div>
+    <h1>Longevity</h1>
+    <div class="byline">23 briefs, through 2026-12-17</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">Most discussed first</div>
+      <h2>The names in play</h2>
+      <ul class="pos"><li class="axis" aria-hidden="true"><div class="who"></div><div class="track"><span style="left:7.65%">Jul</span><span style="left:24.59%">Aug</span><span style="left:41.53%">Sep</span><span style="left:57.92%">Oct</span><span style="left:74.86%">Nov</span><span style="left:91.26%">Dec</span></div><div class="now"></div></li><li><div class="who"><b>Insilico Medicine</b></div><div class="track"><a class="d s2 c2" style="left:53.01%" href="../peter-h-diamandis_2026-09-22_ask-the-mates-anything-round-2-moonshots-ama-293.html#bci-longevity" title="2026-09-22 · Positive: Peter's example of hard longevity data: a late-stage drug he says extends life 3-6 years."></a><a class="d s2 c1" style="left:96.17%" href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing" title="2026-12-10 · Positive: Compound that reversed age markers."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing">2026-12-10</a><p>Compound that reversed age markers.</p></div></li><li><div class="who"><b>Bitcoin</b> <small>BTC</small></div><div class="track"><a class="d s1 c1" style="left:96.17%" href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing" title="2026-12-10 · Undecided: Holders leaving ahead of a hard upgrade."></a></div><div class="now"><span class="st s1">Undecided</span> <a href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing">2026-12-10</a><p>Holders leaving ahead of a hard upgrade.</p></div></li><li><div class="who"><b>Near</b> <small>NEAR</small></div><div class="track"><a class="d s2 c1" style="left:96.17%" href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing" title="2026-12-10 · Positive: Example of a post-quantum resistant chain."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing">2026-12-10</a><p>Example of a post-quantum resistant chain.</p></div></li><li><div class="who"><b>Neuralink</b></div><div class="track"><a class="d s2 c2" style="left:53.01%" href="../peter-h-diamandis_2026-09-22_ask-the-mates-anything-round-2-moonshots-ama-293.html#bci-longevity" title="2026-09-22 · Positive: Blindsight named by Alex as one of two leading BCI-vision programs."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../peter-h-diamandis_2026-09-22_ask-the-mates-anything-round-2-moonshots-ama-293.html#bci-longevity">2026-09-22</a><p>Blindsight named by Alex as one of two leading BCI-vision programs.</p></div></li><li><div class="who"><b>OpenAI</b></div><div class="track"><a class="d s0 c2" style="left:96.17%" href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing" title="2026-12-10 · Negative: Revenue starting to peak, he says."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing">2026-12-10</a><p>Revenue starting to peak, he says.</p></div></li><li><div class="who"><b>Science Corp</b></div><div class="track"><a class="d s2 c2" style="left:53.01%" href="../peter-h-diamandis_2026-09-22_ask-the-mates-anything-round-2-moonshots-ama-293.html#bci-longevity" title="2026-09-22 · Positive: Named by Alex alongside Neuralink as a leading BCI-vision effort."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../peter-h-diamandis_2026-09-22_ask-the-mates-anything-round-2-moonshots-ama-293.html#bci-longevity">2026-09-22</a><p>Named by Alex alongside Neuralink as a leading BCI-vision effort.</p></div></li><li><div class="who"><b>SpaceX</b> <small>SPCX</small></div><div class="track"><a class="d s2 c2" style="left:96.17%" href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing" title="2026-12-10 · Positive: Bullish; Musk will do absolutely fine."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing">2026-12-10</a><p>Bullish; Musk will do absolutely fine.</p></div></li></ul><p class="key">High on the track is positive, low is negative; a bigger dot is stronger conviction. Every dot opens its brief.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Said on air, with the moment in the video</div>
+      <h2>Early names and unnamed companies</h2>
+      <ul class="dl "><li><b>Life Biosciences</b><p>Partial epigenetic reprogramming from David Sinclair's work; first human trial, for glaucoma and optic nerve damage.</p><small>Peter Diamandis invested, <a href="../moonshots-with-peter-diamandis_2026-07-24_the-hugging-face-breach-moonshot-ai-valued-at-20b-and-living-to-1-759-years-old-ep-273.html#longevity-1759-years">2026-07-24</a> <a class="play" href="https://www.youtube.com/watch?v=qPMhduk1qUs&amp;t=6064s" target="_blank" rel="noopener">&#9654; 1:41:06</a></small></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Latest briefs</div>
+      <h2>What is being said</h2>
+      <ul class="dl th"><li><a href="../genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html#escape-velocity">Longevity escape velocity: science adds a year for every year you live</a><p>The bullish case is that exponential tech and AI soon extend lifespan faster than time passes, so the job is to stay alive until then.</p><small>Genius Network Highlights, 2026-12-17</small></li><li><a href="../genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html#mechanisms-measurement">How aging works, and what can be measured and targeted today</a><p>Speakers frame aging as nine hallmarks, and biological age as something you can test and push down.</p><small>Genius Network Highlights, 2026-12-17</small></li><li><a href="../genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html#heart-testing-kpis">Test your arteries and your six longevity KPIs before symptoms</a><p>Heart disease is largely silent and preventable, and standard cholesterol testing misses it.</p><small>Genius Network Highlights, 2026-12-17</small></li><li><a href="../genius-network-highlights_2026-12-15_10-billion-robots-when-will-there-be-more-robots-than-humans-larkin-diamandis-polish.html#fear-optimism-longevity">Fear, Hollywood and the longevity promise</a><p>Diamandis says people fear what they don't understand, and that Hollywood's dystopias teach them to.</p><small>Genius Network Highlights, 2026-12-15</small></li><li><a href="../genius-network-highlights_2026-12-13_age-reversal-can-we-really-turn-back-the-clock-dan-sullivan-peter-diamandis-dave-asprey.html#training-for-old-age">Keep your brain young with hard, playful, social things outdoors</a><p>One kind of activity covers most of what an aging body and brain need.</p><small>Genius Network Highlights, 2026-12-13</small></li><li><a href="../genius-network-highlights_2026-12-10_longevity-how-to-live-longer-and-healthier-peter-diamandis-dr-mark-hyman-dave-asprey.html#how-long">Live to 180, or make peace with aging: the room doesn't agree on the goal</a><p>The optimists want to stay healthy until new technology arrives; Weil thinks fighting age is a mistake.</p><small>Genius Network Highlights, 2026-12-10</small></li><li><a href="../genius-network-highlights_2026-12-10_longevity-how-to-live-longer-and-healthier-peter-diamandis-dr-mark-hyman-dave-asprey.html#repair-damage">Feeling great isn't the same as aging slower</a><p>Gladden says health, performance and longevity overlap but need separate work.</p><small>Genius Network Highlights, 2026-12-10</small></li><li><a href="../the-beyond-tomorrow-podcast_2026-12-10_should-normal-people-be-scared-of-ai-emad-mostaque-warns-yes.html#investing">Long robots, longevity and build-out; wary of data centers, RAM and SaaS</a><p>Anything organizing bits is toast; anything organizing atoms gets a big wave.</p><small>The Beyond Tomorrow Podcast, 2026-12-10</small></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">From the newest briefs, by deadline</div>
+      <h2>Calls with a date ahead</h2>
+      <ul class="dl next"><li data-due="2027-12-31"><span class="by">2027</span><div>Effects of new anti-aging molecules become visible on billionaires next year.<small>Alex (Mobilissimo), <a href="../george-buhnici_2026-10-03_robot-apple-furt-din-camioanele-nvidia-scandal-wizz-air-si-butonul-magic-dacia-curiosity-346.html">2026-10-03</a></small></div></li><li data-due="2031-12-31"><span class="by">5 years</span><div>Human Longevity will build a database of a million people with full genome, microbiome and MRI data within five years.<small>Peter Diamandis, <a href="../genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html#mechanisms-measurement">2026-12-17</a></small></div></li><li data-due="2033-12-31"><span class="by">2033</span><div>Aging will be completely reversed in a mammal by 2033.<small>David Kekich, <a href="../genius-network-highlights_2026-12-13_age-reversal-can-we-really-turn-back-the-clock-dan-sullivan-peter-diamandis-dave-asprey.html#when-it-arrives">2026-12-13</a></small></div></li><li data-due="2033-12-31"><span class="by">2033</span><div>Longevity escape velocity arrives by 2033 and high-bandwidth brain-computer interfaces by the mid-2030s.<small>Ray Kurzweil (relayed by Peter Diamandis), <a href="../genius-network-highlights_2026-12-15_10-billion-robots-when-will-there-be-more-robots-than-humans-larkin-diamandis-polish.html#fear-optimism-longevity">2026-12-15</a></small></div></li><li data-due="2033-12-31"><span class="by">2033</span><div>Longevity escape velocity arrives by 2033.<small>Ray Kurzweil, <a href="../genius-network-highlights_2026-12-16_the-singularity-is-here-merging-with-ai-ray-kurzweil-peter-diamandis-steven-kotler.html#kurzweil-timeline">2026-12-16</a></small></div></li><li data-due="2033-12-31"><span class="by">2033</span><div>Longevity escape velocity, where science adds more than a year of lifespan per year lived, arrives by 2033.<small>Peter Diamandis (relaying Ray Kurzweil), <a href="../genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html#escape-velocity">2026-12-17</a></small></div></li><li data-due="2033-12-31"><span class="by">2033</span><div>Longevity escape velocity is reached<small>Ray Kurzweil (cited by Peter Diamandis), <a href="../genius-network-highlights_2026-12-18_where-ai-takes-us-next-peter-diamandis-ray-kurzweil-dan-sullivan.html#century-in-a-decade">2026-12-18</a></small></div></li><li data-due="2036-10-31"><span class="by">5-10 years</span><div>Longevity escape velocity is reached within 5-10 years.<small>Emad Mostaque, <a href="../tom-bilyeu-clips_2026-10-10_emad-mostaque-explains-the-ai-future-no-one-is-ready-for.html#two-tier-window">2026-10-10</a></small></div></li><li data-due="2036-12-31"><span class="by">next decade</span><div>Nanomedicine will make people immune to disease and aging and enhance strength and intelligence.<small>David Kekich, <a href="../genius-network-highlights_2026-12-13_age-reversal-can-we-really-turn-back-the-clock-dan-sullivan-peter-diamandis-dave-asprey.html#therapies">2026-12-13</a></small></div></li><li data-due="2036-12-31"><span class="by">5-10 years</span><div>Human lifespan will double within the next 5 to 10 years.<small>Dario Amodei (cited by Peter Diamandis), <a href="../genius-network-highlights_2026-12-15_10-billion-robots-when-will-there-be-more-robots-than-humans-larkin-diamandis-polish.html#fear-optimism-longevity">2026-12-15</a></small></div></li><li data-due="2036-12-31"><span class="by">5-10 years</span><div>The human lifespan doubles in the next 5 to 10 years.<small>Dario Amodei (cited by Peter H. Diamandis), <a href="../genius-network-highlights_2026-12-16_the-singularity-is-here-merging-with-ai-ray-kurzweil-peter-diamandis-steven-kotler.html#kurzweil-timeline">2026-12-16</a></small></div></li><li data-due="2036-12-31"><span class="by">10 years</span><div>Human lifespan will double within the next 10 years.<small>Dario Amodei (cited by Peter Diamandis), <a href="../genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html#escape-velocity">2026-12-17</a></small></div></li><li data-due="2036-12-31"><span class="by">5-10 years</span><div>The human lifespan doubles<small>Dario Amodei (cited by Peter Diamandis), <a href="../genius-network-highlights_2026-12-18_where-ai-takes-us-next-peter-diamandis-ray-kurzweil-dan-sullivan.html#century-in-a-decade">2026-12-18</a></small></div></li><li data-due="2126-12-31"><span class="by">within 100 years</span><div>Humans will exceed today's maximum lifespan of 120 by 50%<small>Dave Asprey, <a href="../genius-network-highlights_2026-12-10_longevity-how-to-live-longer-and-healthier-peter-diamandis-dr-mark-hyman-dave-asprey.html#how-long">2026-12-10</a></small></div></li></ul>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Play opens the video at that second</div>
+      <h2>In their words</h2>
+      <ul class="dl "><li><q>muscle mass is the number one predictor of longevity.</q><small>Peter Diamandis, <a href="../genius-network-highlights_2026-12-17_we-could-stop-aging-here-s-the-catch-peter-diamandis-ray-kurzweil-dr-mark-hyman.html#escape-velocity">2026-12-17</a> <a class="play" href="https://www.youtube.com/watch?v=YM-HPytLM1E&amp;t=2494s" target="_blank" rel="noopener">&#9654; 0:41:36</a></small></li><li><q>Peak performance aging is getting our biology to work for us rather than against us when faced with the challenges and opportunities of aging.</q><small>Steven Kotler, <a href="../genius-network-highlights_2026-12-13_age-reversal-can-we-really-turn-back-the-clock-dan-sullivan-peter-diamandis-dave-asprey.html#training-for-old-age">2026-12-13</a> <a class="play" href="https://www.youtube.com/watch?v=aZNSQxfPmqE&amp;t=3625s" target="_blank" rel="noopener">&#9654; 1:00:27</a></small></li><li><q>You've got an incredible opportunity each one of you to be part of the first generation to never ever die from aging.</q><small>David Kekich, <a href="../genius-network-highlights_2026-12-10_longevity-how-to-live-longer-and-healthier-peter-diamandis-dr-mark-hyman-dave-asprey.html#how-long">2026-12-10</a> <a class="play" href="https://www.youtube.com/watch?v=Yhfmi1pU1NM&amp;t=1214s" target="_blank" rel="noopener">&#9654; 0:20:16</a></small></li><li><q>I am not a believer in anti-aging. You know, I think aging is inevitable.</q><small>Andrew Weil, <a href="../genius-network-highlights_2026-12-10_longevity-how-to-live-longer-and-healthier-peter-diamandis-dr-mark-hyman-dave-asprey.html#how-long">2026-12-10</a> <a class="play" href="https://www.youtube.com/watch?v=Yhfmi1pU1NM&amp;t=1842s" target="_blank" rel="noopener">&#9654; 0:30:44</a></small></li><li><q>In the next 5 to 10 years they hit longevity escape velocity, meaning we live forever effectively.</q><small>Emad Mostaque, <a href="../tom-bilyeu-clips_2026-10-10_emad-mostaque-explains-the-ai-future-no-one-is-ready-for.html#two-tier-window">2026-10-10</a> <a class="play" href="https://www.youtube.com/watch?v=jZfcdUD6C8Q&amp;t=1823s" target="_blank" rel="noopener">&#9654; 0:30:25</a></small></li><li><q>Four weeks of input, 3 to 4 years of output. That is, on the margin, longevity escape velocity.</q><small>Alex Wissner-Gross, <a href="../peter-h-diamandis_2026-09-11_three-lab-warnings-in-five-days-researcher-flags-gambling-with-our-lives-and-labs-race.html#longevity-genomics-breakthroughs">2026-09-11</a> <a class="play" href="https://www.youtube.com/watch?v=AxzcWOxzkiw&amp;t=8012s" target="_blank" rel="noopener">&#9654; 2:13:34</a></small></li><li><q>You can't slow down the company curing cancer. You can't slow down the company doubling our human lifespan.</q><small>Alex Wissner-Gross, <a href="../peter-h-diamandis_2026-08-21_openai-pauses-frontier-training-elon-s-100x-prediction-lands-robot-beats-usain-bolt-ep-282.html#anthropic-ipo-governance">2026-08-21</a> <a class="play" href="https://www.youtube.com/watch?v=TaJH0D2FKN8&amp;t=4482s" target="_blank" rel="noopener">&#9654; 1:14:44</a></small></li></ul>
+    </section>
+  </div>
+</div>
+<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+</body>
+</html>

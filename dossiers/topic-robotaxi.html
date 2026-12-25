@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Topic: Robotaxis</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+
+.pos{list-style:none;margin:18px 0 0;padding:0;}
+.pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
+.d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
+.d::after{content:"";position:absolute;inset:-7px;}
+.d.c2{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;}.d.c3{width:14px;height:14px;margin:-7px 0 0 -7px;}
+.d.s2{top:16%;background:var(--pos);}.d.s1{top:50%;background:var(--mid);}.d.s0{top:84%;background:var(--neg);}
+.d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
+:root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
+.st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
+.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.dl a,.now a{color:var(--muted);text-underline-offset:3px;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ties small{display:inline;}
+.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#dossiers">&#8592; All dossiers</a></div>
+    <div class="kicker">Topic</div>
+    <h1>Robotaxis</h1>
+    <div class="byline">27 briefs, through 2026-12-17</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">Most discussed first</div>
+      <h2>The names in play</h2>
+      <ul class="pos"><li class="axis" aria-hidden="true"><div class="who"></div><div class="track"><span style="left:7.65%">Jul</span><span style="left:24.59%">Aug</span><span style="left:41.53%">Sep</span><span style="left:57.92%">Oct</span><span style="left:74.86%">Nov</span><span style="left:91.26%">Dec</span></div><div class="now"></div></li><li><div class="who"><b>Tesla</b> <small>TSLA</small></div><div class="track"><a class="d s1 c2" style="left:43.17%" href="../dumb-money-live_2026-09-04_tesla-s-robotaxi-is-finally-realnow-what-happens-to-tsla.html#cybercab-launch" title="2026-09-04 · Undecided: Robotaxi economics are viewed as fully priced in; near-term catalyst carries no incremental upside on its own."></a><a class="d s2 c3" style="left:56.83%" href="../peter-h-diamandis_2026-09-29_cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep-296-moonshots-live.html#humanoids-robotaxis" title="2026-09-29 · Owns: Furthest ahead in humanoids (shared robotaxi platforms); FSD believed safer than humans."></a><a class="d s2 c2" style="left:56.83%" href="../ark-invest_2026-09-29_robotics-has-advanced-beyond-our-expectations-big-ideas-2026-mid-year-review.html#robotaxi" title="2026-09-29 · Positive: Robotaxi in seven regions; Cybercab in production; fleet data advantage."></a><a class="d s2 c2" style="left:57.92%" href="../tom-bilyeu_2026-10-01_this-is-what-happens-when-ai-gets-smarter-than-humans.html#labor-capex" title="2026-10-01 · Positive: Cybercab ($30,000) as an ownable income asset; Optimus robots; Musk's billion-robot target."></a><a class="d s2 c2" style="left:67.21%" href="../george-buhnici_2026-10-18_impu-ma-daca-nu-se-intampla-spitale-de-10-ori-mai-ieftine-cu-ai-george-haber-igdlcc-355.html#follow-the-money" title="2026-10-18 · Positive: Self-driving taxis will remove the need for personal cars"></a><a class="d s2 c2" style="left:74.32%" href="../peter-h-diamandis_2026-10-31_ais-stock-market-fallout-googles-profit-problem-and-altmans-hold-my-beer-moment-307.html#robots-robotaxis" title="2026-10-31 · Positive: Optimus line at Fremont; Cybercab at ~20 cents a mile; Peter thinks it wins robotaxis."></a><a class="d s2 c2" style="left:77.05%" href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative" title="2026-11-05 · Buying: Panel members praise FSD; Calacanis says he bought $1M of Uber and Tesla near the bottom."></a><a class="d s0 c2" style="left:100.0%" href="../dumb-money-live_2026-12-17_what-the-hell-do-we-buy-now.html#physical-ai-slow" title="2026-12-17 · Negative: Loves the company, not the valuation; not invested."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../dumb-money-live_2026-12-17_what-the-hell-do-we-buy-now.html#physical-ai-slow">2026-12-17</a><p>Loves the company, not the valuation; not invested.</p></div></li><li><div class="who"><b>Waymo</b></div><div class="track"><a class="d s0 c2" style="left:43.17%" href="../dumb-money-live_2026-09-04_tesla-s-robotaxi-is-finally-realnow-what-happens-to-tsla.html#robotaxi-fallout-uber-waymo" title="2026-09-04 · Negative: Seen as structurally disadvantaged vs. Tesla on cost despite being ahead on current deployment."></a><a class="d s2 c2" style="left:56.83%" href="../peter-h-diamandis_2026-09-29_cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep-296-moonshots-live.html#humanoids-robotaxis" title="2026-09-29 · Positive: Disclosed it has surpassed human drivers on safety."></a><a class="d s2 c2" style="left:74.32%" href="../peter-h-diamandis_2026-10-31_ais-stock-market-fallout-googles-profit-problem-and-altmans-hold-my-beer-moment-307.html#robots-robotaxis" title="2026-10-31 · Positive: 4,000 vehicles, 500,000 paid rides a week; Dave and Salim say don't write it off."></a><a class="d s2 c2" style="left:77.05%" href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative" title="2026-11-05 · Positive: Panel uses it as the safety and consumer-value case for AVs; Calacanis says his syndicate could not get an allocation."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative">2026-11-05</a><p>Panel uses it as the safety and consumer-value case for AVs; Calacanis says his syndicate could not get an allocation.</p></div></li><li><div class="who"><b>Alphabet</b> <small>GOOGL</small></div><div class="track"><a class="d s2 c2" style="left:56.83%" href="../ark-invest_2026-09-29_robotics-has-advanced-beyond-our-expectations-big-ideas-2026-mid-year-review.html#robotaxi" title="2026-09-29 · Positive: Waymo: 500k+ weekly driverless rides, 14 cities, aiming for 1M per week."></a><a class="d s2 c1" style="left:98.91%" href="../genius-network-highlights_2026-12-15_10-billion-robots-when-will-there-be-more-robots-than-humans-larkin-diamandis-polish.html#autonomy-infrastructure" title="2026-12-15 · Positive: Waymo praised by Diamandis, who rides it often."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../genius-network-highlights_2026-12-15_10-billion-robots-when-will-there-be-more-robots-than-humans-larkin-diamandis-polish.html#autonomy-infrastructure">2026-12-15</a><p>Waymo praised by Diamandis, who rides it often.</p></div></li><li><div class="who"><b>Uber</b> <small>UBER</small></div><div class="track"><a class="d s0 c3" style="left:43.17%" href="../dumb-money-live_2026-09-04_tesla-s-robotaxi-is-finally-realnow-what-happens-to-tsla.html#robotaxi-fallout-uber-waymo" title="2026-09-04 · Negative: Dave's short thesis: robotaxi economics erase Uber's margin advantage even if it keeps its riders."></a><a class="d s2 c3" style="left:77.05%" href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative" title="2026-11-05 · Owns: Calacanis says he holds a significant portion of his original investment and bought $1M of Uber and Tesla on the market drop."></a></div><div class="now"><span class="st s2">Owns</span> <a href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative">2026-11-05</a><p>Calacanis says he holds a significant portion of his original investment and bought $1M of Uber and Tesla on the market drop.</p></div></li><li><div class="who"><b>Apple</b> <small>AAPL</small></div><div class="track"><a class="d s2 c1" style="left:81.97%" href="../george-buhnici_2026-11-14_scandalul-nvidia-centre-de-date-in-ro-energia-e-noua-moneda-adio-aplicatii-curiosity-352.html#autos-gadgets" title="2026-11-14 · Positive: Busy launch season; Buhnici sees it well placed in laptops and Mac Studio for local AI."></a></div><div class="now"><span class="st s2">Positive</span> <a href="../george-buhnici_2026-11-14_scandalul-nvidia-centre-de-date-in-ro-energia-e-noua-moneda-adio-aplicatii-curiosity-352.html#autos-gadgets">2026-11-14</a><p>Busy launch season; Buhnici sees it well placed in laptops and Mac Studio for local AI.</p></div></li><li><div class="who"><b>Boston Dynamics</b></div><div class="track"><a class="d s0 c1" style="left:100.0%" href="../dumb-money-live_2026-12-17_what-the-hell-do-we-buy-now.html#physical-ai-slow" title="2026-12-17 · Negative: Top humanoid, honest data; wouldn't invest."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../dumb-money-live_2026-12-17_what-the-hell-do-we-buy-now.html#physical-ai-slow">2026-12-17</a><p>Top humanoid, honest data; wouldn't invest.</p></div></li><li><div class="who"><b>Nvidia</b> <small>NVDA</small></div><div class="track"><a class="d s2 c3" style="left:21.31%" href="../y-combinator_2026-07-26_jensen-huang-the-mindset-that-built-nvidia.html#physical-ai-open-source" title="2026-07-26 · Positive: Physical AI near $10B now, 'next $100 billion business' in under ten years"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../y-combinator_2026-07-26_jensen-huang-the-mindset-that-built-nvidia.html#physical-ai-open-source">2026-07-26</a><p>Physical AI near $10B now, 'next $100 billion business' in under ten years</p></div></li><li><div class="who"><b>SpaceX</b> <small>SPCX</small></div><div class="track"><a class="d s2 c3" style="left:67.21%" href="../george-buhnici_2026-10-18_impu-ma-daca-nu-se-intampla-spitale-de-10-ori-mai-ieftine-cu-ai-george-haber-igdlcc-355.html#follow-the-money" title="2026-10-18 · Positive: Far too cheap; only company that could reach hundreds of trillions"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../george-buhnici_2026-10-18_impu-ma-daca-nu-se-intampla-spitale-de-10-ori-mai-ieftine-cu-ai-george-haber-igdlcc-355.html#follow-the-money">2026-10-18</a><p>Far too cheap; only company that could reach hundreds of trillions</p></div></li><li><div class="who"><b>Zipline</b></div><div class="track"><a class="d s2 c2" style="left:77.05%" href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative" title="2026-11-05 · Owns: Drone delivery company Calacanis says he is an investor in."></a></div><div class="now"><span class="st s2">Owns</span> <a href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative">2026-11-05</a><p>Drone delivery company Calacanis says he is an investor in.</p></div></li><li><div class="who"><b>xAI</b></div><div class="track"><a class="d s0 c1" style="left:57.92%" href="../tom-bilyeu_2026-10-01_this-is-what-happens-when-ai-gets-smarter-than-humans.html#labor-capex" title="2026-10-01 · Negative: Sold chips to Anthropic per Emad; Grok 'isn't that great yet'."></a></div><div class="now"><span class="st s0">Negative</span> <a href="../tom-bilyeu_2026-10-01_this-is-what-happens-when-ai-gets-smarter-than-humans.html#labor-capex">2026-10-01</a><p>Sold chips to Anthropic per Emad; Grok 'isn't that great yet'.</p></div></li></ul><p class="key">High on the track is positive, low is negative; a bigger dot is stronger conviction. Every dot opens its brief.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Latest briefs</div>
+      <h2>What is being said</h2>
+      <ul class="dl th"><li><a href="../dumb-money-live_2026-12-17_what-the-hell-do-we-buy-now.html#physical-ai-slow">Tesla's valuation and the slow road for Optimus, humanoids and robotaxis</a><p>Chris says physical AI takes decades to deploy and Tesla's price already assumed the upside, which the failed SpaceX merger confirmed.</p><small>Dumb Money Live, 2026-12-17</small></li><li><a href="../genius-network-highlights_2026-12-15_10-billion-robots-when-will-there-be-more-robots-than-humans-larkin-diamandis-polish.html#autonomy-infrastructure">Autonomous cars, flying cars and drones rewrite real estate and logistics</a><p>Diamandis argues the shift is infrastructure-level: parking, real estate and delivery all change.</p><small>Genius Network Highlights, 2026-12-15</small></li><li><a href="../george-buhnici_2026-11-14_scandalul-nvidia-centre-de-date-in-ro-energia-e-noua-moneda-adio-aplicatii-curiosity-352.html#autos-gadgets">Cybertruck's end, BYD's 5-minute charge, Apple's new hardware</a><p>Tesla is clearing car lines for robots and robotaxis while Chinese EVs undercut Toyota on price; Pitis explains launch-defect rates from his time as a Fitbit VP.</p><small>George Buhnici, 2026-11-14</small></li><li><a href="../y-combinator_2026-11-07_how-to-build-the-future-paul-graham-amjad-masad.html#self-driving-company">From vibe coding to the self-driving company</a><p>Ambitious insiders at banks and manufacturers are replacing SaaS with Replit apps — Replit wants to be how AI flows into companies.</p><small>Y Combinator, 2026-11-07</small></li><li><a href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative">Agents, robots and self-driving cars are the only way to win back public opinion</a><p>The panel's answer to the backlash is visible everyday wins: personal agents, delivery robots and autonomous cars, plus a positive story nobody is telling yet.</p><small>This Week in Startups, 2026-11-05</small></li><li><a href="../peter-h-diamandis_2026-10-31_ais-stock-market-fallout-googles-profit-problem-and-altmans-hold-my-beer-moment-307.html#robots-robotaxis">Optimus ramp, Cybercab vs Waymo, and the Teamsters</a><p>The panel agrees the supply of robots and robotaxis is coming and disagrees on who buys them and who wins.</p><small>Peter H. Diamandis, 2026-10-31</small></li><li><a href="../jo-bhakdi_2026-10-23_why-2026-is-the-last-normal-year-for-tesla-spacex-and-humanity.html#cybercab-megapack">Cybercab unit economics, and a trillion-dollar Megapack business hiding in plain sight</a><p>The hosts argue Cybercab miles and Megapack profits are underpriced, and that the cars could double as distributed inference compute.</p><small>Jo Bhakdi, 2026-10-23</small></li><li><a href="../george-buhnici_2026-10-18_impu-ma-daca-nu-se-intampla-spitale-de-10-ori-mai-ieftine-cu-ai-george-haber-igdlcc-355.html#follow-the-money">SpaceX far too cheap; bet on energy, autonomy and intelligence</a><p>Haber's investment call is SpaceX, as the link between AI, energy and Starlink, plus Tesla's robotaxi reshaping cities.</p><small>George Buhnici, 2026-10-18</small></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">From the newest briefs, by deadline</div>
+      <h2>Calls with a date ahead</h2>
+      <ul class="dl next"><li data-due="2026-12-31"><span class="by">2026-12</span><div>Tesla's robotaxi paid miles, growing 10% a week, reach about a million miles by the end of the year.<small>James, <a href="../jo-bhakdi_2026-10-23_why-2026-is-the-last-normal-year-for-tesla-spacex-and-humanity.html#cybercab-megapack">2026-10-23</a></small></div></li><li data-due="2026-12-31"><span class="by">2026-12</span><div>Tesla reaches over a thousand deployed Cybercabs this year<small>Jo Bhakdi, <a href="../jo-bhakdi_2026-12-07_tesla-spacex-merger-cancelled-what-will-each-stock-do-next.html#tesla-price">2026-12-07</a></small></div></li><li data-due="2027-03-31"><span class="by">2027-03</span><div>Cybercab may reach 10,000 in Q1<small>Jo Bhakdi, <a href="../jo-bhakdi_2026-12-07_tesla-spacex-merger-cancelled-what-will-each-stock-do-next.html#tesla-price">2026-12-07</a></small></div></li><li data-due="2027-09-30"><span class="by">within 12 months</span><div>Cybercab rollout approval <i>If regulatory approval already granted.</i><small>Nevada regulators, <a href="../peter-h-diamandis_2026-09-05_anthropic-s-fable-5-1-hits-60-9-on-humanity-s-last-exam-gpt-6-astra-drops-the-cybercab-takeover.html#cybercab">2026-09-05</a></small></div></li><li data-due="2034-12-31"><span class="by">2034</span><div>Truck, taxi and Uber driving jobs disappear to self-driving vehicles.<small>Tony Robbins, <a href="../pbd-podcast_2026-09-22_tony-robbins-the-next-36-months-will-change-everything-pbd-podcast-860.html#next-36-months">2026-09-22</a></small></div></li><li data-due="2036-10-31"><span class="by">2-10 years</span><div>Self-driving companies running fleets of agents toward business goals arrive in two to ten years.<small>Andy Berman, <a href="../this-week-in-ai_2026-10-29_anthropics-money-machine-slop-degrees-the-meat-proxy-twiai-ep-37.html#data-access-gap">2026-10-29</a></small></div></li><li data-due="2036-12-31"><span class="by">10+ years</span><div>Autonomous vehicles will make traffic much worse for a decade or more until all cars are autonomous.<small>Elon Musk, <a href="../tim-pool-show_2026-12-07_the-singularity-is-here-with-elon-musk.html#high-income">2026-12-07</a></small></div></li><li data-due="2036-12-31"><span class="by">about 10 years</span><div>Flying cars are at the stage self-driving cars were ten years ago.<small>Sebastian Thrun, <a href="../silicon-valley-girl_2026-12-22_google-x-founder-the-3-biggest-business-opportunities-in-the-ai-era.html#three-opportunities">2026-12-22</a></small></div></li></ul>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Play opens the video at that second</div>
+      <h2>In their words</h2>
+      <ul class="dl "><li><q>I often tell people working on Waymo is actually easier than working on building a new pizza restaurant.</q><small>Sebastian Thrun, <a href="../silicon-valley-girl_2026-12-22_google-x-founder-the-3-biggest-business-opportunities-in-the-ai-era.html#aim-high-grit">2026-12-22</a> <a class="play" href="https://www.youtube.com/watch?v=9jyAYHFLEd0&amp;t=611s" target="_blank" rel="noopener">&#9654; 0:10:13</a></small></li><li><q>Flying cars are where self-driving cars were 10 years ago.</q><small>Sebastian Thrun, <a href="../silicon-valley-girl_2026-12-22_google-x-founder-the-3-biggest-business-opportunities-in-the-ai-era.html#three-opportunities">2026-12-22</a> <a class="play" href="https://www.youtube.com/watch?v=9jyAYHFLEd0&amp;t=2395s" target="_blank" rel="noopener">&#9654; 0:39:57</a></small></li><li><q>traffic will get much worse with autonomous vehicles.</q><small>Elon Musk, <a href="../tim-pool-show_2026-12-07_the-singularity-is-here-with-elon-musk.html#high-income">2026-12-07</a> <a class="play" href="https://www.youtube.com/watch?v=JtqP8AufO64&amp;t=2495s" target="_blank" rel="noopener">&#9654; 0:41:37</a></small></li><li><q>Replet is the platform for the transformation for self-driving companies</q><small>Amjad Masad, <a href="../y-combinator_2026-11-07_how-to-build-the-future-paul-graham-amjad-masad.html#self-driving-company">2026-11-07</a> <a class="play" href="https://www.youtube.com/watch?v=Q78dJ0vkWe8&amp;t=1743s" target="_blank" rel="noopener">&#9654; 0:29:05</a></small></li><li><q>non-zero chance that we're going to see a wave of anti-self-driving go across the country</q><small>Jason Calacanis, <a href="../this-week-in-startups_2026-11-05_why-a-do-nothing-congress-could-be-great-for-markets-e2359.html#consumer-ai-narrative">2026-11-05</a> <a class="play" href="https://www.youtube.com/watch?v=UjSfp3lmj9c&amp;t=799s" target="_blank" rel="noopener">&#9654; 0:13:21</a></small></li><li><q>Self-driving, fantastic. It's the best technology in the world. Starlink, best technology in the world.</q><small>Kevin Paffrath, <a href="../meet-kevin_2026-10-16_holy-sh-t-elon-musk-s-roadster-reveal-tesla-spacex-stock.html#elon-inc-catalysts">2026-10-16</a> <a class="play" href="https://www.youtube.com/watch?v=9c6v-yLww5w&amp;t=1122s" target="_blank" rel="noopener">&#9654; 0:18:44</a></small></li><li><q>Robotaxi is already safer than humans. Now it's just a matter of how quickly will it take to scale and expand the service.</q><small>Tasha Keeney, <a href="../ark-invest_2026-09-29_robotics-has-advanced-beyond-our-expectations-big-ideas-2026-mid-year-review.html#robotaxi">2026-09-29</a> <a class="play" href="https://www.youtube.com/watch?v=rVqXdBqFPJ8&amp;t=200s" target="_blank" rel="noopener">&#9654; 0:03:22</a></small></li><li><q>Compared to a robotaxi, a humanoid robot is 200,000 times more complex… while Elon says maybe late 28 into 29 scaling, we would put that a couple of years later.</q><small>Cathie Wood, <a href="../peter-h-diamandis_2026-09-29_cathie-wood-on-tesla-spacex-merger-1m-bitcoin-more-ais-than-humans-ep-296-moonshots-live.html#humanoids-robotaxis">2026-09-29</a> <a class="play" href="https://www.youtube.com/watch?v=orUDz9N9Q48&amp;t=2434s" target="_blank" rel="noopener">&#9654; 0:40:36</a></small></li><li><q>It depends on the application — for autonomous vehicles it's 5 years... home robots I'm more closer to 15, 20 years. I would put go as far as 50.</q><small>Gotham Nagi, <a href="../this-week-in-ai_2026-09-03_the-real-danger-is-the-gap-between-two-robots-e29.html#gatik-waymo-jobs">2026-09-03</a> <a class="play" href="https://www.youtube.com/watch?v=ajnooK4rNQU&amp;t=3356s" target="_blank" rel="noopener">&#9654; 0:55:58</a></small></li><li><q>If a city can't accommodate robo-taxis, then it is not equipped for the singularity.</q><small>Dave Blundin, <a href="../peter-diamandis-moonshots_2026-08-29_nvidia-s-96-2b-quarter-china-s-200-000-fake-accounts-openai-s-new-chip.html#tesla-cybercab-rollout">2026-08-29</a> <a class="play" href="https://www.youtube.com/watch?v=tfBEWh9ibfU&amp;t=8138s" target="_blank" rel="noopener">&#9654; 2:15:40</a></small></li><li><q>Trial lawyers are lobbying against self-driving cars because they're too safe. They need people to be killed and injured so they can have material for lawsuits.</q><small>Paul Graham, cited by Peter Diamandis, <a href="../moonshots-with-peter-diamandis_2026-07-24_the-hugging-face-breach-moonshot-ai-valued-at-20b-and-living-to-1-759-years-old-ep-273.html#autonomous-vehicles-pushback">2026-07-24</a> <a class="play" href="https://www.youtube.com/watch?v=qPMhduk1qUs&amp;t=4924s" target="_blank" rel="noopener">&#9654; 1:22:06</a></small></li></ul>
+    </section>
+  </div>
+</div>
+<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+</body>
+</html>

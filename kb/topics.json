@@ -4,5 +4,19 @@
   "ai-power": {"name": "Power for AI", "terms": ["behind[- ]the[- ]meter", "SMRs?", "nuclear (?:power|plants?|reactors?|energy)", "gas turbines?", "power (?:grid|demand|shortage|bottleneck|supply|constraints?)", "grid", "gigawatts?", "Bloom Energy", "Vistra", "Constellation Energy", "GE Vernova"]},
   "neoclouds": {"name": "Neoclouds", "terms": ["neo-?clouds?", "CoreWeave", "Nebius", "IREN", "Lambda Labs", "GPU cloud"]},
   "stablecoins": {"name": "Stablecoins and tokenization", "terms": ["stablecoins?", "tokeniz(?:ed|ation|ing)", "USDC", "Tether", "GENIUS Act", "CLARITY Act"]},
-  "agents": {"name": "AI agents", "terms": ["agents", "agentic", "AI agent", "agent (?:swarms?|harness|loops?|workflows?)", "harness(?:es)?"]}
+  "agents": {"name": "AI agents", "terms": ["agents", "agentic", "AI agent", "agent (?:swarms?|harness|loops?|workflows?)", "harness(?:es)?"]},
+  "humanoids": {"name": "Humanoid robots", "terms": ["humanoids?", "Optimus", "Figure (?:AI|0\\d)", "Unitree", "1X"]},
+  "robotaxi": {"name": "Robotaxis", "terms": ["robo-?taxis?", "Waymo", "Cybercabs?", "self-driving", "autonomous (?:cars?|vehicles?|driving)"]},
+  "orbital-compute": {"name": "Data centers in space", "terms": ["orbital (?:compute|data ?cent(?:er|re)s?)", "data ?cent(?:er|re)s in (?:space|orbit)", "space data ?cent(?:er|re)s?", "Star[Cc]loud"]},
+  "ai-capex": {"name": "AI capex and its financing", "terms": ["cap-?ex", "hyperscalers?", "GPU debt", "data[- ]?cent(?:er|re) (?:debt|bonds?|financing)"]},
+  "open-models": {"name": "Open-weight models", "terms": ["open[- ]weights?", "open[- ]source (?:AI|models?)", "Kimi", "Qwen", "DeepSeek", "GLM"]},
+  "ai-jobs": {"name": "AI and jobs", "terms": ["layoffs?", "job (?:loss(?:es)?|market|displacement)", "white[- ]collar", "entry[- ]level", "unemployment", "replace (?:workers|employees|jobs)"]},
+  "ai-safety": {"name": "AI safety and regulation", "terms": ["AI safety", "alignment", "P\\(doom\\)", "superintelligence", "frontier labs? (?:pause|slow)", "pace the frontier", "regulatory capture", "AI (?:regulation|bill|act)"]},
+  "ai-ipos": {"name": "AI and space IPOs", "terms": ["IPOs?", "S-1", "Class T"]},
+  "photonics": {"name": "Photonics and interconnect", "terms": ["photonics?", "CPO", "optical (?:interconnects?|connectivity|networking)", "Lumentum", "Coherent", "Ayar"]},
+  "quantum": {"name": "Quantum risk and computing", "terms": ["quantum"]},
+  "rates": {"name": "Fed, rates and inflation", "terms": ["the Fed", "rate (?:hikes?|cuts?)", "10-year", "CPI", "PCE", "inflation", "yields?"]},
+  "dollar-debt": {"name": "Dollar, debt and debasement", "terms": ["debasement", "fiscal (?:dominance|deficit|spending)", "national debt", "dollar (?:index|weakness|strength|peak\\w*)", "peaking dollar", "Treasury (?:issuance|refunding)"]},
+  "longevity": {"name": "Longevity", "terms": ["longevity", "aging", "ageing", "reprogramming", "lifespan", "healthspan"]},
+  "bci": {"name": "Brain-computer interfaces", "terms": ["brain[- ]computer", "BCIs?", "Neuralink", "connectomes?"]}
 }

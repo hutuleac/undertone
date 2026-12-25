@@ -16,7 +16,7 @@ precision**: which narratives are emerging, which are fading, and which new name
    automatically). Connect dots across narratives: an insight that explains *why* several of them
    move together beats a list of movers. Name contrarian setups (falling attention vs a still-rising
    thesis), conflicts of interest, and thin evidence (one channel, one brief) plainly. Use the
-   context's "Last memo's watch list, followed up" and "Trajectory" lines instead of re-deriving them.
+   context's "changes of side" (who moved on what) and "stakes disclosed" as evidence when they fit, and its "Last memo's watch list, followed up" and "Trajectory" lines instead of re-deriving them.
    Narratives are auto-built entity clusters: give each one you cite a human name in prose and set
    the same name as `label` on that narrative in `signals.narratives` ("private credit / alt
    managers"). Labels carry forward to matching clusters in later memos, so names stay stable

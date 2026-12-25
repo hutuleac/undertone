@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Person: Sam Altman</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+
+.pos{list-style:none;margin:18px 0 0;padding:0;}
+.pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
+.d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
+.d::after{content:"";position:absolute;inset:-7px;}
+.d.c2{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;}.d.c3{width:14px;height:14px;margin:-7px 0 0 -7px;}
+.d.s2{top:16%;background:var(--pos);}.d.s1{top:50%;background:var(--mid);}.d.s0{top:84%;background:var(--neg);}
+.d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
+:root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
+.st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
+.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.dl a,.now a{color:var(--muted);text-underline-offset:3px;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ties small{display:inline;}
+.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#dossiers">&#8592; All dossiers</a></div>
+    <div class="kicker">Person</div>
+    <h1>Sam Altman</h1>
+    <div class="byline">12 briefs, through 2026-12-24</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">Most discussed first</div>
+      <h2>Positions</h2>
+      <ul class="pos"><li class="axis" aria-hidden="true"><div class="who"></div><div class="track"><span style="left:3.83%">Jul</span><span style="left:20.77%">Aug</span><span style="left:37.7%">Sep</span><span style="left:54.1%">Oct</span><span style="left:71.04%">Nov</span><span style="left:87.43%">Dec</span></div><div class="now"></div></li><li><div class="who"><b>Amazon</b> <small>AMZN</small></div><div class="track"><a class="d s2 c2" style="left:69.4%" href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#personal-agents-commerce" title="2026-10-29 · Positive: Altman: 'in a great place' if commerce goes agentic, thanks to fulfillment"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#personal-agents-commerce">2026-10-29</a><p>Altman: 'in a great place' if commerce goes agentic, thanks to fulfillment</p></div></li><li><div class="who"><b>Apple</b> <small>AAPL</small></div><div class="track"><a class="d s2 c2" style="left:65.03%" href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#assistant-hardware" title="2026-10-21 · Positive: Called a good-actor platform provider; not the reason OpenAI is building hardware"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#assistant-hardware">2026-10-21</a><p>Called a good-actor platform provider; not the reason OpenAI is building hardware</p></div></li><li><div class="who"><b>OpenAI</b></div><div class="track"><a class="d s2 c3" style="left:65.03%" href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#compute-bet" title="2026-10-21 · Positive: Altman's company; betting on own chips, data-center robotics and infrastructure scale as its moat"></a></div><div class="now"><span class="st s2">Positive</span> <a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#compute-bet">2026-10-21</a><p>Altman's company; betting on own chips, data-center robotics and infrastructure scale as its moat</p></div></li></ul><p class="key">High on the track is positive, low is negative; a bigger dot is stronger conviction. Every dot opens its brief. In one-guest interviews with no name on a view, the view is counted as the guest's.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Latest briefs</div>
+      <h2>What they talk about</h2>
+      <ul class="dl th"><li><a href="../a16z_2026-12-06_openai-ceo-on-where-ai-takes-us-next.html#encryption">Encryption: start the post-quantum move now</a><p>Altman expects math-capable models to break parts of current cryptography, and wants the government to run the response.</p><small>a16z, 2026-12-06</small></li><li><a href="../a16z_2026-12-06_openai-ceo-on-where-ai-takes-us-next.html#science-swarms">Discovery: swarms, math now, other sciences next</a><p>Coordinated agent teams let far more compute go productively into one problem.</p><small>a16z, 2026-12-06</small></li><li><a href="../a16z_2026-12-06_openai-ceo-on-where-ai-takes-us-next.html#economy">Spend, forecasts and investing when the horizon shrinks</a><p>Usage should rise everywhere, but long-range pricing is getting harder.</p><small>a16z, 2026-12-06</small></li><li><a href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#compute-per-problem">From $1 of compute per problem to $10M proofs: how OpenAI allocates compute</a><p>Test-time compute and agent teams let OpenAI pour vastly more compute into one problem, and the gap between frontier users and everyone else keeps widening.</p><small>Cheeky Pint, 2026-10-29</small></li><li><a href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#personal-agents-commerce">Personal agents, computer use and why Amazon wins agentic commerce</a><p>Altman thinks personal agents are a few ideas from mainstream, and both speakers argue businesses' moats are brand and fulfillment, not their HTML.</p><small>Cheeky Pint, 2026-10-29</small></li><li><a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#compute-bet">No cap on compute demand, and a bet OpenAI can build it far cheaper than anyone thinks</a><p>Altman says market-size estimates wrongly assume today's capability and cost per task. At high enough quality and low enough cost, demand just keeps going up.</p><small>Matthew Berman, 2026-10-21</small></li><li><a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#assistant-hardware">The ambient assistant is mostly a product problem, and AI 'wants a new form factor'</a><p>The models are already smart enough. What's missing is product work, more compute, and hardware that has context away from the screen.</p><small>Matthew Berman, 2026-10-21</small></li><li><a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#consciousness-sycophancy">Not a person, not your life coach: Altman on consciousness talk and over-agreeable models</a><p>Altman doesn't think today's models are conscious, rejects ascribing them personhood, and says models are still more agreeable than he wants.</p><small>Matthew Berman, 2026-10-21</small></li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">From the newest briefs, by deadline</div>
+      <h2>Calls with a date ahead</h2>
+      <ul class="dl next"><li data-due="2026-12-31"><span class="by">end of 2026</span><div>OpenAI reaches AGI internally <i>If Sept 1 report, unconfirmed by OpenAI.</i><small>Sam Altman, <a href="../peter-h-diamandis_2026-09-09_openai-agents-hijack-a-german-website-jensen-declares-agi-arrived-and-openai-solves-navier-stokes.html#agi-arrived-navier-stokes">2026-09-09</a></small></div></li><li data-due="2026-12-31"><span class="by">2026</span><div>OpenAI will not go public in 2026.<small>Sam Altman, <a href="../peter-h-diamandis_2026-09-17_frontier-labs-want-to-slow-down-openai-delays-its-2026-ipo-anthropic-flags-5-bioweapon-cases.html#ipo-split">2026-09-17</a></small></div></li><li data-due="2027-01-31"><span class="by">end of 2026 (~4 months out)</span><div>internal AGI-level milestone <i>If self-reported to Time, unverified.</i><small>Sam Altman, <a href="../peter-h-diamandis_2026-09-02_openai-cuts-off-elon-s-cursor-humanity-s-first-star-probe-and-trump-s-nuclear-mars-ship.html#openai-cursor-agi">2026-09-02</a></small></div></li><li data-due="2027-01-31"><span class="by">2027-01</span><div>OpenAI learns a lot about using agent swarms for AI research within three months.<small>Sam Altman, <a href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#ai-research-token-budgets">2026-10-29</a></small></div></li><li data-due="2027-10-31"><span class="by">12 months</span><div>OpenAI's Navier-Stokes proof could be redone at about 1/100th of the cost a year after it was done.<small>Sam Altman, <a href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#compute-per-problem">2026-10-29</a></small></div></li><li data-due="2027-12-31"><span class="by">2027</span><div>OpenAI plans to IPO in 2027.<small>Sam Altman (via Jason), <a href="../all-in-podcast_2026-09-26_anthropic-ipo-at-risk-metas-muse-pop-token-prices-fall-open-source-gains-share-alignment-fails.html#anthropic-ipo">2026-09-26</a></small></div></li><li data-due="2027-12-31"><span class="by">2027</span><div>AI will make big progress in biology, medicine and science next year.<small>Sam Altman, <a href="../a16z_2026-12-06_openai-ceo-on-where-ai-takes-us-next.html#science-swarms">2026-12-06</a></small></div></li><li data-due="2028-10-31"><span class="by">next couple of years</span><div>AI produces a candidate for curing or treating a major disease, ready to enter testing.<small>Sam Altman, <a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#discovery-era">2026-10-21</a></small></div></li></ul>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Play opens the video at that second</div>
+      <h2>In their words</h2>
+      <ul class="dl "><li><q>The tools will raise what we can do, but also they will raise expectations even more.</q><small>Sam Altman (clip), <a href="../the-diary-of-a-ceo_2026-12-24_child-psychologist-s-warning-we-re-raising-a-generation-that-s-too-soft-dr-becky-kennedy.html#ai-shortcut">2026-12-24</a> <a class="play" href="https://www.youtube.com/watch?v=cZsGxbTu6cg&amp;t=6889s" target="_blank" rel="noopener">&#9654; 1:54:51</a></small></li><li><q>I don't know of an impending immediate crisis.</q><small>Sam Altman, <a href="../a16z_2026-12-06_openai-ceo-on-where-ai-takes-us-next.html#encryption">2026-12-06</a> <a class="play" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=110s" target="_blank" rel="noopener">&#9654; 0:01:52</a></small></li><li><q>my confidence interval on we pushed the button on full RSI and nothing goes wrong for people is not super high</q><small>Sam Altman, <a href="../a16z_2026-12-06_openai-ceo-on-where-ai-takes-us-next.html#limits">2026-12-06</a> <a class="play" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=615s" target="_blank" rel="noopener">&#9654; 0:10:17</a></small></li><li><q>the US at least on expressed preference is unusually negative on AI relative to the rest of the world</q><small>Sam Altman, <a href="../raj-shamani_2026-11-03_sam-altman-on-ai-revolution-superintelligence-future-of-humanity-fo583-raj-shamani.html#power-pluralism-culture">2026-11-03</a> <a class="play" href="https://www.youtube.com/watch?v=TjPPIf-M6KE&amp;t=476s" target="_blank" rel="noopener">&#9654; 0:07:58</a></small></li><li><q>probably the best time in history to be able to to build something</q><small>Sam Altman, <a href="../raj-shamani_2026-11-03_sam-altman-on-ai-revolution-superintelligence-future-of-humanity-fo583-raj-shamani.html">2026-11-03</a> <a class="play" href="https://www.youtube.com/watch?v=TjPPIf-M6KE&amp;t=1292s" target="_blank" rel="noopener">&#9654; 0:21:34</a></small></li><li><q>There's very little relatively little talk about like self-replicating data centers.</q><small>Sam Altman, <a href="../peter-h-diamandis_2026-10-31_ais-stock-market-fallout-googles-profit-problem-and-altmans-hold-my-beer-moment-307.html#altman-hold-my-beer">2026-10-31</a> <a class="play" href="https://www.youtube.com/watch?v=yHMU5ql7O6o&amp;t=3709s" target="_blank" rel="noopener">&#9654; 1:01:51</a></small></li><li><q>I don't think we have done a great job of explaining to people why we think all of the potential downside of this technology is worth it.</q><small>Sam Altman, <a href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#php-week-cyber">2026-10-29</a> <a class="play" href="https://www.youtube.com/watch?v=iMsUcCYNKqY&amp;t=331s" target="_blank" rel="noopener">&#9654; 0:05:33</a></small></li><li><q>You're not going to just sit and get a basic income and have a bunch of people sitting in a few square miles of San Francisco make all the decisions about the future.</q><small>Sam Altman, <a href="../cheeky-pint_2026-10-29_why-sam-altman-is-against-a-single-superintelligence.html#php-week-cyber">2026-10-29</a> <a class="play" href="https://www.youtube.com/watch?v=iMsUcCYNKqY&amp;t=416s" target="_blank" rel="noopener">&#9654; 0:06:58</a></small></li><li><q>We should be shooting more for a new renaissance than a new industrial revolution. The future has to be about people.</q><small>Sam Altman, <a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#craft-and-renaissance">2026-10-21</a> <a class="play" href="https://www.youtube.com/watch?v=3gXLmy7DK_4&amp;t=37s" target="_blank" rel="noopener">&#9654; 0:00:39</a></small></li><li><q>I think we are entering the era where AI is going to help us discover significant new knowledge.</q><small>Sam Altman, <a href="../matthew-berman_2026-10-21_sam-altman-rsi-ai-consciousness-openai-s-new-hardware-compute-and-more.html#discovery-era">2026-10-21</a> <a class="play" href="https://www.youtube.com/watch?v=3gXLmy7DK_4&amp;t=64s" target="_blank" rel="noopener">&#9654; 0:01:06</a></small></li><li><q>We believe that the world should accept some bad things happening.</q><small>Sam Altman (Politico), <a href="../peter-h-diamandis_2026-10-07_the-fight-over-claude-s-consciousness-ai-s-1942-moment-why-altman-says-accept-some-bad-things.html#accept-bad-things">2026-10-07</a> <a class="play" href="https://www.youtube.com/watch?v=LRdb8UmPnh0&amp;t=2415s" target="_blank" rel="noopener">&#9654; 0:40:17</a></small></li><li><q>It feels like a new step in this process towards models that can really help us create value, do work, discover new science.</q><small>Sam Altman (Bloomberg TV), <a href="../peter-h-diamandis_2026-09-05_anthropic-s-fable-5-1-hits-60-9-on-humanity-s-last-exam-gpt-6-astra-drops-the-cybercab-takeover.html#gpt6-astra">2026-09-05</a> <a class="play" href="https://www.youtube.com/watch?v=1DB_QDiviH4&amp;t=526s" target="_blank" rel="noopener">&#9654; 0:08:48</a></small></li></ul>
+    </section>
+  </div>
+</div>
+<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+</body>
+</html>

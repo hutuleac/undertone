@@ -92,6 +92,14 @@ RELATIONS = [
     #       owns_stake | endorses | criticizes
 ]
 
+LEADS = [
+    # Stakes a speaker discloses, and companies they describe without naming. One row each:
+    # {"name": "Galvanic", "heard": None, "who": "Speaker" or None, "tie": "invested", "sector": "software",
+    #  "what": "one sentence: what the company or product does", "quote": "verbatim words proving it", "theme": "theme-id"}
+    # name = only when certain; a caption spelling you can't confirm goes in heard, both None = never named.
+    # tie ∈ invested | founded | incubated | advises | board | works_with | knows_of; sector = one of TAGS.
+]
+
 REFERENCES = [
     # What speakers cite, use or recommend. {"kind": "book", "name": "...", "by": "Speaker", "note": "why"}
     # kind ∈ book | article | show | person | tool | product | study. Never a sponsor.

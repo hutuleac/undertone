@@ -82,6 +82,8 @@ import sys
 import unicodedata
 
 from build_kb import DB_PATH as KB_PATH, build as build_kb
+import dossier
+import enrich
 import memo
 import signals
 from entities import Registry, split_list as _split_entity_list
@@ -91,7 +93,7 @@ sys.dont_write_bytecode = True  # don't litter the working directory with __pyca
 REQUIRED_FIELDS = ["META", "SNAPSHOT", "THEMES", "TAKEAWAYS", "OTHER_NEWS", "GLOSSARY"]
 # HOT_TAKES / CLAIMS / RELATIONS are optional so data files written before they existed still
 # regenerate. RISKS (removed) is silently ignored if an old data file still defines it.
-OPTIONAL_LISTS = ["HOT_TAKES", "CLAIMS", "RELATIONS", "PLAYBOOK", "REFERENCES"]
+OPTIONAL_LISTS = ["HOT_TAKES", "CLAIMS", "RELATIONS", "PLAYBOOK", "REFERENCES", "LEADS"]
 
 # Knowledge-graph vocabularies. Data files must draw from these — unknown values print a
 # warning (not a hard fail) so an old brief can never be blocked from regenerating.
@@ -109,6 +111,7 @@ STANCES = {
     "UNCERTAIN", "SELLING-REDUCING",
 }
 LEVEL_TYPES = {"entry", "target", "exit", "sold", "support", "fair_value"}
+LEAD_TIES = {"invested", "founded", "incubated", "advises", "board", "works_with", "knows_of"}
 REF_KINDS = {"book", "article", "show", "person", "tool", "product", "study"}
 
 
@@ -136,6 +139,9 @@ def load_data(path):
     for row in [*mod.CLAIMS, *mod.HOT_TAKES]:
         if row.get("theme") and row["theme"] not in ids:
             print(f"warning: theme '{row['theme']}' on '{(row.get('claim') or row.get('take'))[:50]}' is not a theme id")
+    for x in mod.LEADS:
+        if x.get("tie") not in LEAD_TIES or x.get("sector") not in TAGS or not x.get("what") or not x.get("quote"):
+            print(f"warning: lead '{x.get('name') or x.get('what')}' needs what, quote, a tie from LEAD_TIES and a sector from TAGS")
     for x in mod.REFERENCES:
         if x.get("kind") not in REF_KINDS:
             print(f"warning: reference '{x.get('name')}' has unknown kind '{x.get('kind')}' (REF_KINDS in generate.py)")
@@ -367,6 +373,13 @@ ul.mentions .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-r
 #tkcard{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:10px 14px;margin:0 0 16px;border:1px solid var(--line);border-radius:10px;}
 #tkcard .cnt{color:var(--muted);font-size:13px;}
 #tkcard .jump{margin-left:auto;padding:0;}
+.dos-list{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px;}
+.dos{display:inline-flex;align-items:baseline;gap:7px;padding:8px 14px;border:1px solid var(--line);border-radius:20px;color:var(--ink);text-decoration:none;font-size:14.5px;}
+.dos small{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;}
+.dos:hover,.dos:focus-visible{border-color:var(--brand);color:var(--brand);}
+.dos-lead{margin:0 0 6px;font-size:14.5px;color:var(--muted);}
+.dos-lead a,.dos-open a,.dos-go{color:var(--brand);font-weight:600;text-underline-offset:3px;}
+.dos-open{margin:0 0 4px;font-size:14px;}#tkcard .dos-go{margin-left:auto;}
 .sig-how{margin:4px 0 18px;max-width:760px;}
 .sig-how summary{cursor:pointer;font-size:14px;color:var(--ink);}
 .sig-how .sig-intro{margin:8px 0 0;}
@@ -590,6 +603,24 @@ def render_playbook(items):
             f'<h2>The Playbook</h2><div class="playbook">{cards}</div></section>')
 
 
+def lead_name(x):
+    """'Galvanic', '"LRA Labs" (as captioned)' or 'Not named'."""
+    return esc(x["name"]) if x["name"] else f'&#8220;{esc(x["heard"])}&#8221; <small>as captioned</small>' if x["heard"] else f'Not named <small>{esc(x["sector"].replace("-", " "))}</small>'
+
+
+def render_leads(items):
+    """Optional LEADS: stakes the speakers disclosed and companies they described without naming."""
+    if not items:
+        return ""
+    rows = "".join(
+        f'<div class="ritem"><b>{lead_name({"name": None, "heard": None, "sector": "", **x})}</b> '
+        f'<span class="rel">{esc(x.get("who") or "a speaker")} {esc(x["tie"].replace("_", " "))}</span> '
+        f'&mdash; {emph(x["what"], auto=False)}</div>' for x in items)
+    return (f'<section class="sec" id="leads"><div class="sec-eye">Said on air, easy to miss</div>'
+            f'<h2>Stakes &amp; Unnamed Companies</h2><div style="margin-top:16px;">'
+            f'<div class="riskbox" style="--box-accent:#6d4b9c;">{rows}</div></div></section>')
+
+
 def render_references(items):
     """Optional REFERENCES: [{"kind", "name", "by", "note"}] -- what the speakers cite or recommend."""
     if not items:
@@ -755,6 +786,7 @@ def build_html(data):
       <div style="margin-top:16px;">{render_icards(data.OTHER_NEWS, with_tag_detail=True)}</div>
     </section>
 
+    {render_leads(data.LEADS)}
     {render_references(data.REFERENCES)}
 
     <section class="sec" style="border-bottom:none;">
@@ -786,6 +818,7 @@ def build_json(data):
         "glossary": data.GLOSSARY,
         **({"playbook": data.PLAYBOOK} if data.PLAYBOOK else {}),
         **({"references": data.REFERENCES} if data.REFERENCES else {}),
+        **({"leads": data.LEADS} if data.LEADS else {}),
     }
 
 
@@ -921,6 +954,9 @@ def _content_hits(d):
             add("Relation", f'{r.get("from","")} {r.get("rel","").replace("_"," ")} {r.get("to","")}' + (f' — {r["note"]}' if r.get("note") else ""))
         for it in d.get("other_news", []) or []:
             add("News", it.get("title", ""), it.get("tag", ""))
+        vid = re.search(r"[\w-]{11}$", d["meta"].get("video_url") or "")
+        for x in d.get("leads") or (vid and enrich.load_leads().get(vid[0])) or []:
+            add("Lead", f'{x.get("name") or x.get("heard") or "Not named"}: {x.get("what", "")}', x.get("who", ""))
         for x in d.get("references", []) or []:
             add("Reference", " — ".join(v for v in (x.get("name"), x.get("note")) if v), x.get("by", ""))
         for g in d.get("glossary", []) or []:
@@ -1062,13 +1098,36 @@ def _render_channel_view(briefs):
 TICKER_KINDS = {"company", "fund", "crypto", "commodity", "unknown"}
 
 
-def _render_entity_view(briefs):
+def _render_dossier_view(cat):
+    """Links to every dossier page; data-names lets an exact search jump straight to one."""
+    last = {}
+    for group, _, name, _, _ in cat:
+        if group == "People":
+            last.setdefault(name.split()[-1].lower(), []).append(name)
+    out = ['<p class="dos-lead"><a href="dossiers/leads.html">Stakes and unnamed companies</a> '
+           'What speakers say they back, and companies they describe without naming.</p>']
+    for group in dict.fromkeys(c[0] for c in cat):
+        links = []
+        for _, key, name, ticker, n in (c for c in cat if c[0] == group):
+            names = {_search_blob(x).strip() for x in (name, ticker) if x}
+            surname = name.split()[-1]
+            if group == "Topics":
+                names.add(_search_blob(key.split(":")[1].replace("-", " ")).strip())
+            if group == "People" and len(last[surname.lower()]) == 1:
+                names.add(_search_blob(surname).strip())
+            links.append(f'<a class="dos" href="{dossier.href(key)}" data-search="{_search_blob(name, ticker)}" '
+                         f'data-names="|{"|".join(sorted(names))}|">{esc(name)}<small>{n}</small></a>')
+        out.append(f'<h2 class="sig-h">{esc(group)}</h2><div class="dos-list">{"".join(links)}</div>')
+    return "".join(out)
+
+
+def _render_entity_view(briefs, pages=()):
     entities = {}  # canonical key (see entities.py) -> {ticker, display, mentions: []}
     for b in briefs:
         for e in b["entities"]:
             if e.get("kind") not in TICKER_KINDS:
                 continue  # people/countries/products stay findable via All Briefs search
-            slot = entities.setdefault(e["key"], {"ticker": e["ticker"], "display": e["display"], "mentions": []})
+            slot = entities.setdefault(e["key"], {"key": e["key"], "ticker": e["ticker"], "display": e["display"], "mentions": []})
             slot["mentions"].append({**e, "brief": b})
 
     ordered = sorted(
@@ -1102,7 +1161,8 @@ def _render_entity_view(briefs):
             f'<details class="grp" data-search="{search}" data-key="{_search_blob(s["ticker"] or "", s["display"])}">'
             f'<summary>{tkr_badge}<b>{esc(s["display"])}</b>'
             f'<span class="cnt">{len(mentions)} mention{"s" if len(mentions) != 1 else ""}</span></summary>'
-            f'<div class="grp-body"><ul class="mentions">{"".join(items)}</ul></div></details>'
+            f'<div class="grp-body">' + (f'<p class="dos-open"><a href="{dossier.href(s["key"])}">Open the dossier &rarr;</a></p>' if s["key"] in pages else "")
+            + f'<ul class="mentions">{"".join(items)}</ul></div></details>'
         )
     return "".join(out) or '<p class="empty">No companies or tickers extracted yet.</p>'
 
@@ -1258,8 +1318,11 @@ INDEX_JS = """
       var t = d.querySelector('.tkr'), b = d.querySelector('summary b');
       if (!ent && ((t && norm(t.textContent) === qv) || norm(b.textContent) === qv)) ent = d;
     });
-    card.hidden = !ent;
-    if (ent) card.innerHTML = ent.querySelector('summary').innerHTML + '<button class="jump" data-v="entity">Open in Companies \\u2192</button>';
+    // a dossier page beats the plain list: exact name, ticker or surname links straight to it
+    var dos = qv && document.querySelector('#view-dossiers a[data-names*="|' + qv + '|"]');
+    card.hidden = !(ent || dos);
+    if (ent || dos) card.innerHTML = (ent ? ent.querySelector('summary').innerHTML : '<b>' + dos.firstChild.textContent + '</b><span class="cnt">' + dos.querySelector('small').textContent + ' briefs</span>')
+      + (dos ? '<a class="dos-go" href="' + dos.getAttribute('href') + '">Open dossier \\u2192</a>' : '<button class="jump" data-v="entity">Open in Companies \\u2192</button>');
     // brief tables: during a search, titles naming the query (or the matched company) come first, then newest;
     // with no search, show the newest CAP rows behind a "Show all" button (every row stays in the HTML)
     var terms = qv ? [qv].concat(ent ? [norm(ent.querySelector('summary b').textContent)] : []) : [];
@@ -1374,6 +1437,9 @@ def build_index():
     briefs.sort(key=lambda b: _date_sort_key(b["date"]))
     reg = _canonicalize_entities(briefs)
     kb_warnings = build_kb(briefs, reg, stances=STANCES)
+    con = dossier.connect()
+    cat = dossier.build_all(con)
+    con.close()
     memos = [(f'{m.get("week") or m["month"]} · {m.get("title") or "memo"}', p[:-5] + ".html")
              for m, p in ((json.load(open(p, encoding="utf-8")), p) for p in memo.month_paths() + memo.memo_paths())
              if os.path.exists(p[:-5] + ".html")]
@@ -1412,6 +1478,7 @@ def build_index():
     <p id="qstatus" class="sr-only" aria-live="polite"></p>
     <div class="tabs" role="tablist" aria-label="Views">
       <button class="tab ptab active" id="tab-briefs" role="tab">Briefs</button>
+      <button class="tab" role="tab" data-view="dossiers">Dossiers</button>
       <button class="tab" role="tab" data-view="signals">Signals</button>
       <button class="tab" role="tab" data-view="entity">Companies</button>
       <button class="tab" role="tab" data-view="content">Quotes<span class="wide"> &amp; Takes</span></button>
@@ -1428,7 +1495,8 @@ def build_index():
     <div id="view-chrono" class="view active">{_render_chrono_view(briefs)}</div>
     <div id="view-channel" class="view">{_render_channel_view(briefs)}</div>
     <div id="view-signals" class="view">{signals.render(signals.compute(KB_PATH), memos)}</div>
-    <div id="view-entity" class="view">{_render_entity_view(briefs)}</div>
+    <div id="view-dossiers" class="view">{_render_dossier_view(cat)}</div>
+    <div id="view-entity" class="view">{_render_entity_view(briefs, {c[1] for c in cat})}</div>
     <div id="view-content" class="view"><div id="hits-mount"><p class="empty">Type to search quotes, recommendations, claims, and opinions across every indexed brief.</p></div></div>
     <div id="view-dev" class="view">{_render_chrono_view(dev_briefs)}</div>
     <div id="view-life" class="view">{_render_chrono_view(life_briefs)}</div>
