@@ -540,7 +540,7 @@
   "grok-cursor": {"name": "Grok & Cursor", "ticker": null, "kind": "group", "aliases": []},
   "groq": {"name": "Groq", "ticker": null, "kind": "company", "aliases": [], "heard": ["grock"]},
   "groupon": {"name": "Groupon", "ticker": "GRPN", "kind": "company", "aliases": ["groupon (grpn)"]},
-  "growyourwealth-growyourwealth": {"name": "GrowYourWealth @ GrowYourWealth", "ticker": null, "kind": "person", "aliases": ["growyourwealth @ grow your wealth - valentin dragu si alex marian"]},
+  "growyourwealth-growyourwealth": {"name": "GrowYourWealth", "ticker": null, "kind": "person", "aliases": ["growyourwealth @ grow your wealth - valentin dragu si alex marian", "growyourwealth @ growyourwealth"]},
   "guardian-glass": {"name": "Guardian Glass", "ticker": null, "kind": "company", "aliases": []},
   "guc": {"name": "GUC", "ticker": null, "kind": "company", "aliases": []},
   "gwynne-shotwell": {"name": "Gwynne Shotwell", "ticker": null, "kind": "person", "aliases": []},

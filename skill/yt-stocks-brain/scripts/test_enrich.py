@@ -28,5 +28,11 @@ assert e.match_theme("Tariffs go up", bags) is None
 
 words = [(w, 5 * i) for i, w in enumerate("so hello there i think the cycle is dead and memory is next year".split())]
 assert e.locate("the cycle is dead and memory", e.index_words(words)) == 25
+again = words + [(w, 900 + t) for w, t in words]
+assert e.locate("the cycle is dead and memory", e.index_words(again)) == 925, "skip the cold-open teaser"
 assert e.locate("completely different words were said here", e.index_words(words)) is None
+tp = {"mem": {"re": e.re.compile(r"\b(?:DRAM|HBM)\b")}}
+assert e.theme_topics({"title": "DRAM is short"}, tp) == [("mem", 1)]
+assert e.theme_topics({"title": "Hedge funds", "bullets": ["DRAM up", "HBM up"]}, tp) == [("mem", 0)]
+assert e.theme_topics({"title": "Hedge funds", "bullets": ["DRAM up"]}, tp) == []
 print("enrich ok")

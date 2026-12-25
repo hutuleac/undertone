@@ -120,9 +120,9 @@ def load_topics():
 
 
 def theme_topics(t, topics):
-    """A topic applies when its terms are in the headline or lead, or in two bullets."""
+    """[(topic, 1 if the headline or lead says it, 0 if only two or more bullets do)]"""
     head = f'{t.get("title") or ""} {t.get("lead") or ""}'
-    return [k for k, v in topics.items()
+    return [(k, int(bool(v["re"].search(head)))) for k, v in topics.items()
             if v["re"].search(head) or sum(bool(v["re"].search(b)) for b in t.get("bullets") or []) >= 2]
 
 
@@ -154,7 +154,7 @@ def locate(text, pos, window=60, need=0.6):
     best, at = 0, None
     for ts, _ in ev:
         got = len({i for t2, i in ev if ts <= t2 <= ts + window})
-        if got > best:
+        if got >= best:  # a tie goes to the later one: the first is often the cold-open teaser
             best, at = got, ts
     return at if grams and best / len(grams) >= need else None
 

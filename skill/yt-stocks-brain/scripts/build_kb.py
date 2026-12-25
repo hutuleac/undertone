@@ -50,7 +50,7 @@ CREATE TABLE relations (brief_id TEXT, src_key TEXT, rel TEXT, dst_key TEXT, not
 CREATE TABLE takes (brief_id TEXT, take TEXT, cite TEXT, theme_id TEXT, who_key TEXT, t_sec INTEGER);
 CREATE TABLE quotes (brief_id TEXT, theme_id TEXT, quote TEXT, cite TEXT, who_key TEXT, t_sec INTEGER);
 CREATE TABLE topics (topic TEXT PRIMARY KEY, name TEXT);
-CREATE TABLE theme_topics (brief_id TEXT, theme_id TEXT, topic TEXT);
+CREATE TABLE theme_topics (brief_id TEXT, theme_id TEXT, topic TEXT, headline INTEGER);  -- 1 = the theme is about it
 CREATE TABLE levels (brief_id TEXT, theme_id TEXT, entity_key TEXT, who_key TEXT, type TEXT, value TEXT, date TEXT);
 CREATE TABLE refs (brief_id TEXT, kind TEXT, name TEXT, who_key TEXT, note TEXT);
 CREATE TABLE playbooks (brief_id TEXT, name TEXT, cadence TEXT, steps TEXT);
@@ -211,8 +211,8 @@ def build(briefs, reg, path=DB_PATH, stances=()):
                         t.get("status"), t.get("lead")))
             db.executemany("INSERT INTO theme_tags VALUES (?,?,?)",
                            [(bid, t.get("id"), tag) for tag in t.get("tags") or []])
-            db.executemany("INSERT INTO theme_topics VALUES (?,?,?)",
-                           [(bid, t.get("id"), k) for k in enrich.theme_topics(t, topics)])
+            db.executemany("INSERT INTO theme_topics VALUES (?,?,?,?)",
+                           [(bid, t.get("id"), *x) for x in enrich.theme_topics(t, topics)])
         ppl = enrich.people(b["speakers"], b["channel"])
         claim_who = Counter(k for c in d.get("claims") or []
                             for k in reg.resolve_who(c.get("who"), b["speakers"], b["channel"])[0])
