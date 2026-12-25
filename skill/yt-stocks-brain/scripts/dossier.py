@@ -160,11 +160,11 @@ def lead_items(rows, esc):
     out = []
     for r in rows:
         who = r["who"] or f'A speaker on {r["channel"]}'
-        tie = {"knows_of": "describes it", "works_with": "works with it", "board": "is on the board"}.get(r["tie"], r["tie"])
+        tie = {"knows_of": "describes it", "works_with": "works with it", "board": "is on the board"}.get(r["tie"], r["tie"] or "mentions it")
         t = r["t_sec"]
         at = (f' <a class="play" href="https://www.youtube.com/watch?v={esc(r["brief_id"])}&amp;t={max(0, t - 2)}s" target="_blank" '
               f'rel="noopener">&#9654; {t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}</a>') if t is not None else ""
-        out.append(f'<li><b>{g.lead_name(r)}</b><p>{esc(r["what"])}</p><small>{esc(who)} {esc(tie)}, '
+        out.append(f'<li><b>{g.lead_name(r)}</b><p>{esc(r["what"] or "")}</p><small>{esc(who)} {esc(tie)}, '
                    f'<a href="{esc(link(r))}">{esc(r["date"])}</a>{at}</small></li>')
     return "".join(out)
 

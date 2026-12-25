@@ -1,7 +1,7 @@
 {
   "_doc": "LEADS rows for briefs written before the field existed, keyed by video id; same shape as LEADS in TEMPLATE.py. Every quote was found in the transcript. A brief with its own leads ignores its rows here.",
   "LUFJE5QkINg": [
-    {"name": null, "what": "Proton-boron-11 (p-B11) fusion company out of Caltech, not public yet; he declined to name it.", "who": "Peter Diamandis", "tie": "invested", "sector": "energy", "quote": "portfolio companies is a PB11 company out of Caltech"},
+    {"name": null, "what": "Proton-boron-11 (p-B11) fusion company out of Caltech, not public yet; the speaker declined to name it.", "who": null, "tie": "invested", "sector": "energy", "quote": "portfolio companies is a PB11 company out of Caltech"},
     {"name": null, "what": "Nuclear startup that plans to build reactors in fleets, so the learning cost is spread; Naam backed one of the founders' previous companies, not this one.", "who": "Ramez Naam", "tie": "invested", "sector": "energy", "quote": "the nuclear company I invested in one of the founders previous companies"},
     {"name": null, "what": "Company working on getting around Nvidia's CUDA lock-in; a panelist's portfolio company, met at Abundance 360.", "who": null, "tie": "invested", "sector": "semis", "quote": "One of my portfolio companies, Lamorian, I met them at Abundance 360", "heard": "Lamorian"}],
   "ILQwMvCA2_o": [
@@ -20,7 +20,7 @@
   "JywXvB8PpTs": [
     {"name": null, "what": "Company that lets buyers price how many GPU hours a dollar should purchase.", "who": null, "tie": "invested", "sector": "ai-infra", "quote": "portfolio companies will enable you to price how many GPU hours"}],
   "AxzcWOxzkiw": [
-    {"name": "Neo-Genesis", "what": "AI plus synthetic biology to design the genotype that gives a wanted trait: faster-growing or drought-resistant plants, engineered animals.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "another portfolio company called Neoenesis", "heard": "Neoenesis"},
+    {"name": null, "what": "AI plus synthetic biology to design the genotype that gives a wanted trait: faster-growing or drought-resistant plants, engineered animals.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "another portfolio company called Neoenesis", "heard": "Neoenesis"},
     {"name": "Insilico Medicine", "what": "Generative AI for drug design; its Chemistry42 platform invents new molecules. He was an early investor and adviser.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "Incilico is one of my portfolio companies"},
     {"name": null, "what": "Large company that spun its data into a subsidiary valued at $32B, against about $8B for the parent.", "who": "Salim Ismail", "tie": "knows_of", "sector": "finance", "quote": "the data subsidiary got valued at $32 billion"}],
   "O70Ff5xBnYo": [
@@ -29,7 +29,7 @@
     {"name": "Life Biosciences", "what": "Partial epigenetic reprogramming from David Sinclair's work; first human trial, for glaucoma and optic nerve damage.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "life bioscience is one of my portfolio companies"}],
   "Blyb1D927pM": [
     {"name": "Lila Sciences", "what": "\"Scientific superintelligence\" that runs a million square feet of robotic lab space.", "who": "Peter Diamandis", "tie": "invested", "sector": "biotech", "quote": "I'm an investor in a company called Laya", "heard": "Laya"},
-    {"name": "Workhelix", "what": "Measures how companies adopt AI and which tasks it helps; co-founded by economist Erik Brynjolfsson.", "who": "Richard Socher", "tie": "invested", "sector": "software", "quote": "work helix which we're a proud investor in", "heard": "work helix"},
+    {"name": "Workhelix", "what": "Measures how companies adopt AI and which tasks it helps; co-founded by economist Erik Brynjolfsson.", "who": null, "tie": "invested", "sector": "software", "quote": "work helix which we're a proud investor in", "heard": "work helix"},
     {"name": "LifeBankUSA", "what": "Banks placental cells (stem cells, NK cells, T cells) at birth for later therapies.", "who": "Peter Diamandis", "tie": "invested", "sector": "health", "quote": "portfolio companies called LifeBank USA", "heard": "LifeBank USA"}],
   "LeSIe50WfLI": [
     {"name": "Jetson", "what": "Single-seat electric aircraft (Jetson ONE), in the final stages of FAA approval; police orders moved to the top of a three-year waiting list.", "who": "Peter Diamandis", "tie": "advises", "sector": "robotics", "quote": "Full disclosure, I'm an adviser to Jetsons"}],

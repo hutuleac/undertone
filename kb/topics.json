@@ -13,7 +13,7 @@
   "ai-jobs": {"name": "AI and jobs", "terms": ["layoffs?", "job (?:loss(?:es)?|market|displacement)", "white[- ]collar", "entry[- ]level", "unemployment", "replace (?:workers|employees|jobs)"]},
   "ai-safety": {"name": "AI safety and regulation", "terms": ["AI safety", "alignment", "P\\(doom\\)", "superintelligence", "frontier labs? (?:pause|slow)", "pace the frontier", "regulatory capture", "AI (?:regulation|bill|act)"]},
   "ai-ipos": {"name": "AI and space IPOs", "terms": ["IPOs?", "S-1", "Class T"]},
-  "photonics": {"name": "Photonics and interconnect", "terms": ["photonics?", "CPO", "optical (?:interconnects?|connectivity|networking)", "Lumentum", "Coherent", "Ayar"]},
+  "photonics": {"name": "Photonics and interconnect", "terms": ["photonics?", "CPO", "optical (?:interconnects?|connectivity|networking)", "Lumentum", "Coherent (?:Corp|\\(COHR)", "Ayar"]},
   "quantum": {"name": "Quantum risk and computing", "terms": ["quantum"]},
   "rates": {"name": "Fed, rates and inflation", "terms": ["the Fed", "rate (?:hikes?|cuts?)", "10-year", "CPI", "PCE", "inflation", "yields?"]},
   "dollar-debt": {"name": "Dollar, debt and debasement", "terms": ["debasement", "fiscal (?:dominance|deficit|spending)", "national debt", "dollar (?:index|weakness|strength|peak\\w*)", "peaking dollar", "Treasury (?:issuance|refunding)"]},

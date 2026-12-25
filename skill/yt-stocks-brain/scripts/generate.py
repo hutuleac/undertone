@@ -605,7 +605,7 @@ def render_playbook(items):
 
 def lead_name(x):
     """'Galvanic', '"LRA Labs" (as captioned)' or 'Not named'."""
-    return esc(x["name"]) if x["name"] else f'&#8220;{esc(x["heard"])}&#8221; <small>as captioned</small>' if x["heard"] else f'Not named <small>{esc(x["sector"].replace("-", " "))}</small>'
+    return esc(x["name"]) if x["name"] else f'&#8220;{esc(x["heard"])}&#8221; <small>as captioned</small>' if x["heard"] else f'Not named <small>{esc((x["sector"] or "").replace("-", " "))}</small>'
 
 
 def render_leads(items):
@@ -614,8 +614,8 @@ def render_leads(items):
         return ""
     rows = "".join(
         f'<div class="ritem"><b>{lead_name({"name": None, "heard": None, "sector": "", **x})}</b> '
-        f'<span class="rel">{esc(x.get("who") or "a speaker")} {esc(x["tie"].replace("_", " "))}</span> '
-        f'&mdash; {emph(x["what"], auto=False)}</div>' for x in items)
+        f'<span class="rel">{esc(x.get("who") or "a speaker")} {esc((x.get("tie") or "mentions it").replace("_", " "))}</span> '
+        f'&mdash; {emph(x.get("what") or "", auto=False)}</div>' for x in items)
     return (f'<section class="sec" id="leads"><div class="sec-eye">Said on air, easy to miss</div>'
             f'<h2>Stakes &amp; Unnamed Companies</h2><div style="margin-top:16px;">'
             f'<div class="riskbox" style="--box-accent:#6d4b9c;">{rows}</div></div></section>')

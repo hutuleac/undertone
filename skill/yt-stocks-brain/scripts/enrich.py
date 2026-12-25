@@ -22,7 +22,10 @@ LEADS_PATH = os.path.join("kb", "leads_backfill.json")
 # Phrases that usually announce a stake, or a company the speaker describes but does not name.
 # start.py lists the paragraphs so the brief can't miss them; most hits still need a human read.
 LEAD_CUES = re.compile(
-    r"\b(?:full|quick) disclosure\b|\b(?:I'm|I am|we're|we are|been) (?:\w+ ){0,3}(?:investors? in|shareholders? (?:in|of)|invested in|an? advis[eo]r to)"
+    r"\b(?:full|quick) disclosure\b|\b(?:I'm|I am|we're|we are|been) (?:\w+ ){0,3}(?:investors? in|shareholders? (?:in|of)|invest(?:ed|ing) in|advising|an? advis[eo]r to)"
+    r"|\bboth investors\b|\byou(?:'re| are) an investor in\b|\bfull transparency\b|\bangel (?:check|invest)|\bcompany (?:that )?(?:I'm|I am|we're) involved (?:with|in)\b"
+    r"|\b(?:I|we) (?:\w+ ){0,3}(?:invested in|set up an? (?:\w+ )?company|have an? (?:\w+ ){0,2}company)\b"
+    r"|\bI (?:won't|can't) say (?:which|who)\b|\bearliest \w+ investor"
     r"|\b(?:I|we) (?:\w+ ){0,2}(?:invest(?:ed)? in (?:a|an|this|one|the company)|backed|seeded|funded|incubated|led the (?:seed|round|series))\b"
     r"|\bportfolio compan(?:y|ies)\b|\bone of (?:my|our) (?:companies|investments|startups)\b|\bon the board of\b"
     r"|\bstealth\b|\b(?:can't|cannot|won't|shouldn't|not going to|don't want to) (?:say|name|mention|tell you)\b[^.?]{0,30}\b(?:name|compan\w+|startup|which|who)"
