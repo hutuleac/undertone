@@ -138,8 +138,8 @@ THEMES = [
             "For gold she now hopes the mid-$3,000s hold, ideally above $3,500; the fallback is $3,200-3,300, where it traded heavily during its earlier two-year bull run.",
             "The scare followed an NSA notice on weakening cryptography, which cited no imminent risk, and late-night \"doom posting\" by Cloudflare's CEO. **No one has derived a Bitcoin private key** from a public key.",
             "The conjecture is that a mathematical breakthrough makes a 256-bit curve behave like an 85-bit one: extraordinarily expensive to break, no longer impossible. Developers have several stronger-signature proposals, with no activation date.",
-            "Gold has the longest monetary history and the highest stock-to-flow among commodities, but it is slow to move and audit, and gold-plated tungsten is hard to spot.",
-            "Bitcoin is capped at 21 million, portable as 12 memorized words, and can be split across multi-signature keys, \"like Voldemort's horcruxes\" in her comparison. The price is volatility, hacking risk and only 18 years of history.",
+            "Gold has thousands of years of monetary history and the highest stock-to-flow among commodities, but it is slow to move and audit, and gold-plated tungsten is hard to spot.",
+            "Bitcoin is capped at 21 million, portable as 12 memorized words, and can be split across multi-signature keys, which she compares to Voldemort's horcruxes. The price is volatility, hacking risk and only 18 years of history.",
             "As digital things get harder to trust, she expects more demand for the unfakable: gold, a good home, in-person concerts and dinners.",
         ],
         "quote": {"text": "almost everything else has been hacked except Bitcoin", "cite": "— Lyn Alden"},
@@ -187,7 +187,7 @@ RELATIONS = []
 OTHER_NEWS = [
     {"icon": "📈", "tag": "Equities", "title": "Being long equities worked in 2026, she says, and **value** finally had decent numbers because most of the turbulence hit the AI trade. Her general rule is to fade extremes."},
     {"icon": "🤖", "tag": "AI at work", "title": "She finds AI extremely valuable for repetitive work and research in medicine, math and physics. In creative work she sees copyright problems and a bland, detectable ChatGPT voice."},
-    {"icon": "🧾", "tag": "Careers", "title": "Lower and mid-level white-collar work gets automated most. We may need fewer **accountants**, but those who use AI well can serve more clients at higher quality."},
+    {"icon": "🧾", "tag": "Careers", "title": "Lower and mid-level white-collar work is increasingly automated. We may need fewer **accountants**, but those who use AI well can serve more clients at higher quality."},
     {"icon": "🔑", "tag": "Crypto", "title": "Even if Bitcoin lasts 40 or 50 years, she expects only a small minority to hold their own keys, as with physical gold. Wallet hacks and cryptography debates shrink the pool of buyers further."},
     {"icon": "📚", "tag": "Sources", "title": "Referenced: Alden's newsletter on the rise of state capitalism, the host's talk with **Luke Gromen** about post-quantum Bitcoin, and Milton Friedman's line about giving ditch diggers spoons to keep jobs."},
 ]
