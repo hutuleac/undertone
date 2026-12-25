@@ -307,26 +307,40 @@ INDEX_CSS = CSS + """
 .sig-more>summary::-webkit-details-marker{display:none;}
 .sig-more>summary h2::after{content:" \\25B8";color:var(--brand);font-size:14px;}
 .sig-more[open]>summary h2::after{content:" \\25BE";}
-.idx-stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:6px;}
-.idx-stats span{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);}
-@media (max-width:640px){.idx-stats{display:none;}.hero h1{margin-bottom:10px;padding-right:48px;}}
-.controls{position:sticky;top:0;z-index:5;background:var(--card);margin:0 calc(-1*clamp(18px,4vw,56px)) 22px;
-  padding:12px clamp(18px,4vw,56px);border-bottom:1px solid var(--line);}
-.searchwrap{margin:0 0 12px;}
-#q{width:100%;box-sizing:border-box;padding:12px 16px;border:1px solid var(--line);border-radius:10px;
-  background:#fffefb;font-size:15px;font-family:inherit;color:var(--ink);}
-#q:focus-visible,.tab:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+:root{--c-market:#2f5f9e;--c-dev:#1c7479;--c-life:#96407a}
+html.dark{--c-market:#8fb4ea;--c-dev:#6fc3c6;--c-life:#dc93c2}
+.bar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:0 clamp(18px,4vw,56px)}
+.r1{display:flex;align-items:center;gap:28px;height:60px}
+.r1 h1{font-family:var(--serif);font-size:20px;font-weight:600;margin:0;white-space:nowrap;letter-spacing:-.01em}
+.sec-nav{display:flex;gap:22px;height:100%}
+.bar button:not(.theme-toggle){font:inherit;background:none;border:0;border-radius:0;color:var(--muted);cursor:pointer;white-space:nowrap}
+.bar .sec-nav .tab{display:flex;align-items:center;gap:6px;padding:0;font-size:15px;font-weight:500;border-block:2px solid transparent}
+.bar button:not(.theme-toggle):hover{color:var(--ink)}
+.bar .sec-nav .tab[aria-current]{color:var(--ink);font-weight:650;border-bottom-color:var(--brand)}
+#q:focus-visible,.bar button:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.bar small{font-size:12px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.sec-nav.q small{background:var(--brand);color:var(--card);border-radius:9px;padding:0 7px;font-weight:700;line-height:18px}
+.r2.q small{color:var(--brand);font-weight:700}
+.bar .zero small{background:var(--line);color:var(--muted)}.r2.q .zero small{background:none}
+.sb{flex:1;min-width:180px;max-width:420px;margin-left:auto;position:relative}
+#q{width:100%;height:38px;border:1px solid var(--line);border-radius:10px;font-family:inherit;color:var(--ink);background:var(--bg);font-size:14.5px;padding:0 12px 0 36px}
+.sb svg{position:absolute;left:11px;top:11px;color:var(--muted);pointer-events:none}
+.bar .theme-toggle{position:static;width:38px;height:38px;flex:none}
+.r2{display:flex;align-items:center;gap:20px;height:42px;border-top:1px solid var(--line);font-size:13.5px}
+.bar .r2 button{padding:6px 0;display:inline-flex;align-items:center;gap:6px}
+.bar .r2 button[aria-pressed=true]{color:var(--ink);font-weight:650}
+.bar .r2>button{align-self:stretch;border-block:2px solid transparent}.bar .r2>button[aria-pressed=true]{border-bottom-color:var(--brand)}
+.dt{width:9px;height:9px;border-radius:3px;background:var(--c);flex:none}
+.bar .r2 .rg{position:relative;margin-left:20px}.r2 .rg::before{content:"";position:absolute;left:-20px;top:11px;bottom:11px;width:1px;background:var(--line)}
+.n{display:none}
+.seg{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:8px;padding:2px}
+.bar .r2 .seg button{padding:2px 11px;border-radius:6px}.bar .r2 .seg button[aria-pressed=true]{background:var(--line)}
+.cat{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:var(--c)}
+ul.rows .cat{display:inline-flex;margin:0 6px 0 4px}
+.inner{padding-top:14px;}
 #q::placeholder{color:var(--muted);}
 [hidden]{display:none!important;}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;}
-.tab{font-family:inherit;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:20px;
-  border:1px solid var(--line);background:#fbf7ef;color:var(--muted);cursor:pointer;}
-.tab.active{background:var(--brand);border-color:var(--brand);color:#fffdf8;}
-.subtabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
-.subtabs[hidden]{display:none;}
-.subtabs .tab{font-size:12.5px;padding:5px 12px;background:none;}
-.subtabs .tab.active{background:none;color:var(--brand);border-color:var(--brand);}
 .view{display:none;}
 .view.active{display:block;}
 table.idx{width:100%;border-collapse:collapse;}
@@ -384,7 +398,6 @@ ul.mentions .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-r
 .sig-how summary{cursor:pointer;font-size:14px;color:var(--ink);}
 .sig-how .sig-intro{margin:8px 0 0;}
 td.idx-title{width:34%;}
-table.idx.capped tbody tr:nth-child(n+51){display:none;}
 .showall{display:block;margin:18px auto 8px;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
 td.idx-channel{max-width:210px;overflow:hidden;text-overflow:ellipsis;}
 td.idx-thread span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
@@ -401,21 +414,9 @@ td.idx-thread span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:v
 .hit-meta a{color:var(--brand);text-decoration:none;border-bottom:1px solid var(--line);}
 .hit-meta a:hover{border-bottom-color:var(--brand);}
 .hit-more{color:var(--muted);font-style:italic;padding:14px 0 4px;font-size:13px;}
-.tcount{margin-left:7px;font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:10px;background:var(--line);color:var(--ink);font-variant-numeric:tabular-nums;}
-.tab.active .tcount{background:rgba(255,255,255,.25);color:inherit;}
-.tab.zero{opacity:.55;}
 mark{background:#f3dcb0;color:inherit;border-radius:2px;padding:0 1px;}
 html.dark mark{background:#5c4422;}
 @media (max-width:640px){
-  #q{font-size:16px;}
-  .tabs,.subtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc(-1*clamp(18px,4vw,56px));padding-right:clamp(18px,4vw,56px);}
-  .tabs,.subtabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);}
-  .tabs::-webkit-scrollbar,.subtabs::-webkit-scrollbar{display:none;}
-  .tabs{gap:6px;}
-  .tabs .tab{flex:1 0 auto;padding:10px 9px;font-size:13px;white-space:nowrap;}
-  .tabs .tcount{margin-left:4px;padding:1px 5px;}
-  .subtabs .tab{flex:0 0 auto;padding:7px 11px;white-space:nowrap;}
-  .wide{display:none;}
   .grp summary{flex-wrap:wrap;}
   .grp summary .cnt{white-space:normal;}
   table.idx,table.idx tbody{display:block;}
@@ -427,16 +428,19 @@ html.dark mark{background:#5c4422;}
   table.idx .idx-thread{display:block;}
   table.idx tr:hover td{background:none;}
 }
-html.dark #q{background:#23211d;}
-html.dark .tab,html.dark .grp{background:#211f1b;}
-html.dark .tab.active{background:var(--brand);color:#121210;}
-html.dark .subtabs .tab{background:none;}
-html.dark .subtabs .tab.active{color:var(--brand);}
+html.dark .grp{background:#211f1b;}
 html.dark table.idx tr:hover td{background:#211f1b;}
 html.dark .grp summary b{color:#f2eee3;}
 html.dark .tkr,html.dark .htype{background:#e6e2d6;color:#121210;}
 html.dark .tkr.none{background:var(--line);color:var(--muted);}
 html.dark .m-blurb,html.dark .hit-text{color:#c4bfb2;}
+@media(max-width:1240px){.r1{flex-wrap:wrap;height:auto;gap:0 14px;padding-top:9px}.sec-nav{order:9;width:100%;height:42px;gap:26px}.sb{max-width:none}}
+@media(max-width:767px){.w{display:none}.n{display:inline}.r1 h1{font-size:17px}.sb{min-width:0}#q{font-size:16px}
+.sec-nav{height:50px;gap:0;justify-content:space-between}
+.bar .sec-nav .tab{flex-direction:column;gap:0;justify-content:center;font-size:13px;line-height:1.35}.bar .sec-nav small{font-size:11px;line-height:1.3}.bar .sec-nav.q small{line-height:15px;padding:0 6px}
+.r2{gap:0;justify-content:space-between;font-size:13.5px;height:44px}.bar .r2 button{gap:4px;padding:10px 0}.bar .r2 small{display:none}.bar .r2 .rg{margin-left:9px}.r2 .rg::before{left:-9px}
+.seg{margin:0}.bar .r2 .seg button{padding:7px 10px}}
+@media(max-width:640px){table.idx .cat{display:inline-flex;margin-left:9px}}
 """
 
 
@@ -1052,10 +1056,22 @@ def _entity_words(b):
     return " ".join(f'{e["ticker"] or ""} {e["display"]}' for e in b["entities"])
 
 
+SITE_NAME = "YT Stocks Brain"
+CATS = {"market": "Markets", "dev": "Dev", "life": "Life"}
+
+
+def _cat_attrs(b):
+    return f' data-cat="{b["category"]}"' + (' data-ro="1"' if b["region"] == "ro" else "")
+
+
+def _cat_mark(b):
+    return f'<span class="cat" style="--c:var(--c-{b["category"]})"><i class="dt"></i>{CATS[b["category"]]}</span>'
+
+
 def _render_chrono_view(briefs):
     rows = "".join(
-        f'<tr class="row" data-search="{_search_blob(b["title"], b["channel"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))}">'
-        f'<td class="idx-date">{esc(b["date"])}</td>'
+        f'<tr class="row"{_cat_attrs(b)} data-search="{_search_blob(b["title"], b["channel"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))}">'
+        f'<td class="idx-date">{esc(b["date"])}{_cat_mark(b)}</td>'
         f'<td class="idx-channel" title="{esc(b["channel"])}">{esc(b["channel"])}</td>'
         f'<td class="idx-title"><a href="{esc(b["html"])}">{esc(b["title"])}</a></td>'
         f'<td class="idx-thread"><span title="{esc(b["thread_line"])}">{esc(b["thread_line"])}</span></td></tr>'
@@ -1064,7 +1080,7 @@ def _render_chrono_view(briefs):
     return f"""<table class="idx">
       <thead><tr><th aria-sort="descending"><button>Date</button></th><th><button>Channel</button></th><th><button>Title</button></th><th><button>Threads</button></th></tr></thead>
       <tbody>{rows}</tbody>
-    </table>"""
+    </table><button class="showall" hidden></button>"""
 
 
 def _render_channel_view(briefs):
@@ -1081,7 +1097,7 @@ def _render_channel_view(briefs):
         search = _search_blob(channel, *(p for b in items for p in (
             b["title"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))))
         rows = "".join(
-            f'<li data-row="{_search_blob(channel, b["title"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))}"><span class="idx-date">{esc(b["date"])}</span> '
+            f'<li{_cat_attrs(b)} data-row="{_search_blob(channel, b["title"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))}"><span class="idx-date">{esc(b["date"])}</span> {_cat_mark(b)} '
             f'<a href="{esc(b["html"])}">{esc(b["title"])}</a> '
             f'<span class="idx-thread">{esc(b["thread_line"])}</span></li>'
             for b in items
@@ -1098,27 +1114,26 @@ def _render_channel_view(briefs):
 TICKER_KINDS = {"company", "fund", "crypto", "commodity", "unknown"}
 
 
-def _render_dossier_view(cat):
-    """Links to every dossier page; data-names lets an exact search jump straight to one."""
-    last = {}
-    for group, _, name, _, _ in cat:
-        if group == "People":
-            last.setdefault(name.split()[-1].lower(), []).append(name)
-    out = ['<p class="dos-lead"><a href="dossiers/leads.html">Stakes and unnamed companies</a> '
-           'What speakers say they back, and companies they describe without naming.</p>']
-    for group in dict.fromkeys(c[0] for c in cat):
-        links = []
-        for _, key, name, ticker, n in (c for c in cat if c[0] == group):
-            names = {_search_blob(x).strip() for x in (name, ticker) if x}
-            surname = name.split()[-1]
-            if group == "Topics":
-                names.add(_search_blob(key.split(":")[1].replace("-", " ")).strip())
-            if group == "People" and len(last[surname.lower()]) == 1:
-                names.add(_search_blob(surname).strip())
-            links.append(f'<a class="dos" href="{dossier.href(key)}" data-search="{_search_blob(name, ticker)}" '
-                         f'data-names="|{"|".join(sorted(names))}|">{esc(name)}<small>{n}</small></a>')
-        out.append(f'<h2 class="sig-h">{esc(group)}</h2><div class="dos-list">{"".join(links)}</div>')
-    return "".join(out)
+def _render_dossier_links(cat, group):
+    """Links to the dossiers of one group (People, Topics); company dossiers open from their Companies
+    row. data-names lets an exact search jump straight to one."""
+    rows = [c for c in cat if c[0] == group]
+    surnames = [c[2].split()[-1].lower() for c in rows]
+    links = []
+    for _, key, name, ticker, n in rows:
+        names = {_search_blob(x).strip() for x in (name, ticker) if x}
+        surname = name.split()[-1]
+        if group == "Topics":
+            names.add(_search_blob(key.split(":")[1].replace("-", " ")).strip())
+        if group == "People" and surnames.count(surname.lower()) == 1:
+            names.add(_search_blob(surname).strip())
+        links.append(f'<a class="dos" href="{dossier.href(key)}" data-search="{_search_blob(name, ticker)}" '
+                     f'data-names="|{"|".join(sorted(names))}|">{esc(name)}<small>{n}</small></a>')
+    return f'<div class="dos-list">{"".join(links)}</div>'
+
+
+LEADS_LINK = ('<p class="dos-lead"><a href="dossiers/leads.html">Stakes and unnamed companies</a> '
+              'What speakers say they back, and companies they describe without naming.</p>')
 
 
 def _render_entity_view(briefs, pages=()):
@@ -1184,7 +1199,6 @@ INDEX_JS = """
 (function(){
   var q = document.getElementById('q');
   var tabs = document.querySelectorAll('.tab[data-view]');
-  var ptab = document.getElementById('tab-briefs'), sub = document.querySelector('.subtabs');
   var LIMIT = 300;
   // must stay in sync with _search_blob() in generate.py
   function norm(s){
@@ -1198,7 +1212,7 @@ INDEX_JS = """
   }
   var CAP = 50;
   function hasAll(blob, toks){ for (var i = 0; i < toks.length; i++) if (!has(blob, toks[i])) return false; return true; }
-  var data = null;
+  var data = null, failed = false;
   function unesc(s){ return s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
   function blob(){ return ' ' + norm(unesc([].join.call(arguments, ' '))) + ' '; }
   function getData(){
@@ -1209,8 +1223,8 @@ INDEX_JS = """
     d.b.forEach(function(b){ b[5] = blob(b[2], b[1], b[4]); });
     d.x.forEach(function(h){ h[5] = blob(h[2], h[3], h[4]); });
     data = d;
-    if (norm(q.value)) apply();
-  }).catch(function(){});
+    apply();
+  }).catch(function(){ failed = true; apply(); });
   function reEsc(s){ return s.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&'); }
   function highlight(html, toks){
     if (!toks.length) return html;
@@ -1237,9 +1251,15 @@ INDEX_JS = """
   }
   function renderHits(hits, toks){
     var mount = document.getElementById('hits-mount');
-    if (!toks.length){
-      mount.innerHTML = '<p class="empty">Type to search quotes, recommendations, claims, and opinions across every indexed brief.</p>';
-      return;
+    if (!data){ mount.innerHTML = '<p class="empty">' + (failed ? 'Quotes could not be loaded. Reload the page to try again.' : 'Loading quotes\\u2026') + '</p>'; return; }
+    var lead = '';
+    if (!toks.length){  // no search: the newest quotes and takes, at most two per brief
+      var per = {}; hits = [];
+      for (var i = 0; i < data.x.length && hits.length < 24; i++){
+        var x = data.x[i];
+        if ((x[2] === 'Quote' || x[2] === 'Hot take') && (per[x[0]] = (per[x[0]] || 0) + 1) <= 2) hits.push({h: x, b: data.b[x[0]]});
+      }
+      lead = '<p class="dos-lead">Newest quotes and takes. Search to look through all of them.</p>';
     }
     if (!hits.length){ mount.innerHTML = '<p class="empty">No matches.</p>'; return; }
     var html = hits.slice(0, LIMIT).map(function(m){
@@ -1253,153 +1273,133 @@ INDEX_JS = """
       var more = hits.length - LIMIT;
       html += '<p class="hit-more">' + more + ' more match' + (more === 1 ? '' : 'es') + ' \\u2014 add a word to narrow further.</p>';
     }
-    mount.innerHTML = html;
+    mount.innerHTML = lead + html;
   }
 
   // Row/group views. On By Company / Ticker, groups whose name/ticker matches one of the
   // words win: if any exist, groups that only matched via a brief title or channel are hidden.
   function hasAny(blob, toks){ for (var i = 0; i < toks.length; i++) if (has(blob, toks[i])) return true; return false; }
+  // the category filter and the search combine; rows without data-cat (companies, people...) ignore it
+  var cat = 'all', mode = 'chrono';
+  function inCat(el, c){ return c === 'all' || (c === 'ro' ? !!el.dataset.ro : el.dataset.cat === c); }
   function filterView(view, toks){
     var els = view.querySelectorAll('[data-search]'), n = 0;
     var isPrimary = function(el){ return hasAny(el.dataset.key, toks) && hasAll(el.dataset.search + el.dataset.key, toks); };
     var primary = view.id === 'view-entity' && toks.length && Array.prototype.some.call(els, isPrimary);
     els.forEach(function(el){
       var hit = !toks.length || (primary ? isPrimary(el) : hasAll(el.dataset.search, toks));
+      if (el.dataset.cat && !inCat(el, cat)) hit = false;
+      var rows = el.querySelectorAll('[data-row]'), shown = 0;
+      rows.forEach(function(li){ li.hidden = !inCat(li, cat) || (toks.length > 0 && !hasAll(li.dataset.row, toks)); if (!li.hidden) shown++; });
+      if (rows.length && !shown) hit = false;
       el.hidden = !hit;
       if (hit) n++;
-      var rows = el.querySelectorAll('[data-row]'), shown = 0;
-      rows.forEach(function(li){ li.hidden = hit && toks.length > 0 && !hasAll(li.dataset.row, toks); if (!li.hidden) shown++; });
       var cnt = rows.length && el.querySelector('.cnt');
       if (cnt){ cnt.dataset.all = cnt.dataset.all || cnt.textContent; cnt.textContent = shown < rows.length ? shown + ' of ' + cnt.dataset.all : cnt.dataset.all; }
       if (el.tagName === 'DETAILS') el.open = hit && toks.length > 0 && n <= 5;
     });
     var empty = view.querySelector('.noresults');
-    if (!empty){ empty = document.createElement('p'); empty.className = 'noresults'; empty.textContent = 'No matches in this tab.'; view.prepend(empty); }
+    if (!empty){ empty = document.createElement('p'); empty.className = 'noresults'; empty.textContent = 'No matches here.'; view.prepend(empty); }
     empty.style.display = toks.length && !n ? 'block' : 'none';
     return n;
   }
 
-  function setCount(tab, n){
-    var c = tab.querySelector('.tcount');
-    if (!c){ c = document.createElement('span'); c.className = 'tcount'; tab.appendChild(c); }
-    c.textContent = n === null ? '' : (n > 999 ? '999+' : n);
-    c.hidden = n === null;
-    tab.classList.toggle('zero', n === 0);
-  }
-
-  function activeView(){ return document.querySelector('.tab[data-view].active').dataset.view; }
+  var LABELS = {}, ALIAS = {dossiers: 'people', channel: 'chrono', dev: 'chrono', life: 'chrono', ro: 'chrono', market: 'chrono'};
+  tabs.forEach(function(t){ LABELS[t.dataset.view] = t.dataset.label; });
+  var active = 'chrono', nav = document.querySelector('.sec-nav');
+  var fbtns = document.querySelectorAll('[data-catf]'), mbtns = document.querySelectorAll('[data-mode]');
+  function put(el, n, searching){ var s = el.querySelector('small'); s.textContent = !searching ? s.dataset.all : n === null ? '\\u2026' : n > 999 ? '999+' : n; el.classList.toggle('zero', searching && n === 0); }
+  function shown(){ return active === 'chrono' ? mode : active; }
+  function safe(){ return '\\u201c' + q.value.trim().replace(/[&<>"]/g, function(c){ return '&#' + c.charCodeAt(0) + ';'; }) + '\\u201d'; }
   function apply(){
-    var toks = norm(q.value) ? norm(q.value).split(' ') : [], counts = {};
+    var qv = norm(q.value), toks = qv ? qv.split(' ') : [], on = toks.length > 0, counts = {};
+    nav.classList.toggle('q', on); document.querySelector('.r2').classList.toggle('q', on);
     tabs.forEach(function(tab){
       var v = tab.dataset.view, n;
-      if (v === 'content'){
-        var hits = toks.length ? findHits(toks) : [];
-        if (activeView() === 'content') renderHits(hits, toks);
-        n = hits.length;
-      } else {
-        n = filterView(document.getElementById('view-' + v), toks);
-      }
-      setCount(tab, toks.length ? n : null);
-      if (v === 'chrono') setCount(ptab, toks.length ? n : null);
-      counts[v] = n;
+      if (v === 'content'){ var h = on ? findHits(toks) : []; if (active === v) renderHits(h, toks); n = data ? h.length : null; }
+      else n = filterView(document.getElementById('view-' + v), toks);
+      counts[v] = n; put(tab, n, on);
     });
-    // empty tab: point at the tab holding the most matches instead of a dead end
-    var av = activeView(), msg = document.querySelector('#view-' + av + ' .noresults');
-    if (msg && toks.length && !counts[av]){
-      var best = Object.keys(counts).sort(function(a, z){ return counts[z] - counts[a]; })[0];
-      var said = '\\u201c' + q.value.trim().replace(/[&<>"]/g, function(c){ return '&#' + c.charCodeAt(0) + ';'; }) + '\\u201d';
-      msg.innerHTML = counts[best] ? 'No matches for ' + said + ' in this tab. <button class="jump" data-v="' + best + '">'
-        + counts[best] + ' in ' + LABELS[best] + ' \\u2192</button>'
-        : 'No matches for ' + said + ' in any tab. <button class="jump clearq">Clear search</button>';
+    filterView(document.getElementById('view-channel'), toks);
+    var trs = Array.prototype.slice.call(document.querySelectorAll('#view-chrono tr.row'));
+    var m = trs.filter(function(r){ return !on || hasAll(r.dataset.search, toks); });
+    fbtns.forEach(function(b){ put(b, m.filter(function(r){ return inCat(r, b.dataset.catf); }).length, on);
+      b.setAttribute('aria-pressed', b.dataset.catf === cat); });
+    mbtns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.mode === mode); });
+    // empty: offer the way out
+    var msg = document.querySelector('#view-' + shown() + ' .noresults');
+    if (msg && on && !counts[active]){
+      var best = Object.keys(counts).sort(function(a, z){ return counts[z] - counts[a]; })[0], h = 'No matches for ' + safe();
+      if (active === 'chrono' && cat !== 'all' && m.length) h += ' in this filter. <button class="jump" data-c="all">' + m.length + ' in all briefs \\u2192</button>';
+      else if (counts[best]) h += ' here. <button class="jump" data-v="' + best + '">' + counts[best] + ' in ' + LABELS[best] + ' \\u2192</button>';
+      else h += ' anywhere. <button class="jump clearq">Clear search</button>';
+      msg.innerHTML = h;
     }
-    // exact ticker or company name: point at its Companies row from any other tab
-    var card = document.getElementById('tkcard'), qv = norm(q.value), ent = null;
-    if (qv && av !== 'entity') document.querySelectorAll('#view-entity details[data-key]').forEach(function(d){
+    // exact company, ticker, person or topic
+    var card = document.getElementById('tkcard'), ent = null;
+    if (qv) document.querySelectorAll('#view-entity details[data-key]').forEach(function(d){
       var t = d.querySelector('.tkr'), b = d.querySelector('summary b');
       if (!ent && ((t && norm(t.textContent) === qv) || norm(b.textContent) === qv)) ent = d;
     });
-    // a dossier page beats the plain list: exact name, ticker or surname links straight to it
-    var dos = qv && document.querySelector('#view-dossiers a[data-names*="|' + qv + '|"]');
-    card.hidden = !(ent || dos);
-    if (ent || dos) card.innerHTML = (ent ? ent.querySelector('summary').innerHTML : '<b>' + dos.firstChild.textContent + '</b><span class="cnt">' + dos.querySelector('small').textContent + ' briefs</span>')
-      + (dos ? '<a class="dos-go" href="' + dos.getAttribute('href') + '">Open dossier \\u2192</a>' : '<button class="jump" data-v="entity">Open in Companies \\u2192</button>');
-    // brief tables: during a search, titles naming the query (or the matched company) come first, then newest;
-    // with no search, show the newest CAP rows behind a "Show all" button (every row stays in the HTML)
+    var dos = qv && document.querySelector('.dos[data-names*="|' + qv + '|"]'), eh = ent && ent.querySelector('.dos-open a');
+    // not needed when the match itself is already on screen in People, Topics or Companies
+    card.hidden = !(dos || ent) || (dos && dos.closest('.view').id === 'view-' + active) || (active === 'entity' && !eh);
+    if (dos || ent) card.innerHTML = (ent ? ent.querySelector('summary').innerHTML : '<b>' + dos.firstChild.textContent + '</b><span class="cnt">' + dos.querySelector('small').textContent + ' briefs</span>')
+      + (dos || eh ? '<a class="dos-go" href="' + (dos || eh).getAttribute('href') + '">Open dossier \\u2192</a>' : '<button class="jump" data-v="entity">Open in Companies \\u2192</button>');
+    // table: best titles first while searching, newest 50 otherwise; the cap counts visible rows only
+    var t = document.querySelector('table.idx'), body = t.tBodies[0];
     var terms = qv ? [qv].concat(ent ? [norm(ent.querySelector('summary b').textContent)] : []) : [];
-    document.querySelectorAll('table.idx').forEach(function(t){
-      var body = t.tBodies[0], rows = Array.prototype.slice.call(body.rows);
-      if (terms.length || t.dataset.ranked){
-        var top = function(r){ var x = norm(r.cells[2].textContent); return terms.some(function(w){ return x.indexOf(w) >= 0; }) ? 0 : 1; };
-        rows.sort(function(a, z){ return (top(a) - top(z)) || z.cells[0].textContent.localeCompare(a.cells[0].textContent); })
-          .forEach(function(r){ body.appendChild(r); });
-        t.querySelectorAll('th').forEach(function(th){ th.removeAttribute('aria-sort'); });
-        t.dataset.ranked = terms.length ? '1' : '';
-      }
-      if (rows.length <= CAP) return;
-      var b = t.nextElementSibling;
-      if (!b || !b.classList.contains('showall')){
-        b = document.createElement('button'); b.className = 'showall'; b.textContent = 'Show all ' + rows.length + ' briefs';
-        b.addEventListener('click', function(){ t.dataset.all = '1'; apply(); });
-        t.after(b);
-      }
-      var capped = !toks.length && !t.dataset.all;
-      t.classList.toggle('capped', capped);
-      b.hidden = !capped;
-    });
-    document.getElementById('qstatus').textContent = toks.length ? counts[av] + ' matches in ' + LABELS[av] : '';
-    var url = location.pathname + (q.value.trim() ? '?q=' + encodeURIComponent(q.value.trim()) : '') + '#' + activeView();
-    history.replaceState(null, '', url);
+    if (terms.length || t.dataset.ranked){
+      var top = function(r){ var x = norm(r.cells[2].textContent); return terms.some(function(w){ return x.indexOf(w) >= 0; }) ? 0 : 1; };
+      trs.sort(function(a, z){ return (top(a) - top(z)) || z.cells[0].textContent.slice(0,10).localeCompare(a.cells[0].textContent.slice(0,10)); }).forEach(function(r){ body.appendChild(r); });
+      t.dataset.ranked = terms.length ? '1' : '';
+    }
+    var vis = trs.filter(function(r){ return !r.hidden; }), cap = !on && !t.dataset.all && vis.length > CAP;
+    if (cap) vis.slice(CAP).forEach(function(r){ r.hidden = true; });
+    var sa = document.querySelector('.showall'); sa.hidden = !cap; t.hidden = !vis.length; sa.textContent = 'Show all ' + vis.length + ' briefs';
+    document.getElementById('qstatus').textContent = on ? counts[active] + ' matches in ' + LABELS[active] : '';
+    var hash = active !== 'chrono' ? active : [cat === 'all' ? '' : cat, mode === 'channel' ? mode : ''].filter(Boolean).join('+') || 'chrono';
+    history.replaceState(null, '', location.pathname + (q.value.trim() ? '?q=' + encodeURIComponent(q.value.trim()) : '') + '#' + hash);
   }
-  var timer;
-  q.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(apply, 90); });
-
   function select(v){
-    var tab = document.querySelector('.tab[data-view="' + v + '"]');
-    if (!tab) return;
-    tabs.forEach(function(t){ t.classList.toggle('active', t === tab); });
-    document.querySelectorAll('.view').forEach(function(el){ el.classList.toggle('active', el.id === 'view-' + v); });
-    var inBriefs = tab.parentElement === sub;
-    ptab.classList.toggle('active', inBriefs);
-    sub.hidden = !inBriefs;
-    document.querySelectorAll('.controls .tab').forEach(function(t){ t.setAttribute('aria-selected', t.classList.contains('active')); });
-    tab.scrollIntoView({block: 'nearest', inline: 'nearest'});
+    if (['dev','life','ro','market'].indexOf(v) >= 0) cat = v;
+    if (v === 'channel') mode = 'channel';
+    v = ALIAS[v] || v;
+    if (!LABELS[v]) return;
+    active = v;
+    tabs.forEach(function(t){ if (t.dataset.view === v) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
+    document.querySelectorAll('.view').forEach(function(el){ el.classList.toggle('active', el.id === 'view-' + shown()); });
+    document.querySelector('.r2').hidden = v !== 'chrono';
   }
-  tabs.forEach(function(tab){
-    tab.addEventListener('click', function(){ select(tab.dataset.view); apply(); });
-  });
-  ptab.addEventListener('click', function(){ select('chrono'); apply(); });
-  var LABELS = {chrono: 'All Briefs'};
-  tabs.forEach(function(t){ LABELS[t.dataset.view] = LABELS[t.dataset.view] || t.firstChild.textContent; });
+  function go(v){ select(v); apply(); window.scrollTo({top: 0, behavior: 'instant'}); }
+  tabs.forEach(function(t){ t.addEventListener('click', function(){ go(t.dataset.view); }); });
+  fbtns.forEach(function(b){ b.addEventListener('click', function(){ cat = b.dataset.catf; go('chrono'); }); });
+  mbtns.forEach(function(b){ b.addEventListener('click', function(){ mode = b.dataset.mode; go('chrono'); }); });
+  document.querySelector('.showall').addEventListener('click', function(){ document.querySelector('table.idx').dataset.all = '1'; apply(); });
+  var timer; q.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(function(){ apply(); window.scrollTo({top: 0, behavior: 'instant'}); }, 90); });
   document.addEventListener('click', function(e){
-    if (e.target.classList.contains('clearq')){ q.value = ''; apply(); q.focus(); }
-    else if (e.target.classList.contains('jump')){ select(e.target.dataset.v); apply(); }
+    var j = e.target.closest('.jump'); if (!j) return;
+    if (j.classList.contains('clearq')){ q.value = ''; apply(); q.focus(); }
+    else if (j.dataset.c){ cat = j.dataset.c; apply(); }
+    else go(j.dataset.v);
   });
-
-  // Column sort: click a header to sort by it, click again to flip; ties fall back to newest first.
-  document.querySelectorAll('table.idx').forEach(function(table){
-    var ths = table.querySelectorAll('th');
-    ths.forEach(function(th, col){
-      th.querySelector('button').addEventListener('click', function(){
-        var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
-        ths.forEach(function(o){ o.removeAttribute('aria-sort'); });
-        th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
-        var body = table.tBodies[0], txt = function(r, c){ return r.cells[c].textContent; };
-        Array.prototype.slice.call(body.querySelectorAll('tr.row')).sort(function(a, z){
-          return dir * txt(a, col).localeCompare(txt(z, col)) || txt(z, 0).localeCompare(txt(a, 0));
-        }).forEach(function(r){ body.appendChild(r); });
-      });
-    });
-  });
-
   document.addEventListener('keydown', function(e){
     if (e.key === '/' && document.activeElement !== q){ e.preventDefault(); q.focus(); q.select(); }
     else if (e.key === 'Escape' && document.activeElement === q){ q.value = ''; apply(); }
   });
-
-  var initial = new URLSearchParams(location.search).get('q');
-  if (location.hash) select(location.hash.slice(1));
-  select(activeView());  // sets aria-selected on first load too
-  if (initial){ q.value = initial; }
+  document.querySelectorAll('table.idx th').forEach(function(th, col, ths){
+    th.querySelector('button').addEventListener('click', function(){
+      var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1, body = document.querySelector('table.idx').tBodies[0];
+      ths.forEach(function(o){ o.removeAttribute('aria-sort'); }); th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+      var x = function(r, c){ return c ? r.cells[c].textContent : r.cells[0].textContent.slice(0,10); };
+      Array.prototype.slice.call(body.rows).sort(function(a, z){ return dir * x(a, col).localeCompare(x(z, col)) || x(z, 0).localeCompare(x(a, 0)); }).forEach(function(r){ body.appendChild(r); });
+      apply();
+    });
+  });
+  // old links (#dev, #life, #ro, #channel, #dossiers) still land in the right place
+  location.hash.slice(1).split('+').forEach(select);
+  select(active);
+  q.value = new URLSearchParams(location.search).get('q') || '';
   apply();
 })();
 """
@@ -1444,12 +1444,24 @@ def build_index():
              for m, p in ((json.load(open(p, encoding="utf-8")), p) for p in memo.month_paths() + memo.memo_paths())
              if os.path.exists(p[:-5] + ".html")]
 
-    channels = sorted(set(b["channel"] for b in briefs))
-    tickers = sorted(set(e["ticker"] for b in briefs for e in b["entities"] if e["ticker"]))
-    dev_briefs = [b for b in briefs if b["category"] == "dev"]
-    life_briefs = [b for b in briefs if b["category"] == "life"]
-    ro_briefs = [b for b in briefs if b["region"] == "ro"]
+    n_cat = {c: sum(b["category"] == c for b in briefs) for c in CATS}
+    n_ro = sum(b["region"] == "ro" for b in briefs)
     hit_count = sum(len(b["hits"]) for b in briefs)
+
+    signals_html = signals.render(signals.compute(KB_PATH), memos)
+    entity_html = _render_entity_view(briefs, {c[1] for c in cat})
+    small = lambda n, short=None: f'<small data-all="{short or n}">{short or n}</small>'
+    nav = "".join(
+        f'<button class="tab" data-view="{v}" data-label="{label}"{" aria-current=page" if v == "chrono" else ""}>{label}{small(n, short)}</button>'
+        for v, label, n, short in (
+            ("chrono", "Briefs", len(briefs), None),
+            ("entity", "Companies", entity_html.count('<details class="grp"'), None),
+            ("people", "People", sum(c[0] == "People" for c in cat), None),
+            ("topics", "Topics", sum(c[0] == "Topics" for c in cat), None),
+            ("signals", "Signals", signals_html.count('<details class="grp"'), None),
+            ("content", "Quotes", hit_count, f"{hit_count // 1000}k" if hit_count > 999 else None)))
+    filters = f'<button data-catf="all" aria-pressed="true">All {small(len(briefs))}</button>' + "".join(
+        f'<button data-catf="{c}"><i class="dt" style="--c:var(--c-{c})"></i>{label} {small(n_cat[c])}</button>' for c, label in CATS.items())
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -1465,42 +1477,27 @@ def build_index():
 </head>
 <body>
 <div class="page">
-  <header class="hero">
-    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-    <h1>YouTube Research Brief Index</h1>
-    <div class="byline">{len(briefs)} brief{'s' if len(briefs) != 1 else ''} &middot; {len(channels)} channel{'s' if len(channels) != 1 else ''} &middot; {len(tickers)} ticker{'s' if len(tickers) != 1 else ''} tracked &middot; {hit_count:,} quotes/takes/notes indexed
-      <div class="idx-stats"><span>One search covers everything: tickers, companies, people, quotes and takes. The number on each tab shows where the matches are.</span></div>
+  <header class="bar">
+    <div class="r1">
+      <h1>{SITE_NAME}</h1>
+      <nav class="sec-nav" aria-label="Sections">{nav}</nav>
+      <div class="sb"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><input id="q" type="search" placeholder="Search" aria-label="Search briefs, companies, people and quotes" autocomplete="off"></div>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </div>
+    <div class="r2" role="group" aria-label="Filter briefs">{filters}<button class="rg" data-catf="ro" aria-label="Romania"><span class="w">Romania</span><span class="n">RO</span> {small(n_ro)}</button>
+      <span class="seg"><button data-mode="chrono" aria-pressed="true" aria-label="List" title="List"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="w">List</span></button><button data-mode="channel" aria-label="Group by channel" title="Group by channel"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 5h16M8 10h12M4 15h16M8 20h12"/></svg><span class="w">Channels</span></button></span>
     </div>
   </header>
+  <p id="qstatus" class="sr-only" aria-live="polite"></p>
   <div class="inner">
-    <div class="controls">
-    <div class="searchwrap"><input id="q" type="search" placeholder="Search tickers, companies, people, quotes..." aria-label="Search briefs, tickers, people and quotes" autocomplete="off"></div>
-    <p id="qstatus" class="sr-only" aria-live="polite"></p>
-    <div class="tabs" role="tablist" aria-label="Views">
-      <button class="tab ptab active" id="tab-briefs" role="tab">Briefs</button>
-      <button class="tab" role="tab" data-view="dossiers">Dossiers</button>
-      <button class="tab" role="tab" data-view="signals">Signals</button>
-      <button class="tab" role="tab" data-view="entity">Companies</button>
-      <button class="tab" role="tab" data-view="content">Quotes<span class="wide"> &amp; Takes</span></button>
-    </div>
-    <div class="subtabs" role="tablist" aria-label="Brief filters">
-      <button class="tab active" role="tab" data-view="chrono">All</button>
-      <button class="tab" role="tab" data-view="channel">By channel</button>
-      <button class="tab" role="tab" data-view="dev">Dev &amp; Workflows</button>
-      <button class="tab" role="tab" data-view="life">Life</button>
-      <button class="tab" role="tab" data-view="ro">Romania</button>
-    </div>
-    </div>
     <div id="tkcard" hidden></div>
     <div id="view-chrono" class="view active">{_render_chrono_view(briefs)}</div>
     <div id="view-channel" class="view">{_render_channel_view(briefs)}</div>
-    <div id="view-signals" class="view">{signals.render(signals.compute(KB_PATH), memos)}</div>
-    <div id="view-dossiers" class="view">{_render_dossier_view(cat)}</div>
-    <div id="view-entity" class="view">{_render_entity_view(briefs, {c[1] for c in cat})}</div>
-    <div id="view-content" class="view"><div id="hits-mount"><p class="empty">Type to search quotes, recommendations, claims, and opinions across every indexed brief.</p></div></div>
-    <div id="view-dev" class="view">{_render_chrono_view(dev_briefs)}</div>
-    <div id="view-life" class="view">{_render_chrono_view(life_briefs)}</div>
-    <div id="view-ro" class="view">{_render_chrono_view(ro_briefs)}</div>
+    <div id="view-entity" class="view">{LEADS_LINK}{entity_html}</div>
+    <div id="view-people" class="view">{_render_dossier_links(cat, "People")}</div>
+    <div id="view-topics" class="view">{_render_dossier_links(cat, "Topics")}</div>
+    <div id="view-signals" class="view">{signals_html}</div>
+    <div id="view-content" class="view"><div id="hits-mount"></div></div>
   </div>
 </div>
 <script>{INDEX_JS}</script>

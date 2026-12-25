@@ -10,10 +10,9 @@ upload date giving chronological order within each creator):
   in, written to that same `research-data/<slug>/` folder, so the brief can be regenerated or
   hand-edited later without re-deriving it from the transcript.
 - `index.html` — rebuilt at the **working directory root** every run: a single searchable page
-  with tabs — **All Briefs** (chronological, every category), **By Channel**, **By Company /
-  Ticker**, **Quotes & Takes**, **Dev & Workflows** (`category == "dev"` only), **Life &
-  Perspectives** (`category == "life"` only) and **Romania** (`region == "ro"`). The ticker view
-  parses every theme's `names` field (current schema) or `conviction_map` topic (legacy schema)
+  with sections **Briefs** (chronological, filters Markets / Dev / Life by `category` and Romania by
+  `region == "ro"`, shown as a list or by channel), **Companies**, **People**, **Topics**, **Signals**
+  and **Quotes**. Companies parses every theme's `names` field (current schema) or `conviction_map` topic (legacy schema)
   into a cross-reference: click a ticker's group to see every brief that mentioned it, with date,
   channel, per-entity stance/conviction/horizon, and blurb — this is what turns a growing pile of briefs into an
   investing-thesis tool instead of just a list of pages. Run `python3 <skill-folder>/scripts/generate.py

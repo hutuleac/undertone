@@ -302,8 +302,11 @@ def page(db, arg):
     if t:
         secs.append(("As stated in the videos", "Tied to", dl(t, "ties")))
     secs = [s for s in secs if s[2]]
-    return write(file, memo._page(label, title + (f" ({ticker})" if ticker else ""), f"{n} brief{'s' * (n != 1)}, through {now}", secs))
+    return write(file, memo._page(label, title + (f" ({ticker})" if ticker else ""), f"{n} brief{'s' * (n != 1)}, through {now}", secs),
+                 {"Topic": "topics", "Person": "people"}.get(label, "entity"))
 
+
+SECTIONS = {"entity": "Companies", "people": "People", "topics": "Topics"}
 
 HIDE_PAST = """<script>(function(){var d=new Date().toISOString().slice(0,10);
 document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
@@ -311,9 +314,10 @@ document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.c
 """
 
 
-def write(name, html):
+def write(name, html, section="entity"):
+    """section = the index section the page is listed in, where its back link goes."""
     html = (html.replace("</style>", CSS + "</style>", 1).replace("</body>", HIDE_PAST + "</body>", 1)
-            .replace('<a href="../index.html#signals">&#8592; Signals</a>', '<a href="../index.html#dossiers">&#8592; All dossiers</a>', 1))
+            .replace('<a href="../index.html#signals">&#8592; Signals</a>', f'<a href="../index.html#{section}">&#8592; {SECTIONS[section]}</a>', 1))
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, f"{name}.html")
     if not os.path.exists(path) or open(path, encoding="utf-8").read() != html:

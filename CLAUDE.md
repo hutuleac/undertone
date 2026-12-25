@@ -39,7 +39,7 @@ Skill layout (progressive disclosure — the core file stays short, detail loads
 
 Key things baked into the current skill that aren't obvious from a first read:
 - **`META["category"]`** is `"market"` (default — investing/AI-news mix) or `"dev"` (dev/systems/
-  knowledge/AI-workflow content, no market angle). This drives which `index.html` tab a brief
+  knowledge/AI-workflow content, no market angle). This drives which `index.html` filter a brief
   lands under, and which color/badge vocabulary applies (stock-conviction language for `market`;
   descriptive "character of the claim" language for anything else — never force ticker/stance
   vocabulary onto non-market content).
@@ -47,12 +47,15 @@ Key things baked into the current skill that aren't obvious from a first read:
   is sponsored by" read ever goes into a brief — not as a theme, OTHER_NEWS item, CLAIMS row, or
   glossary term. This was an explicit standing instruction, not a default of the skill template.
 - `META["category"]` also accepts `"life"` (life/family/mindset/business perspectives, no primary
-  investing angle). `index.html` has 5 primary tabs (Briefs, Signals, Companies, Dossiers, Quotes & Takes) plus a
-  Briefs filter row (All, By channel, Dev & Workflows `"dev"`, Life `"life"`, Romania `region: "ro"`).
+  investing angle). `index.html` has one sticky bar (Dec 2026 redesign): sections Briefs, Companies, People,
+  Topics, Signals, Quotes, with totals that turn into match counts during a search. Briefs has a second row:
+  category filters (Markets, Dev, Life, one colour each, never the stance green/red/amber), Romania
+  (`region: "ro"`, overlaps the categories) and a List/Channels switch. It is one table filtered in JS;
+  old links (`#dev`, `#ro`, `#channel`, `#dossiers`) still work via `ALIAS` in `INDEX_JS`. Test: `test_index.py`.
   Rebuilt automatically on every `generate.py` run, or standalone via `python3 <skill-folder>/generate.py --reindex`.
 - **Index behaviour (Nov 2026 critique rounds):** brief tables show the newest 50 + "Show all" (all rows
   stay in the HTML for SEO); search ranks titles naming the query/matched company first; an exact
-  ticker/company query shows a card linking to Companies. The ~5 MB Quotes & Takes data is written to
+  ticker/company query shows a card linking to Companies. The ~5 MB Quotes data is written to
   `search-hits.json` and fetched after first paint — commit it with `index.html` (`finish.py` does).
   Design changes go in `generate.py`/`signals.py`, never in the generated HTML. Critique snapshots:
   `.impeccable/critique/`.
@@ -61,7 +64,7 @@ Key things baked into the current skill that aren't obvious from a first read:
   speaker string as an alias in `kb/entities.json`.
 - **Romanian videos (since Oct 2026):** brief written in English so it joins search, Signals and
   the graph; quotes and hot takes stay verbatim Romanian (no diacritics), published title unchanged.
-  `META["region"] = "ro"` puts it on the **Romania** tab; the `romania` tag goes only on themes about
+  `META["region"] = "ro"` puts it under the **Romania** filter; the `romania` tag goes only on themes about
   Romania itself (leu, BVB, local airlines), never on a Romanian show's global stories. All 5
   earlier Romanian briefs were backfilled this way — don't revert to Romanian-language briefs.
 - **yt-dlp 429 / missing:** `start.py` falls back to `scripts/fetch_transcript_api.py` itself
@@ -85,7 +88,7 @@ Key things baked into the current skill that aren't obvious from a first read:
   the theme of claims/takes, second-level topics (terms in `kb/topics.json`) and quote timestamps
   (cached in `kb/quote_times.json`, committed). Explicit brief fields always win. `scripts/dossier.py
   --all` writes `dossiers/<key>.html` (topics: `topic-<key>.html`) for every company, person and topic
-  with 3+ briefs; every `generate.py` run does it, and the **Dossiers** tab and search link to them.
+  with 3+ briefs; every `generate.py` run does it, and Companies, People, Topics and search link to them.
   Dossiers show views side by side, never prediction scores.
 - **Leads (Dec 2026):** `LEADS` in a brief = stakes a speaker disclosed, and companies they described
   without naming (never guess the name; an unconfirmed caption spelling goes in `heard`). `start.py`

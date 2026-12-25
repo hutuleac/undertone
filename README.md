@@ -6,7 +6,7 @@ transcript, organized by theme rather than fixed category tables.
 
 **Browse live:** https://hutuleac.github.io/YT-Stocks-Brain/
 
-- `index.html` — searchable index: Briefs, Signals, Companies, Dossiers, Quotes & Takes
+- `index.html` — searchable index: Briefs (filter by Markets, Dev, Life, Romania; list or by channel), Companies, People, Topics, Signals, Quotes
 - `<channel>_<date>_<title>.html` — individual briefs
 - `dossiers/` — one page per company, person and topic with 3+ briefs, showing how views changed over time;
   `dossiers/leads.html` lists stakes speakers disclosed and companies they described without naming
