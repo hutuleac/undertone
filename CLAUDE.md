@@ -47,7 +47,7 @@ Key things baked into the current skill that aren't obvious from a first read:
   is sponsored by" read ever goes into a brief — not as a theme, OTHER_NEWS item, CLAIMS row, or
   glossary term. This was an explicit standing instruction, not a default of the skill template.
 - `META["category"]` also accepts `"life"` (life/family/mindset/business perspectives, no primary
-  investing angle). `index.html` has 4 primary tabs (Briefs, Signals, Companies, Quotes & Takes) plus a
+  investing angle). `index.html` has 5 primary tabs (Briefs, Signals, Companies, Dossiers, Quotes & Takes) plus a
   Briefs filter row (All, By channel, Dev & Workflows `"dev"`, Life `"life"`, Romania `region: "ro"`).
   Rebuilt automatically on every `generate.py` run, or standalone via `python3 <skill-folder>/generate.py --reindex`.
 - **Index behaviour (Nov 2026 critique rounds):** brief tables show the newest 50 + "Show all" (all rows

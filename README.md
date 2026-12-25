@@ -6,12 +6,15 @@ transcript, organized by theme rather than fixed category tables.
 
 **Browse live:** https://hutuleac.github.io/YT-Stocks-Brain/
 
-- `index.html` — searchable index of every brief (all briefs / by channel / by company-ticker)
+- `index.html` — searchable index: Briefs, Signals, Companies, Dossiers, Quotes & Takes
 - `<channel>_<date>_<title>.html` — individual briefs
+- `dossiers/` — one page per company, person and topic with 3+ briefs, showing how views changed over time;
+  `dossiers/leads.html` lists stakes speakers disclosed and companies they described without naming
+- `memos/` — weekly and monthly memos
 - `research-data/` — archived transcripts, JSON, and data files behind each brief
 - `library.json` — machine-readable manifest of every brief and its extracted entities
 
-Briefs are generated with the `yt-stocks-brain` skill (`skill/yt-stocks-brain/`: `start.py` to fetch and clean, `generate.py` to build, `finish.py` to archive, check and commit). See `CLAUDE.md` for the layout.
+Briefs are generated with the `yt-stocks-brain` skill (`skill/yt-stocks-brain/`: `start.py` to fetch and clean, `generate.py` to build, `finish.py` to archive, check and commit). The `ask-brain` skill (`skill/ask-brain/`) answers questions across all briefs. See `CLAUDE.md` for the layout.
 
 ## On your phone
 
