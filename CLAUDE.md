@@ -138,7 +138,8 @@ Key things baked into the current skill that aren't obvious from a first read:
     summary only.
 
 ## Backlog (agreed, not built — Oct 2026)
-- **Scheduled memo (approved Dec 2026, routine not created yet):** Fridays 07:00 UTC, prompt = "Follow
+- **NEXT, 2026-12-27: scheduled memo routine** (approved, not created yet). User creates it in claude.ai >
+  Claude Code, then we run it once as a test and check the result. Fridays 07:00 UTC, prompt = "Follow
   skill/yt-stocks-brain/ref/scheduled-memo.md". Creating it needs a claude.ai cloud environment with push access to this repo.
 - **Claim outcomes:** `kb/claim_outcomes.json` exists but stays empty by design (direction over
   precision). Only fill it if the user asks for speaker track records.
