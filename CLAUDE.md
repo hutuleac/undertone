@@ -7,6 +7,8 @@ graph/brain over stocks, investing, and industry trends. Static HTML, no build s
 ## Repo
 - **Remote:** https://github.com/hutuleac/YT-Stocks-Brain.git (`main` branch, no other branches used)
 - **Live site:** https://hutuleac.github.io/YT-Stocks-Brain/ — GitHub Pages serving `main` branch root
+- **Cloudflare copy:** https://yt-stocks-brain.pages.dev, uploaded by `scripts/deploy.py` (site files only, never
+  transcripts). Not automatic: a push updates GitHub Pages, not this copy. Connect it to Git when the repo is renamed.
 - Working directory root should only ever gain the finished `.html` brief + the refreshed
   `index.html`/`search-hits.json`/`library.json`. Everything else (transcripts, JSON, archived data files) lives in
   `research-data/<slug>/`.
