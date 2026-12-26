@@ -1,0 +1,420 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
+  "channel": "David Senra",
+  "speakers": "David Heinemeier Hansson (co-owner of 37signals, creator of Ruby on Rails, guest), Tobi Lütke (founder and CEO of Shopify, guest), David Senra (host)",
+  "date": "2026-12-13",
+  "video_url": "https://www.youtube.com/watch?v=AabK-NTWK5s",
+  "thread_line": "7 threads · SaaS repriced · one person with an idea · prompting with open questions · starting from zero · why most software is bad · open models or two winners · earnest optimism",
+  "category": "market",
+  "region": ""
+ },
+ "snapshot": [
+  "The creator of Ruby on Rails and the founder of Shopify say the Web 2.0 era is over and AI has reset the board.",
+  "Software valuations fell from about 30 times to about 2.5 times in five years, by Hansson's count.",
+  "Pure software companies could be wiped out within 18 months, and Hansson finds the idea of starting again exciting.",
+  "Ideas now matter more than access to engineers, so people who know a trade can build for themselves.",
+  "The best prompts describe a problem, not a solution.",
+  "Both fear a rerun of web and mobile, with two companies winning. Open models are their answer.",
+  "On AI, both argue for optimism that admits real costs, including lost jobs."
+ ],
+ "themes": [
+  {
+   "id": "saas-repriced",
+   "tags": [
+    "software",
+    "finance"
+   ],
+   "color": "red",
+   "badge": "Repricing",
+   "status": "30x IN 2021, 2.5x NOW",
+   "title": "The Web 2.0 software era is over",
+   "lead": "What looked like the industry's final form was the money and training that made AI possible.",
+   "bullets": [
+    "Valuations peaked in 2021 at around 30 times. **Bending Spoons** now sets the price at two and a half.",
+    "Hansson says pure software could be zeroed out within 18 months, and includes 37signals in that.",
+    "Lütke sees Web 2.0 as the way to build up the capital and skills that started the AI age.",
+    "Senra mentions friends who took Amex's former travel business private for $6.8 billion, and a long talk with their technology chief about the mess in its old systems."
+   ],
+   "quote": {
+    "text": "if there's ever been a moment where pure software could get zeroed out within the next 18 months",
+    "cite": "— David Heinemeier Hansson"
+   },
+   "watch": "Lütke runs Shopify and Hansson co-owns 37signals, so both speak about their own companies.",
+   "names": [
+    {
+     "name": "Bending Spoons (BSP)",
+     "blurb": "Buys software companies cheaply and now sets the price for them, at about 2.5 times.",
+     "who": "David Heinemeier Hansson",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    },
+    {
+     "name": "37signals",
+     "blurb": "Hansson's own company of about 60 people. It could go bankrupt tomorrow, as an exercise in starting over.",
+     "who": "David Heinemeier Hansson",
+     "stance": "UNCERTAIN",
+     "conviction": null,
+     "horizon": null
+    },
+    {
+     "name": "Shopify (SHOP)",
+     "blurb": "Lütke's company: 7,000 people, handpicked, and a pleasure to run.",
+     "who": "Tobi Lütke",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "one-person",
+   "tags": [
+    "software",
+    "dev-workflow"
+   ],
+   "color": "green",
+   "badge": "High conviction",
+   "status": "NO LONGER A GATED CLUB",
+   "title": "One person with an idea now has the leverage of a team",
+   "lead": "Early Web 2.0 needed skill or capital. Many people had ideas and got nowhere.",
+   "bullets": [
+    "Engineers held a quiet veto over what got built. Hansson admits using it on business partner Jason Fried's ideas.",
+    "Fourth-generation shopkeepers knew retail far better than Lütke, but Lütke could write code. Now they can build their own prototype.",
+    "Being first sets the terms: Peter Steinberger defined a whole category with OpenClaw.",
+    "The first nine months of Rails were the best, before the map was drawn. Hansson didn't expect another chance.",
+    "37signals built its foundations with seven to nine people. Shopify was profitable with seven people after six years.",
+    "Could Shopify run with 300? Perhaps, says Lütke, but why would you want to?"
+   ],
+   "quote": {
+    "text": "Now ideas are suddenly worth a lot more",
+    "cite": "— David Heinemeier Hansson"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "open-prompts",
+   "tags": [
+    "dev-workflow",
+    "ai-infra"
+   ],
+   "color": "green",
+   "badge": "Workflow",
+   "status": "PLEASE DO INVESTIGATE",
+   "title": "Give the agent the problem, not the plan",
+   "lead": "Ask for a specific thing and you may get it. Hand over a problem and you may get something you couldn't have imagined.",
+   "bullets": [
+    "On the early Rails team, Hansson answered good ideas with **PDI**, please do investigate. Lütke calls that the original prompt.",
+    "Hansson used to pass on 20 years of advice. Now the prompts are almost childlike: this should be faster.",
+    "Lütke's trick: tell the agent a brilliant friend found a tenfold speedup and ask for help finding it. It came back with six times, on code already well tuned.",
+    "Agents are as good at strategy and studying competitors as at code, says Hansson.",
+    "You still choose. Two people with the same model and the same problem end up with different products.",
+    "The price: Hansson went from 40 hours a week to days of 16, and is losing patience with how slowly people talk."
+   ],
+   "quote": {
+    "text": "I don't want to project manage. I want a PDI.",
+    "cite": "— David Heinemeier Hansson"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "zeroed-out",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "WHAT IF IT ALL WENT TOMORROW?",
+   "title": "Your skill is learning tools, not the tool you know",
+   "lead": "Imagine losing everything except what's in your head. Which tools would you want?",
+   "bullets": [
+    "Hansson practises this stoic exercise for fun, and it has shaped a career.",
+    "If you mastered one valuable tool, you can master another. Not doing it is a choice.",
+    "Don't tie who you are to one project, even after 20 years of Rails.",
+    "Lütke would be thrilled to start again if Shopify no longer needed a founder.",
+    "Some people will lose their jobs; that is what productivity means. The answer is more pies, and plans B, C and D for people's careers.",
+    "Lütke burned out trying to code and run a public company, then went back to running it like an engineer, HR included."
+   ],
+   "quote": {
+    "text": "their skill is clearly their ability to become masters of a tool of value",
+    "cite": "— Tobi Lütke"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "bad-software",
+   "tags": [
+    "software",
+    "consumer",
+    "geopolitics"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "CHINA'S CARS, AMERICA'S SOFTWARE",
+   "title": "Most software is bad because few people ever fought for it",
+   "lead": "Behind every smooth checkout is someone who cared and won.",
+   "bullets": [
+    "Hansson's favourite software of the year is a supermarket self-checkout in Copenhagen, faster than getting your phone out.",
+    "Excellent people threaten careers around them, so companies push back. Agents need no budget, and a working prototype reaches the CEO.",
+    "Hansson puts 97% of the world's best developers in America. China and Japan make superb hardware and poor software.",
+    "Chinese cars are frightening for American industry. Even Ford's CEO didn't want to give one back.",
+    "Hansson says a ban has just passed on Chinese cars in America until 2042. Without the best rivals, skills fade.",
+    "If AI spreads the skill, the whole world's output should rise."
+   ],
+   "quote": {
+    "text": "software is shittier than it's ever been",
+    "cite": "— David Heinemeier Hansson"
+   },
+   "watch": null,
+   "names": [
+    {
+     "name": "Ford (F)",
+     "blurb": "Its CEO drove a Chinese car and didn't want to go back to a Ford.",
+     "who": "David Heinemeier Hansson",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Low",
+     "horizon": null
+    },
+    {
+     "name": "Shopify (SHOP)",
+     "blurb": "The checkout Hansson holds up as the standard others miss.",
+     "who": "David Heinemeier Hansson",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "open-models",
+   "tags": [
+    "ai-infra",
+    "policy",
+    "software"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "FIGHT FOR OPEN WEIGHTS",
+   "title": "Two companies win by default, unless models stay open",
+   "lead": "Web went to Google and Meta, mobile to Apple and Google. AI will repeat it without an effort.",
+   "bullets": [
+    "Hansson wants models you can run yourself. Congress is weighing limits, as it once heard arguments against open source.",
+    "Sam Altman and Dario Amodei have trillions behind them, Hansson argues, so fearing open models shows a lack of confidence.",
+    "Rules in Washington bind only America. The rest of the world will do as it likes.",
+    "Microsoft was determined to kill open source and lost. The whole internet runs on it.",
+    "Lütke's frame is **Baptists and bootleggers**: sincere believers preach, and those who gain push from behind. In AI the believers are effective altruists, says Lütke.",
+    "Lütke wants broad participation, not intelligence locked away in one or two companies."
+   ],
+   "quote": {
+    "text": "the two companies are going to dominate everything",
+    "cite": "— David Heinemeier Hansson"
+   },
+   "watch": "Both have built careers and companies on open source.",
+   "names": [
+    {
+     "name": "Microsoft (MSFT)",
+     "blurb": "The giant that tried and failed to kill open source.",
+     "who": "David Heinemeier Hansson",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "optimism",
+   "tags": [
+    "mindset",
+    "policy"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "TEN THOUSAND YEARS OF EVIDENCE",
+   "title": "Optimism is the harder position, and the better bet",
+   "lead": "Cynics never look foolish. Optimists risk it and have usually been too cautious.",
+   "bullets": [
+    "Pessimists are useful when they name real dangers. Talk of extinction crowds out talk about schools and jobs, says Lütke.",
+    "Teaching everyone of the same age at the same speed made sense when teachers were scarce.",
+    "Accept the costs openly: about 42,000 people a year die on American roads, and nobody gives up cars.",
+    "Inventors are poor at predicting what follows. Nobody expected the bomb to bring a cold war.",
+    "After the 2001 crash, programmers washed dishes. Today's change comes without the ruins.",
+    "In 2025 Hansson was joking about potato farming. Lütke's internal letters changed that view.",
+    "To win people over, let them build something."
+   ],
+   "quote": {
+    "text": "to be earnestly optimistic and work towards making that true",
+    "cite": "— David Heinemeier Hansson"
+   },
+   "watch": null,
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "title": "Rewrite your next prompt as a problem to solve and leave out the method.",
+   "tag": "AI workflow"
+  },
+  {
+   "title": "Ask yourself what you'd rebuild if your company were gone tomorrow, and with which tools.",
+   "tag": "Careers"
+  },
+  {
+   "title": "Value software companies on today's multiples, not on the 2021 memory.",
+   "tag": "Markets"
+  },
+  {
+   "title": "Follow the rules on open models in Washington. They decide how many winners there can be.",
+   "tag": "Policy"
+  },
+  {
+   "title": "When a policy seems absurd, look for who gains from it.",
+   "tag": "Policy"
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "the two companies are going to dominate everything",
+   "cite": "— David Heinemeier Hansson",
+   "why": "",
+   "theme": "open-models"
+  },
+  {
+   "take": "The high point of Web 2.0 was 2021.",
+   "cite": "— David Heinemeier Hansson",
+   "why": "",
+   "theme": "saas-repriced"
+  },
+  {
+   "take": "Of course there's a bunch of people who are going to lose their job.",
+   "cite": "— David Heinemeier Hansson",
+   "why": "",
+   "theme": "zeroed-out"
+  }
+ ],
+ "claims": [
+  {
+   "who": "David Heinemeier Hansson",
+   "claim": "Pure software companies could be zeroed out within the next 18 months.",
+   "metric": "pure software businesses",
+   "target": "zeroed out",
+   "by": "2028-06",
+   "condition": null,
+   "entity": null,
+   "theme": "saas-repriced"
+  },
+  {
+   "who": "David Heinemeier Hansson",
+   "claim": "No Chinese cars will be sold in America until 2042 at the earliest.",
+   "metric": "Chinese cars sold in the US",
+   "target": "none",
+   "by": "2042",
+   "condition": null,
+   "entity": null,
+   "theme": "bad-software"
+  },
+  {
+   "who": "David Heinemeier Hansson",
+   "claim": "By default, two companies will dominate AI.",
+   "metric": "companies dominating AI",
+   "target": "2",
+   "by": null,
+   "condition": "if nobody puts in the effort to keep models open",
+   "entity": null,
+   "theme": "open-models"
+  }
+ ],
+ "relations": [
+  {
+   "from": "37signals",
+   "rel": "endorses",
+   "to": "Shopify (SHOP)",
+   "note": "Hansson holds up its checkout as the standard."
+  }
+ ],
+ "other_news": [],
+ "glossary": [
+  {
+   "term": "Open-weight model",
+   "def": "An AI model you can download and run on your own machines."
+  },
+  {
+   "term": "Baptists and bootleggers",
+   "def": "Policies pushed by sincere believers in public and by those who profit behind the scenes."
+  },
+  {
+   "term": "Negative visualization",
+   "def": "Imagining a loss in advance so it frightens you less."
+  },
+  {
+   "term": "Web 2.0",
+   "def": "The wave of online software and social sites that began around 2003."
+  },
+  {
+   "term": "Valuation multiple",
+   "def": "How many years of sales or profit a buyer pays for a company."
+  }
+ ],
+ "playbook": [
+  {
+   "name": "Prompt like PDI",
+   "when": "when you want more than you can specify",
+   "steps": [
+    "State the problem or the wish in one plain sentence.",
+    "Leave out tools and methods.",
+    "Set the ambition higher than you think possible.",
+    "Look at what comes back and keep only what you want.",
+    "Push again with a new hunch."
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "Ruby on Rails",
+   "by": "Tobi Lütke",
+   "note": "The framework that made one programmer able to outpace a hundred."
+  },
+  {
+   "kind": "tool",
+   "name": "Omarchy",
+   "by": "David Heinemeier Hansson",
+   "note": "Hansson's Linux system, used to give people a direct, positive experience of AI."
+  },
+  {
+   "kind": "person",
+   "name": "David Foster Wallace",
+   "by": "David Heinemeier Hansson",
+   "note": "Diagnosed the culture of irony and cynicism decades ago."
+  },
+  {
+   "kind": "person",
+   "name": "Marc Andreessen",
+   "by": "David Senra",
+   "note": "Said the inventors of a technology are the wrong people to ask about its future."
+  },
+  {
+   "kind": "person",
+   "name": "Daniel Ek",
+   "by": "David Senra",
+   "note": "Counts building in Stockholm, outside the echo chamber, as an advantage."
+  }
+ ],
+ "leads": [
+  {
+   "name": null,
+   "heard": null,
+   "who": "David Senra",
+   "tie": "knows_of",
+   "sector": "software",
+   "what": "Buyers who took American Express's former business travel company private for $6.8 billion and are now dealing with its old systems.",
+   "quote": "They took private in a $6.8 billion deal.",
+   "theme": "saas-repriced"
+  }
+ ]
+}

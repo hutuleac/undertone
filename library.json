@@ -4804,6 +4804,83 @@
    ]
   },
   {
+   "html": "david-senra_2026-12-13_the-future-of-software-the-power-of-one-person-dhh-tobi-lutke.html",
+   "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
+   "channel": "David Senra",
+   "date": "2026-12-13",
+   "speakers": "David Heinemeier Hansson (co-owner of 37signals, creator of Ruby on Rails, guest), Tobi Lütke (founder and CEO of Shopify, guest), David Senra (host)",
+   "thread_line": "7 threads · SaaS repriced · one person with an idea · prompting with open questions · starting from zero · why most software is bad · open models or two winners · earnest optimism",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "dev-workflow",
+    "finance",
+    "geopolitics",
+    "mindset",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "bending-spoons",
+     "ticker": "BSP",
+     "display": "Bending Spoons",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "37signals",
+     "ticker": null,
+     "display": "37signals",
+     "stance": "UNCERTAIN",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "shopify",
+     "ticker": "SHOP",
+     "display": "Shopify",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ford",
+     "ticker": "F",
+     "display": "Ford",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "shopify",
+     "ticker": "SHOP",
+     "display": "Shopify",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "genius-network-highlights_2026-12-13_age-reversal-can-we-really-turn-back-the-clock-dan-sullivan-peter-diamandis-dave-asprey.html",
    "title": "Age Reversal: Can We Really Turn Back the Clock? | Dan Sullivan, Peter Diamandis & Dave Asprey",
    "channel": "Genius Network Highlights",
@@ -47468,6 +47545,23 @@
      "color": "red"
     }
    ]
+  },
+  {
+   "html": "beyond-coding_2026-01-21_google-aws-veteran-what-top-tier-software-architects-do-differently.html",
+   "title": "Google & AWS Veteran: What Top Tier Software Architects Do Differently",
+   "channel": "Beyond Coding",
+   "date": "2026-01-21",
+   "speakers": "Gregor Hohpe (architect and author, formerly at Google and AWS, guest), Beyond Coding host",
+   "thread_line": "6 threads · make others smarter · agree on the map first · draw to find the gaps · old expertise goes stale · spend trust on one fight · reasoning beats answers",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "relationships",
+    "software"
+   ],
+   "entities": []
   },
   {
    "html": "my-first-million_2026-01-12_david-senra-why-the-best-are-not-just-10-better.html",

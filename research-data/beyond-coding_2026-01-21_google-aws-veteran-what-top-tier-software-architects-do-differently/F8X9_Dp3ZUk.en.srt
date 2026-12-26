@@ -1,0 +1,6308 @@
+1
+00:00:00,040 --> 00:00:02,839
+Architects
+shouldn't try to be the smartest people,
+
+2
+00:00:02,839 --> 00:00:04,719
+but they should make everybody else
+smarter.
+
+3
+00:00:04,719 --> 00:00:06,040
+As an amplifier.
+
+4
+00:00:06,040 --> 00:00:08,400
+You don't want to be a kind of oracle,
+
+5
+00:00:08,400 --> 00:00:10,880
+where people come with their questions
+and look for magic answers.
+
+6
+00:00:10,880 --> 00:00:14,040
+The good architects are usually the ones
+where magically everything goes well
+
+7
+00:00:14,039 --> 00:00:15,919
+and nobody knows exactly why.
+
+8
+00:00:15,919 --> 00:00:20,000
+Too many architects tried to find answers
+when they don't have a question.
+
+9
+00:00:20,000 --> 00:00:22,440
+Here's the thing that answers
+all possible questions.
+
+10
+00:00:22,440 --> 00:00:23,920
+That would be nice.
+
+11
+00:00:23,920 --> 00:00:26,000
+That doesn't work anymore.
+
+12
+00:00:26,000 --> 00:00:30,320
+We've gotten so in love with complexity
+that if we actually cut
+
+13
+00:00:30,320 --> 00:00:33,600
+through the complexity,
+we sometimes doubt ourselves.
+
+14
+00:00:33,880 --> 00:00:35,440
+Don't stumble on the finish line.
+
+15
+00:00:35,439 --> 00:00:37,199
+If you made sense out of this,
+
+16
+00:00:37,200 --> 00:00:40,440
+and suddenly it seems obvious
+you've done a fantastic job.
+
+17
+00:00:41,039 --> 00:00:43,920
+Today I'm joined by Gregor
+Hohpe, retired from Big Tech,
+
+18
+00:00:43,920 --> 00:00:47,039
+used to work in Silicon Valley,
+in enterprise and even at vendors,
+
+19
+00:00:47,399 --> 00:00:50,399
+which gives him a unique perspective
+to talk about architecture.
+
+20
+00:00:50,640 --> 00:00:53,640
+We discuss how to go from software
+engineer to architect,
+
+21
+00:00:53,759 --> 00:00:57,239
+what great behavior looks like,
+and how you can spot bad architects,
+
+22
+00:00:57,600 --> 00:01:01,640
+and what are some common traps
+you should fall into as software engineer.
+
+23
+00:01:01,880 --> 00:01:03,679
+Some of which you won't expect.
+
+24
+00:01:03,679 --> 00:01:05,760
+Fantastic takeaways in this one, so enjoy.
+
+25
+00:01:07,159 --> 00:01:09,479
+Beyond Coding.
+
+26
+00:01:09,480 --> 00:01:12,400
+What have you seen in
+how architects execute
+
+27
+00:01:12,400 --> 00:01:13,800
+that makes them really good architects
+
+28
+00:01:13,799 --> 00:01:15,879
+for the people
+that actually go on that career path?
+
+29
+00:01:15,879 --> 00:01:16,640
+Yeah, I always say,
+
+30
+00:01:16,640 --> 00:01:20,120
+I mean, first comment would be
+it's not a sort of binary choice.
+
+31
+00:01:20,120 --> 00:01:24,000
+So I don't think that being an architect
+is determined by
+
+32
+00:01:24,000 --> 00:01:26,159
+what's on your business card.
+
+33
+00:01:26,159 --> 00:01:29,079
+So I think it can be
+a technical product person
+
+34
+00:01:29,079 --> 00:01:33,280
+with a very architecture mindset,
+right, for me.
+
+35
+00:01:33,560 --> 00:01:35,480
+But let me start the other way around.
+
+36
+00:01:35,480 --> 00:01:38,240
+The bad architects are easier to spot.
+
+37
+00:01:38,239 --> 00:01:39,679
+The good architects are usually the ones
+
+38
+00:01:39,680 --> 00:01:43,080
+where magically everything goes well
+and nobody knows exactly why.
+
+39
+00:01:43,439 --> 00:01:45,439
+The bad architects are easier to spot.
+
+40
+00:01:45,439 --> 00:01:48,000
+And like people who spew out a lot of buzz
+word.
+
+41
+00:01:48,000 --> 00:01:51,840
+It's, you know, it's like, oh, everything
+must be cloud native or loosely coupled.
+
+42
+00:01:51,840 --> 00:01:52,640
+I would say,
+
+43
+00:01:52,640 --> 00:01:56,040
+I don't need an architect to tell me
+that I can just put a post on the wall.
+
+44
+00:01:56,280 --> 00:01:58,560
+They are. Then you know why?
+Why do I need this?
+
+45
+00:01:58,560 --> 00:02:02,159
+This person or people who believe
+they should have all the decision
+
+46
+00:02:02,159 --> 00:02:05,359
+power is like,
+oh, developers, I'm here to guide you.
+
+47
+00:02:05,359 --> 00:02:08,360
+They should make three components
+so I no more, no less.
+
+48
+00:02:08,560 --> 00:02:09,120
+Write those.
+
+49
+00:02:09,120 --> 00:02:12,800
+I find the not so stellar architects dumb.
+
+50
+00:02:13,199 --> 00:02:17,239
+The mantra that we have in the workshop
+and that I very much follow,
+
+51
+00:02:17,560 --> 00:02:20,439
+is that architects shouldn't try to be
+
+52
+00:02:20,439 --> 00:02:23,680
+the smartest people, but they should make
+everybody else smarter.
+
+53
+00:02:24,120 --> 00:02:25,719
+That's an amplifier.
+
+54
+00:02:25,719 --> 00:02:28,240
+You don't want to be a kind of oracle.
+
+55
+00:02:28,240 --> 00:02:31,680
+People come with the questions and look
+for magic and says, oh, what should we do?
+
+56
+00:02:31,840 --> 00:02:33,520
+People come to me and I'm like,
+
+57
+00:02:33,520 --> 00:02:37,159
+well, it's kind of charming,
+but how do I know it's your project?
+
+58
+00:02:37,159 --> 00:02:38,280
+It's your application, right?
+
+59
+00:02:38,280 --> 00:02:41,000
+How can I make all the decisions for you?
+
+60
+00:02:41,000 --> 00:02:44,240
+But what I can do is help
+you make a better decision.
+
+61
+00:02:44,599 --> 00:02:48,919
+And I think to me, that is one of the
+characteristics of a of a great architect.
+
+62
+00:02:48,919 --> 00:02:52,479
+You can absorb the context, things
+that people explain to you,
+
+63
+00:02:52,680 --> 00:02:56,280
+but you can uncover blind spots
+or maybe help people
+
+64
+00:02:56,280 --> 00:03:01,680
+see different points of view,
+different angles, distill trade offs
+
+65
+00:03:01,680 --> 00:03:05,280
+that they might be implicitly making,
+but they're not aware of
+
+66
+00:03:05,639 --> 00:03:07,319
+those kind of examples.
+
+67
+00:03:07,319 --> 00:03:11,039
+I think that makes a great architect,
+and it makes a nice architect
+
+68
+00:03:11,039 --> 00:03:14,679
+if you wish, because you're not trying
+to be the ivory tower big boss.
+
+69
+00:03:14,680 --> 00:03:17,840
+Yeah,
+but he actually an amplifier to the team.
+
+70
+00:03:18,120 --> 00:03:18,439
+Yeah.
+
+71
+00:03:18,439 --> 00:03:22,680
+For my position, both in product
+and in software, I have seen architects
+
+72
+00:03:22,680 --> 00:03:25,040
+that are very much
+okay. It's my way or the highway.
+
+73
+00:03:25,039 --> 00:03:27,599
+And then they are a check stop
+that I need to actually pass.
+
+74
+00:03:27,599 --> 00:03:31,639
+So I have to convince an architect and
+actually have a conversation with them.
+
+75
+00:03:31,639 --> 00:03:33,799
+And from their position,
+there's a lot of power in that position.
+
+76
+00:03:33,800 --> 00:03:36,719
+In some organizations,
+especially in more traditional,
+
+77
+00:03:36,719 --> 00:03:40,680
+bigger enterprise organizations, bank,
+for example, especially where risk
+
+78
+00:03:41,199 --> 00:03:44,679
+is very much mitigated,
+people don't want to afford to take risks.
+
+79
+00:03:44,680 --> 00:03:46,920
+There's no need to afford to take risk
+because everything
+
+80
+00:03:46,919 --> 00:03:48,359
+will just be operational.
+
+81
+00:03:48,360 --> 00:03:49,920
+I feel like that's
+where you have architects,
+
+82
+00:03:49,919 --> 00:03:52,919
+which are kind of a stopgap
+between a lot of innovating and solutions.
+
+83
+00:03:53,280 --> 00:03:57,879
+Yeah, he's definitely
+see architects as folks who lower risk.
+
+84
+00:03:58,199 --> 00:04:01,639
+And I often tell people, you know,
+we actually done this exercise
+
+85
+00:04:01,639 --> 00:04:04,519
+where we pictures like,
+hey, what's your value proposition?
+
+86
+00:04:04,520 --> 00:04:08,240
+And as an architect,
+also I can say I actually lower your risk.
+
+87
+00:04:08,560 --> 00:04:10,199
+You might be fine without me.
+
+88
+00:04:10,199 --> 00:04:13,599
+You can just cobble together
+some application and maybe it works.
+
+89
+00:04:13,599 --> 00:04:15,960
+Maybe everything will be fine,
+maybe it scales,
+
+90
+00:04:15,960 --> 00:04:18,120
+maybe
+it doesn't have security exploits, right?
+
+91
+00:04:18,120 --> 00:04:20,680
+But that would definitely be
+a risky proposition.
+
+92
+00:04:20,680 --> 00:04:24,800
+So I think in the, in a, in a good sense,
+architects actually anticipate
+
+93
+00:04:25,120 --> 00:04:27,879
+risks and mitigate risks.
+
+94
+00:04:27,879 --> 00:04:30,719
+Like if scalability is a need
+that you have.
+
+95
+00:04:30,720 --> 00:04:31,000
+Right.
+
+96
+00:04:31,000 --> 00:04:33,800
+If I call this an option
+that you want to have,
+
+97
+00:04:33,800 --> 00:04:35,160
+then we can make the short make.
+
+98
+00:04:35,160 --> 00:04:38,280
+We can make sure that the system
+has those characteristics.
+
+99
+00:04:38,399 --> 00:04:41,560
+So it's really a risk management function.
+
+100
+00:04:41,920 --> 00:04:44,920
+And we all know that reducing risk
+it has value.
+
+101
+00:04:45,360 --> 00:04:47,720
+That's money in the bank
+I used to work for insurance.
+
+102
+00:04:47,720 --> 00:04:51,480
+So we know that risk equates to costs
+a lower risk is equals lower cost.
+
+103
+00:04:51,720 --> 00:04:55,680
+But it's probably in a different way
+than many traditional architects think.
+
+104
+00:04:55,680 --> 00:04:56,519
+So right.
+
+105
+00:04:56,519 --> 00:04:59,879
+So for example lowering
+risk doesn't just mean
+
+106
+00:04:59,879 --> 00:05:03,839
+working to a plan or doing everything
+upfront than having sort
+
+107
+00:05:03,839 --> 00:05:07,879
+of one goal and design
+or one goal and reference architectures.
+
+108
+00:05:08,319 --> 00:05:11,159
+I think the banks sometimes conflate that.
+
+109
+00:05:11,160 --> 00:05:15,120
+Like basically
+they think if your plan is perfect,
+
+110
+00:05:15,120 --> 00:05:20,240
+then the risk is low,
+but they focus purely on execution risk.
+
+111
+00:05:20,240 --> 00:05:22,800
+Like do we build what we said
+we going to build?
+
+112
+00:05:22,800 --> 00:05:26,920
+Yeah, but software has very different
+risks like where the users like it.
+
+113
+00:05:27,240 --> 00:05:29,319
+Right.
+Will it actually do its business function.
+
+114
+00:05:29,319 --> 00:05:31,480
+Does it actually move the needle. Yeah.
+
+115
+00:05:31,480 --> 00:05:33,000
+Or is it making revenue for us.
+
+116
+00:05:33,000 --> 00:05:34,680
+Is it going to make the customers happy.
+
+117
+00:05:34,680 --> 00:05:36,480
+Does it grow market share right.
+
+118
+00:05:36,480 --> 00:05:39,480
+And I think that's
+a whole different set of risks.
+
+119
+00:05:39,720 --> 00:05:43,320
+And I see different organizations
+have very different point of views
+
+120
+00:05:43,560 --> 00:05:46,439
+on what kind of risks they they focus on.
+
+121
+00:05:46,439 --> 00:05:49,600
+And that reflects on
+what the how the architects behave.
+
+122
+00:05:50,399 --> 00:05:54,000
+I'm wondering what your thought
+then is next to risk about complexity.
+
+123
+00:05:54,000 --> 00:05:57,000
+I recently had a conversation
+with a senior software engineer.
+
+124
+00:05:57,279 --> 00:05:58,799
+Awesome. He's from GitHub.
+
+125
+00:05:58,800 --> 00:06:01,439
+He works on GitHub. Actions
+so massive scale.
+
+126
+00:06:01,439 --> 00:06:03,800
+Very cool what they do and his take.
+
+127
+00:06:03,800 --> 00:06:05,480
+Some people actually thought
+it was controversial.
+
+128
+00:06:05,480 --> 00:06:09,240
+He says I like in the way
+we design systems, especially at GitHub,
+
+129
+00:06:09,720 --> 00:06:12,240
+to keep things simple,
+because simple becomes complex
+
+130
+00:06:12,240 --> 00:06:13,800
+when you're talking about scale.
+
+131
+00:06:13,800 --> 00:06:17,199
+And then, especially in this episode,
+in the comments, people
+
+132
+00:06:17,199 --> 00:06:20,519
+that haven't operated at scale,
+they don't necessarily understand it.
+
+133
+00:06:20,519 --> 00:06:23,519
+They think complexity is a big,
+big part of the job.
+
+134
+00:06:23,519 --> 00:06:25,560
+And you should design for rocketship
+
+135
+00:06:25,560 --> 00:06:28,639
+because you cannot afford necessarily
+to migrate or to evolve software.
+
+136
+00:06:29,000 --> 00:06:30,360
+And I'm curious how you see that.
+
+137
+00:06:30,360 --> 00:06:32,400
+Well,
+I don't see it as controversial at all.
+
+138
+00:06:32,399 --> 00:06:32,799
+I would say
+
+139
+00:06:32,800 --> 00:06:38,000
+simplicity is one of the biggest strengths
+that a good design can have, right?
+
+140
+00:06:38,040 --> 00:06:41,600
+There's always of course, there's a
+there's an optimum in everything.
+
+141
+00:06:41,600 --> 00:06:41,920
+Right.
+
+142
+00:06:41,920 --> 00:06:45,800
+So and this comes more out building
+platforms because around the whole book
+
+143
+00:06:45,800 --> 00:06:51,439
+about platform strategy and many domains
+have an inherent complexity.
+
+144
+00:06:51,839 --> 00:06:54,679
+Let's say you're building
+a cloud deployment
+
+145
+00:06:54,680 --> 00:06:56,160
+like an internal developer platform.
+
+146
+00:06:56,160 --> 00:06:57,760
+Let's say you build distributed systems.
+
+147
+00:06:57,759 --> 00:07:00,360
+Yeah. Distributed systems
+have an inherent complexity.
+
+148
+00:07:00,360 --> 00:07:03,759
+You need to deal with retries and timeouts
+and item
+
+149
+00:07:03,759 --> 00:07:07,120
+potency, back pressure, retry storms.
+
+150
+00:07:07,120 --> 00:07:09,959
+Right. This is just stuff.
+There's lots of physics.
+
+151
+00:07:09,959 --> 00:07:13,199
+There's no way you can sort of
+cheat your way out of that.
+
+152
+00:07:13,600 --> 00:07:16,400
+So that complexity is inherent.
+
+153
+00:07:17,399 --> 00:07:20,560
+And we had a lot
+of debates when I worked at AWS for this,
+
+154
+00:07:20,560 --> 00:07:24,399
+where the product designers always said,
+we need to make it simpler.
+
+155
+00:07:24,399 --> 00:07:24,799
+Yeah.
+
+156
+00:07:24,800 --> 00:07:28,199
+And I'm like, well,
+we can only make it so simple
+
+157
+00:07:28,199 --> 00:07:32,279
+because things have an inherent complexity
+because we built distributed
+
+158
+00:07:32,439 --> 00:07:33,719
+serverless systems.
+
+159
+00:07:33,720 --> 00:07:37,440
+So that is the the one end of the spectrum
+to be careful though,
+
+160
+00:07:37,480 --> 00:07:40,439
+you should make it
+well, as simple as possible.
+
+161
+00:07:40,439 --> 00:07:41,959
+But no simpler is the smart.
+
+162
+00:07:41,959 --> 00:07:43,919
+Yeah it's sort of the smart version of it.
+Yeah.
+
+163
+00:07:43,920 --> 00:07:47,879
+But I think it's good to understand
+what is the inherent complexity,
+
+164
+00:07:48,160 --> 00:07:50,160
+especially for platform builders.
+
+165
+00:07:50,160 --> 00:07:54,200
+And then my guideline would be don't
+try to make it simpler than that,
+
+166
+00:07:54,480 --> 00:07:58,680
+but make it intuitive to deal
+with the inherent complexity.
+
+167
+00:07:58,959 --> 00:08:02,279
+Yeah, don't
+pretend the complexity doesn't exist,
+
+168
+00:08:02,519 --> 00:08:06,719
+but make it easier for people
+to deal with it, make it intuitive.
+
+169
+00:08:07,000 --> 00:08:09,240
+And I think that is a good guideline.
+
+170
+00:08:09,240 --> 00:08:14,519
+But you try to aim towards
+the minimum, just don't overshoot.
+
+171
+00:08:15,040 --> 00:08:19,200
+I think too much complexity
+is one of the biggest problems
+
+172
+00:08:19,199 --> 00:08:22,199
+we invite into our technology. Yeah.
+
+173
+00:08:22,319 --> 00:08:26,079
+Lives, technology has become more complex
+anyhow,
+
+174
+00:08:26,480 --> 00:08:29,680
+I always say writing a monolith in Java
+and sticking that on one server
+
+175
+00:08:29,959 --> 00:08:32,960
+was a lot simpler than the software
+I today.
+
+176
+00:08:33,600 --> 00:08:38,399
+The software I today of course,
+has many nice characteristics, right?
+
+177
+00:08:38,399 --> 00:08:42,000
+Is auto scaling,
+self-healing, integrated, distributed.
+
+178
+00:08:42,240 --> 00:08:46,320
+It has many attributes that we wish for,
+but it's not actually simpler. No.
+
+179
+00:08:46,360 --> 00:08:51,480
+So a good architect's
+job is really to conquer the complexity
+
+180
+00:08:51,480 --> 00:08:55,120
+that is there, to break down
+the complexity, to abstract away
+
+181
+00:08:55,120 --> 00:08:59,720
+the complexity, because otherwise
+we become the limiting element.
+
+182
+00:09:00,039 --> 00:09:02,959
+If things are too complex,
+people will make mistakes.
+
+183
+00:09:02,960 --> 00:09:06,440
+Cognitive load is an important term
+these days, right?
+
+184
+00:09:06,440 --> 00:09:08,680
+If it's too complex,
+the cognitive load will go up.
+
+185
+00:09:08,679 --> 00:09:10,039
+People will make mistakes.
+
+186
+00:09:10,039 --> 00:09:12,559
+People would be slower or worst.
+
+187
+00:09:12,559 --> 00:09:15,000
+People would be hesitant to make a change.
+
+188
+00:09:15,000 --> 00:09:17,200
+If something is too complex,
+
+189
+00:09:17,200 --> 00:09:19,400
+what will happen
+is you make a change over here.
+
+190
+00:09:19,399 --> 00:09:20,799
+Something over there will break.
+
+191
+00:09:20,799 --> 00:09:23,479
+Nobody knows why
+you don't want to touch it exactly.
+
+192
+00:09:23,480 --> 00:09:24,480
+Then you don't want to touch it.
+
+193
+00:09:24,480 --> 00:09:26,159
+And that's the worst case in a
+
+194
+00:09:26,159 --> 00:09:30,079
+in an ever changing world, having a piece
+of software that you're afraid to touch,
+
+195
+00:09:30,360 --> 00:09:31,680
+well, that's called legacy.
+
+196
+00:09:31,679 --> 00:09:33,000
+We have plenty of that.
+
+197
+00:09:33,000 --> 00:09:36,000
+So we don't really want to build
+more of that.
+
+198
+00:09:36,440 --> 00:09:39,560
+I'm wondering if you've ever been
+in a position where you were
+
+199
+00:09:39,559 --> 00:09:42,599
+of a certain opinion, and architects
+make other people smarter,
+
+200
+00:09:42,919 --> 00:09:44,879
+but people don't necessarily
+have to agree with you.
+
+201
+00:09:44,879 --> 00:09:47,919
+So then you are kind of this person
+that people either
+
+202
+00:09:47,919 --> 00:09:50,639
+listen to or they disagree with,
+but you still have to work.
+
+203
+00:09:50,639 --> 00:09:55,639
+I think a big part of it is working with
+other people or bigger aspects of teams.
+
+204
+00:09:55,919 --> 00:09:58,719
+Have you ever find yourself in a position
+where people disagree with what you say,
+
+205
+00:09:58,720 --> 00:10:00,320
+and then how do you help them?
+
+206
+00:10:00,320 --> 00:10:02,080
+Of course not, because I'm always right.
+
+207
+00:10:02,080 --> 00:10:04,240
+Yeah, that makes a lot of things easy.
+
+208
+00:10:04,240 --> 00:10:06,000
+That's why I became an architect.
+
+209
+00:10:06,000 --> 00:10:08,240
+I'm always right now, of course. Right.
+
+210
+00:10:08,240 --> 00:10:11,960
+And actually, the workshop today
+even went into into some of this right
+
+211
+00:10:11,960 --> 00:10:15,720
+where we're saying
+is rather than just giving an answer,
+
+212
+00:10:16,240 --> 00:10:21,360
+you frame the solution space,
+you try to expand the solution space.
+
+213
+00:10:21,600 --> 00:10:25,320
+I have so many stories
+where people talk left versus right.
+
+214
+00:10:25,639 --> 00:10:27,279
+We have a picture that we use.
+
+215
+00:10:27,279 --> 00:10:29,879
+You might remember it's the circle versus
+the triangle.
+
+216
+00:10:29,879 --> 00:10:34,080
+People look at a cylinder,
+but one is like on a round long cylinder
+
+217
+00:10:34,080 --> 00:10:37,680
+and one person looks from the front
+and basically says, the thing is a circle,
+
+218
+00:10:37,879 --> 00:10:39,720
+and the other person
+looks on the side and says, well,
+
+219
+00:10:39,720 --> 00:10:43,080
+I've no idea what you're looking at,
+but that is a rectangle, right?
+
+220
+00:10:43,080 --> 00:10:45,920
+And they will never come
+to any conclusion.
+
+221
+00:10:45,919 --> 00:10:47,599
+And that's where people sort of start
+
+222
+00:10:47,600 --> 00:10:50,840
+fighting is like, oh,
+Json is better than Yaml and Kubernetes is
+
+223
+00:10:50,879 --> 00:10:54,279
+better than anything else, and it must be
+in a container versus that, right?
+
+224
+00:10:54,559 --> 00:10:58,199
+People associate themselves
+with a certain technology choice
+
+225
+00:10:58,440 --> 00:11:02,960
+without being clear on, well,
+what's really the solution space or like
+
+226
+00:11:03,120 --> 00:11:07,440
+what are the dimensions, what is sort
+of the map that we are discussing, right?
+
+227
+00:11:07,559 --> 00:11:11,559
+We might be discussing different paths,
+but at least in our mind
+
+228
+00:11:11,559 --> 00:11:13,000
+we should have the same map.
+
+229
+00:11:13,000 --> 00:11:13,360
+Yeah.
+
+230
+00:11:13,360 --> 00:11:16,360
+Because I see this a lot is
+and this can have two flavors.
+
+231
+00:11:16,639 --> 00:11:18,600
+Either people never agree
+
+232
+00:11:18,600 --> 00:11:21,680
+or they agree, but
+they have a different map in their head.
+
+233
+00:11:21,840 --> 00:11:24,160
+So they think they agreed,
+but they actually walk out
+
+234
+00:11:24,159 --> 00:11:25,559
+thinking very different things.
+
+235
+00:11:25,559 --> 00:11:29,959
+So what I advise to
+people is have a common framing.
+
+236
+00:11:29,960 --> 00:11:32,960
+So at least you understand
+the solution space.
+
+237
+00:11:33,159 --> 00:11:35,679
+And that shouldn't be up for debate.
+
+238
+00:11:35,679 --> 00:11:38,199
+And then based on that framing
+
+239
+00:11:38,200 --> 00:11:41,200
+then you can have the discussions.
+
+240
+00:11:41,279 --> 00:11:43,000
+So let's take simple example.
+
+241
+00:11:43,000 --> 00:11:45,720
+People debate microservices. Yeah.
+
+242
+00:11:45,720 --> 00:11:49,000
+But first thing I will do
+is break this down into
+
+243
+00:11:49,000 --> 00:11:50,639
+well what does that actually mean.
+
+244
+00:11:50,639 --> 00:11:52,759
+That means modularity.
+
+245
+00:11:52,759 --> 00:11:54,879
+But there's two kinds of modularity.
+
+246
+00:11:54,879 --> 00:11:58,080
+There's design time modularity
+and this runtime modularity.
+
+247
+00:11:58,279 --> 00:12:01,079
+So you really have four choices.
+
+248
+00:12:01,080 --> 00:12:04,320
+You can have a monolithic design
+a little bit spaghetti
+
+249
+00:12:04,519 --> 00:12:06,240
+or you can have a modular design.
+
+250
+00:12:06,240 --> 00:12:07,680
+Yeah, well-structured.
+
+251
+00:12:07,679 --> 00:12:12,839
+And you can deploy a monolith
+or you can deploy in more small pieces.
+
+252
+00:12:13,080 --> 00:12:17,520
+So now what you've achieved as an
+architect, you doubled the solution space.
+
+253
+00:12:17,519 --> 00:12:20,519
+It's no longer
+monolith versus microservice.
+
+254
+00:12:20,759 --> 00:12:23,439
+Now you have four quadrants.
+
+255
+00:12:23,440 --> 00:12:26,440
+This is for example
+where the modular monolith comes from.
+
+256
+00:12:26,679 --> 00:12:27,039
+All right.
+
+257
+00:12:27,039 --> 00:12:30,039
+So let's say we want software
+that's maintainable over
+
+258
+00:12:30,039 --> 00:12:33,039
+time and needs to deal with a complex
+domain.
+
+259
+00:12:33,039 --> 00:12:36,240
+We want it to be
+well structured at design time.
+
+260
+00:12:36,600 --> 00:12:39,360
+Otherwise we can represent that domain.
+
+261
+00:12:39,360 --> 00:12:42,600
+But maybe we don't have
+the scalability needs to make this like
+
+262
+00:12:42,720 --> 00:12:45,639
+20 different microservices
+and independent order
+
+263
+00:12:45,639 --> 00:12:48,639
+healing, asynchronous,
+loosely coupled, event driven.
+
+264
+00:12:48,679 --> 00:12:51,519
+Maybe we don't actually have those needs.
+
+265
+00:12:51,519 --> 00:12:54,120
+And then
+now you have a solution for this, right?
+
+266
+00:12:54,120 --> 00:12:56,639
+And we call that modular monolith.
+
+267
+00:12:56,639 --> 00:12:58,919
+But I call that mapping the map.
+
+268
+00:12:58,919 --> 00:13:02,279
+Like building the frame
+on which we discuss.
+
+269
+00:13:02,279 --> 00:13:05,519
+And then we can discuss
+which quadrant is useful for us.
+
+270
+00:13:05,879 --> 00:13:10,799
+But making that a two step process makes
+for a much more constructive discussion,
+
+271
+00:13:11,000 --> 00:13:13,360
+because it's no longer
+so that you versus me
+
+272
+00:13:13,360 --> 00:13:15,560
+or my thing is better than you're saying
+kind of thing,
+
+273
+00:13:15,559 --> 00:13:19,319
+which some engineers like to do,
+but it's more like, here's our world view.
+
+274
+00:13:19,320 --> 00:13:23,440
+And now let's discuss where
+in which quadrant we are and and why.
+
+275
+00:13:23,639 --> 00:13:25,879
+And that ends up
+being a lot easier things.
+
+276
+00:13:25,879 --> 00:13:30,039
+So you disagree on some parts,
+but you have a common framing
+
+277
+00:13:30,039 --> 00:13:31,199
+for your disagreement.
+
+278
+00:13:31,200 --> 00:13:34,680
+So the likelihood that you come to
+a solution is much higher.
+
+279
+00:13:34,840 --> 00:13:35,519
+Yeah.
+
+280
+00:13:35,519 --> 00:13:38,720
+Whenever I see a lot of people
+discussing this asynchronously,
+
+281
+00:13:38,720 --> 00:13:39,960
+typically it's in slack.
+
+282
+00:13:39,960 --> 00:13:43,200
+And whenever there's
+then a slack message of a thread
+
+283
+00:13:43,200 --> 00:13:46,560
+over a 40 messages, I'm like, people
+talk to each other and jump in a call.
+
+284
+00:13:46,919 --> 00:13:49,120
+But I know you're a big visual thinker.
+
+285
+00:13:49,120 --> 00:13:51,480
+How quickly do you actually say, okay,
+we need to park this
+
+286
+00:13:51,480 --> 00:13:54,360
+and we need to draw something out visually
+so we can actually see
+
+287
+00:13:54,360 --> 00:13:57,039
+if we're speaking the same language
+and talking about the same thing.
+
+288
+00:13:57,039 --> 00:13:59,839
+Yeah, I see you in Disney.
+I like pen and paper.
+
+289
+00:13:59,840 --> 00:14:01,840
+I like analog visual kind of things.
+
+290
+00:14:01,840 --> 00:14:03,000
+Whiteboards, flip charts.
+
+291
+00:14:03,000 --> 00:14:07,320
+So the workshop is actually full of flip
+charts taped on the wall.
+
+292
+00:14:07,360 --> 00:14:07,639
+Yeah.
+
+293
+00:14:07,639 --> 00:14:11,639
+What I like to do is not use so much
+
+294
+00:14:11,639 --> 00:14:16,559
+the standard notations
+they're useful in like C for UML, etc.
+
+295
+00:14:16,799 --> 00:14:19,799
+they're useful for communicating
+what has been done.
+
+296
+00:14:20,159 --> 00:14:25,199
+But I like to use sort of one of visual
+models to tease out the nuances,
+
+297
+00:14:25,440 --> 00:14:29,040
+not is it like this
+or is it like that in words?
+
+298
+00:14:29,039 --> 00:14:34,559
+It's much easier to contradict yourself
+or be fuzzy than in a diagram.
+
+299
+00:14:34,600 --> 00:14:38,440
+Yeah, you make like two boxes and either
+there's a line or there's no line right?
+
+300
+00:14:38,440 --> 00:14:38,880
+In words.
+
+301
+00:14:38,879 --> 00:14:43,200
+It's like, oh, these things have some
+relationship, but they correlate that.
+
+302
+00:14:43,200 --> 00:14:45,120
+You use like a million words. Right.
+
+303
+00:14:45,120 --> 00:14:47,360
+But you're not sure it's a two boxes, it's
+a three.
+
+304
+00:14:47,360 --> 00:14:49,000
+They're connected
+and they're not connected.
+
+305
+00:14:49,000 --> 00:14:52,000
+So a picture doesn't have that fuzziness.
+
+306
+00:14:52,000 --> 00:14:54,039
+So I'm a big fan of that.
+
+307
+00:14:54,039 --> 00:14:57,519
+The reason I think I jump so quickly
+
+308
+00:14:57,519 --> 00:15:00,519
+to a picture
+is because I only come in at these points.
+
+309
+00:15:00,919 --> 00:15:03,719
+I only generally come in
+when people either
+
+310
+00:15:03,720 --> 00:15:07,080
+sort of their debate
+has ground to a whole, or there's
+
+311
+00:15:07,080 --> 00:15:10,680
+a high profile decision to be made
+or people can come to an agreement.
+
+312
+00:15:10,919 --> 00:15:14,919
+So generally I arrive
+sort of a pen in hand kind of thing,
+
+313
+00:15:14,919 --> 00:15:19,079
+because if they come to a conclusion
+without me, then
+
+314
+00:15:19,360 --> 00:15:22,200
+I don't need to do anything,
+which is also fine.
+
+315
+00:15:22,200 --> 00:15:27,400
+But usually what I find is people
+have different worldviews, are not clear
+
+316
+00:15:27,399 --> 00:15:32,360
+on the constraints or the trade offs
+or what I call the coordinate system.
+
+317
+00:15:32,360 --> 00:15:34,519
+They don't know what the world map
+looks like.
+
+318
+00:15:34,519 --> 00:15:36,360
+Yeah,
+and if you don't know what your world map
+
+319
+00:15:36,360 --> 00:15:38,960
+looks like, it's
+very difficult to discuss the past
+
+320
+00:15:38,960 --> 00:15:42,000
+because you don't even know which
+sort of planet of which coordinate system
+
+321
+00:15:42,000 --> 00:15:45,360
+you're on, and that's where
+the visual models tend to help a lot.
+
+322
+00:15:45,639 --> 00:15:50,559
+They look like simple sketches,
+but in the end, what I find in
+
+323
+00:15:50,559 --> 00:15:55,679
+my workshops is simple sketches
+have much more depth than people believe.
+
+324
+00:15:55,879 --> 00:15:59,639
+Yeah, we we sometimes do the exercise
+of listing
+
+325
+00:15:59,639 --> 00:16:03,159
+all the dimensions
+that you can put into a sketch.
+
+326
+00:16:03,399 --> 00:16:08,319
+So basically you can give things a size,
+a shape, a shading.
+
+327
+00:16:08,519 --> 00:16:11,360
+You can label things in order one,
+two, three, four.
+
+328
+00:16:11,360 --> 00:16:14,600
+You can put a legend on,
+you can nest things,
+
+329
+00:16:14,600 --> 00:16:17,600
+you can position
+things next to each other, etc.
+
+330
+00:16:17,759 --> 00:16:22,039
+and we come to about 20 dimensions
+that you can express
+
+331
+00:16:22,279 --> 00:16:25,199
+with just two color pens
+and a piece of paper.
+
+332
+00:16:25,200 --> 00:16:29,280
+And that's the richness that you want,
+because that way you tease out
+
+333
+00:16:29,600 --> 00:16:33,879
+where the disconnect is or where
+the big system design tradeoffs are.
+
+334
+00:16:34,039 --> 00:16:34,799
+So that's why
+
+335
+00:16:34,799 --> 00:16:38,679
+I still like pen and paper a lot,
+because the tool doesn't get in your way.
+
+336
+00:16:38,799 --> 00:16:41,759
+Yeah, I've seen you do this,
+and the first time
+
+337
+00:16:41,759 --> 00:16:44,759
+I saw this, I was like, well,
+this is like very effortless
+
+338
+00:16:45,080 --> 00:16:47,280
+and I feel like it's
+an incredibly valuable skill.
+
+339
+00:16:47,279 --> 00:16:51,639
+So then for me to acquire a similar skill
+or that exact skill would be
+
+340
+00:16:51,720 --> 00:16:55,960
+to just do it, to try and figure out
+which dimension fits with which situation,
+
+341
+00:16:56,320 --> 00:16:59,320
+and to actually get hands on practice
+in visualizing things,
+
+342
+00:16:59,320 --> 00:17:02,320
+and then having a dialog with people
+to see if it's accurate or not.
+
+343
+00:17:02,799 --> 00:17:04,799
+Is that also it from your perspective?
+
+344
+00:17:04,799 --> 00:17:08,240
+And I would say the most important thing
+is you don't need to be a gifted artist.
+
+345
+00:17:08,359 --> 00:17:12,119
+Well, nobody was born an artist,
+so I took design sketching classes.
+
+346
+00:17:12,119 --> 00:17:12,559
+It doesn't.
+
+347
+00:17:12,559 --> 00:17:15,720
+That makes it easy, doesn't it doesn't
+actually really show what it was.
+
+348
+00:17:16,359 --> 00:17:19,479
+And the reason it doesn't show
+because it's all practice.
+
+349
+00:17:19,799 --> 00:17:21,000
+It's all muscle memory.
+
+350
+00:17:21,000 --> 00:17:21,240
+Yeah.
+
+351
+00:17:21,240 --> 00:17:24,120
+The people who draw the beautiful things,
+it just muscle memory.
+
+352
+00:17:24,119 --> 00:17:25,639
+It's just pure repetition.
+
+353
+00:17:25,640 --> 00:17:29,440
+And because I'm busy slash lazy,
+depending on how you want to put it,
+
+354
+00:17:29,680 --> 00:17:30,720
+I don't do it enough.
+
+355
+00:17:30,720 --> 00:17:33,240
+So it's not about being a great artist.
+
+356
+00:17:33,240 --> 00:17:37,480
+I think what really helps in
+this is the best way to learn it,
+
+357
+00:17:37,480 --> 00:17:42,200
+is to do it with somebody who does it
+right, pair up, gang up, have a mentor.
+
+358
+00:17:42,400 --> 00:17:44,960
+That's why I always recommend works
+so much better.
+
+359
+00:17:44,960 --> 00:17:47,759
+If you see somebody do it,
+somebody gives you feedback.
+
+360
+00:17:47,759 --> 00:17:50,480
+You learn so much faster
+than sitting in your quiet
+
+361
+00:17:50,480 --> 00:17:54,240
+chamber, kind of trying to read a book
+kind kind of thing.
+
+362
+00:17:54,400 --> 00:17:56,560
+So that is is the first part.
+
+363
+00:17:56,559 --> 00:17:59,319
+The second part,
+I think that really helps in
+
+364
+00:17:59,319 --> 00:18:04,519
+this is the pictures we draw, the models
+I had, they have meaning.
+
+365
+00:18:04,519 --> 00:18:06,079
+They have semantics. Right.
+
+366
+00:18:06,079 --> 00:18:10,559
+Multiplicity is one of those dimensions
+you throw, you draw three stacked boxes.
+
+367
+00:18:11,000 --> 00:18:12,920
+Well,
+actually probably doesn't mean three.
+
+368
+00:18:12,920 --> 00:18:14,279
+It means multiple.
+
+369
+00:18:14,279 --> 00:18:17,839
+Or if it actually supposed to mean three,
+you probably need to tell these people.
+
+370
+00:18:17,839 --> 00:18:20,279
+Right.
+So there's strong semantics behind it.
+
+371
+00:18:20,279 --> 00:18:20,480
+Yeah.
+
+372
+00:18:20,480 --> 00:18:26,559
+So the diagrams we draw, a weird
+combination of left brain and right
+
+373
+00:18:26,559 --> 00:18:29,639
+brain on one hand, they're artistic,
+they're scribbles, they're fun.
+
+374
+00:18:29,640 --> 00:18:32,520
+It's a very right brain,
+kind of a creative activity.
+
+375
+00:18:32,519 --> 00:18:36,119
+On the other hand, they're very structured
+because they're very logical models.
+
+376
+00:18:36,119 --> 00:18:37,479
+Right. You draw an arrow.
+
+377
+00:18:37,480 --> 00:18:38,599
+Is that the data flow?
+
+378
+00:18:38,599 --> 00:18:39,759
+Is that a control flow?
+
+379
+00:18:39,759 --> 00:18:41,720
+Is this synchronous or asynchronous.
+
+380
+00:18:41,720 --> 00:18:45,720
+So being able to switch back and forth
+between this left brain and back
+
+381
+00:18:45,759 --> 00:18:49,119
+right brain, I call this the ping pong
+between left and right brain.
+
+382
+00:18:49,359 --> 00:18:51,479
+I think that's what makes this work.
+
+383
+00:18:51,480 --> 00:18:56,480
+So you use your structured engineering
+mind to get something down,
+
+384
+00:18:56,880 --> 00:18:59,880
+but then you use your creative right
+brain mind to like,
+
+385
+00:19:00,200 --> 00:19:02,160
+oh, is there missing dimension?
+
+386
+00:19:02,160 --> 00:19:03,920
+Is there another way to express this?
+
+387
+00:19:03,920 --> 00:19:07,560
+Is there something we we're not seeing
+and then you iterate that,
+
+388
+00:19:08,160 --> 00:19:12,880
+it's take me also a long time
+to get to that inside, but I still find
+
+389
+00:19:12,880 --> 00:19:17,400
+that is the best technique to flip
+between your structured, logical thinking.
+
+390
+00:19:17,400 --> 00:19:21,480
+And you saw that creative kind of artistic
+kind of thinking.
+
+391
+00:19:21,640 --> 00:19:25,200
+And I think that's actually you don't
+need to be a genius at either one.
+
+392
+00:19:25,559 --> 00:19:29,319
+But if you can flip back and forth,
+that makes a world of difference.
+
+393
+00:19:29,319 --> 00:19:29,599
+Yeah.
+
+394
+00:19:29,599 --> 00:19:34,399
+And the best visualizations backed by
+the story are what people are looking at.
+
+395
+00:19:34,400 --> 00:19:38,160
+Remember, I feel like what the story
+actually with the when the stakes are high
+
+396
+00:19:38,160 --> 00:19:41,759
+and you have both in your pocket,
+you can land and make impact, right.
+
+397
+00:19:41,759 --> 00:19:44,160
+And the story is like the right hand,
+right brain, right.
+
+398
+00:19:44,160 --> 00:19:45,400
+That's what people latch on to.
+
+399
+00:19:45,400 --> 00:19:48,080
+And we just did this on the workshop
+and we looked at
+
+400
+00:19:48,079 --> 00:19:50,119
+and we did this
+like the different ID strategies
+
+401
+00:19:50,119 --> 00:19:53,919
+for different business models,
+like very less brain, very architectural.
+
+402
+00:19:53,920 --> 00:19:56,080
+We have a certain business
+strategy in mind.
+
+403
+00:19:56,079 --> 00:19:59,879
+And what is the matching
+IT strategy is very classic high level
+
+404
+00:20:00,119 --> 00:20:02,039
+architect kind of thing.
+
+405
+00:20:02,039 --> 00:20:04,440
+But then we make a matrix out of this.
+
+406
+00:20:04,440 --> 00:20:06,480
+What the matrix also pretty left
+brain right
+
+407
+00:20:06,480 --> 00:20:08,680
+is a very structured way of looking at it.
+
+408
+00:20:08,680 --> 00:20:11,880
+But then we start looking at the matrix
+and we're looking for patterns
+
+409
+00:20:11,880 --> 00:20:13,080
+and for shapes.
+
+410
+00:20:13,079 --> 00:20:15,039
+That is very right brain.
+
+411
+00:20:15,039 --> 00:20:16,440
+That's very sort of recognition.
+
+412
+00:20:16,440 --> 00:20:18,720
+Well do we see something interesting.
+
+413
+00:20:18,720 --> 00:20:21,360
+And out of that
+there's something interesting.
+
+414
+00:20:21,359 --> 00:20:23,519
+The story comes out of that.
+
+415
+00:20:23,519 --> 00:20:28,079
+And then to me that is the winning streak
+of what I call the architect elevator.
+
+416
+00:20:28,400 --> 00:20:32,400
+If you can go into a decision meeting
+or what we call like the penthouse, right.
+
+417
+00:20:32,400 --> 00:20:34,000
+The important people. Right.
+
+418
+00:20:34,000 --> 00:20:37,000
+And you can go in there
+and you have a catchy story
+
+419
+00:20:37,279 --> 00:20:42,599
+or a catchy visual, but you can back it up
+with your technical skill.
+
+420
+00:20:42,599 --> 00:20:44,719
+If somebody pokes and says, why?
+Why is this?
+
+421
+00:20:44,720 --> 00:20:47,039
+Why do you have an x ray?
+Or why is this link to this?
+
+422
+00:20:47,039 --> 00:20:49,000
+You're like, well, because x, y, z.
+
+423
+00:20:49,000 --> 00:20:51,400
+To me that is the winning streak.
+
+424
+00:20:51,400 --> 00:20:57,160
+The catch a little bit is
+you must have both skills to do that.
+
+425
+00:20:57,160 --> 00:21:00,680
+Like I have found
+that you cannot split that into two parts.
+
+426
+00:21:00,680 --> 00:21:03,000
+You cannot say,
+oh, you do the technical work
+
+427
+00:21:03,000 --> 00:21:06,119
+and then you give it to sort of a graphics
+person to make it prettier
+
+428
+00:21:06,400 --> 00:21:08,759
+because they don't know
+the model underneath.
+
+429
+00:21:08,759 --> 00:21:11,759
+They don't know what can be changed
+or what can be adjust.
+
+430
+00:21:12,000 --> 00:21:13,759
+They don't know the semantics.
+
+431
+00:21:13,759 --> 00:21:16,680
+So basically you need to get two parts
+in one head.
+
+432
+00:21:16,680 --> 00:21:19,360
+You be to be able to play that ping
+pong with yourself.
+
+433
+00:21:19,359 --> 00:21:21,399
+Right? Is like, what pattern do I see?
+
+434
+00:21:21,400 --> 00:21:22,800
+What story do I have?
+
+435
+00:21:22,799 --> 00:21:27,200
+But is this defensible from the technical
+underlying perspective.
+
+436
+00:21:27,200 --> 00:21:30,319
+So you cannot split that into two heads.
+
+437
+00:21:30,640 --> 00:21:32,759
+You must get this into one head. Yeah.
+
+438
+00:21:32,759 --> 00:21:37,079
+But once you do that
+that is excessively valuable.
+
+439
+00:21:37,440 --> 00:21:37,680
+Right.
+
+440
+00:21:37,680 --> 00:21:38,680
+Because it sticks.
+
+441
+00:21:38,680 --> 00:21:41,279
+It makes sense.
+It has a logical foundation.
+
+442
+00:21:41,279 --> 00:21:45,519
+It's not hand-waving and buzzword
+dropping, right is real engineering,
+
+443
+00:21:45,799 --> 00:21:48,480
+but it kind of doesn't
+look like engineering.
+
+444
+00:21:48,480 --> 00:21:51,519
+It's not some giant blueprint
+that nobody can understand,
+
+445
+00:21:51,799 --> 00:21:56,720
+but it's actually a catchy storyline
+or a catchy visual or what we try to do.
+
+446
+00:21:56,720 --> 00:21:58,680
+We actually give them a name.
+
+447
+00:21:58,680 --> 00:22:00,000
+So today we just named it
+
+448
+00:22:00,000 --> 00:22:04,200
+the IT Strategy Ladder, and it's a ladder
+because it has this shape.
+
+449
+00:22:04,200 --> 00:22:07,200
+So immediately
+it's sticky and people heads.
+
+450
+00:22:07,480 --> 00:22:12,400
+And I think there's a little bit of,
+I'm always shy with recipes, okay.
+
+451
+00:22:12,400 --> 00:22:15,800
+Because I always say like,
+the recipe book
+
+452
+00:22:15,799 --> 00:22:18,799
+and the really good cooking school
+are two very different things.
+
+453
+00:22:18,799 --> 00:22:21,480
+And the recipe book is like, well,
+if you can feed yourself
+
+454
+00:22:21,480 --> 00:22:24,960
+and you need to make something but
+follow the recipe, but if you go to like
+
+455
+00:22:24,960 --> 00:22:28,559
+Cordon Bleu or somewhere like a real
+cooking school, it's not about recipes.
+
+456
+00:22:28,799 --> 00:22:34,240
+You learn how things work and how
+they function and how to make the recipe.
+
+457
+00:22:34,240 --> 00:22:36,400
+So that's
+why I'm always careful about recipes.
+
+458
+00:22:36,400 --> 00:22:39,960
+But coming back to our visualization,
+I think, you know, doing this
+
+459
+00:22:39,960 --> 00:22:43,480
+kind of ping pong, right, seeing like,
+do I have the foundation?
+
+460
+00:22:43,640 --> 00:22:45,240
+Can I visualize this?
+
+461
+00:22:45,240 --> 00:22:48,000
+Okay, do I need more detail?
+Can I visualize that?
+
+462
+00:22:48,000 --> 00:22:52,240
+That is probably the best kind of recipe
+then that I would suggest.
+
+463
+00:22:52,720 --> 00:22:56,400
+There might be a lot of people listening
+and they are in an icy role,
+
+464
+00:22:56,400 --> 00:22:59,400
+so very much hands on responsible
+as software engineers.
+
+465
+00:22:59,799 --> 00:23:02,000
+And they could think, this is really cool.
+
+466
+00:23:02,000 --> 00:23:03,720
+Like, I want to experiment with this.
+
+467
+00:23:03,720 --> 00:23:06,360
+I feel like on a smaller scale
+within your team you can.
+
+468
+00:23:06,359 --> 00:23:08,240
+But when we're talking about
+or being responsible
+
+469
+00:23:08,240 --> 00:23:10,039
+for software architecture or system
+
+470
+00:23:10,039 --> 00:23:13,039
+design, system architecture
+and then enterprise architect,
+
+471
+00:23:13,160 --> 00:23:16,560
+what from your perspective are the skills
+that they need from the hard skill side?
+
+472
+00:23:16,559 --> 00:23:19,559
+Let's start with that and then eventually
+from the soft skill side as well.
+
+473
+00:23:20,160 --> 00:23:20,400
+Yeah.
+
+474
+00:23:20,400 --> 00:23:23,040
+You think the hard skills aside
+you just got to understand your tech.
+
+475
+00:23:23,039 --> 00:23:26,039
+You've got to be a good developer,
+understand the tradeoffs.
+
+476
+00:23:26,079 --> 00:23:27,639
+And I would say the biggest mistake
+
+477
+00:23:27,640 --> 00:23:31,600
+I see on the hard skill side
+is the people who used to be technical,
+
+478
+00:23:32,039 --> 00:23:35,000
+you know, they have the hard skills,
+but some like five years ago
+
+479
+00:23:35,000 --> 00:23:39,079
+or ten years ago,
+that is what makes our field exciting.
+
+480
+00:23:39,079 --> 00:23:41,519
+But it's also
+what makes us feel dangerous.
+
+481
+00:23:41,519 --> 00:23:45,240
+Because having had the hard
+skills might lead you to wrong assumptions
+
+482
+00:23:45,519 --> 00:23:48,279
+because your decision or your trade off
+might have been a good one
+
+483
+00:23:48,279 --> 00:23:51,720
+five years ago, or 8 or 10 years ago,
+but it no longer is.
+
+484
+00:23:51,720 --> 00:23:53,039
+So the main thing is
+
+485
+00:23:53,039 --> 00:23:56,399
+you need to keep your hard skills,
+your system design skills, understand
+
+486
+00:23:56,400 --> 00:24:01,200
+trade offs, operational aspects,
+observability, domain driven design.
+
+487
+00:24:01,200 --> 00:24:01,640
+Right?
+
+488
+00:24:01,640 --> 00:24:04,600
+These are all things you
+you need to do them.
+
+489
+00:24:04,599 --> 00:24:07,559
+You know, the skills
+that you need to add in the mix.
+
+490
+00:24:07,559 --> 00:24:10,559
+And as I said, it's
+not just about adding more skills.
+
+491
+00:24:10,839 --> 00:24:13,480
+It's about finding the intersection
+between discounts.
+
+492
+00:24:13,480 --> 00:24:15,480
+Right? I call this the the multiplier.
+
+493
+00:24:15,480 --> 00:24:16,960
+You want the multiplier effect.
+
+494
+00:24:16,960 --> 00:24:20,519
+It's not just, oh, you're a good techie
+person and you're good communicator.
+
+495
+00:24:20,720 --> 00:24:22,839
+You're a good technical communicator.
+
+496
+00:24:22,839 --> 00:24:25,000
+That is the combination of both.
+
+497
+00:24:25,000 --> 00:24:29,039
+That's, to me, the mental model
+that you should have.
+
+498
+00:24:29,519 --> 00:24:34,440
+The good test is do
+people come to you to make them smarter?
+
+499
+00:24:34,759 --> 00:24:37,599
+Do they come to you with a problem and,
+
+500
+00:24:37,599 --> 00:24:40,599
+you know, not asking you
+to solve the problem for them,
+
+501
+00:24:40,720 --> 00:24:45,279
+but they consider you
+a good sounding board like a rubber ducky.
+
+502
+00:24:45,279 --> 00:24:47,039
+We call this like the rubber ducky.
+
+503
+00:24:47,039 --> 00:24:50,399
+Are you a popular rubber duck
+where people explain the problem
+
+504
+00:24:50,400 --> 00:24:54,960
+and you ask maybe a few questions, maybe
+give a few hints, and people go back like,
+
+505
+00:24:55,240 --> 00:24:57,519
+oh, that's an interesting way
+to think about it.
+
+506
+00:24:57,519 --> 00:25:01,279
+Or you make a little sketch and you say,
+hey, would this kind of help you?
+
+507
+00:25:01,279 --> 00:25:04,519
+And they're like, oh, and they walk off
+with your sketch and they go do something.
+
+508
+00:25:04,680 --> 00:25:09,560
+I think if you can pull that off,
+that people see you as a, as a source
+
+509
+00:25:09,559 --> 00:25:14,159
+to kind of give them a little mental
+push, a little bit of a mental boost.
+
+510
+00:25:14,279 --> 00:25:14,480
+Yeah.
+
+511
+00:25:14,480 --> 00:25:17,599
+Then for me that is a fantastic positive
+
+512
+00:25:17,599 --> 00:25:20,719
+feedback to me and see,
+are you actually on to something?
+
+513
+00:25:20,920 --> 00:25:23,160
+Yeah, I love that.
+That's a fantastic signal actually.
+
+514
+00:25:23,160 --> 00:25:24,519
+If people come to you
+
+515
+00:25:24,519 --> 00:25:28,200
+and you give them perspective
+or you help them along the way, help them
+
+516
+00:25:28,200 --> 00:25:31,600
+figure out what they already know based on
+how you how much you know about them.
+
+517
+00:25:31,599 --> 00:25:33,119
+I think that's incredibly powerful.
+
+518
+00:25:33,119 --> 00:25:35,759
+Yeah. And I have the, in the book.
+
+519
+00:25:35,759 --> 00:25:38,319
+I have the model of the Phantom
+sketch artist, right?
+
+520
+00:25:38,319 --> 00:25:41,639
+Is one of the I like metaphors,
+so it's one of the many metaphors.
+
+521
+00:25:41,640 --> 00:25:41,880
+Right.
+
+522
+00:25:41,880 --> 00:25:46,360
+But what the Phantom Sketch artist
+metaphor underlines is that knowing
+
+523
+00:25:46,359 --> 00:25:50,479
+something and being able to express
+something are two different skills.
+
+524
+00:25:50,839 --> 00:25:54,679
+And the story is based in the old days
+when we didn't have CC to get my camera
+
+525
+00:25:54,720 --> 00:25:58,519
+like every two meters, right
+when the bank got robbed, somebody would
+
+526
+00:25:58,519 --> 00:26:01,839
+come talk to the witnesses and say, well,
+what did the perpetrator look like?
+
+527
+00:26:02,400 --> 00:26:02,759
+Right?
+
+528
+00:26:02,759 --> 00:26:04,240
+And you would think, oh,
+
+529
+00:26:04,240 --> 00:26:05,960
+you just give people a pen and a paper
+
+530
+00:26:05,960 --> 00:26:07,960
+and they're going to draw a picture
+of the bank robber.
+
+531
+00:26:07,960 --> 00:26:11,160
+Well, you got to get a stick,
+figure out the guy with the money bag
+
+532
+00:26:11,160 --> 00:26:13,560
+and a gun or something
+like ridiculous, right?
+
+533
+00:26:13,559 --> 00:26:17,679
+So people know
+they have seen what the person looks like,
+
+534
+00:26:17,920 --> 00:26:22,560
+but they don't have the skill to express
+that versus the Phantom sketch artist
+
+535
+00:26:22,680 --> 00:26:25,799
+doesn't know what the person looks like,
+but they have the skill
+
+536
+00:26:25,799 --> 00:26:29,399
+of like articulating and expressing
+and the combination.
+
+537
+00:26:29,680 --> 00:26:32,240
+That's
+what makes the the good, good sketch.
+
+538
+00:26:32,240 --> 00:26:35,839
+And often as an archetype,
+I tend to be the phantom sketch artist.
+
+539
+00:26:36,039 --> 00:26:39,200
+I don't have any more knowledge than
+the other people they know everything.
+
+540
+00:26:39,240 --> 00:26:40,680
+It's their application.
+
+541
+00:26:40,680 --> 00:26:42,440
+They know what the bank robber looks like.
+
+542
+00:26:42,440 --> 00:26:46,519
+But I can help them express that,
+put that in a different format
+
+543
+00:26:46,799 --> 00:26:50,720
+or a different way where like when people
+say, oh yeah, just like this, right?
+
+544
+00:26:50,880 --> 00:26:53,560
+And to me,
+that is a really good collaboration
+
+545
+00:26:53,559 --> 00:26:57,279
+because neither one is telling
+the other person what to do,
+
+546
+00:26:57,359 --> 00:26:59,879
+try to be smarter than the other person,
+right?
+
+547
+00:26:59,880 --> 00:27:03,360
+The Phantom Sketch artist is a better,
+probably a better drawer than you are,
+
+548
+00:27:03,519 --> 00:27:06,200
+but they can't do anything
+without your input, right?
+
+549
+00:27:06,200 --> 00:27:10,920
+So it's a nice example of you
+need the combination of the two skills.
+
+550
+00:27:10,920 --> 00:27:11,240
+Yeah.
+
+551
+00:27:11,240 --> 00:27:14,720
+And that is generally appreciated
+by people like I come to Denny's.
+
+552
+00:27:14,759 --> 00:27:16,599
+Hey, tell me about your system. Right.
+
+553
+00:27:16,599 --> 00:27:20,639
+And I start drawing something and
+my favorite comment is oh that's wrong.
+
+554
+00:27:20,880 --> 00:27:21,880
+Oh, excellent.
+
+555
+00:27:21,880 --> 00:27:24,520
+Yeah. Because, you know,
+you're getting more out of people.
+
+556
+00:27:24,519 --> 00:27:27,319
+It's like, oh, I drew a line here. No,
+no no, no, this is not how it works.
+
+557
+00:27:27,319 --> 00:27:30,000
+I'm like, well excellent.
+Well how does it look? Right.
+
+558
+00:27:30,000 --> 00:27:35,519
+Once they see you draw back to what you
+understood, they can easily see things.
+
+559
+00:27:35,519 --> 00:27:38,000
+Oh, that's not what I meant.
+Or there's something else.
+
+560
+00:27:38,000 --> 00:27:39,920
+And then you're in a constructive dialog.
+
+561
+00:27:39,920 --> 00:27:42,320
+And that's exactly like the Phantom
+Sketch artist, right?
+
+562
+00:27:42,319 --> 00:27:45,759
+Did they have a wider nose,
+a bigger eyebrows or different eyes
+
+563
+00:27:45,759 --> 00:27:48,599
+or a kind of the face
+of the shape of their face? Right.
+
+564
+00:27:48,599 --> 00:27:49,799
+You're the dialog mode
+
+565
+00:27:49,799 --> 00:27:53,079
+and you need to come out with a thing
+where people say, yep, exactly like that.
+
+566
+00:27:53,319 --> 00:27:55,799
+But they could have never made
+that themselves.
+
+567
+00:27:55,799 --> 00:27:59,759
+And I think if you do that,
+you would become this go to person.
+
+568
+00:28:00,000 --> 00:28:03,720
+I'd people walk away with something
+that's valuable to them.
+
+569
+00:28:03,880 --> 00:28:06,800
+But you didn't lecture them
+or like constrain them
+
+570
+00:28:06,799 --> 00:28:09,119
+or tell them, oh,
+you have to do it like this way
+
+571
+00:28:09,119 --> 00:28:11,759
+is basically you extracted knowledge
+they already had.
+
+572
+00:28:11,759 --> 00:28:16,000
+Yeah, but you played it back to them
+in a format that's easily consumed
+
+573
+00:28:16,240 --> 00:28:18,839
+and everybody wins.
+I learned a lot. Right.
+
+574
+00:28:18,839 --> 00:28:23,879
+And they have a better understanding of
+the trade offs or the the system design.
+
+575
+00:28:24,079 --> 00:28:27,240
+There's there's one in this metaphor.
+
+576
+00:28:27,240 --> 00:28:29,079
+I'd always like playing
+with these metaphors.
+
+577
+00:28:29,079 --> 00:28:34,439
+There's one more quality that makes this
+very much related to, architecture.
+
+578
+00:28:34,720 --> 00:28:39,000
+And that is in order to become a phantom
+sketch artist, kind of rare today.
+
+579
+00:28:39,000 --> 00:28:40,599
+But when people wanted to become.
+
+580
+00:28:40,599 --> 00:28:42,480
+You need to study human anatomy.
+
+581
+00:28:42,480 --> 00:28:44,279
+Okay. Yeah. You're not a painter.
+
+582
+00:28:44,279 --> 00:28:46,680
+You're not a landscape
+painter. Random person.
+
+583
+00:28:46,680 --> 00:28:50,840
+You draw faces, and in order to draw
+a good depiction of a face,
+
+584
+00:28:51,079 --> 00:28:55,399
+you need to understand
+the architecture of the body underneath,
+
+585
+00:28:55,400 --> 00:28:59,519
+like people posture, face
+structure, the bones and kind of things.
+
+586
+00:28:59,680 --> 00:29:03,240
+So the Phantom sketch artist, in a way,
+is a form of architect
+
+587
+00:29:03,599 --> 00:29:07,799
+because they learn basically,
+yeah, the human bone structures
+
+588
+00:29:08,039 --> 00:29:11,759
+and anatomy because otherwise
+they cannot draw a good picture.
+
+589
+00:29:11,799 --> 00:29:13,720
+Yeah. And that same is true for us.
+
+590
+00:29:13,720 --> 00:29:16,720
+It's not about drawing
+the most beautiful rectangle,
+
+591
+00:29:16,839 --> 00:29:20,399
+but is understanding the anatomy,
+understanding what people say
+
+592
+00:29:20,400 --> 00:29:23,920
+about the relationship
+between the system components.
+
+593
+00:29:24,240 --> 00:29:27,720
+And then you draw
+the rectangles that represent that.
+
+594
+00:29:27,720 --> 00:29:30,600
+But you gotta understand
+the subject matter.
+
+595
+00:29:30,599 --> 00:29:30,919
+Yeah.
+
+596
+00:29:30,920 --> 00:29:34,160
+I was thinking
+when you were speaking about hard skills,
+
+597
+00:29:34,680 --> 00:29:38,519
+how much of enterprise architecture
+or being an architect in essence
+
+598
+00:29:38,519 --> 00:29:42,720
+has changed nowadays because I feel like
+I get bombarded with tools.
+
+599
+00:29:43,039 --> 00:29:46,559
+There's a lot more possible
+specifically with large language models,
+
+600
+00:29:46,559 --> 00:29:49,559
+but in essence, like the Phantom
+Sketch artist,
+
+601
+00:29:49,920 --> 00:29:53,480
+everything underneath kind of still holds
+true from your perspective.
+
+602
+00:29:53,480 --> 00:29:56,400
+Does architecture evolve quickly?
+
+603
+00:29:56,400 --> 00:29:58,840
+Because I feel like tooling
+does at a more rapid pace.
+
+604
+00:29:58,839 --> 00:30:02,439
+Definitely the environment
+in which you operate has changed.
+
+605
+00:30:02,440 --> 00:30:07,559
+So there's a couple of assumptions
+that architects used to be able to make,
+
+606
+00:30:07,559 --> 00:30:10,559
+to make their lives easier, that no longer
+hold.
+
+607
+00:30:10,880 --> 00:30:11,280
+Right.
+
+608
+00:30:11,279 --> 00:30:13,200
+The one is like snapshotting
+
+609
+00:30:13,200 --> 00:30:16,559
+like the world is moving
+too fast to be able to pretend.
+
+610
+00:30:16,559 --> 00:30:19,200
+It's like,
+okay, let's just assume nothing changes.
+
+611
+00:30:19,200 --> 00:30:22,920
+Well, that turns out to be a very poor
+assumption in today's environment.
+
+612
+00:30:22,920 --> 00:30:23,160
+Yeah.
+
+613
+00:30:23,160 --> 00:30:26,920
+So that, for example, means exercises
+like trying
+
+614
+00:30:26,920 --> 00:30:29,920
+to draw a giant ID landscape,
+
+615
+00:30:29,960 --> 00:30:32,680
+you know,
+or cataloging all the applications
+
+616
+00:30:32,680 --> 00:30:35,880
+you have and putting that into some tool,
+taking a few months for that.
+
+617
+00:30:35,880 --> 00:30:37,840
+Yeah. And then a few months
+by the time you're done.
+
+618
+00:30:37,839 --> 00:30:39,480
+This has already changed.
+
+619
+00:30:39,480 --> 00:30:43,720
+So for me, the assumption of being able
+to snapshot and being,
+
+620
+00:30:43,720 --> 00:30:46,880
+I call this the cartographer,
+being the person who makes
+
+621
+00:30:46,880 --> 00:30:50,680
+all the great landscapes,
+that is very useful.
+
+622
+00:30:50,680 --> 00:30:53,960
+But it's no longer practical
+because stuff changes too quickly.
+
+623
+00:30:54,119 --> 00:30:58,599
+So one of the metaphors I use, which
+captures the change in role for enterprise
+
+624
+00:30:58,599 --> 00:31:02,719
+architects, is rather than trying to be
+the cartographer who walks around
+
+625
+00:31:02,720 --> 00:31:07,120
+with a giant map of all the pieces,
+you need to be much more like a scout.
+
+626
+00:31:07,799 --> 00:31:10,599
+You have an objective in mind.
+
+627
+00:31:10,599 --> 00:31:11,719
+You want to cross the river
+
+628
+00:31:11,720 --> 00:31:14,799
+or beat the enemy, or like, move somewhere
+or like whatever, right?
+
+629
+00:31:14,799 --> 00:31:17,759
+You have some objective,
+you send some scouts, right?
+
+630
+00:31:17,759 --> 00:31:19,319
+They're going to go look at things.
+
+631
+00:31:19,319 --> 00:31:22,279
+They figure out what works,
+what won't work. Right.
+
+632
+00:31:22,279 --> 00:31:25,319
+And they come back to you
+with a very simple map, but
+
+633
+00:31:25,319 --> 00:31:28,319
+a very timely and very expressive map.
+
+634
+00:31:28,359 --> 00:31:30,479
+Right. Do you want to cross the rivers?
+I going to use a mountain?
+
+635
+00:31:30,480 --> 00:31:31,200
+Yes. The enemy.
+
+636
+00:31:31,200 --> 00:31:34,000
+The bridge is gone,
+but he is not so DB they can cross there.
+
+637
+00:31:34,000 --> 00:31:35,680
+We can go right, whatever it is. Right?
+
+638
+00:31:35,680 --> 00:31:38,120
+But they have a very situational.
+
+639
+00:31:38,119 --> 00:31:40,519
+They have a sort of purpose driven map.
+
+640
+00:31:40,519 --> 00:31:46,039
+The map is not trying to be like the
+perfect map of all the exact landscape.
+
+641
+00:31:46,240 --> 00:31:49,240
+They only depict
+what's relevant to your move.
+
+642
+00:31:49,759 --> 00:31:54,440
+And I think that is becoming
+a more viable metaphor
+
+643
+00:31:54,480 --> 00:31:56,640
+of what enterprise architects should do.
+
+644
+00:31:56,640 --> 00:32:00,480
+It's no longer plausible
+to, like, maintain
+
+645
+00:32:00,480 --> 00:32:05,039
+this giant map where everything is on
+and everything is up to the date.
+
+646
+00:32:05,319 --> 00:32:07,559
+Rather, you need to have the purpose.
+
+647
+00:32:07,559 --> 00:32:11,159
+You need to have a direction in mind
+like l'Alliance Gen AI is a great example,
+
+648
+00:32:11,319 --> 00:32:11,480
+right?
+
+649
+00:32:11,480 --> 00:32:14,599
+Okay, the enterprise architect,
+what's our strategy for this?
+
+650
+00:32:14,880 --> 00:32:17,000
+Where should we find
+the best first use cases?
+
+651
+00:32:17,000 --> 00:32:19,759
+How do we integrate this
+with the rest of our systems?
+
+652
+00:32:19,759 --> 00:32:23,039
+We know
+LMS have super high rate of evolution.
+
+653
+00:32:23,160 --> 00:32:23,600
+Yeah right.
+
+654
+00:32:23,599 --> 00:32:26,759
+So how do we keep that change
+out of other systems?
+
+655
+00:32:26,759 --> 00:32:27,400
+Right.
+
+656
+00:32:27,400 --> 00:32:30,519
+What are we doing with with agents
+and a genetic right.
+
+657
+00:32:30,680 --> 00:32:34,440
+Is that just another form of workflow
+integration or is that something novel?
+
+658
+00:32:34,440 --> 00:32:34,880
+Right.
+
+659
+00:32:34,880 --> 00:32:38,600
+Give me a point of view,
+but is very purpose driven
+
+660
+00:32:38,960 --> 00:32:42,400
+and as you will quickly see,
+you can only do that if you understand
+
+661
+00:32:42,400 --> 00:32:43,759
+the subject matter right.
+
+662
+00:32:43,759 --> 00:32:47,160
+You can sort of arm
+wave your way through that.
+
+663
+00:32:47,480 --> 00:32:47,839
+Right.
+
+664
+00:32:47,839 --> 00:32:50,839
+You need to have,
+you know, the hard tech skills as well.
+
+665
+00:32:50,920 --> 00:32:53,279
+But for me, it's very purpose driven.
+
+666
+00:32:53,279 --> 00:32:54,240
+What should we do?
+
+667
+00:32:54,240 --> 00:32:56,240
+Do we have a point of view? Right?
+
+668
+00:32:56,240 --> 00:32:58,279
+Do we have a question in mind?
+
+669
+00:32:58,279 --> 00:33:02,519
+Too many architects try to find answers
+when they don't have a question.
+
+670
+00:33:02,519 --> 00:33:05,920
+Yeah, it seems like oh, here's the thing
+that answers all possible questions.
+
+671
+00:33:05,920 --> 00:33:07,800
+I'm like, that would be nice.
+
+672
+00:33:08,920 --> 00:33:09,360
+Easy.
+
+673
+00:33:09,359 --> 00:33:11,399
+Let me. Would that be easy?
+
+674
+00:33:11,400 --> 00:33:13,519
+That doesn't work anymore.
+
+675
+00:33:13,519 --> 00:33:16,519
+You gotta start
+with a question in your mind.
+
+676
+00:33:16,559 --> 00:33:19,440
+And then like the scale, I was like,
+whatever, can we cross the river?
+
+677
+00:33:19,440 --> 00:33:21,840
+I was okay,
+come back with the answer to this.
+
+678
+00:33:21,839 --> 00:33:24,799
+It's got to be situational and timely.
+
+679
+00:33:24,799 --> 00:33:28,480
+Otherwise it becomes ad work
+and we might like our ad work,
+
+680
+00:33:28,480 --> 00:33:31,039
+but obviously we're not a museum. No.
+The it.
+
+681
+00:33:31,039 --> 00:33:32,480
+Yeah, it's gonna be a historian.
+
+682
+00:33:32,480 --> 00:33:33,039
+Yeah, exactly.
+
+683
+00:33:33,039 --> 00:33:35,839
+We can be a historian.
+We're not collecting modern art. Right.
+
+684
+00:33:35,839 --> 00:33:38,119
+Our diagrams serve a purpose, right?
+
+685
+00:33:38,119 --> 00:33:42,479
+They help us make better decisions,
+get better decision, transparency
+
+686
+00:33:42,480 --> 00:33:43,559
+and discipline.
+
+687
+00:33:43,559 --> 00:33:46,559
+So aid the decision is, is clearer.
+
+688
+00:33:46,640 --> 00:33:50,240
+And everybody's on the same page
+to what the decision was.
+
+689
+00:33:50,240 --> 00:33:54,319
+Actually, what drove the decision,
+what trade offs are we willing to make.
+
+690
+00:33:54,519 --> 00:33:58,200
+That's what I think the value
+and that the picture just has to be
+
+691
+00:33:58,200 --> 00:33:59,480
+a means to that end.
+
+692
+00:33:59,480 --> 00:34:02,400
+If that end isn't there,
+the picture is also worthless.
+
+693
+00:34:02,400 --> 00:34:04,200
+Yeah. And then it just becomes modern art.
+
+694
+00:34:04,200 --> 00:34:07,519
+Some boxes and triangles,
+some kind of kind of things.
+
+695
+00:34:07,640 --> 00:34:08,119
+Yeah.
+
+696
+00:34:08,119 --> 00:34:10,960
+One of the things you mentioned was
+also how it can be
+
+697
+00:34:10,960 --> 00:34:14,559
+incredibly dangerous
+to have had experience ten years ago,
+
+698
+00:34:14,559 --> 00:34:19,039
+but then be ten years kind of hands off
+and still rely fully on that experience,
+
+699
+00:34:19,320 --> 00:34:23,960
+and then I look at modern day current age
+where things are evolving quite quickly.
+
+700
+00:34:24,280 --> 00:34:26,960
+So then I don't know,
+even from your perspective,
+
+701
+00:34:26,960 --> 00:34:29,199
+how do you keep up to date
+with things that are evolving?
+
+702
+00:34:29,199 --> 00:34:32,199
+How do you keep on top of things
+with regards to your own skillset
+
+703
+00:34:32,199 --> 00:34:34,239
+to then educate others as well?
+
+704
+00:34:34,239 --> 00:34:38,399
+And the danger is particularly pronounced
+because you might be well-meaning.
+
+705
+00:34:38,400 --> 00:34:40,039
+Yeah. And you have a technical foundation.
+
+706
+00:34:40,039 --> 00:34:44,320
+You make a rational and good decisions,
+but based on outdated constraints
+
+707
+00:34:44,639 --> 00:34:47,639
+as a very easy trap to to fall into.
+
+708
+00:34:47,719 --> 00:34:48,839
+I the classic example
+
+709
+00:34:48,840 --> 00:34:51,840
+I always give is like we were told,
+everything must scale out.
+
+710
+00:34:52,400 --> 00:34:57,160
+But the reality is Moore's
+Law grows faster than most businesses do.
+
+711
+00:34:57,360 --> 00:35:02,680
+So in reality, a lot of modern business
+applications could run in a single server.
+
+712
+00:35:02,880 --> 00:35:04,079
+In memory.
+
+713
+00:35:04,079 --> 00:35:06,119
+You get a couple of terabytes of Ram,
+
+714
+00:35:06,119 --> 00:35:09,319
+but that's have the like yeah,
+your customer data, your things.
+
+715
+00:35:09,320 --> 00:35:11,160
+I mean maybe not all your logs
+from all history,
+
+716
+00:35:11,159 --> 00:35:14,000
+but all the current data
+will fit in a couple terabytes of Ram.
+
+717
+00:35:14,000 --> 00:35:15,039
+Like what kind of business?
+
+718
+00:35:15,039 --> 00:35:17,759
+I mean, if you're not, you know,
+Netflix or eBay, right?
+
+719
+00:35:17,760 --> 00:35:22,640
+If it's not like a normal kind of, 
+transport insurance kind of thing, right?
+
+720
+00:35:22,920 --> 00:35:24,480
+You'll probably be fine.
+
+721
+00:35:24,480 --> 00:35:24,679
+All right.
+
+722
+00:35:24,679 --> 00:35:27,679
+So that's the
+what's that's the danger there.
+
+723
+00:35:27,920 --> 00:35:30,960
+So the main thing
+that architects need to do
+
+724
+00:35:31,199 --> 00:35:34,079
+is you need to revalidate your rustics
+
+725
+00:35:34,079 --> 00:35:36,880
+because everybody is using your restricts.
+
+726
+00:35:36,880 --> 00:35:38,519
+The example I always give.
+
+727
+00:35:38,519 --> 00:35:42,000
+Let's say you are chief architect
+or somebody, an architect, somebody comes
+
+728
+00:35:42,000 --> 00:35:44,280
+in, they're like, they have all of these
+little boxes in the middle.
+
+729
+00:35:44,280 --> 00:35:45,440
+It's like a big barrel.
+
+730
+00:35:45,440 --> 00:35:46,119
+It's a database.
+
+731
+00:35:46,119 --> 00:35:48,480
+Everything talks to this database, right?
+
+732
+00:35:48,480 --> 00:35:51,599
+Your first juristic is
+oh performance bottleneck right.
+
+733
+00:35:51,599 --> 00:35:53,880
+Everything talks
+that they buy is bad news. Right?
+
+734
+00:35:53,880 --> 00:35:55,240
+Then you find out oh.
+
+735
+00:35:55,239 --> 00:35:57,839
+Or you're like, oh,
+it could also be, brittle integration.
+
+736
+00:35:57,840 --> 00:35:58,120
+Right.
+
+737
+00:35:58,119 --> 00:36:01,119
+Because the schema becomes difficult
+to maintain, yada yada.
+
+738
+00:36:01,159 --> 00:36:04,399
+And then you find out, oh,
+this is actually a NoSQL cloud database.
+
+739
+00:36:04,679 --> 00:36:07,079
+It scales more than you can afford.
+
+740
+00:36:07,079 --> 00:36:07,799
+Probably. Right.
+
+741
+00:36:07,800 --> 00:36:11,519
+It was scale and you have some schema
+or it's different documents.
+
+742
+00:36:11,519 --> 00:36:14,280
+So it turns out to be actually no problem.
+
+743
+00:36:14,280 --> 00:36:14,519
+Right.
+
+744
+00:36:14,519 --> 00:36:17,519
+This is where your
+your sticks are outdated.
+
+745
+00:36:17,880 --> 00:36:19,800
+So how do you compensate that.
+
+746
+00:36:19,800 --> 00:36:23,760
+Well the the easy answer about the easy
+not easy answer is why
+
+747
+00:36:23,760 --> 00:36:25,640
+you spent more hands on time.
+
+748
+00:36:25,639 --> 00:36:30,239
+But how are you going to spend hands
+on time with all possible technologies?
+
+749
+00:36:30,360 --> 00:36:35,960
+So what I do quite a bit is hang out with
+people who do this right, have a network.
+
+750
+00:36:36,199 --> 00:36:39,759
+I don't think it's something
+that you can expect to manage yourself.
+
+751
+00:36:40,039 --> 00:36:41,599
+It's just too much going on.
+
+752
+00:36:41,599 --> 00:36:43,319
+Like Genii is a great example.
+
+753
+00:36:43,320 --> 00:36:49,440
+I decided to miss the first sort of 12
+to 18 months of the madness
+
+754
+00:36:49,440 --> 00:36:51,840
+because I was like, I'm busy
+and it was madness.
+
+755
+00:36:51,840 --> 00:36:53,280
+Yeah, yeah, no time for this.
+
+756
+00:36:53,280 --> 00:36:55,200
+But then like, oh,
+I need to catch up quickly.
+
+757
+00:36:55,199 --> 00:36:56,399
+So what do I do?
+
+758
+00:36:56,400 --> 00:36:58,320
+Well, I chat with my buddies, right.
+
+759
+00:36:58,320 --> 00:37:00,160
+What do you guys build? Like Rob Johnson,
+an old friend of mine.
+
+760
+00:37:00,159 --> 00:37:02,879
+He can Bible actually happen
+to live in the south of France.
+
+761
+00:37:02,880 --> 00:37:05,760
+So he step by step with me
+for two days. Yeah.
+
+762
+00:37:05,760 --> 00:37:07,760
+And then two days.
+I got the full download.
+
+763
+00:37:10,320 --> 00:37:11,039
+Rate deals.
+
+764
+00:37:11,039 --> 00:37:12,440
+Yeah. Right. Is like yeah.
+
+765
+00:37:12,440 --> 00:37:16,079
+So he stayed with me and like yeah I got
+the whole download what he's working on.
+
+766
+00:37:16,280 --> 00:37:20,120
+He showed me all the code he's writing
+and then he becomes super high bandwidth.
+
+767
+00:37:20,400 --> 00:37:24,000
+And I highly recommend
+that you need some framework
+
+768
+00:37:24,440 --> 00:37:26,800
+and you need to not waste people's time.
+
+769
+00:37:26,800 --> 00:37:29,400
+Right. They need to be able to absorb
+at the high rate.
+
+770
+00:37:29,400 --> 00:37:33,960
+So to reprocess you assumption,
+update your validate your your mistakes.
+
+771
+00:37:34,079 --> 00:37:37,840
+But don't think you can do this
+all on your own.
+
+772
+00:37:38,239 --> 00:37:41,359
+And unfortunately,
+I think social media has become
+
+773
+00:37:41,360 --> 00:37:44,920
+a not so great source
+for catching up on technologies
+
+774
+00:37:44,920 --> 00:37:49,079
+and trade offs because everybody's
+peddling something on or out, or rather.
+
+775
+00:37:49,079 --> 00:37:49,239
+Yeah.
+
+776
+00:37:49,239 --> 00:37:53,279
+So you gotta have some trusted sources
+that you can go
+
+777
+00:37:53,280 --> 00:37:57,120
+buy them a beer or coffee or something
+and hang out with them like, hey,
+
+778
+00:37:57,119 --> 00:37:58,719
+that framework,
+what do you actually think?
+
+779
+00:37:58,719 --> 00:37:59,839
+Is that thing for real?
+
+780
+00:37:59,840 --> 00:38:01,760
+You know, what are you working on?
+
+781
+00:38:01,760 --> 00:38:03,960
+You know, basically be the social geek.
+
+782
+00:38:03,960 --> 00:38:06,240
+You know, talk to people.
+
+783
+00:38:06,239 --> 00:38:06,559
+Yeah.
+
+784
+00:38:06,559 --> 00:38:10,480
+You can be a great strategy
+for being a good architect, right?
+
+785
+00:38:10,480 --> 00:38:12,440
+Don't lock yourself up in the chamber.
+
+786
+00:38:12,440 --> 00:38:13,920
+Go hang out with people,
+
+787
+00:38:13,920 --> 00:38:16,800
+benefit from the experience,
+learn from what they're doing.
+
+788
+00:38:16,800 --> 00:38:18,200
+I think that's the only way.
+
+789
+00:38:18,199 --> 00:38:21,879
+Yeah, I think it's also even if you don't
+have a professional network yet,
+
+790
+00:38:22,360 --> 00:38:23,400
+there are a lot of meetups.
+
+791
+00:38:23,400 --> 00:38:26,039
+There are a lot of conferences,
+some are completely free to attend.
+
+792
+00:38:26,039 --> 00:38:29,279
+You can be, social person
+to actually talk to people
+
+793
+00:38:29,280 --> 00:38:31,200
+and see what they're working on
+and gain knowledge.
+
+794
+00:38:31,199 --> 00:38:35,039
+That way, even if you haven't built up
+your, let's say, enterprise network yet.
+
+795
+00:38:35,400 --> 00:38:38,039
+And then once you actually have a role,
+find mentors, people
+
+796
+00:38:38,039 --> 00:38:40,239
+that will coach you on the job
+and off the job.
+
+797
+00:38:40,239 --> 00:38:44,679
+I think it's actually very achievable to
+grow quite quickly through that as well.
+
+798
+00:38:44,920 --> 00:38:45,119
+Yeah.
+
+799
+00:38:45,119 --> 00:38:47,880
+And I think for an architect
+that's absolutely required.
+
+800
+00:38:47,880 --> 00:38:52,320
+I mean, I even I don't buy quite into
+even like the senior engineer
+
+801
+00:38:52,519 --> 00:38:55,280
+who sits in the quiet chamber
+and never like talks to anybody
+
+802
+00:38:55,280 --> 00:38:58,280
+and never looks anybody in the eye
+and just kind of mumbles to themselves.
+
+803
+00:38:58,360 --> 00:39:00,280
+Yeah, even I doubt that.
+
+804
+00:39:00,280 --> 00:39:04,120
+But as an architect, I would go
+as far as say like completely impossible.
+
+805
+00:39:04,119 --> 00:39:04,679
+Impossible.
+
+806
+00:39:04,679 --> 00:39:07,719
+You can be sitting up
+in your little chamber and people
+
+807
+00:39:07,719 --> 00:39:10,719
+put requirements in and you spit
+architectures out or something.
+
+808
+00:39:11,039 --> 00:39:11,279
+Yeah.
+
+809
+00:39:11,280 --> 00:39:14,200
+It's like,
+I don't think that's how it works, right?
+
+810
+00:39:14,199 --> 00:39:17,319
+It's inherently while away from the impact
+that you're making.
+
+811
+00:39:17,559 --> 00:39:19,400
+If you want to make other people smarter,
+
+812
+00:39:19,400 --> 00:39:22,680
+how are you going to do that
+without talking to them and vice versa?
+
+813
+00:39:22,679 --> 00:39:26,159
+For you to stay up to date,
+you need to have a network.
+
+814
+00:39:26,159 --> 00:39:28,199
+You need to be able to get feedback.
+
+815
+00:39:28,199 --> 00:39:31,159
+You need to learn
+maybe even your own decisions, right?
+
+816
+00:39:31,159 --> 00:39:34,159
+You need to learn what worked
+and what maybe didn't work as well.
+
+817
+00:39:34,159 --> 00:39:36,480
+Yeah, maybe
+you thought it was a great architecture.
+
+818
+00:39:36,480 --> 00:39:39,840
+People come back, it's like, well,
+you know, didn't really do
+
+819
+00:39:39,840 --> 00:39:42,840
+what we needed or too expensive or too
+cumbersome, right?
+
+820
+00:39:43,119 --> 00:39:46,079
+You want to be the person
+where people come back and say,
+
+821
+00:39:46,079 --> 00:39:49,759
+look, sounded like a good idea,
+but didn't work out that well, right?
+
+822
+00:39:49,800 --> 00:39:52,960
+You don't want to be the person
+where people are afraid, you know?
+
+823
+00:39:52,960 --> 00:39:55,079
+And they're like,
+oh, great advice, great advice.
+
+824
+00:39:55,079 --> 00:39:56,759
+And then they do the opposite thing,
+right?
+
+825
+00:39:56,760 --> 00:39:57,760
+Because you won't learn.
+
+826
+00:39:57,760 --> 00:40:00,640
+They become out-of-date very quickly.
+See how far I get?
+
+827
+00:40:00,639 --> 00:40:02,719
+Like, do you really have no choice?
+
+828
+00:40:02,719 --> 00:40:04,879
+So I do need to have a network.
+
+829
+00:40:04,880 --> 00:40:07,800
+You can still be an individual,
+contributor.
+
+830
+00:40:07,800 --> 00:40:08,080
+All right.
+
+831
+00:40:08,079 --> 00:40:12,119
+I was, you know, I was an
+I see, I love being an I see
+
+832
+00:40:12,360 --> 00:40:13,920
+because I can focus on my stuff,
+
+833
+00:40:13,920 --> 00:40:17,960
+and I don't need to deal with managing
+all these vacation plans and all that.
+
+834
+00:40:18,039 --> 00:40:20,719
+So I just like all these performance
+reviews.
+
+835
+00:40:20,719 --> 00:40:23,279
+I, I this is like,
+I want you all to be happy,
+
+836
+00:40:23,280 --> 00:40:26,920
+but I don't want to be the one who was,
+like, in charge of all your happiness.
+
+837
+00:40:27,159 --> 00:40:27,480
+Right?
+
+838
+00:40:27,480 --> 00:40:30,920
+So I love being in the
+I see, but heavily networked.
+
+839
+00:40:31,320 --> 00:40:34,320
+And I think that's the model
+that you would be looking for.
+
+840
+00:40:34,559 --> 00:40:37,480
+So there's a big difference
+between like a manager
+
+841
+00:40:37,480 --> 00:40:40,400
+and where you have a large team
+and an architect.
+
+842
+00:40:40,400 --> 00:40:43,519
+I boss, I think there's three viable paths
+for people, right?
+
+843
+00:40:43,840 --> 00:40:48,400
+You can stay an engineer and just be a top
+notch engineer, no problem whatsoever.
+
+844
+00:40:48,400 --> 00:40:48,880
+Right?
+
+845
+00:40:48,880 --> 00:40:52,680
+You can become a technical manager
+and that's great because you understand
+
+846
+00:40:52,679 --> 00:40:55,239
+people skills, sound, you understand
+motivations.
+
+847
+00:40:55,239 --> 00:40:58,519
+You're not just a subtle box checker
+like you understand with people.
+
+848
+00:40:58,679 --> 00:41:00,119
+Or you can be an architect.
+
+849
+00:41:00,119 --> 00:41:04,679
+And I would say all three
+are highly valuable and highly satisfying
+
+850
+00:41:04,679 --> 00:41:09,119
+career paths, you know, just
+with a different emphasis from your role
+
+851
+00:41:09,119 --> 00:41:10,000
+as architect.
+
+852
+00:41:10,000 --> 00:41:13,639
+You've mentioned a few times
+one of your roles is to be a multiplier.
+
+853
+00:41:13,639 --> 00:41:15,839
+Make other people smarter in the room.
+
+854
+00:41:15,840 --> 00:41:19,519
+But also you shared a story
+where typically you pick up a pen
+
+855
+00:41:19,519 --> 00:41:21,239
+when people have a question,
+because that's the point.
+
+856
+00:41:21,239 --> 00:41:24,959
+When they reach out to you,
+which means that your value in a vacuum,
+
+857
+00:41:25,199 --> 00:41:27,599
+if you do that long enough, at some point,
+
+858
+00:41:27,599 --> 00:41:30,799
+you're not needed anymore because
+you've enabled enough people to do that.
+
+859
+00:41:31,039 --> 00:41:32,480
+Ops is the same, right?
+
+860
+00:41:32,480 --> 00:41:34,760
+If you have great systems,
+then your operations team
+
+861
+00:41:34,760 --> 00:41:36,840
+is going to do nothing
+and that is fantastic.
+
+862
+00:41:36,840 --> 00:41:39,200
+That's like the end goal. Yeah,
+we never get there.
+
+863
+00:41:39,199 --> 00:41:41,879
+Have you ever gotten yourself
+in a position where you were like,
+
+864
+00:41:41,880 --> 00:41:44,400
+things are actually good
+and people are kind of
+
+865
+00:41:44,400 --> 00:41:47,400
+practicing what I've preached, then it's
+time to move on?
+
+866
+00:41:47,639 --> 00:41:50,559
+Well, I think I'm never afraid
+to run out of stuff.
+
+867
+00:41:50,559 --> 00:41:52,119
+So some people are hesitant.
+
+868
+00:41:52,119 --> 00:41:54,679
+They want to monopolize knowledge.
+
+869
+00:41:54,679 --> 00:41:55,399
+Yeah, right.
+
+870
+00:41:55,400 --> 00:41:59,079
+That's like this Oracle kind of,
+powerful architect kind of persona.
+
+871
+00:41:59,079 --> 00:42:01,920
+Unmissable. Yeah.
+Which I totally don't like.
+
+872
+00:42:01,920 --> 00:42:04,320
+So I've never hesitated to share.
+
+873
+00:42:04,320 --> 00:42:05,760
+That's why I write books, right?
+
+874
+00:42:05,760 --> 00:42:06,800
+That's why I read books. Right?
+
+875
+00:42:06,800 --> 00:42:09,960
+I never hesitated to share everything
+I know.
+
+876
+00:42:10,199 --> 00:42:13,919
+And I would say there's only two outcomes
+that can really happen.
+
+877
+00:42:13,920 --> 00:42:15,760
+The one thing is,
+I really have nothing to do.
+
+878
+00:42:15,760 --> 00:42:17,760
+Then I just make sure nobody finds out.
+
+879
+00:42:17,760 --> 00:42:18,320
+What is it?
+
+880
+00:42:18,320 --> 00:42:20,039
+So yeah, enjoy it.
+
+881
+00:42:20,039 --> 00:42:21,440
+They're great. Everybody. Yeah.
+
+882
+00:42:21,440 --> 00:42:26,559
+You know, or more likely what happens is
+more new stuff comes along.
+
+883
+00:42:26,559 --> 00:42:30,519
+And I actually freed up some cycles
+to deal with new things.
+
+884
+00:42:30,639 --> 00:42:33,480
+Quite honestly, I'm not that good at that.
+
+885
+00:42:33,480 --> 00:42:38,199
+So I can definitely get better at
+pushing more things into into other folks.
+
+886
+00:42:38,199 --> 00:42:39,559
+For me, that would be the dream, right?
+
+887
+00:42:39,559 --> 00:42:44,599
+If I uplift everybody to the point
+where they don't need me for that anymore,
+
+888
+00:42:44,760 --> 00:42:47,760
+there's a million other things
+that that I could be doing.
+
+889
+00:42:48,119 --> 00:42:50,880
+The catches and large organizations.
+
+890
+00:42:50,880 --> 00:42:54,400
+I don't think it's the direction
+that you should be aiming to, but
+
+891
+00:42:54,400 --> 00:42:58,880
+I don't think you should measure yourself
+by achieving that because that is rare.
+
+892
+00:42:59,079 --> 00:43:01,799
+Guide. You will have turnover of
+you have different people.
+
+893
+00:43:01,800 --> 00:43:03,840
+You have a large organization.
+
+894
+00:43:03,840 --> 00:43:07,840
+So the odds that you can really get
+so much into the org
+
+895
+00:43:07,840 --> 00:43:13,400
+that everything runs on autopilot, 
+they actually not that great either.
+
+896
+00:43:13,559 --> 00:43:16,639
+It is more a direction idea to to aim for.
+
+897
+00:43:16,840 --> 00:43:18,360
+Yeah, but if you manage it then.
+
+898
+00:43:18,360 --> 00:43:21,360
+Yeah, just make sure
+nobody finds out and enjoy it.
+
+899
+00:43:21,360 --> 00:43:22,079
+Enjoy the time.
+
+900
+00:43:22,079 --> 00:43:22,840
+You got a good gig.
+
+901
+00:43:22,840 --> 00:43:25,600
+That's exactly.
+Yeah. Hasn't happened to me.
+
+902
+00:43:25,599 --> 00:43:27,039
+Gotcha. Yeah.
+
+903
+00:43:27,039 --> 00:43:28,360
+We touched on hard skills.
+
+904
+00:43:28,360 --> 00:43:29,960
+We also touched on soft skills.
+
+905
+00:43:29,960 --> 00:43:34,360
+And one of my final thoughts was you're
+dealing with a lot of people as architect.
+
+906
+00:43:34,360 --> 00:43:37,800
+You already mentioned being an architect
+in a vacuum, not talking to anyone.
+
+907
+00:43:38,039 --> 00:43:40,639
+You're never going to be as effective
+as you need to be,
+
+908
+00:43:40,639 --> 00:43:44,639
+which also means that you need
+to figure out kind of the internals
+
+909
+00:43:44,639 --> 00:43:49,119
+of your organization, the hierarchy,
+the politics, knowing when to fight
+
+910
+00:43:49,119 --> 00:43:52,440
+and when to actually be like,
+nah, we'll, we'll let this one slip.
+
+911
+00:43:52,920 --> 00:43:54,880
+And that, for me has always been an art.
+
+912
+00:43:54,880 --> 00:43:57,720
+Like I've only dealt with that
+from an icy role,
+
+913
+00:43:57,719 --> 00:44:01,039
+which you don't get a lot of influence on
+or like your sphere of influence
+
+914
+00:44:01,039 --> 00:44:02,239
+is quite small.
+
+915
+00:44:02,239 --> 00:44:04,439
+I've dealt with that from a product sense.
+
+916
+00:44:04,440 --> 00:44:07,079
+You are more responsible,
+dedicated for product, so
+
+917
+00:44:07,079 --> 00:44:10,239
+you actually can move a little bit
+more and choose when to play.
+
+918
+00:44:11,480 --> 00:44:14,639
+And there's also a concept
+that you teach with which is the jester,
+
+919
+00:44:14,639 --> 00:44:18,359
+which might play a role in actually
+building up that political credit.
+
+920
+00:44:18,639 --> 00:44:21,119
+But typically,
+how do you develop those skills
+
+921
+00:44:21,119 --> 00:44:24,119
+to move organizations
+and to get buy in from people?
+
+922
+00:44:24,159 --> 00:44:26,440
+It's incredibly difficult. Right.
+
+923
+00:44:26,440 --> 00:44:28,320
+And the why, as you already touched on,
+
+924
+00:44:28,320 --> 00:44:31,880
+we have some
+I have some mental models and metaphors
+
+925
+00:44:32,199 --> 00:44:37,239
+that help you be more conscious about it,
+but they're not recipes I like.
+
+926
+00:44:37,360 --> 00:44:38,480
+You mentioned the jester.
+
+927
+00:44:38,480 --> 00:44:41,280
+I, the jester is the person who is trusted
+
+928
+00:44:41,280 --> 00:44:44,400
+and tells the truth
+because they have no other agenda.
+
+929
+00:44:44,920 --> 00:44:46,400
+And that's what a court jester does.
+
+930
+00:44:46,400 --> 00:44:49,240
+And I think that relates
+very well to architects.
+
+931
+00:44:49,239 --> 00:44:51,399
+We have little direct power.
+
+932
+00:44:51,400 --> 00:44:54,480
+We don't have the most headcount,
+the most budget, the biggest teams.
+
+933
+00:44:54,719 --> 00:44:56,959
+But we have high influential power.
+
+934
+00:44:56,960 --> 00:44:58,320
+That's just like a jester.
+
+935
+00:44:58,320 --> 00:45:01,080
+We can be trusted
+because we don't have a hidden agenda.
+
+936
+00:45:01,079 --> 00:45:04,199
+We're not trying to increase our budget
+or headcount, don't make our solutions
+
+937
+00:45:04,199 --> 00:45:07,239
+overly complex
+so our resume looks much better.
+
+938
+00:45:07,239 --> 00:45:08,279
+Cannot say I had.
+
+939
+00:45:08,280 --> 00:45:11,640
+So I think that's a metaphor
+I use, but I'm always careful with people.
+
+940
+00:45:11,639 --> 00:45:14,960
+The metaphor is just there
+to make you more conscious
+
+941
+00:45:14,960 --> 00:45:19,199
+about navigating this
+then never recipe for for success.
+
+942
+00:45:19,199 --> 00:45:19,439
+Yeah.
+
+943
+00:45:19,440 --> 00:45:22,480
+So I would say the, the main thing
+and you mentioned other metaphor
+
+944
+00:45:22,480 --> 00:45:25,079
+I pitch is the political capital
+that you have.
+
+945
+00:45:25,079 --> 00:45:28,199
+So I would say one
+boundary condition is right.
+
+946
+00:45:28,440 --> 00:45:31,920
+You got to be able to sleep at night
+knowing that not everything
+
+947
+00:45:31,920 --> 00:45:35,320
+is a perfect state, because otherwise
+you will get very little sleep.
+
+948
+00:45:35,679 --> 00:45:36,000
+Right?
+
+949
+00:45:36,000 --> 00:45:39,039
+It's just like it was like, oh, the kids
+didn't clean up the Rubicon room again.
+
+950
+00:45:39,039 --> 00:45:41,159
+It's like, whatever, right?
+
+951
+00:45:41,159 --> 00:45:43,119
+It's like,
+it's like, yeah, sometimes. Yeah, yeah.
+
+952
+00:45:43,119 --> 00:45:45,119
+People came to me,
+oh, did you know these people
+
+953
+00:45:45,119 --> 00:45:47,039
+doing something
+that violates the standard?
+
+954
+00:45:47,039 --> 00:45:48,880
+I'm like, what am I going to do? Right?
+
+955
+00:45:48,880 --> 00:45:50,160
+I have a cap. Right?
+
+956
+00:45:50,159 --> 00:45:52,199
+I tried to cap back titling to Cat.
+
+957
+00:45:52,199 --> 00:45:55,399
+What to do is like you also got to live
+for the fact that the cat
+
+958
+00:45:55,400 --> 00:45:59,160
+will not always do what you say,
+especially cats, especially the opposite.
+
+959
+00:45:59,159 --> 00:46:01,000
+So you got to be able to live with that.
+
+960
+00:46:01,000 --> 00:46:04,280
+If not, you got to have some ulcer
+or some other bad disease.
+
+961
+00:46:04,440 --> 00:46:06,159
+These are at least insomnia.
+
+962
+00:46:06,159 --> 00:46:07,799
+You got to house, right?
+
+963
+00:46:07,800 --> 00:46:11,600
+But also another metaphor that helps me
+we do this in the workshop
+
+964
+00:46:11,800 --> 00:46:16,960
+is to understand how much political
+capital you have to bring change or,
+
+965
+00:46:17,400 --> 00:46:21,680
+you know, challenge the status quo
+or rock the boat a little bit.
+
+966
+00:46:21,679 --> 00:46:22,239
+Right.
+
+967
+00:46:22,239 --> 00:46:24,959
+And I think the the metaphor helps you.
+
+968
+00:46:24,960 --> 00:46:27,519
+How much
+how can you earn goodwill and trust.
+
+969
+00:46:27,519 --> 00:46:27,840
+Yeah.
+
+970
+00:46:27,840 --> 00:46:32,000
+So by delivering things,
+keeping your promises, being supportive,
+
+971
+00:46:32,239 --> 00:46:34,559
+being transparent
+about what you do. Right.
+
+972
+00:46:34,559 --> 00:46:37,880
+These are all ways
+you build up trust, being fair,
+
+973
+00:46:37,920 --> 00:46:41,760
+being open, you know, sharing
+what you do right.
+
+974
+00:46:41,760 --> 00:46:46,280
+You build up trust, but then the
+the objective is not to be
+
+975
+00:46:46,280 --> 00:46:49,800
+the most like the most trusted person
+in the whole organization.
+
+976
+00:46:50,039 --> 00:46:53,239
+You're going to go and spend some
+the political capital, right?
+
+977
+00:46:53,239 --> 00:46:56,759
+You might be the jester and say,
+hey, lock your baby.
+
+978
+00:46:56,760 --> 00:46:59,760
+In this case,
+the project is actually a little bit ugly.
+
+979
+00:46:59,920 --> 00:47:00,960
+Sorry to tell you. Right?
+
+980
+00:47:00,960 --> 00:47:02,880
+Somebody is going to tell you that thing
+
+981
+00:47:02,880 --> 00:47:06,760
+that is a train wreck in the making,
+and I'm convinced that I'm right about it.
+
+982
+00:47:06,760 --> 00:47:08,480
+And here's here's why. Right.
+
+983
+00:47:08,480 --> 00:47:10,639
+And that will ruffled some feathers.
+
+984
+00:47:10,639 --> 00:47:12,679
+Right. Some people are going to be 
+how can you say this?
+
+985
+00:47:12,679 --> 00:47:13,519
+Everything is perfect.
+
+986
+00:47:13,519 --> 00:47:17,039
+Look at my project status report work
+breakdown structure.
+
+987
+00:47:17,039 --> 00:47:17,400
+Right?
+
+988
+00:47:17,400 --> 00:47:21,000
+Is like, you know, basically
+the implosion is scheduled for Q3
+
+989
+00:47:21,000 --> 00:47:23,400
+and they're holding Q2.
+So everything is still perfect.
+
+990
+00:47:23,400 --> 00:47:24,240
+Yeah, it's still good.
+
+991
+00:47:24,239 --> 00:47:28,119
+And you're just like, well, you know,
+it's like I call this the Wily coyote,
+
+992
+00:47:28,119 --> 00:47:30,119
+right
+where the guy is riding off the cliff
+
+993
+00:47:30,119 --> 00:47:31,799
+and he's still running
+until he looks down.
+
+994
+00:47:31,800 --> 00:47:34,840
+And then soon as he looks, he got a crash.
+
+995
+00:47:34,840 --> 00:47:36,720
+So there's a lot of projects like this.
+
+996
+00:47:36,719 --> 00:47:39,199
+If they don't look,
+they don't drop kind of thing. Right?
+
+997
+00:47:39,199 --> 00:47:42,079
+So that will cost you
+some political capital.
+
+998
+00:47:42,079 --> 00:47:44,759
+And again, the model
+doesn't give you the perfect answer.
+
+999
+00:47:44,760 --> 00:47:46,680
+It doesn't say, oh, today is Tuesday.
+
+1000
+00:47:46,679 --> 00:47:48,719
+Today
+I should rock the boat kind of thing.
+
+1001
+00:47:48,719 --> 00:47:52,079
+That's not how it works,
+but it gives you a mental model
+
+1002
+00:47:52,079 --> 00:47:56,759
+to not overspend political capital,
+especially early on.
+
+1003
+00:47:57,320 --> 00:47:59,920
+Right? You need to first earn, right.
+
+1004
+00:47:59,920 --> 00:48:01,280
+You need to build up credibility.
+
+1005
+00:48:01,280 --> 00:48:03,240
+People think like, oh,
+I'm the smartest guy here.
+
+1006
+00:48:03,239 --> 00:48:05,799
+I know everything, so I can go
+and tell everybody that is wrong,
+
+1007
+00:48:05,800 --> 00:48:08,519
+that is wrong, that is wrong,
+and that project sucks, right?
+
+1008
+00:48:08,519 --> 00:48:09,679
+They're not doing that.
+
+1009
+00:48:09,679 --> 00:48:11,519
+It's not going to end well for you.
+
+1010
+00:48:11,519 --> 00:48:15,719
+So the metaphor reminds
+you don't overspend, right?
+
+1011
+00:48:15,760 --> 00:48:18,800
+I always tell people,
+yeah, even your manager can give you
+
+1012
+00:48:18,800 --> 00:48:21,680
+a little line of credit.
+They can back you up a little bit.
+
+1013
+00:48:21,679 --> 00:48:25,719
+So having friends in high levels helps,
+but nobody has an infinite line of credit.
+
+1014
+00:48:25,719 --> 00:48:28,959
+You can just run around,
+you know, and call everybody wrong.
+
+1015
+00:48:28,960 --> 00:48:30,960
+And oh, this should have been more
+loosely coupled.
+
+1016
+00:48:30,960 --> 00:48:33,920
+And this should be cloud native
+and that should be portable.
+
+1017
+00:48:33,920 --> 00:48:35,320
+It doesn't help anybody.
+
+1018
+00:48:35,320 --> 00:48:39,440
+So the moral of
+or the metaphor political capital reminds
+
+1019
+00:48:39,440 --> 00:48:44,079
+you you have to earn before you spend
+and you spend wisely.
+
+1020
+00:48:44,679 --> 00:48:49,000
+And what I always say,
+men spending wisely means have one thing
+
+1021
+00:48:49,000 --> 00:48:51,559
+where you really want to move the needle,
+
+1022
+00:48:51,559 --> 00:48:54,719
+and you feel it's
+worth spending some political capital on,
+
+1023
+00:48:54,960 --> 00:48:56,720
+like calling this big projects
+
+1024
+00:48:56,719 --> 00:49:00,599
+where they're pouring tens of millions
+in calling that ugly, or telling people
+
+1025
+00:49:00,599 --> 00:49:04,799
+that you're saying that's not gonna
+deliver, that's spending a lot of capital.
+
+1026
+00:49:04,800 --> 00:49:06,480
+But on one topic, yeah.
+
+1027
+00:49:06,480 --> 00:49:09,599
+And that is much better than starting
+skirmishes everywhere
+
+1028
+00:49:09,880 --> 00:49:11,599
+and running around telling people
+
+1029
+00:49:11,599 --> 00:49:14,599
+every project, oh, you could do this,
+you could do this, you could do that.
+
+1030
+00:49:14,639 --> 00:49:19,159
+So that's where the metaphor helps
+you channel your your energy.
+
+1031
+00:49:19,639 --> 00:49:20,879
+And that's what I try to do.
+
+1032
+00:49:20,880 --> 00:49:24,960
+And yes, sleep, sleep at night knowing
+that not everything will be perfect.
+
+1033
+00:49:25,159 --> 00:49:29,440
+Yeah, I really like this metaphor
+because even on an architect level,
+
+1034
+00:49:29,440 --> 00:49:33,200
+on a product level, on an icy software
+engineer level, every word applies, right?
+
+1035
+00:49:33,480 --> 00:49:37,840
+I've talked to certain software engineers
+and we barely have a relationship.
+
+1036
+00:49:37,840 --> 00:49:40,280
+And then I feel like
+they only complaining about everything.
+
+1037
+00:49:40,280 --> 00:49:42,360
+Everything is ugly or everything sucks.
+
+1038
+00:49:42,360 --> 00:49:44,360
+And I'm like, yeah,
+we don't really have a, like,
+
+1039
+00:49:44,360 --> 00:49:46,920
+good enough relationship
+for me to be like, I can still trust you
+
+1040
+00:49:46,920 --> 00:49:49,639
+or I will immediately judge
+from that perspective.
+
+1041
+00:49:49,639 --> 00:49:53,000
+If it's someone that I know,
+then I know exactly where they come from.
+
+1042
+00:49:53,000 --> 00:49:54,239
+We have a different perspective.
+
+1043
+00:49:54,239 --> 00:49:55,079
+I have more history
+
+1044
+00:49:55,079 --> 00:49:57,279
+with this person to be like,
+they're not negative,
+
+1045
+00:49:57,280 --> 00:49:59,720
+but they're actually critiquing
+and their critique is valid.
+
+1046
+00:49:59,719 --> 00:50:03,199
+But if you just do that all the time, then
+people will judge and people will label
+
+1047
+00:50:03,199 --> 00:50:04,159
+you automatically.
+
+1048
+00:50:04,159 --> 00:50:06,279
+You become sort of the grumpy old person.
+
+1049
+00:50:06,280 --> 00:50:07,200
+No one wants to talk to you.
+
+1050
+00:50:07,199 --> 00:50:09,960
+Yeah, I'm in that demographic,
+so I need to be a good.
+
+1051
+00:50:09,960 --> 00:50:11,880
+Yeah, double double double careful.
+
+1052
+00:50:11,880 --> 00:50:14,760
+Yeah, but basically everything
+sucks to some degree.
+
+1053
+00:50:14,760 --> 00:50:15,560
+Somehow I do it.
+
+1054
+00:50:15,559 --> 00:50:18,239
+There's never the perfect thing for me.
+
+1055
+00:50:18,239 --> 00:50:20,719
+There isn't even the notion
+of the perfect thing.
+
+1056
+00:50:20,719 --> 00:50:24,000
+I always say architecture isn't good
+or bad.
+
+1057
+00:50:24,000 --> 00:50:28,519
+It's not like a Hollywood movie or title
+saying the battle between good and evil.
+
+1058
+00:50:28,800 --> 00:50:31,280
+It's suitable or not suitable, right?
+
+1059
+00:50:31,280 --> 00:50:33,720
+It does the job or it doesn't do the job.
+
+1060
+00:50:33,719 --> 00:50:37,519
+That means you need to understand what job
+it needs to be doing right.
+
+1061
+00:50:37,519 --> 00:50:39,719
+But then you say, oh,
+but it doesn't do that thing.
+
+1062
+00:50:39,719 --> 00:50:43,559
+It's like, well, perhaps
+we made a conscious trade off the value
+
+1063
+00:50:43,559 --> 00:50:45,039
+of this over that.
+
+1064
+00:50:45,039 --> 00:50:47,719
+So it does this
+and that's what it needs to do.
+
+1065
+00:50:47,719 --> 00:50:49,159
+And that thing. Yeah that sucks.
+
+1066
+00:50:49,159 --> 00:50:53,119
+But that's not what we need or that's
+a trade offs that we consciously made.
+
+1067
+00:50:53,400 --> 00:50:55,680
+So you can always throw a pebble.
+
+1068
+00:50:55,679 --> 00:50:59,279
+You can always look at an architecture
+that's fine cost us with that cautious.
+
+1069
+00:50:59,440 --> 00:51:02,559
+But architecture reviews
+like a third party comes in.
+
+1070
+00:51:03,239 --> 00:51:06,959
+Generally they come with an agenda
+and they will always find something.
+
+1071
+00:51:07,079 --> 00:51:09,079
+They always follow the agenda.
+Yeah. Yeah, exactly.
+
+1072
+00:51:09,079 --> 00:51:11,039
+They always find something
+matching their agenda.
+
+1073
+00:51:11,039 --> 00:51:13,480
+Like the vendor is always
+oh but did you didn't do
+
+1074
+00:51:13,480 --> 00:51:16,920
+you didn't use our latest product
+and they will find a very plausible case.
+
+1075
+00:51:16,920 --> 00:51:19,920
+How not using the latest product
+is a horrible architecture.
+
+1076
+00:51:19,920 --> 00:51:20,440
+All right.
+
+1077
+00:51:20,440 --> 00:51:23,280
+So I'm always very cautious
+when people ask me is
+
+1078
+00:51:23,280 --> 00:51:26,519
+like oh,
+go assess this architecture for me.
+
+1079
+00:51:26,519 --> 00:51:30,920
+Like at least two thirds of the exercise
+is do they really understand
+
+1080
+00:51:30,920 --> 00:51:33,920
+the needs
+and the decisions that they made?
+
+1081
+00:51:33,920 --> 00:51:35,360
+If the answer is no, well,
+
+1082
+00:51:35,360 --> 00:51:37,440
+then we have a problem
+because we don't even know
+
+1083
+00:51:37,440 --> 00:51:39,480
+whether this object actually
+can be good or bad,
+
+1084
+00:51:39,480 --> 00:51:42,000
+because we don't even know
+what we're trying to do. Right.
+
+1085
+00:51:42,000 --> 00:51:43,800
+But if the answer is yes,
+
+1086
+00:51:43,800 --> 00:51:46,880
+if they understand the trade offs,
+they kind of dictate the trade offs.
+
+1087
+00:51:46,880 --> 00:51:49,200
+Oh, this is like this
+because of that, right.
+
+1088
+00:51:49,199 --> 00:51:51,159
+And here's how we decide on this.
+
+1089
+00:51:51,159 --> 00:51:53,759
+Then I would be hard pressed to question
+that.
+
+1090
+00:51:53,760 --> 00:51:56,560
+It's like, well,
+you understand your priorities.
+
+1091
+00:51:56,559 --> 00:51:58,679
+You build this to your priorities.
+
+1092
+00:51:58,679 --> 00:52:01,480
+That means you made a certain trade off.
+
+1093
+00:52:01,480 --> 00:52:04,519
+You made a modular monolith, right,
+because the scaling thing
+
+1094
+00:52:04,519 --> 00:52:05,759
+was less important to you.
+
+1095
+00:52:05,760 --> 00:52:07,680
+I'm like, that is fine.
+
+1096
+00:52:07,679 --> 00:52:10,199
+I can go in and say,
+oh, the model is this bad?
+
+1097
+00:52:10,199 --> 00:52:12,119
+The microservice is good, right?
+
+1098
+00:52:12,119 --> 00:52:13,920
+It all depends what you were after.
+
+1099
+00:52:13,920 --> 00:52:17,760
+So I when I do architecture assessment,
+it's less
+
+1100
+00:52:18,000 --> 00:52:21,840
+looking at the final product
+and saying whether this is good or bad,
+
+1101
+00:52:22,079 --> 00:52:26,239
+but more like reviewing
+your thought process and understanding
+
+1102
+00:52:26,239 --> 00:52:31,439
+whether you made conscious decisions
+and whether you understand the trade offs
+
+1103
+00:52:31,679 --> 00:52:35,039
+and whether those trade offs were aligned
+with what the business needed.
+
+1104
+00:52:35,039 --> 00:52:36,800
+And the answer to that is yes.
+
+1105
+00:52:36,800 --> 00:52:41,400
+Well, then the architecture is good
+because it does what it needed to do.
+
+1106
+00:52:41,400 --> 00:52:43,039
+Its sound exactly this.
+
+1107
+00:52:43,039 --> 00:52:45,199
+No, I say it's like suitable
+or appropriate.
+
+1108
+00:52:45,199 --> 00:52:49,199
+There's no global ranking of here's
+the best architecture in the world.
+
+1109
+00:52:49,199 --> 00:52:51,519
+And then somehow
+it ranks down to the worst one.
+
+1110
+00:52:51,519 --> 00:52:56,239
+Yeah, it's not a one dimensional, it's
+not a linear kind of space.
+
+1111
+00:52:56,480 --> 00:52:59,639
+So I think that is
+is very important to keep in mind
+
+1112
+00:52:59,639 --> 00:53:02,759
+when you reviewing someone else's
+architecture,
+
+1113
+00:53:02,760 --> 00:53:06,360
+you can always find something
+that sucks in one way or another.
+
+1114
+00:53:06,679 --> 00:53:08,519
+But that's not the exercise.
+
+1115
+00:53:08,519 --> 00:53:10,880
+It's understanding the trade offs
+that were made.
+
+1116
+00:53:10,880 --> 00:53:13,480
+Maybe it was quick and easy and cheap
+to build.
+
+1117
+00:53:13,480 --> 00:53:17,719
+I'd also remind people we generally don't
+like the big ball of mud so much.
+
+1118
+00:53:17,920 --> 00:53:20,159
+I would say, oh,
+the big ball of mud is bad.
+
+1119
+00:53:20,159 --> 00:53:23,759
+Now the funny thing is,
+I know, Bradford and Toyota quite well,
+
+1120
+00:53:24,159 --> 00:53:28,559
+and they're actually unhappy
+that the pattern got labeled into this.
+
+1121
+00:53:28,559 --> 00:53:31,279
+Oh, yes. Oh, this is bad. Don't do it.
+
+1122
+00:53:31,280 --> 00:53:34,200
+So they actually rewrote the pattern
+
+1123
+00:53:34,199 --> 00:53:37,159
+to drive
+the balance more in people's heads
+
+1124
+00:53:37,159 --> 00:53:42,480
+because the big ball of mud is quick,
+cheap, and requires limited skill set.
+
+1125
+00:53:44,079 --> 00:53:46,920
+Those bad qualities not necessarily.
+
+1126
+00:53:46,920 --> 00:53:48,960
+They actually very good qualities. Right?
+
+1127
+00:53:48,960 --> 00:53:53,039
+Who doesn't want something that cheap and
+quick and made with a limited skill set?
+
+1128
+00:53:53,039 --> 00:53:58,440
+Now it has downsides in terms of shared
+infrastructure maintainability, right.
+
+1129
+00:53:58,440 --> 00:53:59,280
+There's a trade off.
+
+1130
+00:53:59,280 --> 00:54:04,080
+But if if it was completely bad
+in all regards,
+
+1131
+00:54:04,320 --> 00:54:06,039
+we wouldn't have any big ball of mud
+
+1132
+00:54:06,039 --> 00:54:08,159
+because everybody would say,
+oh, that is stupid.
+
+1133
+00:54:08,159 --> 00:54:09,239
+That's a bad idea.
+
+1134
+00:54:09,239 --> 00:54:11,879
+No, it has some desirable qualities.
+
+1135
+00:54:11,880 --> 00:54:15,280
+Being quick and cheap
+is a very desirable quality, right?
+
+1136
+00:54:15,480 --> 00:54:18,480
+Deliver fast, deliver cheap
+and with a given skill set
+
+1137
+00:54:18,519 --> 00:54:21,519
+without sending people to like
+a nine month training kind of thing.
+
+1138
+00:54:21,719 --> 00:54:23,879
+That is a great quality, right?
+
+1139
+00:54:23,880 --> 00:54:24,920
+So it's interesting.
+
+1140
+00:54:24,920 --> 00:54:28,360
+It's all about understanding
+the nuances, trade offs.
+
+1141
+00:54:28,360 --> 00:54:32,680
+So even the big ball of mud,
+you could easily say, oh, that sucks.
+
+1142
+00:54:33,000 --> 00:54:36,119
+It might have been exactly
+what they needed at that time.
+
+1143
+00:54:36,119 --> 00:54:39,839
+They had a launch deadline
+of like one month that they can miss.
+
+1144
+00:54:39,960 --> 00:54:43,800
+They can't hire more people and
+they got to get something out of the door.
+
+1145
+00:54:43,800 --> 00:54:44,880
+What are you going to say?
+
+1146
+00:54:44,880 --> 00:54:48,440
+Oh, build a giant platform and send
+everybody to cloud native training.
+
+1147
+00:54:48,440 --> 00:54:49,200
+Go for it.
+
+1148
+00:54:49,199 --> 00:54:49,679
+Yeah, exactly.
+
+1149
+00:54:49,679 --> 00:54:50,799
+The month is going to be up.
+
+1150
+00:54:50,800 --> 00:54:53,640
+You're like, well,
+you have my that thing together.
+
+1151
+00:54:53,639 --> 00:54:55,559
+Easy, cheap. Simple, right?
+
+1152
+00:54:55,559 --> 00:54:56,960
+Make it work somehow.
+
+1153
+00:54:56,960 --> 00:55:00,360
+And then you sort out
+might have been the best decision.
+
+1154
+00:55:00,400 --> 00:55:05,280
+So it's so easy to judge
+and be the smarty pants, but
+
+1155
+00:55:05,280 --> 00:55:09,480
+I don't think that's going to make you
+the architect that people want to come to.
+
+1156
+00:55:09,760 --> 00:55:13,680
+Yeah, I had the architect
+that people want to come to is a person
+
+1157
+00:55:13,679 --> 00:55:18,199
+who understands the trade offs, maybe
+highlights the trade offs in your mind.
+
+1158
+00:55:18,199 --> 00:55:20,079
+So the people who might have made
+the big ball
+
+1159
+00:55:20,079 --> 00:55:23,519
+a month might not have thought ahead
+for maintainability.
+
+1160
+00:55:23,519 --> 00:55:25,559
+So I think it's totally fair to say like,
+
+1161
+00:55:25,559 --> 00:55:28,159
+oh, that was great for how far you gotten.
+
+1162
+00:55:28,159 --> 00:55:30,159
+But what does the future look like?
+
+1163
+00:55:30,159 --> 00:55:31,759
+Do you understand the next requirements?
+
+1164
+00:55:31,760 --> 00:55:33,760
+How big does the system have to get?
+
+1165
+00:55:33,760 --> 00:55:36,240
+What's the expected
+lifespan of the system?
+
+1166
+00:55:36,239 --> 00:55:36,719
+Right.
+
+1167
+00:55:36,719 --> 00:55:39,799
+And then you can guide them a little bit
+towards like,
+
+1168
+00:55:39,800 --> 00:55:43,800
+maybe a little bit of modularity, maybe
+a little bit of structure isn't all bad.
+
+1169
+00:55:43,800 --> 00:55:44,240
+Right.
+
+1170
+00:55:44,239 --> 00:55:49,079
+But this comes out of the dialog,
+not out of some judgments or recipe.
+
+1171
+00:55:49,079 --> 00:55:50,759
+Oh, that is a bad pattern.
+
+1172
+00:55:50,760 --> 00:55:52,800
+And that is, is a good pattern.
+
+1173
+00:55:52,800 --> 00:55:54,200
+Yeah. Doesn't help anyone.
+
+1174
+00:55:54,199 --> 00:55:58,439
+Now, I must say, I take this stance
+a lot to first understand
+
+1175
+00:55:58,440 --> 00:55:59,679
+and then to actually reason.
+
+1176
+00:55:59,679 --> 00:56:02,799
+And for me, it's also fun
+to just probe for information.
+
+1177
+00:56:02,800 --> 00:56:04,000
+If there's a decision.
+
+1178
+00:56:04,000 --> 00:56:06,159
+How well do people understand
+the business context?
+
+1179
+00:56:06,159 --> 00:56:09,119
+What's the reasoning behind it like
+is it actually sound
+
+1180
+00:56:09,119 --> 00:56:10,279
+or can I poke holes through it.
+
+1181
+00:56:10,280 --> 00:56:12,720
+And it's not bad, I think to poke holes.
+
+1182
+00:56:12,719 --> 00:56:16,199
+It's to give perspective and to also do it
+in a way and to take someone
+
+1183
+00:56:16,199 --> 00:56:19,439
+with them, or with you
+instead of putting someone down.
+
+1184
+00:56:19,679 --> 00:56:21,159
+Yeah. And coming back full circle.
+
+1185
+00:56:21,159 --> 00:56:22,359
+SAT on the architect.
+
+1186
+00:56:22,360 --> 00:56:25,360
+Elevator executives do this quite a lot.
+
+1187
+00:56:25,440 --> 00:56:30,119
+So I always tell people the chance
+is that top decision makers like board
+
+1188
+00:56:30,119 --> 00:56:36,480
+members, CIOs, CEOs, ride
+CFOs, the chances that they come and say,
+
+1189
+00:56:36,480 --> 00:56:38,840
+oh, there's, syntax error in your home
+
+1190
+00:56:38,840 --> 00:56:41,840
+chart kind of thing,
+or I think your company does know
+
+1191
+00:56:41,840 --> 00:56:46,079
+the allocation policy should have been X,
+but I was y, very low.
+
+1192
+00:56:46,320 --> 00:56:49,080
+Right. Is this is your domain. Right.
+
+1193
+00:56:49,079 --> 00:56:50,039
+And then their domain.
+
+1194
+00:56:50,039 --> 00:56:53,679
+But they have a really good smell for
+
+1195
+00:56:53,679 --> 00:56:56,719
+if you don't have your story together
+or your logic together.
+
+1196
+00:56:56,719 --> 00:56:59,399
+Right. If you say, oh, Kubernetes.
+
+1197
+00:56:59,400 --> 00:57:02,720
+And if they say y is like,
+wow, what a dumb question that is.
+
+1198
+00:57:02,719 --> 00:57:04,599
+Of course, everything goes
+to the office of Kubernetes
+
+1199
+00:57:04,599 --> 00:57:08,519
+because it's the future and Google used it
+and is best practice, right?
+
+1200
+00:57:08,519 --> 00:57:11,239
+And you're like hand-waving,
+hand-waving, hand-waving.
+
+1201
+00:57:11,239 --> 00:57:15,079
+Then they will quickly sense that, 
+your thought process
+
+1202
+00:57:15,360 --> 00:57:20,039
+probably has a few little gaps, and
+they're much more likely to zoom on this.
+
+1203
+00:57:20,039 --> 00:57:20,279
+Right?
+
+1204
+00:57:20,280 --> 00:57:23,960
+They're less that they're very unlikely
+to like, question
+
+1205
+00:57:23,960 --> 00:57:27,039
+your actual technical decision and acumen,
+
+1206
+00:57:27,360 --> 00:57:30,480
+but they're very likely to find holes
+in your thought process.
+
+1207
+00:57:30,480 --> 00:57:32,400
+Oh, what alternatives have to consider.
+
+1208
+00:57:32,400 --> 00:57:34,039
+What metrics have they use?
+
+1209
+00:57:34,039 --> 00:57:36,639
+How do we know what the success looks
+like? Right.
+
+1210
+00:57:36,639 --> 00:57:39,319
+How much upfront investment
+does this take?
+
+1211
+00:57:39,320 --> 00:57:41,840
+Could be defer this decision until later.
+
+1212
+00:57:41,840 --> 00:57:45,480
+Can we start with something simple
+and then we put it on Kubernetes later?
+
+1213
+00:57:45,480 --> 00:57:47,519
+Right. That's what they're after.
+
+1214
+00:57:47,519 --> 00:57:52,199
+So having this scale of being sound
+and being able to elaborate
+
+1215
+00:57:52,199 --> 00:57:56,879
+your thought process that actually helps
+you with executives as well.
+
+1216
+00:57:57,000 --> 00:58:01,320
+And once they feel like
+you saw this through, you're an expert.
+
+1217
+00:58:01,320 --> 00:58:03,880
+You you worked through this by reasoning.
+
+1218
+00:58:03,880 --> 00:58:08,760
+They have very little reason to doubt you
+because it is your domain.
+
+1219
+00:58:08,960 --> 00:58:13,400
+But if you cheat, generally they have
+they're like dogs
+
+1220
+00:58:13,400 --> 00:58:17,680
+who can smell coconut things,
+so they can smell jumps in logic.
+
+1221
+00:58:18,000 --> 00:58:21,840
+Like if you go like, oh, from here to here
+and they're like, come again?
+
+1222
+00:58:21,840 --> 00:58:24,320
+So exactly like I think exactly.
+
+1223
+00:58:24,320 --> 00:58:27,120
+I gotta to be a very, very good at that
+
+1224
+00:58:27,119 --> 00:58:30,159
+because that's
+where hidden assumptions are buried.
+
+1225
+00:58:30,440 --> 00:58:33,400
+This is where risks are being buried.
+
+1226
+00:58:33,400 --> 00:58:37,360
+This is where people reverse engineering
+from their preferred answer.
+
+1227
+00:58:37,559 --> 00:58:37,799
+Right.
+
+1228
+00:58:37,800 --> 00:58:41,039
+They know what the answer was
+and now they reverse engineer the process.
+
+1229
+00:58:41,280 --> 00:58:42,080
+Exactly.
+
+1230
+00:58:42,079 --> 00:58:45,480
+They are very trained
+that figuring these things out.
+
+1231
+00:58:45,719 --> 00:58:49,199
+And ironically,
+that's where a lot of engineers stumble
+
+1232
+00:58:49,480 --> 00:58:54,880
+when they talk to executives because
+they don't have their reasoning straight.
+
+1233
+00:58:55,119 --> 00:58:56,119
+Yeah, I think that's right.
+
+1234
+00:58:56,119 --> 00:58:59,880
+I think we are having a sounding board,
+having an architectures that are probes
+
+1235
+00:58:59,880 --> 00:59:02,200
+a little bit. Right.
+Does this all make sense?
+
+1236
+00:59:02,199 --> 00:59:04,199
+Does this sound do we understand
+the triad?
+
+1237
+00:59:04,199 --> 00:59:05,879
+Does the decisions we make
+
+1238
+00:59:05,880 --> 00:59:10,079
+that is also perfect preparation
+to take something to the.
+
+1239
+00:59:10,079 --> 00:59:11,880
+So the upper floors of the elevator.
+
+1240
+00:59:11,880 --> 00:59:12,119
+Yeah.
+
+1241
+00:59:12,119 --> 00:59:15,359
+I think
+especially now when it's easier to cheat,
+
+1242
+00:59:15,519 --> 00:59:18,639
+have gaps in your logic
+just through content that is generator.
+
+1243
+00:59:18,639 --> 00:59:22,199
+You can ask a magical box a question
+and the answer pops out.
+
+1244
+00:59:22,760 --> 00:59:26,040
+You will distinguish yourself
+if you do that, sure,
+
+1245
+00:59:26,320 --> 00:59:29,039
+but also if you have solid reasoning,
+you can use whatever tool.
+
+1246
+00:59:29,039 --> 00:59:31,480
+In the end, your path
+to whatever answer doesn't really matter.
+
+1247
+00:59:31,480 --> 00:59:34,880
+As long as your reasoning is solid,
+you will distinguish yourself
+
+1248
+00:59:34,880 --> 00:59:38,360
+in those conversations specifically,
+and it's a a huge way.
+
+1249
+00:59:38,559 --> 00:59:41,559
+I feel like to build trust with people
+that have limited time.
+
+1250
+00:59:41,599 --> 00:59:43,360
+Yeah, I, I have a very good nose.
+
+1251
+00:59:43,360 --> 00:59:44,840
+I mean, if we're talking about tools like
+
+1252
+00:59:44,840 --> 00:59:48,079
+LMS and stuff,
+I have a very good nose about.
+
+1253
+00:59:48,079 --> 00:59:50,880
+And yeah, I looked at some architecture
+documents, market growth.
+
+1254
+00:59:50,880 --> 00:59:54,720
+I asked like two questions
+and I'm like, who wrote this?
+
+1255
+00:59:55,960 --> 00:59:59,000
+And he
+was like, well, yeah, I use seller land.
+
+1256
+00:59:59,000 --> 01:00:02,599
+So I was like, I'm like, well,
+that's great to use it as a tool.
+
+1257
+01:00:02,760 --> 01:00:06,640
+But if you paste the output of the Liam
+into architecture document,
+
+1258
+01:00:06,639 --> 01:00:07,920
+you can only lose. Yeah.
+
+1259
+01:00:07,920 --> 01:00:10,559
+Because he's a it's really good
+that we don't need to.
+
+1260
+01:00:10,559 --> 01:00:13,400
+That's not a good outcome for you
+or is not good.
+
+1261
+01:00:13,400 --> 01:00:15,000
+And there's also not good for you right.
+
+1262
+01:00:15,000 --> 01:00:16,320
+You can only lose.
+
+1263
+01:00:16,320 --> 01:00:20,240
+I always say your starting point,
+the output of the tool,
+
+1264
+01:00:20,239 --> 01:00:21,959
+that's your starting point.
+
+1265
+01:00:21,960 --> 01:00:23,639
+And you put the value on top.
+
+1266
+01:00:23,639 --> 01:00:27,480
+And if you don't do that,
+that's a slippery slope that you're
+
+1267
+01:00:27,480 --> 01:00:28,559
+you're not gonna win.
+
+1268
+01:00:28,559 --> 01:00:28,840
+Yeah, yeah.
+
+1269
+01:00:28,840 --> 01:00:31,960
+My nose, my nose is extremely good.
+
+1270
+01:00:31,960 --> 01:00:33,280
+And a lot of other,
+
+1271
+01:00:33,280 --> 01:00:37,920
+see the it people decision makers
+also these long lists and the fluffy
+
+1272
+01:00:37,920 --> 01:00:42,840
+wording on this, like overconfidence
+and things like it always shines through.
+
+1273
+01:00:42,840 --> 01:00:44,039
+I'm like, oh, and
+
+1274
+01:00:44,039 --> 01:00:47,400
+and then if you're not sure,
+you ask people 1 or 2 questions, right?
+
+1275
+01:00:47,400 --> 01:00:49,639
+And that they're like a house of cards.
+
+1276
+01:00:49,639 --> 01:00:51,559
+Exactly. The house of cards falls down.
+
+1277
+01:00:51,559 --> 01:00:53,039
+So use the tool.
+
+1278
+01:00:53,039 --> 01:00:56,599
+But I always say is
+make sure the tool works for you or not.
+
+1279
+01:00:56,599 --> 01:00:58,759
+You work for the tool, right?
+
+1280
+01:00:58,760 --> 01:01:02,600
+Use it as an amplifier of your own
+abilities, not as a substitute.
+
+1281
+01:01:02,960 --> 01:01:04,079
+If it becomes a substitute.
+
+1282
+01:01:04,079 --> 01:01:06,239
+As I said, you cannot win, right?
+
+1283
+01:01:06,239 --> 01:01:07,679
+If it's a great substitute,
+
+1284
+01:01:07,679 --> 01:01:10,359
+you're still lost because they're like,
+well, why are we paying the architect?
+
+1285
+01:01:10,360 --> 01:01:13,280
+Yeah, so we just use the same tool
+that person is using.
+
+1286
+01:01:13,280 --> 01:01:16,960
+I love that I'm going to quote
+that many times, so be careful.
+
+1287
+01:01:17,239 --> 01:01:19,719
+Yeah. Be careful. Don't be the tool.
+
+1288
+01:01:19,719 --> 01:01:22,559
+I'd be on top of the tool. Yeah,
+absolutely.
+
+1289
+01:01:22,559 --> 01:01:24,079
+There's a lot of people listening.
+
+1290
+01:01:24,079 --> 01:01:27,799
+And we've covered the grounds for what
+architects do, but also how to get there,
+
+1291
+01:01:27,800 --> 01:01:29,000
+some of the traps
+
+1292
+01:01:29,000 --> 01:01:31,920
+and also some of the highlight points
+that makes great architects.
+
+1293
+01:01:31,920 --> 01:01:34,920
+Before we round off, is there
+still something you want to share?
+
+1294
+01:01:34,960 --> 01:01:37,480
+While there's probably a lot more things
+we could share, but we also
+
+1295
+01:01:37,480 --> 01:01:40,480
+to gonna test people's people's
+patience, right.
+
+1296
+01:01:40,639 --> 01:01:43,559
+Couple things that I share with people.
+
+1297
+01:01:43,559 --> 01:01:46,279
+This a few traps set out for architects.
+
+1298
+01:01:46,280 --> 01:01:49,960
+So let's say you're
+you're good at bringing things in a model
+
+1299
+01:01:49,960 --> 01:01:53,679
+with a sketching,
+visualizing, sharpening people's thinking.
+
+1300
+01:01:54,000 --> 01:01:57,599
+Sometimes that ends up
+being or feeling anti-climatic.
+
+1301
+01:01:57,920 --> 01:02:01,039
+So people come to you
+and it's all unclear in their head.
+
+1302
+01:02:01,039 --> 01:02:04,039
+And you draw a picture
+and suddenly it all seems easy.
+
+1303
+01:02:04,320 --> 01:02:09,039
+It sometimes feels like you haven't done
+a great job because it's like too easy.
+
+1304
+01:02:09,039 --> 01:02:11,320
+Like, could it be true?
+Could it be the simple?
+
+1305
+01:02:11,320 --> 01:02:13,320
+So that advice I always give is give.
+
+1306
+01:02:13,320 --> 01:02:15,840
+Givers
+don't stumble on the finish line, right?
+
+1307
+01:02:15,840 --> 01:02:19,240
+If you made sense out of this
+and suddenly it seems obvious
+
+1308
+01:02:19,440 --> 01:02:24,840
+you've done a fantastic job, and
+we've gotten so in love with complexity
+
+1309
+01:02:25,119 --> 01:02:29,960
+that if we actually cut through the
+complexity, we sometimes doubt ourselves.
+
+1310
+01:02:30,239 --> 01:02:32,599
+But like, how could it be so easy? Right?
+
+1311
+01:02:32,599 --> 01:02:33,599
+So don't do that.
+
+1312
+01:02:33,599 --> 01:02:37,519
+That's probably the biggest advice
+I give is like, don't doubt yourself.
+
+1313
+01:02:37,519 --> 01:02:39,360
+If it all makes sense.
+
+1314
+01:02:39,360 --> 01:02:42,800
+It's probably you found the right model,
+
+1315
+01:02:42,800 --> 01:02:46,240
+the right picture,
+and you abstracted away the right things.
+
+1316
+01:02:46,360 --> 01:02:49,079
+You did your sentence making
+and now it all makes sense.
+
+1317
+01:02:49,079 --> 01:02:51,480
+That's what success looks like.
+
+1318
+01:02:51,480 --> 01:02:53,159
+So don't doubt that.
+
+1319
+01:02:53,159 --> 01:02:55,559
+So that would be stumbling
+point number one.
+
+1320
+01:02:55,559 --> 01:02:59,920
+And stumbling point number two is
+and we do this in the workshop quite a bit
+
+1321
+01:03:00,599 --> 01:03:04,679
+a big part of being an architect
+is to to unearth hidden assumptions.
+
+1322
+01:03:05,079 --> 01:03:06,039
+I had like assumptions
+
+1323
+01:03:06,039 --> 01:03:09,840
+that are baked into a design
+that might come back later to haunt you.
+
+1324
+01:03:10,039 --> 01:03:12,119
+Right.
+Oh, you're assuming this is always there.
+
+1325
+01:03:12,119 --> 01:03:14,759
+Well is that necessarily
+true or not. Right.
+
+1326
+01:03:14,760 --> 01:03:19,200
+The catch with assumptions
+is once you state them they're obvious.
+
+1327
+01:03:19,599 --> 01:03:23,039
+And this is another these points
+where you can stumble when
+
+1328
+01:03:23,039 --> 01:03:26,800
+you unearth an assumption and you clarify
+an assumption that people were like,
+
+1329
+01:03:27,039 --> 01:03:28,360
+oh, that was obvious.
+
+1330
+01:03:28,360 --> 01:03:32,480
+It's like, well, if it was that obvious,
+why didn't you why didn't you state it?
+
+1331
+01:03:32,480 --> 01:03:36,960
+So I have some confidence right there,
+some skills that you have as an architect
+
+1332
+01:03:37,199 --> 01:03:40,559
+to tease things out
+or make things obvious.
+
+1333
+01:03:40,960 --> 01:03:45,400
+Don't ever let yourself be sold
+undervalue by people saying, oh,
+
+1334
+01:03:45,400 --> 01:03:49,119
+that's too simple or it's too simplistic
+or that was obvious, right?
+
+1335
+01:03:49,360 --> 01:03:53,559
+If that was the case, they would have
+come up with that, with it themselves.
+
+1336
+01:03:53,559 --> 01:03:55,719
+And you wouldn't have to do anything.
+
+1337
+01:03:55,719 --> 01:04:01,319
+So really understand
+that this is a highly valuable skill.
+
+1338
+01:04:01,480 --> 01:04:06,920
+And being a catalyst, like making it easy
+for other people to articulate things,
+
+1339
+01:04:07,079 --> 01:04:11,039
+sketching something out
+that is actually highly valuable.
+
+1340
+01:04:11,039 --> 01:04:14,360
+And if the end result is simple, well,
+that is even better.
+
+1341
+01:04:14,360 --> 01:04:17,440
+That's like the absolute peak performance.
+
+1342
+01:04:17,639 --> 01:04:19,719
+So don't let people ever tell you that.
+
+1343
+01:04:19,719 --> 01:04:20,599
+Oh, that was easy.
+
+1344
+01:04:20,599 --> 01:04:23,599
+Or you know, that was obvious.
+No it wasn't.
+
+1345
+01:04:24,239 --> 01:04:26,679
+Gregor,
+thank you so, so much for coming on.
+
+1346
+01:04:26,679 --> 01:04:29,440
+I honestly learned a lot,
+and I'm going to have a joy
+
+1347
+01:04:29,440 --> 01:04:31,119
+listening back to this episode.
+
+1348
+01:04:31,119 --> 01:04:33,239
+Yeah. Me too. Actually,
+I do listen to my own.
+
+1349
+01:04:33,239 --> 01:04:34,959
+Oh, yeah, that's a good test.
+
+1350
+01:04:34,960 --> 01:04:38,159
+Because if I don't want to listen to this
+for like, 30 minutes.
+
+1351
+01:04:38,159 --> 01:04:39,960
+Yeah, why would I expect the audience to?
+
+1352
+01:04:39,960 --> 01:04:43,280
+So I always but let me know
+what your feedback is going to be.
+
+1353
+01:04:43,280 --> 01:04:44,440
+Will do. Definitely.
+
+1354
+01:04:44,440 --> 01:04:47,079
+If you're still here with us,
+let me know in the comment section.
+
+1355
+01:04:47,079 --> 01:04:49,199
+What do you think of this episode?
+And we'll see you in the next one.
+
+1356
+01:04:50,599 --> 01:04:52,360
+Beyond Coding.
