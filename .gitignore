@@ -11,3 +11,4 @@ design-backups/
 kb/brain.db*
 .playwright-mcp/
 *.part
+.wrangler/
