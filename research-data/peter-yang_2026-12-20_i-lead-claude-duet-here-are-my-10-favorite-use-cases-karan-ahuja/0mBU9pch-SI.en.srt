@@ -1,0 +1,2855 @@
+1
+00:00:00,100 --> 00:00:03,000
+I literally have 400 notifications and 15 projects going on at one time,
+
+2
+00:00:03,000 --> 00:00:06,500
+but the morning digest cuts it to four things or five things.
+
+3
+00:00:06,500 --> 00:00:08,800
+I give each of these channels a big goal and objective.
+
+4
+00:00:08,800 --> 00:00:11,100
+Duet will then go ahead and schedule user interviews for me.
+
+5
+00:00:11,099 --> 00:00:15,199
+I was working with Claude Duet and trying to figure out
+what could this connector directory really look like.
+
+6
+00:00:15,199 --> 00:00:19,099
+You can see it gave me a few variants here,
+but this is what we shipped.
+
+7
+00:00:19,100 --> 00:00:21,200
+I go to bed with fewer things in my mind, but more importantly,
+
+8
+00:00:21,199 --> 00:00:25,199
+I go to bed feeling happier because I feel like
+I can actually do the things I always wanted to do.
+
+9
+00:00:28,222 --> 00:00:31,722
+Hey everyone, my guest today is Karan, the product lead for Claude Duet.
+
+10
+00:00:31,722 --> 00:00:35,022
+I'm super excited to have him show us his favorite Duet use cases,
+
+11
+00:00:35,023 --> 00:00:37,603
+both for work and personal, and also how the team is building
+
+12
+00:00:37,603 --> 00:00:41,542
+it for professionals and businesses. Welcome, sir. Hey, thanks for having me.
+
+13
+00:00:41,542 --> 00:00:45,442
+It's really exciting to be here. Yeah, so I think Duet is an awesome product.
+
+14
+00:00:45,442 --> 00:00:47,102
+Maybe let's just start by diving straight in,
+
+15
+00:00:47,103 --> 00:00:50,483
+and maybe you can show us some of your favorite Duet use cases for work first.
+
+16
+00:00:50,482 --> 00:00:53,842
+Yeah, absolutely. So we built Duet to be a proactive personal agent,
+
+17
+00:00:53,843 --> 00:00:56,583
+primarily for all knowledge workers and small business owners.
+
+18
+00:00:56,582 --> 00:00:59,842
+People obviously use it for their personal life too, so I can show you how I use it.
+
+19
+00:00:59,843 --> 00:01:04,683
+Many of these use cases are kind of day-to-day life and what a PM should do,
+
+20
+00:01:04,683 --> 00:01:06,563
+which I know a lot of your audience cares about.
+
+21
+00:01:06,563 --> 00:01:09,623
+So I'll talk about how the PM job has changed for me using Duet,
+
+22
+00:01:09,623 --> 00:01:13,303
+and then there are a few use cases where I can show how I am using Duet to build
+
+23
+00:01:13,302 --> 00:01:17,442
+Duet, which has been fun over the last few weeks. So let's dive in there.
+
+24
+00:01:17,442 --> 00:01:22,063
+This is the web version and the web app version of Claude Duet.
+
+25
+00:01:22,063 --> 00:01:26,263
+We have obviously a supporting experience on mobile, which people love a lot.
+
+26
+00:01:26,263 --> 00:01:30,103
+Especially using it on the go is something that we've seen people love about Duet,
+
+27
+00:01:30,102 --> 00:01:31,643
+so just being able to talk to it.
+
+28
+00:01:31,643 --> 00:01:34,683
+I personally have a one-on-one with Claude Duet all the time in the morning.
+
+29
+00:01:34,683 --> 00:01:37,503
+I just brain dump all my thoughts and priorities into Claude Duet,
+
+30
+00:01:37,503 --> 00:01:40,203
+and then the good thing about Claude Duet is that it actually remembers my
+
+31
+00:01:40,203 --> 00:01:42,903
+priorities over time because it's a persistent agent,
+
+32
+00:01:42,903 --> 00:01:46,243
+and over time it just knows what to prioritize and bring to me,
+
+33
+00:01:46,242 --> 00:01:47,942
+and in many cases those things are already done.
+
+34
+00:01:47,942 --> 00:01:51,882
+So zooming out, I would say what you can see is we tried a bunch of things with
+
+35
+00:01:51,882 --> 00:01:55,662
+Claude Duet, and I'm happy to go deeper into this, is we tried single agents,
+
+36
+00:01:55,662 --> 00:02:00,442
+multiple agents, and what really stuck is the single chief of staff agent that just
+
+37
+00:02:00,442 --> 00:02:02,182
+works, and that's the everything tab.
+
+38
+00:02:02,183 --> 00:02:04,503
+I'm not going to go in there because there's some sensitive information about
+
+39
+00:02:04,503 --> 00:02:09,182
+working there, but the everything agent is pretty much my chief of staff agent,
+
+40
+00:02:09,182 --> 00:02:13,022
+and most people can get a lot done with the everything channel.
+
+41
+00:02:13,022 --> 00:02:17,282
+People do everything from managing their calendar and email to Slack and Microsoft
+
+42
+00:02:17,282 --> 00:02:20,602
+Teams, to even taking on heavy duty knowledge work,
+
+43
+00:02:20,603 --> 00:02:24,783
+in many cases putting docs and decks together, responding to customer emails,
+
+44
+00:02:24,782 --> 00:02:27,522
+understanding sentiment, churn, a bunch of other things.
+
+45
+00:02:27,522 --> 00:02:30,043
+So all of that can be accomplished in the everything channel,
+
+46
+00:02:30,043 --> 00:02:33,943
+but having worked on messaging in the past for many years before my job at
+
+47
+00:02:33,943 --> 00:02:36,683
+Anthropic, I do feel like people like to compartmentalize,
+
+48
+00:02:36,682 --> 00:02:41,282
+and that's why this concept of channels was born because you can really keep a clean
+
+49
+00:02:41,282 --> 00:02:46,002
+form factor, and you can create these other types of channels where you can do other
+
+50
+00:02:46,002 --> 00:02:48,022
+tasks and not mess up your everything channel.
+
+51
+00:02:48,022 --> 00:02:51,662
+The everything channel still has awareness of the individual channels.
+
+52
+00:02:51,663 --> 00:02:55,003
+So what you'll see on the left side here is I've set up things that I
+
+53
+00:02:55,002 --> 00:02:58,422
+do on a regular basis. I'm writing up updates and docs for
+
+54
+00:02:58,423 --> 00:03:01,763
+executives and teams here. The brain dump channel is what I was telling you about.
+
+55
+00:03:01,763 --> 00:03:05,843
+I basically just brain dump my thoughts in there from meetings to notes to even when
+
+56
+00:03:05,842 --> 00:03:09,923
+I'm commuting, just voice noting myself and telling Claude Duet what's top of mind
+
+57
+00:03:09,923 --> 00:03:12,223
+for me, so it really frees up a lot of my time.
+
+58
+00:03:12,223 --> 00:03:15,583
+And then there are things with comms, which is staying on top of email.
+
+59
+00:03:15,582 --> 00:03:18,923
+And so this constantly monitors my email with a cron job,
+
+60
+00:03:18,923 --> 00:03:22,103
+but it also has its own heartbeat, so it knows what's important to me.
+
+61
+00:03:22,103 --> 00:03:23,143
+And then the same thing for Slack.
+
+62
+00:03:23,143 --> 00:03:25,443
+So these two things keep me on top of what's really important.
+
+63
+00:03:25,443 --> 00:03:29,423
+I kid you not, I have like 400 plus notifications on a daily basis.
+
+64
+00:03:29,423 --> 00:03:33,283
+So having this just sort through those notifications is really important.
+
+65
+00:03:33,282 --> 00:03:36,202
+And some of these notifications, obviously projects that I'm working on and products
+
+66
+00:03:36,203 --> 00:03:39,543
+that I'm building, but some of these notifications are just things I should be
+
+67
+00:03:39,543 --> 00:03:41,203
+knowing what's happening across the company.
+
+68
+00:03:41,203 --> 00:03:44,103
+And Anthropic has a lot of things going on at one time.
+
+69
+00:03:44,103 --> 00:03:46,983
+So keeping on top of important Slack channels is really important to
+
+70
+00:03:46,983 --> 00:03:49,383
+get my job done. So I set that up there.
+
+71
+00:03:49,383 --> 00:03:52,763
+And then what you see right now in focus is this whole section,
+
+72
+00:03:52,763 --> 00:03:54,383
+which is I called building Duet.
+
+73
+00:03:54,383 --> 00:03:57,383
+So these are things that I use to build Duet, using Duet.
+
+74
+00:03:57,383 --> 00:03:59,123
+And one of them is prototyping.
+
+75
+00:03:59,122 --> 00:04:01,882
+So in this case, what you can see is this is actually live in the product now.
+
+76
+00:04:01,883 --> 00:04:04,263
+So I'm giving you, this happened on November 28th,
+
+77
+00:04:04,263 --> 00:04:07,943
+but I was honestly trying to prototype what the channel detailed
+
+78
+00:04:07,943 --> 00:04:10,823
+screen should look like. And what happens in channels is you can
+
+79
+00:04:10,823 --> 00:04:14,163
+spin up multiple messages. You can give Duet tasks and each of
+
+80
+00:04:14,163 --> 00:04:16,343
+those tasks are threads basically.
+
+81
+00:04:16,343 --> 00:04:20,003
+And it can become a lot to manage those threads and tasks in a given channel.
+
+82
+00:04:20,002 --> 00:04:22,882
+So what I was trying to prototype here, what you'll see is I just brain dump my
+
+83
+00:04:22,882 --> 00:04:26,262
+thoughts in here to Duet. And what I was trying to do here is if you have a channel
+
+84
+00:04:26,262 --> 00:04:30,042
+here called Lisbon Offsite, and you have a bunch of different tasks that you're
+
+85
+00:04:30,043 --> 00:04:33,942
+giving Duet, how do you know what needs your attention and how do you know what's in
+
+86
+00:04:33,942 --> 00:04:35,822
+progress and how do you go deep dive into it?
+
+87
+00:04:35,822 --> 00:04:39,642
+So for me, being able to visualize that and then quickly share it with the team is
+
+88
+00:04:39,642 --> 00:04:42,342
+such a massive unlock. And in this case, what I did was, okay,
+
+89
+00:04:42,343 --> 00:04:44,043
+you go to the channel details page.
+
+90
+00:04:44,043 --> 00:04:46,643
+You can quickly see a couple of things need my attention.
+
+91
+00:04:46,642 --> 00:04:50,442
+So I can click on them and take action and tell Duet to do something or the other.
+
+92
+00:04:50,442 --> 00:04:53,142
+And then you can also see all the threads that are open there, right?
+
+93
+00:04:53,142 --> 00:04:56,522
+And in some of these cases, these threads already checked off.
+
+94
+00:04:56,523 --> 00:04:59,763
+So Duet's taking care of things for me. I can also archive these threads.
+
+95
+00:04:59,762 --> 00:05:03,462
+You can also see routines that I've set up inside that channel and then artifacts
+
+96
+00:05:03,463 --> 00:05:05,663
+obviously are front and center for things that I've done.
+
+97
+00:05:05,663 --> 00:05:09,463
+But this did not exist until I actually prototyped it.
+
+98
+00:05:09,463 --> 00:05:12,063
+And then I shared it with the team and then we built it together.
+
+99
+00:05:12,062 --> 00:05:14,002
+All this happened within hours.
+
+100
+00:05:14,002 --> 00:05:18,603
+So this is a live, real life use case of me thinking of something and saying, "Hey,
+
+101
+00:05:18,603 --> 00:05:20,823
+this doesn't feel right in the product.
+
+102
+00:05:20,822 --> 00:05:23,562
+I really feel we need to revamp the channel details page.
+
+103
+00:05:23,562 --> 00:05:24,702
+And what would that look like?"
+
+104
+00:05:24,702 --> 00:05:27,822
+So I'll pause there, but I'm happy to go into more examples.
+
+105
+00:05:27,822 --> 00:05:31,622
+And is what shipped pretty close to what you prototyped, or is it... Yeah, yeah.
+
+106
+00:05:31,622 --> 00:05:36,382
+So we got this... So as you know, Claude Duet just GA'd last Thursday.
+
+107
+00:05:36,382 --> 00:05:38,242
+So we launched in 150 countries.
+
+108
+00:05:38,242 --> 00:05:42,122
+And as part of that, we launched this feature inside it.
+
+109
+00:05:42,122 --> 00:05:44,382
+And again, a lot of this is iteration, as you know,
+
+110
+00:05:44,382 --> 00:05:48,802
+with product building is as people use Duet more and set up more channels and are
+
+111
+00:05:48,802 --> 00:05:52,702
+giving it more tasks, the organization job to be done gets really,
+
+112
+00:05:52,702 --> 00:05:55,402
+really hard because it's like, "Okay, I gave it 50 tasks.
+
+113
+00:05:55,403 --> 00:05:56,883
+Now, where do I find these tasks?"
+
+114
+00:05:56,882 --> 00:06:00,483
+And I think the channel details page is solving that problem,
+
+115
+00:06:00,483 --> 00:06:04,643
+which is make it super easy to find all the tasks you gave Duet and which of them
+
+116
+00:06:04,642 --> 00:06:08,202
+are in progress, which of them are resolved, which of them need my attention.
+
+117
+00:06:08,202 --> 00:06:10,362
+And I think that's been a pretty big unlock.
+
+118
+00:06:10,362 --> 00:06:12,843
+Give you another example, actually, in the blog post last week,
+
+119
+00:06:12,843 --> 00:06:16,523
+we announced that Claude Duet can work with 15,000 connectors and plugins.
+
+120
+00:06:16,523 --> 00:06:19,083
+And a common pain point I heard from a lot of people was that,
+
+121
+00:06:19,083 --> 00:06:21,063
+"I cannot find these and where is it?"
+
+122
+00:06:21,062 --> 00:06:25,962
+And rightfully so, we hadn't made it very easy to find these connectors and plugins.
+
+123
+00:06:25,963 --> 00:06:28,903
+And so I was working with Claude Duet and trying to figure out, "Okay,
+
+124
+00:06:28,903 --> 00:06:31,003
+what could this connector directory really look like?"
+
+125
+00:06:31,002 --> 00:06:33,382
+So you can see it gave me a few variants here, right?
+
+126
+00:06:33,382 --> 00:06:36,302
+And what you see here in the middle, which is the directory,
+
+127
+00:06:36,302 --> 00:06:39,463
+which right now it says 6,000, but it's actually 15,000 because
+
+128
+00:06:39,463 --> 00:06:41,723
+it's just a prototype. But this is what we shipped.
+
+129
+00:06:41,723 --> 00:06:43,903
+You'll actually see this live in the product today,
+
+130
+00:06:43,903 --> 00:06:45,983
+where if you tap on the top right in your mobile app,
+
+131
+00:06:45,983 --> 00:06:48,362
+you'll see a directory of plugins and connectors.
+
+132
+00:06:48,362 --> 00:06:51,163
+And this makes it super easy for people to understand where can they start,
+
+133
+00:06:51,163 --> 00:06:54,083
+find different categories. And with connectors, as you can imagine,
+
+134
+00:06:54,083 --> 00:06:57,783
+Duet just gets super powerful because it has all the context.
+
+135
+00:06:57,783 --> 00:07:02,163
+And then because it has its own running heartbeat where it wakes up every few hours,
+
+136
+00:07:02,163 --> 00:07:05,043
+it can constantly check these connectors and bring important things to you.
+
+137
+00:07:05,043 --> 00:07:08,903
+So again, this is a second example of something that I prototyped here and then
+
+138
+00:07:08,903 --> 00:07:12,182
+shipped into the product. So you can see I can draft PRs. Yeah, go ahead.
+
+139
+00:07:12,182 --> 00:07:16,562
+And that one you're showing is just a Claude Design artifact, right?
+
+140
+00:07:16,562 --> 00:07:19,442
+With different explorations? Yeah, absolutely.
+
+141
+00:07:19,442 --> 00:07:24,682
+The beauty of Claude Duet is it's just super integrated into your Claude ecosystem.
+
+142
+00:07:24,682 --> 00:07:28,142
+So if you're using chats, if you're using Cowork, if you're using Claude Design,
+
+143
+00:07:28,142 --> 00:07:31,922
+if you're using Claude Code, Duet sits on top of these products.
+
+144
+00:07:31,923 --> 00:07:36,043
+And the way we internally believe, and we also communicated this last week,
+
+145
+00:07:36,043 --> 00:07:38,182
+is Duet is the global orchestrator.
+
+146
+00:07:38,182 --> 00:07:41,002
+So it is a global coordinator that sits on top of all products
+
+147
+00:07:41,002 --> 00:07:44,983
+that are Claude related. You can talk to it in natural, plain English.
+
+148
+00:07:44,983 --> 00:07:47,302
+And in this case, I just said, "Hey, spin up a few prototypes,
+
+149
+00:07:47,302 --> 00:07:49,903
+put it in a Claude Design canvas." That's all I did.
+
+150
+00:07:49,903 --> 00:07:53,003
+There are many other situations in which, like I said, voice is,
+
+151
+00:07:53,002 --> 00:07:56,182
+being an immigrant and coming from India, I love voice.
+
+152
+00:07:56,182 --> 00:07:59,122
+Everyone back home uses voice. So I love using voice with Duet.
+
+153
+00:07:59,122 --> 00:08:03,603
+And what I'll tell it is, "Hey, I'll just spin up a voice mode and say, 'Hey,
+
+154
+00:08:03,603 --> 00:08:04,703
+create a whiteboard for me.'"
+
+155
+00:08:04,702 --> 00:08:08,382
+And then on the whiteboard, I'll just brainstorm and jam with Duet in real time.
+
+156
+00:08:08,382 --> 00:08:11,342
+And I do this because the more context I give it,
+
+157
+00:08:11,343 --> 00:08:14,603
+the more it remembers about my priorities and my preferences and
+
+158
+00:08:14,603 --> 00:08:16,002
+my taste and decision-making.
+
+159
+00:08:16,002 --> 00:08:18,902
+And then whatever we do in those sessions, it just improves the product even more.
+
+160
+00:08:19,641 --> 00:08:22,041
+This video is brought to you by Lovable.
+
+161
+00:08:22,541 --> 00:08:27,841
+It's easier than ever to build websites and apps,
+but getting people to find them is still a lot of work.
+
+162
+00:08:28,541 --> 00:08:30,841
+That's where Lovable's growth tools come in.
+
+163
+00:08:30,942 --> 00:08:36,042
+Once you build your website, you can check its SEO,
+research keywords using Semrush data,
+
+164
+00:08:36,542 --> 00:08:39,442
+and create pages around what people
+are actually searching for.
+
+165
+00:08:40,142 --> 00:08:47,242
+And if you want to try paid ads, you can draft campaigns for Google,
+YouTube, Facebook, and Instagram, all from the same chat.
+
+166
+00:08:48,042 --> 00:08:50,942
+You review everything before any money gets spent.
+
+167
+00:08:51,542 --> 00:08:55,841
+Check out the link in the video description
+to try Lovable's growth tools for yourself.
+
+168
+00:08:56,542 --> 00:08:57,341
+Now back to the video.
+
+169
+00:08:57,879 --> 00:08:59,879
+And your prototyping process is...
+
+170
+00:08:59,879 --> 00:09:03,080
+I imagine you probably use Duet a lot more on your phone than on desktop,
+
+171
+00:09:03,080 --> 00:09:07,560
+or I guess it depends. Yeah. I think for this podcast, I'm using the web app.
+
+172
+00:09:07,559 --> 00:09:10,000
+Obviously I use... So we also launched a Mac app.
+
+173
+00:09:10,000 --> 00:09:14,000
+And when I'm at work, I use the Mac app. When I'm at my desk, I use the Mac app.
+
+174
+00:09:14,000 --> 00:09:18,360
+But I think I've seen you do a lot of videos and also talk about it on your Twitter,
+
+175
+00:09:18,360 --> 00:09:21,379
+about how you're in between parenting and doing other things,
+
+176
+00:09:21,379 --> 00:09:24,139
+and you're just brain dumping your thoughts. That's pretty much how I do it too.
+
+177
+00:09:24,139 --> 00:09:26,919
+It's like, I am talking to Duet all the time.
+
+178
+00:09:26,919 --> 00:09:30,899
+And especially at night, when I have things to just take off my head,
+
+179
+00:09:30,899 --> 00:09:33,639
+I'll do a quick brain dump. And then in the morning,
+
+180
+00:09:33,639 --> 00:09:35,919
+I'll wake up again and I'll do another brain dump.
+
+181
+00:09:35,919 --> 00:09:40,539
+And the unique thing about Claude Duet versus other offerings in the market is we
+
+182
+00:09:40,539 --> 00:09:43,039
+actually have a morning digest built in by default.
+
+183
+00:09:43,039 --> 00:09:44,779
+So everyone gets a morning digest.
+
+184
+00:09:44,779 --> 00:09:47,699
+And I'm happy to talk about how the morning digest is built too.
+
+185
+00:09:47,700 --> 00:09:51,800
+But with the morning digest, a key thing we've been hill climbing and eval-ing on is
+
+186
+00:09:51,799 --> 00:09:53,899
+just prioritization and taste and judgment.
+
+187
+00:09:53,899 --> 00:09:58,199
+And because Opus 5.5 is at the heart of Claude Duet,
+
+188
+00:09:58,200 --> 00:10:01,000
+the judgment really shines through in the morning digest.
+
+189
+00:10:01,000 --> 00:10:03,419
+Because like I said, at the start of the call,
+
+190
+00:10:03,419 --> 00:10:07,719
+I literally have 400 notifications and 15 projects going on at one time.
+
+191
+00:10:07,720 --> 00:10:12,440
+But the morning digest cuts it to four things or five things. And that's amazing.
+
+192
+00:10:12,440 --> 00:10:15,560
+And to be honest, it wasn't there when we started out.
+
+193
+00:10:15,559 --> 00:10:20,239
+But over the last few weeks, the prioritization and judgment of getting it down to
+
+194
+00:10:20,240 --> 00:10:22,779
+the top four or five things has been super helpful,
+
+195
+00:10:22,779 --> 00:10:25,819
+because then I know what I need to focus on for that day.
+
+196
+00:10:25,820 --> 00:10:29,520
+And if those top four or five things are not mapping how I see it in my head,
+
+197
+00:10:29,519 --> 00:10:32,939
+because I have more context than agents, obviously, but I can correct it,
+
+198
+00:10:32,940 --> 00:10:35,160
+I can steer it. And I'll often say like, hey,
+
+199
+00:10:35,159 --> 00:10:37,659
+that's not a priority or that task is already completed.
+
+200
+00:10:37,659 --> 00:10:38,899
+Actually, this is a higher priority.
+
+201
+00:10:38,899 --> 00:10:40,740
+And then the next day it gets better and better.
+
+202
+00:10:40,740 --> 00:10:43,639
+So to me, talking to it, looking at the morning digest,
+
+203
+00:10:43,639 --> 00:10:46,840
+and then looking at the nudges throughout the day has been super helpful.
+
+204
+00:10:46,840 --> 00:10:52,480
+Yeah, I built a custom morning digest thing using skills and Claude Code that just
+
+205
+00:10:52,480 --> 00:10:56,259
+looks at email and Slack and everything and tries to get me like the top five
+
+206
+00:10:56,259 --> 00:10:59,700
+things, and then drafts emails for me to reply to and stuff.
+
+207
+00:10:59,700 --> 00:11:01,620
+But yeah, I should give Duet another try.
+
+208
+00:11:01,620 --> 00:11:03,799
+I think you probably improved the product a lot.
+
+209
+00:11:03,799 --> 00:11:08,319
+So yeah, I think this was honestly one of the biggest pain points, which is,
+
+210
+00:11:08,320 --> 00:11:11,700
+and it's important like the people building Duet are using it to
+
+211
+00:11:11,700 --> 00:11:15,879
+then build the product again. So for me, I just use it as my daily driver now.
+
+212
+00:11:15,879 --> 00:11:19,899
+And if the morning digest feels off, I then work with the team to improve it.
+
+213
+00:11:19,899 --> 00:11:24,600
+We have the right emails on it, but I will say prioritization is a hard problem to
+
+214
+00:11:24,600 --> 00:11:27,379
+solve, and it's hard to get it right for every single person.
+
+215
+00:11:27,379 --> 00:11:30,299
+And that's something that we worked incredibly hard on for the last two weeks,
+
+216
+00:11:30,299 --> 00:11:35,039
+just improving the signal to noise ratio, which is like out of 50 things going on
+
+217
+00:11:35,039 --> 00:11:37,480
+for you, what are the five things that really need your attention?
+
+218
+00:11:37,480 --> 00:11:40,019
+But also the other thing is like figuring out where Duet can actually
+
+219
+00:11:40,019 --> 00:11:42,639
+take on work for you. Because if you get an email, Peter,
+
+220
+00:11:42,639 --> 00:11:46,819
+where it's like you can actually take care of it yourself and Duet's not adding much
+
+221
+00:11:46,820 --> 00:11:48,920
+value, I'd rather not ping you about it.
+
+222
+00:11:48,919 --> 00:11:51,740
+Because you probably have already seen it, you already know what to do next.
+
+223
+00:11:51,740 --> 00:11:56,159
+So ideally it's things that are multi-step, more complex,
+
+224
+00:11:56,159 --> 00:11:58,219
+stitching context together across multiple connectors,
+
+225
+00:11:58,220 --> 00:12:00,960
+which really is where I think Duet can shine.
+
+226
+00:12:00,960 --> 00:12:04,740
+And tuning that and tweaking that has been something that's been a key focus for us.
+
+227
+00:12:04,740 --> 00:12:06,980
+Super interesting. Yeah, we should take your time more later.
+
+228
+00:12:06,980 --> 00:12:09,440
+But do you have another use case you want to show us?
+
+229
+00:12:09,440 --> 00:12:12,420
+Yeah, I mean, so prototyping is a big one that I do.
+
+230
+00:12:12,419 --> 00:12:15,279
+And then Duet sentiment is another one that I do,
+
+231
+00:12:15,279 --> 00:12:18,480
+which is I basically just have a cron job in there and I've given it
+
+232
+00:12:18,480 --> 00:12:21,680
+a goal and objective. I give each of these channels a big goal and objective.
+
+233
+00:12:21,679 --> 00:12:26,679
+And I say, okay, what is the sentiment today on all social platforms, blog posts,
+
+234
+00:12:26,679 --> 00:12:29,799
+press, and it gives me a nice digest of what's happening in there.
+
+235
+00:12:29,799 --> 00:12:31,419
+That's another one I look at.
+
+236
+00:12:31,419 --> 00:12:35,919
+And then I get a lot of emails and these are people who are using Duet.
+
+237
+00:12:35,919 --> 00:12:39,360
+So you can see this channel here, which is user research, churned sentiment,
+
+238
+00:12:39,360 --> 00:12:43,200
+but essentially I constantly email users of Duet,
+
+239
+00:12:43,200 --> 00:12:47,220
+both who are loving the product and also who are not liking it and have churned.
+
+240
+00:12:47,220 --> 00:12:50,440
+And what this channel does for me is it stays on top of those emails.
+
+241
+00:12:50,440 --> 00:12:52,600
+And this is actually something we put on the launch video last week too.
+
+242
+00:12:52,600 --> 00:12:56,259
+It's actually a real life use case, which is Duet will then go ahead and schedule
+
+243
+00:12:56,259 --> 00:13:00,559
+user interviews for me. And that is something that helps me stay on top of what's
+
+244
+00:13:00,559 --> 00:13:03,139
+happening in the product. It keeps a pulse on the product.
+
+245
+00:13:03,139 --> 00:13:06,080
+There's a dogfooding channel, obviously. I just dogfood a lot of features.
+
+246
+00:13:06,080 --> 00:13:08,820
+And then I complain about a lot of things in there.
+
+247
+00:13:08,820 --> 00:13:11,620
+And then this gets routed to a Slack channel with the team.
+
+248
+00:13:11,620 --> 00:13:13,600
+So I have like that full setup automated.
+
+249
+00:13:13,600 --> 00:13:16,379
+And then I would say you can have projects here too.
+
+250
+00:13:16,379 --> 00:13:20,259
+This is something that we launched recently. It's fully integrated.
+
+251
+00:13:20,259 --> 00:13:24,319
+So if you use Claude Code projects, it also shows up on the left rail here.
+
+252
+00:13:24,320 --> 00:13:27,420
+And then we also have Claude Code sessions.
+
+253
+00:13:27,419 --> 00:13:31,759
+So you can hook up a lot of things in the left rail and basically have multiple use
+
+254
+00:13:31,759 --> 00:13:33,039
+cases here in the left rail.
+
+255
+00:13:33,039 --> 00:13:35,500
+I'm really curious, let's talk about prototype a little bit more.
+
+256
+00:13:35,500 --> 00:13:38,779
+So I'm curious, when you prototype with Duet versus when you
+
+257
+00:13:38,779 --> 00:13:39,879
+start bringing the team, right?
+
+258
+00:13:39,879 --> 00:13:44,480
+So for example, that connector page that you prototype with Duet and you open a PR
+
+259
+00:13:44,480 --> 00:13:47,320
+and do you talk to the team or
+
+260
+00:13:47,320 --> 00:13:49,140
+do you just ship in the product or do you kind of go back and forth with
+
+261
+00:13:49,139 --> 00:13:51,580
+the team a little bit? Yeah, it's a good question.
+
+262
+00:13:51,580 --> 00:13:57,840
+I mean, I personally think that the collaboration of a PM job is not going anywhere.
+
+263
+00:13:57,840 --> 00:14:00,220
+It's very important to collaborate.
+
+264
+00:14:00,220 --> 00:14:04,100
+And what's different this time is that you can take an idea further,
+
+265
+00:14:04,100 --> 00:14:08,120
+which is what I believe is so powerful and empowering about all these AI tools that
+
+266
+00:14:08,120 --> 00:14:11,799
+have come out. And to me, initially it would have been a Slack message saying, "Hey,
+
+267
+00:14:11,799 --> 00:14:15,359
+I think the connector directory doesn't exist. We need to make it come to life."
+
+268
+00:14:15,360 --> 00:14:18,519
+Someone looking at it, designing in a Figma file and then working with an engineer
+
+269
+00:14:18,519 --> 00:14:20,799
+to do it. That would have taken like days or weeks in my mind.
+
+270
+00:14:20,799 --> 00:14:23,399
+Now it's like literally I'm on the go. I'm getting a coffee.
+
+271
+00:14:23,399 --> 00:14:25,799
+I just commute and tell it what's in my mind.
+
+272
+00:14:25,799 --> 00:14:28,299
+I also specify what I want in the design file.
+
+273
+00:14:28,299 --> 00:14:30,379
+I think as you can imagine, there's a lot of AI slop,
+
+274
+00:14:30,379 --> 00:14:33,799
+but telling Duet what specifically I want in the output is super helpful.
+
+275
+00:14:33,799 --> 00:14:35,779
+So it can put it on a canvas and give me variants.
+
+276
+00:14:35,779 --> 00:14:39,659
+And then what I did specifically in that case was I sent it to one of my design
+
+277
+00:14:39,659 --> 00:14:45,120
+engineers who was both a mobile engineer and a designer and got his thoughts on it
+
+278
+00:14:45,120 --> 00:14:48,560
+and said, "What do you think of this?" And he made a few tweaks obviously.
+
+279
+00:14:48,559 --> 00:14:50,429
+And after that we shipped the PR together.
+
+280
+00:14:50,429 --> 00:14:52,759
+So it's two people basically working on it.
+
+281
+00:14:52,759 --> 00:14:54,679
+And in some cases it might be three or four people,
+
+282
+00:14:54,679 --> 00:14:57,879
+but it's a very small team that can move things very quickly.
+
+283
+00:14:57,879 --> 00:15:00,840
+And are you spending more time now in Duet than even Slack?
+
+284
+00:15:00,840 --> 00:15:04,620
+Do you kind of just get Duet to orchestrate Slack to talk to your team?
+
+285
+00:15:04,620 --> 00:15:08,600
+I have heard that. Believe it or not, I've heard that from so many people where they
+
+286
+00:15:08,600 --> 00:15:12,560
+don't open their email or Slack at all. And they just go through Duet.
+
+287
+00:15:12,559 --> 00:15:16,539
+And it's massive. For me, the biggest thing is just this peace of mind because
+
+288
+00:15:16,539 --> 00:15:20,719
+people are constantly addicted to opening Slack and then getting anxious and then
+
+289
+00:15:20,720 --> 00:15:22,639
+stressed about the number of notifications.
+
+290
+00:15:22,639 --> 00:15:27,799
+But I think Mike Krieger also had, when I was interviewing him a couple months ago
+
+291
+00:15:27,799 --> 00:15:30,939
+as part of the research preview, he basically doesn't like to open
+
+292
+00:15:30,940 --> 00:15:35,720
+Slack on the weekends. And he has Duet just monitoring his Slack channels and
+
+293
+00:15:35,720 --> 00:15:38,320
+telling him only about the most urgent thing that needs his
+
+294
+00:15:38,320 --> 00:15:41,740
+attention on the weekend. So yeah, many people including me just do that.
+
+295
+00:15:41,740 --> 00:15:45,019
+And that just allows you to be more present, I feel, both at work and at home.
+
+296
+00:15:45,019 --> 00:15:46,179
+Yeah, because Slack is overwhelming, right?
+
+297
+00:15:46,179 --> 00:15:48,599
+You have 20 unread channels or 30 or whatever.
+
+298
+00:15:48,600 --> 00:15:52,040
+And Duet, if it gives you a prioritized list of things to do, it feels much better.
+
+299
+00:15:52,039 --> 00:15:55,379
+It feels much more calming. It is that peace of mind in my mind,
+
+300
+00:15:55,379 --> 00:15:57,080
+which is the biggest differentiator.
+
+301
+00:15:57,080 --> 00:16:00,240
+And when people ask me, you obviously know the jobs-to-be-done framework.
+
+302
+00:16:00,240 --> 00:16:02,700
+In my mind, there's the functional jobs to be done.
+
+303
+00:16:02,700 --> 00:16:05,820
+But what I'm more excited about is the emotional and social jobs of
+
+304
+00:16:05,820 --> 00:16:08,800
+what Duet can do. And to me, what I hear from people is obviously
+
+305
+00:16:08,799 --> 00:16:12,039
+people get time back. And we're seeing that both in the data and
+
+306
+00:16:12,039 --> 00:16:14,259
+in the user research. People are getting 40, 50,
+
+307
+00:16:14,259 --> 00:16:16,759
+60 hours back just working with Duet.
+
+308
+00:16:16,759 --> 00:16:22,000
+But then the other thing is that they're able to do things that they love doing as
+
+309
+00:16:22,000 --> 00:16:26,179
+part of the job. Like a technical recruiter inside Anthropic basically has automated
+
+310
+00:16:26,179 --> 00:16:31,299
+a lot of their other drudgery work and admin work and paperwork with Duet.
+
+311
+00:16:31,299 --> 00:16:34,699
+And what they say is like, they can actually focus on the candidate experience,
+
+312
+00:16:34,700 --> 00:16:37,340
+which is really important. So whatever job you take,
+
+313
+00:16:37,340 --> 00:16:43,480
+I think the emotional and the potential aspect of unlocking what people can
+
+314
+00:16:43,480 --> 00:16:44,920
+do is what I'm more excited about.
+
+315
+00:16:44,919 --> 00:16:47,099
+Even in my case, I feel like I was thinking about this,
+
+316
+00:16:47,100 --> 00:16:48,320
+preparing for this interview a little bit.
+
+317
+00:16:48,320 --> 00:16:50,480
+And I was like, the biggest unlock for me has been,
+
+318
+00:16:50,480 --> 00:16:54,120
+I'm sure you felt this when you were a PM, but you feel like you can do a lot more,
+
+319
+00:16:54,120 --> 00:16:57,360
+but either you didn't have the time or you don't have the tools or the capabilities
+
+320
+00:16:57,360 --> 00:17:00,360
+to do it. And for the first time, I feel like with these proactive agents,
+
+321
+00:17:00,360 --> 00:17:03,139
+I can actually do a lot more that I always wanted to do.
+
+322
+00:17:03,139 --> 00:17:07,240
+So it feels like you're getting closer to your true potential and you can take on a
+
+323
+00:17:07,240 --> 00:17:11,180
+lot more of what felt intimidating before, or you didn't have the time for it.
+
+324
+00:17:11,180 --> 00:17:15,700
+And I think helping people reach that full potential is so massive.
+
+325
+00:17:15,700 --> 00:17:17,799
+I think you can see that on people's faces.
+
+326
+00:17:17,799 --> 00:17:20,859
+And to me, bringing that joy to people's life through Duet is what
+
+327
+00:17:20,859 --> 00:17:23,279
+I'm most excited about. Yeah, when I was a PM,
+
+328
+00:17:23,279 --> 00:17:25,220
+obviously the biggest complaint I had was just having a lot of meetings,
+
+329
+00:17:25,220 --> 00:17:28,620
+couldn't do the actual work, but now with Duet and all the stuff that you guys
+
+330
+00:17:28,619 --> 00:17:31,939
+shipped for Claude meetings, I imagine you guys are actually making designs and
+
+331
+00:17:31,940 --> 00:17:35,900
+producing work in the meeting itself, right? So that's probably a lot more.
+
+332
+00:17:35,900 --> 00:17:38,940
+And what will happen is, I'll give you an example, last week.
+
+333
+00:17:38,940 --> 00:17:41,920
+So this was something that, because Claude meetings also came out recently and
+
+334
+00:17:41,920 --> 00:17:45,259
+because Claude Duet is supposed to be this global orchestrator on top of all the
+
+335
+00:17:45,259 --> 00:17:48,259
+Claude products, we hadn't stitched together Claude meetings into
+
+336
+00:17:48,259 --> 00:17:49,859
+Claude Duet only until recently.
+
+337
+00:17:49,859 --> 00:17:52,939
+But when that happened, a magic moment happened for me where literally
+
+338
+00:17:52,940 --> 00:17:55,680
+I wrapped up a meeting. There were two action items in the meeting.
+
+339
+00:17:55,680 --> 00:17:58,500
+Claude Duet picked it up from the Claude meeting notes and then told me,
+
+340
+00:17:58,500 --> 00:18:00,779
+"Here are the notes that I've drafted for you. Here are the next action items.
+
+341
+00:18:00,779 --> 00:18:04,779
+It's ready to send." And to me, that was amazing because as you know, as a PM,
+
+342
+00:18:04,779 --> 00:18:06,599
+you're jumping from one meeting to another meeting.
+
+343
+00:18:06,599 --> 00:18:09,759
+And then you get home, in my case, and I'm sure you have kids too,
+
+344
+00:18:09,759 --> 00:18:11,440
+it's like you get home, you're with kids.
+
+345
+00:18:11,440 --> 00:18:12,980
+And then after kids go to bed, you're like, "Oh,
+
+346
+00:18:12,980 --> 00:18:14,519
+I got to get through all my action items."
+
+347
+00:18:14,519 --> 00:18:17,059
+But in this case, what was awesome is it was already done, right?
+
+348
+00:18:17,059 --> 00:18:20,359
+So I got home and I didn't have to think about it. And that is incredible, right?
+
+349
+00:18:20,359 --> 00:18:23,059
+But these things add up because that was just one example.
+
+350
+00:18:23,059 --> 00:18:25,119
+But if you added across so many meetings to your point,
+
+351
+00:18:25,119 --> 00:18:28,299
+it just frees up so much time and more importantly, it frees up the mental load.
+
+352
+00:18:28,299 --> 00:18:32,680
+Yeah. Okay. So let's go back to the beginning a little bit. I'm really curious.
+
+353
+00:18:32,680 --> 00:18:35,220
+The first question that a PM should answer is like, who is your customer, right?
+
+354
+00:18:35,220 --> 00:18:39,180
+I'm really curious why you decided to focus Duet on professionals and business
+
+355
+00:18:39,180 --> 00:18:43,320
+owners instead of just a mass market or like some other target audience. Yeah.
+
+356
+00:18:43,319 --> 00:18:48,359
+It's a good question. The proactive personal agent market is moving so rapidly.
+
+357
+00:18:48,359 --> 00:18:51,079
+I think you've tried almost every other tool out there.
+
+358
+00:18:51,079 --> 00:18:52,960
+And I would say there are a couple of things.
+
+359
+00:18:52,960 --> 00:18:57,039
+One is from a strategy standpoint, just knowing what you're really good at.
+
+360
+00:18:57,039 --> 00:18:59,019
+And then also what people are coming to Claude for.
+
+361
+00:18:59,019 --> 00:19:03,099
+When you look at what people are coming to Claude for, it's mostly work-related,
+
+362
+00:19:03,099 --> 00:19:07,519
+it's running a business. And this could be both as a solopreneur, as a founder,
+
+363
+00:19:07,519 --> 00:19:09,220
+entrepreneur, it could be a small business owner,
+
+364
+00:19:09,220 --> 00:19:12,400
+it could be someone working at a startup or an enterprise.
+
+365
+00:19:12,400 --> 00:19:17,360
+So looking at that behavior and data, it became clear to us that, hey,
+
+366
+00:19:17,359 --> 00:19:21,199
+if there's one area where we can really deliver the most value to our users,
+
+367
+00:19:21,200 --> 00:19:26,220
+it's by starting at work. Now, that being said, without giving exact data,
+
+368
+00:19:26,220 --> 00:19:30,740
+there is a very sizable chunk of Duet users who are using it for personal use cases.
+
+369
+00:19:30,740 --> 00:19:34,599
+And that is great. We're not going to shy away from that.
+
+370
+00:19:34,599 --> 00:19:36,379
+We're going to support all those use cases.
+
+371
+00:19:36,380 --> 00:19:39,420
+But I do feel like there's this, even in the past,
+
+372
+00:19:39,420 --> 00:19:42,620
+when I've worked on zero to one products, which has been most of my career,
+
+373
+00:19:42,619 --> 00:19:47,399
+only zero to one building is I try to avoid being something for everyone versus
+
+374
+00:19:47,400 --> 00:19:49,759
+trying to be everything for someone.
+
+375
+00:19:49,759 --> 00:19:53,200
+And I think that's really important because we could have built something where it's
+
+376
+00:19:53,200 --> 00:19:56,840
+like, hey, Duet is for consumer and for knowledge work and
+
+377
+00:19:56,839 --> 00:20:00,579
+for small business owners. But then you end up with a very muddied up product.
+
+378
+00:20:00,579 --> 00:20:05,000
+And being very opinionated on that was so important for the team because it helped
+
+379
+00:20:05,000 --> 00:20:09,819
+us make key decisions and get the product out in the right timeframe,
+
+380
+00:20:09,819 --> 00:20:11,259
+which allowed us to learn to be honest.
+
+381
+00:20:11,259 --> 00:20:13,379
+So one, looking at what people come to Claude for.
+
+382
+00:20:13,380 --> 00:20:17,580
+Second, just being opinionated about where can we really differentiate and shine.
+
+383
+00:20:17,579 --> 00:20:21,500
+And then the other thing is how do we just make it better for what people do in
+
+384
+00:20:21,500 --> 00:20:24,599
+their day to day? So I think most of the time is spent at,
+
+385
+00:20:24,599 --> 00:20:27,039
+like we were talking about at your desk or in meetings,
+
+386
+00:20:27,039 --> 00:20:30,579
+and Duet can really make a big difference there. That's a huge unlock in my mind.
+
+387
+00:20:30,579 --> 00:20:34,039
+So starting there with value creation was the highest focus for us.
+
+388
+00:20:34,039 --> 00:20:36,420
+And do you have a lot of users who are not like you and me,
+
+389
+00:20:36,420 --> 00:20:39,100
+who are actually blue collar workers or small business owners who
+
+390
+00:20:39,099 --> 00:20:43,240
+are kind of running around? They don't have a computer with them all the time?
+
+391
+00:20:43,240 --> 00:20:46,079
+Give me some other unique use cases that you're seeing. Yeah.
+
+392
+00:20:46,079 --> 00:20:50,019
+I mean, so in research preview, leading up to research preview,
+
+393
+00:20:50,019 --> 00:20:54,160
+we obviously had a mobile app and we had a web app and we did not have
+
+394
+00:20:54,160 --> 00:20:58,700
+a Mac app back then. When we started onboarding the early access program,
+
+395
+00:20:58,700 --> 00:21:01,660
+a lot of people were using it on the mobile app and they did not know
+
+396
+00:21:01,660 --> 00:21:04,880
+there was a web app. And so it took us a lot of time to educate them that there's a
+
+397
+00:21:04,880 --> 00:21:08,480
+web app, but for a long period, basically people were just using it on mobile and
+
+398
+00:21:08,480 --> 00:21:10,360
+they thought that the web app doesn't even exist.
+
+399
+00:21:10,359 --> 00:21:13,619
+So that was a great learning period for us because most of the usage ended up coming
+
+400
+00:21:13,619 --> 00:21:15,299
+from mobile in the early days.
+
+401
+00:21:15,299 --> 00:21:18,720
+And I specifically remember talking to a small business owner, two of them,
+
+402
+00:21:18,720 --> 00:21:19,860
+actually, I'll give you an example.
+
+403
+00:21:19,859 --> 00:21:25,359
+One is who runs a chain of restaurants and he has 12 restaurants and he basically
+
+404
+00:21:25,359 --> 00:21:30,019
+was running his entire restaurant business through Claude Duet and in his channels,
+
+405
+00:21:30,019 --> 00:21:33,920
+he had every department set up, right? Marketing, finance, accounting.
+
+406
+00:21:33,920 --> 00:21:38,200
+And then he gave us more feedback on how he would like to bring in his entire team
+
+407
+00:21:38,200 --> 00:21:41,480
+into those channels. So make it more collaborative and multiplayer, right?
+
+408
+00:21:41,480 --> 00:21:44,420
+And that was great feedback because then he wants to onboard his entire small
+
+409
+00:21:44,420 --> 00:21:48,240
+business team onto it. And then the other one that he said was that using Claude
+
+410
+00:21:48,240 --> 00:21:51,339
+Duet, it does feel like he is now six months ahead of his team.
+
+411
+00:21:51,339 --> 00:21:54,480
+And he was feeling the burden of like, how do I bring my team along now?
+
+412
+00:21:54,480 --> 00:21:58,220
+Because these agents have made my life so much better to run a restaurant, right?
+
+413
+00:21:58,220 --> 00:22:02,100
+But then the other one was a small business owner who runs a photography business
+
+414
+00:22:02,099 --> 00:22:06,279
+and he was basically trying to get more leads and customers and Duet was just
+
+415
+00:22:06,279 --> 00:22:11,379
+automating that for him. So booking and finding leads in the area for birthdays,
+
+416
+00:22:11,380 --> 00:22:14,480
+weddings, all of that was happening through Duet and just freed up all his time.
+
+417
+00:22:14,799 --> 00:22:18,740
+And I think the simplicity and approachability of the fact that it's a messaging
+
+418
+00:22:18,740 --> 00:22:23,099
+form factor has been a huge unlock for people who are not AI native.
+
+419
+00:22:23,099 --> 00:22:24,199
+You know that classic saying, right?
+
+420
+00:22:24,200 --> 00:22:26,700
+The future is here, but it's not evenly distributed.
+
+421
+00:22:26,700 --> 00:22:30,460
+That's how I feel about these proactive personal agents is like, for the first time,
+
+422
+00:22:30,460 --> 00:22:34,200
+I feel people are going to feel like that Claude Code moment that engineers felt,
+
+423
+00:22:34,200 --> 00:22:37,140
+but in their day-to-day life or knowledge work or small businesses
+
+424
+00:22:37,140 --> 00:22:38,340
+or even their personal life.
+
+425
+00:22:38,339 --> 00:22:42,939
+And the fact that you can just talk to it like you're messaging a family member or a
+
+426
+00:22:42,940 --> 00:22:46,100
+friend is huge. And people don't know that they're working with agents,
+
+427
+00:22:46,099 --> 00:22:49,919
+but they're actually spinning up all these agentic multi-step complex tasks and
+
+428
+00:22:49,920 --> 00:22:51,840
+getting things done, which is a huge unlock.
+
+429
+00:22:51,839 --> 00:22:54,939
+So I think there are like billions of people who could benefit from this. Yeah.
+
+430
+00:22:54,940 --> 00:22:56,799
+I think that's kind of the emotional response you want to get
+
+431
+00:22:56,799 --> 00:22:58,500
+from these personal agents. You want to be like,
+
+432
+00:22:58,500 --> 00:23:01,420
+this is like a really capable person that really gets me and get like a shit ton of
+
+433
+00:23:01,420 --> 00:23:05,000
+stuff done, right? Or like it's like a team of people who really gets me.
+
+434
+00:23:05,000 --> 00:23:09,380
+And to me, I think the big thing is the more you can anticipate the better,
+
+435
+00:23:09,380 --> 00:23:13,420
+but that anticipation is such a hard product problem to solve for,
+
+436
+00:23:13,420 --> 00:23:17,820
+especially at work. I have worked on consumer products and consumer
+
+437
+00:23:17,819 --> 00:23:21,019
+agents in the past. I'm happy to talk about my past before Anthropic,
+
+438
+00:23:21,019 --> 00:23:26,059
+but in your consumer life, I wouldn't say you have a lot going on because you might
+
+439
+00:23:26,059 --> 00:23:29,220
+have a few things going on here and there. You've got school emails for your kids.
+
+440
+00:23:29,220 --> 00:23:33,319
+You've got maybe a home project or a trip coming up.
+
+441
+00:23:33,319 --> 00:23:38,679
+So the juggling is not as complex as it is at work like we were talking about.
+
+442
+00:23:38,680 --> 00:23:42,480
+You probably have a lot more going on at work in Slack and Microsoft Teams and Gmail
+
+443
+00:23:42,480 --> 00:23:45,900
+and a bunch of other stuff. And then sifting through all of that and anticipating
+
+444
+00:23:45,900 --> 00:23:49,880
+what needs your attention right now is, in my mind, the hard problem. Yeah.
+
+445
+00:23:49,880 --> 00:23:52,920
+Let's talk about that a little bit more. So you said the daily brief.
+
+446
+00:23:52,920 --> 00:23:57,160
+Without sharing too much, how do you evaluate what is a priority to the person and
+
+447
+00:23:57,160 --> 00:24:02,120
+what is not? And maybe give an example of an eval or something that you run. Because
+
+448
+00:24:02,119 --> 00:24:05,619
+I've used personal agents that were too proactive.
+
+449
+00:24:05,619 --> 00:24:08,419
+They kept on pinging me for random stuff and I just got tired of it.
+
+450
+00:24:08,420 --> 00:24:10,320
+And to be fair, we've been through that too.
+
+451
+00:24:10,319 --> 00:24:14,960
+I would say Duet was annoying at certain phases of the product development phase
+
+452
+00:24:14,960 --> 00:24:18,180
+when we were leading up to research preview. There are two common pitfalls there.
+
+453
+00:24:18,180 --> 00:24:21,680
+One is I really believe when it comes to building personal proactive agents,
+
+454
+00:24:21,680 --> 00:24:24,620
+it's about trust. And the trust obviously comes from safety,
+
+455
+00:24:24,619 --> 00:24:28,759
+which is paramount to Claude Duet. The model is very safe.
+
+456
+00:24:28,759 --> 00:24:30,279
+The harness is built to be very safe.
+
+457
+00:24:30,279 --> 00:24:34,839
+So we have a lot of evals around just safeguards and safety with especially prompt
+
+458
+00:24:34,839 --> 00:24:38,079
+injection defenses and also making sure your sensitive
+
+459
+00:24:38,079 --> 00:24:39,000
+information doesn't get leaked.
+
+460
+00:24:39,000 --> 00:24:42,519
+That's really, really important for a personal agent. So that's one, I would say.
+
+461
+00:24:42,519 --> 00:24:45,740
+The other aspect of trust is are you bringing the right stuff to me
+
+462
+00:24:45,740 --> 00:24:49,519
+at the right time? And are you noisy or are you proactive with the right judgment?
+
+463
+00:24:49,519 --> 00:24:54,119
+And to me, the first step we had to do was build an eval around prioritization.
+
+464
+00:24:54,119 --> 00:24:55,239
+Given
+
+465
+00:24:55,900 --> 00:24:59,800
+50 to 100 tasks going on for a certain user, are you able to identify
+
+466
+00:24:59,799 --> 00:25:03,899
+the top five or 10? And then having the team actually do side-by-sides and actually
+
+467
+00:25:03,900 --> 00:25:06,840
+look at what the outputs look like and ranking their own use
+
+468
+00:25:06,839 --> 00:25:09,139
+cases was really important. And then you scale it from the team
+
+469
+00:25:09,140 --> 00:25:10,700
+to more external testers too.
+
+470
+00:25:10,700 --> 00:25:13,840
+But getting prioritization right was probably the most important thing so that we
+
+471
+00:25:13,839 --> 00:25:15,659
+can show you the top five things that matter.
+
+472
+00:25:15,660 --> 00:25:19,840
+The other one that was important from a product building standpoint was are you
+
+473
+00:25:19,839 --> 00:25:24,359
+bringing work which I already know about and you haven't done anything about it?
+
+474
+00:25:24,359 --> 00:25:27,219
+Or actually, are you taking the next step to move the task forward?
+
+475
+00:25:27,220 --> 00:25:30,220
+Because oftentimes what was happening with Duet was there were three things that
+
+476
+00:25:30,220 --> 00:25:33,240
+were lying in my Slack or email and you notified me about it,
+
+477
+00:25:33,240 --> 00:25:37,400
+but that sounds like an intern who's just letting me know what I need to do.
+
+478
+00:25:37,400 --> 00:25:39,180
+The question is actually, did you notice that?
+
+479
+00:25:39,180 --> 00:25:41,220
+And did you connect the dots with two other things?
+
+480
+00:25:41,220 --> 00:25:45,500
+And then did you draft a response that took that entire context into place and then
+
+481
+00:25:45,500 --> 00:25:49,680
+move the task forward? And in that case, you could have created a doc, a deck,
+
+482
+00:25:49,680 --> 00:25:53,039
+you could have created a PR, you could have created a Claude Design canvas.
+
+483
+00:25:53,039 --> 00:25:54,940
+And I think that's where we're pushing the next frontier,
+
+484
+00:25:54,940 --> 00:25:56,860
+which is when it comes to you in the morning digest,
+
+485
+00:25:56,859 --> 00:26:00,299
+it's not just telling you what's important, but it actually takes it 80%
+
+486
+00:26:00,299 --> 00:26:02,879
+of the way there. And I think that's where the big unlock will happen.
+
+487
+00:26:02,880 --> 00:26:08,200
+But even that to your question, Peter, is really hard because that can be very
+
+488
+00:26:08,200 --> 00:26:12,840
+subjective based on whether you're an executive, a manager, a director, or an IC.
+
+489
+00:26:12,839 --> 00:26:15,579
+And for different people, they want different levels of completeness.
+
+490
+00:26:15,579 --> 00:26:17,519
+And that's something that we're hill climbing on right now.
+
+491
+00:26:17,519 --> 00:26:19,359
+I think, first of all, I don't check my email anymore.
+
+492
+00:26:19,359 --> 00:26:24,099
+I don't go to Gmail anymore because I just rely on Claude and these AI agents too,
+
+493
+00:26:24,099 --> 00:26:26,819
+because they have way more context about what I care about than the email.
+
+494
+00:26:26,819 --> 00:26:30,240
+And then my bar is I don't actually want to automatically send
+
+495
+00:26:30,240 --> 00:26:31,819
+emails except for rare cases.
+
+496
+00:26:31,819 --> 00:26:35,819
+I just wanted to produce a really good draft in my voice that I can just make some
+
+497
+00:26:35,819 --> 00:26:39,079
+tweaks and hit send. That will save me a ton of time. Yeah.
+
+498
+00:26:39,079 --> 00:26:41,000
+By default, that's such a good point actually.
+
+499
+00:26:41,000 --> 00:26:44,019
+By default, Claude Duet will never send anything on your behalf.
+
+500
+00:26:44,019 --> 00:26:47,039
+You can have standing rules, which it will respect,
+
+501
+00:26:47,039 --> 00:26:50,319
+but when you onboard into Claude Duet, it will actually have a skill that learns
+
+502
+00:26:50,319 --> 00:26:52,579
+your writing style and it gets better over time.
+
+503
+00:26:52,579 --> 00:26:55,419
+But it'll always draft it and it'll be ready to send, but you have
+
+504
+00:26:55,420 --> 00:26:57,759
+to hit send, right? And that's really important.
+
+505
+00:26:57,759 --> 00:27:01,420
+I'm actually curious, what all do you use these different agents for?
+
+506
+00:27:01,420 --> 00:27:04,100
+How do you use it on a day-to-day basis?
+
+507
+00:27:04,099 --> 00:27:09,240
+So I run my little business and I have a channel that I use purely for customer
+
+508
+00:27:09,240 --> 00:27:13,640
+support, for example. People ask for refunds because my stuff is not good or people
+
+509
+00:27:13,640 --> 00:27:17,580
+ask for other things. And then it being able to use my email,
+
+510
+00:27:17,579 --> 00:27:22,139
+use browser use and everything to issue a refund for me just saves me a ton of time.
+
+511
+00:27:22,140 --> 00:27:24,100
+Super repetitive tasks, right?
+
+512
+00:27:24,099 --> 00:27:27,240
+I also have other agents that do research for me on what kind of videos are
+
+513
+00:27:27,240 --> 00:27:29,640
+trending, what kind of topics are doing well.
+
+514
+00:27:29,640 --> 00:27:32,240
+And then, yeah, I have my chief of staff.
+
+515
+00:27:32,240 --> 00:27:35,700
+I actually have a chief of staff that I use that helps me process email,
+
+516
+00:27:35,700 --> 00:27:39,660
+Slack and everything. And then I have another advisor that I use for longer term
+
+517
+00:27:39,660 --> 00:27:43,580
+advice, like what am I going to do with my life? So I have a thread. Yeah. So
+
+518
+00:27:43,579 --> 00:27:46,720
+I try to keep that separate from the chief of staff because it's
+
+519
+00:27:46,720 --> 00:27:50,660
+a longer term thing. Yeah. That's awesome. So it's kind of like a life coach? Yeah.
+
+520
+00:27:50,660 --> 00:27:51,740
+It's kind of like a life coach.
+
+521
+00:27:51,740 --> 00:27:55,220
+And then I have a document that I maintain about my goals.
+
+522
+00:27:55,220 --> 00:28:01,019
+And then whenever I'm feeling anxious, I go talk to it. Yeah. That's awesome.
+
+523
+00:28:01,019 --> 00:28:05,579
+I actually have a few personal use cases, which I can quickly flash to if you want.
+
+524
+00:28:05,579 --> 00:28:10,019
+Sure. And by the way, did you get your wife on Claude Duet? Yeah.
+
+525
+00:28:10,019 --> 00:28:15,160
+She is also on this product and we use it to manage things in our family,
+
+526
+00:28:15,160 --> 00:28:16,880
+which is what I was showing you right now.
+
+527
+00:28:16,880 --> 00:28:19,960
+I am actually excited about how you can make people collaborate.
+
+528
+00:28:19,960 --> 00:28:22,200
+And that's something that we're going to tackle next.
+
+529
+00:28:22,200 --> 00:28:23,960
+In this case, there are three big things I'm trying to do.
+
+530
+00:28:23,960 --> 00:28:25,319
+One is I have parents in India.
+
+531
+00:28:25,319 --> 00:28:30,919
+I would love to have them come visit us and spend time with my kids and do that.
+
+532
+00:28:30,920 --> 00:28:35,220
+So it's constantly monitoring flights for me and when is a good window
+
+533
+00:28:35,220 --> 00:28:38,620
+for them to come. So I have that one thing running every single day.
+
+534
+00:28:38,619 --> 00:28:43,279
+We're trying to get our backyard remodeled and figure out how do you project manage
+
+535
+00:28:43,279 --> 00:28:46,680
+an ADU, which is a lot of work because we have to do paperwork with the city.
+
+536
+00:28:46,680 --> 00:28:49,820
+So it's taking care of that for me. And then this was interesting.
+
+537
+00:28:49,819 --> 00:28:51,299
+We're planning a trip to Cabo.
+
+538
+00:28:51,839 --> 00:28:54,679
+And it was awesome that it flagged that I should probably check the
+
+539
+00:28:54,680 --> 00:28:56,400
+passport of my daughters. And like, this is awesome.
+
+540
+00:28:56,400 --> 00:28:59,720
+Like I would have never thought of that and I would have assumed that everything is
+
+541
+00:28:59,720 --> 00:29:02,779
+totally fine and we can just travel. But that was super helpful too.
+
+542
+00:29:02,779 --> 00:29:06,099
+And then today my older daughter is going to start going to kindergarten.
+
+543
+00:29:06,099 --> 00:29:09,099
+And for that, like it's trying to map out all the kindergarten deadlines.
+
+544
+00:29:09,099 --> 00:29:10,919
+It's going to tell me what schools to apply to,
+
+545
+00:29:10,920 --> 00:29:14,880
+which as you can imagine in the Bay Area is just a very time consuming process.
+
+546
+00:29:14,880 --> 00:29:17,820
+So you can see it's already taking care of like four big things for me,
+
+547
+00:29:17,819 --> 00:29:20,119
+which is really huge. And then these are things that my wife and I
+
+548
+00:29:20,119 --> 00:29:21,239
+talk about and collaborate about.
+
+549
+00:29:21,240 --> 00:29:24,099
+So I'm excited about how you can make this more multiplayer and
+
+550
+00:29:24,099 --> 00:29:26,119
+for families and parents. But even on the left side,
+
+551
+00:29:26,119 --> 00:29:29,179
+you can see obviously I have my personal email that it's managing.
+
+552
+00:29:29,180 --> 00:29:32,799
+I unfortunately had a health scare about two years ago.
+
+553
+00:29:32,799 --> 00:29:36,500
+I overcame the health scare, but I have a health channel because it's constantly
+
+554
+00:29:36,500 --> 00:29:39,859
+monitoring my tests, reports telling me when the next appointment is,
+
+555
+00:29:39,859 --> 00:29:42,299
+but it's also helping me find second opinions with doctors.
+
+556
+00:29:42,299 --> 00:29:45,879
+So it's completely managing. This is my health concierge, right? Which is huge.
+
+557
+00:29:45,880 --> 00:29:48,240
+And then I love to learn about parenting.
+
+558
+00:29:48,240 --> 00:29:53,099
+So this parenting channel actually will look at blogs and podcasts from some of the
+
+559
+00:29:53,099 --> 00:29:57,719
+best parenting experts. And then every morning it'll send me a digest
+
+560
+00:29:57,720 --> 00:30:00,539
+of key tips for parenting. And I just consume that on my commute.
+
+561
+00:30:00,539 --> 00:30:04,819
+So I do a lot of the personal stuff in Claude Duet too outside of work.
+
+562
+00:30:04,819 --> 00:30:07,980
+Obviously there's a lot more I do in my work situation,
+
+563
+00:30:07,980 --> 00:30:10,019
+which I couldn't show you because of sensitive information,
+
+564
+00:30:10,019 --> 00:30:14,240
+but I use it both for my work and my personal life every single day.
+
+565
+00:30:14,240 --> 00:30:17,380
+I have a feature request for you for personal stuff.
+
+566
+00:30:17,380 --> 00:30:19,720
+So my wife basically treats me like an agent.
+
+567
+00:30:19,720 --> 00:30:22,180
+Every morning she gives me like five random tasks to do.
+
+568
+00:30:22,180 --> 00:30:25,740
+And now she's using her agent to send me emails for my agent to process,
+
+569
+00:30:25,740 --> 00:30:29,779
+but there must be some way for her to just send it directly to my agent.
+
+570
+00:30:29,779 --> 00:30:32,079
+Don't send it to me. I love that.
+
+571
+00:30:32,079 --> 00:30:35,659
+It's definitely top of mind and it's come up both in the work and the personal
+
+572
+00:30:35,660 --> 00:30:37,940
+setting for us. So it's something we're working on. Awesome.
+
+573
+00:30:37,940 --> 00:30:42,480
+So I got to ask you this question though. There's been some skepticism about how...
+
+574
+00:30:42,480 --> 00:30:46,220
+People were confused, right? How is Claude Duet from Claude Projects?
+
+575
+00:30:46,220 --> 00:30:49,819
+Why is it even a separate interface from the whole Claude Code,
+
+576
+00:30:49,819 --> 00:30:52,659
+Claude Project thing? And I think Lydia put out a really good video,
+
+577
+00:30:52,660 --> 00:30:56,720
+but maybe you can summarize what you guys are thinking of here. Yeah.
+
+578
+00:30:56,720 --> 00:31:00,740
+The way we internally think about it is there are a few different things that people
+
+579
+00:31:00,740 --> 00:31:05,440
+are trying to do here. Claude Projects is also something that has one long running
+
+580
+00:31:05,440 --> 00:31:07,100
+message and a long running chat thread.
+
+581
+00:31:07,099 --> 00:31:09,699
+We think of Claude Projects as great for deep work.
+
+582
+00:31:09,700 --> 00:31:13,039
+When you're at your desk and you want to go deep in a certain topic or deep in a
+
+583
+00:31:13,039 --> 00:31:15,539
+certain project, projects ends up being really good.
+
+584
+00:31:15,539 --> 00:31:16,960
+You can have multiple projects, right?
+
+585
+00:31:16,960 --> 00:31:19,960
+That's what Lydia was explaining in her video too, is you can have projects,
+
+586
+00:31:19,960 --> 00:31:21,240
+you can have Claude Code sessions.
+
+587
+00:31:21,240 --> 00:31:24,620
+What happens then is that for anyone coming to Claude, it's like, okay,
+
+588
+00:31:24,619 --> 00:31:27,819
+do I go to this project or that project or do I go to that session?
+
+589
+00:31:27,819 --> 00:31:31,740
+And that's what Claude Duet solves is like, it's actually that go-to overall
+
+590
+00:31:31,740 --> 00:31:35,019
+orchestrator that sits on top of all Claude products where you can just go talk to
+
+591
+00:31:35,019 --> 00:31:37,920
+Claude Duet and it'll tell you that this is happening in that project and this is
+
+592
+00:31:37,920 --> 00:31:40,900
+happening in that Claude Code session and stitches it all together because it knows
+
+593
+00:31:40,900 --> 00:31:42,500
+all your context and all your priorities.
+
+594
+00:31:42,500 --> 00:31:45,619
+And I would say we're still early and there's a lot more to
+
+595
+00:31:45,619 --> 00:31:47,179
+be learned and experimented with.
+
+596
+00:31:47,180 --> 00:31:52,820
+But I will say that being a separate surface now has given us more real estate to
+
+597
+00:31:52,819 --> 00:31:57,319
+experiment, but also some people like it being a separate surface because it allows
+
+598
+00:31:57,319 --> 00:32:02,899
+them to set up these channels or set up tasks and play with the Make tab and
+
+599
+00:32:02,900 --> 00:32:04,660
+understand proactivity a lot better.
+
+600
+00:32:04,660 --> 00:32:06,259
+Versus if you try to put it in the Claude app,
+
+601
+00:32:06,259 --> 00:32:09,599
+you can imagine the proactivity and the notifications and a bunch of other things
+
+602
+00:32:09,599 --> 00:32:12,759
+getting lost in the noise. So there are pros and cons that we're evaluating all the
+
+603
+00:32:12,759 --> 00:32:17,319
+time, but I will say many people are liking Duet and want it to be a separate space,
+
+604
+00:32:17,319 --> 00:32:19,939
+but there are also a camp of people who like Duet and just want it
+
+605
+00:32:19,940 --> 00:32:23,000
+in the main Claude app. And that's something that we're working through right now.
+
+606
+00:32:23,000 --> 00:32:25,680
+Okay, yeah, I probably have this Venn diagram of people who only use Duet,
+
+607
+00:32:25,680 --> 00:32:27,860
+people who use both Claude Code and Duet, and people who use
+
+608
+00:32:27,859 --> 00:32:30,139
+Claude, Claude Code, right? It's like they all have different needs.
+
+609
+00:32:30,140 --> 00:32:31,860
+And all of them are trying to do different things, right?
+
+610
+00:32:31,859 --> 00:32:36,199
+I would say, like I said, some people are working heavily in projects for deep work,
+
+611
+00:32:36,200 --> 00:32:39,700
+which is great. Some are doing quick chats, some are doing Cowork,
+
+612
+00:32:39,700 --> 00:32:43,680
+some are doing artifacts. And the benefit of Claude Duet is like it sits on top of
+
+613
+00:32:43,680 --> 00:32:46,759
+all those four things. It can coordinate across projects, artifacts,
+
+614
+00:32:46,759 --> 00:32:50,519
+Claude Code sessions, chats, and it just keeps track of everything in one place.
+
+615
+00:32:50,519 --> 00:32:53,079
+And then the other thing is like Claude Duet is proactive and it
+
+616
+00:32:53,079 --> 00:32:56,740
+has a remote browser. That's the other two differentiators versus
+
+617
+00:32:56,740 --> 00:33:00,420
+the main Claude app is... Main Claude app is still very assistant reactive.
+
+618
+00:33:00,420 --> 00:33:03,820
+You go to it, Claude Duet is something that comes to you.
+
+619
+00:33:03,819 --> 00:33:06,480
+So the proactivity and the fact that Claude follows through and comes to
+
+620
+00:33:06,480 --> 00:33:09,519
+you is a big differentiator. But to your question, still a lot to do.
+
+621
+00:33:09,519 --> 00:33:12,339
+And we have to figure out whether it stays separate, whether it comes in,
+
+622
+00:33:12,339 --> 00:33:15,899
+and I think there's a lot more learning to be done there. Okay. Yeah.
+
+623
+00:33:15,900 --> 00:33:19,140
+So maybe like the framework right now is like for managing my life and my work,
+
+624
+00:33:19,140 --> 00:33:20,840
+it's like start at Claude Duet.
+
+625
+00:33:20,839 --> 00:33:24,179
+And if I want to go really focused for one hour on a specific project,
+
+626
+00:33:24,180 --> 00:33:26,840
+then maybe go into Claude Projects or...
+
+627
+00:33:26,839 --> 00:33:28,779
+That's what we're hearing from a lot of people.
+
+628
+00:33:28,779 --> 00:33:30,779
+And the same thing with Claude Code sessions too.
+
+629
+00:33:30,779 --> 00:33:34,059
+If you're deeply into Claude Code, then go deep into that.
+
+630
+00:33:34,059 --> 00:33:37,919
+But I think Lydia had a great video too last week where Lydia was constantly
+
+631
+00:33:37,920 --> 00:33:40,700
+coordinating multiple Claude Code sessions and projects and does
+
+632
+00:33:40,700 --> 00:33:44,840
+it all through Duet. And Duet is a good way to just orchestrate and keep on track of
+
+633
+00:33:44,839 --> 00:33:48,339
+everything that's happening. Okay. All right, dude, last question for you.
+
+634
+00:33:48,339 --> 00:33:50,319
+So you've been a PM for a very long time.
+
+635
+00:33:50,319 --> 00:33:52,259
+Do you think the job has gotten more fun now?
+
+636
+00:33:52,259 --> 00:33:57,039
+And how is your job different from before? I
+
+637
+00:33:57,039 --> 00:34:00,839
+mean, obviously there's a lot of nuance, but I've been at Anthropic
+
+638
+00:34:00,839 --> 00:34:03,939
+now for five months. Before that, I was at Meta for like six years.
+
+639
+00:34:03,940 --> 00:34:05,460
+I've done startups before that.
+
+640
+00:34:05,460 --> 00:34:08,780
+Funny story, actually, Peter, you and I actually overlapped when I was at Tally and
+
+641
+00:34:08,780 --> 00:34:11,340
+you were at Credit Karma and we were almost going to work together.
+
+642
+00:34:11,340 --> 00:34:12,760
+Oh yes, I remember you. Yeah, yeah.
+
+643
+00:34:12,760 --> 00:34:16,400
+It was a very brief period, but I would say there are a few
+
+644
+00:34:16,400 --> 00:34:21,460
+things that have happened. One is I can do a lot more in the full stack,
+
+645
+00:34:21,460 --> 00:34:26,260
+which is very empowering. And I have never had so much fun in my career.
+
+646
+00:34:26,260 --> 00:34:31,840
+I almost feel like the biggest problem right now is prioritization of my own time
+
+647
+00:34:31,840 --> 00:34:35,460
+and my team's time, because you can build anything and you can build everything.
+
+648
+00:34:35,460 --> 00:34:37,579
+And then the question becomes, what are you actually going to prioritize?
+
+649
+00:34:37,579 --> 00:34:40,159
+And someone told me when I joined Anthropic, it was a great piece of advice,
+
+650
+00:34:40,159 --> 00:34:43,019
+which is what are the big rocks you're going to focus on and only stay focused on
+
+651
+00:34:43,019 --> 00:34:45,460
+those things, because technically you could do 10 things,
+
+652
+00:34:45,460 --> 00:34:46,920
+but what are the three things you want to do?
+
+653
+00:34:46,920 --> 00:34:49,820
+And keeping my team focused on that and myself focused on that
+
+654
+00:34:49,820 --> 00:34:53,559
+has been super important. And then I would say the other thing is the cliche saying
+
+655
+00:34:53,559 --> 00:34:58,199
+of taste and craft is not going anywhere in my mind.
+
+656
+00:34:58,199 --> 00:35:00,960
+Even the prototypes I showed you at the start of this interview,
+
+657
+00:35:00,960 --> 00:35:05,659
+it requires a lot of honing and tweaking with yourself and the agent
+
+658
+00:35:05,659 --> 00:35:08,940
+and with your team. And that collaboration cycle is just getting faster,
+
+659
+00:35:08,940 --> 00:35:10,400
+but it's not getting replaced.
+
+660
+00:35:10,400 --> 00:35:12,400
+So the good thing is you can move a lot faster,
+
+661
+00:35:12,400 --> 00:35:16,660
+but it still requires the human judgment and taste to figure out what makes sense
+
+662
+00:35:16,659 --> 00:35:20,099
+and if it meets a certain bar and if you actually want to ship it or not.
+
+663
+00:35:20,099 --> 00:35:23,519
+So to me, prioritization, taste, craft, not going anywhere.
+
+664
+00:35:23,519 --> 00:35:28,900
+In terms of my own enjoyment, I honestly am up at like one or two a.m.
+
+665
+00:35:28,900 --> 00:35:32,420
+at nights just talking to agents and getting stuff done and I have to remind myself
+
+666
+00:35:32,420 --> 00:35:36,740
+to go to bed. So it's like I'm exhausted, but it's the good kind of exhausted
+
+667
+00:35:36,739 --> 00:35:39,500
+because I'm just having so much fun building products, right?
+
+668
+00:35:39,500 --> 00:35:42,079
+And to me, I've never felt this level of empowerment.
+
+669
+00:35:42,079 --> 00:35:45,420
+I keep coming back to that word empowerment because I truly feel like I've always
+
+670
+00:35:45,420 --> 00:35:49,480
+wanted to do things in the past, but now I can actually do those things and I go to
+
+671
+00:35:49,480 --> 00:35:51,260
+bed with fewer things in my mind.
+
+672
+00:35:51,260 --> 00:35:54,480
+But more importantly, I go to bed feeling happier because I feel like I can actually
+
+673
+00:35:54,480 --> 00:35:56,039
+do the things I always wanted to do.
+
+674
+00:35:56,039 --> 00:35:58,179
+Yeah, because like before the PM job was just like, you know,
+
+675
+00:35:58,179 --> 00:36:00,339
+you make a bunch of Google documents and you just like, you know,
+
+676
+00:36:00,340 --> 00:36:02,180
+do a bunch of comments.
+
+677
+00:36:02,179 --> 00:36:05,179
+You still need to align people and there'll be hard decisions you need to take
+
+678
+00:36:05,179 --> 00:36:07,159
+because there are always risks with what you do, right?
+
+679
+00:36:07,159 --> 00:36:10,799
+And then you need a person coming in with judgment saying here are the trade-offs
+
+680
+00:36:10,800 --> 00:36:12,980
+and here are the pros and cons and here's what you're going to do.
+
+681
+00:36:12,980 --> 00:36:16,519
+But to me, you're right. What I said, also what I'm noticing with people using Duet
+
+682
+00:36:16,519 --> 00:36:19,460
+is like the joy of their job is back.
+
+683
+00:36:19,460 --> 00:36:24,720
+That's how I feel in my current job too is like the joy of creating, innovating,
+
+684
+00:36:24,719 --> 00:36:26,699
+building, working with the team.
+
+685
+00:36:26,699 --> 00:36:30,619
+Those are things that I spend more of my time on and less on like keeping meeting
+
+686
+00:36:30,619 --> 00:36:35,400
+notes and figuring out PRDs or strategy docs or sending updates to executives.
+
+687
+00:36:35,400 --> 00:36:36,829
+All of that is already taken care of.
+
+688
+00:36:36,836 --> 00:36:40,226
+So it's like, it's a very, very bottoms up culture and I think that also helps a
+
+689
+00:36:40,226 --> 00:36:44,027
+lot, but I'm spending more time doing things that bring a lot of joy.
+
+690
+00:36:44,027 --> 00:36:46,146
+I love that, dude. I think my favorite part of the PM job,
+
+691
+00:36:46,146 --> 00:36:49,746
+maybe someday I'll come back, favorite part of the PM job is just the iteration loop
+
+692
+00:36:49,746 --> 00:36:52,206
+of learning from customers, thinking about what's next,
+
+693
+00:36:52,206 --> 00:36:55,446
+gain their feedback and kind of spinning that loop as fast as possible. Yeah.
+
+694
+00:36:55,447 --> 00:37:00,447
+And I think you saw that even with agents, that human time is not going away because
+
+695
+00:37:00,447 --> 00:37:03,626
+you saw one of my channels was about user research and user interviews.
+
+696
+00:37:03,626 --> 00:37:05,366
+In fact, it's automating all of that.
+
+697
+00:37:05,367 --> 00:37:07,247
+And then I don't need to go through like three or four
+
+698
+00:37:07,246 --> 00:37:11,086
+people to coordinate interviews. I can just do it myself and I can go email people.
+
+699
+00:37:11,086 --> 00:37:14,907
+I can stay on top of them and then Duet will look at all the email responses and say
+
+700
+00:37:14,907 --> 00:37:18,427
+like, "Hey, out of these 20 responses, these five people are people you should talk
+
+701
+00:37:18,427 --> 00:37:20,567
+to this week." That's amazing because then, you know,
+
+702
+00:37:20,567 --> 00:37:23,746
+I spend more time like understanding what's happening in the real world versus just
+
+703
+00:37:23,746 --> 00:37:25,966
+staying inside walls and trying to figure out what to do next.
+
+704
+00:37:25,967 --> 00:37:31,186
+So to me, the amazing and fun parts of PM are getting more in focus with these
+
+705
+00:37:31,186 --> 00:37:33,126
+agents, which is a lot more fun. Awesome, Karan.
+
+706
+00:37:33,126 --> 00:37:35,686
+And I think people listen to this, even if you're not a PM,
+
+707
+00:37:35,686 --> 00:37:38,266
+you can do the same thing that Karan is doing, just like build something,
+
+708
+00:37:38,266 --> 00:37:41,326
+talk to customers and get stuff done. Great. All right, man.
+
+709
+00:37:41,327 --> 00:37:44,507
+Well, thanks so much, man. I think you've inspired me to set up all the different
+
+710
+00:37:44,507 --> 00:37:48,106
+channels and go deep on Duet. Yeah, try it out. Give us feedback.
+
+711
+00:37:48,106 --> 00:37:51,686
+We have a lot to still do, but here for all the feedback and thanks
+
+712
+00:37:51,686 --> 00:37:53,366
+again for the time. Cool.
