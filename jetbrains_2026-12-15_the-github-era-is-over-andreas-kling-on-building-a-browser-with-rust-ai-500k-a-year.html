@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: “The GitHub Era Is Over” — Andreas Kling on Building a Browser With Rust, AI &amp; $500K a Year</title>
+<meta name="description" content="JetBrains · 6 threads · a browser on $500K a year · no more code from strangers · moving to Rust with agents · how Kling works with agents · asking for money · rehab, Sweden and starting again">
+<meta property="og:site_name" content="YouTube Research Briefs">
+<meta property="og:title" content="“The GitHub Era Is Over” — Andreas Kling on Building a Browser With Rust, AI &amp; $500K a Year">
+<meta property="og:description" content="JetBrains · 6 threads · a browser on $500K a year · no more code from strangers · moving to Rust with agents · how Kling works with agents · asking for money · rehab, Sweden and starting again">
+<meta property="og:image" content="https://hutuleac.github.io/YT-Stocks-Brain/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>“The GitHub Era Is Over” — Andreas Kling on Building a Browser With Rust, AI &amp; $500K a Year</h1>
+    <div class="byline">
+      Channel: <b>JetBrains</b> &middot; Speaker: <b>Andreas Kling (creator of the Ladybird browser, guest), JetBrains interviewer</b> &middot; <b>2026-12-15</b>
+      <div class="stats-line">6 threads · a browser on $500K a year · no more code from strangers · moving to Rust with agents · how Kling works with agents · asking for money · rehab, Sweden and starting again &middot; <a href="https://www.youtube.com/watch?v=-2K4OPYI3Ho" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li>Andreas Kling left Apple, went through rehab and started an independent browser, Ladybird, now built by seven paid people on about <b>$500,000 </b>a year.</li><li>Ladybird stopped accepting pull requests on June 5. Code is now cheap to make, but code from strangers is as risky as ever.</li><li>With AI agents, 25,000 lines moved from C++ to Rust in two weeks, for about <b>$400 </b>in tokens.</li><li>Kling chooses languages by what suits agents, not by what is pleasant to write.</li><li>Writing software by hand for a salary has no future, in Kling's view.</li><li>AI helps a small team more than a thousand people in one codebase.</li><li>The first alpha is promised before the end of 2026.</li></ol></div>
+    </section>
+
+    
+    
+<section class="theme" id="indie-browser">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Shipped project</span>
+    <span class="theme-status">SEVEN PEOPLE, OWN ENGINE</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">A browser without Chromium and without selling its users</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Browsers live on search money. Ladybird tries to live without it.</p>
+      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Opera and Internet Explorer gave up their engines for Chromium. Ladybird writes its own, so it doesn't change when others do.</li><li><span class="dot" style="background:#3f6b2e;"></span>Google paid Apple about <b>$20 billion</b> in one year to be the default search engine. Ladybird refuses that model and lives on donations through a nonprofit.</li><li><span class="dot" style="background:#3f6b2e;"></span>Mozilla dropped a similar promise in 2025. If Ladybird breaks its own, Kling says, the project should be shut down.</li><li><span class="dot" style="background:#3f6b2e;"></span>Most sites work. It is still slower than the others, which have had 20 years of tuning.</li><li><span class="dot" style="background:#3f6b2e;"></span>The hardest part is the long tail: a small restaurant's old page that nobody on the team will ever open. Agents can now go and test such sites.</li><li><span class="dot" style="background:#3f6b2e;"></span>Non-technical people shouldn't switch yet.</li><li><span class="dot" style="background:#3f6b2e;"></span>The alpha waits for packaging on Linux and macOS, automatic updates and a privacy policy that should fit in a couple of sentences.</li></ul>
+    </div>
+    <div class="theme-side">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;you can put me anywhere and I'll make you a browser&#8221;<cite>— Andreas Kling</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme" id="closed-gate">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contested</span>
+    <span class="theme-status">THE DOOR CLOSED ON JUNE 5</span><span class="ttag">dev-workflow</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Code from strangers is no longer worth the risk</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">The value of a contribution fell with the cost of writing it. The risk stayed.</p>
+      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>A pull request used to prove someone had invested time. Now it may only prove they have a <b>$20 </b>AI subscription.</li><li><span class="dot" style="background:#8a6918;"></span>The new trade: describe the bug or the feature well, and the team builds it with its own intentions.</li><li><span class="dot" style="background:#8a6918;"></span>Two months earlier Kling had called closing the gate unsustainable, and now admits getting that wrong.</li><li><span class="dot" style="background:#8a6918;"></span>Before June, 40 or 50 people contributed in some months, many of them once.</li><li><span class="dot" style="background:#8a6918;"></span>It remains open source under a BSD licence. Open code and open contribution are different things.</li><li><span class="dot" style="background:#8a6918;"></span>How new people will enter open source is still open. Kling's guess is through good issue reports.</li></ul>
+    </div>
+    <div class="theme-side">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;The GitHub era of open source is over.&#8221;<cite>— Andreas Kling</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">JetBrains, the host, sells developer tools.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme" id="rust-port">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Shipped project</span>
+    <span class="theme-status">25,000 LINES, TWO WEEKS, $400</span><span class="ttag">dev-workflow</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">How the JavaScript engine moved to Rust</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">They chose a part with clear input and output, then proved both versions were identical.</p>
+      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>C++ couldn't be made safe. Their own language and then Swift stalled for the same reason: improving the browser always beat rewriting it.</li><li><span class="dot" style="background:#3f6b2e;"></span>Agents removed that choice. The parser and compiler were ported line by line, not in elegant Rust.</li><li><span class="dot" style="background:#3f6b2e;"></span>Old and new ran in lockstep while Kling browsed the web, comparing every output down to line and column.</li><li><span class="dot" style="background:#3f6b2e;"></span>Correctness was good. The waste was in speed: the agent made copies of text everywhere.</li><li><span class="dot" style="background:#3f6b2e;"></span>It paid off at once: scripts now load in the background while the page keeps working.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kling still finds Rust clunky and its community difficult, and no longer cares, because agents write it. The code is now <b>36%</b> C++ and 29% Rust.</li></ul>
+    </div>
+    <div class="theme-side">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;human ergonomics don't matter anymore. What matters is agent ergonomics&#8221;<cite>— Andreas Kling</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme" id="agent-work">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Workflow</span>
+    <span class="theme-status">ONE SMART PARTNER</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Talk to the smartest agent and let it delegate</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Keep the main conversation clean and let cheaper agents do the grunt work.</p>
+      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Projects run for a day or two without constant prompting. The limit is computers for building and testing, not the AI.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tell the agent which three machines it may use and it will divide the work itself.</li><li><span class="dot" style="background:#3f6b2e;"></span>If things are slow, ask the agent why. It once pointed to a test timeout nobody had questioned.</li><li><span class="dot" style="background:#3f6b2e;"></span>Use the by-the-way command to ask what it's doing without filling the context.</li><li><span class="dot" style="background:#3f6b2e;"></span>AI scales with expertise. Knowing browsers mattered more than knowing Rust.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kling spent weeks on two agent tools of their own and dropped both: the big labs care more.</li><li><span class="dot" style="background:#3f6b2e;"></span>No loyalty to any lab. AI is becoming a utility like water and electricity.</li></ul>
+    </div>
+    <div class="theme-side">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;it's certainly irresponsible to have only human review of code&#8221;<cite>— Andreas Kling</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme" id="ask-for-money">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Hard truth</span>
+    <span class="theme-status">PROGRAMMERS DON'T LIKE MARKETING</span><span class="ttag">career</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Open source gets funded when someone goes and asks</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Attention came from years of showing the work, not from the code.</p>
+      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>GitHub co-founder Chris Wanstrath gave <b>$1 million</b>, helped set up the nonprofit and sat on its board for the first year.</li><li><span class="dot" style="background:#3f6b2e;"></span>The money paid for people: from two to seven.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shopify and Cloudflare sponsor too. A sponsor gets a logo and a thank-you, no influence. Those who asked for more mostly paid anyway.</li><li><span class="dot" style="background:#3f6b2e;"></span>Many sponsors means one can leave.</li><li><span class="dot" style="background:#3f6b2e;"></span>In 2022 Kling earned about <b>$4,200 </b>a month and was burning savings.</li></ul>
+    </div>
+    <div class="theme-side">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;money is not going to come to you&#8221;<cite>— Andreas Kling</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme" id="starting-again">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Personal story</span>
+    <span class="theme-status">FROM APPLE TO REHAB TO SERENITY</span><span class="ttag">health</span><span class="ttag">mindset</span><span class="ttag">career</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">One sentence from a wife broke through the addiction</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Without that detour, Kling thinks, there would be no Ladybird.</p>
+      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Free time after Apple went to drugs. Being called a slave to them is what got through.</li><li><span class="dot" style="background:#3f6b2e;"></span>Group therapy ended the belief of being a special case: everyone told the same stories.</li><li><span class="dot" style="background:#3f6b2e;"></span>The worst was the lying, and remembering who had been told what.</li><li><span class="dot" style="background:#3f6b2e;"></span>The counsellor's advice was to solve one problem at a time. Eating too many cinnamon buns could wait.</li><li><span class="dot" style="background:#3f6b2e;"></span>When the programme ended, the days were too long. Programming filled them, and became an operating system, SerenityOS, and later the browser.</li><li><span class="dot" style="background:#3f6b2e;"></span>In Sweden free health care lets people risk a change of life. In the US a good job with insurance keeps you in your lane. Kling sees part of the success of Spotify, Minecraft and Klarna there.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kling reads technical criticism even when it's rude, and ignores the culture war.</li></ul>
+    </div>
+    <div class="theme-side">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;wow, my problem is not special at all&#8221;<cite>— Andreas Kling</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+    <section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div><h2>The Playbook</h2><div class="playbook"><div class="card"><div class="sec-eye">when a rewrite keeps being postponed</div><h3>Port old code to a new language with agents</h3><ol><li>Choose a piece with clear input and output.</li><li>Ask for a plain, line-by-line port first.</li><li>Run old and new in lockstep on real data until every output matches.</li><li>Then look for waste: copies and repeated work.</li><li>Only after that use what the new language offers.</li></ol></div><div class="card"><div class="sec-eye">for work that takes a day or more</div><h3>Run long agent projects</h3><ol><li>Make the smartest agent your only conversation partner.</li><li>Explain the goal and make sure it understood.</li><li>Let it hand the small work to cheaper agents and split it across your machines.</li><li>Ask side questions outside the main context.</li><li>If it's slow, ask why.</li></ol></div></div></section>
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📌</div><div class="tline"><span class="cat">AI workflow:</span> <span class="txt">Before a rewrite, find a part with clear input and output and run old and new side by side.</span></div></div><div class="irow"><div class="ic">📌</div><div class="tline"><span class="cat">AI workflow:</span> <span class="txt">Pick tools your agents know well, even if you wouldn't enjoy them.</span></div></div><div class="irow"><div class="ic">📌</div><div class="tline"><span class="cat">Open source:</span> <span class="txt">Ask outsiders for good problem descriptions instead of code.</span></div></div><div class="irow"><div class="ic">📌</div><div class="tline"><span class="cat">Career:</span> <span class="txt">Show your work in public and ask directly for money.</span></div></div><div class="irow"><div class="ic">📌</div><div class="tline"><span class="cat">AI workflow:</span> <span class="txt">When an agent is slow, ask it what is slowing it down.</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;The GitHub era of open source is over.&#8221; <cite>— Andreas Kling</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;eventually it will be irresponsible to have human reviews&#8221; <cite>— Andreas Kling</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;Everybody is going to have to use AI or do something else.&#8221; <cite>— Andreas Kling</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;it is more uh powerful for a small team than a big team&#8221; <cite>— Andreas Kling</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;it will lead to everyone becoming a programmer&#8221; <cite>— Andreas Kling</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Andreas Kling:</b> The Ladybird alpha will come out in 2026. <span class="cmeta">Ladybird alpha release · released · 2026-12</span></div><div class="ritem"><b>Andreas Kling:</b> All the big open source projects will end up closing outside pull requests. <span class="cmeta">big projects accepting pull requests · none</span></div><div class="ritem"><b>Andreas Kling:</b> Most of Ladybird's code will be Rust, sooner than people think. <span class="cmeta">share of Rust in Ladybird · more than half</span></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">😄</div><div><div class="title">With time no longer the limit, Kling has almost emptied the idea list, including a messaging app for a nephew that can only say bro. <span class="tag">AI</span></div></div></div></div></div>
+    </section>
+
+    
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Rust</b> <span class="rel">tool</span> &mdash; Chosen for safety, easier use of many cores and because agents know it. <span class="tag">Andreas Kling</span></div><div class="ritem"><b>Codex and Claude Code</b> <span class="rel">tool</span> &mdash; Used together, each criticising the other's work. <span class="tag">Andreas Kling</span></div><div class="ritem"><b>Chris Wanstrath</b> <span class="rel">person</span> &mdash; GitHub co-founder, first big donor. <span class="tag">Andreas Kling</span></div></div></div></section>
+
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <div style="margin-top:16px;"><div class="gloss"><div><b>Pull request</b> &mdash; A proposed code change that someone sends to a project for approval.</div><div><b>Memory safety</b> &mdash; A language's guarantee that certain dangerous bugs with memory can't happen.</div><div><b>Browser engine</b> &mdash; The part that turns a site's code into the page you see.</div><div><b>Agent ergonomics</b> &mdash; How easy a language or tool is for an AI agent, instead of for a person.</div></div></div>
+    </section>
+  </div>
+</div>
+</body>
+</html>

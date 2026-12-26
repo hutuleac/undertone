@@ -1,0 +1,8239 @@
+1
+00:00:00,419 --> 00:00:04,019
+Why build a new browser? Ladybird. You
+
+2
+00:00:02,819 --> 00:00:06,500
+can put me anywhere and I'll make you a
+
+3
+00:00:04,019 --> 00:00:09,379
+browser. Once I left Apple, I had all
+
+4
+00:00:06,500 --> 00:00:11,739
+this free time to do drugs. You stopped
+
+5
+00:00:09,380 --> 00:00:13,659
+accepting pull requests. The GitHub era
+
+6
+00:00:11,739 --> 00:00:15,899
+of open source is over.
+
+7
+00:00:13,659 --> 00:00:17,100
+>> Will Ladybird be fully in rust?
+
+8
+00:00:15,898 --> 00:00:17,978
+>> The majority of our codebase will
+
+9
+00:00:17,100 --> 00:00:20,979
+probably be rust.
+
+10
+00:00:17,978 --> 00:00:21,658
+>> AI agents are killing the love for
+
+11
+00:00:20,978 --> 00:00:23,179
+programming.
+
+12
+00:00:21,658 --> 00:00:24,099
+>> Everybody is going to have to use AI or
+
+13
+00:00:23,179 --> 00:00:24,818
+do something else.
+
+14
+00:00:24,100 --> 00:00:27,059
+>> Why?
+
+15
+00:00:24,818 --> 00:00:29,298
+>> Suddenly, anybody can make code cheaply,
+
+16
+00:00:27,059 --> 00:00:32,779
+quickly, poof.
+
+17
+00:00:29,298 --> 00:00:34,819
+>> Andreas Kling, we already have Chrome,
+
+18
+00:00:32,779 --> 00:00:37,979
+Firefox, Safari.
+
+19
+00:00:34,819 --> 00:00:40,219
+Why build a new browser, Ladybird?
+
+20
+00:00:37,978 --> 00:00:42,259
+>> We have a lot of browsers already, and
+
+21
+00:00:40,219 --> 00:00:43,859
+uh there's this traditional way of
+
+22
+00:00:42,259 --> 00:00:45,978
+building browsers. Like the big
+
+23
+00:00:43,859 --> 00:00:48,679
+browsers, they have big teams, big
+
+24
+00:00:45,978 --> 00:00:50,079
+budgets, uh big code bases.
+
+25
+00:00:48,679 --> 00:00:53,798
+And everybody knows that's how you build
+
+26
+00:00:50,079 --> 00:00:55,359
+a browser. Um and I think it's important
+
+27
+00:00:53,798 --> 00:00:58,079
+to experiment with other ways of doing
+
+28
+00:00:55,359 --> 00:00:59,200
+it. We are trying a more indie approach
+
+29
+00:00:58,079 --> 00:01:01,719
+to the whole thing.
+
+30
+00:00:59,200 --> 00:01:04,359
+So we have a a fraction of the budget,
+
+31
+00:01:01,719 --> 00:01:07,120
+fraction of the team size, and a
+
+32
+00:01:04,359 --> 00:01:11,359
+fraction of the the code as well. It's
+
+33
+00:01:07,120 --> 00:01:13,800
+um really sad how the ecosystem has lost
+
+34
+00:01:11,359 --> 00:01:17,039
+browsers over the years. You know, we we
+
+35
+00:01:13,799 --> 00:01:18,518
+lost um Opera at one point. They just uh
+
+36
+00:01:17,040 --> 00:01:21,040
+threw away their engine and started
+
+37
+00:01:18,519 --> 00:01:22,838
+using Chromium. We lost Internet
+
+38
+00:01:21,040 --> 00:01:23,919
+Explorer. They did the same thing, just
+
+39
+00:01:22,838 --> 00:01:24,959
+used Chromium.
+
+40
+00:01:23,918 --> 00:01:27,000
+And it's like everybody's just
+
+41
+00:01:24,959 --> 00:01:29,319
+consolidating on Chromium because nobody
+
+42
+00:01:27,000 --> 00:01:32,719
+wants to deal with making browsers. Um
+
+43
+00:01:29,319 --> 00:01:35,239
+and I think making browsers is fun and
+
+44
+00:01:32,719 --> 00:01:36,719
+important. We just need to find a way to
+
+45
+00:01:35,239 --> 00:01:38,719
+do it that doesn't cost a billion
+
+46
+00:01:36,719 --> 00:01:41,519
+dollars.
+
+47
+00:01:38,719 --> 00:01:43,519
+>> Andreas Kling, creator of Ladybird, a
+
+48
+00:01:41,519 --> 00:01:46,040
+browser built from scratch.
+
+49
+00:01:43,519 --> 00:01:48,838
+Quit Apple in 2017 after six years
+
+50
+00:01:46,040 --> 00:01:51,559
+working on Safari, recovering addict,
+
+51
+00:01:48,838 --> 00:01:54,838
+all in on AI.
+
+52
+00:01:51,558 --> 00:01:57,439
+>> So, you are a self-taught programmer and
+
+53
+00:01:54,838 --> 00:02:00,932
+you have worked on browser engines for
+
+54
+00:01:57,439 --> 00:02:04,371
+over 20 years. Like, you know, HTML,
+
+55
+00:02:00,932 --> 00:02:05,132
+WebKit, Nokia. Do you spend 6 years at
+
+56
+00:02:04,371 --> 00:02:05,731
+Apple?
+
+57
+00:02:05,132 --> 00:02:07,572
+>> Mhm.
+
+58
+00:02:05,731 --> 00:02:09,611
+>> So what did you work on there?
+
+59
+00:02:07,572 --> 00:02:13,451
+>> I was originally hired to work on Safari
+
+60
+00:02:09,611 --> 00:02:15,771
+UI, but I didn't really want to.
+
+61
+00:02:13,451 --> 00:02:18,012
+So uh when I started, I just worked on
+
+62
+00:02:15,771 --> 00:02:19,931
+the WebKit browser engine instead, and
+
+63
+00:02:18,012 --> 00:02:23,972
+eventually they moved me to the browser
+
+64
+00:02:19,931 --> 00:02:27,131
+engine team. I think my main task uh was
+
+65
+00:02:23,972 --> 00:02:30,572
+memory usage and like battery usage kind
+
+66
+00:02:27,132 --> 00:02:32,051
+of stuff, performance team, which meant,
+
+67
+00:02:30,572 --> 00:02:34,211
+you know, working across the entire
+
+68
+00:02:32,051 --> 00:02:36,451
+operating system stack on both macOS and
+
+69
+00:02:34,211 --> 00:02:39,051
+iOS to make Safari perform better. Apple
+
+70
+00:02:36,451 --> 00:02:40,731
+is a very like vertical company. Um they
+
+71
+00:02:39,051 --> 00:02:43,171
+do like the whole stack themselves,
+
+72
+00:02:40,731 --> 00:02:45,891
+right? So whatever problem you had, you
+
+73
+00:02:43,171 --> 00:02:47,651
+could always just like go to the office
+
+74
+00:02:45,891 --> 00:02:50,651
+and talk to the guy who works on that.
+
+75
+00:02:47,651 --> 00:02:52,451
+You didn't have to like talk to somebody
+
+76
+00:02:50,651 --> 00:02:54,571
+in a different city or different country
+
+77
+00:02:52,451 --> 00:02:57,051
+or in a different company. Uh everything
+
+78
+00:02:54,572 --> 00:02:59,092
+was in-house and uh it was very, very
+
+79
+00:02:57,051 --> 00:03:01,051
+efficient that way. Like uh you could
+
+80
+00:02:59,092 --> 00:03:04,012
+move really quickly and fix fix stuff.
+
+81
+00:03:01,051 --> 00:03:05,691
+So I I loved that. And that's kind of
+
+82
+00:03:04,012 --> 00:03:07,931
+one of the big things I I guess I took
+
+83
+00:03:05,692 --> 00:03:09,012
+away from Apple is that more stuff
+
+84
+00:03:07,931 --> 00:03:11,651
+should be built that way, that you
+
+85
+00:03:09,012 --> 00:03:14,451
+control as much of the stack as you can
+
+86
+00:03:11,651 --> 00:03:17,891
+so that you have uh freedom of movement.
+
+87
+00:03:14,451 --> 00:03:20,371
+>> In 2017, you left Apple. Why?
+
+88
+00:03:17,891 --> 00:03:23,371
+>> After the 2016 election in the US,
+
+89
+00:03:20,372 --> 00:03:26,572
+people got very excited about politics
+
+90
+00:03:23,372 --> 00:03:27,972
+and activism. I didn't really feel like
+
+91
+00:03:26,572 --> 00:03:30,171
+I was interested in that as much as my
+
+92
+00:03:27,972 --> 00:03:31,532
+coworkers were. I tried to participate a
+
+93
+00:03:30,171 --> 00:03:34,731
+little bit, like make some jokes and
+
+94
+00:03:31,532 --> 00:03:36,012
+memes and stuff, but I I I realized that
+
+95
+00:03:34,731 --> 00:03:38,731
+um everybody's taking this very
+
+96
+00:03:36,012 --> 00:03:40,651
+seriously and I'm not. And this isn't
+
+97
+00:03:38,731 --> 00:03:42,852
+good for anyone, and I don't belong in
+
+98
+00:03:40,651 --> 00:03:44,131
+this environment anymore. And it it
+
+99
+00:03:42,852 --> 00:03:45,932
+wasn't just the employees, like the
+
+100
+00:03:44,132 --> 00:03:47,771
+company itself was starting to get into
+
+101
+00:03:45,931 --> 00:03:50,091
+activism and stuff and engaging
+
+102
+00:03:47,771 --> 00:03:53,211
+politically and uh I don't know. I I
+
+103
+00:03:50,092 --> 00:03:55,612
+just wanted to make software, um make
+
+104
+00:03:53,211 --> 00:03:57,411
+browsers. And uh it felt like the
+
+105
+00:03:55,611 --> 00:04:00,611
+company was going to do something else
+
+106
+00:03:57,412 --> 00:04:02,372
+now, and I I had to leave.
+
+107
+00:04:00,611 --> 00:04:04,834
+Uh and it was sad. Like I I loved
+
+108
+00:04:02,372 --> 00:04:06,794
+working Apple. Um it was just a a giant
+
+109
+00:04:04,834 --> 00:04:08,033
+vibe shift, I guess. And it happened not
+
+110
+00:04:06,794 --> 00:04:10,154
+just at Apple, but at many, many
+
+111
+00:04:08,033 --> 00:04:11,473
+companies and uh in America in general.
+
+112
+00:04:10,153 --> 00:04:12,834
+And then it leaked out into the rest of
+
+113
+00:04:11,473 --> 00:04:15,473
+the world, and everybody has to hear
+
+114
+00:04:12,834 --> 00:04:17,273
+about the Americans and their um
+
+115
+00:04:15,473 --> 00:04:20,033
+political issues of the day.
+
+116
+00:04:17,273 --> 00:04:22,434
+>> Do you think uh these political things
+
+117
+00:04:20,033 --> 00:04:23,993
+in big companies, do they influence
+
+118
+00:04:22,434 --> 00:04:25,394
+technical decisions?
+
+119
+00:04:23,994 --> 00:04:27,474
+>> I don't know if they influence technical
+
+120
+00:04:25,394 --> 00:04:29,033
+decisions directly, but I think they
+
+121
+00:04:27,473 --> 00:04:31,274
+distract from them.
+
+122
+00:04:29,033 --> 00:04:32,593
+Um people get very preoccupied. You
+
+123
+00:04:31,274 --> 00:04:35,514
+know, I had many coworkers who would
+
+124
+00:04:32,593 --> 00:04:37,274
+spend all day on Twitter uh instead of
+
+125
+00:04:35,514 --> 00:04:39,353
+programming. I would see them just
+
+126
+00:04:37,274 --> 00:04:41,814
+screaming their faces out on Twitter and
+
+127
+00:04:39,353 --> 00:04:44,334
+then maybe work a little bit. And I
+
+128
+00:04:41,814 --> 00:04:46,934
+thought, this isn't what I want to do.
+
+129
+00:04:44,334 --> 00:04:49,374
+Um I'm not this angry about anything.
+
+130
+00:04:46,934 --> 00:04:50,014
+And so I just had to to go somewhere
+
+131
+00:04:49,374 --> 00:04:51,774
+else.
+
+132
+00:04:50,014 --> 00:04:52,374
+>> But you spend a lot of time on Twitter
+
+133
+00:04:51,774 --> 00:04:56,014
+now.
+
+134
+00:04:52,374 --> 00:04:58,653
+>> Yes, but I'm not angry. Um I just uh
+
+135
+00:04:56,014 --> 00:05:01,614
+like to chat on Twitter and and uh talk
+
+136
+00:04:58,653 --> 00:05:04,014
+to people and uh [snorts] I think it's
+
+137
+00:05:01,613 --> 00:05:06,133
+interesting to observe what's happening
+
+138
+00:05:04,014 --> 00:05:07,454
+to our industry on Twitter, and it seems
+
+139
+00:05:06,134 --> 00:05:09,574
+like that's the best place to do it.
+
+140
+00:05:07,454 --> 00:05:12,533
+That's where people are really engaged.
+
+141
+00:05:09,574 --> 00:05:16,174
+But if I ever get angry or emotional,
+
+142
+00:05:12,533 --> 00:05:18,973
+then I leave. Um I think you shouldn't
+
+143
+00:05:16,173 --> 00:05:20,973
+post when you're emotional. That um
+
+144
+00:05:18,973 --> 00:05:23,653
+doesn't go well. I've done it, you know?
+
+145
+00:05:20,973 --> 00:05:26,014
+I'm no better than anybody else, but uh
+
+146
+00:05:23,653 --> 00:05:28,173
+every time I do it, it's a mistake and I
+
+147
+00:05:26,014 --> 00:05:30,833
+look like an idiot and I regret it. And
+
+148
+00:05:28,173 --> 00:05:30,832
+uh yeah. [laughter]
+
+149
+00:05:31,334 --> 00:05:36,213
+>> Andreas, you have been very open about
+
+150
+00:05:33,613 --> 00:05:36,653
+your addiction and recovery.
+
+151
+00:05:36,213 --> 00:05:39,213
+>> Yeah.
+
+152
+00:05:36,653 --> 00:05:42,374
+>> So what happened between leaving Apple
+
+153
+00:05:39,213 --> 00:05:45,653
+in 2017 and going to rehab?
+
+154
+00:05:42,374 --> 00:05:48,734
+>> Right. Um so I was a very active drug
+
+155
+00:05:45,653 --> 00:05:50,213
+addict for a long time, um while I
+
+156
+00:05:48,733 --> 00:05:53,213
+worked at Apple, before I worked at
+
+157
+00:05:50,213 --> 00:05:55,533
+Apple. Um and kind of escalating every
+
+158
+00:05:53,213 --> 00:05:57,293
+year, like doing a little bit more, um a
+
+159
+00:05:55,533 --> 00:06:00,533
+little bit more reckless, a little bit
+
+160
+00:05:57,293 --> 00:06:03,413
+more careless. And of course, while I
+
+161
+00:06:00,533 --> 00:06:04,454
+had a job, uh I had to keep myself under
+
+162
+00:06:03,413 --> 00:06:05,814
+control a little bit because, you know,
+
+163
+00:06:04,454 --> 00:06:08,134
+you got to work and and talk to
+
+164
+00:06:05,814 --> 00:06:11,814
+co-workers and you can't be high all the
+
+165
+00:06:08,134 --> 00:06:15,194
+time. But um once I left Apple, I had
+
+166
+00:06:11,814 --> 00:06:17,055
+all this free time to do drugs.
+
+167
+00:06:15,194 --> 00:06:18,175
+So that's what I did. I thought like I'm
+
+168
+00:06:17,055 --> 00:06:21,095
+going to leave Apple and I'm going to do
+
+169
+00:06:18,175 --> 00:06:23,855
+something productive. But uh that didn't
+
+170
+00:06:21,095 --> 00:06:26,495
+happen. I just um filled my free time
+
+171
+00:06:23,855 --> 00:06:28,975
+with uh drugs and nonsense.
+
+172
+00:06:26,495 --> 00:06:32,215
+And it didn't I didn't even last a year,
+
+173
+00:06:28,975 --> 00:06:35,814
+I think, uh before it just all crashed
+
+174
+00:06:32,214 --> 00:06:38,454
+down on me. And um kind of my wife told
+
+175
+00:06:35,814 --> 00:06:41,415
+me that this has gone too far and you
+
+176
+00:06:38,454 --> 00:06:44,294
+can't live like this because you are uh
+
+177
+00:06:41,415 --> 00:06:47,655
+destroying everything around you and uh
+
+178
+00:06:44,295 --> 00:06:52,495
+making everyone um miserable, including
+
+179
+00:06:47,654 --> 00:06:54,494
+yourself. And so um she told me I had to
+
+180
+00:06:52,495 --> 00:06:57,254
+make a change. And uh she she said
+
+181
+00:06:54,495 --> 00:06:58,694
+something to me that was um that really
+
+182
+00:06:57,254 --> 00:07:00,214
+got through like all my defense
+
+183
+00:06:58,694 --> 00:07:03,495
+mechanisms was that she told me that I
+
+184
+00:07:00,214 --> 00:07:05,974
+had become a slave to uh to drugs.
+
+185
+00:07:03,495 --> 00:07:07,814
+And I was like living not my own life,
+
+186
+00:07:05,975 --> 00:07:09,375
+but I was controlled by the drugs and
+
+187
+00:07:07,814 --> 00:07:12,375
+the drugs were like kind of deciding
+
+188
+00:07:09,375 --> 00:07:14,415
+everything for me. And that idea that I
+
+189
+00:07:12,375 --> 00:07:17,134
+was a slave sort of broke through
+
+190
+00:07:14,415 --> 00:07:19,295
+somehow and it got into my head and like
+
+191
+00:07:17,134 --> 00:07:21,175
+damn, she's right. I'm a slave. Like I'm
+
+192
+00:07:19,295 --> 00:07:23,814
+not doing what I want to do. I'm just
+
+193
+00:07:21,175 --> 00:07:27,375
+doing what the drugs want to do. And
+
+194
+00:07:23,814 --> 00:07:30,535
+with that thought in my head, um I went
+
+195
+00:07:27,375 --> 00:07:33,555
+to the hospital and talked to a doctor
+
+196
+00:07:30,535 --> 00:07:35,875
+and they put me in a rehab program.
+
+197
+00:07:33,555 --> 00:07:38,355
+So Sweden has like this uh state rehab
+
+198
+00:07:35,875 --> 00:07:41,194
+programs which are free. Uh they're not
+
+199
+00:07:38,355 --> 00:07:44,835
+fancy, but they are free. And I just got
+
+200
+00:07:41,194 --> 00:07:48,334
+into that and um it was a three-month
+
+201
+00:07:44,834 --> 00:07:50,954
+program every we had to go every day and
+
+202
+00:07:48,334 --> 00:07:53,514
+[clears throat] uh go to group therapy
+
+203
+00:07:50,954 --> 00:07:57,234
+and talk about um our lives, our
+
+204
+00:07:53,514 --> 00:07:58,115
+mistakes, our uh idiotic decision-making
+
+205
+00:07:57,235 --> 00:08:00,355
+processes.
+
+206
+00:07:58,115 --> 00:08:02,555
+And I used to think that addiction is
+
+207
+00:08:00,355 --> 00:08:05,035
+this thing that I have that I can keep
+
+208
+00:08:02,555 --> 00:08:07,216
+under control and that I can sort of do
+
+209
+00:08:05,035 --> 00:08:10,417
+whatever drugs I want and have fun and
+
+210
+00:08:07,216 --> 00:08:13,137
+fast. And uh sure, you know, sometimes
+
+211
+00:08:10,416 --> 00:08:14,656
+you feel a little bad or uh you maybe
+
+212
+00:08:13,137 --> 00:08:16,617
+make some mistakes, but you got it under
+
+213
+00:08:14,656 --> 00:08:18,176
+control, you know? And like it's it's
+
+214
+00:08:16,617 --> 00:08:20,657
+just my little thing that I have just by
+
+215
+00:08:18,177 --> 00:08:23,456
+myself. Nobody has to uh know about it
+
+216
+00:08:20,656 --> 00:08:25,576
+or or hear about it. And then I I sort
+
+217
+00:08:23,456 --> 00:08:27,576
+of got thrust into this community of
+
+218
+00:08:25,576 --> 00:08:29,416
+people who all had the exact same
+
+219
+00:08:27,576 --> 00:08:31,257
+problem and they made all the same
+
+220
+00:08:29,416 --> 00:08:32,976
+stupid mistakes that I did, and they had
+
+221
+00:08:31,257 --> 00:08:34,496
+the same like rationalizations. They're
+
+222
+00:08:32,976 --> 00:08:36,895
+all like, oh, I got it under control.
+
+223
+00:08:34,496 --> 00:08:39,176
+It's just me. Uh nobody even knows about
+
+224
+00:08:36,895 --> 00:08:41,775
+it. Uh everybody told kind of the same
+
+225
+00:08:39,177 --> 00:08:43,096
+stupid stories that I did. And I just uh
+
+226
+00:08:41,775 --> 00:08:45,976
+remember sitting there thinking like,
+
+227
+00:08:43,096 --> 00:08:47,856
+wow, my problem is not special at all.
+
+228
+00:08:45,976 --> 00:08:49,856
+I'm just an idiot uh with a drug
+
+229
+00:08:47,856 --> 00:08:52,136
+addiction problem.
+
+230
+00:08:49,856 --> 00:08:54,256
+>> But uh you stayed at home, right?
+
+231
+00:08:52,136 --> 00:08:57,896
+>> Uh yes. It was a it was a sort of a
+
+232
+00:08:54,256 --> 00:08:59,070
+voluntary uh rehab, so I was not um
+
+233
+00:08:57,897 --> 00:09:01,817
+locked up.
+
+234
+00:08:59,071 --> 00:09:03,697
+[snorts] Um but I still went every day.
+
+235
+00:09:01,817 --> 00:09:04,657
+Um I took my little bicycle and rode to
+
+236
+00:09:03,697 --> 00:09:07,057
+rehab.
+
+237
+00:09:04,657 --> 00:09:07,937
+>> And and what did a normal day in rehab
+
+238
+00:09:07,057 --> 00:09:09,537
+look like?
+
+239
+00:09:07,937 --> 00:09:11,496
+>> So I think it started at like 9:00 in
+
+240
+00:09:09,537 --> 00:09:14,257
+the morning, so I would bicycle over to
+
+241
+00:09:11,496 --> 00:09:15,937
+the hospital where the rehab was and uh
+
+242
+00:09:14,256 --> 00:09:17,896
+we had group therapy for like 3 or 4
+
+243
+00:09:15,937 --> 00:09:18,736
+hours, I think, with a little break in
+
+244
+00:09:17,897 --> 00:09:21,576
+the middle.
+
+245
+00:09:18,736 --> 00:09:24,656
+Um and then I would go to the hospital
+
+246
+00:09:21,576 --> 00:09:27,057
+uh and eat lunch or uh I would bicycle
+
+247
+00:09:24,657 --> 00:09:28,937
+to the store and buy like a big pack of
+
+248
+00:09:27,057 --> 00:09:29,856
+um [snorts] cinnamon buns or carrot cake
+
+249
+00:09:28,937 --> 00:09:32,496
+or something.
+
+250
+00:09:29,856 --> 00:09:35,297
+My uh group therapist or counselor or
+
+251
+00:09:32,496 --> 00:09:39,296
+whatever you call him, um he used to say
+
+252
+00:09:35,297 --> 00:09:41,576
+that um if you want to eat a lot of food
+
+253
+00:09:39,297 --> 00:09:43,497
+or if you want to sleep a lot or play a
+
+254
+00:09:41,576 --> 00:09:44,817
+lot of video games or whatever, like
+
+255
+00:09:43,496 --> 00:09:46,336
+don't think that you're going to get
+
+256
+00:09:44,817 --> 00:09:48,456
+addicted to that. Don't worry about
+
+257
+00:09:46,336 --> 00:09:51,216
+that. We're here to solve the drug issue
+
+258
+00:09:48,456 --> 00:09:52,697
+right now. So I took that as like, okay,
+
+259
+00:09:51,216 --> 00:09:54,256
+I want to eat. So I'm going to go home
+
+260
+00:09:52,697 --> 00:09:55,657
+and eat. So I just ate every day and I
+
+261
+00:09:54,256 --> 00:09:59,336
+got pretty fat.
+
+262
+00:09:55,657 --> 00:10:01,017
+Um but I felt a lot better. [snorts] Um
+
+263
+00:09:59,336 --> 00:10:03,456
+and uh yeah, and then I would go home,
+
+264
+00:10:01,017 --> 00:10:05,197
+eat a big pack of cake uh and just fall
+
+265
+00:10:03,456 --> 00:10:07,736
+asleep.
+
+266
+00:10:05,197 --> 00:10:09,697
+>> What did you learn about yourself?
+
+267
+00:10:07,736 --> 00:10:12,538
+>> Uh before I went to rehab, I used to
+
+268
+00:10:09,697 --> 00:10:14,298
+about everything. Um very typical for
+
+269
+00:10:12,538 --> 00:10:17,337
+drug addicts. They just lie all the time
+
+270
+00:10:14,298 --> 00:10:19,258
+to protect themselves because well, the
+
+271
+00:10:17,337 --> 00:10:20,798
+big lie is you can't tell people at work
+
+272
+00:10:19,258 --> 00:10:23,177
+that you're doing drugs, right?
+
+273
+00:10:20,798 --> 00:10:25,057
+So you're at work, you're high, and
+
+274
+00:10:23,177 --> 00:10:26,457
+people ask, how how's it going? You
+
+275
+00:10:25,057 --> 00:10:28,857
+don't say how it's actually going. You
+
+276
+00:10:26,457 --> 00:10:30,737
+say it's fine. And then once you get in
+
+277
+00:10:28,857 --> 00:10:32,537
+the habit of lying about everyday life
+
+278
+00:10:30,738 --> 00:10:33,938
+all the time, it just becomes this web
+
+279
+00:10:32,538 --> 00:10:37,258
+of lies.
+
+280
+00:10:33,937 --> 00:10:38,817
+And um your life becomes a big lie and
+
+281
+00:10:37,258 --> 00:10:40,658
+you're always having to remember what
+
+282
+00:10:38,817 --> 00:10:42,697
+you told that person. Like, what did I
+
+283
+00:10:40,658 --> 00:10:45,457
+tell her I was doing? What did I tell
+
+284
+00:10:42,697 --> 00:10:47,737
+him? Uh you have this giant library of
+
+285
+00:10:45,457 --> 00:10:49,937
+lies that you've told. Um and it's
+
+286
+00:10:47,738 --> 00:10:52,578
+tedious. Um and I learned that I don't
+
+287
+00:10:49,937 --> 00:10:56,577
+have to live that way. Um most people
+
+288
+00:10:52,577 --> 00:10:58,217
+don't. It's not necessary. Uh And it's
+
+289
+00:10:56,577 --> 00:10:59,497
+very obvious now that you don't have to
+
+290
+00:10:58,217 --> 00:11:00,817
+do this, but at the time, it seemed
+
+291
+00:10:59,498 --> 00:11:01,858
+like, oh, you just have to do that. Of
+
+292
+00:11:00,817 --> 00:11:05,377
+course, you can't tell people what
+
+293
+00:11:01,857 --> 00:11:07,697
+you're doing. Um
+
+294
+00:11:05,378 --> 00:11:11,177
+Yeah, I guess I I learned that I can I
+
+295
+00:11:07,697 --> 00:11:14,377
+can have a simple, happy life. Um I can
+
+296
+00:11:11,177 --> 00:11:18,418
+be a healthy person who doesn't lie. I
+
+297
+00:11:14,378 --> 00:11:19,978
+can um have a good connection with my um
+
+298
+00:11:18,418 --> 00:11:21,898
+friends and family.
+
+299
+00:11:19,977 --> 00:11:23,337
+>> What was the hardest when the program
+
+300
+00:11:21,898 --> 00:11:24,738
+ended?
+
+301
+00:11:23,337 --> 00:11:27,337
+>> Oh, man. The hardest thing when the
+
+302
+00:11:24,738 --> 00:11:29,938
+program ended was that the program made
+
+303
+00:11:27,337 --> 00:11:31,237
+it very easy to live because you had a
+
+304
+00:11:29,937 --> 00:11:33,437
+schedule every day. You just go to the
+
+305
+00:11:31,238 --> 00:11:36,198
+program. So when the rehab program
+
+306
+00:11:33,437 --> 00:11:39,278
+ended, I was just sitting at home like
+
+307
+00:11:36,197 --> 00:11:41,518
+this, like, what the heck do I do now?
+
+308
+00:11:39,278 --> 00:11:43,437
+You know? Um a day
+
+309
+00:11:41,518 --> 00:11:45,557
+a day is incredibly long. Like, have you
+
+310
+00:11:43,437 --> 00:11:48,038
+seen how many hours there are in a day?
+
+311
+00:11:45,557 --> 00:11:50,677
+There are so many hours. Um when I was
+
+312
+00:11:48,038 --> 00:11:52,437
+doing drugs, no problem filling the day.
+
+313
+00:11:50,677 --> 00:11:54,557
+When I was in rehab, no problem filling
+
+314
+00:11:52,437 --> 00:11:57,758
+the day. But when I was alone after
+
+315
+00:11:54,557 --> 00:11:58,798
+rehab, I had nothing to do. So I started
+
+316
+00:11:57,758 --> 00:12:01,958
+programming.
+
+317
+00:11:58,798 --> 00:12:05,898
+>> Your website describes uh Ladybird as a
+
+318
+00:12:01,957 --> 00:12:07,158
+truly independent web browser.
+
+319
+00:12:05,898 --> 00:12:09,197
+What does that mean?
+
+320
+00:12:07,158 --> 00:12:11,317
+>> It means two things. We don't have an
+
+321
+00:12:09,197 --> 00:12:12,957
+engine that we took from somebody else.
+
+322
+00:12:11,317 --> 00:12:14,798
+Um that's typically how people make
+
+323
+00:12:12,957 --> 00:12:18,838
+browsers now. They take uh you know,
+
+324
+00:12:14,798 --> 00:12:21,158
+WebKit or Chrome or or um Firefox
+
+325
+00:12:18,839 --> 00:12:22,559
+and they build their own UI and maybe
+
+326
+00:12:21,158 --> 00:12:24,678
+tweak the components a little bit. But
+
+327
+00:12:22,558 --> 00:12:26,759
+it it's largely like people are just
+
+328
+00:12:24,678 --> 00:12:28,358
+taking these three main engines and and
+
+329
+00:12:26,759 --> 00:12:30,479
+repackaging them. We are independent
+
+330
+00:12:28,359 --> 00:12:33,319
+because our engine is our own from
+
+331
+00:12:30,479 --> 00:12:35,199
+scratch, ground up uh with all the good
+
+332
+00:12:33,318 --> 00:12:37,038
+and bad that comes with that, but it is
+
+333
+00:12:35,198 --> 00:12:39,678
+independent. Like uh if the other
+
+334
+00:12:37,038 --> 00:12:43,318
+engines change, we don't change. And
+
+335
+00:12:39,678 --> 00:12:45,958
+it's also independent because we are uh
+
+336
+00:12:43,318 --> 00:12:48,678
+funded entirely by sponsorships and
+
+337
+00:12:45,958 --> 00:12:50,758
+donations that are no strings attached.
+
+338
+00:12:48,678 --> 00:12:52,558
+So nobody can tell us what to do.
+
+339
+00:12:50,759 --> 00:12:53,278
+>> And how big is your development team
+
+340
+00:12:52,558 --> 00:12:55,999
+right now?
+
+341
+00:12:53,278 --> 00:12:57,879
+>> Right now, there's seven of us uh being
+
+342
+00:12:55,999 --> 00:13:00,359
+paid to work on the project. And then we
+
+343
+00:12:57,879 --> 00:13:01,839
+have a handful of maintainers outside of
+
+344
+00:13:00,359 --> 00:13:04,799
+that as well, who are volunteer
+
+345
+00:13:01,839 --> 00:13:06,719
+contributors. So they have other jobs or
+
+346
+00:13:04,798 --> 00:13:07,639
+they do other stuff and are not employed
+
+347
+00:13:06,719 --> 00:13:11,479
+to work with us.
+
+348
+00:13:07,639 --> 00:13:15,759
+>> So how much does Ladybird cost per year?
+
+349
+00:13:11,479 --> 00:13:18,158
+>> Oh, I think our current um yearly budget
+
+350
+00:13:15,759 --> 00:13:20,839
+is about half a million dollars.
+
+351
+00:13:18,158 --> 00:13:22,519
+>> In simple words, what works today and
+
+352
+00:13:20,839 --> 00:13:25,799
+what doesn't?
+
+353
+00:13:22,519 --> 00:13:27,399
+>> Oh, today most things work. For the most
+
+354
+00:13:25,798 --> 00:13:29,239
+part, if you go to a website, it will
+
+355
+00:13:27,399 --> 00:13:31,839
+work. It will look right. It will feel
+
+356
+00:13:29,239 --> 00:13:34,319
+okay. You can use it. But there are many
+
+357
+00:13:31,839 --> 00:13:36,059
+small issues that we are just going
+
+358
+00:13:34,318 --> 00:13:38,338
+through one by one.
+
+359
+00:13:36,058 --> 00:13:40,259
+And then performance, I think is our
+
+360
+00:13:38,339 --> 00:13:45,059
+main weakness. We are a little bit
+
+361
+00:13:40,259 --> 00:13:47,859
+slower at everything. And that's a hard
+
+362
+00:13:45,058 --> 00:13:50,738
+problem because the other browsers, they
+
+363
+00:13:47,859 --> 00:13:53,139
+have spent, you know, 20 years
+
+364
+00:13:50,739 --> 00:13:55,899
+optimizing their code bases.
+
+365
+00:13:53,139 --> 00:13:58,579
+You know, like PhD
+
+366
+00:13:55,899 --> 00:14:01,139
+um compiler experts building JavaScript
+
+367
+00:13:58,578 --> 00:14:03,258
+engines with like five layers of of
+
+368
+00:14:01,139 --> 00:14:05,259
+just-in-time compilers and stuff. This
+
+369
+00:14:03,259 --> 00:14:07,058
+is really heavy engineering in browsers
+
+370
+00:14:05,259 --> 00:14:09,818
+and they're really, really good
+
+371
+00:14:07,058 --> 00:14:12,938
+software. And um we have a lot to to
+
+372
+00:14:09,818 --> 00:14:14,538
+catch up to. But it's also like
+
+373
+00:14:12,938 --> 00:14:16,300
+engineering work. Like you can do it.
+
+374
+00:14:14,538 --> 00:14:18,660
+You just have to start somewhere and uh
+
+375
+00:14:16,301 --> 00:14:22,301
+measure and uh keep going. Make the line
+
+376
+00:14:18,660 --> 00:14:24,980
+go up. Now, repeat.
+
+377
+00:14:22,301 --> 00:14:27,421
+>> Ladybird's website says no user
+
+378
+00:14:24,980 --> 00:14:30,061
+monetization. Hmm. Uh what does a
+
+379
+00:14:27,421 --> 00:14:32,421
+browser normally do with its users that
+
+380
+00:14:30,061 --> 00:14:34,381
+you refuse to do?
+
+381
+00:14:32,421 --> 00:14:38,021
+>> So, the sort of standard way of
+
+382
+00:14:34,380 --> 00:14:40,500
+monetizing browsers um has been to sell
+
+383
+00:14:38,020 --> 00:14:42,700
+a default search engine placement, uh
+
+384
+00:14:40,500 --> 00:14:45,740
+which means that when you type something
+
+385
+00:14:42,701 --> 00:14:48,021
+in your address bar, like how old is
+
+386
+00:14:45,740 --> 00:14:49,821
+dog? Or I don't know, a real query. But
+
+387
+00:14:48,020 --> 00:14:51,660
+um you you search for something, it goes
+
+388
+00:14:49,821 --> 00:14:53,261
+to a search engine by default, right? Uh
+
+389
+00:14:51,660 --> 00:14:56,100
+it might be Google, might be Bing,
+
+390
+00:14:53,260 --> 00:14:58,100
+Yahoo, whatever. Um and that search
+
+391
+00:14:56,100 --> 00:14:59,240
+engine is paying the browser to be the
+
+392
+00:14:58,100 --> 00:15:01,721
+default.
+
+393
+00:14:59,240 --> 00:15:04,000
+Uh and that's how browsers have financed
+
+394
+00:15:01,721 --> 00:15:05,841
+their entire operations. One year, I
+
+395
+00:15:04,000 --> 00:15:08,081
+think uh Google was paying Apple
+
+396
+00:15:05,841 --> 00:15:09,721
+something like $20 billion for the
+
+397
+00:15:08,081 --> 00:15:12,760
+default search traffic.
+
+398
+00:15:09,721 --> 00:15:14,520
+So, it's big business, big money, and um
+
+399
+00:15:12,760 --> 00:15:17,120
+it certainly pays for the entire Safari
+
+400
+00:15:14,520 --> 00:15:20,160
+organization. And same thing at, you
+
+401
+00:15:17,120 --> 00:15:21,680
+know, Firefox. Obviously, uh they also
+
+402
+00:15:20,160 --> 00:15:23,000
+uh send search to Google and they get
+
+403
+00:15:21,681 --> 00:15:25,961
+paid for that and their entire
+
+404
+00:15:23,000 --> 00:15:28,520
+organization is funded by that. And uh
+
+405
+00:15:25,961 --> 00:15:29,760
+at Google, I I mean, yeah, search pays
+
+406
+00:15:28,520 --> 00:15:31,280
+for everything at Google, I guess. Or I
+
+407
+00:15:29,760 --> 00:15:33,520
+don't know what pays for stuff at Google
+
+408
+00:15:31,280 --> 00:15:35,560
+anymore. I don't want to pretend to to
+
+409
+00:15:33,520 --> 00:15:38,240
+understand how their uh finances work,
+
+410
+00:15:35,561 --> 00:15:40,281
+but um everybody is paid by the search
+
+411
+00:15:38,240 --> 00:15:42,760
+industry. And that's how you monetize
+
+412
+00:15:40,280 --> 00:15:44,280
+users, is that you uh just send the
+
+413
+00:15:42,760 --> 00:15:47,721
+search traffic somewhere and then you
+
+414
+00:15:44,280 --> 00:15:50,660
+get paid for that. And uh we don't do
+
+415
+00:15:47,721 --> 00:15:53,661
+that. Uh we don't want to. We think that
+
+416
+00:15:50,660 --> 00:15:56,500
+um there are other ways to finance this
+
+417
+00:15:53,660 --> 00:15:58,620
+whole thing and uh probably we're not
+
+418
+00:15:56,500 --> 00:16:00,461
+going to be able to make as much money
+
+419
+00:15:58,620 --> 00:16:01,941
+with other strategies, but then we have
+
+420
+00:16:00,461 --> 00:16:03,620
+to come up with a a way to build a
+
+421
+00:16:01,941 --> 00:16:04,860
+browser without needing all that money.
+
+422
+00:16:03,620 --> 00:16:07,540
+And that's what we're trying.
+
+423
+00:16:04,860 --> 00:16:11,860
+>> So, no user monetization. Uh Mozilla had
+
+424
+00:16:07,541 --> 00:16:13,981
+a similar promise and removed it in
+
+425
+00:16:11,860 --> 00:16:17,620
+2025.
+
+426
+00:16:13,980 --> 00:16:19,741
+What makes your no different, like
+
+427
+00:16:17,620 --> 00:16:23,381
+legally or structurally?
+
+428
+00:16:19,741 --> 00:16:27,461
+>> Uh structurally, we are a nonprofit and
+
+429
+00:16:23,381 --> 00:16:29,201
+uh we have um committed ourselves to no
+
+430
+00:16:27,461 --> 00:16:32,021
+strings attached.
+
+431
+00:16:29,201 --> 00:16:33,221
+We've committed ourselves to um no user
+
+432
+00:16:32,022 --> 00:16:35,782
+monetization. We've made all these
+
+433
+00:16:33,221 --> 00:16:37,901
+commitments and that's sort of how our
+
+434
+00:16:35,782 --> 00:16:39,742
+our nonprofit is structured. If we were
+
+435
+00:16:37,902 --> 00:16:41,062
+to do anything differently, then we have
+
+436
+00:16:39,741 --> 00:16:43,822
+failed at our mission and I have
+
+437
+00:16:41,062 --> 00:16:45,341
+betrayed you all and uh I should be
+
+438
+00:16:43,822 --> 00:16:46,741
+fired. The whole thing should be shut
+
+439
+00:16:45,341 --> 00:16:48,221
+down. That's how I feel. Like we're
+
+440
+00:16:46,741 --> 00:16:49,461
+we're all in on this and if it if it
+
+441
+00:16:48,221 --> 00:16:51,662
+doesn't work, if people don't want to
+
+442
+00:16:49,461 --> 00:16:53,741
+sponsor, then the whole thing dies. So
+
+443
+00:16:51,662 --> 00:16:55,782
+be it, but we tried.
+
+444
+00:16:53,741 --> 00:16:57,942
+>> What is the hardest part of building the
+
+445
+00:16:55,782 --> 00:17:01,142
+browser from scratch?
+
+446
+00:16:57,942 --> 00:17:04,902
+>> I think the hardest thing is probably
+
+447
+00:17:01,142 --> 00:17:08,102
+the long tail of websites that exist out
+
+448
+00:17:04,902 --> 00:17:10,422
+there that you don't know about, that do
+
+449
+00:17:08,102 --> 00:17:11,542
+something um that you've never seen
+
+450
+00:17:10,422 --> 00:17:13,701
+before.
+
+451
+00:17:11,541 --> 00:17:14,781
+And because we have all these like big
+
+452
+00:17:13,701 --> 00:17:17,061
+websites, you know, there's the
+
+453
+00:17:14,781 --> 00:17:19,140
+Facebooks and the and the Instagrams and
+
+454
+00:17:17,061 --> 00:17:21,260
+the YouTubes and uh all these things,
+
+455
+00:17:19,141 --> 00:17:22,701
+GitHub. And you can get those things
+
+456
+00:17:21,260 --> 00:17:24,061
+working well because, you know, we know
+
+457
+00:17:22,701 --> 00:17:26,902
+about them and we use them and and we
+
+458
+00:17:24,061 --> 00:17:30,221
+test them. But um there's always like
+
+459
+00:17:26,902 --> 00:17:33,182
+Mama's restaurant on some small town in
+
+460
+00:17:30,221 --> 00:17:36,061
+Greece that has her little menu website
+
+461
+00:17:33,182 --> 00:17:37,582
+and uh we've never been to her website
+
+462
+00:17:36,061 --> 00:17:38,661
+and maybe it doesn't work in Ladybird
+
+463
+00:17:37,582 --> 00:17:39,682
+and how the hell are we going to find
+
+464
+00:17:38,662 --> 00:17:41,241
+out?
+
+465
+00:17:39,682 --> 00:17:43,041
+Uh so that we can even start to debug
+
+466
+00:17:41,241 --> 00:17:45,642
+what's wrong. Uh I think that's the big
+
+467
+00:17:43,041 --> 00:17:48,281
+challenge with making a browser is that
+
+468
+00:17:45,642 --> 00:17:50,122
+the web is gigantic and it has old and
+
+469
+00:17:48,281 --> 00:17:52,841
+new pages that people have made and
+
+470
+00:17:50,122 --> 00:17:55,562
+they've made them in different ways and
+
+471
+00:17:52,842 --> 00:17:58,322
+uh it's really, really hard to make
+
+472
+00:17:55,561 --> 00:18:02,281
+everything work properly.
+
+473
+00:17:58,321 --> 00:18:04,641
+But I do think with AI, there's finally
+
+474
+00:18:02,281 --> 00:18:07,081
+something of a solution to this that you
+
+475
+00:18:04,642 --> 00:18:09,442
+can have a lot of help from agents to go
+
+476
+00:18:07,082 --> 00:18:10,522
+and find these websites and and test
+
+477
+00:18:09,442 --> 00:18:12,682
+them and such.
+
+478
+00:18:10,521 --> 00:18:14,721
+So something that I used to be kind of
+
+479
+00:18:12,682 --> 00:18:17,162
+scared of or pessimistic about almost,
+
+480
+00:18:14,721 --> 00:18:18,922
+um has changed a lot with with that. On
+
+481
+00:18:17,162 --> 00:18:21,303
+the technical side, building a browser
+
+482
+00:18:18,922 --> 00:18:24,143
+is not particularly hard. Like it's
+
+483
+00:18:21,303 --> 00:18:26,223
+extremely well specified. There are many
+
+484
+00:18:24,143 --> 00:18:28,942
+mature implementations. They're all open
+
+485
+00:18:26,222 --> 00:18:31,062
+source. So you can like learn from all
+
+486
+00:18:28,942 --> 00:18:34,103
+of them. You can read the specs.
+
+487
+00:18:31,063 --> 00:18:36,743
+Um there's infinite web pages to test.
+
+488
+00:18:34,103 --> 00:18:39,942
+And there's also like lots of good tests
+
+489
+00:18:36,742 --> 00:18:43,262
+for the web platform. It's honestly like
+
+490
+00:18:39,942 --> 00:18:44,942
+kind of a great environment to build in.
+
+491
+00:18:43,262 --> 00:18:47,462
+Uh the main challenge I guess is that
+
+492
+00:18:44,942 --> 00:18:49,383
+it's just a giant task.
+
+493
+00:18:47,462 --> 00:18:52,062
+>> You mentioned a lot of things and I
+
+494
+00:18:49,383 --> 00:18:56,123
+think we'll cover them in more details.
+
+495
+00:18:52,063 --> 00:18:58,963
+Uh so but very simple question.
+
+496
+00:18:56,123 --> 00:19:03,043
+Why would a normal person switch from
+
+497
+00:18:58,962 --> 00:19:04,082
+Chrome or Firefox? Give me one practical
+
+498
+00:19:03,042 --> 00:19:06,402
+reason.
+
+499
+00:19:04,083 --> 00:19:08,603
+>> One practical reason. Damn. I don't
+
+500
+00:19:06,403 --> 00:19:09,903
+think a a normal non-technical person
+
+501
+00:19:08,603 --> 00:19:12,483
+should switch.
+
+502
+00:19:09,903 --> 00:19:14,682
+Um not anytime soon anyway. There are
+
+503
+00:19:12,482 --> 00:19:16,403
+two reasons why we want people to try
+
+504
+00:19:14,682 --> 00:19:18,682
+Ladybird. The first one is kind of
+
+505
+00:19:16,403 --> 00:19:20,163
+ideological. It's that it's an
+
+506
+00:19:18,682 --> 00:19:22,242
+independent browser that we're making
+
+507
+00:19:20,163 --> 00:19:23,803
+just for you, not for somebody else to
+
+508
+00:19:22,242 --> 00:19:26,242
+make money from you.
+
+509
+00:19:23,803 --> 00:19:28,163
+Um if you like that, then take a look at
+
+510
+00:19:26,242 --> 00:19:29,883
+what we're doing. You might like it. If
+
+511
+00:19:28,163 --> 00:19:31,762
+you don't care about that, you don't
+
+512
+00:19:29,883 --> 00:19:33,962
+give a crap. Like you're happy for for
+
+513
+00:19:31,762 --> 00:19:36,082
+everybody to get your data, uh get your
+
+514
+00:19:33,962 --> 00:19:37,502
+search queries and make whatever money
+
+515
+00:19:36,083 --> 00:19:39,983
+they can with that. You don't care. You
+
+516
+00:19:37,502 --> 00:19:42,782
+just want a good browser. Okay. Ignore
+
+517
+00:19:39,982 --> 00:19:44,702
+that part. Uh the other part is um I
+
+518
+00:19:42,782 --> 00:19:47,822
+think we want to make like a really good
+
+519
+00:19:44,702 --> 00:19:49,222
+feeling browser. Like uh just a I
+
+520
+00:19:47,823 --> 00:19:51,543
+imagine that the browser is kind of a
+
+521
+00:19:49,222 --> 00:19:54,103
+window between you and the web.
+
+522
+00:19:51,542 --> 00:19:55,462
+And the window is pretty thick. And I
+
+523
+00:19:54,103 --> 00:19:56,863
+would like to make a browser that's like
+
+524
+00:19:55,462 --> 00:20:00,782
+a little thinner so you feel like you're
+
+525
+00:19:56,863 --> 00:20:03,743
+closer to the web. Um it should be um
+
+526
+00:20:00,782 --> 00:20:05,542
+fast, sleek, uh really responsive is
+
+527
+00:20:03,742 --> 00:20:08,062
+something that's important.
+
+528
+00:20:05,542 --> 00:20:10,022
+I hate when my browser hangs or when it
+
+529
+00:20:08,063 --> 00:20:12,783
+stutters or animations are not smooth,
+
+530
+00:20:10,022 --> 00:20:14,742
+stuff like that. Um we would like to
+
+531
+00:20:12,782 --> 00:20:17,423
+build something that feels really good.
+
+532
+00:20:14,742 --> 00:20:18,942
+Um you know how Apple sometimes
+
+533
+00:20:17,423 --> 00:20:20,262
+sometimes Apple gets it really right
+
+534
+00:20:18,942 --> 00:20:22,062
+with their products and they just feel
+
+535
+00:20:20,262 --> 00:20:22,982
+so good and so amazing and everyone can
+
+536
+00:20:22,063 --> 00:20:24,225
+see it.
+
+537
+00:20:22,982 --> 00:20:27,544
+Like of the iPhones have been
+
+538
+00:20:24,224 --> 00:20:28,904
+incredible. Um and and sometimes it
+
+539
+00:20:27,545 --> 00:20:30,505
+doesn't work out for Apple, but but when
+
+540
+00:20:28,904 --> 00:20:32,184
+it does, it's amazing. And I I would
+
+541
+00:20:30,505 --> 00:20:34,625
+love to create something that has that
+
+542
+00:20:32,184 --> 00:20:35,825
+feeling that you just it just feels
+
+543
+00:20:34,625 --> 00:20:40,865
+good.
+
+544
+00:20:35,825 --> 00:20:43,265
+Um and I think we have the ability to to
+
+545
+00:20:40,865 --> 00:20:45,585
+try some stuff like that. Uh we are a a
+
+546
+00:20:43,265 --> 00:20:46,945
+smaller team and obviously we don't have
+
+547
+00:20:45,585 --> 00:20:49,098
+the resources, but we do have the
+
+548
+00:20:46,944 --> 00:20:50,625
+ability to maneuver and experiment
+
+549
+00:20:49,098 --> 00:20:53,304
+[snorts] perhaps a lot more than the
+
+550
+00:20:50,625 --> 00:20:55,625
+bigger companies can.
+
+551
+00:20:53,305 --> 00:20:58,785
+And uh we're already already making some
+
+552
+00:20:55,625 --> 00:21:01,184
+interesting uh technological things that
+
+553
+00:20:58,785 --> 00:21:03,025
+um other browsers can't do. Like uh
+
+554
+00:21:01,184 --> 00:21:06,345
+we're we're more multi-threaded for
+
+555
+00:21:03,025 --> 00:21:07,585
+example than the major browsers.
+
+556
+00:21:06,345 --> 00:21:09,944
+And we're continuing to expand in that
+
+557
+00:21:07,585 --> 00:21:12,065
+direction to to um make sure that things
+
+558
+00:21:09,944 --> 00:21:14,345
+are always smooth. And I think uh
+
+559
+00:21:12,065 --> 00:21:17,305
+there's there's room to to do really
+
+560
+00:21:14,345 --> 00:21:18,904
+impressive stuff there. Um so, yeah. So,
+
+561
+00:21:17,305 --> 00:21:21,025
+I think there's ideological reasons and
+
+562
+00:21:18,904 --> 00:21:23,825
+then there's sort of product feel
+
+563
+00:21:21,025 --> 00:21:26,025
+reasons. And I do not pretend that we
+
+564
+00:21:23,825 --> 00:21:28,345
+have a good feeling product today, uh
+
+565
+00:21:26,025 --> 00:21:30,705
+but I think we can get there.
+
+566
+00:21:28,345 --> 00:21:33,184
+Um and I think we you can already see
+
+567
+00:21:30,704 --> 00:21:35,424
+that we're going there, but uh yeah,
+
+568
+00:21:33,184 --> 00:21:38,105
+it's it's still a journey. That was a
+
+569
+00:21:35,424 --> 00:21:41,464
+long answer. Sorry. [laughter]
+
+570
+00:21:38,105 --> 00:21:44,625
+>> On June 5th, you stopped accepting pull
+
+571
+00:21:41,464 --> 00:21:46,984
+requests from people outside the team.
+
+572
+00:21:44,625 --> 00:21:50,184
+Uh but just two months earlier, talking
+
+573
+00:21:46,984 --> 00:21:53,264
+about the impact on of AI on open source
+
+574
+00:21:50,184 --> 00:21:56,384
+development, uh you said like the easy
+
+575
+00:21:53,265 --> 00:21:59,145
+solution is to just close the gate, but
+
+576
+00:21:56,384 --> 00:22:02,065
+that's not a sustainable path.
+
+577
+00:21:59,144 --> 00:22:02,305
+We need new people to be coming in.
+
+578
+00:22:02,065 --> 00:22:03,424
+>> Yeah.
+
+579
+00:22:02,305 --> 00:22:05,384
+>> What changed?
+
+580
+00:22:03,424 --> 00:22:08,984
+>> Yeah, that's a that's a great gotcha. I
+
+581
+00:22:05,384 --> 00:22:12,625
+definitely got that wrong. Um so, I
+
+582
+00:22:08,984 --> 00:22:15,464
+think what changed was I originally,
+
+583
+00:22:12,625 --> 00:22:18,664
+even with AI coming out um and me using
+
+584
+00:22:15,464 --> 00:22:20,424
+AI to code, I kept thinking that code is
+
+585
+00:22:18,664 --> 00:22:23,345
+still very valuable.
+
+586
+00:22:20,424 --> 00:22:25,105
+That there's this great value in code um
+
+587
+00:22:23,345 --> 00:22:26,905
+because it's so expensive to produce.
+
+588
+00:22:25,105 --> 00:22:30,905
+And that's sort of that's the world that
+
+589
+00:22:26,905 --> 00:22:32,745
+we lived in until recently. Um where in
+
+590
+00:22:30,905 --> 00:22:35,346
+order to make code, you needed like a
+
+591
+00:22:32,746 --> 00:22:37,226
+programmer and you needed the programmer
+
+592
+00:22:35,346 --> 00:22:39,266
+to be motivated and interested and you
+
+593
+00:22:37,226 --> 00:22:40,106
+needed his time and you needed domain
+
+594
+00:22:39,266 --> 00:22:41,426
+knowledge.
+
+595
+00:22:40,105 --> 00:22:44,066
+You couldn't just have anybody make
+
+596
+00:22:41,425 --> 00:22:47,306
+code. But suddenly, anybody can make
+
+597
+00:22:44,066 --> 00:22:49,105
+code. Uh and for pretty cheap at the
+
+598
+00:22:47,306 --> 00:22:50,546
+moment. Like the the price of producing
+
+599
+00:22:49,105 --> 00:22:52,786
+code has just gone down so much that
+
+600
+00:22:50,546 --> 00:22:55,986
+it's unthinkable.
+
+601
+00:22:52,786 --> 00:22:57,986
+Um which also means the value of code
+
+602
+00:22:55,986 --> 00:22:59,306
+goes down. And that's the the
+
+603
+00:22:57,986 --> 00:23:00,946
+connection. I didn't make that
+
+604
+00:22:59,306 --> 00:23:05,226
+originally, that like now that it's
+
+605
+00:23:00,945 --> 00:23:09,185
+cheap to make, it also has less value.
+
+606
+00:23:05,226 --> 00:23:12,186
+So, um once I made that connection, I
+
+607
+00:23:09,185 --> 00:23:14,625
+realized that um
+
+608
+00:23:12,185 --> 00:23:16,985
+accepting code from strangers has always
+
+609
+00:23:14,625 --> 00:23:18,225
+been risky, right? Like you send me some
+
+610
+00:23:16,986 --> 00:23:20,746
+code and say, hey, put this in your
+
+611
+00:23:18,226 --> 00:23:24,066
+project. I added that feature uh that I
+
+612
+00:23:20,746 --> 00:23:25,586
+like. And I would say, I don't know you,
+
+613
+00:23:24,066 --> 00:23:27,625
+but man, you put in a lot of time to
+
+614
+00:23:25,586 --> 00:23:30,546
+build this feature. It seems good. I'll
+
+615
+00:23:27,625 --> 00:23:32,026
+take it. Um there was that risk there.
+
+616
+00:23:30,546 --> 00:23:35,346
+Like I don't know really what your
+
+617
+00:23:32,026 --> 00:23:38,066
+intentions are. But now the the value of
+
+618
+00:23:35,346 --> 00:23:39,786
+code has gone down so much, but the risk
+
+619
+00:23:38,066 --> 00:23:41,546
+is still the same. You're receiving like
+
+620
+00:23:39,786 --> 00:23:43,746
+thousands of lines from strangers all
+
+621
+00:23:41,546 --> 00:23:46,826
+the time. You don't know what anybody's
+
+622
+00:23:43,746 --> 00:23:49,346
+intentions are. And all you know is that
+
+623
+00:23:46,826 --> 00:23:50,665
+they have $20 to spend on a AI
+
+624
+00:23:49,346 --> 00:23:54,826
+subscription.
+
+625
+00:23:50,665 --> 00:23:57,025
+Um and it's just not a reasonable um
+
+626
+00:23:54,826 --> 00:24:00,625
+economic trade anymore to accept all
+
+627
+00:23:57,026 --> 00:24:02,625
+that risk for so little value when you
+
+628
+00:24:00,625 --> 00:24:04,465
+can instead change the transaction. So
+
+629
+00:24:02,625 --> 00:24:06,786
+what they give you is a description of
+
+630
+00:24:04,465 --> 00:24:08,985
+what uh the bug they're solving is or
+
+631
+00:24:06,786 --> 00:24:12,066
+what feature they would like. You take
+
+632
+00:24:08,986 --> 00:24:13,506
+that. You you make it yourself with AI,
+
+633
+00:24:12,066 --> 00:24:16,185
+cheaply, quickly.
+
+634
+00:24:13,506 --> 00:24:17,666
+Um you solve the same problem, but now
+
+635
+00:24:16,185 --> 00:24:20,105
+you know exactly what your intentions
+
+636
+00:24:17,665 --> 00:24:22,505
+are. So that's sort of how my mental
+
+637
+00:24:20,105 --> 00:24:24,185
+model changed. Again, very controversial
+
+638
+00:24:22,506 --> 00:24:28,146
+topic. People have a lot of feelings on
+
+639
+00:24:24,185 --> 00:24:31,226
+this. Um and it does create, of course,
+
+640
+00:24:28,145 --> 00:24:34,906
+a huge issue of where do we get new
+
+641
+00:24:31,227 --> 00:24:36,907
+people? Because the uh pull request was
+
+642
+00:24:34,906 --> 00:24:38,346
+sort of the main way to contribute to
+
+643
+00:24:36,906 --> 00:24:40,426
+open source and the main way for new
+
+644
+00:24:38,346 --> 00:24:43,227
+people to get into it.
+
+645
+00:24:40,426 --> 00:24:46,746
+Um but I I think that everything just
+
+646
+00:24:43,227 --> 00:24:49,667
+has to be re-architected here. Um the
+
+647
+00:24:46,747 --> 00:24:53,467
+the GitHub era of open source is over.
+
+648
+00:24:49,666 --> 00:24:55,067
+Um it's not coming back. Uh uh every day
+
+649
+00:24:53,467 --> 00:24:57,387
+you see more people shutting down pull
+
+650
+00:24:55,067 --> 00:24:59,787
+requests saying some version of what I
+
+651
+00:24:57,386 --> 00:25:01,826
+just said. And I think that's going to
+
+652
+00:24:59,787 --> 00:25:04,146
+keep happening until all the big
+
+653
+00:25:01,826 --> 00:25:05,747
+projects are closed because you you just
+
+654
+00:25:04,146 --> 00:25:08,226
+it's not an acceptable trade to take
+
+655
+00:25:05,747 --> 00:25:10,907
+that much risk for so little value.
+
+656
+00:25:08,227 --> 00:25:12,987
+Um and
+
+657
+00:25:10,906 --> 00:25:15,746
+when this happens, then where do we get
+
+658
+00:25:12,987 --> 00:25:18,627
+new people? So my thinking is, I might
+
+659
+00:25:15,747 --> 00:25:21,346
+be wrong. My thinking is the issue
+
+660
+00:25:18,626 --> 00:25:24,746
+becomes the new contribution vehicle.
+
+661
+00:25:21,346 --> 00:25:26,866
+Um and that's the way you contribute to
+
+662
+00:25:24,747 --> 00:25:29,346
+uh open source open development projects
+
+663
+00:25:26,866 --> 00:25:30,946
+is that you describe um what you would
+
+664
+00:25:29,346 --> 00:25:33,067
+like to see. You describe what the
+
+665
+00:25:30,946 --> 00:25:35,546
+problem you're having is. You do this in
+
+666
+00:25:33,067 --> 00:25:38,227
+a really good way.
+
+667
+00:25:35,547 --> 00:25:40,307
+And that's your way to sort of establish
+
+668
+00:25:38,227 --> 00:25:43,227
+yourself in a community and and gain the
+
+669
+00:25:40,307 --> 00:25:46,027
+trust. We have to get away from taking
+
+670
+00:25:43,227 --> 00:25:48,747
+code from strangers because the yeah,
+
+671
+00:25:46,027 --> 00:25:50,947
+the risk calculation is totally screwed.
+
+672
+00:25:48,747 --> 00:25:51,687
+>> Before June, how many contributors uh
+
+673
+00:25:50,946 --> 00:25:53,726
+did you have?
+
+674
+00:25:51,686 --> 00:25:56,926
+>> Man, I think we had like maybe 40 or 50
+
+675
+00:25:53,727 --> 00:26:01,247
+sometimes. Um it varied month to month,
+
+676
+00:25:56,926 --> 00:26:02,366
+uh but quite many. Uh a lot of them were
+
+677
+00:26:01,247 --> 00:26:04,507
+like they would come, do one
+
+678
+00:26:02,366 --> 00:26:07,166
+contribution and then never come back.
+
+679
+00:26:04,507 --> 00:26:10,007
+That's pretty typical. Uh just people
+
+680
+00:26:07,166 --> 00:26:12,326
+doing drive-by contributions. And it's
+
+681
+00:26:10,007 --> 00:26:15,326
+sad to see that go, but at the same
+
+682
+00:26:12,326 --> 00:26:16,926
+time, that's also like where the main
+
+683
+00:26:15,326 --> 00:26:18,406
+risk comes from is the drive-by
+
+684
+00:26:16,926 --> 00:26:21,006
+contribution with unknown intentions,
+
+685
+00:26:18,406 --> 00:26:23,486
+right? It was a very controversial thing
+
+686
+00:26:21,007 --> 00:26:26,326
+to close the door on it, but I have this
+
+687
+00:26:23,487 --> 00:26:28,887
+thing where once I believe something is
+
+688
+00:26:26,326 --> 00:26:29,807
+the right decision, then I don't want to
+
+689
+00:26:28,886 --> 00:26:31,348
+delay it.
+
+690
+00:26:29,807 --> 00:26:33,348
+I don't want to like sit and wait until
+
+691
+00:26:31,348 --> 00:26:35,509
+the right time to make everyone mad. I
+
+692
+00:26:33,348 --> 00:26:38,229
+just pull off the band-aid. Everyone
+
+693
+00:26:35,509 --> 00:26:39,828
+gets mad. Okay. Now we're done. Uh we
+
+694
+00:26:38,229 --> 00:26:42,429
+don't have to do this anymore.
+
+695
+00:26:39,828 --> 00:26:42,668
+>> But uh in in in your project, Ladybird,
+
+696
+00:26:42,429 --> 00:26:43,429
+like
+
+697
+00:26:42,669 --> 00:26:45,909
+>> Yeah.
+
+698
+00:26:43,429 --> 00:26:49,149
+>> do you think this this small team with
+
+699
+00:26:45,909 --> 00:26:51,269
+AI can build the the whole browser?
+
+700
+00:26:49,148 --> 00:26:53,948
+>> Yeah, for sure. Something that's really
+
+701
+00:26:51,269 --> 00:26:56,548
+funny about AI is it seems to me that it
+
+702
+00:26:53,949 --> 00:26:57,869
+is more uh powerful for a small team
+
+703
+00:26:56,548 --> 00:26:59,429
+than a big team.
+
+704
+00:26:57,868 --> 00:27:02,988
+I'm glad that we are not a thousand
+
+705
+00:26:59,429 --> 00:27:05,909
+people because my god, that would be
+
+706
+00:27:02,989 --> 00:27:10,229
+chaos. Like a thousand people going full
+
+707
+00:27:05,909 --> 00:27:13,469
+speed with AI in one codebase.
+
+708
+00:27:10,229 --> 00:27:16,709
+Um I think our team size is probably
+
+709
+00:27:13,469 --> 00:27:19,669
+perfect for this actually. So, in a way,
+
+710
+00:27:16,709 --> 00:27:23,548
+we have had this blessing of gaining
+
+711
+00:27:19,669 --> 00:27:25,109
+this massive leverage at a perfect team
+
+712
+00:27:23,548 --> 00:27:26,229
+size at just the right time.
+
+713
+00:27:25,108 --> 00:27:28,068
+I don't know. I haven't talked to
+
+714
+00:27:26,229 --> 00:27:31,629
+anybody at the big browser teams about
+
+715
+00:27:28,068 --> 00:27:34,548
+this, but I am curious like how is AI
+
+716
+00:27:31,628 --> 00:27:37,269
+affecting them? Is anybody inside their
+
+717
+00:27:34,548 --> 00:27:38,548
+team like going crazy and just fixing
+
+718
+00:27:37,269 --> 00:27:40,749
+everything, running all over the
+
+719
+00:27:38,548 --> 00:27:42,788
+codebase like you can now?
+
+720
+00:27:40,749 --> 00:27:46,189
+Uh or are they sort of suppressing that
+
+721
+00:27:42,788 --> 00:27:49,028
+because it would be chaos in a big team?
+
+722
+00:27:46,189 --> 00:27:50,969
+Um cuz we are certainly running all over
+
+723
+00:27:49,028 --> 00:27:53,209
+the place just fixing everything.
+
+724
+00:27:50,969 --> 00:27:55,129
+Um and it's amazing.
+
+725
+00:27:53,209 --> 00:27:56,889
+>> With this decision, shutting pull
+
+726
+00:27:55,128 --> 00:28:00,308
+requests,
+
+727
+00:27:56,888 --> 00:28:02,728
+is Ladybird still open source?
+
+728
+00:28:00,308 --> 00:28:05,568
+>> Yes, of course. Uh it's open source in
+
+729
+00:28:02,729 --> 00:28:07,609
+the most literal sense. Like it's um you
+
+730
+00:28:05,568 --> 00:28:09,688
+can download the source code, you can
+
+731
+00:28:07,608 --> 00:28:12,208
+change it, you can uh redistribute it.
+
+732
+00:28:09,689 --> 00:28:14,569
+You can do whatever you want to it
+
+733
+00:28:12,209 --> 00:28:17,209
+basically. It's all two clause BSD
+
+734
+00:28:14,568 --> 00:28:20,168
+licensed. Um
+
+735
+00:28:17,209 --> 00:28:23,849
+I think some people conflate open source
+
+736
+00:28:20,169 --> 00:28:26,569
+and um GitHub era
+
+737
+00:28:23,848 --> 00:28:28,568
+open contribution uh as the same thing,
+
+738
+00:28:26,568 --> 00:28:30,848
+but they're really not. It it wasn't
+
+739
+00:28:28,568 --> 00:28:32,128
+that from the the beginning and it's I
+
+740
+00:28:30,848 --> 00:28:35,109
+think it's not going to stay that way
+
+741
+00:28:32,128 --> 00:28:38,389
+either. Um the GitHub was amazing. Like
+
+742
+00:28:35,109 --> 00:28:40,589
+it was a fantastic thing where everybody
+
+743
+00:28:38,390 --> 00:28:42,430
+had GitHub accounts and we made our
+
+744
+00:28:40,589 --> 00:28:43,029
+repos and we made pull requests to each
+
+745
+00:28:42,430 --> 00:28:46,549
+other.
+
+746
+00:28:43,029 --> 00:28:49,430
+Um but I think that time is over and
+
+747
+00:28:46,549 --> 00:28:52,430
+it's not coming back and um my message
+
+748
+00:28:49,430 --> 00:28:55,310
+to GitHub is that you should um like
+
+749
+00:28:52,430 --> 00:28:56,910
+adapt your product to the new times
+
+750
+00:28:55,309 --> 00:28:57,909
+instead of holding on to the old
+
+751
+00:28:56,910 --> 00:28:59,190
+workflow.
+
+752
+00:28:57,910 --> 00:29:02,009
+And also work on your server
+
+753
+00:28:59,190 --> 00:29:03,789
+reliability. Uh
+
+754
+00:29:02,009 --> 00:29:06,910
+Uh I feel like I'm being being mean to
+
+755
+00:29:03,789 --> 00:29:09,589
+GitHub, but I do think that they are
+
+756
+00:29:06,910 --> 00:29:12,870
+sort of uh representing the old way of
+
+757
+00:29:09,589 --> 00:29:15,250
+doing things that um is not going to
+
+758
+00:29:12,869 --> 00:29:17,849
+survive and it has to change.
+
+759
+00:29:15,250 --> 00:29:20,650
+>> Well, next you posted about the stages
+
+760
+00:29:17,849 --> 00:29:24,449
+of grief of open source in the age of
+
+761
+00:29:20,650 --> 00:29:24,850
+AI. Grief means something died. What
+
+762
+00:29:24,450 --> 00:29:29,289
+died?
+
+763
+00:29:24,849 --> 00:29:29,289
+>> I guess what died is
+
+764
+00:29:29,569 --> 00:29:34,769
+You know when you move to a new city and
+
+765
+00:29:31,529 --> 00:29:36,649
+then this whole life that you had just
+
+766
+00:29:34,769 --> 00:29:37,970
+disappears. Like you used to go to this
+
+767
+00:29:36,650 --> 00:29:40,450
+grocery store, you used to go to this
+
+768
+00:29:37,970 --> 00:29:41,569
+bus stop, you used to see this guy that
+
+769
+00:29:40,450 --> 00:29:43,769
+you don't know his name, but you see him
+
+770
+00:29:41,569 --> 00:29:46,529
+every day. He lives nearby you. And all
+
+771
+00:29:43,769 --> 00:29:48,450
+of that stuff just ends. And I feel like
+
+772
+00:29:46,529 --> 00:29:50,490
+that's what happened to us with
+
+773
+00:29:48,450 --> 00:29:52,490
+programming in a way. Like all of these
+
+774
+00:29:50,490 --> 00:29:54,250
+little rituals that we had, all the ways
+
+775
+00:29:52,490 --> 00:29:56,250
+that we would program, like all the
+
+776
+00:29:54,250 --> 00:29:57,930
+little things you would do in the
+
+777
+00:29:56,250 --> 00:29:59,210
+editor, like like the way you organized
+
+778
+00:29:57,930 --> 00:30:01,370
+your code, the your coding style, the
+
+779
+00:29:59,210 --> 00:30:02,769
+way you put your braces.
+
+780
+00:30:01,369 --> 00:30:05,929
+Uh all of these things that we used to
+
+781
+00:30:02,769 --> 00:30:07,410
+care about, they just like poof. And I
+
+782
+00:30:05,930 --> 00:30:11,049
+think a natural response to that is
+
+783
+00:30:07,410 --> 00:30:13,009
+grief. Like you feel uh you you grieve
+
+784
+00:30:11,049 --> 00:30:14,970
+that you lost something that was really
+
+785
+00:30:13,009 --> 00:30:18,250
+important to you, big part of your life.
+
+786
+00:30:14,970 --> 00:30:20,610
+And now you live in this new place where
+
+787
+00:30:18,250 --> 00:30:22,650
+everything is new and different and
+
+788
+00:30:20,609 --> 00:30:25,490
+sure, it's very technologically advanced
+
+789
+00:30:22,650 --> 00:30:27,050
+and cool and clean and whatever, but
+
+790
+00:30:25,490 --> 00:30:28,809
+every now and then you think about like
+
+791
+00:30:27,049 --> 00:30:31,769
+what you used to do. Whenever I've gone
+
+792
+00:30:28,809 --> 00:30:34,329
+through like grief in real life, outside
+
+793
+00:30:31,769 --> 00:30:37,230
+of this like normal grief or whatever,
+
+794
+00:30:34,329 --> 00:30:40,390
+it's it's also been this emotional
+
+795
+00:30:37,230 --> 00:30:41,990
+uncontrollable process that you just you
+
+796
+00:30:40,391 --> 00:30:45,230
+just have to sometimes you have to cry
+
+797
+00:30:41,990 --> 00:30:46,831
+or be angry or whatever and
+
+798
+00:30:45,230 --> 00:30:48,671
+That's just what it is.
+
+799
+00:30:46,832 --> 00:30:51,031
+>> But do you believe everyone will be
+
+800
+00:30:48,671 --> 00:30:53,312
+using AI at some point?
+
+801
+00:30:51,030 --> 00:30:56,750
+>> If you want to be paid to make software,
+
+802
+00:30:53,311 --> 00:30:58,951
+yes. I think if you want to be paid to
+
+803
+00:30:56,750 --> 00:31:01,551
+write software by hand, then you have to
+
+804
+00:30:58,951 --> 00:31:06,192
+be like one of the top 10 experts in the
+
+805
+00:31:01,551 --> 00:31:08,230
+world at that and probably they're going
+
+806
+00:31:06,192 --> 00:31:09,750
+to let you do it as a courtesy because
+
+807
+00:31:08,230 --> 00:31:11,111
+they want to hire you, not because it's
+
+808
+00:31:09,750 --> 00:31:15,230
+useful.
+
+809
+00:31:11,111 --> 00:31:18,671
+Um and I I think it's already kind of
+
+810
+00:31:15,230 --> 00:31:21,030
+irresponsible for the most part to write
+
+811
+00:31:18,671 --> 00:31:22,391
+software by hand because agents can do a
+
+812
+00:31:21,030 --> 00:31:24,711
+better job.
+
+813
+00:31:22,391 --> 00:31:28,791
+And it's certainly irresponsible to have
+
+814
+00:31:24,711 --> 00:31:31,592
+only human review of code. Um
+
+815
+00:31:28,790 --> 00:31:33,831
+And yeah, I I I don't think that there's
+
+816
+00:31:31,592 --> 00:31:35,592
+a career, a realistic career for anybody
+
+817
+00:31:33,832 --> 00:31:36,991
+to write software by hand. Everybody is
+
+818
+00:31:35,592 --> 00:31:38,352
+going to have to use AI or do something
+
+819
+00:31:36,990 --> 00:31:41,432
+else.
+
+820
+00:31:38,352 --> 00:31:42,352
+>> It's irresponsible to have only human
+
+821
+00:31:41,432 --> 00:31:43,352
+reviews.
+
+822
+00:31:42,352 --> 00:31:45,471
+>> Yeah.
+
+823
+00:31:43,352 --> 00:31:47,871
+>> Like something like half a year ago, it
+
+824
+00:31:45,471 --> 00:31:49,030
+was like irresponsible not to have like
+
+825
+00:31:47,871 --> 00:31:49,552
+human reviews.
+
+826
+00:31:49,030 --> 00:31:50,551
+>> Yeah.
+
+827
+00:31:49,551 --> 00:31:53,071
+>> So it's changing.
+
+828
+00:31:50,551 --> 00:31:55,471
+>> I think so. And I think eventually it
+
+829
+00:31:53,071 --> 00:31:57,470
+will be irresponsible to have human
+
+830
+00:31:55,471 --> 00:32:01,311
+reviews because it will slow you down so
+
+831
+00:31:57,471 --> 00:32:04,111
+much that it prevents you to um move
+
+832
+00:32:01,311 --> 00:32:05,831
+forward as fast as you could be.
+
+833
+00:32:04,111 --> 00:32:07,791
+>> Let's talk about money.
+
+834
+00:32:05,832 --> 00:32:10,230
+>> Mm Sure.
+
+835
+00:32:07,790 --> 00:32:12,831
+>> Ladybird lives on donations, but
+
+836
+00:32:10,230 --> 00:32:14,990
+building a browser can cost millions
+
+837
+00:32:12,832 --> 00:32:17,592
+maybe. Who are your main sponsors?
+
+838
+00:32:14,990 --> 00:32:21,110
+>> Um Oh man, we have a whole bunch of
+
+839
+00:32:17,592 --> 00:32:22,791
+sponsors, um but I don't want to list
+
+840
+00:32:21,111 --> 00:32:24,391
+them because I would forget somebody and
+
+841
+00:32:22,790 --> 00:32:26,270
+then I would feel like an
+
+842
+00:32:24,391 --> 00:32:28,552
+We like to have many, many different
+
+843
+00:32:26,270 --> 00:32:31,510
+ones because it means that we're not
+
+844
+00:32:28,551 --> 00:32:33,030
+dependent on a single one. And um that's
+
+845
+00:32:31,510 --> 00:32:35,911
+often a criticism that we get. It's
+
+846
+00:32:33,030 --> 00:32:37,311
+like, well, what if you do Sure, your
+
+847
+00:32:35,911 --> 00:32:39,393
+sponsorships are no strings attached,
+
+848
+00:32:37,311 --> 00:32:42,352
+but what if you say something that makes
+
+849
+00:32:39,393 --> 00:32:46,313
+a big sponsor leave? That's why we got
+
+850
+00:32:42,353 --> 00:32:47,952
+to have many big sponsors. Um and then I
+
+851
+00:32:46,313 --> 00:32:49,913
+don't know. I I say a lot of things and
+
+852
+00:32:47,952 --> 00:32:52,552
+nobody left yet.
+
+853
+00:32:49,913 --> 00:32:54,873
+>> Well, we did some research and I need to
+
+854
+00:32:52,553 --> 00:32:55,713
+I need to mention some names, sorry.
+
+855
+00:32:54,873 --> 00:32:59,033
+>> Sure.
+
+856
+00:32:55,712 --> 00:33:01,832
+>> So, um it looks like your biggest check
+
+857
+00:32:59,032 --> 00:33:03,352
+came from uh Chris Wanstrath, who is a
+
+858
+00:33:01,833 --> 00:33:04,033
+co-founder of GitHub.
+
+859
+00:33:03,353 --> 00:33:06,952
+>> Sure.
+
+860
+00:33:04,032 --> 00:33:08,792
+>> And he gave the project $1 million. So,
+
+861
+00:33:06,952 --> 00:33:11,752
+how did it feel?
+
+862
+00:33:08,792 --> 00:33:14,632
+>> It was very cool. Um I was very very
+
+863
+00:33:11,752 --> 00:33:16,852
+glad that he saw our potential and
+
+864
+00:33:14,633 --> 00:33:18,573
+wanted to help out. Uh Chris not only
+
+865
+00:33:16,853 --> 00:33:20,972
+put in the first million dollars into
+
+866
+00:33:18,573 --> 00:33:24,093
+the nonprofit, but he also helped me set
+
+867
+00:33:20,972 --> 00:33:25,332
+it up and and create the corporation and
+
+868
+00:33:24,093 --> 00:33:26,133
+uh all the legal structure and
+
+869
+00:33:25,333 --> 00:33:28,733
+everything.
+
+870
+00:33:26,133 --> 00:33:31,133
+So, um I'm incredibly grateful to Chris
+
+871
+00:33:28,732 --> 00:33:34,772
+for everything. Um he was also on the
+
+872
+00:33:31,133 --> 00:33:36,333
+board in the beginning, um until we had
+
+873
+00:33:34,772 --> 00:33:38,653
+everything set up.
+
+874
+00:33:36,333 --> 00:33:41,133
+Um and then he stepped down after a
+
+875
+00:33:38,653 --> 00:33:43,492
+year. And now we have an independent
+
+876
+00:33:41,133 --> 00:33:45,333
+board so that uh we don't want to have
+
+877
+00:33:43,492 --> 00:33:48,173
+sponsors on the board.
+
+878
+00:33:45,333 --> 00:33:49,733
+Uh but he uh in the in the early days,
+
+879
+00:33:48,173 --> 00:33:51,333
+we didn't have anybody else to be on the
+
+880
+00:33:49,732 --> 00:33:54,292
+board, so he was he was helping out with
+
+881
+00:33:51,333 --> 00:33:58,413
+that. Um no, it felt awesome. It was so
+
+882
+00:33:54,292 --> 00:34:01,692
+cool. Like um it I'd never had that
+
+883
+00:33:58,413 --> 00:34:03,413
+amount of money um before, and I felt
+
+884
+00:34:01,692 --> 00:34:05,972
+like this is really cool and also I have
+
+885
+00:34:03,413 --> 00:34:08,532
+to be incredibly responsible now and not
+
+886
+00:34:05,972 --> 00:34:10,893
+mess this up because my goodness.
+
+887
+00:34:08,532 --> 00:34:12,211
+>> What what did that money um make
+
+888
+00:34:10,893 --> 00:34:15,333
+possible?
+
+889
+00:34:12,211 --> 00:34:18,132
+>> Oh, uh really it allowed me to hire more
+
+890
+00:34:15,333 --> 00:34:22,693
+people. That was the big thing. So,
+
+891
+00:34:18,132 --> 00:34:26,731
+until that point, I'd had two employees.
+
+892
+00:34:22,693 --> 00:34:28,972
+Um but once we got Chris on board and uh
+
+893
+00:34:26,731 --> 00:34:30,652
+this big uh donation and we started the
+
+894
+00:34:28,972 --> 00:34:33,293
+nonprofit and everything, then we were
+
+895
+00:34:30,652 --> 00:34:35,971
+able to expand I think originally to
+
+896
+00:34:33,293 --> 00:34:38,793
+five, then six, and seven now um
+
+897
+00:34:35,972 --> 00:34:40,474
+employees, which has been great.
+
+898
+00:34:38,793 --> 00:34:41,394
+And really allowed us to go a lot
+
+899
+00:34:40,474 --> 00:34:45,434
+faster.
+
+900
+00:34:41,393 --> 00:34:48,393
+>> Big companies like Shopify, Cloudflare,
+
+901
+00:34:45,434 --> 00:34:51,074
+they are your sponsors. Can any of your
+
+902
+00:34:48,393 --> 00:34:52,153
+sponsors influence how you build
+
+903
+00:34:51,074 --> 00:34:54,713
+Ladybird?
+
+904
+00:34:52,153 --> 00:34:58,074
+>> No. Um no, that's part of the deal, is
+
+905
+00:34:54,713 --> 00:34:59,713
+that they cannot influence that. We make
+
+906
+00:34:58,074 --> 00:35:01,753
+it very clear that they don't get
+
+907
+00:34:59,713 --> 00:35:02,753
+anything from us. They don't get to tell
+
+908
+00:35:01,753 --> 00:35:04,594
+us what to do.
+
+909
+00:35:02,753 --> 00:35:06,313
+We'll put your logo on our website.
+
+910
+00:35:04,594 --> 00:35:11,074
+We'll say thank you very much on social
+
+911
+00:35:06,313 --> 00:35:14,033
+media. And that's it. Um And so far,
+
+912
+00:35:11,074 --> 00:35:16,434
+it's working. But we understand, of
+
+913
+00:35:14,034 --> 00:35:17,514
+course, that it's like a little bit hype
+
+914
+00:35:16,434 --> 00:35:18,794
+driven.
+
+915
+00:35:17,514 --> 00:35:21,153
+Like Ladybird has been like a little bit
+
+916
+00:35:18,793 --> 00:35:24,594
+hyped up and people are excited about
+
+917
+00:35:21,153 --> 00:35:25,753
+it. And maybe some some companies
+
+918
+00:35:24,594 --> 00:35:27,273
+sponsor because they just want to be
+
+919
+00:35:25,753 --> 00:35:30,114
+part of the hype. I don't know. We don't
+
+920
+00:35:27,273 --> 00:35:35,074
+know. Um we'll see how it plays out long
+
+921
+00:35:30,114 --> 00:35:37,914
+term. We have had offers from um
+
+922
+00:35:35,074 --> 00:35:40,074
+sponsors that wanted to give us money if
+
+923
+00:35:37,914 --> 00:35:43,274
+we do this or that. And then we just
+
+924
+00:35:40,074 --> 00:35:44,554
+said that we can't uh we can't we we are
+
+925
+00:35:43,273 --> 00:35:47,114
+not allowed to take that kind of
+
+926
+00:35:44,554 --> 00:35:48,554
+agreement, basically. I think in most of
+
+927
+00:35:47,114 --> 00:35:50,114
+those cases, they ended up sponsoring
+
+928
+00:35:48,554 --> 00:35:52,273
+anyway, no strings attached. They said,
+
+929
+00:35:50,114 --> 00:35:54,034
+well, we still want to sponsor. We just
+
+930
+00:35:52,273 --> 00:35:56,513
+we thought we should ask for something,
+
+931
+00:35:54,034 --> 00:35:59,713
+but if we can't, then that's fine too.
+
+932
+00:35:56,514 --> 00:36:00,994
+>> There are other new browser engines, but
+
+933
+00:35:59,713 --> 00:36:04,233
+uh
+
+934
+00:36:00,994 --> 00:36:07,074
+few people know them. Why does Ladybird
+
+935
+00:36:04,233 --> 00:36:10,393
+get so much attention and money? Is it
+
+936
+00:36:07,074 --> 00:36:12,454
+Is it the code or is it you?
+
+937
+00:36:10,393 --> 00:36:15,133
+>> Um I don't think it's the code. It's
+
+938
+00:36:12,454 --> 00:36:17,414
+probably um probably a lot because of
+
+939
+00:36:15,134 --> 00:36:19,853
+me, because I've been out yelling about
+
+940
+00:36:17,414 --> 00:36:24,374
+it and showing everybody and talking
+
+941
+00:36:19,853 --> 00:36:25,614
+constantly um on YouTube, on Twitter,
+
+942
+00:36:24,373 --> 00:36:28,613
+all over the place.
+
+943
+00:36:25,614 --> 00:36:30,454
+Um I don't think that if if I would have
+
+944
+00:36:28,614 --> 00:36:32,494
+just been coding this on GitHub by
+
+945
+00:36:30,454 --> 00:36:34,254
+myself, nobody knew about it. I never
+
+946
+00:36:32,494 --> 00:36:37,134
+talked about it. We wouldn't have any
+
+947
+00:36:34,253 --> 00:36:39,534
+sponsors. Um that's just how that works.
+
+948
+00:36:37,134 --> 00:36:43,213
+Like if you want sponsors, you have to
+
+949
+00:36:39,534 --> 00:36:44,195
+be visible. You have to be um
+
+950
+00:36:43,213 --> 00:36:49,835
+I guess
+
+951
+00:36:44,195 --> 00:36:51,516
+somewhat pleasant. Um you have to uh do
+
+952
+00:36:49,835 --> 00:36:53,634
+marketing essentially. And like
+
+953
+00:36:51,516 --> 00:36:54,916
+programmers don't like to do marketing,
+
+954
+00:36:53,635 --> 00:36:56,395
+but it's just something that you have to
+
+955
+00:36:54,916 --> 00:36:58,635
+do. Like I'm doing marketing right now.
+
+956
+00:36:56,394 --> 00:37:00,755
+It's just part of life. I think a lot of
+
+957
+00:36:58,635 --> 00:37:02,875
+open source projects, they're kind of
+
+958
+00:37:00,755 --> 00:37:04,435
+upset sometimes. They're like, why isn't
+
+959
+00:37:02,875 --> 00:37:06,635
+anybody giving us money? It's because
+
+960
+00:37:04,436 --> 00:37:08,436
+you're not doing marketing. You have to
+
+961
+00:37:06,635 --> 00:37:11,516
+actually make yourself presentable and
+
+962
+00:37:08,436 --> 00:37:14,076
+go do some marketing and be visible. Um
+
+963
+00:37:11,516 --> 00:37:15,796
+and
+
+964
+00:37:14,076 --> 00:37:17,476
+even then, you might not get any
+
+965
+00:37:15,795 --> 00:37:20,394
+sponsorships, but at least you'll have a
+
+966
+00:37:17,476 --> 00:37:22,195
+chance. Um I
+
+967
+00:37:20,394 --> 00:37:25,594
+I sometimes see people talking about how
+
+968
+00:37:22,195 --> 00:37:27,556
+uh like, oh, somebody should put more
+
+969
+00:37:25,594 --> 00:37:29,195
+money into uh all these open source
+
+970
+00:37:27,556 --> 00:37:30,476
+projects. Somebody should donate to all
+
+971
+00:37:29,195 --> 00:37:31,435
+these maintainers. Somebody should,
+
+972
+00:37:30,476 --> 00:37:33,595
+somebody, somebody, somebody. It's
+
+973
+00:37:31,436 --> 00:37:36,516
+always somebody else's money. But what
+
+974
+00:37:33,594 --> 00:37:39,076
+I've found with Ladybird is that you
+
+975
+00:37:36,516 --> 00:37:41,115
+have to go ask for the money. Uh money
+
+976
+00:37:39,076 --> 00:37:44,594
+is not going to come to you. Uh but if
+
+977
+00:37:41,114 --> 00:37:47,275
+you go ask, you'll be surprised how many
+
+978
+00:37:44,594 --> 00:37:49,955
+are happy to sponsor. If you're doing
+
+979
+00:37:47,275 --> 00:37:51,475
+something that is cool, that you can
+
+980
+00:37:49,956 --> 00:37:53,756
+communicate that is cool, that is
+
+981
+00:37:51,476 --> 00:37:56,115
+interesting, good somehow, there's a lot
+
+982
+00:37:53,755 --> 00:37:59,036
+of budgets out there for sponsorships.
+
+983
+00:37:56,114 --> 00:38:00,995
+Um and
+
+984
+00:37:59,036 --> 00:38:01,956
+in my experience, it turns out people
+
+985
+00:38:00,996 --> 00:38:05,076
+don't even try.
+
+986
+00:38:01,956 --> 00:38:10,836
+>> Back in 2022, uh during the Serenity
+
+987
+00:38:05,076 --> 00:38:14,516
+days, uh your personal income was $4,200
+
+988
+00:38:10,835 --> 00:38:16,475
+a month, which covered, quote, a modest
+
+989
+00:38:14,516 --> 00:38:16,796
+life in Sweden.
+
+990
+00:38:16,476 --> 00:38:19,635
+>> Yeah.
+
+991
+00:38:16,795 --> 00:38:22,715
+>> Has your lifestyle changed now where
+
+992
+00:38:19,635 --> 00:38:26,756
+that Ladybird is a much bigger project?
+
+993
+00:38:22,715 --> 00:38:30,915
+>> Lifestyle is basically the same, but um
+
+994
+00:38:26,755 --> 00:38:32,516
+uh I'm at least uh not uh losing money
+
+995
+00:38:30,916 --> 00:38:35,394
+every month anymore.
+
+996
+00:38:32,516 --> 00:38:38,394
+Not not burning savings, so that's good.
+
+997
+00:38:35,394 --> 00:38:42,036
+And uh not worrying about money. When I
+
+998
+00:38:38,394 --> 00:38:43,675
+quit my day job to do Serenity, um that
+
+999
+00:38:42,036 --> 00:38:47,117
+was not sustainable.
+
+1000
+00:38:43,675 --> 00:38:50,757
+So I was like burning savings and I just
+
+1001
+00:38:47,117 --> 00:38:52,356
+thought if I quit and I focus on this
+
+1002
+00:38:50,757 --> 00:38:53,797
+something good will happen. Like I'll
+
+1003
+00:38:52,356 --> 00:38:57,356
+figure out a way to make it work. I got
+
+1004
+00:38:53,797 --> 00:38:59,356
+to try. And it did work out, but it
+
+1005
+00:38:57,356 --> 00:39:02,677
+could have not. It was a chance I took,
+
+1006
+00:38:59,356 --> 00:39:06,596
+right? So um definitely more comfortable
+
+1007
+00:39:02,677 --> 00:39:08,557
+now, but lifestyle basically the same.
+
+1008
+00:39:06,597 --> 00:39:10,757
+>> Your projects have an interesting story
+
+1009
+00:39:08,556 --> 00:39:14,276
+when it comes to programming languages.
+
+1010
+00:39:10,757 --> 00:39:16,396
+C++, Swift, Rust, and even Yocto, an
+
+1011
+00:39:14,277 --> 00:39:19,557
+attempt to create your own language. You
+
+1012
+00:39:16,396 --> 00:39:22,036
+started with C++. Of course, C++ was an
+
+1013
+00:39:19,556 --> 00:39:26,636
+obvious choice for operating systems,
+
+1014
+00:39:22,036 --> 00:39:29,196
+for browsers in the 90s, but was it in
+
+1015
+00:39:26,637 --> 00:39:31,477
+2019, 2018?
+
+1016
+00:39:29,197 --> 00:39:34,157
+>> Probably wasn't the best choice, but it
+
+1017
+00:39:31,476 --> 00:39:36,676
+was a comfortable choice for me at the
+
+1018
+00:39:34,157 --> 00:39:39,277
+time. Uh it was the language that I knew
+
+1019
+00:39:36,677 --> 00:39:40,356
+best because I worked on browsers in
+
+1020
+00:39:39,277 --> 00:39:43,637
+C++.
+
+1021
+00:39:40,356 --> 00:39:47,076
+And one of the big criticisms I always
+
+1022
+00:39:43,637 --> 00:39:49,077
+heard early on was like, why C++? It's
+
+1023
+00:39:47,077 --> 00:39:51,037
+not safe. What are you doing? This is
+
+1024
+00:39:49,077 --> 00:39:53,517
+not good. I guess I was a little
+
+1025
+00:39:51,036 --> 00:39:55,436
+defensive about it at the time because I
+
+1026
+00:39:53,516 --> 00:39:56,916
+was comfortable with C++. I didn't want
+
+1027
+00:39:55,436 --> 00:39:58,996
+to go through the trouble of learning
+
+1028
+00:39:56,916 --> 00:40:00,677
+new language. So I was like, ah,
+
+1029
+00:39:58,996 --> 00:40:04,036
+whatever, don't worry about it for a
+
+1030
+00:40:00,677 --> 00:40:06,396
+while. But eventually I accepted that,
+
+1031
+00:40:04,036 --> 00:40:09,996
+you know, we need to move towards
+
+1032
+00:40:06,396 --> 00:40:14,197
+safety, memory safety in in our systems.
+
+1033
+00:40:09,996 --> 00:40:18,596
+At the time I put a very high premium on
+
+1034
+00:40:14,197 --> 00:40:20,436
+sort of developer ergonomics, like human
+
+1035
+00:40:18,597 --> 00:40:21,836
+feel. Like it should feel really good to
+
+1036
+00:40:20,436 --> 00:40:24,317
+write the code. It should look
+
+1037
+00:40:21,836 --> 00:40:26,836
+beautiful. All of these things, like I
+
+1038
+00:40:24,317 --> 00:40:29,356
+wanted a screenshot of the code to look
+
+1039
+00:40:26,836 --> 00:40:31,016
+wonderful. Like not one unnecessary
+
+1040
+00:40:29,356 --> 00:40:32,956
+character or whatever.
+
+1041
+00:40:31,016 --> 00:40:35,196
+I had all these ideas about that. With
+
+1042
+00:40:32,956 --> 00:40:36,876
+that headspace, what we ended up with
+
+1043
+00:40:35,197 --> 00:40:38,396
+was like, well, no language is beautiful
+
+1044
+00:40:36,876 --> 00:40:41,036
+enough. No language is convenient
+
+1045
+00:40:38,396 --> 00:40:42,956
+enough. We have to make our own.
+
+1046
+00:40:41,036 --> 00:40:44,436
+That's the only way, right? So that's
+
+1047
+00:40:42,956 --> 00:40:46,596
+what I believed.
+
+1048
+00:40:44,436 --> 00:40:49,877
+>> Going a little bit earlier, like with
+
+1049
+00:40:46,597 --> 00:40:53,158
+C++, so you wrote a series of blog posts
+
+1050
+00:40:49,878 --> 00:40:57,077
+regarding like how to use C++ properly,
+
+1051
+00:40:53,157 --> 00:40:59,518
+and it sounds almost like custom C++.
+
+1052
+00:40:57,077 --> 00:41:02,878
+What was the main goal behind that?
+
+1053
+00:40:59,518 --> 00:41:04,798
+>> Every major project that uses C++ ends
+
+1054
+00:41:02,878 --> 00:41:09,077
+up creating sort of an incompatible
+
+1055
+00:41:04,797 --> 00:41:11,477
+dialect of C++. That's just something
+
+1056
+00:41:09,077 --> 00:41:13,918
+with C++ programmers. Like we can't help
+
+1057
+00:41:11,478 --> 00:41:16,117
+ourselves. We just we think that we know
+
+1058
+00:41:13,918 --> 00:41:19,038
+the right way to make a vector or a hash
+
+1059
+00:41:16,117 --> 00:41:20,597
+table, and everybody else doesn't know
+
+1060
+00:41:19,038 --> 00:41:22,478
+how to do it properly. Because of that,
+
+1061
+00:41:20,597 --> 00:41:24,557
+every C++ project, once it gets big
+
+1062
+00:41:22,478 --> 00:41:26,478
+enough, has its own, you know, string
+
+1063
+00:41:24,557 --> 00:41:28,318
+types and stuff. I don't know. It's a
+
+1064
+00:41:26,478 --> 00:41:30,597
+disease. We all have it. I was no
+
+1065
+00:41:28,318 --> 00:41:31,998
+better. So I had a a lot of opinions
+
+1066
+00:41:30,597 --> 00:41:34,998
+about like this is the right way to do
+
+1067
+00:41:31,998 --> 00:41:38,117
+C++, right? And I inherited a lot of
+
+1068
+00:41:34,998 --> 00:41:39,717
+that from Apple, where there was Even
+
+1069
+00:41:38,117 --> 00:41:42,478
+inside Apple, there's like 10 different
+
+1070
+00:41:39,717 --> 00:41:44,518
+ways that's the right way to do C++, and
+
+1071
+00:41:42,478 --> 00:41:46,838
+the teams don't agree with each other.
+
+1072
+00:41:44,518 --> 00:41:48,878
+It's all very silly. But uh so I was
+
+1073
+00:41:46,838 --> 00:41:52,077
+part of that culture, and I wrote
+
+1074
+00:41:48,878 --> 00:41:54,557
+various posts about how we use C++ in
+
+1075
+00:41:52,077 --> 00:41:57,157
+Serenity, some of the patterns we use.
+
+1076
+00:41:54,557 --> 00:41:59,557
+But even with all those techniques and
+
+1077
+00:41:57,157 --> 00:42:02,837
+all those like tricks and stuff, we
+
+1078
+00:41:59,557 --> 00:42:03,938
+couldn't make C++ safe. Um there's not a
+
+1079
+00:42:02,838 --> 00:42:05,418
+trick in the world that can.
+
+1080
+00:42:03,938 --> 00:42:08,738
+Unfortunately, the language has to
+
+1081
+00:42:05,418 --> 00:42:11,617
+change. And the language is not changing
+
+1082
+00:42:08,737 --> 00:42:14,257
+very fast. And um, if you're following
+
+1083
+00:42:11,617 --> 00:42:15,777
+sort of the C++ the language development
+
+1084
+00:42:14,257 --> 00:42:17,297
+itself,
+
+1085
+00:42:15,777 --> 00:42:20,977
+they are trying to make progress on
+
+1086
+00:42:17,297 --> 00:42:22,777
+safety. But there are forces in the C++
+
+1087
+00:42:20,978 --> 00:42:25,018
+community that are sort of pushing back
+
+1088
+00:42:22,777 --> 00:42:27,617
+on the idea that safety matters, or like
+
+1089
+00:42:25,018 --> 00:42:28,737
+it's not such a big deal or. And then
+
+1090
+00:42:27,617 --> 00:42:30,458
+there's like a thousand different ways
+
+1091
+00:42:28,737 --> 00:42:31,917
+to approach safety, and they're not
+
+1092
+00:42:30,458 --> 00:42:34,137
+making great progress.
+
+1093
+00:42:31,918 --> 00:42:35,657
+Uh and so yeah, we accepted that we have
+
+1094
+00:42:34,137 --> 00:42:39,217
+to do something different. We have to
+
+1095
+00:42:35,657 --> 00:42:41,217
+move away from C++. We
+
+1096
+00:42:39,217 --> 00:42:45,097
+ended up trying our own language at
+
+1097
+00:42:41,217 --> 00:42:47,337
+first. Um and we built that out, and I
+
+1098
+00:42:45,097 --> 00:42:49,737
+thought it looked so beautiful and it
+
+1099
+00:42:47,338 --> 00:42:53,260
+was so pleasant to write.
+
+1100
+00:42:49,737 --> 00:42:55,019
+But the actual task then of like
+
+1101
+00:42:53,260 --> 00:42:57,980
+converting our giant codebase to this
+
+1102
+00:42:55,019 --> 00:42:59,619
+new language was less attractive. I
+
+1103
+00:42:57,980 --> 00:43:02,139
+would sit down every day at my computer
+
+1104
+00:42:59,619 --> 00:43:04,380
+and I could choose like, do I want to
+
+1105
+00:43:02,139 --> 00:43:06,500
+improve the system or do I want to
+
+1106
+00:43:04,380 --> 00:43:08,380
+rewrite some existing part of the system
+
+1107
+00:43:06,500 --> 00:43:09,420
+so that nothing improves, but it's in a
+
+1108
+00:43:08,380 --> 00:43:10,860
+different language?
+
+1109
+00:43:09,420 --> 00:43:12,860
+And every day I would just choose
+
+1110
+00:43:10,860 --> 00:43:16,340
+improve the system somehow instead. And
+
+1111
+00:43:12,860 --> 00:43:19,420
+just this whole task of like rewriting,
+
+1112
+00:43:16,340 --> 00:43:21,900
+it just kept not getting chosen. And
+
+1113
+00:43:19,420 --> 00:43:23,380
+that was really the issue. Like that was
+
+1114
+00:43:21,900 --> 00:43:25,019
+that's why we didn't make any progress
+
+1115
+00:43:23,380 --> 00:43:25,579
+because it was less attractive to work
+
+1116
+00:43:25,019 --> 00:43:28,300
+on it.
+
+1117
+00:43:25,579 --> 00:43:31,400
+>> So Swift was another part of language
+
+1118
+00:43:28,300 --> 00:43:34,200
+journey. Why didn't Swift work for you?
+
+1119
+00:43:31,400 --> 00:43:36,519
+>> I guess this was in 2024.
+
+1120
+00:43:34,199 --> 00:43:38,639
+Apple were working on Swift. They were
+
+1121
+00:43:36,519 --> 00:43:41,039
+doing big talk about how they were going
+
+1122
+00:43:38,639 --> 00:43:42,440
+to have C++ interoperability and it was
+
+1123
+00:43:41,039 --> 00:43:43,679
+going to be amazing.
+
+1124
+00:43:42,440 --> 00:43:45,639
+And you're going to be able to have
+
+1125
+00:43:43,679 --> 00:43:47,839
+Swift and C++ side by side in your
+
+1126
+00:43:45,639 --> 00:43:51,039
+codebase and you can incrementally
+
+1127
+00:43:47,840 --> 00:43:52,079
+rewrite to safe Swift and it will just
+
+1128
+00:43:51,039 --> 00:43:54,840
+work.
+
+1129
+00:43:52,079 --> 00:43:57,960
+Um and
+
+1130
+00:43:54,840 --> 00:44:00,079
+turns out it didn't work as well as we
+
+1131
+00:43:57,960 --> 00:44:02,079
+hoped it would. And that's not to say
+
+1132
+00:44:00,079 --> 00:44:03,519
+that Apple did anything wrong or badly.
+
+1133
+00:44:02,079 --> 00:44:06,559
+I think they were just very focused on
+
+1134
+00:44:03,519 --> 00:44:08,320
+their own use cases and they were not
+
+1135
+00:44:06,559 --> 00:44:11,679
+super interested in our use cases, which
+
+1136
+00:44:08,320 --> 00:44:13,240
+were much broader. Even though we we
+
+1137
+00:44:11,679 --> 00:44:14,599
+still tried and we pushed and we worked
+
+1138
+00:44:13,239 --> 00:44:16,199
+with the Swift team at Apple and they
+
+1139
+00:44:14,599 --> 00:44:18,799
+were very helpful in fixing stuff for
+
+1140
+00:44:16,199 --> 00:44:20,159
+us. And eventually we kind of ended up
+
+1141
+00:44:18,800 --> 00:44:21,440
+in the same place though, where like,
+
+1142
+00:44:20,159 --> 00:44:24,039
+okay, so now I can choose between
+
+1143
+00:44:21,440 --> 00:44:26,440
+improving our Swift rewrite or improving
+
+1144
+00:44:24,039 --> 00:44:27,800
+the browser. And once again, we just
+
+1145
+00:44:26,440 --> 00:44:30,119
+fell into the trap of improving the
+
+1146
+00:44:27,800 --> 00:44:35,560
+browser, not focusing on the rewrite.
+
+1147
+00:44:30,119 --> 00:44:38,799
+But in 2026, this um magical lifeline
+
+1148
+00:44:35,559 --> 00:44:39,820
+appeared which was uh these AI agents
+
+1149
+00:44:38,800 --> 00:44:41,600
+came out.
+
+1150
+00:44:39,820 --> 00:44:44,000
+I mean, they had been out for a year or
+
+1151
+00:44:41,599 --> 00:44:46,759
+more already, but um I think it was like
+
+1152
+00:44:44,000 --> 00:44:49,679
+over Christmas 2025 when they put out
+
+1153
+00:44:46,760 --> 00:44:53,960
+was it like uh Opus 45 or something like
+
+1154
+00:44:49,679 --> 00:44:57,120
+that? Opus Opus 4 series. Uh it was so
+
+1155
+00:44:53,960 --> 00:45:00,201
+good for the first time, and myself and
+
+1156
+00:44:57,121 --> 00:45:03,360
+many others spent Christmas break just
+
+1157
+00:45:00,201 --> 00:45:04,440
+making stuff. Um it was incredible, you
+
+1158
+00:45:03,360 --> 00:45:06,360
+know? Like you could make anything. I
+
+1159
+00:45:04,440 --> 00:45:08,120
+made so I made apps over Christmas that
+
+1160
+00:45:06,360 --> 00:45:09,360
+I'm still using every day. I thought
+
+1161
+00:45:08,121 --> 00:45:11,280
+like maybe we could do all our
+
+1162
+00:45:09,360 --> 00:45:13,721
+programming like this. Like even on the
+
+1163
+00:45:11,280 --> 00:45:15,721
+browser, not just these goofy apps. Like
+
+1164
+00:45:13,721 --> 00:45:17,081
+I have a I made like a calorie tracker
+
+1165
+00:45:15,721 --> 00:45:18,360
+that I have on my phone, stuff like
+
+1166
+00:45:17,081 --> 00:45:20,401
+that. Like I thought like you can make
+
+1167
+00:45:18,360 --> 00:45:22,681
+these silly little apps. Maybe the
+
+1168
+00:45:20,400 --> 00:45:24,320
+browser one day. So I I started thinking
+
+1169
+00:45:22,681 --> 00:45:25,400
+like, okay, so maybe we can do that.
+
+1170
+00:45:24,320 --> 00:45:27,560
+Maybe
+
+1171
+00:45:25,400 --> 00:45:29,800
+maybe we can actually make some frigging
+
+1172
+00:45:27,561 --> 00:45:32,881
+progress on this language change. Uh in
+
+1173
+00:45:29,800 --> 00:45:37,320
+February, I uh decided to actually try
+
+1174
+00:45:32,880 --> 00:45:39,100
+it, and I had both um both um Codex and
+
+1175
+00:45:37,320 --> 00:45:41,340
+Claude code at the time.
+
+1176
+00:45:39,101 --> 00:45:42,941
+Uh and I was kind of using both and and
+
+1177
+00:45:41,340 --> 00:45:44,260
+trying to use them to like criticize
+
+1178
+00:45:42,940 --> 00:45:46,300
+each other and I don't know. We were all
+
+1179
+00:45:44,260 --> 00:45:48,260
+like toying with different approaches. I
+
+1180
+00:45:46,300 --> 00:45:50,980
+guess we still are. So I was thinking at
+
+1181
+00:45:48,260 --> 00:45:53,661
+the time that human ergonomics don't
+
+1182
+00:45:50,981 --> 00:45:55,621
+matter anymore. What matters is agent
+
+1183
+00:45:53,661 --> 00:45:56,941
+ergonomics. So we should use a language
+
+1184
+00:45:55,621 --> 00:45:58,780
+that is like well understood by the
+
+1185
+00:45:56,940 --> 00:46:00,780
+agents, has like an established
+
+1186
+00:45:58,780 --> 00:46:02,260
+ecosystem and and we can make fast
+
+1187
+00:46:00,780 --> 00:46:04,980
+progress. Like if we try to do a new
+
+1188
+00:46:02,260 --> 00:46:06,500
+language with an agent, then like none
+
+1189
+00:46:04,981 --> 00:46:07,901
+of that is in the training data, so it
+
+1190
+00:46:06,501 --> 00:46:10,821
+will be at a disadvantage the whole
+
+1191
+00:46:07,900 --> 00:46:13,380
+time. So let's just use a a a well-known
+
+1192
+00:46:10,820 --> 00:46:15,540
+language and
+
+1193
+00:46:13,380 --> 00:46:18,740
+what language has like all the technical
+
+1194
+00:46:15,541 --> 00:46:22,661
+um benefits that we want? That is Rust.
+
+1195
+00:46:18,740 --> 00:46:24,181
+It just wasn't ergonomic to write Rust
+
+1196
+00:46:22,661 --> 00:46:26,581
+because it doesn't have object
+
+1197
+00:46:24,181 --> 00:46:28,101
+orientation uh in the same way that C++
+
+1198
+00:46:26,581 --> 00:46:30,260
+does with like virtual functions and
+
+1199
+00:46:28,101 --> 00:46:32,740
+inheritance and all that jazz that is
+
+1200
+00:46:30,260 --> 00:46:34,740
+very convenient when you're writing um
+
+1201
+00:46:32,740 --> 00:46:36,101
+code as a human. It's easy to model
+
+1202
+00:46:34,740 --> 00:46:37,860
+things that way, especially if you learn
+
+1203
+00:46:36,101 --> 00:46:39,861
+programming that way. But if that if
+
+1204
+00:46:37,860 --> 00:46:41,860
+none of that matters, and if if it's
+
+1205
+00:46:39,860 --> 00:46:43,181
+purely a technical choice, like what
+
+1206
+00:46:41,860 --> 00:46:45,520
+would allow us to make the best
+
+1207
+00:46:43,181 --> 00:46:47,340
+technical uh software?
+
+1208
+00:46:45,521 --> 00:46:47,941
+Then Rust seemed like the obvious right
+
+1209
+00:46:47,340 --> 00:46:50,260
+choice.
+
+1210
+00:46:47,940 --> 00:46:53,820
+>> This is this is the moment where when I
+
+1211
+00:46:50,260 --> 00:46:57,402
+I need to remind you something. In 2024,
+
+1212
+00:46:53,820 --> 00:47:01,402
+during this uh Swift transition, so you
+
+1213
+00:46:57,402 --> 00:47:04,242
+tweeted that the Rust language is clunky
+
+1214
+00:47:01,402 --> 00:47:07,961
+for large object graphs
+
+1215
+00:47:04,242 --> 00:47:09,922
+and the community is toxic and two years
+
+1216
+00:47:07,961 --> 00:47:12,521
+later you are use just using Rust in
+
+1217
+00:47:09,922 --> 00:47:13,961
+Ladybird. So what changed? Is it just
+
+1218
+00:47:12,521 --> 00:47:14,761
+that you don't need to write that
+
+1219
+00:47:13,961 --> 00:47:16,601
+yourself?
+
+1220
+00:47:14,762 --> 00:47:19,362
+>> I don't think anything changed. I think
+
+1221
+00:47:16,601 --> 00:47:23,161
+the Rust is still clunky and I think the
+
+1222
+00:47:19,362 --> 00:47:26,702
+community is um has a lot of weird
+
+1223
+00:47:23,161 --> 00:47:29,061
+difficult people in it, um let's say.
+
+1224
+00:47:26,702 --> 00:47:31,382
+But none of that matters. I don't have
+
+1225
+00:47:29,061 --> 00:47:34,501
+to write the language myself. I don't
+
+1226
+00:47:31,382 --> 00:47:37,101
+have to interact with that community. Um
+
+1227
+00:47:34,501 --> 00:47:40,782
+and I can get all the technical benefits
+
+1228
+00:47:37,101 --> 00:47:43,422
+of the language, which is very strange
+
+1229
+00:47:40,782 --> 00:47:45,343
+cuz it sort of that's not how I
+
+1230
+00:47:43,422 --> 00:47:47,942
+understood programming languages at all.
+
+1231
+00:47:45,342 --> 00:47:49,261
+Like I in the past I would I would think
+
+1232
+00:47:47,942 --> 00:47:50,822
+like you learn a language and you become
+
+1233
+00:47:49,262 --> 00:47:53,262
+part of the community and you share
+
+1234
+00:47:50,822 --> 00:47:55,182
+ideas and and stuff and uh all of that
+
+1235
+00:47:53,262 --> 00:47:57,742
+stuff has been kind of flattened out.
+
+1236
+00:47:55,181 --> 00:48:00,501
+Doesn't feel so much like people are as
+
+1237
+00:47:57,742 --> 00:48:03,343
+attached to languages anymore. We are
+
+1238
+00:48:00,501 --> 00:48:04,862
+changing our mindset a lot where it's
+
+1239
+00:48:03,342 --> 00:48:06,761
+less about which language you use and
+
+1240
+00:48:04,862 --> 00:48:09,682
+more about what problem you're solving.
+
+1241
+00:48:06,762 --> 00:48:12,282
+And I think that's healthy. Like um
+
+1242
+00:48:09,681 --> 00:48:15,361
+if there's a better tool for the job uh
+
+1243
+00:48:12,282 --> 00:48:17,402
+and you take away all the friction um in
+
+1244
+00:48:15,362 --> 00:48:18,882
+changing tools, then we should change
+
+1245
+00:48:17,402 --> 00:48:21,682
+tools more often.
+
+1246
+00:48:18,882 --> 00:48:23,642
+But yeah, I I I think the Rust um
+
+1247
+00:48:21,681 --> 00:48:26,361
+language is clunky for for big object
+
+1248
+00:48:23,641 --> 00:48:28,221
+graphs like in a browser. Definitely, if
+
+1249
+00:48:26,362 --> 00:48:30,362
+you do it by hand.
+
+1250
+00:48:28,222 --> 00:48:32,242
+It's tedious to map out all the
+
+1251
+00:48:30,362 --> 00:48:35,402
+lifetimes. It's tedious to design
+
+1252
+00:48:32,242 --> 00:48:38,002
+everything um especially for browsers
+
+1253
+00:48:35,402 --> 00:48:40,322
+because browser APIs were sort of
+
+1254
+00:48:38,001 --> 00:48:42,922
+designed in the 1990s where everything
+
+1255
+00:48:40,322 --> 00:48:45,702
+was like XML and Java and
+
+1256
+00:48:42,922 --> 00:48:47,742
+object-oriented programming. And the
+
+1257
+00:48:45,702 --> 00:48:50,742
+browser, the web platform API is still
+
+1258
+00:48:47,742 --> 00:48:53,382
+like that. It hasn't moved. And so you
+
+1259
+00:48:50,742 --> 00:48:57,542
+have all these things that are um very
+
+1260
+00:48:53,382 --> 00:49:01,084
+natural to do with uh C++ style OOP.
+
+1261
+00:48:57,541 --> 00:49:02,884
+Um less natural to do with
+
+1262
+00:49:01,083 --> 00:49:04,243
+But I don't care. It doesn't matter. I
+
+1263
+00:49:02,884 --> 00:49:07,844
+don't have to do it.
+
+1264
+00:49:04,244 --> 00:49:08,824
+>> What does Rust give you that C++
+
+1265
+00:49:07,844 --> 00:49:10,804
+can't?
+
+1266
+00:49:08,824 --> 00:49:12,844
+>> It gives us the safety, of course. It
+
+1267
+00:49:10,804 --> 00:49:16,884
+has all the safety properties of Rust,
+
+1268
+00:49:12,844 --> 00:49:20,884
+um which are nice because it gives us uh
+
+1269
+00:49:16,884 --> 00:49:22,443
+the confidence to to refactor and to um
+
+1270
+00:49:20,884 --> 00:49:24,644
+implement new things and to do
+
+1271
+00:49:22,443 --> 00:49:27,003
+optimizations that perhaps seem a little
+
+1272
+00:49:24,643 --> 00:49:29,523
+bit spooky. We can do them and we don't
+
+1273
+00:49:27,003 --> 00:49:31,324
+have to always also be thinking about
+
+1274
+00:49:29,523 --> 00:49:33,523
+what about use after free? You know,
+
+1275
+00:49:31,324 --> 00:49:36,124
+what about uh buffer overruns and things
+
+1276
+00:49:33,523 --> 00:49:38,284
+like that? I just it takes away these
+
+1277
+00:49:36,123 --> 00:49:39,923
+concerns, I guess. They they when you're
+
+1278
+00:49:38,284 --> 00:49:41,804
+writing C++, it feels like you have
+
+1279
+00:49:39,923 --> 00:49:43,764
+these ankle weights and you're always
+
+1280
+00:49:41,804 --> 00:49:44,963
+swimming, but there's like this 5 kg
+
+1281
+00:49:43,764 --> 00:49:46,604
+weights on your legs and you're just
+
+1282
+00:49:44,963 --> 00:49:48,764
+like
+
+1283
+00:49:46,603 --> 00:49:50,884
+uh you can swim, but it's annoying. And
+
+1284
+00:49:48,764 --> 00:49:52,884
+Rust just lets you take them off. You
+
+1285
+00:49:50,884 --> 00:49:54,724
+can swim and you can go faster, and I
+
+1286
+00:49:52,884 --> 00:49:57,603
+like that. It also allows us to go
+
+1287
+00:49:54,724 --> 00:49:58,764
+parallel a lot more easily.
+
+1288
+00:49:57,603 --> 00:50:01,843
+Like there are a lot of things that a
+
+1289
+00:49:58,764 --> 00:50:05,003
+browser does that would be great to use
+
+1290
+00:50:01,844 --> 00:50:07,724
+many cores, uh but browsers don't. Um
+
+1291
+00:50:05,003 --> 00:50:10,523
+and really much of that is because they
+
+1292
+00:50:07,724 --> 00:50:13,204
+are old C++ code bases.
+
+1293
+00:50:10,523 --> 00:50:17,243
+And doing multi-threading in old C++
+
+1294
+00:50:13,204 --> 00:50:19,764
+code bases is risky, scary, hard, you
+
+1295
+00:50:17,244 --> 00:50:22,044
+know? And Rust gives you these tools
+
+1296
+00:50:19,764 --> 00:50:24,884
+like uh like send and sync and and all
+
+1297
+00:50:22,043 --> 00:50:27,643
+of that jazz that um make it much easier
+
+1298
+00:50:24,884 --> 00:50:30,043
+to do multi-threaded programming. And we
+
+1299
+00:50:27,643 --> 00:50:31,803
+are definitely taking advantage of that.
+
+1300
+00:50:30,043 --> 00:50:34,563
+Like we are multi-threading a bunch of
+
+1301
+00:50:31,804 --> 00:50:36,923
+stuff that other browsers don't, and uh
+
+1302
+00:50:34,563 --> 00:50:40,483
+it's lovely. Yeah.
+
+1303
+00:50:36,923 --> 00:50:42,884
+>> When you announce writing in Rust with
+
+1304
+00:50:40,483 --> 00:50:45,603
+AI, like the community reacted very
+
+1305
+00:50:42,884 --> 00:50:48,884
+differently. Many loved it, but there
+
+1306
+00:50:45,603 --> 00:50:51,323
+was also a lot, a lot of criticism.
+
+1307
+00:50:48,884 --> 00:50:53,204
+Question is, how do you deal with this
+
+1308
+00:50:51,324 --> 00:50:55,003
+criticism online?
+
+1309
+00:50:53,204 --> 00:50:57,364
+>> I separate there are two kinds of
+
+1310
+00:50:55,003 --> 00:50:59,804
+criticism as far as I'm concerned. There
+
+1311
+00:50:57,364 --> 00:51:03,005
+is um like valuable criticism, like
+
+1312
+00:50:59,804 --> 00:51:06,365
+people criticizing technical choices
+
+1313
+00:51:03,005 --> 00:51:08,445
+that we make, for example. Um that they
+
+1314
+00:51:06,364 --> 00:51:10,684
+people complaining that we're using C++
+
+1315
+00:51:08,445 --> 00:51:12,965
+and we should use a safe language. Even
+
+1316
+00:51:10,684 --> 00:51:15,364
+though um they are not always saying it
+
+1317
+00:51:12,965 --> 00:51:17,164
+in a constructive way, it's still valid
+
+1318
+00:51:15,364 --> 00:51:20,884
+technical criticism.
+
+1319
+00:51:17,164 --> 00:51:23,085
+Um and I I always want to hear that
+
+1320
+00:51:20,885 --> 00:51:25,565
+stuff. Even if I don't like to hear it,
+
+1321
+00:51:23,085 --> 00:51:26,885
+I still want to learn it because if
+
+1322
+00:51:25,565 --> 00:51:29,644
+they're right, they're right and we
+
+1323
+00:51:26,885 --> 00:51:31,565
+should like get over our emotions and
+
+1324
+00:51:29,644 --> 00:51:33,884
+and like improve what we're doing.
+
+1325
+00:51:31,565 --> 00:51:38,005
+Then there are also this also criticism
+
+1326
+00:51:33,885 --> 00:51:41,405
+from people who are um not technical.
+
+1327
+00:51:38,005 --> 00:51:42,184
+And uh I generally don't care about
+
+1328
+00:51:41,405 --> 00:51:44,945
+that.
+
+1329
+00:51:42,184 --> 00:51:47,184
+Uh I I know that um on the internet
+
+1330
+00:51:44,945 --> 00:51:49,025
+there's this uh culture war that some
+
+1331
+00:51:47,184 --> 00:51:51,105
+people are playing and it's a it's a
+
+1332
+00:51:49,025 --> 00:51:52,385
+dumb game where you have two teams.
+
+1333
+00:51:51,105 --> 00:51:55,144
+There's like the red team and the blue
+
+1334
+00:51:52,385 --> 00:51:57,505
+team and everybody's on one team and
+
+1335
+00:51:55,144 --> 00:51:59,105
+your job is you hate the other team. And
+
+1336
+00:51:57,505 --> 00:52:00,945
+every day you have to go online and say
+
+1337
+00:51:59,105 --> 00:52:02,065
+mean things about the other team. And
+
+1338
+00:52:00,945 --> 00:52:03,465
+the only thing they hate more than the
+
+1339
+00:52:02,065 --> 00:52:05,825
+other team is people who don't want to
+
+1340
+00:52:03,465 --> 00:52:08,505
+play the game. And sometimes these
+
+1341
+00:52:05,824 --> 00:52:11,144
+people get very upset at me because I
+
+1342
+00:52:08,505 --> 00:52:12,625
+say something that they think um is like
+
+1343
+00:52:11,144 --> 00:52:13,224
+part of the other team or something like
+
+1344
+00:52:12,625 --> 00:52:15,184
+that.
+
+1345
+00:52:13,224 --> 00:52:17,464
+And then they they make a big stink. Uh
+
+1346
+00:52:15,184 --> 00:52:19,704
+but none of these people are um doing
+
+1347
+00:52:17,465 --> 00:52:21,065
+anything interesting and they don't
+
+1348
+00:52:19,704 --> 00:52:22,944
+matter in the slightest and you can just
+
+1349
+00:52:21,065 --> 00:52:24,985
+ignore them. And that's something that
+
+1350
+00:52:22,945 --> 00:52:26,825
+I've learned uh while working on this
+
+1351
+00:52:24,985 --> 00:52:29,385
+stuff because sometimes you do stuff in
+
+1352
+00:52:26,824 --> 00:52:31,605
+public and you intersect with these
+
+1353
+00:52:29,385 --> 00:52:34,245
+people, but uh they're just noise.
+
+1354
+00:52:31,605 --> 00:52:36,204
+>> Does it hurt to be in the scent of those
+
+1355
+00:52:34,244 --> 00:52:38,125
+like discussions?
+
+1356
+00:52:36,204 --> 00:52:40,764
+>> I think original the first couple of
+
+1357
+00:52:38,125 --> 00:52:45,525
+times that people were angry at me for
+
+1358
+00:52:40,764 --> 00:52:48,125
+like nonsense, um it was unpleasant.
+
+1359
+00:52:45,525 --> 00:52:50,244
+Um you know, it's it's like a a strange
+
+1360
+00:52:48,125 --> 00:52:53,085
+experience to have like people around
+
+1361
+00:52:50,244 --> 00:52:56,684
+the world being angry at you.
+
+1362
+00:52:53,085 --> 00:52:58,565
+Um but then it just kept happening and I
+
+1363
+00:52:56,684 --> 00:53:01,485
+I stopped caring.
+
+1364
+00:52:58,565 --> 00:53:04,125
+Um yeah. And now I just uh focus on
+
+1365
+00:53:01,485 --> 00:53:05,727
+people who have technical criticism.
+
+1366
+00:53:04,125 --> 00:53:08,567
+>> According to GitHub stats,
+
+1367
+00:53:05,726 --> 00:53:14,326
+>> right now you have 36%
+
+1368
+00:53:08,567 --> 00:53:17,447
+of C++ and 29% of Rust code in Ladybird.
+
+1369
+00:53:14,327 --> 00:53:20,406
+Will Ladybird be fully in Rust one day?
+
+1370
+00:53:17,447 --> 00:53:23,327
+>> Probably sooner than we think. I mean,
+
+1371
+00:53:20,405 --> 00:53:24,967
+we are going to have like uh DSLs of our
+
+1372
+00:53:23,327 --> 00:53:28,406
+own, like domain specific languages, of
+
+1373
+00:53:24,967 --> 00:53:30,646
+course, because sometimes the the best
+
+1374
+00:53:28,405 --> 00:53:32,007
+way to express something is with a
+
+1375
+00:53:30,646 --> 00:53:33,846
+custom language.
+
+1376
+00:53:32,007 --> 00:53:35,007
+But the majority of our codebase will
+
+1377
+00:53:33,847 --> 00:53:38,707
+probably be Rust.
+
+1378
+00:53:35,007 --> 00:53:40,007
+>> After C++, Yak, Swift, Rust, could there
+
+1379
+00:53:38,706 --> 00:53:41,165
+[snorts] be a fifth language?
+
+1380
+00:53:40,007 --> 00:53:43,206
+>> Yeah.
+
+1381
+00:53:41,166 --> 00:53:45,327
+I think so. If if a better language
+
+1382
+00:53:43,206 --> 00:53:47,766
+comes out next year and it's like
+
+1383
+00:53:45,327 --> 00:53:50,487
+objectively has technical advantages
+
+1384
+00:53:47,766 --> 00:53:52,886
+over Rust, I think we should switch. We
+
+1385
+00:53:50,487 --> 00:53:53,686
+don't have any emotional attachment to
+
+1386
+00:53:52,887 --> 00:53:55,447
+Rust.
+
+1387
+00:53:53,686 --> 00:53:57,047
+And I I find that kind of interesting
+
+1388
+00:53:55,447 --> 00:54:00,166
+that I definitely had emotional
+
+1389
+00:53:57,047 --> 00:54:04,086
+attachment to C++, but stepping away
+
+1390
+00:54:00,166 --> 00:54:06,847
+from it now, it feels good because yes,
+
+1391
+00:54:04,086 --> 00:54:08,326
+I love it, but I also hate it. It's a
+
+1392
+00:54:06,847 --> 00:54:10,367
+it's a wonderful language and it's a
+
+1393
+00:54:08,327 --> 00:54:13,207
+piece of and like it's all those
+
+1394
+00:54:10,367 --> 00:54:14,247
+things. But it feels good to move to a
+
+1395
+00:54:13,206 --> 00:54:15,686
+language where I don't have this
+
+1396
+00:54:14,246 --> 00:54:17,405
+emotional attachment. I can just look at
+
+1397
+00:54:15,686 --> 00:54:20,146
+it logically and say like, oh, Rust has
+
+1398
+00:54:17,405 --> 00:54:21,947
+these advantages, has these problems.
+
+1399
+00:54:20,146 --> 00:54:23,947
+Okay, well, do the advantages outweigh
+
+1400
+00:54:21,947 --> 00:54:25,787
+the problems? Yes, great. Let's use
+
+1401
+00:54:23,947 --> 00:54:28,227
+Rust. I'm glad that I don't have to be
+
+1402
+00:54:25,786 --> 00:54:29,466
+emotional about it. And I wonder if if I
+
+1403
+00:54:28,226 --> 00:54:31,126
+will ever be emotional about a
+
+1404
+00:54:29,467 --> 00:54:32,666
+programming language again.
+
+1405
+00:54:31,126 --> 00:54:34,467
+I think it's a it's an experience we've
+
+1406
+00:54:32,666 --> 00:54:35,867
+all had as programmers. Like you fall in
+
+1407
+00:54:34,467 --> 00:54:38,905
+love with the languages that you learn
+
+1408
+00:54:35,867 --> 00:54:42,267
+and use, and it's been formative, I
+
+1409
+00:54:38,905 --> 00:54:43,947
+think for many of us, you know, like um
+
+1410
+00:54:42,266 --> 00:54:45,826
+part of your identity at some point in
+
+1411
+00:54:43,947 --> 00:54:48,747
+life maybe is like, I'm a Haskell
+
+1412
+00:54:45,827 --> 00:54:52,067
+programmer or I'm a Java programmer.
+
+1413
+00:54:48,746 --> 00:54:55,106
+Um will that happen again? I don't know.
+
+1414
+00:54:52,067 --> 00:54:59,246
+>> Many developers say AI agents are
+
+1415
+00:54:55,106 --> 00:55:02,967
+killing the love for programming.
+
+1416
+00:54:59,246 --> 00:55:03,846
+You say that like AI brought yours back.
+
+1417
+00:55:02,967 --> 00:55:06,405
+>> Yeah, for sure.
+
+1418
+00:55:03,847 --> 00:55:08,168
+>> Why why is it different for you?
+
+1419
+00:55:06,405 --> 00:55:11,447
+>> I'm a programmer because I
+
+1420
+00:55:08,168 --> 00:55:13,128
+>> want to make the computer do stuff. And
+
+1421
+00:55:11,447 --> 00:55:15,527
+I always have all these things that I
+
+1422
+00:55:13,128 --> 00:55:18,608
+want to do with the computer, but I was
+
+1423
+00:55:15,527 --> 00:55:21,687
+always held back by time.
+
+1424
+00:55:18,608 --> 00:55:23,888
+And I certainly had so many ideas for
+
+1425
+00:55:21,688 --> 00:55:25,768
+Ladybird that uh once the agents got
+
+1426
+00:55:23,887 --> 00:55:28,007
+good enough, I've just been working
+
+1427
+00:55:25,768 --> 00:55:29,967
+through them. And like I'm it's so
+
+1428
+00:55:28,007 --> 00:55:32,527
+weird. Like I'm actually at the end of
+
+1429
+00:55:29,967 --> 00:55:34,248
+my backlog of things I wanted to do,
+
+1430
+00:55:32,527 --> 00:55:36,288
+which I thought would never happen. Like
+
+1431
+00:55:34,248 --> 00:55:38,288
+I was fully expecting to die one day
+
+1432
+00:55:36,288 --> 00:55:41,007
+thinking like, man, I should really do
+
+1433
+00:55:38,288 --> 00:55:42,507
+that optimization in the JIT, but I
+
+1434
+00:55:41,007 --> 00:55:44,747
+don't know, I don't have time.
+
+1435
+00:55:42,507 --> 00:55:48,987
+I was expecting to die like that. But
+
+1436
+00:55:44,748 --> 00:55:51,827
+now I can just do it tonight. Um
+
+1437
+00:55:48,987 --> 00:55:56,067
+It's amazing. Uh it allows us to
+
+1438
+00:55:51,827 --> 00:55:59,347
+actually realize our ideas and to to um
+
+1439
+00:55:56,068 --> 00:56:02,668
+make it happen. And I think maybe some
+
+1440
+00:55:59,347 --> 00:56:04,507
+people are struggling with this because
+
+1441
+00:56:02,668 --> 00:56:07,428
+they're realizing that their ideas were
+
+1442
+00:56:04,507 --> 00:56:09,107
+perhaps not that great when they
+
+1443
+00:56:07,427 --> 00:56:10,708
+implement them and they see, oh, so this
+
+1444
+00:56:09,108 --> 00:56:13,307
+is what it turns out to be. And and just
+
+1445
+00:56:10,708 --> 00:56:15,228
+the having the idea was more fun than
+
+1446
+00:56:13,307 --> 00:56:19,307
+actually seeing it in action or seeing
+
+1447
+00:56:15,228 --> 00:56:21,748
+it come into reality. Um
+
+1448
+00:56:19,307 --> 00:56:23,987
+And certainly I've had a lot of stupid
+
+1449
+00:56:21,748 --> 00:56:25,788
+ideas that I now turned into apps and I
+
+1450
+00:56:23,987 --> 00:56:28,467
+can see, wow, this app is stupid.
+
+1451
+00:56:25,788 --> 00:56:31,708
+Like um I had this idea of a messaging
+
+1452
+00:56:28,467 --> 00:56:34,467
+app where you can only say the word bro.
+
+1453
+00:56:31,708 --> 00:56:36,108
+And then I made the app and then I gave
+
+1454
+00:56:34,467 --> 00:56:38,833
+it to my nephew and then we message each
+
+1455
+00:56:36,108 --> 00:56:39,588
+other bro. And he replies bro. And
+
+1456
+00:56:38,833 --> 00:56:41,268
+[snorts]
+
+1457
+00:56:39,588 --> 00:56:42,988
+I thought this was a funny idea, but
+
+1458
+00:56:41,268 --> 00:56:45,907
+like I would never have spent the time
+
+1459
+00:56:42,987 --> 00:56:47,227
+before to make this app. But now I have
+
+1460
+00:56:45,907 --> 00:56:48,427
+it and it's on my phone and I can
+
+1461
+00:56:47,228 --> 00:56:51,307
+message him bro.
+
+1462
+00:56:48,427 --> 00:56:53,898
+And it took me like an hour to make. Um
+
+1463
+00:56:51,307 --> 00:56:53,947
+So that's kind of neat. [laughter]
+
+1464
+00:56:53,898 --> 00:56:55,627
+[snorts]
+
+1465
+00:56:53,947 --> 00:56:59,147
+>> Do you think there is a difference here
+
+1466
+00:56:55,628 --> 00:57:01,228
+in in this um uh thinking about AI? Like
+
+1467
+00:56:59,148 --> 00:57:04,148
+Ladybird is your own projects, you use
+
+1468
+00:57:01,228 --> 00:57:07,387
+AI to work on it, but most developers,
+
+1469
+00:57:04,148 --> 00:57:09,028
+they actually use AI for doing someone
+
+1470
+00:57:07,387 --> 00:57:09,929
+else's business.
+
+1471
+00:57:09,027 --> 00:57:13,448
+>> I suppose that probably
+
+1472
+00:57:09,929 --> 00:57:15,809
+>> feels different. Uh but even so,
+
+1473
+00:57:13,449 --> 00:57:17,849
+whenever I worked um for somebody else,
+
+1474
+00:57:15,809 --> 00:57:21,329
+when I worked at Apple or Nokia or other
+
+1475
+00:57:17,849 --> 00:57:23,609
+companies, um I always felt attached to
+
+1476
+00:57:21,329 --> 00:57:25,849
+the work and engaged and like I was
+
+1477
+00:57:23,608 --> 00:57:28,768
+doing something that I wanted to do. And
+
+1478
+00:57:25,849 --> 00:57:31,889
+if I wish I would have had AI at Apple,
+
+1479
+00:57:28,768 --> 00:57:33,808
+I could have made Safari way better. And
+
+1480
+00:57:31,889 --> 00:57:35,729
+I used to think this stuff before AI
+
+1481
+00:57:33,809 --> 00:57:37,489
+also, like um I would learn about some
+
+1482
+00:57:35,728 --> 00:57:39,208
+new data structure and then I would
+
+1483
+00:57:37,489 --> 00:57:41,048
+think, oh man, I wish I could go back to
+
+1484
+00:57:39,208 --> 00:57:42,728
+the job I had 10 years ago and use this
+
+1485
+00:57:41,048 --> 00:57:44,728
+data structure for this problem.
+
+1486
+00:57:42,728 --> 00:57:46,288
+It would be so much better. And like
+
+1487
+00:57:44,728 --> 00:57:48,168
+even sometimes I start daydreaming that
+
+1488
+00:57:46,289 --> 00:57:49,569
+like, should I go there and ask if I can
+
+1489
+00:57:48,168 --> 00:57:51,128
+do this? [laughter]
+
+1490
+00:57:49,568 --> 00:57:53,048
+Like just drive over to that town and
+
+1491
+00:57:51,128 --> 00:57:54,568
+ask them like, can you let me edit the
+
+1492
+00:57:53,048 --> 00:57:56,728
+code?
+
+1493
+00:57:54,568 --> 00:57:57,688
+I've never done that, but it's tempting.
+
+1494
+00:57:56,728 --> 00:58:00,088
+It's probably different when you're
+
+1495
+00:57:57,688 --> 00:58:02,969
+working for somebody else. But if you
+
+1496
+00:58:00,088 --> 00:58:04,728
+love what you do and you're kind of um
+
+1497
+00:58:02,969 --> 00:58:07,409
+really engaged with your work as a
+
+1498
+00:58:04,728 --> 00:58:12,048
+programmer, as you should be, then I
+
+1499
+00:58:07,409 --> 00:58:14,369
+imagined it um going faster and wider
+
+1500
+00:58:12,048 --> 00:58:17,409
+and being able to do more and higher
+
+1501
+00:58:14,369 --> 00:58:20,689
+quality stuff feels good.
+
+1502
+00:58:17,409 --> 00:58:24,889
+>> February 2026, you mentioned that. You
+
+1503
+00:58:20,688 --> 00:58:28,168
+use AI agents to port part of your uh
+
+1504
+00:58:24,889 --> 00:58:32,409
+JavaScript engine from C++ to Rust. If
+
+1505
+00:58:28,168 --> 00:58:33,688
+I'm not mistaken, 25,000 uh lines of uh
+
+1506
+00:58:32,409 --> 00:58:34,568
+code in two weeks.
+
+1507
+00:58:33,688 --> 00:58:36,168
+>> Mhm.
+
+1508
+00:58:34,568 --> 00:58:39,808
+>> So what was your workflow?
+
+1509
+00:58:36,168 --> 00:58:42,688
+>> So at the time, it was scary, you know?
+
+1510
+00:58:39,809 --> 00:58:44,409
+Um there hadn't really been any big
+
+1511
+00:58:42,688 --> 00:58:47,368
+projects talking about doing any large
+
+1512
+00:58:44,409 --> 00:58:49,648
+scale language conversions like this. I
+
+1513
+00:58:47,369 --> 00:58:51,409
+came up with this uh idea that we were
+
+1514
+00:58:49,648 --> 00:58:53,528
+going to take the parser and the
+
+1515
+00:58:51,409 --> 00:58:55,528
+compiler in our JavaScript engine and
+
+1516
+00:58:53,528 --> 00:58:57,088
+convert those because they were kind of
+
+1517
+00:58:55,528 --> 00:58:59,688
+independent pieces.
+
+1518
+00:58:57,088 --> 00:59:02,648
+And uh really the parser just had to
+
+1519
+00:58:59,688 --> 00:59:06,328
+take JavaScript text as its input and it
+
+1520
+00:59:02,648 --> 00:59:07,808
+had to produce uh a an AST and the AST
+
+1521
+00:59:06,329 --> 00:59:10,009
+had to be compiled into a bytecode
+
+1522
+00:59:07,809 --> 00:59:12,009
+program. But it was like a pipeline that
+
+1523
+00:59:10,009 --> 00:59:14,050
+was separated from everything else. So
+
+1524
+00:59:12,009 --> 00:59:16,371
+it was kind of you could it and and
+
+1525
+00:59:14,050 --> 00:59:18,969
+convert it to a different language and
+
+1526
+00:59:16,371 --> 00:59:20,970
+um you could verify that this input
+
+1527
+00:59:18,969 --> 00:59:22,290
+gives this output. That was sort of I
+
+1528
+00:59:20,969 --> 00:59:24,330
+thought, okay, so we'll set it up so
+
+1529
+00:59:22,291 --> 00:59:26,371
+we'll have a a verification pipeline and
+
+1530
+00:59:24,331 --> 00:59:28,730
+then we'll convert it piece by piece.
+
+1531
+00:59:26,371 --> 00:59:31,250
+Just uh work exactly the way it works in
+
+1532
+00:59:28,730 --> 00:59:34,050
+C++. We'll just do a straight port to
+
+1533
+00:59:31,250 --> 00:59:35,969
+Rust. Uh and it won't be like idiomatic
+
+1534
+00:59:34,050 --> 00:59:37,690
+Rust. It won't look like a Rust
+
+1535
+00:59:35,969 --> 00:59:40,850
+programmer wrote it. It will look like a
+
+1536
+00:59:37,690 --> 00:59:43,290
+C++ programmer um you know, hand
+
+1537
+00:59:40,851 --> 00:59:47,171
+converted it to Rust just really
+
+1538
+00:59:43,291 --> 00:59:48,931
+quickly. Um and
+
+1539
+00:59:47,170 --> 00:59:51,150
+I was super paranoid that this was going
+
+1540
+00:59:48,931 --> 00:59:54,351
+to cause bugs and not work correctly. So
+
+1541
+00:59:51,150 --> 00:59:56,390
+I built this elaborate system where um
+
+1542
+00:59:54,351 --> 00:59:58,030
+we would run the old C++ version and the
+
+1543
+00:59:56,391 --> 01:00:00,311
+new Rust version. We would run them like
+
+1544
+00:59:58,030 --> 01:00:01,230
+in lockstep. So one moves, then the
+
+1545
+01:00:00,311 --> 01:00:03,591
+other moves.
+
+1546
+01:00:01,230 --> 01:00:05,750
+And you could see uh that the output was
+
+1547
+01:00:03,590 --> 01:00:07,469
+identical every step of the way. And
+
+1548
+01:00:05,750 --> 01:00:10,710
+then I was browsing the web, like
+
+1549
+01:00:07,469 --> 01:00:12,430
+visiting every website, um making sure
+
+1550
+01:00:10,710 --> 01:00:14,391
+that all the JavaScript like the input
+
+1551
+01:00:12,431 --> 01:00:15,990
+was this, the bytecode program that
+
+1552
+01:00:14,391 --> 01:00:19,191
+comes out is this. The AST looked
+
+1553
+01:00:15,989 --> 01:00:21,750
+identical. Every semicolon has the right
+
+1554
+01:00:19,190 --> 01:00:25,469
+row and column information. Like all the
+
+1555
+01:00:21,750 --> 01:00:27,090
+metadata was identical. Um so I was
+
+1556
+01:00:25,469 --> 01:00:30,451
+really meticulous about it.
+
+1557
+01:00:27,090 --> 01:00:33,530
+And uh it worked. It took about two
+
+1558
+01:00:30,451 --> 01:00:37,130
+weeks to get it right um to make sure
+
+1559
+01:00:33,530 --> 01:00:40,090
+everything was identical. And um it
+
+1560
+01:00:37,130 --> 01:00:42,250
+immediately paid off because once I had
+
+1561
+01:00:40,090 --> 01:00:44,009
+ported that stuff to Rust, then it was
+
+1562
+01:00:42,250 --> 01:00:46,371
+trivial to throw it on a background
+
+1563
+01:00:44,010 --> 01:00:47,490
+thread so that it could run in parallel
+
+1564
+01:00:46,371 --> 01:00:50,010
+with the rest of the engine. And
+
+1565
+01:00:47,489 --> 01:00:51,489
+suddenly, uh we download JavaScript and
+
+1566
+01:00:50,010 --> 01:00:53,331
+we parse it and compile it in the
+
+1567
+01:00:51,489 --> 01:00:55,930
+background while the page continues
+
+1568
+01:00:53,331 --> 01:00:57,171
+working. Um
+
+1569
+01:00:55,931 --> 01:00:59,451
+That was awesome.
+
+1570
+01:00:57,170 --> 01:01:01,250
+>> Those two weeks, how much did you spend
+
+1571
+01:00:59,451 --> 01:01:05,650
+on AI tokens?
+
+1572
+01:01:01,250 --> 01:01:07,891
+>> Mm. I spent, I think, uh $400. So I had
+
+1573
+01:01:05,650 --> 01:01:10,610
+a Codex subscription and a Claude code
+
+1574
+01:01:07,891 --> 01:01:15,411
+subscription, like the maxed out ones.
+
+1575
+01:01:10,610 --> 01:01:18,672
+And uh I was using them both. And uh
+
+1576
+01:01:15,411 --> 01:01:20,791
+yeah, I I max out my usage. I remember I
+
+1577
+01:01:18,672 --> 01:01:23,871
+had to wait a whole day for a codex to
+
+1578
+01:01:20,791 --> 01:01:27,391
+reset once and I was frustrated uh by
+
+1579
+01:01:23,871 --> 01:01:29,391
+that. We didn't have uh this um um
+
+1580
+01:01:27,391 --> 01:01:31,192
+people pressing this reset buttons at
+
+1581
+01:01:29,391 --> 01:01:32,311
+OpenAI at the time. So it was like you
+
+1582
+01:01:31,192 --> 01:01:34,351
+actually had to wait.
+
+1583
+01:01:32,311 --> 01:01:37,271
+>> Can you give me an example of something
+
+1584
+01:01:34,351 --> 01:01:39,112
+uh AI got completely wrong?
+
+1585
+01:01:37,271 --> 01:01:43,032
+>> A big thing that it got wrong was that
+
+1586
+01:01:39,112 --> 01:01:46,472
+it made copies of strings everywhere.
+
+1587
+01:01:43,032 --> 01:01:48,112
+Um and we would taken like this giant
+
+1588
+01:01:46,472 --> 01:01:49,711
+JavaScript program. Sometimes the web
+
+1589
+01:01:48,112 --> 01:01:54,112
+has like one megabyte of JavaScript that
+
+1590
+01:01:49,711 --> 01:01:56,592
+you have to parse or more. Um and we
+
+1591
+01:01:54,112 --> 01:01:58,152
+take very special care in browsers to
+
+1592
+01:01:56,592 --> 01:01:59,492
+not copy strings all the time while
+
+1593
+01:01:58,152 --> 01:02:03,092
+we're doing this.
+
+1594
+01:01:59,492 --> 01:02:06,812
+Um so it's all like string views and
+
+1595
+01:02:03,092 --> 01:02:09,532
+like slices and whatever. But in the
+
+1596
+01:02:06,811 --> 01:02:11,051
+Rust conversion from C++, it was like
+
+1597
+01:02:09,532 --> 01:02:12,972
+making new strings out of everything.
+
+1598
+01:02:11,052 --> 01:02:15,052
+It's like, oh, you parsed one character.
+
+1599
+01:02:12,972 --> 01:02:17,332
+Let's make a string for that. Uh it's a
+
+1600
+01:02:15,052 --> 01:02:20,291
+semicolon. Better make a string of that.
+
+1601
+01:02:17,331 --> 01:02:21,931
+Um It was very string happy, I remember.
+
+1602
+01:02:20,291 --> 01:02:23,971
+And that was the thing that we had to
+
+1603
+01:02:21,931 --> 01:02:26,651
+iterate on a lot. Like stop copying
+
+1604
+01:02:23,972 --> 01:02:29,732
+everything. Correctness was not that
+
+1605
+01:02:26,652 --> 01:02:31,172
+much of a problem. Uh amazingly, like
+
+1606
+01:02:29,731 --> 01:02:33,371
+once the piece of code was ported over,
+
+1607
+01:02:31,172 --> 01:02:35,411
+it kind of worked. It was more that it
+
+1608
+01:02:33,371 --> 01:02:38,011
+was incredibly inefficient and we just
+
+1609
+01:02:35,411 --> 01:02:41,291
+had to go through memory allocations or
+
+1610
+01:02:38,012 --> 01:02:43,512
+like uh repeated work, um performance,
+
+1611
+01:02:41,291 --> 01:02:46,072
+all this performance stuff basically.
+
+1612
+01:02:43,512 --> 01:02:47,432
+>> Did you need to review the AI generated
+
+1613
+01:02:46,072 --> 01:02:49,632
+code manually?
+
+1614
+01:02:47,431 --> 01:02:52,311
+>> I was doing that a lot at the time.
+
+1615
+01:02:49,632 --> 01:02:55,072
+Yeah, because I didn't trust it.
+
+1616
+01:02:52,311 --> 01:02:57,731
+>> If you were not a Rust expert, how was
+
+1617
+01:02:55,072 --> 01:02:59,711
+it possible to to review the code?
+
+1618
+01:02:57,731 --> 01:03:02,831
+>> Oh, well, I'm still not a Rust expert,
+
+1619
+01:02:59,711 --> 01:03:04,472
+um but I'm a programmer with a fair
+
+1620
+01:03:02,831 --> 01:03:06,951
+amount of experience and I like to
+
+1621
+01:03:04,472 --> 01:03:09,232
+imagine that you can read code in any
+
+1622
+01:03:06,952 --> 01:03:11,792
+language that are sort of in the same
+
+1623
+01:03:09,231 --> 01:03:13,871
+family. And I would say Rust and C++ are
+
+1624
+01:03:11,791 --> 01:03:16,231
+similar enough. Now, if you put me in
+
+1625
+01:03:13,871 --> 01:03:17,552
+front of Haskell, I'm lost. I can't do
+
+1626
+01:03:16,231 --> 01:03:19,952
+it. I don't know what the hell's going
+
+1627
+01:03:17,552 --> 01:03:23,032
+on. Um I would have to learn that first.
+
+1628
+01:03:19,952 --> 01:03:24,393
+But Rust and C++ are close enough that I
+
+1629
+01:03:23,032 --> 01:03:28,032
+could do it. I don't think you need to
+
+1630
+01:03:24,393 --> 01:03:31,193
+be a Rust expert to use Rust now.
+
+1631
+01:03:28,032 --> 01:03:34,472
+And I don't think you need to be a C++
+
+1632
+01:03:31,193 --> 01:03:36,432
+expert to use C++. I I think you can
+
+1633
+01:03:34,472 --> 01:03:38,952
+you can have a better result if you are,
+
+1634
+01:03:36,432 --> 01:03:43,512
+if you develop expertise. Like uh AI
+
+1635
+01:03:38,952 --> 01:03:45,152
+scales with expertise for sure. Like um
+
+1636
+01:03:43,512 --> 01:03:48,793
+but I think it scales with programming
+
+1637
+01:03:45,152 --> 01:03:51,032
+expertise and with language expertise
+
+1638
+01:03:48,793 --> 01:03:53,472
+and like domain specific expertise.
+
+1639
+01:03:51,032 --> 01:03:55,152
+And so maybe I'm not a Rust expert, but
+
+1640
+01:03:53,472 --> 01:03:57,353
+I am a programming expert. I'm a browser
+
+1641
+01:03:55,152 --> 01:04:00,472
+expert, and that's enough expert that I
+
+1642
+01:03:57,353 --> 01:04:03,653
+can use the agent efficiently anyway.
+
+1643
+01:04:00,472 --> 01:04:05,733
+>> So what is your workflow now? How do you
+
+1644
+01:04:03,652 --> 01:04:06,492
+use all those agents? How do you manage
+
+1645
+01:04:05,733 --> 01:04:08,213
+this stuff?
+
+1646
+01:04:06,492 --> 01:04:11,572
+>> Right. Well, so now I trust them a lot
+
+1647
+01:04:08,213 --> 01:04:13,813
+more. Uh they got a lot smarter. Now I
+
+1648
+01:04:11,572 --> 01:04:16,132
+tend to have longer running projects.
+
+1649
+01:04:13,813 --> 01:04:20,173
+So projects that run maybe for a day or
+
+1650
+01:04:16,132 --> 01:04:22,612
+two. Um and I don't prompt constantly.
+
+1651
+01:04:20,172 --> 01:04:24,572
+I'm more like getting it started on
+
+1652
+01:04:22,612 --> 01:04:26,812
+something, making sure that he has a an
+
+1653
+01:04:24,572 --> 01:04:28,292
+idea of what I want to do, but then kind
+
+1654
+01:04:26,813 --> 01:04:29,413
+of leaving it alone to figure things
+
+1655
+01:04:28,293 --> 01:04:33,452
+out.
+
+1656
+01:04:29,413 --> 01:04:36,452
+Um and my main scaling problem is I need
+
+1657
+01:04:33,452 --> 01:04:38,813
+more computers uh because browsers are
+
+1658
+01:04:36,452 --> 01:04:40,172
+huge and they take a long time to build.
+
+1659
+01:04:38,813 --> 01:04:42,813
+And they're heavy and they have like
+
+1660
+01:04:40,172 --> 01:04:45,972
+millions of tests. So you're kind of
+
+1661
+01:04:42,813 --> 01:04:48,573
+bottlenecked by like local um build
+
+1662
+01:04:45,972 --> 01:04:51,012
+compute rather than by inference. I can
+
+1663
+01:04:48,572 --> 01:04:53,452
+just tell any of the frontier models if
+
+1664
+01:04:51,012 --> 01:04:55,813
+I tell them, hey, I have three computers
+
+1665
+01:04:53,452 --> 01:04:57,492
+in this room. Use all of them, please.
+
+1666
+01:04:55,813 --> 01:05:00,532
+Just parallelize the work in some smart
+
+1667
+01:04:57,492 --> 01:05:01,773
+way. You'll figure it out. Um and they
+
+1668
+01:05:00,532 --> 01:05:03,813
+can just figure out how to do that. Like
+
+1669
+01:05:01,773 --> 01:05:05,733
+I don't need to make some plan or divide
+
+1670
+01:05:03,813 --> 01:05:07,972
+the work. Just let the agent do it. But
+
+1671
+01:05:05,733 --> 01:05:09,693
+I guess, yeah, so so the way that I work
+
+1672
+01:05:07,972 --> 01:05:10,773
+mostly, which some people are not
+
+1673
+01:05:09,693 --> 01:05:12,733
+familiar with, that they should
+
+1674
+01:05:10,773 --> 01:05:15,452
+definitely try, is that I think it's
+
+1675
+01:05:12,733 --> 01:05:18,533
+really important that you use a smart
+
+1676
+01:05:15,452 --> 01:05:21,875
+agent as your main conversation partner.
+
+1677
+01:05:18,532 --> 01:05:24,634
+And then you have the smart delegate to
+
+1678
+01:05:21,875 --> 01:05:27,635
+to less smart agents to do the actual
+
+1679
+01:05:24,635 --> 01:05:30,995
+grunt work uh because this allows you to
+
+1680
+01:05:27,635 --> 01:05:33,555
+keep the context with the smart agent
+
+1681
+01:05:30,994 --> 01:05:35,315
+and uh it doesn't get lost in all the
+
+1682
+01:05:33,554 --> 01:05:37,234
+details with like, oh, the build didn't
+
+1683
+01:05:35,315 --> 01:05:38,295
+work because I misplaced a a new line or
+
+1684
+01:05:37,235 --> 01:05:41,115
+whatever.
+
+1685
+01:05:38,295 --> 01:05:42,434
+The the the your main conversation
+
+1686
+01:05:41,114 --> 01:05:44,114
+partner agent shouldn't have to think
+
+1687
+01:05:42,434 --> 01:05:46,835
+about that stuff. But the thing that's
+
+1688
+01:05:44,114 --> 01:05:48,875
+so weird about all this is that I don't
+
+1689
+01:05:46,835 --> 01:05:51,755
+need to figure this stuff out myself. I
+
+1690
+01:05:48,875 --> 01:05:53,755
+can just tell the agent like, hey, this
+
+1691
+01:05:51,755 --> 01:05:55,155
+I feel like we're not making fast enough
+
+1692
+01:05:53,755 --> 01:05:57,235
+progress on this. Like, how could we go
+
+1693
+01:05:55,155 --> 01:05:58,955
+faster? And then the agent will say
+
+1694
+01:05:57,235 --> 01:06:00,474
+like, oh, well, it's actually slow
+
+1695
+01:05:58,954 --> 01:06:01,875
+because like we have this timeout in
+
+1696
+01:06:00,474 --> 01:06:03,474
+this test that we're always running and
+
+1697
+01:06:01,875 --> 01:06:05,954
+like if you just uh make that timeout
+
+1698
+01:06:03,474 --> 01:06:09,514
+shorter, then you will go faster.
+
+1699
+01:06:05,954 --> 01:06:11,914
+Cool. Um I don't know, it's it's such a
+
+1700
+01:06:09,514 --> 01:06:15,074
+weird time. Like the everything is
+
+1701
+01:06:11,914 --> 01:06:17,474
+upside down and none of the old rules
+
+1702
+01:06:15,074 --> 01:06:20,754
+apply in the same way. Everything feels
+
+1703
+01:06:17,474 --> 01:06:22,634
+kind of uh flexible and malleable and
+
+1704
+01:06:20,755 --> 01:06:25,235
+you have to pull on things to see what
+
+1705
+01:06:22,635 --> 01:06:27,155
+comes. Uh it's fascinating.
+
+1706
+01:06:25,235 --> 01:06:27,835
+>> Do you talk to your agents or do you
+
+1707
+01:06:27,155 --> 01:06:28,755
+type?
+
+1708
+01:06:27,835 --> 01:06:29,155
+>> I type.
+
+1709
+01:06:28,755 --> 01:06:31,875
+>> Type?
+
+1710
+01:06:29,155 --> 01:06:34,995
+>> Yeah. I'm a big fan of uh the BTW
+
+1711
+01:06:31,875 --> 01:06:37,034
+commands um where because I'm really
+
+1712
+01:06:34,994 --> 01:06:39,154
+curious about what's going on, but I'm
+
+1713
+01:06:37,034 --> 01:06:40,474
+also really conscious of context
+
+1714
+01:06:39,155 --> 01:06:42,315
+management. Like I don't want the
+
+1715
+01:06:40,474 --> 01:06:44,914
+context to be full of me asking like,
+
+1716
+01:06:42,315 --> 01:06:46,635
+how's it going? What are you doing? Um
+
+1717
+01:06:44,914 --> 01:06:49,195
+because then it's just filling up the
+
+1718
+01:06:46,635 --> 01:06:51,075
+context with my uh questions. The
+
+1719
+01:06:49,195 --> 01:06:53,595
+harnesses have these BTW commands that
+
+1720
+01:06:51,074 --> 01:06:55,174
+you can use like, by the way, what are
+
+1721
+01:06:53,594 --> 01:06:57,214
+you working on? And then you can ask
+
+1722
+01:06:55,175 --> 01:06:59,455
+that and it asks it in a fork of the
+
+1723
+01:06:57,215 --> 01:07:01,535
+context and it doesn't fill up the
+
+1724
+01:06:59,454 --> 01:07:02,335
+context with my nervous curious
+
+1725
+01:07:01,534 --> 01:07:04,054
+questions.
+
+1726
+01:07:02,335 --> 01:07:04,934
+>> Do you have any preferences for AI
+
+1727
+01:07:04,054 --> 01:07:05,614
+models?
+
+1728
+01:07:04,934 --> 01:07:06,295
+>> Yes, sure.
+
+1729
+01:07:05,614 --> 01:07:08,014
+>> Today?
+
+1730
+01:07:06,295 --> 01:07:09,855
+>> Today, yes, but whatever I say is not
+
+1731
+01:07:08,014 --> 01:07:12,534
+going to be current by the time you see
+
+1732
+01:07:09,855 --> 01:07:16,655
+this video. So it's it almost feels
+
+1733
+01:07:12,534 --> 01:07:19,375
+silly. Um but no, I I use the frontier
+
+1734
+01:07:16,655 --> 01:07:20,175
+models uh from from OpenAI and Anthropic
+
+1735
+01:07:19,375 --> 01:07:22,655
+mainly.
+
+1736
+01:07:20,175 --> 01:07:25,896
+I also tried building my own harness, my
+
+1737
+01:07:22,655 --> 01:07:27,376
+own agent at some point. I think it's a
+
+1738
+01:07:25,896 --> 01:07:29,615
+maybe a process that we all have to go
+
+1739
+01:07:27,376 --> 01:07:31,136
+through where we think like, I could do
+
+1740
+01:07:29,615 --> 01:07:32,695
+this better if it would just behave the
+
+1741
+01:07:31,135 --> 01:07:34,496
+way I wanted to. And then you spend a
+
+1742
+01:07:32,695 --> 01:07:37,415
+week doing that and you think you're
+
+1743
+01:07:34,496 --> 01:07:40,256
+being incredibly productive. Um and then
+
+1744
+01:07:37,416 --> 01:07:42,456
+you realize that um or at least I
+
+1745
+01:07:40,255 --> 01:07:44,735
+realize that, you know, I think the
+
+1746
+01:07:42,456 --> 01:07:46,336
+people at the big labs, they care a lot
+
+1747
+01:07:44,735 --> 01:07:47,375
+more about this than I do.
+
+1748
+01:07:46,335 --> 01:07:49,895
+And they're going to keep working on
+
+1749
+01:07:47,376 --> 01:07:52,136
+this every day and I'm never going to
+
+1750
+01:07:49,896 --> 01:07:54,056
+make something better. And uh I should
+
+1751
+01:07:52,135 --> 01:07:57,175
+focus on my browser and the thing I
+
+1752
+01:07:54,056 --> 01:07:59,336
+actually want to do. Um but I I did
+
+1753
+01:07:57,175 --> 01:08:01,016
+spend like at least a week on one agent
+
+1754
+01:07:59,335 --> 01:08:04,096
+and at least a week on another.
+
+1755
+01:08:01,016 --> 01:08:04,936
+>> Ladybird wants to be independent from
+
+1756
+01:08:04,096 --> 01:08:05,815
+Big Tech.
+
+1757
+01:08:04,936 --> 01:08:09,736
+>> Mmh.
+
+1758
+01:08:05,815 --> 01:08:13,015
+>> And now your code is written using like
+
+1759
+01:08:09,735 --> 01:08:15,415
+tools from few AI companies.
+
+1760
+01:08:13,016 --> 01:08:17,935
+Like is that a new dependency?
+
+1761
+01:08:15,416 --> 01:08:21,255
+>> I think that we are not really dependent
+
+1762
+01:08:17,935 --> 01:08:24,975
+on any specific company. Um I'm finding
+
+1763
+01:08:21,255 --> 01:08:25,975
+that I feel no loyalty to any lab or any
+
+1764
+01:08:24,975 --> 01:08:27,855
+product.
+
+1765
+01:08:25,975 --> 01:08:30,214
+You know, if a better model comes out
+
+1766
+01:08:27,855 --> 01:08:31,975
+tomorrow, I'm switching immediately. I
+
+1767
+01:08:30,215 --> 01:08:34,576
+don't know how these companies are going
+
+1768
+01:08:31,975 --> 01:08:36,734
+to like make customers loyal. That's a
+
+1769
+01:08:34,576 --> 01:08:38,775
+really interesting problem for them.
+
+1770
+01:08:36,734 --> 01:08:40,935
+Um I I wouldn't want to deal with that.
+
+1771
+01:08:38,775 --> 01:08:44,536
+But we do become dependent on AI as a
+
+1772
+01:08:40,935 --> 01:08:47,055
+utility. Uh that's for sure. But I think
+
+1773
+01:08:44,536 --> 01:08:48,475
+it's a utility that can be provided by
+
+1774
+01:08:47,055 --> 01:08:50,915
+many different sources. Like you can get
+
+1775
+01:08:48,475 --> 01:08:52,515
+it from many companies. You can even get
+
+1776
+01:08:50,916 --> 01:08:55,315
+it from open models that you can run
+
+1777
+01:08:52,515 --> 01:08:57,315
+yourself. Um and obviously they're not
+
+1778
+01:08:55,315 --> 01:08:59,715
+as strong and I don't have as capable
+
+1779
+01:08:57,315 --> 01:09:02,956
+hardware as, you know, an open AI data
+
+1780
+01:08:59,715 --> 01:09:03,715
+center. Uh but maybe in the future it
+
+1781
+01:09:02,956 --> 01:09:05,675
+will be enough.
+
+1782
+01:09:03,715 --> 01:09:09,235
+>> Is it meaningful least like we are
+
+1783
+01:09:05,675 --> 01:09:11,115
+dependent on water supply, electricity,
+
+1784
+01:09:09,234 --> 01:09:14,915
+AI?
+
+1785
+01:09:11,115 --> 01:09:16,876
+>> Yeah, I think so. Uh I think I think AI
+
+1786
+01:09:14,916 --> 01:09:19,675
+goes on that list like water,
+
+1787
+01:09:16,876 --> 01:09:21,675
+electricity, tokens.
+
+1788
+01:09:19,675 --> 01:09:22,916
+Maybe a lot of people don't see that
+
+1789
+01:09:21,675 --> 01:09:23,996
+yet, but I think that's where things are
+
+1790
+01:09:22,916 --> 01:09:27,235
+going.
+
+1791
+01:09:23,996 --> 01:09:30,356
+>> In general, do you think AI will lead to
+
+1792
+01:09:27,235 --> 01:09:32,396
+more programmers or will the profession
+
+1793
+01:09:30,356 --> 01:09:34,756
+disappear completely?
+
+1794
+01:09:32,396 --> 01:09:36,997
+>> I think in a way, it will lead to
+
+1795
+01:09:34,756 --> 01:09:40,356
+everyone becoming a programmer.
+
+1796
+01:09:36,997 --> 01:09:43,557
+I think uh that's what really happens.
+
+1797
+01:09:40,356 --> 01:09:45,676
+Um I see my wife making apps. I see my
+
+1798
+01:09:43,557 --> 01:09:46,997
+brother making apps, and they have no
+
+1799
+01:09:45,676 --> 01:09:50,637
+programming skill, and they're still
+
+1800
+01:09:46,997 --> 01:09:53,997
+able to make apps to do what they want.
+
+1801
+01:09:50,636 --> 01:09:56,436
+Um but they couldn't do what I do, which
+
+1802
+01:09:53,997 --> 01:09:58,236
+is um
+
+1803
+01:09:56,436 --> 01:09:59,396
+requires like a a higher degree of
+
+1804
+01:09:58,237 --> 01:10:02,057
+expertise, higher degree of
+
+1805
+01:09:59,396 --> 01:10:03,936
+understanding of of what's happening.
+
+1806
+01:10:02,057 --> 01:10:06,256
+Um so I I think maybe what's really
+
+1807
+01:10:03,936 --> 01:10:08,256
+happened is that the the baseline has
+
+1808
+01:10:06,256 --> 01:10:11,457
+just been lifted and like everybody has
+
+1809
+01:10:08,256 --> 01:10:14,457
+been pushed up a lot. And everybody
+
+1810
+01:10:11,457 --> 01:10:16,817
+everybody can now do basic apps.
+
+1811
+01:10:14,457 --> 01:10:19,057
+Um and then the experts have been pushed
+
+1812
+01:10:16,817 --> 01:10:21,337
+up way, way higher, and they can now do
+
+1813
+01:10:19,057 --> 01:10:26,497
+incredible things. Like if you learn to
+
+1814
+01:10:21,337 --> 01:10:28,417
+pilot AI today, you have insane leverage
+
+1815
+01:10:26,497 --> 01:10:30,777
+that you didn't have before.
+
+1816
+01:10:28,417 --> 01:10:34,578
+You can use that to do your current job
+
+1817
+01:10:30,777 --> 01:10:37,096
+faster. You can use it to do more um of
+
+1818
+01:10:34,578 --> 01:10:38,737
+your current job, perhaps in parallel.
+
+1819
+01:10:37,096 --> 01:10:39,957
+But we're probably going to find new
+
+1820
+01:10:38,737 --> 01:10:42,636
+things that we can do.
+
+1821
+01:10:39,957 --> 01:10:45,317
+I see this as like just incredible um
+
+1822
+01:10:42,636 --> 01:10:47,676
+point in history where we gain mass
+
+1823
+01:10:45,317 --> 01:10:50,277
+leverage over technology.
+
+1824
+01:10:47,676 --> 01:10:51,936
+>> At Apple, you said your life was all
+
+1825
+01:10:50,277 --> 01:10:52,478
+work all the time.
+
+1826
+01:10:51,936 --> 01:10:55,436
+>> Mhm.
+
+1827
+01:10:52,478 --> 01:10:58,078
+>> Uh what does your life look like today?
+
+1828
+01:10:55,436 --> 01:11:00,157
+>> All work all the time. [laughter]
+
+1829
+01:10:58,078 --> 01:11:02,478
+Probably more.
+
+1830
+01:11:00,157 --> 01:11:05,596
+Um the main difference now is that I
+
+1831
+01:11:02,478 --> 01:11:07,716
+also have employees, so work is talking
+
+1832
+01:11:05,596 --> 01:11:10,636
+to people a lot more. At Apple, I was
+
+1833
+01:11:07,716 --> 01:11:12,156
+just in the computer the whole time. Um
+
+1834
+01:11:10,636 --> 01:11:14,277
+and now I get to talk to people about
+
+1835
+01:11:12,157 --> 01:11:15,917
+their computers, which is great cuz I
+
+1836
+01:11:14,277 --> 01:11:16,896
+love computers. I love talking about
+
+1837
+01:11:15,917 --> 01:11:19,978
+computers.
+
+1838
+01:11:16,896 --> 01:11:22,296
+Um but I'm working all the time.
+
+1839
+01:11:19,978 --> 01:11:25,697
+>> You lived in San Francisco while working
+
+1840
+01:11:22,296 --> 01:11:27,537
+at Apple, then you moved back to Sweden.
+
+1841
+01:11:25,697 --> 01:11:31,279
+Like what's the biggest difference
+
+1842
+01:11:27,537 --> 01:11:32,838
+between like in the US and in Sweden?
+
+1843
+01:11:31,279 --> 01:11:40,239
+>> I would say in Sweden it's a lot more
+
+1844
+01:11:32,838 --> 01:11:43,078
+relaxed. Um, not so high stress, not so
+
+1845
+01:11:40,238 --> 01:11:43,878
+Um, in the US everybody you meet feels
+
+1846
+01:11:43,078 --> 01:11:44,639
+like they're trying to sell you
+
+1847
+01:11:43,878 --> 01:11:46,998
+something.
+
+1848
+01:11:44,639 --> 01:11:50,199
+Everybody is like a salesman or a
+
+1849
+01:11:46,998 --> 01:11:52,599
+salesperson. Uh, but um in Sweden it's
+
+1850
+01:11:50,198 --> 01:11:55,678
+more like we're kind of shy and we give
+
+1851
+01:11:52,599 --> 01:11:58,319
+each other space and you can easily go a
+
+1852
+01:11:55,679 --> 01:11:59,958
+week in Sweden and walk around town and
+
+1853
+01:11:58,319 --> 01:12:02,239
+never talk to a person.
+
+1854
+01:11:59,958 --> 01:12:03,838
+Um, and in the US you go anywhere and
+
+1855
+01:12:02,238 --> 01:12:07,358
+everybody wants to talk. Like, hey,
+
+1856
+01:12:03,838 --> 01:12:11,179
+how's it going? Um, which is nice, but
+
+1857
+01:12:07,359 --> 01:12:13,699
+uh different in Sweden. So I like that.
+
+1858
+01:12:11,179 --> 01:12:14,498
+Uh, it's also colder. Um, a lot colder.
+
+1859
+01:12:13,698 --> 01:12:17,658
+>> Do you like that?
+
+1860
+01:12:14,498 --> 01:12:20,458
+>> Yeah. I like it. I'm I'm born of the
+
+1861
+01:12:17,658 --> 01:12:21,978
+cold. I like to be in the cold. Um, I'm
+
+1862
+01:12:20,458 --> 01:12:24,738
+here in Amsterdam now. I'm the only
+
+1863
+01:12:21,979 --> 01:12:26,539
+person outside in a T-shirt. Uh, just uh
+
+1864
+01:12:24,738 --> 01:12:29,178
+I've always been like that.
+
+1865
+01:12:26,538 --> 01:12:30,898
+>> What do people pay for in America that
+
+1866
+01:12:29,179 --> 01:12:32,578
+is free in Sweden?
+
+1867
+01:12:30,899 --> 01:12:34,179
+>> Well, health care, I guess, is the big
+
+1868
+01:12:32,578 --> 01:12:36,538
+example of that.
+
+1869
+01:12:34,179 --> 01:12:38,699
+Uh, also they pay tips on everything,
+
+1870
+01:12:36,538 --> 01:12:41,818
+which is crazy. Like you go to the get a
+
+1871
+01:12:38,698 --> 01:12:44,969
+haircut like I often do, um and you have
+
+1872
+01:12:41,819 --> 01:12:46,099
+to pay a tip. That's uh really strange.
+
+1873
+01:12:44,970 --> 01:12:48,259
+[laughter]
+
+1874
+01:12:46,099 --> 01:12:52,219
+Um, no, health care, I think, is is a
+
+1875
+01:12:48,259 --> 01:12:55,538
+big one that it really changes society
+
+1876
+01:12:52,219 --> 01:12:59,819
+from uh the ground up because
+
+1877
+01:12:55,538 --> 01:13:02,578
+uh in America when you get a health uh
+
+1878
+01:12:59,819 --> 01:13:04,819
+you are on your own in a way that in
+
+1879
+01:13:02,578 --> 01:13:08,099
+Sweden we don't have that. And so it
+
+1880
+01:13:04,819 --> 01:13:10,579
+makes people safe and secure in ways
+
+1881
+01:13:08,099 --> 01:13:12,779
+that allows them to take a lot of risks
+
+1882
+01:13:10,578 --> 01:13:14,818
+that in America you wouldn't do. So like
+
+1883
+01:13:12,779 --> 01:13:16,619
+in America you get a good job at a good
+
+1884
+01:13:14,819 --> 01:13:17,619
+company, you have health care, you have
+
+1885
+01:13:16,618 --> 01:13:19,018
+dental.
+
+1886
+01:13:17,618 --> 01:13:20,498
+You don't want to rock the boat. You
+
+1887
+01:13:19,019 --> 01:13:21,859
+don't want to do anything weird. You
+
+1888
+01:13:20,498 --> 01:13:24,658
+just stay in your lane and do your
+
+1889
+01:13:21,859 --> 01:13:26,259
+stuff. In Sweden the government takes
+
+1890
+01:13:24,658 --> 01:13:28,658
+care of you if something happens. So you
+
+1891
+01:13:26,259 --> 01:13:31,260
+have a lot more room to uh experiment
+
+1892
+01:13:28,658 --> 01:13:33,339
+and kind of design your life um and
+
+1893
+01:13:31,260 --> 01:13:35,500
+evolve your life and and just because
+
+1894
+01:13:33,340 --> 01:13:36,460
+you've been doing a job at a big company
+
+1895
+01:13:35,500 --> 01:13:39,020
+for a while, it doesn't mean that you
+
+1896
+01:13:36,460 --> 01:13:40,100
+couldn't try something else. Um I I
+
+1897
+01:13:39,020 --> 01:13:41,240
+don't see that happening as much in
+
+1898
+01:13:40,100 --> 01:13:43,780
+America.
+
+1899
+01:13:41,239 --> 01:13:47,380
+>> Sweden is a is a small country. It's
+
+1900
+01:13:43,779 --> 01:13:51,179
+about like 10 million people. Uh
+
+1901
+01:13:47,380 --> 01:13:52,819
+Spotify, Minecraft, Klarna, all from
+
+1902
+01:13:51,180 --> 01:13:55,940
+Sweden.
+
+1903
+01:13:52,819 --> 01:13:58,500
+Only Silicon Valley has like more
+
+1904
+01:13:55,939 --> 01:14:01,439
+billion dollar startups
+
+1905
+01:13:58,500 --> 01:14:03,260
+per person than Stockholm.
+
+1906
+01:14:01,439 --> 01:14:05,139
+What's your explanation?
+
+1907
+01:14:03,260 --> 01:14:07,300
+>> Maybe it's so cold that we just stay
+
+1908
+01:14:05,140 --> 01:14:10,060
+inside instead and work on the computer.
+
+1909
+01:14:07,300 --> 01:14:12,239
+It's also why we have uh so much metal
+
+1910
+01:14:10,060 --> 01:14:15,440
+music in Sweden. Like uh people just
+
+1911
+01:14:12,239 --> 01:14:19,800
+stay inside and play angry music about
+
+1912
+01:14:15,439 --> 01:14:21,319
+how cold it is. Um no, I I think in all
+
+1913
+01:14:19,800 --> 01:14:23,560
+seriousness, I think maybe the the
+
+1914
+01:14:21,319 --> 01:14:25,920
+social safety net is a part of it.
+
+1915
+01:14:23,560 --> 01:14:28,760
+That although you can make a lot more
+
+1916
+01:14:25,920 --> 01:14:30,720
+money in the US, um
+
+1917
+01:14:28,760 --> 01:14:32,320
+a lot of startups fail, right? And
+
+1918
+01:14:30,720 --> 01:14:33,140
+there's this huge risk in doing a
+
+1919
+01:14:32,319 --> 01:14:34,960
+startup.
+
+1920
+01:14:33,140 --> 01:14:37,320
+And in Sweden, you might not make as
+
+1921
+01:14:34,960 --> 01:14:38,920
+much money, but there's a lower risk
+
+1922
+01:14:37,319 --> 01:14:42,039
+because the government has your back if
+
+1923
+01:14:38,920 --> 01:14:43,399
+you fail. And um you don't have to worry
+
+1924
+01:14:42,039 --> 01:14:45,519
+about health care and all that stuff.
+
+1925
+01:14:43,399 --> 01:14:47,679
+And so maybe it allows people to still
+
+1926
+01:14:45,520 --> 01:14:49,760
+take risks just with different
+
+1927
+01:14:47,680 --> 01:14:50,640
+parameters. I could see that being a
+
+1928
+01:14:49,760 --> 01:14:53,480
+factor.
+
+1929
+01:14:50,640 --> 01:14:54,280
+>> Could you build uh Ladybird in Silicon
+
+1930
+01:14:53,479 --> 01:14:55,479
+Valley?
+
+1931
+01:14:54,279 --> 01:14:56,719
+>> I could probably build it anywhere. I
+
+1932
+01:14:55,479 --> 01:14:58,439
+mean, like you can put me anywhere and
+
+1933
+01:14:56,720 --> 01:15:02,440
+I'll make you a browser. Uh it doesn't
+
+1934
+01:14:58,439 --> 01:15:05,599
+matter where I am. But Ladybird as it
+
+1935
+01:15:02,439 --> 01:15:07,679
+exists today would not happen without my
+
+1936
+01:15:05,600 --> 01:15:10,680
+weird personal journey.
+
+1937
+01:15:07,680 --> 01:15:14,400
+Um, and if I hadn't gone through this
+
+1938
+01:15:10,680 --> 01:15:16,480
+process of like leaving Apple and, um,
+
+1939
+01:15:14,399 --> 01:15:18,279
+just crashing into drug addiction
+
+1940
+01:15:16,479 --> 01:15:21,759
+problems and going to rehab, all that
+
+1941
+01:15:18,279 --> 01:15:24,759
+jazz, um, I would probably just still be
+
+1942
+01:15:21,760 --> 01:15:27,039
+at Apple sitting at my desk in a big
+
+1943
+01:15:24,760 --> 01:15:29,600
+glass building, just working on some
+
+1944
+01:15:27,039 --> 01:15:31,279
+corner of Safari, thinking like, "This
+
+1945
+01:15:29,600 --> 01:15:32,961
+is a good enough life."
+
+1946
+01:15:31,279 --> 01:15:33,761
+>> You mentioned metal. Are you a metal
+
+1947
+01:15:32,961 --> 01:15:34,681
+fan?
+
+1948
+01:15:33,761 --> 01:15:36,322
+>> Of course.
+
+1949
+01:15:34,681 --> 01:15:38,520
+>> Which sort of that?
+
+1950
+01:15:36,322 --> 01:15:40,882
+>> Most of it. I love Swedish death metal
+
+1951
+01:15:38,520 --> 01:15:42,362
+in particular. Like, um, I grew up on
+
+1952
+01:15:40,881 --> 01:15:43,960
+the west side of Sweden, so we have a
+
+1953
+01:15:42,362 --> 01:15:45,242
+lot of bands out there like In Flames,
+
+1954
+01:15:43,961 --> 01:15:46,641
+Dark Tranquility.
+
+1955
+01:15:45,242 --> 01:15:51,322
+Uh, these guys, I used to go see them
+
+1956
+01:15:46,641 --> 01:15:52,801
+when I was a kid. Um, and, uh, yes,
+
+1957
+01:15:51,322 --> 01:15:55,480
+definitely metal fan.
+
+1958
+01:15:52,801 --> 01:15:57,801
+>> You plan a stable version of Ladybird in
+
+1959
+01:15:55,480 --> 01:16:01,641
+2028
+
+1960
+01:15:57,801 --> 01:16:03,920
+and an alpha in 2026.
+
+1961
+01:16:01,641 --> 01:16:06,162
+It's already October.
+
+1962
+01:16:03,921 --> 01:16:07,082
+So what's the main blocker for for the
+
+1963
+01:16:06,162 --> 01:16:10,282
+alpha?
+
+1964
+01:16:07,082 --> 01:16:12,862
+>> Right. So the main blocker, uh, is
+
+1965
+01:16:10,282 --> 01:16:14,221
+packaging on Linux and macOS. I think
+
+1966
+01:16:12,862 --> 01:16:18,582
+those are the the main technical
+
+1967
+01:16:14,221 --> 01:16:20,782
+blockers we have. Um, so we had some
+
+1968
+01:16:18,582 --> 01:16:23,061
+trouble getting like this developer
+
+1969
+01:16:20,782 --> 01:16:24,900
+account set up with Apple that's just
+
+1970
+01:16:23,061 --> 01:16:27,501
+got taken care of now.
+
+1971
+01:16:24,900 --> 01:16:29,501
+Um, so we can start making signed builds
+
+1972
+01:16:27,501 --> 01:16:30,940
+instead of, um, previously we were
+
+1973
+01:16:29,501 --> 01:16:32,461
+making like these unsigned builds, which
+
+1974
+01:16:30,940 --> 01:16:34,221
+you have to go into system settings
+
+1975
+01:16:32,461 --> 01:16:35,782
+every time you start a new version of
+
+1976
+01:16:34,221 --> 01:16:38,261
+Ladybird and say like, I accept that
+
+1977
+01:16:35,782 --> 01:16:40,101
+this is a risky download or whatever.
+
+1978
+01:16:38,261 --> 01:16:41,741
+Um, so that should be good. Um, and then
+
+1979
+01:16:40,101 --> 01:16:44,421
+on Linux,
+
+1980
+01:16:41,742 --> 01:16:47,541
+Linux is, uh, amazing. There are so many
+
+1981
+01:16:44,421 --> 01:16:49,302
+versions of it that you have to support.
+
+1982
+01:16:47,541 --> 01:16:51,020
+And when you think that something is
+
+1983
+01:16:49,301 --> 01:16:52,381
+working right, then somebody comes up
+
+1984
+01:16:51,020 --> 01:16:54,420
+and says like, have you heard of
+
+1985
+01:16:52,381 --> 01:16:56,261
+Dinosaur Linux? It actually uses this
+
+1986
+01:16:54,421 --> 01:16:57,662
+other packaging system. And then
+
+1987
+01:16:56,261 --> 01:16:59,581
+actually Ladybird doesn't work there
+
+1988
+01:16:57,662 --> 01:17:01,582
+because they put the system settings in
+
+1989
+01:16:59,582 --> 01:17:04,501
+another directory.
+
+1990
+01:17:01,582 --> 01:17:07,262
+Cool. Um, so we're dealing with that
+
+1991
+01:17:04,501 --> 01:17:10,862
+also, like just trying to make it work.
+
+1992
+01:17:07,261 --> 01:17:14,661
+Um, I love Linux, but my god, there are
+
+1993
+01:17:10,862 --> 01:17:16,261
+too many of them. Um,
+
+1994
+01:17:14,662 --> 01:17:17,900
+yeah.
+
+1995
+01:17:16,261 --> 01:17:19,701
+Uh, so so those are the technical
+
+1996
+01:17:17,900 --> 01:17:21,621
+hurdles, just packaging, making, uh,
+
+1997
+01:17:19,702 --> 01:17:24,061
+sort of redistributable
+
+1998
+01:17:21,622 --> 01:17:26,941
+version of the software. Um, and then we
+
+1999
+01:17:24,061 --> 01:17:28,900
+also need an auto update mechanism.
+
+2000
+01:17:26,940 --> 01:17:30,862
+And again, it's unclear on Linux because
+
+2001
+01:17:28,900 --> 01:17:32,421
+on Linux a lot of people, they don't
+
+2002
+01:17:30,862 --> 01:17:34,662
+want auto updating software. They want
+
+2003
+01:17:32,421 --> 01:17:37,423
+to use their package manager. And then
+
+2004
+01:17:34,662 --> 01:17:39,903
+there's like 5,000 package managers, and
+
+2005
+01:17:37,422 --> 01:17:41,983
+they all have their own scripts that
+
+2006
+01:17:39,903 --> 01:17:43,262
+they want to work a certain way. But
+
+2007
+01:17:41,983 --> 01:17:46,342
+we're going to try to make everyone
+
+2008
+01:17:43,262 --> 01:17:48,103
+happy, which is an insane goal, but
+
+2009
+01:17:46,342 --> 01:17:50,342
+hopefully we can do it.
+
+2010
+01:17:48,103 --> 01:17:52,222
+Um so we're going to try to try to
+
+2011
+01:17:50,342 --> 01:17:55,143
+provide binaries that people are happy
+
+2012
+01:17:52,222 --> 01:17:57,622
+to use and uh that should be good. And
+
+2013
+01:17:55,143 --> 01:18:00,382
+then we also have some small legal
+
+2014
+01:17:57,622 --> 01:18:02,742
+blockers like uh we need to finalize our
+
+2015
+01:18:00,382 --> 01:18:04,143
+privacy policy, uh trademark policy,
+
+2016
+01:18:02,743 --> 01:18:06,823
+stuff like that.
+
+2017
+01:18:04,143 --> 01:18:09,703
+Um and I am personally trying to make
+
+2018
+01:18:06,823 --> 01:18:12,343
+our privacy policy as small as possible.
+
+2019
+01:18:09,703 --> 01:18:14,343
+Um my hope is that it will be just a
+
+2020
+01:18:12,342 --> 01:18:15,983
+couple sentences that say something
+
+2021
+01:18:14,342 --> 01:18:18,582
+like, you know, if you send us a crash
+
+2022
+01:18:15,983 --> 01:18:20,182
+report, we will see your IP address when
+
+2023
+01:18:18,582 --> 01:18:24,262
+it comes in.
+
+2024
+01:18:20,182 --> 01:18:25,582
+We can't avoid that. Um and uh you know,
+
+2025
+01:18:24,262 --> 01:18:27,863
+if you sign up to our newsletter, we'll
+
+2026
+01:18:25,582 --> 01:18:29,143
+have your email address.
+
+2027
+01:18:27,863 --> 01:18:29,842
+I would love it if that's the privacy
+
+2028
+01:18:29,143 --> 01:18:33,622
+policy.
+
+2029
+01:18:29,842 --> 01:18:36,021
+>> I I like this. [laughter] It's amazing.
+
+2030
+01:18:33,622 --> 01:18:38,382
+So will the alpha come out this year?
+
+2031
+01:18:36,021 --> 01:18:40,622
+>> Yes. Uh no matter what, it will come
+
+2032
+01:18:38,382 --> 01:18:45,262
+out. Um
+
+2033
+01:18:40,622 --> 01:18:48,143
+we said 2026 and so it would be
+
+2034
+01:18:45,262 --> 01:18:49,943
+super uh stupid to not put it out.
+
+2035
+01:18:48,143 --> 01:18:51,622
+Then we would be liars, and I don't want
+
+2036
+01:18:49,943 --> 01:18:53,342
+to be a liar.
+
+2037
+01:18:51,622 --> 01:18:55,422
+>> What does success look like for
+
+2038
+01:18:53,342 --> 01:18:59,021
+Ladybird?
+
+2039
+01:18:55,422 --> 01:19:01,902
+>> Success for Ladybird is
+
+2040
+01:18:59,021 --> 01:19:04,061
+that people use it and they love it and
+
+2041
+01:19:01,903 --> 01:19:08,302
+they think it's awesome.
+
+2042
+01:19:04,061 --> 01:19:10,021
+And um doesn't have to be a huge group
+
+2043
+01:19:08,302 --> 01:19:10,782
+of people, but the people who use it,
+
+2044
+01:19:10,021 --> 01:19:12,143
+they love it.
+
+2045
+01:19:10,783 --> 01:19:14,423
+>> How many?
+
+2046
+01:19:12,143 --> 01:19:16,842
+>> I would say initially I would be so
+
+2047
+01:19:14,422 --> 01:19:18,342
+happy if we would have thousands.
+
+2048
+01:19:16,842 --> 01:19:20,943
+But there's there's another side to it
+
+2049
+01:19:18,342 --> 01:19:24,061
+also. I think um it would be a success
+
+2050
+01:19:20,943 --> 01:19:26,783
+if Ladybird becomes this app that your
+
+2051
+01:19:24,061 --> 01:19:28,742
+nerdy friend keeps telling you to try.
+
+2052
+01:19:26,783 --> 01:19:32,383
+Um just like I was telling everyone to
+
+2053
+01:19:28,743 --> 01:19:33,663
+try Firefox 20 years ago, I want nerdy
+
+2054
+01:19:32,382 --> 01:19:36,662
+teenagers to be like, "Mom, you should
+
+2055
+01:19:33,662 --> 01:19:39,163
+try Ladybird. It's so cool." Um that
+
+2056
+01:19:36,662 --> 01:19:39,163
+would success.
+
+2057
+01:19:41,554 --> 01:19:43,574
+[music]
+
+2058
+01:19:46,795 --> 01:19:48,815
+[music]
+
+2059
+01:19:53,345 --> 01:19:55,365
+[music]
+
+2060
+01:19:59,895 --> 01:20:01,915
+[music]

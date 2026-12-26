@@ -71,6 +71,7 @@
   "analyst-price-targets": {"name": "Analyst price targets", "ticker": null, "kind": "other", "aliases": []},
   "analysts-jordi-visser": {"name": "Analysts @ Jordi Visser", "ticker": null, "kind": "other", "aliases": []},
   "andon-labs": {"name": "Andon Labs", "ticker": null, "kind": "company", "aliases": []},
+  "andreas-kling": {"name": "Andreas Kling", "ticker": null, "kind": "person", "aliases": []},
   "andreessen-horowitz": {"name": "Andreessen Horowitz", "ticker": null, "kind": "company", "aliases": ["a16z", "andreessen horowitz (a16z)"]},
   "andrei-george-buhnici": {"name": "Andrei @ George Buhnici", "ticker": null, "kind": "person", "aliases": []},
   "andrei-pitis": {"name": "Andrei Pitis", "ticker": null, "kind": "person", "aliases": []},
