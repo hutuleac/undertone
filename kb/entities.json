@@ -1057,6 +1057,7 @@
   "sandisk": {"name": "SanDisk", "ticker": "SNDK", "kind": "company", "aliases": ["sandisk (sndk)"], "heard": ["sandis"]},
   "sap": {"name": "SAP", "ticker": "SAP", "kind": "company", "aliases": ["sap (sap)"]},
   "sarah-hooker": {"name": "Sarah Hooker", "ticker": null, "kind": "person", "aliases": []},
+  "saronic": {"name": "Saronic", "ticker": null, "kind": "company", "aliases": []},
   "satya-nadella": {"name": "Satya Nadella", "ticker": null, "kind": "person", "aliases": []},
   "satyen-sangani": {"name": "Satyen Sangani", "ticker": null, "kind": "person", "aliases": []},
   "scale-ai": {"name": "Scale AI", "ticker": null, "kind": "company", "aliases": []},

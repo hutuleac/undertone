@@ -1,0 +1,279 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "Everything I Learned from Being Around the Top 0.01%",
+  "channel": "Codie Sanchez",
+  "speakers": "Codie Sanchez (host, solo)",
+  "date": "2026-12-06",
+  "video_url": "https://www.youtube.com/watch?v=_k3mY2g0cEs",
+  "thread_line": "6 threads · decide what you won't trade · make your own game · think at a larger size · take the risk · build where love, skill and money meet · turn the hard part into the plan",
+  "category": "life",
+  "region": ""
+ },
+ "snapshot": [
+  "Codie Sanchez picks one lesson from each of 15 very wealthy people met over the year.",
+  "Daymond John turned down a $1.3 billion credit line to be there for a nine-year-old daughter.",
+  "Bryan Johnson's advice: don't try to be number one, be number zero.",
+  "An idea you never tried gets heavier every year. A mistake becomes a dinner story.",
+  "The size of the problem you take on sets the size of the reward.",
+  "Poppi's founder and Dave Ramsey both built on the thing that nearly stopped them."
+ ],
+ "themes": [
+  {
+   "id": "the-trade",
+   "tags": [
+    "family",
+    "mindset",
+    "career"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "$1.3 BILLION, NO THANKS",
+   "title": "Decide what you won't give up before the offer arrives",
+   "lead": "Success isn't the trap. Succeeding at the wrong thing is.",
+   "bullets": [
+    "**Daymond John**, founder of FUBU, had missed two older children growing up because of work. With the third, the answer to the bank was no.",
+    "Most people chase a number without ever asking why that number.",
+    "Every yes is also a no to something else, so write down what is not for sale.",
+    "Set tenacity in advance too. Kelly Loeffler, raised on a farm, decided before any rejection that work goes on until it's done."
+   ],
+   "quote": {
+    "text": "Succeeding at the wrong thing is the trap.",
+    "cite": "— Codie Sanchez"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "own-game",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "amber",
+   "badge": "Counterintuitive take",
+   "status": "DON'T BE FIRST, BE ZERO",
+   "title": "Build something the scoreboard has no column for",
+   "lead": "Being number one means playing by someone else's rules.",
+   "bullets": [
+    "**Bryan Johnson**, who sold Braintree to PayPal for $800 million, would rather define a new category than win an old one.",
+    "The founder of Trilogy Software puts it this way: an MBA sees a cell in the spreadsheet that doesn't work and drops the deal. An entrepreneur sees the same cell and changes it.",
+    "Numbers can only confirm what you've already built.",
+    "Many rules are imaginary. At **Bilt**, junior staff weren't sure where the crew could film. Founder Ankur Jain said wherever you want."
+   ],
+   "quote": {
+    "text": "Don't try to be number one, try to be zero.",
+    "cite": "— Codie Sanchez"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "bigger",
+   "tags": [
+    "mindset",
+    "career"
+   ],
+   "color": "green",
+   "badge": "Personal story",
+   "status": "SMALL HAD INFECTED THE THINKING",
+   "title": "Your picture of what's possible may be out of date",
+   "lead": "Being realistic for years makes you grateful for what's in front of you.",
+   "bullets": [
+    "**Bill Perkins**, author of Die with Zero, told Sanchez that years of buying small businesses had made the thinking small.",
+    "**Tony Robbins** puts strategy last: first your state, then the story you tell yourself, only then the plan.",
+    "Another course won't help if you've decided people like you don't get rich.",
+    "**Joe Lonsdale**, co-founder of Palantir, looks for big problems because they pay better. The example is **Saronic**, which builds small autonomous naval ships.",
+    "The gap, in Sanchez's figures: America built 18,000 ships in one war year. Last year the Navy built eight and retired 12, while China has 250 times the capacity."
+   ],
+   "quote": {
+    "text": "solve big problems. They pay better",
+    "cite": "— Codie Sanchez"
+   },
+   "watch": "Sanchez is also an investor in Saronic.",
+   "names": null
+  },
+  {
+   "id": "risk",
+   "tags": [
+    "mindset",
+    "finance"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "POKER AT THE OFFICE",
+   "title": "Not moving costs more than moving",
+   "lead": "Regret grows around what you never tried.",
+   "bullets": [
+    "**Bill Gurley**, an early Uber investor, says older people regret inaction, not mistakes.",
+    "Gurley also passed on what Jeff Bezos looks for before backing someone: a person who will do this come hell or high water.",
+    "**Jenny Just** runs the investment firm PEAK6 like a poker game and, Sanchez says, hasn't had a losing year in 28 years.",
+    "Poker teaches you to read people, weigh the odds and lose without falling apart. Just taught Sanchez's whole team after being turned down twice."
+   ],
+   "quote": {
+    "text": "unlaunched ideas are the most expensive thing you'll ever carry",
+    "cite": "— Codie Sanchez"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "overlap",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "THREE CIRCLES",
+   "title": "Passion alone isn't enough, and neither is expertise",
+   "lead": "Look for a problem you can't stop thinking about, not for a feeling.",
+   "bullets": [
+    "**Sean Rad**, founder of Tinder, draws three circles: what you love, what you're good at and what people pay for.",
+    "Passionate people ignore the money. Practical people ignore love and burn out.",
+    "**Ryan Serhant**, with about $14 billion in property sales, says wealthy clients pay for confidence rather than information.",
+    "Two people know the same things. The one who sounds sure wins the deal."
+   ],
+   "quote": {
+    "text": "confidence is your currency",
+    "cite": "— Codie Sanchez"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "constraint",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Personal story",
+   "status": "STUCK IN MARCH 2020",
+   "title": "What blocks you can become the plan",
+   "lead": "The way around the obstacle is often better than the first route.",
+   "bullets": [
+    "**Allison Ellsworth** launched the drink Poppi in the first week of COVID. With events and shops closed, it went all in on TikTok before other drinks did.",
+    "Celebrity deals were too expensive, so Ellsworth sent boxes for two years until Kylie Jenner posted one unasked. PepsiCo later paid $1.95 billion.",
+    "**Kendra Scott** lost a credit line in 2008 and opened a first shop two years later, while others were closing.",
+    "**Dave Ramsey** went bankrupt at 28 with a newborn, and built a debt-free company on that experience.",
+    "What you learned the hard way is your authority. Build on it instead of hiding it."
+   ],
+   "quote": {
+    "text": "The constraint is the strategy.",
+    "cite": "— Codie Sanchez"
+   },
+   "watch": null,
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "title": "Write one sentence about what you wouldn't trade for any sum.",
+   "tag": "Life"
+  },
+  {
+   "title": "Name the idea you've carried longest and take its first step this week.",
+   "tag": "Career"
+  },
+  {
+   "title": "Check your work against the three circles and see which one is empty.",
+   "tag": "Career"
+  },
+  {
+   "title": "List the rules that hold you back and ask who actually made them.",
+   "tag": "Mindset"
+  },
+  {
+   "title": "Pick your hardest experience and use it as the start of your story.",
+   "tag": "Career"
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "Don't try to be number one, try to be zero.",
+   "cite": "— Codie Sanchez",
+   "why": "",
+   "theme": "own-game"
+  },
+  {
+   "take": "Your expertise though is pretty worthless if you communicate like you're not sure it's worth anything.",
+   "cite": "— Codie Sanchez",
+   "why": "",
+   "theme": "overlap"
+  },
+  {
+   "take": "the size of your problem that you're willing to take on is pretty much a direct line to the size of your bank account",
+   "cite": "— Codie Sanchez",
+   "why": "",
+   "theme": "bigger"
+  }
+ ],
+ "claims": [],
+ "relations": [],
+ "other_news": [],
+ "glossary": [
+  {
+   "term": "Ikigai",
+   "def": "A Japanese word for the place where what you love, do well and can live from meet."
+  },
+  {
+   "term": "Bootstrapping",
+   "def": "Building a company without outside investors."
+  }
+ ],
+ "playbook": [
+  {
+   "name": "Set your limits before the offer",
+   "when": "once a year",
+   "steps": [
+    "Write down why you want the number you're chasing.",
+    "List what you won't give up for it.",
+    "Read the list when a big opportunity arrives.",
+    "If it asks for something on the list, say no."
+   ]
+  },
+  {
+   "name": "Turn a constraint into a plan",
+   "when": "when the normal route is closed",
+   "steps": [
+    "Name exactly what you can't do.",
+    "Ask who has the same block and what they ignore.",
+    "Pick the channel others look down on.",
+    "Play it for years, without asking for favours."
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Die with Zero",
+   "by": "Codie Sanchez",
+   "note": "Bill Perkins on spending your money and energy while you can enjoy them."
+  },
+  {
+   "kind": "person",
+   "name": "Jenny Just",
+   "by": "Codie Sanchez",
+   "note": "PEAK6 co-founder who teaches poker as training for decisions."
+  },
+  {
+   "kind": "person",
+   "name": "Bill Gurley",
+   "by": "Codie Sanchez",
+   "note": "On regret and on what Bezos looks for."
+  }
+ ],
+ "leads": [
+  {
+   "name": "Saronic",
+   "heard": null,
+   "who": "Codie Sanchez",
+   "tie": "invested",
+   "sector": "robotics",
+   "what": "Builds small, armed, fully autonomous ships for the US Navy to offset China's much larger shipbuilding capacity.",
+   "quote": "He recently backed Saronic, an AI autonomous ship company that I'm actually an investor in it too.",
+   "theme": "bigger"
+  }
+ ]
+}
