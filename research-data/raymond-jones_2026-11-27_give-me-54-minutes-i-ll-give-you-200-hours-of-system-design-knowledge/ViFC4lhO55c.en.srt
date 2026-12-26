@@ -1,0 +1,6511 @@
+1
+00:00:00,200 --> 00:00:06,299
+I've gone over over 200 hours of system
+
+2
+00:00:03,200 --> 00:00:08,399
+design, and in this video, I want to go
+
+3
+00:00:06,299 --> 00:00:10,698
+over the most foundational concepts I've
+
+4
+00:00:08,398 --> 00:00:12,500
+seen for system design interviews. And
+
+5
+00:00:10,698 --> 00:00:14,399
+so, if you're prepping for an interview,
+
+6
+00:00:12,500 --> 00:00:16,100
+I want to break down just the
+
+7
+00:00:14,398 --> 00:00:18,699
+foundational early entry topics that
+
+8
+00:00:16,100 --> 00:00:20,600
+I've learned over the 200 hours. And
+
+9
+00:00:18,699 --> 00:00:22,599
+specifically,
+
+10
+00:00:20,600 --> 00:00:24,298
+I've spent like probably 100 hours
+
+11
+00:00:22,600 --> 00:00:25,700
+reading this book.
+
+12
+00:00:24,298 --> 00:00:27,600
+First, it took me 50 hours to read it
+
+13
+00:00:25,699 --> 00:00:29,399
+once; [music] then I read it twice and
+
+14
+00:00:27,600 --> 00:00:32,700
+took notes on it; and then I made a
+
+15
+00:00:29,399 --> 00:00:35,099
+video on those notes. And I've also read
+
+16
+00:00:32,700 --> 00:00:37,099
+this book here for passing like system
+
+17
+00:00:35,098 --> 00:00:38,598
+design interviews, and I've also done
+
+18
+00:00:37,098 --> 00:00:40,399
+actual system design interviews and
+
+19
+00:00:38,598 --> 00:00:42,598
+passed, and I'm a software engineer at
+
+20
+00:00:40,399 --> 00:00:44,500
+Walmart, and I've learned like just a
+
+21
+00:00:42,598 --> 00:00:46,000
+ton of ton of knowledge on this stuff.
+
+22
+00:00:44,500 --> 00:00:48,599
+And so, what we're going to do is go
+
+23
+00:00:46,000 --> 00:00:50,000
+through chapters 1 through 4 of this
+
+24
+00:00:48,598 --> 00:00:52,098
+book, which isn't really aimed at
+
+25
+00:00:50,000 --> 00:00:54,298
+interviews, and I'm going to be adding
+
+26
+00:00:52,098 --> 00:00:56,298
+in like a little bit of a flare on like
+
+27
+00:00:54,298 --> 00:00:57,798
+what I think would be important for you
+
+28
+00:00:56,298 --> 00:01:00,700
+talking through interviews with
+
+29
+00:00:57,798 --> 00:01:03,534
+interviewers so that you can do better
+
+30
+00:01:00,700 --> 00:01:05,099
+on your rounds.
+
+31
+00:01:03,534 --> 00:01:07,198
+[music]
+
+32
+00:01:05,099 --> 00:01:10,599
+First thing is, where should we actually
+
+33
+00:01:07,198 --> 00:01:12,000
+get started with system design? And I
+
+34
+00:01:10,599 --> 00:01:14,099
+think at a high level, people have like
+
+35
+00:01:12,000 --> 00:01:16,400
+this idea of it, and like they don't
+
+36
+00:01:14,099 --> 00:01:17,799
+understand what it really is, or they're
+
+37
+00:01:16,400 --> 00:01:19,000
+really intimidated when it comes to
+
+38
+00:01:17,799 --> 00:01:21,698
+actually doing it inside of an
+
+39
+00:01:19,000 --> 00:01:24,000
+interview. And realistically, like
+
+40
+00:01:21,698 --> 00:01:25,000
+system design is at a high level pretty
+
+41
+00:01:24,000 --> 00:01:27,400
+simple.
+
+42
+00:01:25,000 --> 00:01:29,698
+What it means is, basically, in system
+
+43
+00:01:27,400 --> 00:01:31,500
+design there's going to be just three
+
+44
+00:01:29,698 --> 00:01:32,299
+kind of layers, right? So, the first
+
+45
+00:01:31,500 --> 00:01:35,299
+thing [music]
+
+46
+00:01:32,299 --> 00:01:38,599
+of system design is data, right? So, it
+
+47
+00:01:35,299 --> 00:01:42,000
+is the channel, flow, [snorts]
+
+48
+00:01:38,599 --> 00:01:43,500
+creation, storage of data, and it's more
+
+49
+00:01:42,000 --> 00:01:45,799
+and more and more important, right? When
+
+50
+00:01:43,500 --> 00:01:47,400
+we look at something like Chat GPT, or
+
+51
+00:01:45,799 --> 00:01:49,198
+we're thinking about like how the LMS
+
+52
+00:01:47,400 --> 00:01:50,699
+are working, right? They ingest tons of
+
+53
+00:01:49,198 --> 00:01:52,599
+data, like taking all the data in the
+
+54
+00:01:50,698 --> 00:01:55,000
+internet. And it's not just them,
+
+55
+00:01:52,599 --> 00:01:57,400
+though, right? Like, before Chat GPT, we
+
+56
+00:01:55,000 --> 00:01:58,698
+had Facebook, and like the big thing for
+
+57
+00:01:57,400 --> 00:02:00,292
+Facebook was like, "Wow, Facebook's
+
+58
+00:01:58,698 --> 00:02:01,691
+going to take all of our They're taking
+
+59
+00:02:00,292 --> 00:02:03,792
+all of our data.
+
+60
+00:02:01,691 --> 00:02:05,991
+They they have all this user data.
+
+61
+00:02:03,792 --> 00:02:08,591
+And it doesn't apply just in those two
+
+62
+00:02:05,992 --> 00:02:10,992
+instances. It's like cross-platform,
+
+63
+00:02:08,591 --> 00:02:12,692
+across the world. The number one thing
+
+64
+00:02:10,991 --> 00:02:14,292
+that challenge that big companies are
+
+65
+00:02:12,692 --> 00:02:15,292
+facing is that there is just so much
+
+66
+00:02:14,292 --> 00:02:17,092
+data and they need to be able to
+
+67
+00:02:15,292 --> 00:02:19,491
+organize it. They need to be able to
+
+68
+00:02:17,092 --> 00:02:22,192
+handle it, manipulate it. And that is
+
+69
+00:02:19,491 --> 00:02:23,891
+all system design [music] is just really
+
+70
+00:02:22,192 --> 00:02:26,721
+just focused on. It's like, how do you
+
+71
+00:02:23,891 --> 00:02:28,292
+do that? How do we do this in 2026?
+
+72
+00:02:26,721 --> 00:02:30,391
+[music] Um what new technologies can we
+
+73
+00:02:28,292 --> 00:02:33,391
+use to improve our ability to get better
+
+74
+00:02:30,391 --> 00:02:35,292
+data, handle the data, and um [music]
+
+75
+00:02:33,391 --> 00:02:36,591
+handle other scenarios? And so first
+
+76
+00:02:35,292 --> 00:02:37,991
+high-level concept is that system design
+
+77
+00:02:36,592 --> 00:02:40,592
+is just about data.
+
+78
+00:02:37,991 --> 00:02:42,491
+Second part of it is that we can imagine
+
+79
+00:02:40,592 --> 00:02:44,792
+this as like a diagram, as like a flow,
+
+80
+00:02:42,491 --> 00:02:46,091
+right? So in every single system that
+
+81
+00:02:44,792 --> 00:02:48,491
+we're designing, in every single
+
+82
+00:02:46,092 --> 00:02:50,492
+interview, we're going to have a graph
+
+83
+00:02:48,491 --> 00:02:53,292
+of of components that looks like this,
+
+84
+00:02:50,491 --> 00:02:55,292
+right? So there's going to be a user.
+
+85
+00:02:53,292 --> 00:02:56,792
+There's going to be a user. The user is
+
+86
+00:02:55,292 --> 00:02:58,692
+going to be requesting for something,
+
+87
+00:02:56,792 --> 00:02:59,491
+usually data, or usually wanting to do
+
+88
+00:02:58,692 --> 00:03:02,092
+something. And that's going to go into
+
+89
+00:02:59,491 --> 00:03:05,292
+the application layer of the code. And
+
+90
+00:03:02,092 --> 00:03:06,992
+then from there the application code is
+
+91
+00:03:05,292 --> 00:03:09,391
+going to go into the database. And then
+
+92
+00:03:06,991 --> 00:03:10,591
+the database is going to store the data.
+
+93
+00:03:09,391 --> 00:03:11,491
+And then it application code will go
+
+94
+00:03:10,592 --> 00:03:13,292
+back and it will send it back to the
+
+95
+00:03:11,491 --> 00:03:16,391
+user. So in a simple, simple, simple
+
+96
+00:03:13,292 --> 00:03:17,891
+form, every single round of system
+
+97
+00:03:16,391 --> 00:03:19,792
+design is going to have like that chart,
+
+98
+00:03:17,891 --> 00:03:21,991
+that flow. [music] And then as we get
+
+99
+00:03:19,792 --> 00:03:22,891
+more advanced, we can we can talk about,
+
+100
+00:03:21,991 --> 00:03:25,191
+okay, well now they're going to have
+
+101
+00:03:22,891 --> 00:03:29,192
+caching. Okay, well now the database is
+
+102
+00:03:25,192 --> 00:03:31,891
+actually going to talk to a some a
+
+103
+00:03:29,192 --> 00:03:33,692
+search database, like Elastic Search.
+
+104
+00:03:31,891 --> 00:03:34,991
+It's going to help with indexing the
+
+105
+00:03:33,692 --> 00:03:36,592
+queries and making it easier for the
+
+106
+00:03:34,991 --> 00:03:38,591
+user once they search on something. Then
+
+107
+00:03:36,592 --> 00:03:40,392
+we can also have message queues. So then
+
+108
+00:03:38,592 --> 00:03:43,492
+the application layer can also talk to
+
+109
+00:03:40,391 --> 00:03:45,091
+something like Kafka. And the events
+
+110
+00:03:43,491 --> 00:03:46,191
+from there can be assumed, can be
+
+111
+00:03:45,092 --> 00:03:48,992
+consumed.
+
+112
+00:03:46,192 --> 00:03:51,292
+And that's really as complicated as it
+
+113
+00:03:48,991 --> 00:03:52,991
+will get um in terms of like a system
+
+114
+00:03:51,292 --> 00:03:55,092
+interview. Like most of them it will
+
+115
+00:03:52,991 --> 00:03:56,491
+always look like that. And the other
+
+116
+00:03:55,092 --> 00:03:57,592
+layers you're just like kind of playing
+
+117
+00:03:56,491 --> 00:03:58,891
+around and and bouncing around
+
+118
+00:03:57,592 --> 00:04:01,392
+components. And so this is why like if
+
+119
+00:03:58,891 --> 00:04:02,593
+you just learn 10 different problems,
+
+120
+00:04:01,391 --> 00:04:06,293
+you'll have the patterns that should
+
+121
+00:04:02,593 --> 00:04:07,394
+cover a lot of the a of the a lot of the
+
+122
+00:04:06,294 --> 00:04:08,294
+areas,
+
+123
+00:04:07,394 --> 00:04:10,294
+right?
+
+124
+00:04:08,294 --> 00:04:11,794
+And the final part of what [music] I
+
+125
+00:04:10,294 --> 00:04:12,894
+think is like a pretty core part of the
+
+126
+00:04:11,794 --> 00:04:14,493
+system design, right? We've talked
+
+127
+00:04:12,894 --> 00:04:15,894
+about, okay, well, there's data. It's
+
+128
+00:04:14,493 --> 00:04:17,894
+really just about data. We talk about
+
+129
+00:04:15,894 --> 00:04:20,293
+like actual diagram and like what it
+
+130
+00:04:17,894 --> 00:04:22,894
+actually looks like. And then finally is
+
+131
+00:04:20,293 --> 00:04:24,693
+just failure scenarios, right? And so
+
+132
+00:04:22,894 --> 00:04:26,894
+one of the really big things is when
+
+133
+00:04:24,694 --> 00:04:30,093
+we're doing the data, when we're doing
+
+134
+00:04:26,894 --> 00:04:32,093
+the systems, what happens when certain
+
+135
+00:04:30,093 --> 00:04:34,493
+things fail and how can we ensure that
+
+136
+00:04:32,093 --> 00:04:37,093
+the whole system still stays working?
+
+137
+00:04:34,494 --> 00:04:39,694
+And so one of the most important things
+
+138
+00:04:37,093 --> 00:04:42,093
+that we can do is ensure
+
+139
+00:04:39,694 --> 00:04:43,694
+have safety guards and have safety like
+
+140
+00:04:42,093 --> 00:04:45,194
+things around them to handle those. And
+
+141
+00:04:43,694 --> 00:04:46,394
+so the
+
+142
+00:04:45,194 --> 00:04:47,794
+bulk of what you're actually going to
+
+143
+00:04:46,394 --> 00:04:49,593
+get asked in interviews, at least what
+
+144
+00:04:47,793 --> 00:04:50,894
+I've noticed, is you draw out that
+
+145
+00:04:49,593 --> 00:04:52,493
+diagram and then you're going to get
+
+146
+00:04:50,894 --> 00:04:54,593
+asked questions on what happens if
+
+147
+00:04:52,494 --> 00:04:55,994
+something fails or you're going to asked
+
+148
+00:04:54,593 --> 00:04:57,493
+what are some alternative designs that
+
+149
+00:04:55,994 --> 00:04:58,594
+we can do or you're going to asked how
+
+150
+00:04:57,494 --> 00:04:59,894
+does this actually work to make sure
+
+151
+00:04:58,593 --> 00:05:01,793
+that you actually know it. But that is
+
+152
+00:04:59,894 --> 00:05:03,894
+it and that is all of like the rounds.
+
+153
+00:05:01,793 --> 00:05:05,993
+And so that's why initially it looks
+
+154
+00:05:03,894 --> 00:05:07,793
+really really scary. When you boil it
+
+155
+00:05:05,994 --> 00:05:09,694
+down, it's just asking you, okay, well,
+
+156
+00:05:07,793 --> 00:05:11,894
+what is a cache? What is Kafka? What's a
+
+157
+00:05:09,694 --> 00:05:13,394
+message broker? What does a database do?
+
+158
+00:05:11,894 --> 00:05:15,093
+What is the application server actually
+
+159
+00:05:13,394 --> 00:05:17,994
+doing? And you're just explaining all
+
+160
+00:05:15,093 --> 00:05:19,293
+those concepts and talking about how if
+
+161
+00:05:17,994 --> 00:05:20,994
+something fails, if something goes
+
+162
+00:05:19,293 --> 00:05:23,593
+wrong, what do you do in that scenario?
+
+163
+00:05:20,994 --> 00:05:25,694
+Because at scale, when you've got
+
+164
+00:05:23,593 --> 00:05:28,394
+thousands of things running, 10,000 a
+
+165
+00:05:25,694 --> 00:05:30,494
+millions of data, things processing,
+
+166
+00:05:28,394 --> 00:05:32,894
+things go wrong and we need to know why.
+
+167
+00:05:30,494 --> 00:05:35,594
+This is a really big issue. If we kind
+
+168
+00:05:32,894 --> 00:05:37,494
+of think about the news here, right?
+
+169
+00:05:35,593 --> 00:05:40,194
+Current events, the United States
+
+170
+00:05:37,494 --> 00:05:42,294
+recently closed all flights across the
+
+171
+00:05:40,194 --> 00:05:43,794
+United States. Why do they do that?
+
+172
+00:05:42,293 --> 00:05:45,593
+Because something went wrong and they
+
+173
+00:05:43,793 --> 00:05:48,093
+didn't have something in place. So as a
+
+174
+00:05:45,593 --> 00:05:50,993
+software engineer, it's really important
+
+175
+00:05:48,093 --> 00:05:52,593
+that we know how to prevent and what to
+
+176
+00:05:50,994 --> 00:05:55,194
+do in the case of those things
+
+177
+00:05:52,593 --> 00:05:58,593
+happening. And this goes into some key
+
+178
+00:05:55,194 --> 00:06:00,494
+concepts for software and systems that
+
+179
+00:05:58,593 --> 00:06:02,894
+Kleppmann goes over, which is we want
+
+180
+00:06:00,494 --> 00:06:05,094
+reliable software. We want to be able to
+
+181
+00:06:02,894 --> 00:06:06,394
+have software that like we know if
+
+182
+00:06:05,093 --> 00:06:07,495
+something goes wrong, like it's not
+
+183
+00:06:06,394 --> 00:06:08,995
+going to break things. We don't want
+
+184
+00:06:07,495 --> 00:06:11,295
+things breaking every two seconds. We
+
+185
+00:06:08,995 --> 00:06:13,095
+need it to be We need to keep working,
+
+186
+00:06:11,295 --> 00:06:15,694
+right? Even if something goes wrong.
+
+187
+00:06:13,095 --> 00:06:17,995
+Scalable. So as the user base grows, as
+
+188
+00:06:15,694 --> 00:06:19,594
+we start to scale into the moon, getting
+
+189
+00:06:17,995 --> 00:06:22,995
+those tendies
+
+190
+00:06:19,595 --> 00:06:26,195
+and making the moolah, right? We get 10
+
+191
+00:06:22,995 --> 00:06:28,095
+million users, we can keep the system
+
+192
+00:06:26,194 --> 00:06:29,394
+running. How scalable, how much load can
+
+193
+00:06:28,095 --> 00:06:31,495
+this handle?
+
+194
+00:06:29,394 --> 00:06:33,694
+The final part is maintainable.
+
+195
+00:06:31,495 --> 00:06:35,394
+So how hard is it going to be to get new
+
+196
+00:06:33,694 --> 00:06:37,194
+engineers involved? How hard is it to
+
+197
+00:06:35,394 --> 00:06:38,794
+get AI agents involved? If the code base
+
+198
+00:06:37,194 --> 00:06:40,094
+is really really messy, what can we do
+
+199
+00:06:38,795 --> 00:06:41,395
+to improve it?
+
+200
+00:06:40,095 --> 00:06:42,695
+And
+
+201
+00:06:41,394 --> 00:06:44,894
+how hard is it going to be to add new
+
+202
+00:06:42,694 --> 00:06:45,995
+features and make changes to it? Because
+
+203
+00:06:44,894 --> 00:06:47,495
+we always want to add new features and
+
+204
+00:06:45,995 --> 00:06:49,795
+we always want to change things. So now
+
+205
+00:06:47,495 --> 00:06:51,595
+that we've talked about reliability and
+
+206
+00:06:49,795 --> 00:06:53,395
+maintainability, one question you may
+
+207
+00:06:51,595 --> 00:06:55,095
+get asked and one question you should
+
+208
+00:06:53,394 --> 00:06:57,294
+know the answer to is like what actually
+
+209
+00:06:55,095 --> 00:06:59,495
+causes software to fail? Like
+
+210
+00:06:57,295 --> 00:07:01,395
+why do we have to handle for fault
+
+211
+00:06:59,495 --> 00:07:02,894
+tolerant? Like why do we need to handle
+
+212
+00:07:01,394 --> 00:07:06,094
+failure scenarios? Why can't software
+
+213
+00:07:02,894 --> 00:07:08,694
+just work? And there are three main
+
+214
+00:07:06,095 --> 00:07:11,595
+types of issues, reasons why the
+
+215
+00:07:08,694 --> 00:07:13,194
+software will fail. And we'll go over
+
+216
+00:07:11,595 --> 00:07:15,395
+these and like also probably some ways
+
+217
+00:07:13,194 --> 00:07:17,295
+to actually mitigate them.
+
+218
+00:07:15,394 --> 00:07:19,995
+And the first
+
+219
+00:07:17,295 --> 00:07:24,295
+is that we can have hardware failures.
+
+220
+00:07:19,995 --> 00:07:25,495
+So disks crash, computers run out of
+
+221
+00:07:24,295 --> 00:07:27,194
+electricity,
+
+222
+00:07:25,495 --> 00:07:30,095
+the network cables can accidentally
+
+223
+00:07:27,194 --> 00:07:31,295
+become unplugged. There's a thing that
+
+224
+00:07:30,095 --> 00:07:33,495
+Clutman actually mentioned in the book,
+
+225
+00:07:31,295 --> 00:07:35,694
+which is that like apparently sharks
+
+226
+00:07:33,495 --> 00:07:37,194
+like nibble on like the internet wires
+
+227
+00:07:35,694 --> 00:07:39,295
+like that are underneath the ocean.
+
+228
+00:07:37,194 --> 00:07:41,495
+[music] And that can cause outages. I'm
+
+229
+00:07:39,295 --> 00:07:43,495
+not really sure how how true that is,
+
+230
+00:07:41,495 --> 00:07:44,995
+but the hardware can break down for
+
+231
+00:07:43,495 --> 00:07:46,295
+whatever reason. The people maintaining
+
+232
+00:07:44,995 --> 00:07:48,194
+it can accidentally flip the wrong
+
+233
+00:07:46,295 --> 00:07:49,395
+switch and then that causes outages. And
+
+234
+00:07:48,194 --> 00:07:51,795
+so that's where
+
+235
+00:07:49,394 --> 00:07:53,995
+we'll see things like airplanes in the
+
+236
+00:07:51,795 --> 00:07:55,795
+United States going down across the
+
+237
+00:07:53,995 --> 00:07:57,095
+whole United States.
+
+238
+00:07:55,795 --> 00:07:58,295
+There could be like an upgrade that
+
+239
+00:07:57,095 --> 00:08:00,095
+happens. So they try to go from version
+
+240
+00:07:58,295 --> 00:08:02,194
+one to version two, installing some kind
+
+241
+00:08:00,095 --> 00:08:04,595
+of wire and then that ultimately breaks
+
+242
+00:08:02,194 --> 00:08:08,497
+something. The second type that we have
+
+243
+00:08:04,595 --> 00:08:11,297
+is software. So we can have software
+
+244
+00:08:08,497 --> 00:08:12,797
+like a bug can be introduced or there
+
+245
+00:08:11,297 --> 00:08:16,297
+was a always a bug that's inside the
+
+246
+00:08:12,797 --> 00:08:18,497
+code, right, where instead of processing
+
+247
+00:08:16,297 --> 00:08:19,997
+you know every five times or whatever
+
+248
+00:08:18,497 --> 00:08:21,396
+there's like some loop or there's like
+
+249
+00:08:19,997 --> 00:08:23,797
+an infinite while loop that was never
+
+250
+00:08:21,396 --> 00:08:25,796
+done. Uh there was a null pointer, a
+
+251
+00:08:23,797 --> 00:08:28,497
+null object in the code that was never
+
+252
+00:08:25,797 --> 00:08:30,097
+thought of into into a specific scenario
+
+253
+00:08:28,497 --> 00:08:31,797
+and then that causes something to crash.
+
+254
+00:08:30,096 --> 00:08:33,697
+And so usually what we'll do in these
+
+255
+00:08:31,797 --> 00:08:35,497
+cases is we'll write tests, we'll have a
+
+256
+00:08:33,697 --> 00:08:37,797
+good testing framework to make sure that
+
+257
+00:08:35,496 --> 00:08:39,697
+things are good. We'll try to isolate
+
+258
+00:08:37,797 --> 00:08:40,596
+different components to make sure that
+
+259
+00:08:39,697 --> 00:08:43,096
+we
+
+260
+00:08:40,596 --> 00:08:45,297
+that one
+
+261
+00:08:43,096 --> 00:08:47,797
+if something is deployed then we are
+
+262
+00:08:45,297 --> 00:08:49,897
+only going to have it affecting this one
+
+263
+00:08:47,797 --> 00:08:50,697
+thing. Like we can actually modularize
+
+264
+00:08:49,897 --> 00:08:53,197
+and
+
+265
+00:08:50,697 --> 00:08:55,496
+isolate um different types of logic
+
+266
+00:08:53,197 --> 00:08:57,096
+patterns and so on.
+
+267
+00:08:55,496 --> 00:08:58,396
+We can make sure that the telemetry is
+
+268
+00:08:57,096 --> 00:09:00,297
+good, the monitoring is good, the
+
+269
+00:08:58,397 --> 00:09:01,397
+observability is good. What does that
+
+270
+00:09:00,297 --> 00:09:03,397
+mean? It means that the server is
+
+271
+00:09:01,397 --> 00:09:05,597
+constantly sending logs and sending the
+
+272
+00:09:03,397 --> 00:09:08,697
+data and sending out the output so we
+
+273
+00:09:05,596 --> 00:09:09,896
+can query them and see how effective it
+
+274
+00:09:08,697 --> 00:09:12,996
+is.
+
+275
+00:09:09,897 --> 00:09:16,097
+And finally the last fault is
+
+276
+00:09:12,996 --> 00:09:18,096
+that there are always human error, human
+
+277
+00:09:16,096 --> 00:09:19,996
+error, human error, human error. And I
+
+278
+00:09:18,096 --> 00:09:23,896
+think out of recently too we may even
+
+279
+00:09:19,996 --> 00:09:26,296
+get like AI hallucinated errors. And
+
+280
+00:09:23,897 --> 00:09:29,911
+for example someone can accidentally
+
+281
+00:09:26,297 --> 00:09:29,911
+typo and [music]
+
+282
+00:09:30,197 --> 00:09:34,697
+that can cause a the wrong um
+
+283
+00:09:32,897 --> 00:09:36,297
+configuration to be to be pushed out
+
+284
+00:09:34,697 --> 00:09:39,297
+even though they meant to type it into a
+
+285
+00:09:36,297 --> 00:09:41,297
+certain way. And uh things that can help
+
+286
+00:09:39,297 --> 00:09:43,797
+with fixing this, staging environments.
+
+287
+00:09:41,297 --> 00:09:46,497
+So what we can do is we can actually say
+
+288
+00:09:43,797 --> 00:09:48,997
+hey I'm not just going to push to prod
+
+289
+00:09:46,496 --> 00:09:51,096
+directly, I'm going to push into like a
+
+290
+00:09:48,996 --> 00:09:53,596
+little smaller environment that's like
+
+291
+00:09:51,096 --> 00:09:54,896
+prod but not actually prod. And we're
+
+292
+00:09:53,596 --> 00:09:56,697
+going to do our testing there to make
+
+293
+00:09:54,897 --> 00:09:58,397
+sure that it's actually good and then we
+
+294
+00:09:56,697 --> 00:10:00,096
+can go into prod [music] and make the
+
+295
+00:09:58,397 --> 00:10:02,097
+same tests. And so if somebody deploys
+
+296
+00:10:00,096 --> 00:10:03,396
+the wrong config
+
+297
+00:10:02,096 --> 00:10:04,797
+right, we would have actually caught it
+
+298
+00:10:03,397 --> 00:10:06,297
+in stage and we would have said oh well
+
+299
+00:10:04,797 --> 00:10:07,596
+you actually typoed it here. Let's go
+
+300
+00:10:06,297 --> 00:10:09,497
+back to the code and fix it, make sure
+
+301
+00:10:07,596 --> 00:10:11,298
+it's not typoed.
+
+302
+00:10:09,496 --> 00:10:13,097
+When it passes there we can do the just
+
+303
+00:10:11,298 --> 00:10:15,298
+exact same change, replicated, but then
+
+304
+00:10:13,097 --> 00:10:16,397
+we push it out into prod, and then we do
+
+305
+00:10:15,298 --> 00:10:20,298
+our testing and make sure that it's
+
+306
+00:10:16,398 --> 00:10:22,398
+good. We also have gradual rollouts as a
+
+307
+00:10:20,298 --> 00:10:25,298
+ability, right? So instead of deploying
+
+308
+00:10:22,398 --> 00:10:27,697
+straight to prod, we can actually keep
+
+309
+00:10:25,298 --> 00:10:30,398
+it in stage and only deploy to like 5%
+
+310
+00:10:27,697 --> 00:10:31,798
+of users, 10%, 20%, 30%, 40%, and we can
+
+311
+00:10:30,398 --> 00:10:34,998
+keep monitoring and making sure that
+
+312
+00:10:31,798 --> 00:10:37,197
+like those users aren't affected. And of
+
+313
+00:10:34,998 --> 00:10:38,598
+course, we can do fast rollbacks, so if
+
+314
+00:10:37,197 --> 00:10:40,497
+an issue does happen, we can make sure
+
+315
+00:10:38,597 --> 00:10:43,097
+that we can just press a button on the
+
+316
+00:10:40,498 --> 00:10:44,398
+software layer and then send it back and
+
+317
+00:10:43,097 --> 00:10:45,697
+just kind of keep going. And so these
+
+318
+00:10:44,398 --> 00:10:48,398
+are things that are done in production.
+
+319
+00:10:45,697 --> 00:10:51,298
+If you look at Meta, Google, Facebook,
+
+320
+00:10:48,398 --> 00:10:52,598
+Netflix, uh whatever, they're doing
+
+321
+00:10:51,298 --> 00:10:53,998
+these things to make sure that their
+
+322
+00:10:52,597 --> 00:10:56,397
+hardware is good, their software is
+
+323
+00:10:53,998 --> 00:10:57,898
+good, and that when someone does make a
+
+324
+00:10:56,398 --> 00:10:59,591
+mistake, when there are engineers who do
+
+325
+00:10:57,898 --> 00:11:01,898
+make mistakes, that they can just roll
+
+326
+00:10:59,591 --> 00:11:03,798
+[music] it back. And this is also
+
+327
+00:11:01,898 --> 00:11:05,197
+important in system design because in
+
+328
+00:11:03,798 --> 00:11:06,398
+the interviews and also when you're
+
+329
+00:11:05,197 --> 00:11:08,298
+designing these systems, you need to
+
+330
+00:11:06,398 --> 00:11:10,798
+know four failure scenarios. They won't
+
+331
+00:11:08,298 --> 00:11:12,898
+always happen, and they are so frequent,
+
+332
+00:11:10,798 --> 00:11:15,498
+and knowing what to do in those cases is
+
+333
+00:11:12,898 --> 00:11:17,298
+really important. So if you're a
+
+334
+00:11:15,498 --> 00:11:19,798
+engineer interviewing, you could
+
+335
+00:11:17,298 --> 00:11:21,697
+conceivably get asked to explain these
+
+336
+00:11:19,798 --> 00:11:23,298
+things that I just mentioned. So it's
+
+337
+00:11:21,697 --> 00:11:25,097
+worth knowing and making sure that you
+
+338
+00:11:23,298 --> 00:11:27,298
+know and understand that like software
+
+339
+00:11:25,097 --> 00:11:28,397
+doesn't just magically work, [music]
+
+340
+00:11:27,298 --> 00:11:30,398
+right? There is actually a set of
+
+341
+00:11:28,398 --> 00:11:32,398
+procedures that are done to make sure
+
+342
+00:11:30,398 --> 00:11:34,098
+that that is helpful. What are the most
+
+343
+00:11:32,398 --> 00:11:35,998
+common scenarios that you're going to
+
+344
+00:11:34,097 --> 00:11:37,597
+see in a system design interview? So
+
+345
+00:11:35,998 --> 00:11:39,298
+personally, from all the system design
+
+346
+00:11:37,597 --> 00:11:40,798
+interviews that I've seen, I've seen
+
+347
+00:11:39,298 --> 00:11:42,597
+these [music] things being the most
+
+348
+00:11:40,798 --> 00:11:44,298
+important. So let's say that you're
+
+349
+00:11:42,597 --> 00:11:46,197
+given a design of Facebook, right?
+
+350
+00:11:44,298 --> 00:11:47,697
+That's a very, very common problem, and
+
+351
+00:11:46,197 --> 00:11:50,398
+what you want to do specifically is
+
+352
+00:11:47,697 --> 00:11:51,997
+allow users to post things onto their
+
+353
+00:11:50,398 --> 00:11:54,398
+feed and where other people can actually
+
+354
+00:11:51,998 --> 00:11:55,298
+see the posts that they're posting. Now,
+
+355
+00:11:54,398 --> 00:11:57,197
+several different ways that you can
+
+356
+00:11:55,298 --> 00:11:58,697
+actually solve this. Again, we're trying
+
+357
+00:11:57,197 --> 00:12:00,197
+to actually cover this for most system
+
+358
+00:11:58,697 --> 00:12:01,197
+design interviews, and what you are
+
+359
+00:12:00,197 --> 00:12:03,497
+going to do is you're going to say,
+
+360
+00:12:01,197 --> 00:12:04,697
+okay, I'm going to have an API endpoint
+
+361
+00:12:03,498 --> 00:12:06,398
+where there's going to be called like
+
+362
+00:12:04,697 --> 00:12:07,597
+post, for example, right? And I'm going
+
+363
+00:12:06,398 --> 00:12:09,298
+to have an API endpoint that's going to
+
+364
+00:12:07,597 --> 00:12:11,497
+be like for showing my feed. So I have
+
+365
+00:12:09,298 --> 00:12:13,798
+two API endpoints. Now what we can do is
+
+366
+00:12:11,498 --> 00:12:15,099
+we can actually send, right, process the
+
+367
+00:12:13,798 --> 00:12:17,899
+request so when a user goes on their
+
+368
+00:12:15,099 --> 00:12:21,299
+phone, they hit this API request to post
+
+369
+00:12:17,899 --> 00:12:23,298
+and then also to either feed. We can say
+
+370
+00:12:21,298 --> 00:12:25,298
+that there is an app server that's going
+
+371
+00:12:23,298 --> 00:12:26,399
+to be containing and like building that
+
+372
+00:12:25,298 --> 00:12:27,698
+logic, right? We don't really care,
+
+373
+00:12:26,399 --> 00:12:29,399
+right? We're We're not focused on the
+
+374
+00:12:27,698 --> 00:12:30,698
+actual logic and actually coding the the
+
+375
+00:12:29,399 --> 00:12:31,999
+methods to do this, but we want to
+
+376
+00:12:30,698 --> 00:12:34,098
+understand that like there's going to be
+
+377
+00:12:31,999 --> 00:12:35,899
+some server in the center sitting
+
+378
+00:12:34,099 --> 00:12:38,199
+between the user and then actually
+
+379
+00:12:35,899 --> 00:12:39,698
+processing their request. This is what
+
+380
+00:12:38,198 --> 00:12:41,098
+you're going to see in all of your
+
+381
+00:12:39,698 --> 00:12:42,298
+system design interviews. Every single
+
+382
+00:12:41,099 --> 00:12:43,499
+one you're going to see there's going to
+
+383
+00:12:42,298 --> 00:12:45,798
+be like some API, there's going to be
+
+384
+00:12:43,499 --> 00:12:48,322
+some kind of user. Usually, again, it's
+
+385
+00:12:45,798 --> 00:12:49,399
+HTTP requests specifically, REST APIs.
+
+386
+00:12:48,322 --> 00:12:50,598
+[music] And then you're going to see the
+
+387
+00:12:49,399 --> 00:12:53,399
+server. And there can actually be
+
+388
+00:12:50,599 --> 00:12:54,899
+multiple depending on um the how the
+
+389
+00:12:53,399 --> 00:12:56,298
+complexity of the application that
+
+390
+00:12:54,899 --> 00:12:58,698
+you're building. In this case, let's
+
+391
+00:12:56,298 --> 00:13:00,198
+just say, hey, we do both. We got both,
+
+392
+00:12:58,698 --> 00:13:01,598
+right? We all keep it in one server.
+
+393
+00:13:00,198 --> 00:13:03,899
+Then finally we're going to have a
+
+394
+00:13:01,599 --> 00:13:05,599
+database. So we need to store the data
+
+395
+00:13:03,899 --> 00:13:08,899
+and actually have it be persistent. The
+
+396
+00:13:05,599 --> 00:13:10,999
+issue if you notice playing Tic Tac Toe
+
+397
+00:13:08,899 --> 00:13:12,798
+or like developing any other kind of
+
+398
+00:13:10,999 --> 00:13:14,699
+application, um you're going to notice
+
+399
+00:13:12,798 --> 00:13:16,899
+that it doesn't persist, it doesn't stay
+
+400
+00:13:14,698 --> 00:13:18,899
+forever. But the database allows it to
+
+401
+00:13:16,899 --> 00:13:21,099
+stay forever and also get the efficient
+
+402
+00:13:18,899 --> 00:13:23,198
+queries. And we'll talk more on
+
+403
+00:13:21,099 --> 00:13:24,799
+databases later in the video, but I
+
+404
+00:13:23,198 --> 00:13:26,198
+wanted to show you and explain to you
+
+405
+00:13:24,798 --> 00:13:28,198
+that these are things that you're always
+
+406
+00:13:26,198 --> 00:13:29,798
+going to see. You're going to see users
+
+407
+00:13:28,198 --> 00:13:31,498
+with doing some kind of request. These
+
+408
+00:13:29,798 --> 00:13:33,399
+requests are going to go to an API. The
+
+409
+00:13:31,499 --> 00:13:35,099
+API will send it to the server. The
+
+410
+00:13:33,399 --> 00:13:36,999
+server will send it to the database. And
+
+411
+00:13:35,099 --> 00:13:38,699
+this is all of them. Like if you If I
+
+412
+00:13:36,999 --> 00:13:39,899
+literally asked you like I I know a lot
+
+413
+00:13:38,698 --> 00:13:42,798
+of you guys are worried over system
+
+414
+00:13:39,899 --> 00:13:45,099
+design. I know a lot of you people um
+
+415
+00:13:42,798 --> 00:13:46,619
+are not sure of like what it actually
+
+416
+00:13:45,099 --> 00:13:48,899
+looks like. It's like it's just that.
+
+417
+00:13:46,619 --> 00:13:50,099
+[music] Like Like if I If I mentioned
+
+418
+00:13:48,899 --> 00:13:52,298
+like we're talking about designing
+
+419
+00:13:50,099 --> 00:13:54,399
+Facebook, but like if you're designing
+
+420
+00:13:52,298 --> 00:13:56,999
+Uber, if you're designing
+
+421
+00:13:54,399 --> 00:13:58,599
+um a bank, if you're doing design
+
+422
+00:13:56,999 --> 00:14:00,699
+LeetCode, all of them are going to look
+
+423
+00:13:58,599 --> 00:14:02,499
+like that at the start. And so you just
+
+424
+00:14:00,698 --> 00:14:04,399
+literally just draw those out and the
+
+425
+00:14:02,499 --> 00:14:06,199
+interviewer can ask you to explain, hey,
+
+426
+00:14:04,399 --> 00:14:08,899
+what do you mean by an API? What is an
+
+427
+00:14:06,198 --> 00:14:12,198
+API route and all of that stuff? But you
+
+428
+00:14:08,899 --> 00:14:13,798
+don't have to be worried on on um
+
+429
+00:14:12,198 --> 00:14:15,400
+setting this up. And personally again I
+
+430
+00:14:13,798 --> 00:14:18,000
+say this cuz I was worried about doing
+
+431
+00:14:15,400 --> 00:14:20,200
+it. But um, but yeah, it's just that.
+
+432
+00:14:18,000 --> 00:14:22,701
+Now, layer level two, step into level
+
+433
+00:14:20,201 --> 00:14:24,500
+two now. Now we can add a load balancer,
+
+434
+00:14:22,701 --> 00:14:26,301
+right? So we can talk about horizontal
+
+435
+00:14:24,500 --> 00:14:27,500
+scaling that like when we have a million
+
+436
+00:14:26,301 --> 00:14:28,901
+people,
+
+437
+00:14:27,500 --> 00:14:30,701
+two million, five million, a hundred
+
+438
+00:14:28,900 --> 00:14:33,000
+million users, that we need an actual
+
+439
+00:14:30,701 --> 00:14:34,500
+load balancer to handle and configure
+
+440
+00:14:33,000 --> 00:14:36,000
+and actually direct to multiple
+
+441
+00:14:34,500 --> 00:14:39,500
+different servers and multiple different
+
+442
+00:14:36,000 --> 00:14:41,600
+pods. And we can also do the exact same
+
+443
+00:14:39,500 --> 00:14:44,600
+on our database so we can scale the
+
+444
+00:14:41,600 --> 00:14:45,900
+servers, have a load balancer, scaled
+
+445
+00:14:44,600 --> 00:14:47,400
+the database.
+
+446
+00:14:45,900 --> 00:14:49,000
+And we can even talk about cache, read
+
+447
+00:14:47,400 --> 00:14:50,200
+replicas and things like that. So that
+
+448
+00:14:49,000 --> 00:14:53,701
+gets into like
+
+449
+00:14:50,201 --> 00:14:55,801
+level three-ish, I would say, right? So
+
+450
+00:14:53,701 --> 00:14:58,401
+like level two is like load balancer,
+
+451
+00:14:55,801 --> 00:15:00,001
+level three is like we need to scale the
+
+452
+00:14:58,400 --> 00:15:02,300
+database, we need to partition, we need
+
+453
+00:15:00,000 --> 00:15:05,701
+to shard and we need to do read replicas
+
+454
+00:15:02,301 --> 00:15:07,501
+so that we can handle more rights and
+
+455
+00:15:05,701 --> 00:15:10,000
+reads. And then beyond that is like
+
+456
+00:15:07,500 --> 00:15:12,201
+caching, message queues and all of that
+
+457
+00:15:10,000 --> 00:15:13,701
+stuff, but the core of system design is
+
+458
+00:15:12,201 --> 00:15:15,801
+that we're just going to like that is
+
+459
+00:15:13,701 --> 00:15:18,000
+like 90% of like the interview is what
+
+460
+00:15:15,801 --> 00:15:18,701
+I've described and hopefully
+
+461
+00:15:18,000 --> 00:15:20,701
+um
+
+462
+00:15:18,701 --> 00:15:23,701
+it makes sense, right?
+
+463
+00:15:20,701 --> 00:15:26,100
+Continuing on that is it's aimed at
+
+464
+00:15:23,701 --> 00:15:27,901
+scalability, right? Like the reason that
+
+465
+00:15:26,100 --> 00:15:30,701
+we have to do all that extra stuff is
+
+466
+00:15:27,900 --> 00:15:32,300
+because we have more users. We get one
+
+467
+00:15:30,701 --> 00:15:33,600
+user, it's very simple. We just do the
+
+468
+00:15:32,301 --> 00:15:36,801
+level one diagram that you're going to
+
+469
+00:15:33,600 --> 00:15:38,500
+do. We get 50,000, 100,000, a million
+
+470
+00:15:36,801 --> 00:15:40,501
+users that are all sending requests and
+
+471
+00:15:38,500 --> 00:15:42,900
+it's just flooding it, right? Eventually
+
+472
+00:15:40,500 --> 00:15:45,201
+we cannot just tack on more RAM, right?
+
+473
+00:15:42,900 --> 00:15:48,100
+Like nowadays people are talking about
+
+474
+00:15:45,201 --> 00:15:50,100
+Sam Altman wanting RAM, like we can't
+
+475
+00:15:48,100 --> 00:15:52,600
+just buy more RAM, we can't just buy
+
+476
+00:15:50,100 --> 00:15:54,301
+more CPU because we've on one computer
+
+477
+00:15:52,600 --> 00:15:55,500
+because it eventually it caps out, we
+
+478
+00:15:54,301 --> 00:15:57,401
+actually have a limit. So we need to
+
+479
+00:15:55,500 --> 00:15:58,600
+actually work on using multiple
+
+480
+00:15:57,400 --> 00:15:59,600
+computers.
+
+481
+00:15:58,600 --> 00:16:00,900
+And then the
+
+482
+00:15:59,600 --> 00:16:02,500
+difficult part about using multiple
+
+483
+00:16:00,900 --> 00:16:06,700
+computers, although it scales to the
+
+484
+00:16:02,500 --> 00:16:08,201
+absolute ceiling to infinity and beyond,
+
+485
+00:16:06,701 --> 00:16:10,600
+those light year,
+
+486
+00:16:08,201 --> 00:16:12,500
+to infinity and beyond, it
+
+487
+00:16:10,600 --> 00:16:13,600
+we have to actually handle coordination
+
+488
+00:16:12,500 --> 00:16:15,000
+now.
+
+489
+00:16:13,600 --> 00:16:16,301
+So one computer is really simple, just
+
+490
+00:16:15,000 --> 00:16:18,001
+put in the RAM, boom boom boom, you're
+
+491
+00:16:16,301 --> 00:16:19,302
+done. When you have 50 servers, you have
+
+492
+00:16:18,001 --> 00:16:20,801
+to coordinate them. What happens if one
+
+493
+00:16:19,302 --> 00:16:22,402
+server goes down? We talked about
+
+494
+00:16:20,802 --> 00:16:24,502
+failure scenarios earlier.
+
+495
+00:16:22,402 --> 00:16:26,402
+What happens if
+
+496
+00:16:24,501 --> 00:16:28,501
+um one of the servers is getting too
+
+497
+00:16:26,402 --> 00:16:30,502
+much of like, you know, the load, like
+
+498
+00:16:28,501 --> 00:16:32,401
+the load balancer algorithm is sending
+
+499
+00:16:30,501 --> 00:16:34,501
+it too much traffic to one of them. What
+
+500
+00:16:32,402 --> 00:16:37,402
+happens if one just has like a some bugs
+
+501
+00:16:34,501 --> 00:16:39,001
+that are like kind of just weird. And so
+
+502
+00:16:37,402 --> 00:16:42,102
+the benefit of horizontal scaling is
+
+503
+00:16:39,001 --> 00:16:43,601
+that we just can scale to the moon. And
+
+504
+00:16:42,101 --> 00:16:45,302
+if one goes down, the whole system
+
+505
+00:16:43,601 --> 00:16:46,601
+doesn't actually go down. Right? If one
+
+506
+00:16:45,302 --> 00:16:47,902
+computer goes down, we're only running
+
+507
+00:16:46,601 --> 00:16:50,601
+on one computer.
+
+508
+00:16:47,902 --> 00:16:50,602
+That's it. We're done.
+
+509
+00:16:51,331 --> 00:16:55,201
+[music]
+
+510
+00:16:52,501 --> 00:16:57,901
+Now let's take a look at chapter two,
+
+511
+00:16:55,201 --> 00:17:00,001
+which is all over the databases and
+
+512
+00:16:57,902 --> 00:17:02,802
+diving a bit deeper into how do we store
+
+513
+00:17:00,001 --> 00:17:04,402
+data um effectively when doing systems
+
+514
+00:17:02,802 --> 00:17:05,902
+and what are the options and trade-offs
+
+515
+00:17:04,402 --> 00:17:06,802
+that we're going to be having between
+
+516
+00:17:05,902 --> 00:17:09,102
+them.
+
+517
+00:17:06,801 --> 00:17:12,000
+There are several different types of
+
+518
+00:17:09,102 --> 00:17:14,302
+ways that we can store data. The most
+
+519
+00:17:12,000 --> 00:17:16,102
+obvious one that we'll see is SQL,
+
+520
+00:17:14,301 --> 00:17:18,701
+relational databases.
+
+521
+00:17:16,102 --> 00:17:20,902
+Um there are graph databases. There are
+
+522
+00:17:18,701 --> 00:17:22,801
+like analytical databases. So when we're
+
+523
+00:17:20,902 --> 00:17:25,500
+running queries and we have a lot of
+
+524
+00:17:22,801 --> 00:17:28,101
+different types of queries um on let's
+
+525
+00:17:25,500 --> 00:17:30,001
+say geography or you know analytics that
+
+526
+00:17:28,102 --> 00:17:31,502
+we want to know, um this database is
+
+527
+00:17:30,001 --> 00:17:33,201
+designed for that. And of course,
+
+528
+00:17:31,501 --> 00:17:37,101
+there's NoSQL databases. So we've got
+
+529
+00:17:33,201 --> 00:17:40,001
+MongoDB, Firebase, DynamoDB, Cassandra
+
+530
+00:17:37,102 --> 00:17:43,201
+now. And these all have different pros
+
+531
+00:17:40,001 --> 00:17:45,001
+and cons. And in this section, we're
+
+532
+00:17:43,201 --> 00:17:49,001
+going to be talking about how do you
+
+533
+00:17:45,001 --> 00:17:51,101
+pick each of those tools to actually hit
+
+534
+00:17:49,001 --> 00:17:53,101
+the goal that you're trying to
+
+535
+00:17:51,102 --> 00:17:54,902
+accomplish with the system that you are
+
+536
+00:17:53,102 --> 00:17:56,201
+designing. This is very important
+
+537
+00:17:54,902 --> 00:17:57,402
+because
+
+538
+00:17:56,201 --> 00:18:00,102
+having an understanding of this, being
+
+539
+00:17:57,402 --> 00:18:02,201
+able to demonstrate it, being able to
+
+540
+00:18:00,102 --> 00:18:03,802
+know that there are actual differences
+
+541
+00:18:02,201 --> 00:18:05,902
+can affect the system instead of you
+
+542
+00:18:03,801 --> 00:18:08,201
+prompting an AI agent and saying, hey,
+
+543
+00:18:05,902 --> 00:18:09,902
+make me this system. Um it may not know
+
+544
+00:18:08,201 --> 00:18:11,301
+what the best option is and it may not
+
+545
+00:18:09,902 --> 00:18:13,701
+have that context at least, you know, as
+
+546
+00:18:11,301 --> 00:18:17,001
+of writing. Now let's talk about one of
+
+547
+00:18:13,701 --> 00:18:18,201
+the big discussions in system design,
+
+548
+00:18:17,001 --> 00:18:20,201
+which is
+
+549
+00:18:18,201 --> 00:18:22,002
+you created the system and now your
+
+550
+00:18:20,201 --> 00:18:24,202
+interviewer is going to be asking you
+
+551
+00:18:22,002 --> 00:18:27,102
+what is relational databases and what
+
+552
+00:18:24,202 --> 00:18:29,302
+are like NoSQL databases and like when
+
+553
+00:18:27,103 --> 00:18:31,903
+should you use either of them. I think a
+
+554
+00:18:29,303 --> 00:18:32,903
+big part of this is
+
+555
+00:18:31,903 --> 00:18:34,303
+that
+
+556
+00:18:32,903 --> 00:18:35,502
+when we're changing and when we're
+
+557
+00:18:34,303 --> 00:18:37,003
+comparing and when we're trying to set
+
+558
+00:18:35,502 --> 00:18:38,602
+up our data like let's say again that
+
+559
+00:18:37,002 --> 00:18:41,403
+we're using Facebook, right? So we have
+
+560
+00:18:38,603 --> 00:18:42,803
+Facebook, a user can have a profile. On
+
+561
+00:18:41,403 --> 00:18:45,303
+that person's profile it can link to
+
+562
+00:18:42,803 --> 00:18:46,603
+pages that they like. It can link out to
+
+563
+00:18:45,303 --> 00:18:47,703
+the business that they're working in. It
+
+564
+00:18:46,603 --> 00:18:49,702
+can talk about the city that they're
+
+565
+00:18:47,702 --> 00:18:52,103
+working in. If we're doing this in a
+
+566
+00:18:49,702 --> 00:18:54,202
+simplistic way, right? We could use
+
+567
+00:18:52,103 --> 00:18:56,803
+something like NoSQL which scales to the
+
+568
+00:18:54,202 --> 00:18:59,002
+absolute moon. DynamoDB scales to the
+
+569
+00:18:56,803 --> 00:19:00,203
+scales like crazy. AWS handles all of it
+
+570
+00:18:59,002 --> 00:19:02,802
+for you.
+
+571
+00:19:00,202 --> 00:19:04,903
+The actual um
+
+572
+00:19:02,803 --> 00:19:07,003
+uh acid properties of it are like really
+
+573
+00:19:04,903 --> 00:19:07,803
+really good where if we have two things
+
+574
+00:19:07,002 --> 00:19:09,903
+that we're trying to read at the same
+
+575
+00:19:07,803 --> 00:19:13,303
+time you can actually set the levels of
+
+576
+00:19:09,903 --> 00:19:16,103
+the of the consistency levels um that we
+
+577
+00:19:13,303 --> 00:19:17,703
+would want on the database. And we'll
+
+578
+00:19:16,103 --> 00:19:18,702
+talk about that later.
+
+579
+00:19:17,702 --> 00:19:21,403
+I've already already talked about in
+
+580
+00:19:18,702 --> 00:19:24,702
+some previous videos but
+
+581
+00:19:21,403 --> 00:19:26,103
+for me I'm thinking that the NoSQL
+
+582
+00:19:24,702 --> 00:19:27,103
+database like if you can just point it
+
+583
+00:19:26,103 --> 00:19:28,503
+to someone's profile and you can have
+
+584
+00:19:27,103 --> 00:19:29,903
+like this person's Facebook then you
+
+585
+00:19:28,502 --> 00:19:32,403
+call her Anna
+
+586
+00:19:29,903 --> 00:19:35,103
+and we can show Anna's page. We can say
+
+587
+00:19:32,403 --> 00:19:37,502
+where she like the data stored as JSON
+
+588
+00:19:35,103 --> 00:19:39,803
+effectively where when we want to get
+
+589
+00:19:37,502 --> 00:19:44,202
+Anna's entry it just pops up the JSON.
+
+590
+00:19:39,803 --> 00:19:45,803
+It's got her name, location, um city. It
+
+591
+00:19:44,202 --> 00:19:48,502
+has the business that you work in. All
+
+592
+00:19:45,803 --> 00:19:50,703
+of the data is just like jumbled there.
+
+593
+00:19:48,502 --> 00:19:53,002
+Then it makes
+
+594
+00:19:50,702 --> 00:19:56,403
+sense it's it's a cleaner way of
+
+595
+00:19:53,002 --> 00:19:59,102
+actually um representing the data.
+
+596
+00:19:56,403 --> 00:20:00,603
+The alternative for this is that we can
+
+597
+00:19:59,103 --> 00:20:03,003
+have a
+
+598
+00:20:00,603 --> 00:20:04,702
+relational database where
+
+599
+00:20:03,002 --> 00:20:06,302
+let's say that instead of like we have
+
+600
+00:20:04,702 --> 00:20:07,502
+only just that one profile but now let's
+
+601
+00:20:06,303 --> 00:20:09,503
+say that
+
+602
+00:20:07,502 --> 00:20:11,102
+for Anna, that profile, now we want to
+
+603
+00:20:09,502 --> 00:20:13,102
+know okay well she's probably going to
+
+604
+00:20:11,103 --> 00:20:14,303
+want to update her
+
+605
+00:20:13,103 --> 00:20:15,603
+uh relationship status and then the
+
+606
+00:20:14,303 --> 00:20:17,003
+person who she's in a relationship with
+
+607
+00:20:15,603 --> 00:20:17,903
+or friends with,
+
+608
+00:20:17,002 --> 00:20:20,502
+right? They're going to want to update
+
+609
+00:20:17,903 --> 00:20:22,403
+their information too. So we can't just
+
+610
+00:20:20,502 --> 00:20:24,404
+put all of their information there,
+
+611
+00:20:22,403 --> 00:20:26,704
+right? Because if imagine that let's say
+
+612
+00:20:24,404 --> 00:20:28,704
+she has 100 friends and we want to put
+
+613
+00:20:26,704 --> 00:20:30,404
+all those 100 friends information on the
+
+614
+00:20:28,704 --> 00:20:32,704
+profile and have them like showing,
+
+615
+00:20:30,404 --> 00:20:34,504
+right? So then we have to go through 100
+
+616
+00:20:32,704 --> 00:20:38,105
+different JSON files in order to get
+
+617
+00:20:34,505 --> 00:20:39,505
+that one thing. And
+
+618
+00:20:38,105 --> 00:20:41,005
+and
+
+619
+00:20:39,505 --> 00:20:42,549
+there's an easier way to do this if
+
+620
+00:20:41,005 --> 00:20:43,905
+we're using relational databases.
+
+621
+00:20:42,548 --> 00:20:46,105
+[music] But we're with a relational
+
+622
+00:20:43,904 --> 00:20:47,605
+database, instead of structuring it just
+
+623
+00:20:46,105 --> 00:20:49,204
+all in JSON, we put everything there and
+
+624
+00:20:47,605 --> 00:20:50,305
+we duplicate that 100 times for each
+
+625
+00:20:49,204 --> 00:20:51,704
+other, you know, person and need to
+
+626
+00:20:50,305 --> 00:20:53,705
+update each of theirs if they change
+
+627
+00:20:51,704 --> 00:20:55,704
+their name. With relational, we can just
+
+628
+00:20:53,704 --> 00:20:58,404
+have IDs. So we have some kind of
+
+629
+00:20:55,704 --> 00:21:00,304
+primary key, usually a hash, um could be
+
+630
+00:20:58,404 --> 00:21:02,305
+a numerical value we can think about as.
+
+631
+00:21:00,305 --> 00:21:05,305
+And then that ID is going to have the
+
+632
+00:21:02,305 --> 00:21:07,505
+person's name, information, and um but
+
+633
+00:21:05,305 --> 00:21:08,904
+they can also point to other [music]
+
+634
+00:21:07,505 --> 00:21:10,805
+entries. And so we can have something
+
+635
+00:21:08,904 --> 00:21:12,605
+like a friend table. We can have
+
+636
+00:21:10,805 --> 00:21:13,904
+something like the profile table where
+
+637
+00:21:12,605 --> 00:21:16,805
+we're going to say, okay, entry one is
+
+638
+00:21:13,904 --> 00:21:19,704
+Anna. She has name, city, whatever. And
+
+639
+00:21:16,805 --> 00:21:21,805
+we can even put friend IDs into another
+
+640
+00:21:19,704 --> 00:21:24,304
+table for the friends table. And you can
+
+641
+00:21:21,805 --> 00:21:26,904
+have it and say, okay, well, ID, Anna's
+
+642
+00:21:24,305 --> 00:21:29,404
+ID points to her friend ID. And so we
+
+643
+00:21:26,904 --> 00:21:30,605
+can see who's friends. And this allows
+
+644
+00:21:29,404 --> 00:21:31,805
+us to
+
+645
+00:21:30,605 --> 00:21:33,505
+any information that we need to change
+
+646
+00:21:31,805 --> 00:21:35,105
+for Anna only stays in Anna's table. We
+
+647
+00:21:33,505 --> 00:21:37,105
+don't have to duplicate it 100 times
+
+648
+00:21:35,105 --> 00:21:38,704
+ever. And when we need to get the data,
+
+649
+00:21:37,105 --> 00:21:40,904
+we can actually run a SQL query so we
+
+650
+00:21:38,704 --> 00:21:42,704
+can say like, okay, well, uh select
+
+651
+00:21:40,904 --> 00:21:44,105
+person name
+
+652
+00:21:42,704 --> 00:21:46,740
+uh from
+
+653
+00:21:44,105 --> 00:21:50,105
+this table for our users. And then we
+
+654
+00:21:46,740 --> 00:21:52,305
+[music] can uh do joins on that to say,
+
+655
+00:21:50,105 --> 00:21:54,805
+okay, well, where
+
+656
+00:21:52,305 --> 00:21:56,705
+this friend ID one is equal to the user
+
+657
+00:21:54,805 --> 00:21:59,205
+ID. And
+
+658
+00:21:56,704 --> 00:22:01,404
+this will allow us to read the data more
+
+659
+00:21:59,204 --> 00:22:03,304
+efficiently and make updates to the of
+
+660
+00:22:01,404 --> 00:22:05,204
+the data because the database can be
+
+661
+00:22:03,305 --> 00:22:07,904
+denormalized. Hopefully this is making
+
+662
+00:22:05,204 --> 00:22:09,304
+sense but that like this structure,
+
+663
+00:22:07,904 --> 00:22:10,704
+although it sounds kind of complicated
+
+664
+00:22:09,305 --> 00:22:12,904
+and weird,
+
+665
+00:22:10,704 --> 00:22:14,704
+it helps us because now when we need to
+
+666
+00:22:12,904 --> 00:22:16,904
+update 100 friends, we only need to
+
+667
+00:22:14,704 --> 00:22:18,804
+update the one friend and all the person
+
+668
+00:22:16,904 --> 00:22:22,105
+data will will
+
+669
+00:22:18,805 --> 00:22:24,005
+be updated for [music] for us, right?
+
+670
+00:22:22,105 --> 00:22:26,005
+Uh because the data that we're pulling
+
+671
+00:22:24,005 --> 00:22:27,506
+using this query is only tying into that
+
+672
+00:22:26,005 --> 00:22:29,506
+one specific table to that one specific
+
+673
+00:22:27,506 --> 00:22:31,306
+user. Overall, I think that like the
+
+674
+00:22:29,506 --> 00:22:33,506
+question of should you use SQL, should
+
+675
+00:22:31,306 --> 00:22:35,306
+you use should you use NoSQL, comes down
+
+676
+00:22:33,506 --> 00:22:37,605
+to the number of joins that you're
+
+677
+00:22:35,306 --> 00:22:40,806
+making, how complicated the data is, and
+
+678
+00:22:37,605 --> 00:22:42,205
+if you need strongly strong consistency.
+
+679
+00:22:40,806 --> 00:22:44,506
+And I think these generally come up if
+
+680
+00:22:42,205 --> 00:22:45,405
+like it's like a banking application, um
+
+681
+00:22:44,506 --> 00:22:47,306
+if it's something where you're like
+
+682
+00:22:45,405 --> 00:22:48,905
+tracking inventory and you have multiple
+
+683
+00:22:47,306 --> 00:22:50,006
+people who want to buy like a plane
+
+684
+00:22:48,905 --> 00:22:51,205
+ticket, [music]
+
+685
+00:22:50,006 --> 00:22:54,105
+you have multiple people people who want
+
+686
+00:22:51,205 --> 00:22:56,005
+to buy a movie ticket, or um multiple
+
+687
+00:22:54,105 --> 00:22:57,506
+multiple people are trying to like open
+
+688
+00:22:56,006 --> 00:22:59,706
+kind of this thing, right? It has it
+
+689
+00:22:57,506 --> 00:23:03,406
+it's already baked in. It has the
+
+690
+00:22:59,705 --> 00:23:05,405
+atomicity, consistency, isolation, the
+
+691
+00:23:03,405 --> 00:23:07,205
+durability too, but all databases have
+
+692
+00:23:05,405 --> 00:23:08,105
+durability. That's not really [music] a
+
+693
+00:23:07,205 --> 00:23:09,305
+thing.
+
+694
+00:23:08,105 --> 00:23:11,506
+But
+
+695
+00:23:09,306 --> 00:23:13,105
+um hopefully this makes a lot of sense
+
+696
+00:23:11,506 --> 00:23:13,906
+on when you should be using each
+
+697
+00:23:13,105 --> 00:23:16,205
+database. And then I think for
+
+698
+00:23:13,905 --> 00:23:19,306
+everything else, just go NoSQL. It's
+
+699
+00:23:16,205 --> 00:23:21,705
+cleaner, it scales. And uh when I'm
+
+700
+00:23:19,306 --> 00:23:24,206
+talking about acid being really really
+
+701
+00:23:21,705 --> 00:23:26,605
+important, what I mean is that there are
+
+702
+00:23:24,205 --> 00:23:28,905
+different types of isolation levels,
+
+703
+00:23:26,605 --> 00:23:31,105
+consistency levels within the database
+
+704
+00:23:28,905 --> 00:23:33,105
+that can affect the actual end result
+
+705
+00:23:31,105 --> 00:23:35,306
+and introduce bugs into your application
+
+706
+00:23:33,105 --> 00:23:37,006
+if you don't understand it, right? So
+
+707
+00:23:35,306 --> 00:23:40,405
+one really big scenario that could
+
+708
+00:23:37,006 --> 00:23:42,605
+happen is let's say that we've got a ATM
+
+709
+00:23:40,405 --> 00:23:45,105
+system, right? So people can go inside
+
+710
+00:23:42,605 --> 00:23:48,105
+of it, they can withdraw money and they
+
+711
+00:23:45,105 --> 00:23:51,105
+can deposit money and
+
+712
+00:23:48,105 --> 00:23:53,006
+um the DB, the database, right, is
+
+713
+00:23:51,105 --> 00:23:55,105
+maintaining that that kind of order for
+
+714
+00:23:53,006 --> 00:23:57,605
+those transactions, right? So let's say
+
+715
+00:23:55,105 --> 00:23:58,905
+that someone has their card and then we
+
+716
+00:23:57,605 --> 00:24:00,705
+have an ATM and then they also have like
+
+717
+00:23:58,905 --> 00:24:03,405
+the online um kind of transactions,
+
+718
+00:24:00,705 --> 00:24:05,905
+right? Let's say that a
+
+719
+00:24:03,405 --> 00:24:07,905
+let's say that um someone, you know,
+
+720
+00:24:05,905 --> 00:24:09,905
+whatever is on the ground floor, they go
+
+721
+00:24:07,905 --> 00:24:11,405
+to their ATM, they look at the balance
+
+722
+00:24:09,905 --> 00:24:14,205
+on the ATM before they withdraw. The
+
+723
+00:24:11,405 --> 00:24:16,205
+balance says $1,500.
+
+724
+00:24:14,205 --> 00:24:19,005
+Then let say someone online is also
+
+725
+00:24:16,205 --> 00:24:20,805
+using that same account and um you know,
+
+726
+00:24:19,006 --> 00:24:21,706
+maybe they're sharing cards, whatever,
+
+727
+00:24:20,806 --> 00:24:24,306
+and they look at the balance and it
+
+728
+00:24:21,705 --> 00:24:25,605
+says, oh, $1,500, right? The balance in
+
+729
+00:24:24,306 --> 00:24:27,006
+the database is it going to reflect
+
+730
+00:24:25,605 --> 00:24:29,906
+that? It's going to say, okay, well,
+
+731
+00:24:27,006 --> 00:24:32,007
+$1,500. Then let's say
+
+732
+00:24:29,906 --> 00:24:33,906
+the person who is inside the ATM says,
+
+733
+00:24:32,007 --> 00:24:36,807
+okay, cool, I'm going to draw out $200,
+
+734
+00:24:33,906 --> 00:24:38,706
+right? They take out $200.
+
+735
+00:24:36,807 --> 00:24:40,906
+Inside the database, the write goes
+
+736
+00:24:38,707 --> 00:24:44,407
+through and it says, okay, well, now we
+
+737
+00:24:40,906 --> 00:24:46,106
+have $1,300 inside the database. Now the
+
+738
+00:24:44,406 --> 00:24:47,307
+person who's online has already been
+
+739
+00:24:46,106 --> 00:24:49,106
+typing into their phone. They're like,
+
+740
+00:24:47,307 --> 00:24:50,406
+okay, cool, I've got $1,500. I'm going
+
+741
+00:24:49,106 --> 00:24:51,906
+to go start
+
+742
+00:24:50,406 --> 00:24:53,206
+taking out some money. I'm going to take
+
+743
+00:24:51,906 --> 00:24:54,706
+out all of it.
+
+744
+00:24:53,207 --> 00:24:55,607
+And so what they do is they say, okay,
+
+745
+00:24:54,707 --> 00:24:56,707
+well, I'm going to try to take out all
+
+746
+00:24:55,606 --> 00:24:57,706
+of it.
+
+747
+00:24:56,707 --> 00:25:00,207
+The
+
+748
+00:24:57,707 --> 00:25:01,707
+issue that happens is the person online
+
+749
+00:25:00,207 --> 00:25:03,107
+doesn't realize that there was another
+
+750
+00:25:01,707 --> 00:25:05,407
+thing that happened that actually the
+
+751
+00:25:03,106 --> 00:25:06,606
+bounce is much lower and the database,
+
+752
+00:25:05,406 --> 00:25:08,106
+depending on the one that you choose,
+
+753
+00:25:06,606 --> 00:25:10,106
+depending on the order that you're
+
+754
+00:25:08,106 --> 00:25:12,007
+picking, will actually accept it and
+
+755
+00:25:10,106 --> 00:25:13,206
+allow it to go through. And that is a
+
+756
+00:25:12,007 --> 00:25:16,407
+really, really bad scenario that we
+
+757
+00:25:13,207 --> 00:25:20,007
+don't want to happen.
+
+758
+00:25:16,406 --> 00:25:22,106
+So overall, the idea of the kind of acid
+
+759
+00:25:20,007 --> 00:25:23,207
+like these these properties of
+
+760
+00:25:22,106 --> 00:25:24,406
+relational databases, I think it's
+
+761
+00:25:23,207 --> 00:25:26,507
+really, really good for these, right? We
+
+762
+00:25:24,406 --> 00:25:27,706
+have atomicity.
+
+763
+00:25:26,507 --> 00:25:29,106
+All the rights are going to happen in
+
+764
+00:25:27,707 --> 00:25:30,907
+the transaction, right? So if someone
+
+765
+00:25:29,106 --> 00:25:32,106
+starts to take out money out of the bank
+
+766
+00:25:30,906 --> 00:25:33,906
+account, it happens or it doesn't
+
+767
+00:25:32,106 --> 00:25:35,606
+happen. Right? There is no like, oh,
+
+768
+00:25:33,906 --> 00:25:37,606
+well, I kind of took out money out of
+
+769
+00:25:35,606 --> 00:25:40,507
+this bank account and so
+
+770
+00:25:37,606 --> 00:25:42,706
+I guess it kind of works. The
+
+771
+00:25:40,507 --> 00:25:44,207
+consistency is really going to be key.
+
+772
+00:25:42,707 --> 00:25:45,307
+So if someone takes out money, it's
+
+773
+00:25:44,207 --> 00:25:47,007
+we're never going to dip the bounce
+
+774
+00:25:45,307 --> 00:25:48,406
+below zero, right? Like that should be
+
+775
+00:25:47,007 --> 00:25:50,507
+an impossible scenario. There should
+
+776
+00:25:48,406 --> 00:25:52,006
+never be any kind of lag
+
+777
+00:25:50,507 --> 00:25:54,007
+from multiple types of transactions
+
+778
+00:25:52,007 --> 00:25:57,207
+where suddenly like negative money is
+
+779
+00:25:54,007 --> 00:25:58,807
+possible, right? Isolation. So [music]
+
+780
+00:25:57,207 --> 00:26:00,307
+if there are two processes that are all
+
+781
+00:25:58,807 --> 00:26:01,906
+going together, right? Like they're not
+
+782
+00:26:00,307 --> 00:26:04,406
+going to cause an issue with another
+
+783
+00:26:01,906 --> 00:26:06,106
+process. So the transactions that are
+
+784
+00:26:04,406 --> 00:26:08,106
+happening aren't stepping on the other
+
+785
+00:26:06,106 --> 00:26:10,406
+transaction and causing problems. And
+
+786
+00:26:08,106 --> 00:26:12,406
+then durability. So if it gets
+
+787
+00:26:10,406 --> 00:26:14,106
+committed, right? The the data stays
+
+788
+00:26:12,406 --> 00:26:15,206
+there. Once we have the data, once we
+
+789
+00:26:14,106 --> 00:26:17,606
+push this new data, this new
+
+790
+00:26:15,207 --> 00:26:19,307
+information, everything's good, it stays
+
+791
+00:26:17,606 --> 00:26:21,606
+that way. Essentially that we have
+
+792
+00:26:19,307 --> 00:26:23,307
+persistence. If we need to remember
+
+793
+00:26:21,606 --> 00:26:26,807
+something, right? If a if a application
+
+794
+00:26:23,307 --> 00:26:28,406
+server crashes, we know that we're not
+
+795
+00:26:26,807 --> 00:26:29,707
+getting that back. It's in memory,
+
+796
+00:26:28,406 --> 00:26:31,506
+right? It's actually not saved. If the
+
+797
+00:26:29,707 --> 00:26:33,007
+application crashes, it's gone. We need
+
+798
+00:26:31,507 --> 00:26:35,707
+actually a place where we can save the
+
+799
+00:26:33,007 --> 00:26:35,707
+data, save the
+
+800
+00:26:38,608 --> 00:26:42,208
+it up and we can find it. So
+
+801
+00:26:40,709 --> 00:26:44,209
+um in the next kind of sections, we're
+
+802
+00:26:42,209 --> 00:26:45,808
+going to be talking about how does SQL
+
+803
+00:26:44,209 --> 00:26:47,808
+even do this and how do no relational
+
+804
+00:26:45,808 --> 00:26:49,108
+databases do this and work in order to
+
+805
+00:26:47,808 --> 00:26:50,908
+make sure that your data is going to be
+
+806
+00:26:49,108 --> 00:26:52,208
+saved and stored properly.
+
+807
+00:26:50,909 --> 00:26:53,809
+Hey y'all, if you want to learn a little
+
+808
+00:26:52,209 --> 00:26:56,909
+bit more, by all means watch another
+
+809
+00:26:53,808 --> 00:26:58,509
+video. If you want a personal road map
+
+810
+00:26:56,909 --> 00:27:00,609
+and a deep dive into what's stopping you
+
+811
+00:26:58,509 --> 00:27:02,808
+from landing a software engineering job
+
+812
+00:27:00,608 --> 00:27:05,509
+and you want to make big progress in 4
+
+813
+00:27:02,808 --> 00:27:07,308
+weeks, 8 weeks, 12 weeks, that's what
+
+814
+00:27:05,509 --> 00:27:08,808
+one-on-one [music] coaching is for. And
+
+815
+00:27:07,308 --> 00:27:11,108
+you can sign up by clicking the link
+
+816
+00:27:08,808 --> 00:27:11,108
+below.
+
+817
+00:27:12,278 --> 00:27:14,298
+[music]
+
+818
+00:27:16,909 --> 00:27:22,509
+Now let's dive even deeper into how data
+
+819
+00:27:20,009 --> 00:27:25,209
+gets stored. So in chapter 3 of the
+
+820
+00:27:22,509 --> 00:27:26,709
+book, it's all about how actual
+
+821
+00:27:25,209 --> 00:27:28,709
+databases work underneath the hood.
+
+822
+00:27:26,709 --> 00:27:30,509
+We've talked about using databases, but
+
+823
+00:27:28,709 --> 00:27:32,409
+a lot of engineers don't understand like
+
+824
+00:27:30,509 --> 00:27:33,709
+how a database is actually working and
+
+825
+00:27:32,409 --> 00:27:35,309
+what the algorithms that are involved
+
+826
+00:27:33,709 --> 00:27:38,009
+inside are.
+
+827
+00:27:35,308 --> 00:27:39,908
+And it could be useful to know. And so
+
+828
+00:27:38,009 --> 00:27:41,108
+we're going to go ahead and talk about
+
+829
+00:27:39,909 --> 00:27:43,709
+it. So
+
+830
+00:27:41,108 --> 00:27:46,608
+the first thing is like let's go through
+
+831
+00:27:43,709 --> 00:27:48,709
+levels of how you can store a data,
+
+832
+00:27:46,608 --> 00:27:52,208
+right? If we imagine the first way of
+
+833
+00:27:48,709 --> 00:27:54,409
+storing data is that we just use a plain
+
+834
+00:27:52,209 --> 00:27:56,109
+txt file, right? Like that's how we're
+
+835
+00:27:54,409 --> 00:27:58,509
+storing it. We're just like no database,
+
+836
+00:27:56,108 --> 00:28:00,908
+no like the txt file, that's our
+
+837
+00:27:58,509 --> 00:28:03,009
+database, right? That's our database,
+
+838
+00:28:00,909 --> 00:28:03,809
+the best database. And let's talk about
+
+839
+00:28:03,009 --> 00:28:05,509
+like
+
+840
+00:28:03,808 --> 00:28:08,608
+how it works, right? So you have the
+
+841
+00:28:05,509 --> 00:28:10,308
+application can you can do a write call,
+
+842
+00:28:08,608 --> 00:28:12,108
+right? And most files you can actually
+
+843
+00:28:10,308 --> 00:28:13,709
+write write
+
+844
+00:28:12,108 --> 00:28:15,608
+and you can say, okay, well, I'm going
+
+845
+00:28:13,709 --> 00:28:18,109
+to write into a txt file and then you
+
+846
+00:28:15,608 --> 00:28:20,108
+save it. And so this hap- this way, if
+
+847
+00:28:18,108 --> 00:28:21,708
+the application fails, we can always
+
+848
+00:28:20,108 --> 00:28:24,009
+just go back and have another method
+
+849
+00:28:21,709 --> 00:28:26,808
+inside the application code and it can
+
+850
+00:28:24,009 --> 00:28:28,709
+say, hey, I'm going to go and read this
+
+851
+00:28:26,808 --> 00:28:31,209
+file that we saved.
+
+852
+00:28:28,709 --> 00:28:34,409
+It can read the file and get all the
+
+853
+00:28:31,209 --> 00:28:35,910
+information back again. Now the issue is
+
+854
+00:28:34,409 --> 00:28:37,710
+when writing, it's like O of one
+
+855
+00:28:35,910 --> 00:28:38,810
+operation, right? We just write to the
+
+856
+00:28:37,710 --> 00:28:40,809
+file.
+
+857
+00:28:38,809 --> 00:28:42,109
+We append just to the end of it, right?
+
+858
+00:28:40,809 --> 00:28:43,909
+We could even just say like, hey, just
+
+859
+00:28:42,109 --> 00:28:46,109
+pinned whatever the information was, pop
+
+860
+00:28:43,910 --> 00:28:47,710
+it in the back. The problem is popping
+
+861
+00:28:46,109 --> 00:28:50,009
+in the back, adding it, you know,
+
+862
+00:28:47,710 --> 00:28:51,610
+pending and pending pending has a
+
+863
+00:28:50,009 --> 00:28:52,910
+downside of when we need to read or
+
+864
+00:28:51,609 --> 00:28:54,709
+like, well, where is the data that we're
+
+865
+00:28:52,910 --> 00:28:56,310
+looking for, right? Where are we
+
+866
+00:28:54,710 --> 00:28:59,009
+supposed to read it? So we have to scan
+
+867
+00:28:56,309 --> 00:29:01,409
+the entire file. It's O of N in order to
+
+868
+00:28:59,009 --> 00:29:03,509
+figure out where the information is that
+
+869
+00:29:01,410 --> 00:29:05,710
+we need. And imagine too if we need like
+
+870
+00:29:03,509 --> 00:29:07,109
+doing uh
+
+871
+00:29:05,710 --> 00:29:08,110
+really anything. I mean, you know, if if
+
+872
+00:29:07,109 --> 00:29:09,009
+you're needing to look for Facebook
+
+873
+00:29:08,109 --> 00:29:10,109
+posts and things like that, we can't
+
+874
+00:29:09,009 --> 00:29:11,210
+just scan through everything every
+
+875
+00:29:10,109 --> 00:29:14,209
+single time. That's going to be way too
+
+876
+00:29:11,210 --> 00:29:17,410
+slow. So that brings us to a little bit
+
+877
+00:29:14,210 --> 00:29:20,110
+of an improvement on this layer. So
+
+878
+00:29:17,410 --> 00:29:22,810
+instead of just only using txt files,
+
+879
+00:29:20,109 --> 00:29:25,009
+what we can do is we can have a
+
+880
+00:29:22,809 --> 00:29:27,009
+log. Now, what this allows us to do is
+
+881
+00:29:25,009 --> 00:29:28,210
+we know in instantly like where
+
+882
+00:29:27,009 --> 00:29:29,309
+Jessica's information is. We just say,
+
+883
+00:29:28,210 --> 00:29:31,610
+hey, where's Jessica's information?
+
+884
+00:29:29,309 --> 00:29:33,109
+Boom, seek onto the disk.
+
+885
+00:29:31,609 --> 00:29:34,209
+And now we know we just grab it. We know
+
+886
+00:29:33,109 --> 00:29:36,109
+where the bytes are and we can just read
+
+887
+00:29:34,210 --> 00:29:38,509
+them and then just pull it back.
+
+888
+00:29:36,109 --> 00:29:40,909
+The difficulty of this is that like
+
+889
+00:29:38,509 --> 00:29:42,910
+let's say we want to know um let's say
+
+890
+00:29:40,910 --> 00:29:44,009
+we have like a million a billion type of
+
+891
+00:29:42,910 --> 00:29:46,710
+things, right? That's not going to fit
+
+892
+00:29:44,009 --> 00:29:48,710
+in RAM. That's too much for RAM, right?
+
+893
+00:29:46,710 --> 00:29:50,809
+So we need something that can actually
+
+894
+00:29:48,710 --> 00:29:54,710
+fit in RAM. And this can bring us to
+
+895
+00:29:50,809 --> 00:29:57,710
+things like LSM trees and SS tables
+
+896
+00:29:54,710 --> 00:30:00,509
+where we can write pretty fast. We can
+
+897
+00:29:57,710 --> 00:30:04,210
+write on several different files for a
+
+898
+00:30:00,509 --> 00:30:05,509
+lot of data. We can read the information
+
+899
+00:30:04,210 --> 00:30:06,910
+across.
+
+900
+00:30:05,509 --> 00:30:09,210
+And we can even do things like range
+
+901
+00:30:06,910 --> 00:30:11,110
+queries. So let's say we want to know
+
+902
+00:30:09,210 --> 00:30:12,910
+what are the bounds? What are all the
+
+903
+00:30:11,109 --> 00:30:16,909
+people from let's say we want from
+
+904
+00:30:12,910 --> 00:30:18,610
+Jessica to um Robert? We want to get all
+
+905
+00:30:16,910 --> 00:30:19,910
+those list of names of all those people.
+
+906
+00:30:18,609 --> 00:30:22,009
+Well, we can actually do range queries
+
+907
+00:30:19,910 --> 00:30:23,810
+because we've created a tree structure
+
+908
+00:30:22,009 --> 00:30:25,809
+for actually accessing the data. And
+
+909
+00:30:23,809 --> 00:30:27,809
+very similarly, we can also do B trees.
+
+910
+00:30:25,809 --> 00:30:31,909
+And so we're going to talk about um a
+
+911
+00:30:27,809 --> 00:30:33,809
+little bit more into those pieces and
+
+912
+00:30:31,910 --> 00:30:35,711
+ways that we can optimize um you know,
+
+913
+00:30:33,809 --> 00:30:38,411
+for data recovery so that we can get
+
+914
+00:30:35,711 --> 00:30:40,510
+solid speed on our writes, super fast
+
+915
+00:30:38,411 --> 00:30:44,211
+reads or at least pretty fast to reads
+
+916
+00:30:40,510 --> 00:30:46,311
+that we can do, and good range queries
+
+917
+00:30:44,211 --> 00:30:49,010
+if we need to. With using our database
+
+918
+00:30:46,311 --> 00:30:50,910
+we talked about how using txt files can
+
+919
+00:30:49,010 --> 00:30:52,311
+completely work as our database and we
+
+920
+00:30:50,911 --> 00:30:55,312
+also talked about like the limitation of
+
+921
+00:30:52,311 --> 00:30:57,410
+like why we don't use txt files and we
+
+922
+00:30:55,311 --> 00:30:58,711
+also talked about the fact that we can
+
+923
+00:30:57,411 --> 00:31:01,510
+actually use
+
+924
+00:30:58,711 --> 00:31:03,610
+a log and a hash in order to find
+
+925
+00:31:01,510 --> 00:31:08,010
+things. Now the issue with this though
+
+926
+00:31:03,611 --> 00:31:09,111
+is if we want Jessica to say um I don't
+
+927
+00:31:08,010 --> 00:31:11,311
+know
+
+928
+00:31:09,111 --> 00:31:13,611
+Veronica, right?
+
+929
+00:31:11,311 --> 00:31:14,910
+The problem is we
+
+930
+00:31:13,611 --> 00:31:16,511
+can't really hash all this like we still
+
+931
+00:31:14,911 --> 00:31:18,711
+have to do it O of N like we don't have
+
+932
+00:31:16,510 --> 00:31:20,311
+to it's not organized or in any way like
+
+933
+00:31:18,711 --> 00:31:21,411
+we still have to go through everything.
+
+934
+00:31:20,311 --> 00:31:22,711
+We don't know where all the keys are
+
+935
+00:31:21,411 --> 00:31:25,911
+they're not sorted.
+
+936
+00:31:22,711 --> 00:31:28,311
+Which brings us to one of the biggest um
+
+937
+00:31:25,911 --> 00:31:30,812
+algorithms that we can use in system
+
+938
+00:31:28,311 --> 00:31:33,110
+design which is the SS tables and then
+
+939
+00:31:30,811 --> 00:31:37,510
+LSM trees and these are used underneath
+
+940
+00:31:33,111 --> 00:31:40,611
+in Cassandra. So if you're thinking like
+
+941
+00:31:37,510 --> 00:31:41,811
+um how is this going to how how are
+
+942
+00:31:40,611 --> 00:31:43,212
+these algorithms actually used in
+
+943
+00:31:41,811 --> 00:31:44,910
+practice, right? Cassandra's really
+
+944
+00:31:43,211 --> 00:31:46,110
+really using this and it's answering
+
+945
+00:31:44,911 --> 00:31:48,711
+this question is like okay well if we
+
+946
+00:31:46,111 --> 00:31:50,911
+just sort all of these then um this can
+
+947
+00:31:48,711 --> 00:31:52,211
+be really really good because now we can
+
+948
+00:31:50,911 --> 00:31:54,111
+actually handle and answer that
+
+949
+00:31:52,211 --> 00:31:57,311
+question. And so
+
+950
+00:31:54,111 --> 00:32:00,212
+I want to go over how SS tables and LSM
+
+951
+00:31:57,311 --> 00:32:04,211
+trees work so that you can sound smarter
+
+952
+00:32:00,211 --> 00:32:06,711
+in the rounds and in the interview and
+
+953
+00:32:04,211 --> 00:32:08,911
+the SS table is exact same as the log
+
+954
+00:32:06,711 --> 00:32:11,211
+that I mentioned before where we can key
+
+955
+00:32:08,911 --> 00:32:13,312
+into it, we can get the bytes that are
+
+956
+00:32:11,211 --> 00:32:15,911
+on the disk and then we can offset or
+
+957
+00:32:13,311 --> 00:32:17,510
+seek seek that offset on the disk and we
+
+958
+00:32:15,911 --> 00:32:18,711
+get it in O of one. But this time we
+
+959
+00:32:17,510 --> 00:32:22,110
+actually can maintain sorted order so
+
+960
+00:32:18,711 --> 00:32:22,911
+that we can get these list of um ranges
+
+961
+00:32:22,111 --> 00:32:24,812
+instead of having to go through
+
+962
+00:32:22,911 --> 00:32:26,711
+everything we know where the range of
+
+963
+00:32:24,811 --> 00:32:28,910
+keys are because they're all sorted. The
+
+964
+00:32:26,711 --> 00:32:32,010
+idea of an SS table is going to be that
+
+965
+00:32:28,911 --> 00:32:33,010
+we can have we can maintain sorted order
+
+966
+00:32:32,010 --> 00:32:34,110
+so we can have actually several
+
+967
+00:32:33,010 --> 00:32:35,911
+components, right? So we can have a
+
+968
+00:32:34,111 --> 00:32:39,813
+first layer which is like the actual
+
+969
+00:32:35,911 --> 00:32:42,313
+RAM. This is our our mem table and
+
+970
+00:32:39,813 --> 00:32:44,413
+this is going to uh be inside of memory
+
+971
+00:32:42,313 --> 00:32:46,913
+as I said and it's going to hold like
+
+972
+00:32:44,413 --> 00:32:48,212
+whatever the most recent rights are and
+
+973
+00:32:46,913 --> 00:32:50,913
+if something is not in there then we can
+
+974
+00:32:48,212 --> 00:32:53,812
+check our SS tables and the SS table is
+
+975
+00:32:50,913 --> 00:32:55,512
+going to be it's called a sorted string
+
+976
+00:32:53,813 --> 00:32:59,113
+table it's going to
+
+977
+00:32:55,512 --> 00:33:00,112
+contain the values in sorted order on
+
+978
+00:32:59,113 --> 00:33:01,413
+disk
+
+979
+00:33:00,113 --> 00:33:03,113
+and so we can have several of these
+
+980
+00:33:01,413 --> 00:33:04,913
+different types of files but essentially
+
+981
+00:33:03,113 --> 00:33:08,113
+they're all bundled together so that we
+
+982
+00:33:04,913 --> 00:33:10,512
+know instead of having to scan through
+
+983
+00:33:08,113 --> 00:33:12,013
+the entire thing instead of needing to
+
+984
+00:33:10,512 --> 00:33:13,712
+maybe work worry if we're going to run
+
+985
+00:33:12,012 --> 00:33:15,712
+out of memory in our hash map that we
+
+986
+00:33:13,712 --> 00:33:18,012
+talked about in the last design
+
+987
+00:33:15,712 --> 00:33:19,312
+um everything's on disk and so and
+
+988
+00:33:18,012 --> 00:33:20,612
+they're all bundled together so if we
+
+989
+00:33:19,313 --> 00:33:22,913
+need to look for something we can know
+
+990
+00:33:20,613 --> 00:33:24,613
+where that specific bundle is
+
+991
+00:33:22,913 --> 00:33:27,512
+and the
+
+992
+00:33:24,613 --> 00:33:30,413
+kind of whole overarching system of this
+
+993
+00:33:27,512 --> 00:33:32,812
+is the LSM tree right and this is the
+
+994
+00:33:30,413 --> 00:33:34,413
+fact that it's stands for log structured
+
+995
+00:33:32,813 --> 00:33:36,213
+merge tree but like what we're going to
+
+996
+00:33:34,413 --> 00:33:37,313
+be needing to do is sometimes the data
+
+997
+00:33:36,212 --> 00:33:38,613
+is going to be out of date sometimes
+
+998
+00:33:37,313 --> 00:33:40,913
+we're going to be needing to update the
+
+999
+00:33:38,613 --> 00:33:42,913
+data sometimes we need to clear out the
+
+1000
+00:33:40,913 --> 00:33:45,113
+mem table and it's going to be handling
+
+1001
+00:33:42,913 --> 00:33:47,913
+a lot of those processes and the overall
+
+1002
+00:33:45,113 --> 00:33:51,813
+end result of this though is that if we
+
+1003
+00:33:47,913 --> 00:33:53,913
+need to search let's say Apple to fig
+
+1004
+00:33:51,813 --> 00:33:56,513
+like we know where all the apples to
+
+1005
+00:33:53,913 --> 00:34:00,113
+figs are we just go and can jump to that
+
+1006
+00:33:56,512 --> 00:34:01,413
+index um much faster than um if we were
+
+1007
+00:34:00,113 --> 00:34:02,712
+going to be like doing some kind of full
+
+1008
+00:34:01,413 --> 00:34:04,913
+scan right
+
+1009
+00:34:02,712 --> 00:34:05,812
+um and also the limitation of this right
+
+1010
+00:34:04,913 --> 00:34:09,313
+is that it's going to have way more
+
+1011
+00:34:05,813 --> 00:34:13,711
+space um and merging two files together
+
+1012
+00:34:09,313 --> 00:34:14,913
+is not really that bad and so compaction
+
+1013
+00:34:13,711 --> 00:34:16,211
+um as the data is growing growing
+
+1014
+00:34:14,913 --> 00:34:17,612
+growing and not being used we can
+
+1015
+00:34:16,211 --> 00:34:19,512
+actually get into that um we can
+
+1016
+00:34:17,612 --> 00:34:20,913
+actually do it pretty well
+
+1017
+00:34:19,512 --> 00:34:22,413
+going a bit more into the detail of the
+
+1018
+00:34:20,913 --> 00:34:24,112
+actual algorithm how this is going to be
+
+1019
+00:34:22,413 --> 00:34:26,512
+working right so for number one first we
+
+1020
+00:34:24,112 --> 00:34:28,012
+can just sort in memory
+
+1021
+00:34:26,512 --> 00:34:29,512
+so everything that everything that gets
+
+1022
+00:34:28,012 --> 00:34:30,313
+written we put it into the mem table
+
+1023
+00:34:29,512 --> 00:34:32,211
+right
+
+1024
+00:34:30,313 --> 00:34:34,913
+mem table is sorted it's in RAM it 's a
+
+1025
+00:34:32,211 --> 00:34:38,711
+tree and so we can write and like log in
+
+1026
+00:34:34,913 --> 00:34:40,211
+right and then we can also write into a
+
+1027
+00:34:38,711 --> 00:34:41,414
+write ahead log right and so the write
+
+1028
+00:34:40,211 --> 00:34:43,012
+ahead log is going to be really because
+
+1029
+00:34:41,414 --> 00:34:44,314
+sometimes servers crash, right? We've
+
+1030
+00:34:43,012 --> 00:34:46,114
+talked about what we do in failure
+
+1031
+00:34:44,313 --> 00:34:48,313
+scenarios. Well, if we write to another
+
+1032
+00:34:46,114 --> 00:34:50,012
+log that's append only, the only reason
+
+1033
+00:34:48,313 --> 00:34:51,713
+we're doing it not for optimization, but
+
+1034
+00:34:50,012 --> 00:34:53,114
+just in case we need to play back what
+
+1035
+00:34:51,713 --> 00:34:54,813
+actually happened. So we write once in
+
+1036
+00:34:53,114 --> 00:34:56,313
+memory. Once we finish writing in
+
+1037
+00:34:54,813 --> 00:34:57,813
+memory, then we go ahead and write in
+
+1038
+00:34:56,313 --> 00:34:59,913
+this other secondary log, which is
+
+1039
+00:34:57,813 --> 00:35:01,913
+append write to the back all of one. And
+
+1040
+00:34:59,914 --> 00:35:03,914
+if a crash does happen, well then we can
+
+1041
+00:35:01,914 --> 00:35:05,414
+just read this log that has all of the
+
+1042
+00:35:03,914 --> 00:35:07,214
+information that we that we did and we
+
+1043
+00:35:05,414 --> 00:35:08,814
+just replay it.
+
+1044
+00:35:07,213 --> 00:35:09,913
+And now we're back at this main state of
+
+1045
+00:35:08,813 --> 00:35:12,813
+the server.
+
+1046
+00:35:09,914 --> 00:35:15,114
+When the tree that we've built out, that
+
+1047
+00:35:12,813 --> 00:35:17,313
+mem table gets full, now what we can do
+
+1048
+00:35:15,114 --> 00:35:19,213
+is we can flush it. And so we can go
+
+1049
+00:35:17,313 --> 00:35:22,114
+into straight write to disk. And that's
+
+1050
+00:35:19,213 --> 00:35:23,514
+going to be part of our SS table, right?
+
+1051
+00:35:22,114 --> 00:35:25,313
+So we make sure everything's always
+
+1052
+00:35:23,514 --> 00:35:27,514
+sorted, tree is always sorted, and so
+
+1053
+00:35:25,313 --> 00:35:28,813
+then we can just pop it there.
+
+1054
+00:35:27,514 --> 00:35:30,114
+We're never touching the SS table, we're
+
+1055
+00:35:28,813 --> 00:35:31,813
+never editing it, we're never changing
+
+1056
+00:35:30,114 --> 00:35:33,713
+it. It all just stays there.
+
+1057
+00:35:31,813 --> 00:35:35,513
+And then as a background job, what we
+
+1058
+00:35:33,713 --> 00:35:37,614
+can do is we have all the SS table that
+
+1059
+00:35:35,514 --> 00:35:39,014
+has all these chunks, apples to figs,
+
+1060
+00:35:37,614 --> 00:35:40,614
+you know, apples to figs maybe again,
+
+1061
+00:35:39,014 --> 00:35:42,514
+apples to figs maybe again. And what we
+
+1062
+00:35:40,614 --> 00:35:43,713
+can do is we can do a merge sort and
+
+1063
+00:35:42,514 --> 00:35:45,213
+make sure that we're keeping track of
+
+1064
+00:35:43,713 --> 00:35:47,114
+the newest ones because we keep track of
+
+1065
+00:35:45,213 --> 00:35:48,713
+the order, we know the timestamps in
+
+1066
+00:35:47,114 --> 00:35:50,614
+which we're compacting it so we can make
+
+1067
+00:35:48,713 --> 00:35:51,913
+sure that we're just overwriting it on
+
+1068
+00:35:50,614 --> 00:35:53,114
+the actual
+
+1069
+00:35:51,914 --> 00:35:54,714
+merge components. And so that is
+
+1070
+00:35:53,114 --> 00:35:56,114
+essentially how it works. [music] And
+
+1071
+00:35:54,713 --> 00:35:57,913
+you can imagine that the reads are going
+
+1072
+00:35:56,114 --> 00:36:00,014
+to be slow on this because we've got
+
+1073
+00:35:57,914 --> 00:36:02,314
+like 10 different types of apples that
+
+1074
+00:36:00,014 --> 00:36:04,314
+we could potentially have um and that we
+
+1075
+00:36:02,313 --> 00:36:05,813
+could potentially need. And so reading
+
+1076
+00:36:04,313 --> 00:36:08,614
+old keys
+
+1077
+00:36:05,813 --> 00:36:09,813
+can take a long time because we've got
+
+1078
+00:36:08,614 --> 00:36:11,914
+over a lot of files that we're going
+
+1079
+00:36:09,813 --> 00:36:13,913
+through. Um but the writes are actually
+
+1080
+00:36:11,914 --> 00:36:16,014
+a lot faster, I think, than something
+
+1081
+00:36:13,914 --> 00:36:17,714
+like a B tree. And
+
+1082
+00:36:16,014 --> 00:36:18,914
+you'll also going to see I think knowing
+
+1083
+00:36:17,713 --> 00:36:21,514
+this stuff is pretty important because
+
+1084
+00:36:18,914 --> 00:36:23,614
+you're going to see this happen in other
+
+1085
+00:36:21,514 --> 00:36:25,514
+types of of other types of patterns
+
+1086
+00:36:23,614 --> 00:36:27,614
+within system design. The next one that
+
+1087
+00:36:25,514 --> 00:36:29,014
+we have is B trees and these are going
+
+1088
+00:36:27,614 --> 00:36:33,114
+to be the implementation of things like
+
+1089
+00:36:29,014 --> 00:36:34,414
+Postgres and SQLite, I believe. And a
+
+1090
+00:36:33,114 --> 00:36:36,313
+couple of other like really popular
+
+1091
+00:36:34,414 --> 00:36:37,114
+technologies and so
+
+1092
+00:36:36,313 --> 00:36:38,713
+this is going to be something that's
+
+1093
+00:36:37,114 --> 00:36:42,213
+worth knowing at least how it works
+
+1094
+00:36:38,713 --> 00:36:43,514
+under the hood. And let's let's into it.
+
+1095
+00:36:42,213 --> 00:36:45,114
+So
+
+1096
+00:36:43,514 --> 00:36:47,115
+the B tree is going to be the actual
+
+1097
+00:36:45,114 --> 00:36:49,915
+opposite of what the SS table is doing.
+
+1098
+00:36:47,114 --> 00:36:52,114
+And so, in the regard that SS table is
+
+1099
+00:36:49,916 --> 00:36:54,416
+actually storing actual files and we're
+
+1100
+00:36:52,114 --> 00:36:56,114
+like bundling them together, B tree is
+
+1101
+00:36:54,416 --> 00:36:57,816
+just like, hey man, let's just keep it
+
+1102
+00:36:56,114 --> 00:36:59,015
+all in memory. And because it's in
+
+1103
+00:36:57,815 --> 00:37:03,015
+memory, it's actually going to read
+
+1104
+00:36:59,016 --> 00:37:04,316
+faster. And I believe at least maybe
+
+1105
+00:37:03,016 --> 00:37:06,115
+should be right on that.
+
+1106
+00:37:04,315 --> 00:37:07,315
+And
+
+1107
+00:37:06,114 --> 00:37:08,614
+we're just going to keep everything kind
+
+1108
+00:37:07,315 --> 00:37:10,215
+of like a binary search tree where we're
+
+1109
+00:37:08,614 --> 00:37:11,715
+just moving out, moving out, moving out
+
+1110
+00:37:10,215 --> 00:37:13,715
+and we can just kind of do a binary
+
+1111
+00:37:11,715 --> 00:37:16,016
+search algorithm to find and help us get
+
+1112
+00:37:13,715 --> 00:37:17,715
+those range queries, right? So, issue
+
+1113
+00:37:16,016 --> 00:37:19,215
+again with earlier is that nothing is
+
+1114
+00:37:17,715 --> 00:37:20,715
+sorted, but here we can just maintain
+
+1115
+00:37:19,215 --> 00:37:23,415
+everything as a tree, everything sorted
+
+1116
+00:37:20,715 --> 00:37:24,415
+and we can have it solved it. And
+
+1117
+00:37:23,416 --> 00:37:26,615
+another part that we're going to be
+
+1118
+00:37:24,416 --> 00:37:29,115
+doing is using [music] pages, right? So,
+
+1119
+00:37:26,614 --> 00:37:30,915
+unlike a B tree or unlike a binary
+
+1120
+00:37:29,114 --> 00:37:32,715
+search tree, right? There is a
+
+1121
+00:37:30,916 --> 00:37:34,916
+limitation on the data, but it here
+
+1122
+00:37:32,715 --> 00:37:36,516
+we're actually going to store blocks of
+
+1123
+00:37:34,916 --> 00:37:37,816
+the data that we're going to have. So,
+
+1124
+00:37:36,516 --> 00:37:40,316
+we're going to have a page that can
+
+1125
+00:37:37,815 --> 00:37:41,715
+store all the data from 30 to 50. Like
+
+1126
+00:37:40,315 --> 00:37:43,015
+let's say, okay, we have a root page,
+
+1127
+00:37:41,715 --> 00:37:46,016
+it's going to have everything from 30 to
+
+1128
+00:37:43,016 --> 00:37:47,816
+60. The left page can have 10 to 20. Uh
+
+1129
+00:37:46,016 --> 00:37:50,715
+the B page that's in the center of that
+
+1130
+00:37:47,815 --> 00:37:53,915
+can have 30, 40, 50. And then the next
+
+1131
+00:37:50,715 --> 00:37:55,516
+leaf on it can have 60, 70, 80. And
+
+1132
+00:37:53,916 --> 00:37:57,615
+anytime a page is full, we've hit our
+
+1133
+00:37:55,516 --> 00:38:00,115
+limit, we can split it out,
+
+1134
+00:37:57,614 --> 00:38:02,015
+create a new page,
+
+1135
+00:38:00,114 --> 00:38:03,114
+and
+
+1136
+00:38:02,016 --> 00:38:05,615
+and keep going. And we can make our
+
+1137
+00:38:03,114 --> 00:38:06,915
+changes onto the tree. We'll also make
+
+1138
+00:38:05,614 --> 00:38:08,315
+sure that we have the right ahead log
+
+1139
+00:38:06,916 --> 00:38:10,216
+that we're writing to. So, we write once
+
+1140
+00:38:08,315 --> 00:38:11,915
+to the page, once onto the write ahead
+
+1141
+00:38:10,215 --> 00:38:14,114
+log. If something crashes, we can just
+
+1142
+00:38:11,916 --> 00:38:17,111
+reboot, read that write ahead log and we
+
+1143
+00:38:14,114 --> 00:38:19,715
+can make sure that we're in a good
+
+1144
+00:38:17,110 --> 00:38:22,315
+[snorts] a good state from the program.
+
+1145
+00:38:19,715 --> 00:38:23,715
+And when we need to read and ultimately
+
+1146
+00:38:22,315 --> 00:38:26,415
+get the data that we've been writing and
+
+1147
+00:38:23,715 --> 00:38:28,715
+updating to, we can
+
+1148
+00:38:26,416 --> 00:38:30,916
+just do a search through the tree. Very
+
+1149
+00:38:28,715 --> 00:38:32,315
+simple binary search tree algorithm
+
+1150
+00:38:30,916 --> 00:38:36,216
+traversal if you're
+
+1151
+00:38:32,315 --> 00:38:37,715
+adept, if you're adept at the lead code,
+
+1152
+00:38:36,215 --> 00:38:40,915
+should understand that.
+
+1153
+00:38:37,715 --> 00:38:43,016
+And what this gives us is if we need to
+
+1154
+00:38:40,916 --> 00:38:44,615
+go from root to leaf, we know the exact
+
+1155
+00:38:43,016 --> 00:38:47,817
+traversal that we need to do in order to
+
+1156
+00:38:44,614 --> 00:38:49,317
+grab it. The keys are only exist once.
+
+1157
+00:38:47,817 --> 00:38:51,117
+There's no old data that we need to kind
+
+1158
+00:38:49,317 --> 00:38:52,317
+of shift through, right?
+
+1159
+00:38:51,117 --> 00:38:54,817
+It's going to be fast from that end, and
+
+1160
+00:38:52,317 --> 00:38:56,717
+we get pretty efficient range scans.
+
+1161
+00:38:54,817 --> 00:38:58,416
+Now, the issue is we're actually going
+
+1162
+00:38:56,717 --> 00:38:59,517
+to have a lot of pages that are just
+
+1163
+00:38:58,416 --> 00:39:01,817
+kind of sitting there empty because
+
+1164
+00:38:59,516 --> 00:39:03,317
+we're splitting kind of arbitrarily.
+
+1165
+00:39:01,817 --> 00:39:06,416
+We're also writing to a write-ahead log
+
+1166
+00:39:03,317 --> 00:39:08,416
+every single time, and
+
+1167
+00:39:06,416 --> 00:39:10,916
+overall, like this just leans really,
+
+1168
+00:39:08,416 --> 00:39:13,416
+really heavy towards having really good
+
+1169
+00:39:10,916 --> 00:39:16,116
+reads. And that's what this is why
+
+1170
+00:39:13,416 --> 00:39:19,317
+things like PostgreSQL and SQLite are
+
+1171
+00:39:16,117 --> 00:39:21,417
+just better generally. They have better
+
+1172
+00:39:19,317 --> 00:39:22,916
+performance when it comes to reads.
+
+1173
+00:39:21,416 --> 00:39:24,116
+What this means is overall, like when
+
+1174
+00:39:22,916 --> 00:39:25,717
+you're trying to design a system and
+
+1175
+00:39:24,117 --> 00:39:27,317
+you're going to pick a database, it
+
+1176
+00:39:25,717 --> 00:39:28,817
+really matters is it a read-heavy
+
+1177
+00:39:27,317 --> 00:39:29,916
+application or a write-heavy application
+
+1178
+00:39:28,817 --> 00:39:31,817
+because that's going to be a big
+
+1179
+00:39:29,916 --> 00:39:33,717
+determining factor into how you're going
+
+1180
+00:39:31,817 --> 00:39:35,016
+to be improving and which one you're
+
+1181
+00:39:33,717 --> 00:39:36,416
+going to be picking.
+
+1182
+00:39:35,016 --> 00:39:38,116
+Now, let's talk about just some other
+
+1183
+00:39:36,416 --> 00:39:40,317
+optimizations that we can make when
+
+1184
+00:39:38,117 --> 00:39:43,517
+we're using these databases. So the
+
+1185
+00:39:40,317 --> 00:39:45,217
+first one is we can actually use indexes
+
+1186
+00:39:43,516 --> 00:39:47,016
+to improve, right? So we can actually
+
+1187
+00:39:45,217 --> 00:39:49,517
+make a tradeoff. We can take up extra
+
+1188
+00:39:47,016 --> 00:39:51,116
+space to say like where things are
+
+1189
+00:39:49,516 --> 00:39:53,016
+located at
+
+1190
+00:39:51,117 --> 00:39:54,917
+by creating indexes.
+
+1191
+00:39:53,016 --> 00:39:57,416
+For the tradeoff of extra space, we can
+
+1192
+00:39:54,916 --> 00:39:59,116
+get faster reads on a specific column.
+
+1193
+00:39:57,416 --> 00:40:01,116
+And so we can take a column
+
+1194
+00:39:59,117 --> 00:40:02,417
+where it's like, okay, well, where is
+
+1195
+00:40:01,117 --> 00:40:03,717
+this person's email, right? We don't
+
+1196
+00:40:02,416 --> 00:40:05,717
+actually know because we got to search
+
+1197
+00:40:03,717 --> 00:40:07,717
+through all the people's emails. If we
+
+1198
+00:40:05,717 --> 00:40:09,817
+index on email, well, now we know, okay,
+
+1199
+00:40:07,717 --> 00:40:11,717
+well, Anna's email's at this row, Ben's
+
+1200
+00:40:09,817 --> 00:40:13,516
+email's at this row,
+
+1201
+00:40:11,717 --> 00:40:15,317
+other person like, I don't know,
+
+1202
+00:40:13,516 --> 00:40:18,116
+Jennifer's email's at this row.
+
+1203
+00:40:15,317 --> 00:40:20,916
+And because we have this set and now
+
+1204
+00:40:18,117 --> 00:40:22,317
+organized, we actually know
+
+1205
+00:40:20,916 --> 00:40:24,317
+the columns,
+
+1206
+00:40:22,317 --> 00:40:26,117
+and we can search much faster onto
+
+1207
+00:40:24,317 --> 00:40:27,717
+those. And so if you're using SQL
+
+1208
+00:40:26,117 --> 00:40:29,217
+relational databases, indexes is a
+
+1209
+00:40:27,717 --> 00:40:30,717
+really, really big optimization that you
+
+1210
+00:40:29,217 --> 00:40:33,916
+can use in order to improve the
+
+1211
+00:40:30,717 --> 00:40:36,317
+performance of your database.
+
+1212
+00:40:33,916 --> 00:40:37,616
+And this can be things like secondary
+
+1213
+00:40:36,317 --> 00:40:39,317
+indexes, right? So we have our primary
+
+1214
+00:40:37,617 --> 00:40:42,017
+key, we have secondary indexes, we have
+
+1215
+00:40:39,317 --> 00:40:43,717
+composite indexes, and covering indexes.
+
+1216
+00:40:42,016 --> 00:40:46,116
+I'm not going to cover them as of yet,
+
+1217
+00:40:43,717 --> 00:40:47,817
+but worth it to keep in mind.
+
+1218
+00:40:46,117 --> 00:40:50,117
+Other optimizations that we can make is
+
+1219
+00:40:47,817 --> 00:40:51,717
+on search. So
+
+1220
+00:40:50,117 --> 00:40:52,918
+if needed to do full text search in a
+
+1221
+00:40:51,717 --> 00:40:56,117
+better way, we can actually use
+
+1222
+00:40:52,918 --> 00:40:59,418
+something like elastic search. And how
+
+1223
+00:40:56,117 --> 00:41:02,217
+that works is we'll have a um full text
+
+1224
+00:40:59,418 --> 00:41:06,318
+search that kind of like flips like an
+
+1225
+00:41:02,217 --> 00:41:08,018
+inverted inverted um index where
+
+1226
+00:41:06,318 --> 00:41:09,318
+we're going to say, okay, we have to
+
+1227
+00:41:08,018 --> 00:41:10,518
+search all these documents, right? We've
+
+1228
+00:41:09,318 --> 00:41:11,518
+got like document one, document two,
+
+1229
+00:41:10,518 --> 00:41:13,117
+document three, document four, document
+
+1230
+00:41:11,518 --> 00:41:15,717
+five, and we want to know which ones
+
+1231
+00:41:13,117 --> 00:41:18,918
+have cat in it. Well, we can just say
+
+1232
+00:41:15,717 --> 00:41:21,217
+document zero has all of these words.
+
+1233
+00:41:18,918 --> 00:41:22,318
+Document one has all of these words.
+
+1234
+00:41:21,217 --> 00:41:24,417
+Document two has all of these words,
+
+1235
+00:41:22,318 --> 00:41:26,118
+right? Or we can flip it and we can say,
+
+1236
+00:41:24,418 --> 00:41:28,018
+okay, well, cat is mentioned in all of
+
+1237
+00:41:26,117 --> 00:41:29,918
+these documents. Cat is mentioned in all
+
+1238
+00:41:28,018 --> 00:41:31,418
+of these documents. Man is mentioned in
+
+1239
+00:41:29,918 --> 00:41:33,718
+all of these documents. What this allows
+
+1240
+00:41:31,418 --> 00:41:36,218
+us to do is find all the words that have
+
+1241
+00:41:33,717 --> 00:41:38,417
+cat much faster. And so elastic search
+
+1242
+00:41:36,217 --> 00:41:41,717
+is built kind of on this idea that lets
+
+1243
+00:41:38,418 --> 00:41:44,418
+us to um search better than if we were
+
+1244
+00:41:41,717 --> 00:41:45,518
+to have just like a normal uh database.
+
+1245
+00:41:44,418 --> 00:41:48,038
+And finally, I've mentioned the
+
+1246
+00:41:45,518 --> 00:41:49,818
+analytics um databases where we can kind
+
+1247
+00:41:48,038 --> 00:41:51,518
+[music] of store Let's go over some
+
+1248
+00:41:49,818 --> 00:41:53,818
+NoSQL known databases that you're going
+
+1249
+00:41:51,518 --> 00:41:55,018
+to be seeing in system design um in
+
+1250
+00:41:53,818 --> 00:41:56,118
+different types of applications. So,
+
+1251
+00:41:55,018 --> 00:41:57,617
+we've already talked about the banking
+
+1252
+00:41:56,117 --> 00:41:59,717
+applications. We've talked about like
+
+1253
+00:41:57,617 --> 00:42:00,918
+the Facebook applications. But like now
+
+1254
+00:41:59,717 --> 00:42:03,317
+let's say what if we have like an
+
+1255
+00:42:00,918 --> 00:42:04,117
+analytics type of system where we want
+
+1256
+00:42:03,318 --> 00:42:07,018
+to build something that's like
+
+1257
+00:42:04,117 --> 00:42:09,217
+telemetry, observability. There's a ton
+
+1258
+00:42:07,018 --> 00:42:11,418
+of data that's coming in because this
+
+1259
+00:42:09,217 --> 00:42:14,817
+computers are we want to know what the
+
+1260
+00:42:11,418 --> 00:42:17,818
+CPU core usage is. We want to know um
+
+1261
+00:42:14,818 --> 00:42:19,318
+what the like what the memory is on the
+
+1262
+00:42:17,818 --> 00:42:20,918
+application or maybe we're working with
+
+1263
+00:42:19,318 --> 00:42:22,818
+satellites and we've got like all the
+
+1264
+00:42:20,918 --> 00:42:25,117
+satellite data or all this Waymo car
+
+1265
+00:42:22,818 --> 00:42:27,718
+information data that's coming in. And
+
+1266
+00:42:25,117 --> 00:42:30,817
+we want to have it in a way where we can
+
+1267
+00:42:27,717 --> 00:42:32,917
+see and know before an actual fire
+
+1268
+00:42:30,818 --> 00:42:35,118
+happens, before an actual CPU core
+
+1269
+00:42:32,918 --> 00:42:36,617
+explodes, we want to know before that's
+
+1270
+00:42:35,117 --> 00:42:38,617
+going to happen so that we can start
+
+1271
+00:42:36,617 --> 00:42:41,317
+working even faster to fix it. [music]
+
+1272
+00:42:38,617 --> 00:42:43,817
+And for these types of systems, the big
+
+1273
+00:42:41,318 --> 00:42:46,718
+tool that we can be using is number one,
+
+1274
+00:42:43,818 --> 00:42:50,518
+we can have a uh time series database.
+
+1275
+00:42:46,717 --> 00:42:51,917
+So, a time series database allows us to
+
+1276
+00:42:50,518 --> 00:42:53,820
+avoid the mistakes of like the other
+
+1277
+00:42:51,918 --> 00:42:55,420
+ones. Like, if you notice, right, with
+
+1278
+00:42:53,820 --> 00:42:58,920
+the SQL database, with the NoSQL
+
+1279
+00:42:55,420 --> 00:43:00,220
+database, uh it's has limitations on the
+
+1280
+00:42:58,920 --> 00:43:03,119
+read. Right? Like, it's not built for
+
+1281
+00:43:00,219 --> 00:43:04,519
+just I have a million pieces of data and
+
+1282
+00:43:03,119 --> 00:43:06,420
+I want to know what at which specific
+
+1283
+00:43:04,519 --> 00:43:08,619
+timestamp that this same event occurred
+
+1284
+00:43:06,420 --> 00:43:10,019
+in. So, keep in mind that you can use
+
+1285
+00:43:08,619 --> 00:43:13,019
+time series databases, so you can use
+
+1286
+00:43:10,019 --> 00:43:16,619
+something like InfluxDB, uh DruidDB. I'm
+
+1287
+00:43:13,019 --> 00:43:19,719
+sure um Amazon AWS has their own time
+
+1288
+00:43:16,619 --> 00:43:21,719
+series database, and you can use these
+
+1289
+00:43:19,719 --> 00:43:24,319
+things to
+
+1290
+00:43:21,719 --> 00:43:26,419
+effectively get the time stamps that
+
+1291
+00:43:24,320 --> 00:43:27,920
+things are and like help aggregate um
+
+1292
+00:43:26,420 --> 00:43:30,119
+the data. And honestly, I don't have
+
+1293
+00:43:27,920 --> 00:43:31,519
+like a full full knowledge of time
+
+1294
+00:43:30,119 --> 00:43:33,319
+series, but just know that like these
+
+1295
+00:43:31,519 --> 00:43:35,519
+are a thing and that like
+
+1296
+00:43:33,320 --> 00:43:36,620
+if you need to know a query on like, oh
+
+1297
+00:43:35,519 --> 00:43:40,019
+I need to know what happened in the past
+
+1298
+00:43:36,619 --> 00:43:42,019
+5 minutes or at September 5th, whatever,
+
+1299
+00:43:40,019 --> 00:43:43,820
+instead of using the typical like B-tree
+
+1300
+00:43:42,019 --> 00:43:47,019
+implementation, right, that you would
+
+1301
+00:43:43,820 --> 00:43:49,019
+use for um something like SQL database,
+
+1302
+00:43:47,019 --> 00:43:51,920
+we can use these databases to improve on
+
+1303
+00:43:49,019 --> 00:43:53,920
+it. Second layer and important thing I
+
+1304
+00:43:51,920 --> 00:43:55,720
+think on this is another thing is
+
+1305
+00:43:53,920 --> 00:43:57,920
+analytical queries. So, as we're doing
+
+1306
+00:43:55,719 --> 00:43:58,919
+the actual metrics and we're storing
+
+1307
+00:43:57,920 --> 00:44:01,220
+them,
+
+1308
+00:43:58,920 --> 00:44:02,519
+there are queries that we will do where
+
+1309
+00:44:01,219 --> 00:44:03,919
+we're just querying like the same kind
+
+1310
+00:44:02,519 --> 00:44:06,920
+of data in each time. Like Like, if we
+
+1311
+00:44:03,920 --> 00:44:08,720
+imagine here there is um
+
+1312
+00:44:06,920 --> 00:44:11,119
+there's a another type of database we
+
+1313
+00:44:08,719 --> 00:44:12,519
+can use and it's called a If it's called
+
+1314
+00:44:11,119 --> 00:44:14,920
+like a column I think it's a
+
+1315
+00:44:12,519 --> 00:44:17,920
+column-based table whereas instead of
+
+1316
+00:44:14,920 --> 00:44:20,920
+rows where we'll say, okay, well I have
+
+1317
+00:44:17,920 --> 00:44:23,720
+Anna, I have um Anna, maybe she has like
+
+1318
+00:44:20,920 --> 00:44:26,519
+$500 in her bank account, Joe has $100
+
+1319
+00:44:23,719 --> 00:44:27,919
+in his bank account, Tom has $100 in his
+
+1320
+00:44:26,519 --> 00:44:29,420
+bank account. Instead of having like
+
+1321
+00:44:27,920 --> 00:44:30,720
+those people listed out and put them out
+
+1322
+00:44:29,420 --> 00:44:32,619
+that they have a bank account,
+
+1323
+00:44:30,719 --> 00:44:34,219
+analytical queries might want to say,
+
+1324
+00:44:32,619 --> 00:44:36,619
+well how many people have more than
+
+1325
+00:44:34,219 --> 00:44:38,819
+$500? How many people have more than
+
+1326
+00:44:36,619 --> 00:44:40,289
+$500 that live in Nebraska?
+
+1327
+00:44:38,820 --> 00:44:41,320
+And
+
+1328
+00:44:40,289 --> 00:44:44,820
+[clears throat] what we can do instead
+
+1329
+00:44:41,320 --> 00:44:46,320
+is instead of having the data and we
+
+1330
+00:44:44,820 --> 00:44:47,320
+just run the SQL query every single time
+
+1331
+00:44:46,320 --> 00:44:49,120
+we're just calculating, churning,
+
+1332
+00:44:47,320 --> 00:44:51,120
+churning, churning, we can kind of cache
+
+1333
+00:44:49,119 --> 00:44:52,519
+or like query and kind of already store
+
+1334
+00:44:51,119 --> 00:44:53,721
+the result of it.
+
+1335
+00:44:52,519 --> 00:44:56,920
+And so what instead we can have a
+
+1336
+00:44:53,721 --> 00:44:59,420
+database that's like people with $500
+
+1337
+00:44:56,920 --> 00:45:00,920
+and we can just list the people out. And
+
+1338
+00:44:59,420 --> 00:45:02,520
+so when the query comes in, we just read
+
+1339
+00:45:00,920 --> 00:45:04,320
+that table because it already has the
+
+1340
+00:45:02,521 --> 00:45:08,021
+answer on it. So I believe these are
+
+1341
+00:45:04,320 --> 00:45:10,820
+called like column-based databases and
+
+1342
+00:45:08,021 --> 00:45:13,321
+this kind of format helps us with
+
+1343
+00:45:10,820 --> 00:45:14,920
+analytical queries. So a little bit on
+
+1344
+00:45:13,320 --> 00:45:16,320
+on some of these. I'm not going to spend
+
+1345
+00:45:14,920 --> 00:45:19,520
+a whole lot of time on them because you
+
+1346
+00:45:16,320 --> 00:45:21,420
+know if we're talking about like 80/20
+
+1347
+00:45:19,521 --> 00:45:22,521
+I do think these are worth looking into,
+
+1348
+00:45:21,420 --> 00:45:25,620
+but these aren't going to be like the
+
+1349
+00:45:22,521 --> 00:45:27,321
+huge huge huge kind of unlock in terms
+
+1350
+00:45:25,621 --> 00:45:28,820
+of system design. But understanding
+
+1351
+00:45:27,320 --> 00:45:30,320
+these concepts because
+
+1352
+00:45:28,820 --> 00:45:31,721
+they can come up if you happen to be
+
+1353
+00:45:30,320 --> 00:45:33,221
+interviewing at some observability
+
+1354
+00:45:31,721 --> 00:45:35,420
+company, metrics monitoring company,
+
+1355
+00:45:33,221 --> 00:45:37,320
+satellites, maybe it could be Waymo or
+
+1356
+00:45:35,420 --> 00:45:39,420
+something like that. These will come up
+
+1357
+00:45:37,320 --> 00:45:41,121
+most likely. They'll test your knowledge
+
+1358
+00:45:39,420 --> 00:45:43,826
+on them to see if you understand the
+
+1359
+00:45:41,121 --> 00:45:45,221
+domain space.
+
+1360
+00:45:43,826 --> 00:45:47,820
+[music]
+
+1361
+00:45:45,221 --> 00:45:50,820
+Let's go into chapter four of the book
+
+1362
+00:45:47,820 --> 00:45:53,020
+now and the big part of this one is how
+
+1363
+00:45:50,820 --> 00:45:54,420
+do we send data from one place to
+
+1364
+00:45:53,021 --> 00:45:57,121
+another place and we do that through the
+
+1365
+00:45:54,420 --> 00:45:58,520
+process of encoding. So what does that
+
+1366
+00:45:57,121 --> 00:46:00,121
+actually mean?
+
+1367
+00:45:58,521 --> 00:46:01,721
+Encoding is the process of taking the
+
+1368
+00:46:00,121 --> 00:46:05,721
+data that's on like let's say a Python
+
+1369
+00:46:01,721 --> 00:46:07,021
+file and converting it into another way
+
+1370
+00:46:05,721 --> 00:46:09,521
+that we can still read it even if we're
+
+1371
+00:46:07,021 --> 00:46:11,321
+on a Java application. And not even to
+
+1372
+00:46:09,521 --> 00:46:13,421
+mention the fact that like
+
+1373
+00:46:11,320 --> 00:46:15,221
+you can even still be a Python file but
+
+1374
+00:46:13,420 --> 00:46:16,620
+just in different versions. And one
+
+1375
+00:46:15,221 --> 00:46:19,521
+issue that you'll find in computer
+
+1376
+00:46:16,621 --> 00:46:20,621
+science and in programming in production
+
+1377
+00:46:19,521 --> 00:46:21,921
+is that
+
+1378
+00:46:20,621 --> 00:46:23,721
+there is always multiple versions of
+
+1379
+00:46:21,920 --> 00:46:25,620
+code. So there are always updates to
+
+1380
+00:46:23,721 --> 00:46:29,320
+code. There's like a Python 3, there's a
+
+1381
+00:46:25,621 --> 00:46:31,621
+Python 3.1 and so on. And it's going to
+
+1382
+00:46:29,320 --> 00:46:33,320
+be really important for us to have a
+
+1383
+00:46:31,621 --> 00:46:35,121
+standardized way that we can actually
+
+1384
+00:46:33,320 --> 00:46:36,820
+have old code read new code without
+
+1385
+00:46:35,121 --> 00:46:40,320
+there breaking anything,
+
+1386
+00:46:36,820 --> 00:46:43,121
+right? We can't just upgrade the server
+
+1387
+00:46:40,320 --> 00:46:45,020
+and the client at the same time. Like
+
+1388
+00:46:43,121 --> 00:46:47,021
+usually for a while there's going to be
+
+1389
+00:46:45,021 --> 00:46:48,721
+a period of time where the old data that
+
+1390
+00:46:47,021 --> 00:46:50,121
+the client is sending and then the new
+
+1391
+00:46:48,721 --> 00:46:51,121
+data that the application is going to be
+
+1392
+00:46:50,121 --> 00:46:52,320
+like the
+
+1393
+00:46:51,121 --> 00:46:53,621
+application or whatever the user is
+
+1394
+00:46:52,320 --> 00:46:55,420
+going to be having, we're going to need
+
+1395
+00:46:53,621 --> 00:46:57,121
+to support both.
+
+1396
+00:46:55,420 --> 00:46:58,721
+And this is a really important process
+
+1397
+00:46:57,121 --> 00:47:00,222
+that you're going to see again that you
+
+1398
+00:46:58,722 --> 00:47:01,122
+probably already heard of if you're
+
+1399
+00:47:00,222 --> 00:47:03,222
+actually software engineer, and it's
+
+1400
+00:47:01,121 --> 00:47:04,821
+called backwards compatibility,
+
+1401
+00:47:03,222 --> 00:47:06,322
+where we want the new code that we're
+
+1402
+00:47:04,822 --> 00:47:07,622
+writing, the upgraded code, to still
+
+1403
+00:47:06,322 --> 00:47:10,322
+have the same functionality that we had
+
+1404
+00:47:07,621 --> 00:47:12,121
+before, and we want it to also be able
+
+1405
+00:47:10,322 --> 00:47:15,021
+to process this new data.
+
+1406
+00:47:12,121 --> 00:47:17,321
+And the idea of encoding is that if we
+
+1407
+00:47:15,021 --> 00:47:18,721
+have a Python dictionary, right? How can
+
+1408
+00:47:17,322 --> 00:47:19,722
+we take the data that's in the Python
+
+1409
+00:47:18,722 --> 00:47:21,622
+dictionary, that's probably going to be
+
+1410
+00:47:19,722 --> 00:47:24,322
+your Facebook profile information, and
+
+1411
+00:47:21,621 --> 00:47:26,621
+how can we send it over into our Java
+
+1412
+00:47:24,322 --> 00:47:29,021
+server, for example, right? And the idea
+
+1413
+00:47:26,621 --> 00:47:31,721
+of changing the data type, changing the
+
+1414
+00:47:29,021 --> 00:47:33,822
+bytes of memory that that Python object
+
+1415
+00:47:31,722 --> 00:47:37,022
+is storing into a way that Java object
+
+1416
+00:47:33,822 --> 00:47:38,922
+can decode is a really big
+
+1417
+00:47:37,021 --> 00:47:40,121
+part of of this. And that this is this
+
+1418
+00:47:38,922 --> 00:47:41,621
+is the encoding, right? It's like how
+
+1419
+00:47:40,121 --> 00:47:43,321
+can we do that?
+
+1420
+00:47:41,621 --> 00:47:45,321
+Uh one of the obvious ways that you've
+
+1421
+00:47:43,322 --> 00:47:47,622
+probably seen is JSON, right? So we can
+
+1422
+00:47:45,322 --> 00:47:50,122
+use JSON, we can use CSVs, and it's the
+
+1423
+00:47:47,621 --> 00:47:52,821
+idea that we can take the
+
+1424
+00:47:50,121 --> 00:47:54,821
+what the actual libraries are doing is
+
+1425
+00:47:52,822 --> 00:47:56,922
+they are taking the object, that Python
+
+1426
+00:47:54,822 --> 00:48:00,122
+dictionary object, and they're just like
+
+1427
+00:47:56,922 --> 00:48:01,422
+when you call the JSON.dumps
+
+1428
+00:48:00,121 --> 00:48:04,621
+method,
+
+1429
+00:48:01,422 --> 00:48:07,322
+it will modify the bytes into something
+
+1430
+00:48:04,621 --> 00:48:09,221
+into like another format, which is the
+
+1431
+00:48:07,322 --> 00:48:11,322
+written file, right?
+
+1432
+00:48:09,222 --> 00:48:14,122
+Now there's actually other routes, other
+
+1433
+00:48:11,322 --> 00:48:16,722
+methods that we can actually use in
+
+1434
+00:48:14,121 --> 00:48:18,121
+production to do this and have it work
+
+1435
+00:48:16,722 --> 00:48:20,522
+efficiently.
+
+1436
+00:48:18,121 --> 00:48:23,021
+So there is one once we have the JSON,
+
+1437
+00:48:20,521 --> 00:48:25,521
+it's like, okay, well, sure, but like
+
+1438
+00:48:23,021 --> 00:48:26,922
+it's like a pretty hefty file,
+
+1439
+00:48:25,521 --> 00:48:29,521
+which is fine. We can actually send it.
+
+1440
+00:48:26,922 --> 00:48:31,422
+So we can actually send it through
+
+1441
+00:48:29,521 --> 00:48:33,322
+HTTP, which is fine, but again, because
+
+1442
+00:48:31,422 --> 00:48:35,422
+it's so big, it actually is a bit
+
+1443
+00:48:33,322 --> 00:48:37,422
+slower. And so depending on the use
+
+1444
+00:48:35,422 --> 00:48:41,021
+cases, depending on on their speed
+
+1445
+00:48:37,422 --> 00:48:42,822
+requirements, we can actually use gRPC,
+
+1446
+00:48:41,021 --> 00:48:44,021
+we can use message queues, or we could
+
+1447
+00:48:42,822 --> 00:48:45,622
+even just say, hey, I don't actually
+
+1448
+00:48:44,021 --> 00:48:48,221
+want to write any JSON, it's just in the
+
+1449
+00:48:45,621 --> 00:48:49,422
+database and you can go get it yourself.
+
+1450
+00:48:48,222 --> 00:48:51,822
+And
+
+1451
+00:48:49,422 --> 00:48:53,222
+I want to I want it to be clear that
+
+1452
+00:48:51,822 --> 00:48:54,722
+it's not just the case that okay,
+
+1453
+00:48:53,222 --> 00:48:56,522
+everything should just be JSON and
+
+1454
+00:48:54,722 --> 00:48:58,422
+that's the way that we do it because
+
+1455
+00:48:56,521 --> 00:49:00,121
+that's like the best and only way and
+
+1456
+00:48:58,422 --> 00:49:01,923
+whatever, right?
+
+1457
+00:49:00,121 --> 00:49:04,423
+If you're doing interviews and if you
+
+1458
+00:49:01,923 --> 00:49:05,724
+are um trying to improve your
+
+1459
+00:49:04,423 --> 00:49:07,324
+understanding of how systems work, I
+
+1460
+00:49:05,724 --> 00:49:09,324
+think it's important to know that there
+
+1461
+00:49:07,324 --> 00:49:11,423
+are different routes of actually sending
+
+1462
+00:49:09,324 --> 00:49:13,023
+data. And
+
+1463
+00:49:11,423 --> 00:49:15,224
+you can use API requests, you can pass
+
+1464
+00:49:13,023 --> 00:49:16,223
+in the JSON that way. Works perfectly
+
+1465
+00:49:15,224 --> 00:49:18,324
+well.
+
+1466
+00:49:16,224 --> 00:49:20,024
+And um you can have you know a public
+
+1467
+00:49:18,324 --> 00:49:23,824
+API and you can send it you know
+
+1468
+00:49:20,023 --> 00:49:26,023
+whatever. gRPC is
+
+1469
+00:49:23,824 --> 00:49:28,423
+usually just straight binary.
+
+1470
+00:49:26,023 --> 00:49:30,023
+So you will instead of formatting it
+
+1471
+00:49:28,423 --> 00:49:32,423
+into JSON, you format it into just
+
+1472
+00:49:30,023 --> 00:49:35,123
+binary that's going to be read later.
+
+1473
+00:49:32,423 --> 00:49:38,023
+And usually this is going to be internal
+
+1474
+00:49:35,123 --> 00:49:39,623
+like services that are going to be you
+
+1475
+00:49:38,023 --> 00:49:41,123
+know use something like this, but again
+
+1476
+00:49:39,623 --> 00:49:42,523
+the big benefit of this is that it's so
+
+1477
+00:49:41,123 --> 00:49:44,623
+much faster because it's just pure
+
+1478
+00:49:42,523 --> 00:49:46,824
+binary. You can read a lot faster. I
+
+1479
+00:49:44,623 --> 00:49:48,923
+imagine that at a lot of like high
+
+1480
+00:49:46,824 --> 00:49:51,624
+frequency trading firms they're probably
+
+1481
+00:49:48,923 --> 00:49:52,923
+using a lot of gRPC because they really
+
+1482
+00:49:51,623 --> 00:49:55,023
+really really [snorts] care about speed
+
+1483
+00:49:52,923 --> 00:49:56,623
+when it comes to making trades where
+
+1484
+00:49:55,023 --> 00:49:57,723
+milliseconds, microseconds really
+
+1485
+00:49:56,623 --> 00:49:59,423
+matter.
+
+1486
+00:49:57,724 --> 00:50:01,124
+Uh message queue is also another way
+
+1487
+00:49:59,423 --> 00:50:03,523
+that we can send data to applications
+
+1488
+00:50:01,123 --> 00:50:06,623
+and we can
+
+1489
+00:50:03,523 --> 00:50:08,623
+use Avro or Protobuf which realistically
+
+1490
+00:50:06,623 --> 00:50:10,023
+like we could send it on you know
+
+1491
+00:50:08,623 --> 00:50:11,723
+message queue can accept it in any
+
+1492
+00:50:10,023 --> 00:50:14,423
+format, it can also accept JSON. So we
+
+1493
+00:50:11,724 --> 00:50:15,724
+can just pass in the message along and
+
+1494
+00:50:14,423 --> 00:50:18,523
+what this is going to do is it's going
+
+1495
+00:50:15,724 --> 00:50:20,524
+to kind of act as like a redundancy
+
+1496
+00:50:18,523 --> 00:50:22,123
+where if the server application goes
+
+1497
+00:50:20,523 --> 00:50:23,423
+down, if something goes down, if maybe
+
+1498
+00:50:22,123 --> 00:50:24,823
+we have too much data that's being sent,
+
+1499
+00:50:23,423 --> 00:50:26,623
+right? We can always just let the
+
+1500
+00:50:24,824 --> 00:50:29,423
+consumers take the data when and grab
+
+1501
+00:50:26,623 --> 00:50:30,923
+the data whenever they want it. And
+
+1502
+00:50:29,423 --> 00:50:31,724
+or they could you know
+
+1503
+00:50:30,923 --> 00:50:33,224
+if they want to consume it at a later
+
+1504
+00:50:31,724 --> 00:50:34,724
+time, if there's just too much data for
+
+1505
+00:50:33,224 --> 00:50:36,923
+them to consume, they can just take it
+
+1506
+00:50:34,724 --> 00:50:38,324
+off the plate and have it. Whereas REST
+
+1507
+00:50:36,923 --> 00:50:39,623
+doesn't have that app doesn't have that
+
+1508
+00:50:38,324 --> 00:50:41,224
+kind of ability.
+
+1509
+00:50:39,623 --> 00:50:43,023
+And using gRPC does not have that
+
+1510
+00:50:41,224 --> 00:50:45,624
+integrated ability.
+
+1511
+00:50:43,023 --> 00:50:48,824
+And finally we have actual database
+
+1512
+00:50:45,623 --> 00:50:50,723
+writes. So we can simply just encode
+
+1513
+00:50:48,824 --> 00:50:52,523
+into the like by writing into the
+
+1514
+00:50:50,724 --> 00:50:55,024
+database and that will just be on that
+
+1515
+00:50:52,523 --> 00:50:56,623
+database's format. If a Java application
+
+1516
+00:50:55,023 --> 00:50:58,123
+needs to get that data, we just have
+
+1517
+00:50:56,623 --> 00:51:01,723
+them read the database. We can keep
+
+1518
+00:50:58,123 --> 00:51:03,125
+going down this JSON kind of route. So
+
+1519
+00:51:01,724 --> 00:51:04,725
+I've mentioned that we have JSON, but
+
+1520
+00:51:03,125 --> 00:51:07,425
+there are actual other formats of
+
+1521
+00:51:04,724 --> 00:51:09,125
+sending data. So, um you've probably
+
+1522
+00:51:07,425 --> 00:51:12,325
+heard of XML, you've probably heard of
+
+1523
+00:51:09,125 --> 00:51:14,425
+CSVs. I feel like XML is like slowly
+
+1524
+00:51:12,324 --> 00:51:17,224
+being moved out and thank God because it
+
+1525
+00:51:14,425 --> 00:51:19,025
+is a complete mess. And JSON's just like
+
+1526
+00:51:17,224 --> 00:51:22,625
+the best and most common mention, you
+
+1527
+00:51:19,025 --> 00:51:26,125
+know, JSON, but they do have other types
+
+1528
+00:51:22,625 --> 00:51:28,824
+of data. And personally, right, there
+
+1529
+00:51:26,125 --> 00:51:30,625
+are I think downsides to them. So, XML I
+
+1530
+00:51:28,824 --> 00:51:33,125
+mean CSVs, right, like if you put in a
+
+1531
+00:51:30,625 --> 00:51:35,025
+comma, like it's really hard to read
+
+1532
+00:51:33,125 --> 00:51:37,125
+things that have a comma inside and so
+
+1533
+00:51:35,025 --> 00:51:39,724
+you can have issues around that.
+
+1534
+00:51:37,125 --> 00:51:43,425
+Actually, apparently, you know, large
+
+1535
+00:51:39,724 --> 00:51:44,625
+numbers actually lose their precision.
+
+1536
+00:51:43,425 --> 00:51:46,425
+So, if you have a number that's let's
+
+1537
+00:51:44,625 --> 00:51:48,925
+say really really big, that's like maybe
+
+1538
+00:51:46,425 --> 00:51:50,725
+I don't know, 2 to the power of 53, uh
+
+1539
+00:51:48,925 --> 00:51:52,325
+JavaScript isn't going to be the best at
+
+1540
+00:51:50,724 --> 00:51:54,424
+being able to actually maintain all of
+
+1541
+00:51:52,324 --> 00:51:56,224
+that knowledge. And so
+
+1542
+00:51:54,425 --> 00:51:57,325
+if you're using really really big
+
+1543
+00:51:56,224 --> 00:51:59,924
+numbers,
+
+1544
+00:51:57,324 --> 00:52:01,924
+um JSON's not going to be the way it
+
+1545
+00:51:59,925 --> 00:52:03,925
+seems to be the case um just because of
+
+1546
+00:52:01,925 --> 00:52:06,425
+the JavaScript. Um you also can't really
+
+1547
+00:52:03,925 --> 00:52:08,925
+have binary data. So, if you're going to
+
+1548
+00:52:06,425 --> 00:52:10,625
+be sending images and bytes, like they
+
+1549
+00:52:08,925 --> 00:52:14,025
+have to they're going to have to be base
+
+1550
+00:52:10,625 --> 00:52:15,425
+64 encoded because it doesn't have it
+
+1551
+00:52:14,025 --> 00:52:16,425
+doesn't have the capability of doing
+
+1552
+00:52:15,425 --> 00:52:18,525
+that.
+
+1553
+00:52:16,425 --> 00:52:20,325
+Uh CSV doesn't really have any like
+
+1554
+00:52:18,525 --> 00:52:23,025
+actual schema and so people can just
+
+1555
+00:52:20,324 --> 00:52:25,524
+like kind of make up and create other
+
+1556
+00:52:23,025 --> 00:52:27,325
+variations or whatever and that can be
+
+1557
+00:52:25,525 --> 00:52:29,224
+pretty hard to maintain.
+
+1558
+00:52:27,324 --> 00:52:31,224
+And to give you an actual like concept
+
+1559
+00:52:29,224 --> 00:52:35,324
+of the amount of data that's like kind
+
+1560
+00:52:31,224 --> 00:52:37,525
+of in size and in speed, the uh binary
+
+1561
+00:52:35,324 --> 00:52:39,625
+format like if we have like let's say we
+
+1562
+00:52:37,525 --> 00:52:41,224
+have records that are all the same,
+
+1563
+00:52:39,625 --> 00:52:44,525
+right, JSON's probably going to use
+
+1564
+00:52:41,224 --> 00:52:47,324
+something like 81 bytes, right? And if
+
+1565
+00:52:44,525 --> 00:52:49,425
+we're using something like um protocol
+
+1566
+00:52:47,324 --> 00:52:50,625
+buffers, right, that's going to use
+
+1567
+00:52:49,425 --> 00:52:52,525
+something like 33 bytes. And if we're
+
+1568
+00:52:50,625 --> 00:52:55,324
+using Avro, that's going to have like 33
+
+1569
+00:52:52,525 --> 00:52:58,825
+bytes. So, we can save about like, you
+
+1570
+00:52:55,324 --> 00:53:00,125
+know, two times uh cut it in half, maybe
+
+1571
+00:52:58,824 --> 00:53:02,524
+you know, a little bit over cutting it
+
+1572
+00:53:00,125 --> 00:53:04,724
+in half um to
+
+1573
+00:53:02,525 --> 00:53:06,927
+um to using like these alternative like
+
+1574
+00:53:04,724 --> 00:53:08,626
+actually sending bytes um as a as a way.
+
+1575
+00:53:06,927 --> 00:53:10,727
+But obviously sending bytes is way more
+
+1576
+00:53:08,626 --> 00:53:13,027
+annoying in the conversion. It's not way
+
+1577
+00:53:10,726 --> 00:53:14,326
+less human readable and so on.
+
+1578
+00:53:13,027 --> 00:53:16,126
+All in all, I do think it's just worth
+
+1579
+00:53:14,327 --> 00:53:18,127
+to just know that this is something that
+
+1580
+00:53:16,126 --> 00:53:19,126
+can happen, that is is possible to have.
+
+1581
+00:53:18,126 --> 00:53:20,326
+And again, if you're in these
+
+1582
+00:53:19,126 --> 00:53:21,726
+environments where maybe it's high
+
+1583
+00:53:20,327 --> 00:53:24,427
+frequency trading,
+
+1584
+00:53:21,726 --> 00:53:25,826
+where knowing like they are going to be
+
+1585
+00:53:24,427 --> 00:53:27,027
+using this kind of technology and so
+
+1586
+00:53:25,827 --> 00:53:28,227
+it's going to be worth it for you to
+
+1587
+00:53:27,027 --> 00:53:30,027
+actually know how to use this kind of
+
+1588
+00:53:28,226 --> 00:53:32,027
+stuff. And worst case, you just come
+
+1589
+00:53:30,027 --> 00:53:33,126
+across as really smart if you're
+
+1590
+00:53:32,027 --> 00:53:35,527
+bringing up this kind of stuff in an
+
+1591
+00:53:33,126 --> 00:53:36,927
+actual standardized interview or you
+
+1592
+00:53:35,527 --> 00:53:39,027
+just want to know just from pure
+
+1593
+00:53:36,927 --> 00:53:40,727
+curiosity standpoint.
+
+1594
+00:53:39,027 --> 00:53:41,927
+If you are a software engineer with
+
+1595
+00:53:40,726 --> 00:53:43,527
+industry experience and you're
+
+1596
+00:53:41,927 --> 00:53:45,827
+struggling in the job market, you cannot
+
+1597
+00:53:43,527 --> 00:53:47,427
+get a job offer, you don't know where to
+
+1598
+00:53:45,827 --> 00:53:48,527
+go with the LeetCode problems, like you
+
+1599
+00:53:47,427 --> 00:53:50,327
+don't know where to go with the coding
+
+1600
+00:53:48,527 --> 00:53:52,726
+problems, like all of it is just too
+
+1601
+00:53:50,327 --> 00:53:54,127
+much to handle, or if you're struggling
+
+1602
+00:53:52,726 --> 00:53:55,726
+with the resume,
+
+1603
+00:53:54,126 --> 00:53:57,726
+I want to fix that and I want to help
+
+1604
+00:53:55,726 --> 00:54:00,926
+you get the job offer. So I'm offering a
+
+1605
+00:53:57,726 --> 00:54:03,226
+program to help seven software engineers
+
+1606
+00:54:00,927 --> 00:54:05,827
+get jobs in under 90 days. And I've
+
+1607
+00:54:03,226 --> 00:54:09,926
+already tested this. I helped Andrew
+
+1608
+00:54:05,827 --> 00:54:12,827
+pass his interviews and get a $255,000
+
+1609
+00:54:09,927 --> 00:54:15,827
+job in under 22 [music] days. And I
+
+1610
+00:54:12,827 --> 00:54:18,927
+helped Om pass his Google onsite and I
+
+1611
+00:54:15,827 --> 00:54:22,127
+helped another person also pass and get
+
+1612
+00:54:18,927 --> 00:54:25,126
+two job offers for $160,000.
+
+1613
+00:54:22,126 --> 00:54:27,427
+And these people weren't like gods at
+
+1614
+00:54:25,126 --> 00:54:28,927
+like coding. They weren't like masters
+
+1615
+00:54:27,427 --> 00:54:31,327
+of like their, you know, resumes or
+
+1616
+00:54:28,927 --> 00:54:33,072
+whatever. They we just followed a really
+
+1617
+00:54:31,327 --> 00:54:33,727
+simple system where we fix your resume,
+
+1618
+00:54:33,072 --> 00:54:36,327
+[music]
+
+1619
+00:54:33,726 --> 00:54:38,226
+then we fix your your coding abilities,
+
+1620
+00:54:36,327 --> 00:54:40,027
+right, to get you actually up to speed
+
+1621
+00:54:38,226 --> 00:54:41,926
+and showing you just a really core
+
+1622
+00:54:40,027 --> 00:54:43,626
+roadmap and framework so that you can
+
+1623
+00:54:41,927 --> 00:54:45,427
+actually succeed. And then we fix the
+
+1624
+00:54:43,626 --> 00:54:46,927
+behavioral interviews. And [music] so if
+
+1625
+00:54:45,427 --> 00:54:49,927
+you're bad at the coding interviews,
+
+1626
+00:54:46,927 --> 00:54:52,727
+we'll fix it. You can actually sign up
+
+1627
+00:54:49,927 --> 00:54:55,727
+now for the program. You can apply by
+
+1628
+00:54:52,726 --> 00:54:55,726
+clicking the link below.
