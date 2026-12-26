@@ -1,14 +1,14 @@
-# YT Stocks Brain — Project Notes
+# underTone — Project Notes
 
 Library of structured research briefs generated from YouTube videos (investing/AI-news podcasts,
 crypto/market interviews, and dev/career/workflow content), built toward a future knowledge
 graph/brain over stocks, investing, and industry trends. Static HTML, no build step, no deps.
 
 ## Repo
-- **Remote:** https://github.com/hutuleac/YT-Stocks-Brain.git (`main` branch, no other branches used)
-- **Live site:** https://hutuleac.github.io/YT-Stocks-Brain/ — GitHub Pages serving `main` branch root
-- **Cloudflare copy:** https://yt-stocks-brain.pages.dev, uploaded by `scripts/deploy.py` (site files only, never
-  transcripts). Not automatic: a push updates GitHub Pages, not this copy. Connect it to Git when the repo is renamed.
+- **Remote:** https://github.com/hutuleac/undertone.git (`main` branch, no other branches used)
+- **Live site:** https://hutuleac.github.io/undertone/ — GitHub Pages serving `main` branch root
+- **Name:** underTone (repo `undertone`) since 2026-12-26, "for now"; formerly YT Stocks Brain. The local folder and the
+  skill keep their old names. `hutuleac/YT-Stocks-Brain` is a small redirect repo for old links: never push briefs there.
 - Working directory root should only ever gain the finished `.html` brief + the refreshed
   `index.html`/`search-hits.json`/`library.json`. Everything else (transcripts, JSON, archived data files) lives in
   `research-data/<slug>/`.
@@ -153,11 +153,6 @@ Key things baked into the current skill that aren't obvious from a first read:
     summary only.
 
 ## Backlog (agreed, not built — Oct 2026)
-- **NEXT, 2026-12-27: pick a new name** (still exploring, nothing renamed). Favourite: Undertone. Also liked:
-  Murmuration, Earshot, Murmuritan, MurmurIT. Rejected: Early Tape, Signal Tape, Who Said What. Decide before
-  creating the memo routine, which links to the repo by name. A rename covers the GitHub repo, local folder, skill
-  symlinks, Claude project memory, `SITE_NAME` and the site URL in ~450 pages (regenerate). GitHub redirects the
-  repo but not the Pages URL, so keep a small redirect repo at the old address.
 - **NEXT, 2026-12-27: scheduled memo routine** (approved, not created yet). User creates it in claude.ai >
   Claude Code, then we run it once as a test and check the result. Fridays 07:00 UTC, prompt = "Follow
   skill/yt-stocks-brain/ref/scheduled-memo.md". Creating it needs a claude.ai cloud environment with push access to this repo.

@@ -39,7 +39,7 @@ Briefs are organized by theme, not by fixed tables, and feed one shared knowledg
 
 ## Brand Commitments
 
-Name: YT Stocks Brain. Owner preference: clean, minimal, Apple-ecosystem feel; dark-mode comfortable; low-scroll, page-width layouts.
+Name: underTone. Owner preference: clean, minimal, Apple-ecosystem feel; dark-mode comfortable; low-scroll, page-width layouts.
 
 ## Evidence on Hand
 

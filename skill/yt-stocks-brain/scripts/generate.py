@@ -477,13 +477,14 @@ html.dark .m-blurb,html.dark .hit-text{color:#c4bfb2;}
 """
 
 
-SITE_URL = "https://hutuleac.github.io/YT-Stocks-Brain/"
+SITE_NAME = "underTone"
+SITE_URL = "https://hutuleac.github.io/undertone/"
 
 
 def social_meta(title, desc):
     t, d = html.escape(title), html.escape(desc)
     return (f'<meta name="description" content="{d}">\n'
-            f'<meta property="og:site_name" content="YouTube Research Briefs">\n'
+            f'<meta property="og:site_name" content="{SITE_NAME}">\n'
             f'<meta property="og:title" content="{t}">\n<meta property="og:description" content="{d}">\n'
             f'<meta property="og:image" content="{SITE_URL}og.png">\n<meta name="twitter:card" content="summary_large_image">')
 
@@ -1137,7 +1138,6 @@ def _entity_words(b):
     return " ".join(f'{e["ticker"] or ""} {e["display"]}' for e in b["entities"])
 
 
-SITE_NAME = "YT Stocks Brain"
 CATS = {"market": "Markets", "dev": "Dev", "life": "Life"}
 
 
@@ -1560,7 +1560,7 @@ def build_index():
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>(function(){{var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{{t=localStorage.getItem('theme')}}catch(e){{}}function a(){{d.classList.toggle('dark',t?t==='dark':m.matches)}}a();m.addEventListener('change',function(){{if(!t)a()}});window.toggleTheme=function(){{t=d.classList.contains('dark')?'light':'dark';try{{localStorage.setItem('theme',t)}}catch(e){{}}a()}}}})();</script>
-<title>YouTube Research Briefs — Index</title>
+<title>{SITE_NAME} — YouTube Research Briefs</title>
 {social_meta("YouTube Research Briefs", f"{len(briefs)} theme-grouped briefs on markets, AI and the people building them: tickers, quotes and takes.")}
 <style>{INDEX_CSS}</style>
 </head>

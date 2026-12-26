@@ -1,10 +1,10 @@
-# YT Stocks Brain
+# underTone
 
 Structured research briefs generated from YouTube videos (investing, AI/tech, and mixed-topic
 podcasts). Each brief is a standalone, mobile-friendly HTML page built from the video's
 transcript, organized by theme rather than fixed category tables.
 
-**Browse live:** https://hutuleac.github.io/YT-Stocks-Brain/
+**Browse live:** https://hutuleac.github.io/undertone/
 
 - `index.html` — searchable index: Briefs (filter by Markets, Dev, Life, Romania; list or by channel), Companies, People, Topics, Signals, Quotes
 - `<channel>_<date>_<title>.html` — individual briefs

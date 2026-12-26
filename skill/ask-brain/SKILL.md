@@ -3,7 +3,7 @@ name: ask-brain
 version: 1.0.0
 allowed-tools: Read, Bash, Grep
 description: |
-  Answer questions from the YT Stocks Brain library: what a person thinks about a company or topic, how a view changed, who disagrees, what is predicted, what stakes were disclosed. Use for questions about people, companies, tickers or themes covered in the user's YouTube research briefs. Triggers on: "ask the brain", "întreabă baza", "ce spune X despre Y", "what does X say about Y", "who is bearish on", "cine e negativ pe", "what do my sources say about".
+  Answer questions from the underTone library (formerly YT Stocks Brain): what a person thinks about a company or topic, how a view changed, who disagrees, what is predicted, what stakes were disclosed. Use for questions about people, companies, tickers or themes covered in the user's YouTube research briefs. Triggers on: "ask the brain", "întreabă baza", "ce spune X despre Y", "what does X say about Y", "who is bearish on", "cine e negativ pe", "what do my sources say about".
 ---
 
 # Ask the brain
@@ -19,7 +19,7 @@ description: |
 3. If results are thin, widen once: drop a filter, try a synonym, or grep the transcripts
    (`research-data/*/*.txt`) for the wording. Then say what is missing.
 4. Answer in the user's language, conclusion first, then 3-6 dated points. Rules:
-   - Every point carries its date and a link to the brief (`https://hutuleac.github.io/YT-Stocks-Brain/<html>`);
+   - Every point carries its date and a link to the brief (`https://hutuleac.github.io/undertone/<html>`);
      quotes also carry the video link.
    - Show changes of mind in date order and name who disagrees.
    - `[holder unclear]` and evidence bullets have no confirmed speaker: say "on <show>", or open the brief to check.
