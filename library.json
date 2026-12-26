@@ -2,6 +2,228 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "george-buhnici_2026-12-26_ce-ne-asteapta-in-2027-ai-la-munca-taxiuri-autonome-si-pretul-energiei-curiosity-358.html",
+   "title": "Ce ne așteaptă în 2027? AI la muncă, taxiuri autonome și prețul energiei #CURIOSITY 358",
+   "channel": "George Buhnici",
+   "date": "2026-12-26",
+   "speakers": "George Buhnici (host), Radu (co-host)",
+   "thread_line": "8 threads · the year's AI money and models · Apple and the App Store · memory prices and local AI · hacks and office jobs · Romania's energy bill · cars and robotaxis · space, fusion and AGI",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "energy",
+    "finance",
+    "policy",
+    "romania",
+    "semis",
+    "software",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "walmart",
+     "ticker": "WMT",
+     "display": "Walmart",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "UNCERTAIN",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "hugging-face",
+     "ticker": null,
+     "display": "Hugging Face",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2028-2030",
+     "color": "green"
+    },
+    {
+     "key": "samsung",
+     "ticker": "005930.KS",
+     "display": "Samsung",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "sk-hynix",
+     "ticker": "000660.KS",
+     "display": "SK Hynix",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "1-2 years",
+     "color": "red"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "palo-alto-networks",
+     "ticker": "PANW",
+     "display": "Palo Alto Networks",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "crowdstrike",
+     "ticker": "CRWD",
+     "display": "CrowdStrike",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "byd",
+     "ticker": "1211.HK",
+     "display": "BYD",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "waymo",
+     "ticker": null,
+     "display": "Waymo",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "catl",
+     "ticker": null,
+     "display": "CATL",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "changan",
+     "ticker": null,
+     "display": "Changan",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "growyourwealth_2026-12-24_semiconductorii-revin-iar-eu-imi-schimb-strategia-din-2027.html",
    "title": "Semiconductorii revin, iar eu îmi schimb strategia din 2027",
    "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",

@@ -1,0 +1,709 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "Ce ne așteaptă în 2027? AI la muncă, taxiuri autonome și prețul energiei #CURIOSITY 358",
+  "channel": "George Buhnici",
+  "speakers": "George Buhnici (host), Radu (co-host)",
+  "date": "2026-12-26",
+  "video_url": "https://www.youtube.com/watch?v=UjsKq1fPL2Q",
+  "thread_line": "8 threads · the year's AI money and models · Apple and the App Store · memory prices and local AI · hacks and office jobs · Romania's energy bill · cars and robotaxis · space, fusion and AGI",
+  "category": "market",
+  "region": "ro"
+ },
+ "snapshot": [
+  "Year-end show recorded on December 18: Buhnici makes predictions for 2027 and Radu's job is to disagree.",
+  "SpaceX and Anthropic together raised about $167 billion on the stock market in 2026, and OpenAI postponed its listing.",
+  "Buhnici thinks App Store revenue has peaked and Apple should burn the store down before AI-built apps do it; Radu says that takes until 2030.",
+  "Both expect memory prices to ease in 2027. Buhnici thinks it won't last.",
+  "Their darkest call is security: shops and public systems that go online only during working hours, because nobody has time to fix them.",
+  "In Romania, electricity gets dearer from February, with gas stores in Europe under 60%.",
+  "Waymo is far ahead of Tesla on robotaxis, and Buhnici expects the first self-driving cars with a driver on board in Bucharest in 2027."
+ ],
+ "themes": [
+  {
+   "id": "ai-money",
+   "tags": [
+    "ai-infra",
+    "finance"
+   ],
+   "color": "green",
+   "badge": "High conviction",
+   "status": "TWO IPOS IN 2026, OPENAI WAITS",
+   "title": "Two listings took most of the year's cash, and the model race moved on",
+   "lead": "SpaceX and Anthropic are their companies of the year, by money raised and by hype.",
+   "bullets": [
+    "SpaceX raised $85.7 billion on June 12 and Anthropic $81.34 billion on November 19. OpenAI postponed: in Buhnici's telling, the market had no cash left.",
+    "The Anthropic listing made about 5,100 millionaires, up to 600 people worth over $100 million, and 7 billionaires. More than 80% have promised to give much of it away.",
+    "San Francisco homes rose 7.5% in 90 days, to about $12,500 per square metre.",
+    "Their model ranking: ChatGPT 6.3 Astra first, then Claude Fable 5.2, then Gemini 4. For consistent quality over the year, Buhnici picks Opus 5.5.",
+    "Radu says part of the growth rests on AI slop and on companies financing each other in a loop, with half the internet trying to catch the attention of the other half.",
+    "Amazon and Google are the ones to watch: they own the cloud, the energy and the people. Radu adds slower giants with cash of their own, such as Alibaba or Walmart."
+   ],
+   "quote": {
+    "text": "Cealalta jumatate de internet incepe sa se piteasca in umbra.",
+    "cite": "— Radu"
+   },
+   "watch": "They say this isn't investment advice.",
+   "names": [
+    {
+     "name": "SpaceX (SPCX)",
+     "blurb": "Raised $85.7B at its June listing; one of the two companies of the year.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "Anthropic (ANT)",
+     "blurb": "Raised $81.34B in November; Opus 5.5 is Buhnici's most consistent product of the year.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "OpenAI",
+     "blurb": "Postponed its listing, but has the top model with Astra 6.3.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null
+    },
+    {
+     "name": "Alphabet (GOOGL)",
+     "blurb": "Cloud, energy, its own chips and people already on the problem.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "Amazon (AMZN)",
+     "blurb": "Expected to come up fast from behind with open models on its own cloud.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027"
+    },
+    {
+     "name": "Walmart (WMT)",
+     "blurb": "Example of a cash-rich giant that could surprise everyone in AI.",
+     "who": "Radu",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "nvidia-open",
+   "tags": [
+    "semis",
+    "ai-infra",
+    "policy"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "HUGGING FACE DEAL NOT CLOSED",
+   "title": "Nvidia buys openness to keep its customers, and rivals circle its monopoly",
+   "lead": "Without open models Nvidia would be left with a few large American buyers who could dictate the price.",
+   "bullets": [
+    "Nvidia announced the purchase of Hugging Face on September 3 for almost $13 billion. Rumours in recent days say it could be blocked.",
+    "Chinese models generate over 60% of the tokens on OpenRouter, yet almost three quarters of the money goes to American ones.",
+    "Radu's logic: close open source and Nvidia loses 60% of its market. The remaining buyers then order five years ahead and ask for the $10,000 card at $5,000.",
+    "Nvidia has also put more than $13 billion into European AI startups.",
+    "Buhnici expects its dominance to be attacked soon. He hears OpenAI's Jalapeño chip, made with AMD, could be 20 times more efficient per token.",
+    "Radu: labs that want a monopoly in software don't want one in hardware, so they fund AMD as a counterweight.",
+    "The year's flop for both is the Nvidia scandal, with the American and Chinese governments and large shareholders all involved."
+   ],
+   "quote": {
+    "text": "isi doresc monopol pe partea de software",
+    "cite": "— Radu"
+   },
+   "watch": "The rental-only rumour, that Nvidia would stop selling cards, is something Buhnici heard the day before and hopes is wrong.",
+   "names": [
+    {
+     "name": "Nvidia (NVDA)",
+     "blurb": "Still dominant, but the position will be challenged fairly soon.",
+     "who": "George Buhnici",
+     "stance": "UNCERTAIN",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "Nvidia (NVDA)",
+     "blurb": "Buying Hugging Face is a smart way to keep its customers.",
+     "who": "Radu",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "AMD (AMD)",
+     "blurb": "Time to shine again, through the OpenAI chip.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null
+    },
+    {
+     "name": "Hugging Face",
+     "blurb": "Being bought by Nvidia to keep the platform open.",
+     "who": "George Buhnici",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "apple",
+   "tags": [
+    "consumer",
+    "software"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "2027 OR 2030?",
+   "title": "Should Apple burn down the App Store before AI does?",
+   "lead": "Buhnici sees Apple as perfectly placed for personal AI and held back by its own store.",
+   "bullets": [
+    "Apple has nothing convincing in AI yet, but it has the devices, the trust and the user experience. They put its cash at up to $250 billion.",
+    "The App Store made $117 billion in 2025. Buhnici thinks it peaks this year, grows for perhaps six more months and then falls sharply.",
+    "The reason: Claude Code and Codex now build a native app on request. Buhnici, who doesn't code, built a home dashboard this way and published an app, QRT.ro.",
+    "Radu disagrees on timing. Habits and big companies are slow, so 2030 is the likelier turning point. Apple also rarely invents: it adds features late, and well.",
+    "Buhnici predicts a surprising new Siri in 2027 with a short life, because agents from Anthropic and others will beat it.",
+    "iPhone Duo, Apple's first foldable, is Buhnici's hardware launch of the year. Some early units broke and were recalled; a good foldable under €2,000 is still hard to make."
+   ],
+   "quote": {
+    "text": "Eu cred ca veniturile din App Store au facut varf anul acesta.",
+    "cite": "— George Buhnici"
+   },
+   "watch": "Buhnici's guess that Apple funds the talking avatars from Nuance Labs is speculation, as Buhnici says.",
+   "names": [
+    {
+     "name": "Apple (AAPL)",
+     "blurb": "Best placed for personal and local AI, if it dares to give up App Store income.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027"
+    },
+    {
+     "name": "Apple (AAPL)",
+     "blurb": "Integrates others' technology late and elegantly, and won't give up the App Store.",
+     "who": "Radu",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2028-2030"
+    }
+   ]
+  },
+  {
+   "id": "memory-local",
+   "tags": [
+    "semis",
+    "ai-infra",
+    "consumer"
+   ],
+   "color": "amber",
+   "badge": "Contested",
+   "status": "PRICES EASE IN 2027",
+   "title": "Memory gets cheaper for a while, and good AI starts to fit on a laptop",
+   "lead": "High prices slowed demand, and smarter models now need less memory.",
+   "bullets": [
+    "Gartner has PC shipments down almost a quarter in the third quarter. Cheap phones are becoming rarer because memory went to data centers.",
+    "Prices rose sixfold. Radu expects an increase in early 2027 and then a fall, with DDR6 in data centers pushing DDR4 and DDR5 down.",
+    "Radu adds that if prices barely move within months, the rise was propped up by Samsung, Hynix and the others, as was shown in court about ten years ago.",
+    "Buhnici sees short or medium-term relief only: there still isn't enough memory, even with new Chinese plants and Musk's Terafab.",
+    "Looped transformers run the same step several times instead of spreading across memory, so the answer needs about a quarter of it.",
+    "A 35-billion Qwen 4 already runs on a 12 GB graphics card. Buhnici expects 6 GB models in 2027 that come close to today's Opus.",
+    "Radu doubts America can build chip plants soon: the know-how sits in Japan, Korea and China, and the payback takes 5 to 8 years."
+   ],
+   "quote": {
+    "text": "singurul mecanism de corectie pentru orice fel de marfa este pretul",
+    "cite": "— George Buhnici"
+   },
+   "watch": null,
+   "names": [
+    {
+     "name": "Samsung (005930.KS)",
+     "blurb": "Part of a small group that behaves like a cartel and has milked the market.",
+     "who": "George Buhnici",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "SK Hynix (000660.KS)",
+     "blurb": "Same group; new competition should arrive within one or two years.",
+     "who": "George Buhnici",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "1-2 years"
+    },
+    {
+     "name": "Micron (MU)",
+     "blurb": "Says AI demand exceeds the supply of memory and storage.",
+     "who": "George Buhnici",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "hacks-jobs",
+   "tags": [
+    "software",
+    "career",
+    "policy"
+   ],
+   "color": "red",
+   "badge": "High conviction",
+   "status": "PREDICTION FOR 2027",
+   "title": "Systems with opening hours, and office workers replaced by copies",
+   "lead": "Attacks grow faster than anyone can repair, while work done only through a screen can be done by AI.",
+   "bullets": [
+    "Recent victims they name: Woolworths in Australia, about 12 companies in Spain, and Dedeman, Wizz Air and Ryanair.",
+    "Radu expects firms to pull the server out of the wall at 6 pm, because that costs less than emergency repairs. Buhnici predicts shops and public institutions with online opening hours.",
+    "Buhnici expects the outage at Romania's land registry, ANCPI, to be repeated ten times over, without naming where. Hospitals and firms skip basic hygiene, and Buhnici found two planted users on the studio's own server.",
+    "Practical step: authorities advise cash for 3 days, and Buhnici would keep 7.",
+    "If you never meet clients in person, your job can be copied: the company can clone you, and colleagues may not notice. Buhnici advises engineers to move into security and everyone to have a backup plan.",
+    "Customers gain power too. Stranded by airlines three times, Buhnici let AI negotiate in three countries under EU 261 and the Montreal Convention and got all the money back."
+   ],
+   "quote": {
+    "text": "Vom vedea magazine, sisteme publice, institutii care vor avea program de functionare online.",
+    "cite": "— George Buhnici"
+   },
+   "watch": "Radu thinks banks and payment systems are better protected than gas and electricity, which usually come from a single source.",
+   "names": [
+    {
+     "name": "Palo Alto Networks (PANW), CrowdStrike (CRWD)",
+     "blurb": "Among the few checked partners with access to the strongest security models, and priced to match.",
+     "who": "George Buhnici",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "energy-ro",
+   "tags": [
+    "energy",
+    "romania"
+   ],
+   "color": "red",
+   "badge": "High conviction",
+   "status": "CHECK YOUR CONTRACT BY DECEMBER 31",
+   "title": "Romania's electricity gets dearer from February",
+   "lead": "Winter has started with low gas stores, and those on the default tariff will feel it first.",
+   "bullets": [
+    "If you are on universal service, compare offers on the ANRE website and switch before January 1. A low variable price today won't stay low.",
+    "They expect slightly higher prices in February and larger rises around April and May.",
+    "Gas stores in Europe are below 60%, when they should be at 80%. Coal use is at a record this year.",
+    "Storage in Europe grew almost 200% in a year, but the need is about 600%. Romania has started to add batteries, after buying power from Bulgaria's.",
+    "Buhnici read that Germany uses more gas than in 2022 and still sends more money to Russia than to Ukraine. That one isn't fully confirmed.",
+    "Solar is now China's largest source of installed capacity."
+   ],
+   "quote": {
+    "text": "sa arzi carbune pentru a face electricitate nu este doar murdar, este foarte scump",
+    "cite": "— George Buhnici"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "cars",
+   "tags": [
+    "consumer",
+    "energy"
+   ],
+   "color": "amber",
+   "badge": "Mixed",
+   "status": "CHINA LEADS ON BATTERIES",
+   "title": "Cheap sodium batteries, nine-minute charging and a wide robotaxi gap",
+   "lead": "The real contest in cars is charging speed and battery price, and Buhnici thinks Tesla is falling behind.",
+   "bullets": [
+    "Changan's Nevo A06, with a sodium-ion battery from CATL, is the first mass-produced car of its kind: 28 kWh, about 400 km on the Chinese test cycle and little loss in the cold. It is heavier and slower, but cheaper.",
+    "BYD's Flash Charging has a commercial station in Germany delivering up to 1,500 kW, with 3,000 European sites planned. The promise for the DENZA Z9GT is 80% in 5 minutes and full in 9.",
+    "Tesla has no 800-volt car, sodium battery or flash charging in Europe, and its best sellers charge slowly. BYD hasn't brought 800 volts to Romania either.",
+    "Waymo has 4,000 cars and half a million paid rides a week. Tesla has 45 registered in Texas, running only by day.",
+    "The European Commission has approved Tesla's assisted driving, based on the Dutch permit. Romania abstained.",
+    "Buhnici expects the first self-driving cars in Bucharest in 2027, with a driver on board. Mayor Ciprian Ciucu has said the city isn't ready."
+   ],
+   "quote": {
+    "text": "Tesla a ramas mult in urma",
+    "cite": "— George Buhnici"
+   },
+   "watch": null,
+   "names": [
+    {
+     "name": "Tesla (TSLA)",
+     "blurb": "Battery technology is standing still, and its robotaxi fleet is tiny next to Waymo's.",
+     "who": "George Buhnici",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "High",
+     "horizon": null
+    },
+    {
+     "name": "BYD (1211.HK)",
+     "blurb": "Flash Charging is Buhnici's most important car technology of the year.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027"
+    },
+    {
+     "name": "Waymo",
+     "blurb": "Has overtaken Uber and Lyft in some areas and keeps expanding.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null
+    },
+    {
+     "name": "CATL",
+     "blurb": "Makes the first sodium-ion battery in a mass-produced car.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "Changan",
+     "blurb": "First mass-produced car with a sodium battery.",
+     "who": "George Buhnici",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "space-agi",
+   "tags": [
+    "space",
+    "energy",
+    "ai-infra"
+   ],
+   "color": "gray",
+   "badge": "Speculative",
+   "status": "BETS TO CHECK NEXT DECEMBER",
+   "title": "Moon, fusion and the last year of human-only intelligence",
+   "lead": "The boldest predictions are ones they plan to check together in a year.",
+   "bullets": [
+    "Buhnici calls 2026 the last year with only biological intelligence and expects truly general AI in 2027.",
+    "Buhnici also bets that AI helps someone reach fusion that gives more energy than it uses. China's HH70 reactor held plasma for 5.5 hours, a record, but isn't there yet.",
+    "Radu thinks China could be first back on the Moon. Buhnici says the Americans, though not in 2027.",
+    "Artemis II took four astronauts around the Moon and beat Apollo 13's distance record. No landing: neither money nor technology was ready.",
+    "Starship reached orbit on flight 14 and released 26 Starlink V3 satellites. The next hurdle is refuelling one ship from another in orbit.",
+    "Hardware now moves at software speed: one maker went from idea to a finished air-quality sensor in Shenzhen in 14 days."
+   ],
+   "quote": {
+    "text": "2026 este ultimul an cu inteligenta bio.",
+    "cite": "— George Buhnici"
+   },
+   "watch": null,
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "title": "Compare electricity offers on the ANRE site and switch before December 31 if you are on universal service.",
+   "tag": "Energy"
+  },
+  {
+   "title": "Keep a week of cash at home and change the default passwords on every connected device.",
+   "tag": "Security"
+  },
+  {
+   "title": "If your work happens only on a screen, write your exit plan now; security is where they see hiring.",
+   "tag": "Careers"
+  },
+  {
+   "title": "Hold off on a memory or PC upgrade until spring if you can, and watch whether prices really fall.",
+   "tag": "Chips"
+  },
+  {
+   "title": "Try a local model on the computer you already have before paying for another subscription.",
+   "tag": "AI"
+  },
+  {
+   "title": "Use AI to file airline claims under EU 261, and go to the national authority if they don't answer.",
+   "tag": "Consumer"
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "Eu cred ca veniturile din App Store au facut varf anul acesta.",
+   "cite": "— George Buhnici",
+   "why": "",
+   "theme": "apple"
+  },
+  {
+   "take": "2026 este ultimul an cu inteligenta bio.",
+   "cite": "— George Buhnici",
+   "why": "",
+   "theme": "space-agi"
+  },
+  {
+   "take": "Tesla a ramas mult in urma",
+   "cite": "— George Buhnici",
+   "why": "",
+   "theme": "cars"
+  },
+  {
+   "take": "e posibil sa ajunga China prima pe Luna",
+   "cite": "— Radu",
+   "why": "",
+   "theme": "space-agi"
+  },
+  {
+   "take": "Compania te va putea clona digital, complet, si vei munci fara salariu in masina aia, 24 din 7",
+   "cite": "— George Buhnici",
+   "why": "",
+   "theme": "hacks-jobs"
+  }
+ ],
+ "claims": [
+  {
+   "who": "George Buhnici",
+   "claim": "App Store revenue peaks in 2026 and starts to fall sharply after the first half of 2027",
+   "metric": "App Store revenue",
+   "target": "sharp decline",
+   "by": "2027-06",
+   "condition": null,
+   "entity": "Apple (AAPL)",
+   "theme": "apple"
+  },
+  {
+   "who": "Radu",
+   "claim": "The turning point away from app stores comes around 2030, not 2027",
+   "metric": "App Store model",
+   "target": "turning point",
+   "by": "2030",
+   "condition": null,
+   "entity": "Apple (AAPL)",
+   "theme": "apple"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "Apple launches a surprising new Siri that agents quickly outdo",
+   "metric": "new Siri",
+   "target": "launched",
+   "by": "2027",
+   "condition": null,
+   "entity": "Apple (AAPL)",
+   "theme": "apple"
+  },
+  {
+   "who": "Radu",
+   "claim": "Memory prices rise in early 2027 and then start to fall",
+   "metric": "memory prices",
+   "target": "falling",
+   "by": "2027",
+   "condition": null,
+   "entity": null,
+   "theme": "memory-local"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "AI models of up to 6 GB run on almost anyone's device",
+   "metric": "model size",
+   "target": "up to 6 GB",
+   "by": "2027",
+   "condition": null,
+   "entity": null,
+   "theme": "memory-local"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "Shops and public institutions run their online systems only during opening hours",
+   "metric": "online systems",
+   "target": "limited hours",
+   "by": "2027",
+   "condition": null,
+   "entity": null,
+   "theme": "hacks-jobs"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "Electricity prices in Romania rise from February and more strongly in April and May",
+   "metric": "electricity price",
+   "target": "higher",
+   "by": "2027-05",
+   "condition": null,
+   "entity": "Romania",
+   "theme": "energy-ro"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "The first self-driving cars, with a driver on board, run in Bucharest",
+   "metric": "self-driving in Bucharest",
+   "target": "first cars",
+   "by": "2027",
+   "condition": null,
+   "entity": "Romania",
+   "theme": "cars"
+  },
+  {
+   "who": "BYD (cited by George Buhnici)",
+   "claim": "BYD opens 3,000 Flash Charging sites in Europe",
+   "metric": "charging sites",
+   "target": "3,000",
+   "by": null,
+   "condition": null,
+   "entity": "BYD (1211.HK)",
+   "theme": "cars"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "A fusion reactor produces more energy than it uses, helped by AI",
+   "metric": "fusion",
+   "target": "net positive",
+   "by": "2027",
+   "condition": null,
+   "entity": null,
+   "theme": "space-agi"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "Truly general artificial intelligence arrives",
+   "metric": "AGI",
+   "target": "reached",
+   "by": "2027",
+   "condition": null,
+   "entity": null,
+   "theme": "space-agi"
+  },
+  {
+   "who": "George Buhnici",
+   "claim": "Nvidia's dominant position is attacked fairly soon",
+   "metric": "market position",
+   "target": "challenged",
+   "by": "soon",
+   "condition": null,
+   "entity": "Nvidia (NVDA)",
+   "theme": "nvidia-open"
+  }
+ ],
+ "relations": [
+  {
+   "from": "Nvidia (NVDA)",
+   "rel": "acquires",
+   "to": "Hugging Face",
+   "note": "announced September 3 for almost $13B, not closed"
+  },
+  {
+   "from": "AMD (AMD)",
+   "rel": "partners_with",
+   "to": "OpenAI",
+   "note": "the Jalapeño chip, as Buhnici hears it"
+  },
+  {
+   "from": "CATL",
+   "rel": "supplies",
+   "to": "Changan",
+   "note": "sodium-ion battery for the Nevo A06"
+  },
+  {
+   "from": "Waymo",
+   "rel": "competes_with",
+   "to": "Tesla (TSLA)",
+   "note": "4,000 robotaxis against 45"
+  }
+ ],
+ "other_news": [
+  {
+   "icon": "🏠",
+   "title": "Radu has taken all his home appliances off the internet, and Buhnici blocks tens of thousands of calls home a day.",
+   "tag": "Privacy"
+  },
+  {
+   "icon": "🪐",
+   "title": "One user pointed Claude Fable at public telescope images and found a new planet.",
+   "tag": "Science"
+  },
+  {
+   "icon": "📧",
+   "title": "Google is deleting old inactive accounts, so check the ones you still need.",
+   "tag": "Tech"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Looped transformer",
+   "def": "A model that runs the same step several times over the same memory instead of using more memory."
+  },
+  {
+   "term": "Sodium-ion battery",
+   "def": "A battery without lithium or cobalt: heavier, but cheaper and better in the cold."
+  },
+  {
+   "term": "Universal service",
+   "def": "The default electricity contract in Romania for those who never chose an offer."
+  },
+  {
+   "term": "EU 261",
+   "def": "The European rule that sets compensation for delayed and cancelled flights."
+  }
+ ],
+ "playbook": [
+  {
+   "name": "Get your money back from an airline with AI",
+   "when": "after a cancelled or delayed flight",
+   "steps": [
+    "Refuse vouchers and keep every receipt.",
+    "Let AI write the claim under EU 261, and mention the Montreal Convention.",
+    "If they don't answer, complain to the aviation authority of that country.",
+    "If you have travel insurance, use it for what's left."
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "George Haber",
+   "by": "George Buhnici",
+   "note": "If you can imagine something in software, you will be able to build it."
+  },
+  {
+   "kind": "study",
+   "name": "Gartner PC shipments, Q3 2026",
+   "by": "George Buhnici",
+   "note": "Shipments down almost a quarter because of memory prices."
+  },
+  {
+   "kind": "person",
+   "name": "Andy Jassy",
+   "by": "George Buhnici",
+   "note": "Said in an interview that Amazon will push its own open models on Bedrock."
+  },
+  {
+   "kind": "tool",
+   "name": "ANRE price comparison",
+   "by": "George Buhnici",
+   "note": "To compare electricity suppliers before January 1."
+  },
+  {
+   "kind": "tool",
+   "name": "Home Assistant",
+   "by": "George Buhnici",
+   "note": "Runs Buhnici's house, with a self-made app on top."
+  }
+ ],
+ "leads": [
+  {
+   "name": null,
+   "heard": "Nuance Labs",
+   "who": "George Buhnici",
+   "tie": "knows_of",
+   "sector": "software",
+   "what": "Maker of Emma and Nora, live AI video avatars that hold a spoken conversation; Buhnici suspects Apple money behind it.",
+   "quote": "Cred ca iau bani de la Apple.",
+   "theme": "apple"
+  }
+ ]
+}
