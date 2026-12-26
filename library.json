@@ -8272,6 +8272,38 @@
    "entities": []
   },
   {
+   "html": "raymond-jones_2026-11-27_give-me-54-minutes-i-ll-give-you-200-hours-of-system-design-knowledge.html",
+   "title": "Give Me 54 Minutes, I'll Give You 200+ Hours of System Design Knowledge",
+   "channel": "Raymond Jones",
+   "date": "2026-11-27",
+   "speakers": "Raymond Jones (software engineer at Walmart, interview coach)",
+   "thread_line": "5 threads · system design interview basics · SQL vs NoSQL and ACID · LSM trees vs B-trees · failure handling · JSON, gRPC and message queues",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "software"
+   ],
+   "entities": []
+  },
+  {
+   "html": "risecode_2026-11-26_the-only-36-minutes-you-need-to-do-it-alone-motivation.html",
+   "title": "The Only 36 Minutes You Need To Do It Alone | Motivation",
+   "channel": "RiseCode",
+   "date": "2026-11-26",
+   "speakers": "Compilation: David Goggins, Joe Rogan, Kobe Bryant, Naval Ravikant, Shi Heng Yi, Matthew McConaughey, Will Smith and others",
+   "thread_line": "6 threads · David Goggins on the missing 1% · Kobe Bryant's training deal · Joe Rogan on the safe path · fear as fuel · Naval Ravikant on desire and status · Shi Heng Yi on discomfort",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "career",
+    "health",
+    "mindset"
+   ],
+   "entities": []
+  },
+  {
    "html": "doctor-mihail_2026-11-25_ce-iti-fura-energia-bun-bine-cu-prof-univ-dr-mircea-miclea.html",
    "title": "Ce îți fură energia | Bun Bine | cu prof. univ. dr. Mircea Miclea",
    "channel": "Doctor Mihail",
@@ -18049,6 +18081,24 @@
      "color": "amber"
     }
    ]
+  },
+  {
+   "html": "sinead-bovell_2026-10-22_the-kind-of-thinker-who-will-thrive-in-the-ai-era-head-of-google-research-yossi-matias.html",
+   "title": "The Kind of Thinker Who Will Thrive in the AI Era | Head of Google Research (Yossi Matias)",
+   "channel": "Sinead Bovell",
+   "date": "2026-10-22",
+   "speakers": "Yossi Matias (guest, VP and head of Google Research), Sinead Bovell (host, futurist)",
+   "thread_line": "4 threads · Yossi Matias on scientists with AI labs by 2030 · skills Google Research hires for · flood forecasts and Earth AI · choosing the right problem",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "consumer",
+    "dev-workflow",
+    "mindset",
+    "policy"
+   ],
+   "entities": []
   },
   {
    "html": "all-in-podcast_2026-10-21_arvind-krishna-nikesh-arora-quantum-threat-open-vs-frontier-ai-ai-cyber-warfare-saas-collapse.html",

@@ -1,0 +1,2595 @@
+1
+00:00:00,000 --> 00:00:03,559
+A lot of the magic happens actually when
+
+2
+00:00:01,518 --> 00:00:05,679
+we bring together various people and but
+
+3
+00:00:03,559 --> 00:00:06,079
+also connecting disciplines, connecting
+
+4
+00:00:05,679 --> 00:00:07,880
+dots.
+
+5
+00:00:06,078 --> 00:00:09,359
+>> What you described, that's a systems
+
+6
+00:00:07,879 --> 00:00:11,519
+thinker. [music] And in some ways it's
+
+7
+00:00:09,359 --> 00:00:12,640
+like an organization of one. That the
+
+8
+00:00:11,519 --> 00:00:15,198
+person that you're hiring has to also
+
+9
+00:00:12,640 --> 00:00:16,679
+think like a miniature company. You have
+
+10
+00:00:15,198 --> 00:00:17,798
+all of these miniature departments.
+
+11
+00:00:16,679 --> 00:00:18,759
+You're building, you're thinking about
+
+12
+00:00:17,798 --> 00:00:19,599
+ethics, you're asking the right
+
+13
+00:00:18,760 --> 00:00:21,799
+questions [music], and then you're
+
+14
+00:00:19,600 --> 00:00:25,879
+continually evolving like a company
+
+15
+00:00:21,798 --> 00:00:27,558
+would. So what types of roles or skills
+
+16
+00:00:25,879 --> 00:00:29,475
+do you think you would be hiring for in
+
+17
+00:00:27,559 --> 00:00:29,920
+the future that maybe don't exist today
+
+18
+00:00:29,475 --> 00:00:32,079
+[music]?
+
+19
+00:00:29,920 --> 00:00:33,200
+>> We're looking for colleagues and workers
+
+20
+00:00:32,079 --> 00:00:34,559
+that can actually ask the right
+
+21
+00:00:33,200 --> 00:00:36,118
+question. That can actually then
+
+22
+00:00:34,560 --> 00:00:37,279
+identify the opportunity. Sometimes we
+
+23
+00:00:36,118 --> 00:00:39,118
+call them soft skills, but they're
+
+24
+00:00:37,279 --> 00:00:41,040
+skills, right? In the world where every
+
+25
+00:00:39,118 --> 00:00:43,918
+researcher may have their own virtual
+
+26
+00:00:41,039 --> 00:00:46,439
+lab, if you will, the researcher becomes
+
+27
+00:00:43,918 --> 00:00:48,158
+what today we think about as advisers or
+
+28
+00:00:46,439 --> 00:00:49,439
+researchers who have their own labs.
+
+29
+00:00:48,158 --> 00:00:51,439
+>> I feel like I wouldn't do my job if I
+
+30
+00:00:49,439 --> 00:00:52,959
+don't share a prediction with you. I
+
+31
+00:00:51,439 --> 00:00:54,880
+have a feeling. So right now we have
+
+32
+00:00:52,959 --> 00:00:56,639
+electrical engineers, but when something
+
+33
+00:00:54,880 --> 00:00:58,679
+goes wrong in your house, you call an
+
+34
+00:00:56,639 --> 00:01:00,159
+electrician. So if you think about this
+
+35
+00:00:58,679 --> 00:01:01,560
+future with ambient intelligence and
+
+36
+00:01:00,158 --> 00:01:03,000
+maybe there's AI that you can just talk
+
+37
+00:01:01,560 --> 00:01:05,159
+to your wall. What is that role going to
+
+38
+00:01:03,000 --> 00:01:07,319
+be? An AI-trician [music] where the
+
+39
+00:01:05,159 --> 00:01:09,198
+person you call to fix the AI embedded
+
+40
+00:01:07,319 --> 00:01:11,838
+in your house and your device, who's
+
+41
+00:01:09,198 --> 00:01:11,838
+that going to be?
+
+42
+00:01:12,239 --> 00:01:15,519
+I'm in Palo Alto right now at one of
+
+43
+00:01:13,959 --> 00:01:17,639
+Google's headquarters. I just got off
+
+44
+00:01:15,519 --> 00:01:19,599
+the stage with Yossi Matias. He's the VP
+
+45
+00:01:17,638 --> 00:01:21,518
+of Google Research. And I describe
+
+46
+00:01:19,599 --> 00:01:23,400
+Google Research as one of the places
+
+47
+00:01:21,519 --> 00:01:25,359
+inside Google where the future gets
+
+48
+00:01:23,400 --> 00:01:27,838
+prototyped before all of us get to
+
+49
+00:01:25,359 --> 00:01:29,278
+experience it. So I wanted to ask him,
+
+50
+00:01:27,838 --> 00:01:31,439
+what is he building? What are they
+
+51
+00:01:29,278 --> 00:01:33,319
+working on? Where does he see all of
+
+52
+00:01:31,439 --> 00:01:35,599
+this going [music] and what does that
+
+53
+00:01:33,319 --> 00:01:39,120
+mean for all of us? I'm Shayna Bavell
+
+54
+00:01:35,599 --> 00:01:39,120
+and this is I Have Questions.
+
+55
+00:01:39,319 --> 00:01:43,040
+This episode is brought to you by Google
+
+56
+00:01:41,000 --> 00:01:44,838
+Research. Thank you so much for having
+
+57
+00:01:43,040 --> 00:01:46,160
+me. Good morning to to Yossi and to
+
+58
+00:01:44,838 --> 00:01:48,959
+everyone.
+
+59
+00:01:46,159 --> 00:01:50,399
+>> So I've I've had the opportunity to to
+
+60
+00:01:48,959 --> 00:01:52,439
+go behind the scenes of of Google
+
+61
+00:01:50,400 --> 00:01:54,279
+Research these past few months. I've met
+
+62
+00:01:52,439 --> 00:01:55,918
+with your your researchers and and your
+
+63
+00:01:54,278 --> 00:01:58,039
+scientists. I've learned about what
+
+64
+00:01:55,918 --> 00:02:00,319
+you're building, what's coming up, and
+
+65
+00:01:58,040 --> 00:02:02,080
+and the scientist view on where the the
+
+66
+00:02:00,319 --> 00:02:04,558
+future could be going.
+
+67
+00:02:02,079 --> 00:02:07,558
+One thing is becoming clear, the role of
+
+68
+00:02:04,558 --> 00:02:08,879
+a scientist could be changing. So, if
+
+69
+00:02:07,558 --> 00:02:10,919
+we're if we're to fast forward a few
+
+70
+00:02:08,879 --> 00:02:12,399
+years to 2030, what do you think the
+
+71
+00:02:10,919 --> 00:02:14,118
+role of a scientist is? What does it
+
+72
+00:02:12,399 --> 00:02:15,479
+look like?
+
+73
+00:02:14,118 --> 00:02:17,719
+>> One thing which is I think quite
+
+74
+00:02:15,479 --> 00:02:20,000
+exciting uh if you look into what why
+
+75
+00:02:17,719 --> 00:02:21,838
+are we actually becoming scientists?
+
+76
+00:02:20,000 --> 00:02:24,240
+It's really about curiosity, it's about
+
+77
+00:02:21,838 --> 00:02:25,599
+exploring, it's about inventing. In
+
+78
+00:02:24,240 --> 00:02:26,959
+fact, there's a key layer. I remember
+
+79
+00:02:25,599 --> 00:02:29,359
+there were these two series that I
+
+80
+00:02:26,959 --> 00:02:30,719
+really loved reading. One was about
+
+81
+00:02:29,360 --> 00:02:32,919
+explorers.
+
+82
+00:02:30,719 --> 00:02:35,478
+One was about inventors.
+
+83
+00:02:32,919 --> 00:02:36,719
+And um to some extent, I think that what
+
+84
+00:02:35,479 --> 00:02:38,919
+we're doing as researchers and
+
+85
+00:02:36,719 --> 00:02:41,399
+scientists is in a way being inventors
+
+86
+00:02:38,919 --> 00:02:43,399
+and explorers. But, how we're doing it
+
+87
+00:02:41,399 --> 00:02:45,679
+is changing all the time.
+
+88
+00:02:43,399 --> 00:02:48,039
+Now, the world of exploration is just
+
+89
+00:02:45,679 --> 00:02:50,278
+expanding, right? Before we had to do
+
+90
+00:02:48,039 --> 00:02:52,638
+all this work in order to make this
+
+91
+00:02:50,278 --> 00:02:54,519
+progress. And now suddenly, a lot of
+
+92
+00:02:52,639 --> 00:02:56,040
+this heavy lifting we can actually use
+
+93
+00:02:54,520 --> 00:02:58,000
+technology
+
+94
+00:02:56,039 --> 00:02:59,879
+to actually help us with that. Then
+
+95
+00:02:58,000 --> 00:03:02,319
+suddenly, we need to think differently.
+
+96
+00:02:59,879 --> 00:03:04,639
+Now, for example, even today um in the
+
+97
+00:03:02,319 --> 00:03:06,479
+world where every researcher may have
+
+98
+00:03:04,639 --> 00:03:06,880
+their own virtual lab, if you will.
+
+99
+00:03:06,479 --> 00:03:08,079
+>> Mhm.
+
+100
+00:03:06,879 --> 00:03:10,479
+>> And not only virtual lab, it's
+
+101
+00:03:08,080 --> 00:03:11,959
+essentially an AI collaborator that is a
+
+102
+00:03:10,479 --> 00:03:13,359
+polymath because it reads across
+
+103
+00:03:11,959 --> 00:03:16,199
+disciplines.
+
+104
+00:03:13,360 --> 00:03:18,919
+So, suddenly uh in a way the the
+
+105
+00:03:16,199 --> 00:03:20,919
+researcher becomes what today we think
+
+106
+00:03:18,919 --> 00:03:23,558
+about as advisors or researchers who
+
+107
+00:03:20,919 --> 00:03:25,480
+have their own labs, which is more into
+
+108
+00:03:23,558 --> 00:03:28,118
+asking the right questions, into doing
+
+109
+00:03:25,479 --> 00:03:29,959
+these iterations. So, in a way
+
+110
+00:03:28,118 --> 00:03:32,199
+uh this is up-leveling everything that
+
+111
+00:03:29,959 --> 00:03:33,838
+we do. So, I I do believe that uh in the
+
+112
+00:03:32,199 --> 00:03:36,279
+future actually the role of scientist is
+
+113
+00:03:33,838 --> 00:03:38,039
+going to be more similar to what we do
+
+114
+00:03:36,278 --> 00:03:40,399
+today as uh when you think about
+
+115
+00:03:38,039 --> 00:03:42,519
+advisors, about senior sci-senior
+
+116
+00:03:40,399 --> 00:03:44,679
+scientists that are actually working
+
+117
+00:03:42,519 --> 00:03:46,838
+with, you know, labs of grad students,
+
+118
+00:03:44,679 --> 00:03:49,199
+postdocs, and so forth. So, it's in a
+
+119
+00:03:46,838 --> 00:03:51,359
+way going to evolve into that.
+
+120
+00:03:49,199 --> 00:03:52,559
+Uh and um the pace of that is something
+
+121
+00:03:51,360 --> 00:03:54,479
+that we need to pay attention to,
+
+122
+00:03:52,558 --> 00:03:56,719
+because we're not really set for that,
+
+123
+00:03:54,479 --> 00:03:58,639
+right? The academics systems and what
+
+124
+00:03:56,719 --> 00:04:01,080
+we're doing. So, I think this is time of
+
+125
+00:03:58,639 --> 00:04:03,719
+transformation, which is um, you know,
+
+126
+00:04:01,080 --> 00:04:05,639
+it uh, it can be quite intimidating
+
+127
+00:04:03,719 --> 00:04:08,478
+sometime, but I think the opportunity
+
+128
+00:04:05,639 --> 00:04:10,040
+there is uh, is is quite extraordinary.
+
+129
+00:04:08,479 --> 00:04:11,720
+>> And it's really cool that you said you
+
+130
+00:04:10,039 --> 00:04:13,918
+have this virtual lab, so this team of
+
+131
+00:04:11,719 --> 00:04:15,919
+scientists that can follow you through
+
+132
+00:04:13,919 --> 00:04:18,160
+your life. The lab goes with you. It's
+
+133
+00:04:15,919 --> 00:04:19,600
+mobile in a way, I think which is really
+
+134
+00:04:18,160 --> 00:04:20,838
+interesting and and what that concept
+
+135
+00:04:19,600 --> 00:04:22,439
+looks like as a scientist moves
+
+136
+00:04:20,838 --> 00:04:24,600
+throughout their life. Does their team
+
+137
+00:04:22,439 --> 00:04:26,439
+of scientists, their AI agents move with
+
+138
+00:04:24,600 --> 00:04:27,959
+them? Uh, I think that's something cool.
+
+139
+00:04:26,439 --> 00:04:30,439
+>> And if I can add to that,
+
+140
+00:04:27,959 --> 00:04:31,679
+I think that one of the things that um,
+
+141
+00:04:30,439 --> 00:04:33,319
+I believe that a lot of the magic
+
+142
+00:04:31,678 --> 00:04:36,118
+happens actually when we bring together
+
+143
+00:04:33,319 --> 00:04:38,319
+various people, but also connecting
+
+144
+00:04:36,119 --> 00:04:40,000
+disciplines, connecting dots. One thing
+
+145
+00:04:38,319 --> 00:04:43,000
+that we observe over the years is that
+
+146
+00:04:40,000 --> 00:04:44,798
+um, scientific work is driving people to
+
+147
+00:04:43,000 --> 00:04:45,838
+more specialization, even within an
+
+148
+00:04:44,798 --> 00:04:48,599
+area.
+
+149
+00:04:45,838 --> 00:04:50,519
+And therefore becoming more difficult
+
+150
+00:04:48,600 --> 00:04:52,160
+actually to work across disciplines. Uh,
+
+151
+00:04:50,519 --> 00:04:54,239
+I mean, Hilbert, for example, the great
+
+152
+00:04:52,160 --> 00:04:56,880
+mathematician actually started uh,
+
+153
+00:04:54,238 --> 00:04:59,558
+studying doing physics when
+
+154
+00:04:56,879 --> 00:05:01,600
+pretty late in his career.
+
+155
+00:04:59,559 --> 00:05:03,600
+And and Einstein actually published some
+
+156
+00:05:01,600 --> 00:05:06,040
+of these papers with a with a colleague
+
+157
+00:05:03,600 --> 00:05:09,080
+on who and you see uh, he was doing the
+
+158
+00:05:06,040 --> 00:05:11,600
+physics and his colleague did the math.
+
+159
+00:05:09,079 --> 00:05:12,599
+Now, again, the opportunity now to work
+
+160
+00:05:11,600 --> 00:05:14,559
+with
+
+161
+00:05:12,600 --> 00:05:16,160
+uh, systems that are can actually bring
+
+162
+00:05:14,559 --> 00:05:19,040
+together those disciplines and enable
+
+163
+00:05:16,160 --> 00:05:20,760
+everybody to actually work more um,
+
+164
+00:05:19,040 --> 00:05:23,160
+across disciplines.
+
+165
+00:05:20,759 --> 00:05:25,879
+And therefore actually look into things
+
+166
+00:05:23,160 --> 00:05:27,359
+more um, in a holistic way. I think this
+
+167
+00:05:25,879 --> 00:05:29,439
+is going to evolve over time, which I
+
+168
+00:05:27,358 --> 00:05:31,439
+think is very exciting. I think still
+
+169
+00:05:29,439 --> 00:05:33,000
+specialization and knowing to go deep is
+
+170
+00:05:31,439 --> 00:05:35,079
+going to be incredibly important.
+
+171
+00:05:33,000 --> 00:05:36,319
+>> Mhm. Yeah, I would agree.
+
+172
+00:05:35,079 --> 00:05:38,199
+Uh, and if we were to to expand the
+
+173
+00:05:36,319 --> 00:05:41,000
+picture outside of just the role of a
+
+174
+00:05:38,199 --> 00:05:42,918
+scientist, how does my life change in in
+
+175
+00:05:41,000 --> 00:05:44,678
+2030? I've I've heard about what some of
+
+176
+00:05:42,918 --> 00:05:46,000
+the researchers here are building. What
+
+177
+00:05:44,678 --> 00:05:46,958
+does that look like for me in a few
+
+178
+00:05:46,000 --> 00:05:48,559
+years?
+
+179
+00:05:46,959 --> 00:05:50,358
+>> Yeah, it's interesting. So, we can ask
+
+180
+00:05:48,559 --> 00:05:51,480
+ourselves actually
+
+181
+00:05:50,358 --> 00:05:53,238
+um
+
+182
+00:05:51,480 --> 00:05:55,720
+let me return the question to you.
+
+183
+00:05:53,238 --> 00:05:57,039
+You're a futurist. So, uh
+
+184
+00:05:55,720 --> 00:05:59,799
+are you are you looking more into the
+
+185
+00:05:57,040 --> 00:06:01,439
+future into the past as a futurist? And
+
+186
+00:05:59,798 --> 00:06:03,159
+>> It's probably split. Probably.
+
+187
+00:06:01,439 --> 00:06:06,358
+>> Okay, so if you would ask the same
+
+188
+00:06:03,160 --> 00:06:08,640
+question say about uh how is how did our
+
+189
+00:06:06,358 --> 00:06:10,678
+life change versus 10 years ago? What
+
+190
+00:06:08,639 --> 00:06:13,519
+would be our answers?
+
+191
+00:06:10,678 --> 00:06:16,919
+>> Interesting. Maybe the role of con-
+
+192
+00:06:13,519 --> 00:06:18,519
+continuous communication. I think it's
+
+193
+00:06:16,920 --> 00:06:20,119
+something that's transformed our world
+
+194
+00:06:18,519 --> 00:06:21,879
+in a way that we don't even think about,
+
+195
+00:06:20,119 --> 00:06:23,640
+that we're in contact with people all
+
+196
+00:06:21,879 --> 00:06:25,199
+the time. Everywhere we go, the world
+
+197
+00:06:23,639 --> 00:06:26,479
+comes with us.
+
+198
+00:06:25,199 --> 00:06:27,479
+I think is maybe a way that it's
+
+199
+00:06:26,480 --> 00:06:29,879
+changed.
+
+200
+00:06:27,480 --> 00:06:32,359
+>> Yeah, I think in Okay, so so I think
+
+201
+00:06:29,879 --> 00:06:34,040
+that uh in some ways things are changing
+
+202
+00:06:32,358 --> 00:06:35,838
+dramatically and in other ways they are
+
+203
+00:06:34,040 --> 00:06:37,559
+not, right? Because some of the things
+
+204
+00:06:35,838 --> 00:06:39,519
+that I mean, what do we do? We look
+
+205
+00:06:37,559 --> 00:06:41,480
+after interesting problems or important
+
+206
+00:06:39,519 --> 00:06:44,278
+problems for our lives and how we
+
+207
+00:06:41,480 --> 00:06:46,759
+communicate with each other. Obviously,
+
+208
+00:06:44,278 --> 00:06:49,278
+uh with technology, we actually enable
+
+209
+00:06:46,759 --> 00:06:50,719
+building bridges. So, I think that it's
+
+210
+00:06:49,278 --> 00:06:52,678
+amazing that today we can have
+
+211
+00:06:50,720 --> 00:06:55,000
+connectivity among friends and families
+
+212
+00:06:52,678 --> 00:06:57,479
+and so forth. At the same time, we're
+
+213
+00:06:55,000 --> 00:06:59,600
+dealing with uh more information coming
+
+214
+00:06:57,480 --> 00:07:01,519
+our way, so we need to manage that. So,
+
+215
+00:06:59,600 --> 00:07:03,359
+I think we're going to see the same in
+
+216
+00:07:01,519 --> 00:07:05,119
+many aspects of our life and work where
+
+217
+00:07:03,358 --> 00:07:06,519
+suddenly we have all these tools and
+
+218
+00:07:05,119 --> 00:07:09,040
+capabilities.
+
+219
+00:07:06,519 --> 00:07:11,838
+And in the way there are um one one
+
+220
+00:07:09,040 --> 00:07:13,919
+observation about technology is that
+
+221
+00:07:11,838 --> 00:07:15,639
+once we start using it and it's good
+
+222
+00:07:13,918 --> 00:07:18,519
+enough, we actually stop paying
+
+223
+00:07:15,639 --> 00:07:20,678
+attention to that. We just use it. And
+
+224
+00:07:18,519 --> 00:07:22,720
+uh and that's uh I I like to call it as
+
+225
+00:07:20,678 --> 00:07:24,958
+ambient intelligence. So, the best form
+
+226
+00:07:22,720 --> 00:07:26,880
+of intelligence that we're using around
+
+227
+00:07:24,959 --> 00:07:28,358
+us is that it's working so good that we
+
+228
+00:07:26,879 --> 00:07:30,519
+just use it. We don't actually pay
+
+229
+00:07:28,358 --> 00:07:32,879
+attention to that. And then we're still
+
+230
+00:07:30,519 --> 00:07:34,000
+trying to achieve our goals. So, I think
+
+231
+00:07:32,879 --> 00:07:35,959
+that we're going to see this
+
+232
+00:07:34,000 --> 00:07:37,879
+acceleration in many areas. You know, it
+
+233
+00:07:35,959 --> 00:07:40,238
+was just a few years ago actually that
+
+234
+00:07:37,879 --> 00:07:42,358
+we're talking about when and some people
+
+235
+00:07:40,238 --> 00:07:45,199
+actually were asking if there going to
+
+236
+00:07:42,358 --> 00:07:47,558
+be self-driving cars. And now, if you go
+
+237
+00:07:45,199 --> 00:07:50,159
+outside of this building and around in
+
+238
+00:07:47,559 --> 00:07:51,838
+this area, you see so many Waymo cars.
+
+239
+00:07:50,160 --> 00:07:53,679
+And this is, by the way, one unique
+
+240
+00:07:51,838 --> 00:07:55,199
+experience that even though for most
+
+241
+00:07:53,678 --> 00:07:57,159
+technologies after I use them a few
+
+242
+00:07:55,199 --> 00:07:59,118
+times, I'm getting used to it, it's a
+
+243
+00:07:57,160 --> 00:08:02,119
+technology that is just working and I
+
+244
+00:07:59,119 --> 00:08:02,799
+still find it magical every time I do.
+
+245
+00:08:02,119 --> 00:08:04,279
+So.
+
+246
+00:08:02,798 --> 00:08:05,919
+>> Yeah, it's true. And and I know you had
+
+247
+00:08:04,278 --> 00:08:08,358
+mentioned a little bit about Earth AI,
+
+248
+00:08:05,920 --> 00:08:09,640
+which we've talked a lot about and I've
+
+249
+00:08:08,358 --> 00:08:11,399
+gotten to meet some of your your
+
+250
+00:08:09,639 --> 00:08:13,079
+researchers working on it. And when you
+
+251
+00:08:11,399 --> 00:08:15,160
+combine that with that that idea of
+
+252
+00:08:13,079 --> 00:08:16,959
+ambient intelligence and the questions
+
+253
+00:08:15,160 --> 00:08:18,640
+that you'd be able to ask Earth AI. I
+
+254
+00:08:16,959 --> 00:08:20,639
+know someone with a a business
+
+255
+00:08:18,639 --> 00:08:22,798
+background, being able to ask you,
+
+256
+00:08:20,639 --> 00:08:24,199
+"Where should Where should the shop go?"
+
+257
+00:08:22,798 --> 00:08:25,918
+right? If you want to launch a business,
+
+258
+00:08:24,199 --> 00:08:28,319
+where where should it be located? And if
+
+259
+00:08:25,918 --> 00:08:29,278
+you're a nonprofit, that's a question
+
+260
+00:08:28,319 --> 00:08:31,319
+that you wouldn't have been able been
+
+261
+00:08:29,278 --> 00:08:32,798
+able to hire a team to figure that out
+
+262
+00:08:31,319 --> 00:08:34,158
+of consultants.
+
+263
+00:08:32,798 --> 00:08:35,918
+But you can just ask Earth AI that
+
+264
+00:08:34,158 --> 00:08:37,599
+question, you know, "Do I make this shop
+
+265
+00:08:35,918 --> 00:08:39,399
+or should I lease this building?" These
+
+266
+00:08:37,599 --> 00:08:40,640
+are really extraordinary questions.
+
+267
+00:08:39,399 --> 00:08:42,639
+>> Yeah, I think it's a great example
+
+268
+00:08:40,639 --> 00:08:45,279
+because it can if you go enough
+
+269
+00:08:42,639 --> 00:08:47,399
+backwards, there the question is even
+
+270
+00:08:45,279 --> 00:08:49,038
+for say responders or governments, where
+
+271
+00:08:47,399 --> 00:08:51,000
+is the flood currently happening was out
+
+272
+00:08:49,038 --> 00:08:52,439
+of reach. At some point it becomes
+
+273
+00:08:51,000 --> 00:08:54,320
+available through satellite imagery and
+
+274
+00:08:52,440 --> 00:08:55,679
+so forth, but when I started looking
+
+275
+00:08:54,320 --> 00:08:57,520
+into that, this was 10 years ago,
+
+276
+00:08:55,678 --> 00:08:59,119
+actually visiting India and seeing
+
+277
+00:08:57,519 --> 00:09:00,478
+actually a village that was flooded
+
+278
+00:08:59,119 --> 00:09:02,119
+overnight,
+
+279
+00:09:00,479 --> 00:09:04,160
+the question of where is where is the
+
+280
+00:09:02,119 --> 00:09:07,798
+flood going to hit tomorrow was totally
+
+281
+00:09:04,159 --> 00:09:09,519
+out of reach. It was totally a surprise.
+
+282
+00:09:07,798 --> 00:09:10,838
+And now actually, we have pretty good
+
+283
+00:09:09,519 --> 00:09:12,279
+predictions, so people can actually
+
+284
+00:09:10,839 --> 00:09:15,000
+anticipate where it's going to be and
+
+285
+00:09:12,279 --> 00:09:17,478
+take action ahead of time. Uh in fact,
+
+286
+00:09:15,000 --> 00:09:19,918
+just a few months ago, the government of
+
+287
+00:09:17,479 --> 00:09:23,400
+Nigeria sent millions of dollars to
+
+288
+00:09:19,918 --> 00:09:25,598
+villagers um ahead of a flood. They were
+
+289
+00:09:23,399 --> 00:09:26,798
+using our our API for what we call Flood
+
+290
+00:09:25,599 --> 00:09:29,080
+Hub, where we actually put our
+
+291
+00:09:26,798 --> 00:09:31,279
+prediction capabilities. So, in a way
+
+292
+00:09:29,080 --> 00:09:33,320
+they could actually see the future, take
+
+293
+00:09:31,279 --> 00:09:35,879
+action, and actually keep people safe.
+
+294
+00:09:33,320 --> 00:09:37,719
+Now with Earth AI, we can take it to the
+
+295
+00:09:35,879 --> 00:09:39,158
+next level. Because today, when you're
+
+296
+00:09:37,719 --> 00:09:40,599
+taking these predictions, some people
+
+297
+00:09:39,158 --> 00:09:42,399
+need to ask: okay, so what actions
+
+298
+00:09:40,599 --> 00:09:44,559
+should we do? What priorities? Where are
+
+299
+00:09:42,399 --> 00:09:46,279
+people located? But just imagine you can
+
+300
+00:09:44,558 --> 00:09:49,118
+just ask a question: so, in this
+
+301
+00:09:46,279 --> 00:09:50,959
+upcoming flood or in upcoming storm,
+
+302
+00:09:49,119 --> 00:09:52,479
+what are the impacted communities? What
+
+303
+00:09:50,960 --> 00:09:54,440
+is the infrastructure that is likely
+
+304
+00:09:52,479 --> 00:09:57,520
+going to be impacted? How can actually
+
+305
+00:09:54,440 --> 00:09:59,159
+mobilize in help, so that help people?
+
+306
+00:09:57,519 --> 00:10:02,079
+Similarly, think about how to do the
+
+307
+00:09:59,158 --> 00:10:03,399
+same in health care: how to convert the
+
+308
+00:10:02,080 --> 00:10:05,280
+signals that we're getting from our
+
+309
+00:10:03,399 --> 00:10:06,718
+devices into actionable information,
+
+310
+00:10:05,279 --> 00:10:09,038
+such as, "hey, you may want to call a
+
+311
+00:10:06,719 --> 00:10:11,640
+doctor." So, it's really about the
+
+312
+00:10:09,038 --> 00:10:13,759
+object the objectives are not changing.
+
+313
+00:10:11,639 --> 00:10:16,558
+What is changing is the level in which
+
+314
+00:10:13,759 --> 00:10:18,519
+we can actually expect to actually be
+
+315
+00:10:16,558 --> 00:10:20,718
+able to operate on them, on our daily
+
+316
+00:10:18,519 --> 00:10:23,439
+life, on our work life, on humanity
+
+317
+00:10:20,719 --> 00:10:26,000
+challenges, and so forth. So, it's all
+
+318
+00:10:23,440 --> 00:10:28,960
+the time up leveling. And again, if you
+
+319
+00:10:26,000 --> 00:10:31,080
+go back, I remember when,
+
+320
+00:10:28,960 --> 00:10:32,679
+you know, the days that people ask me,
+
+321
+00:10:31,080 --> 00:10:34,559
+"so what's what's going to...what are
+
+322
+00:10:32,678 --> 00:10:37,319
+kids going to do if you...if they can
+
+323
+00:10:34,558 --> 00:10:38,839
+just Google every fact or look it in
+
+324
+00:10:37,320 --> 00:10:40,200
+Wikipedia?" Right? I mean, are they
+
+325
+00:10:38,840 --> 00:10:42,119
+going to be lazy or stupid? Well, I
+
+326
+00:10:40,200 --> 00:10:43,759
+think they're much smarter, right?
+
+327
+00:10:42,119 --> 00:10:45,359
+Because that's a given now, and now we
+
+328
+00:10:43,759 --> 00:10:47,479
+can actually take to the next level. So,
+
+329
+00:10:45,359 --> 00:10:49,679
+I think we're going to see up leveling
+
+330
+00:10:47,479 --> 00:10:51,200
+everything that we do, but we may not
+
+331
+00:10:49,678 --> 00:10:52,439
+notice it because it's just going to
+
+332
+00:10:51,200 --> 00:10:54,000
+happen organically.
+
+333
+00:10:52,440 --> 00:10:55,559
+>> Using ambient ly, I had a vision of
+
+334
+00:10:54,000 --> 00:10:56,798
+getting a text from your city official:
+
+335
+00:10:55,558 --> 00:10:58,558
+"We've transferred a hundred dollars to
+
+336
+00:10:56,798 --> 00:10:59,519
+your bank account; we anticipate a flood
+
+337
+00:10:58,558 --> 00:11:00,399
+coming to your neighborhood; we're going
+
+338
+00:10:59,519 --> 00:11:02,079
+to need you and your family to
+
+339
+00:11:00,399 --> 00:11:03,319
+evacuate." And then we just don't even
+
+340
+00:11:02,080 --> 00:11:05,679
+think about that, and that just becomes
+
+341
+00:11:03,320 --> 00:11:07,359
+natural. So, in that very that future of
+
+342
+00:11:05,678 --> 00:11:08,439
+ambient intelligence
+
+343
+00:11:07,359 --> 00:11:09,960
+where we're just streaming it, we don't
+
+344
+00:11:08,440 --> 00:11:11,960
+think about it, and it just works, what
+
+345
+00:11:09,960 --> 00:11:14,719
+would need to be true from a capability
+
+346
+00:11:11,960 --> 00:11:17,799
+standpoint in AI for that to be the
+
+347
+00:11:14,719 --> 00:11:19,400
+case? What what does it need to enable?
+
+348
+00:11:17,798 --> 00:11:21,319
+>> I think it's already happening because
+
+349
+00:11:19,399 --> 00:11:24,319
+it's coming all the time in a way that
+
+350
+00:11:21,320 --> 00:11:26,039
+we just assume that it works. So, um,
+
+351
+00:11:24,320 --> 00:11:27,719
+you know that, that's why we're working
+
+352
+00:11:26,038 --> 00:11:30,678
+on all these foundational work, all the
+
+353
+00:11:27,719 --> 00:11:33,799
+foundational work on understanding the
+
+354
+00:11:30,678 --> 00:11:36,000
+AI and new models so that actually these
+
+355
+00:11:33,798 --> 00:11:38,759
+capabilities once they're getting into a
+
+356
+00:11:36,000 --> 00:11:40,960
+a certain threshold of trustworthiness
+
+357
+00:11:38,759 --> 00:11:43,000
+and effectiveness and helpfulness, we
+
+358
+00:11:40,960 --> 00:11:45,080
+just embed it in in our life and we just
+
+359
+00:11:43,000 --> 00:11:47,519
+take them for granted. Uh by the way,
+
+360
+00:11:45,080 --> 00:11:50,280
+this reminds me that talking reflecting
+
+361
+00:11:47,519 --> 00:11:52,798
+back, I remember when my son Michael,
+
+362
+00:11:50,279 --> 00:11:54,199
+who I think is somewhere here, uh was in
+
+363
+00:11:52,798 --> 00:11:54,840
+school,
+
+364
+00:11:54,200 --> 00:11:56,799
+uh
+
+365
+00:11:54,840 --> 00:11:58,559
+he was came to me one day and said, "Hey
+
+366
+00:11:56,798 --> 00:12:00,439
+dad, what's going on with your translate
+
+367
+00:11:58,558 --> 00:12:02,759
+thing? I just actually translated this
+
+368
+00:12:00,440 --> 00:12:04,440
+page and one line was actually not very
+
+369
+00:12:02,759 --> 00:12:05,798
+good." And I thought to myself, just a
+
+370
+00:12:04,440 --> 00:12:07,320
+few years earlier, this was actually
+
+371
+00:12:05,798 --> 00:12:09,598
+science fiction to even have a
+
+372
+00:12:07,320 --> 00:12:11,719
+translation. In fact, you had to send it
+
+373
+00:12:09,599 --> 00:12:13,719
+to translators to do the work for you
+
+374
+00:12:11,719 --> 00:12:16,919
+and all this became kind of in a way
+
+375
+00:12:13,719 --> 00:12:18,719
+assumed that you just do it right. So, I
+
+376
+00:12:16,918 --> 00:12:20,079
+think the same applies for practically
+
+377
+00:12:18,719 --> 00:12:22,679
+everything that we do. A lot of stuff
+
+378
+00:12:20,080 --> 00:12:25,038
+that today we expect um a lot of hard
+
+379
+00:12:22,678 --> 00:12:26,718
+work or experts, etc., is going to be
+
+380
+00:12:25,038 --> 00:12:28,678
+facilitated with technology. We're just
+
+381
+00:12:26,719 --> 00:12:30,000
+going to use it and then ask the next
+
+382
+00:12:28,678 --> 00:12:31,879
+question.
+
+383
+00:12:30,000 --> 00:12:34,759
+I expect us to be as busy as we are
+
+384
+00:12:31,879 --> 00:12:36,639
+today because just our goals and targets
+
+385
+00:12:34,759 --> 00:12:38,718
+are going to uh we're going to raise the
+
+386
+00:12:36,639 --> 00:12:40,000
+bar of what we're trying to do.
+
+387
+00:12:38,719 --> 00:12:42,239
+>> One thing that's interesting, I'm really
+
+388
+00:12:40,000 --> 00:12:43,359
+curious to to to see how many people
+
+389
+00:12:42,239 --> 00:12:45,440
+would consider themselves a data
+
+390
+00:12:43,359 --> 00:12:47,359
+scientist at Google uh because that
+
+391
+00:12:45,440 --> 00:12:49,679
+term, that role wasn't invented until
+
+392
+00:12:47,359 --> 00:12:51,239
+2008 after the data revolution from the
+
+393
+00:12:49,678 --> 00:12:52,598
+last general purpose technology, the
+
+394
+00:12:51,239 --> 00:12:56,320
+internet.
+
+395
+00:12:52,599 --> 00:12:57,919
+So, what types of roles or skills do you
+
+396
+00:12:56,320 --> 00:13:01,119
+think you would be hiring for in the
+
+397
+00:12:57,918 --> 00:13:02,239
+future that maybe don't exist today?
+
+398
+00:13:01,119 --> 00:13:03,678
+>> Yeah, the question for roles is quite
+
+399
+00:13:02,239 --> 00:13:05,679
+interesting because if I try again to
+
+400
+00:13:03,678 --> 00:13:07,918
+reflect on roles today and how do they
+
+401
+00:13:05,678 --> 00:13:10,598
+compare to what we expected before, I
+
+402
+00:13:07,918 --> 00:13:12,000
+think they're quite different. Um
+
+403
+00:13:10,599 --> 00:13:14,280
+I think that the opportunity for
+
+404
+00:13:12,000 --> 00:13:15,879
+builders is going to be huge, but what
+
+405
+00:13:14,279 --> 00:13:17,879
+does it mean to be a builder is changing
+
+406
+00:13:15,879 --> 00:13:20,080
+all the time because of the knowledge,
+
+407
+00:13:17,879 --> 00:13:21,918
+the tools, the capabilities to do that.
+
+408
+00:13:20,080 --> 00:13:23,599
+You how to build, but also how to do
+
+409
+00:13:21,918 --> 00:13:24,798
+research is going to be important and
+
+410
+00:13:23,599 --> 00:13:25,839
+more important than ever. So, I would
+
+411
+00:13:24,798 --> 00:13:27,159
+advise
+
+412
+00:13:25,839 --> 00:13:28,799
+uh you know, how you do that, these are
+
+413
+00:13:27,159 --> 00:13:30,839
+part of the skills, but it's in a way
+
+414
+00:13:28,798 --> 00:13:33,439
+also part of the role. Because what are
+
+415
+00:13:30,840 --> 00:13:35,719
+we actually looking for when we are
+
+416
+00:13:33,440 --> 00:13:37,599
+working with others? We're looking for
+
+417
+00:13:35,719 --> 00:13:40,400
+colleagues and workers that can actually
+
+418
+00:13:37,599 --> 00:13:41,679
+ask the right questions. That uh that
+
+419
+00:13:40,399 --> 00:13:43,639
+can actually then identify the
+
+420
+00:13:41,678 --> 00:13:45,158
+opportunities, that can use technologies
+
+421
+00:13:43,639 --> 00:13:48,038
+to the best possible way to actually
+
+422
+00:13:45,158 --> 00:13:49,038
+build things that matter. Now, what's
+
+423
+00:13:48,038 --> 00:13:51,678
+also
+
+424
+00:13:49,038 --> 00:13:54,639
+going to be more important than ever is
+
+425
+00:13:51,678 --> 00:13:56,119
+the is the how, is the capabilities that
+
+426
+00:13:54,639 --> 00:13:57,718
+sometimes we call them soft skills, but
+
+427
+00:13:56,119 --> 00:14:00,599
+they're skills, right? It's how to
+
+428
+00:13:57,719 --> 00:14:01,760
+communicate, how to listen. Because
+
+429
+00:14:00,599 --> 00:14:03,200
+really, if you want to ask the right
+
+430
+00:14:01,759 --> 00:14:05,840
+questions, you need to understand what
+
+431
+00:14:03,200 --> 00:14:08,599
+matters. You need to apply judgment. Uh
+
+432
+00:14:05,840 --> 00:14:10,960
+and and you also to apply the right
+
+433
+00:14:08,599 --> 00:14:13,400
+judgment on the ethics of how to do it
+
+434
+00:14:10,960 --> 00:14:15,559
+in the right way, how to be sensitive to
+
+435
+00:14:13,399 --> 00:14:18,038
+what are the trade-offs. So, I think all
+
+436
+00:14:15,558 --> 00:14:20,678
+these if if I try to then translate it
+
+437
+00:14:18,038 --> 00:14:22,279
+to what we really we should expect and
+
+438
+00:14:20,678 --> 00:14:24,478
+how we should actually want the next
+
+439
+00:14:22,279 --> 00:14:26,519
+generation to grow into we want them to
+
+440
+00:14:24,479 --> 00:14:29,359
+be skillful to ask questions, to be able
+
+441
+00:14:26,519 --> 00:14:31,759
+to do research, to use technologies,
+
+442
+00:14:29,359 --> 00:14:33,599
+and, importantly, to know how to adapt
+
+443
+00:14:31,759 --> 00:14:35,519
+and how to learn, because the pace of
+
+444
+00:14:33,599 --> 00:14:37,839
+change is such that in any given moment
+
+445
+00:14:35,519 --> 00:14:38,798
+what we're doing is going to change.
+
+446
+00:14:37,839 --> 00:14:40,679
+Now,
+
+447
+00:14:38,798 --> 00:14:42,119
+we also should recognize that we're now
+
+448
+00:14:40,678 --> 00:14:44,439
+in kind of a transition because there
+
+449
+00:14:42,119 --> 00:14:46,960
+are all these very powerful technologies
+
+450
+00:14:44,440 --> 00:14:49,160
+and there's a lot of chatter about oh, I
+
+451
+00:14:46,960 --> 00:14:50,559
+can just use it to solve problems, but
+
+452
+00:14:49,159 --> 00:14:52,838
+there's a certain friction in using
+
+453
+00:14:50,558 --> 00:14:55,079
+them. But, I think we should assume that
+
+454
+00:14:52,839 --> 00:14:57,919
+much of the friction that we uh see
+
+455
+00:14:55,080 --> 00:15:00,520
+around us is going to go away because
+
+456
+00:14:57,918 --> 00:15:02,678
+somebody is going to help actually
+
+457
+00:15:00,519 --> 00:15:04,239
+collectively we're going to reduce this,
+
+458
+00:15:02,678 --> 00:15:07,399
+and therefore what we're going to remain
+
+459
+00:15:04,239 --> 00:15:09,479
+with are these empowerment and use it.
+
+460
+00:15:07,399 --> 00:15:11,959
+So, it's really I don't think we're
+
+461
+00:15:09,479 --> 00:15:14,080
+going to be in lack of problems that we
+
+462
+00:15:11,960 --> 00:15:15,679
+need to solve. And how we're going to
+
+463
+00:15:14,080 --> 00:15:17,559
+solve them is going to change all the
+
+464
+00:15:15,678 --> 00:15:19,319
+time. So, being able to adapt to that is
+
+465
+00:15:17,558 --> 00:15:21,399
+going to be quite important.
+
+466
+00:15:19,320 --> 00:15:23,640
+>> And what you described uh you know, for
+
+467
+00:15:21,399 --> 00:15:25,079
+for the skills of the future or who you
+
+468
+00:15:23,639 --> 00:15:26,678
+could be hiring, they have to think
+
+469
+00:15:25,080 --> 00:15:28,960
+about ethics, what questions are they
+
+470
+00:15:26,678 --> 00:15:30,238
+asking, they also have to be in somewhat
+
+471
+00:15:28,960 --> 00:15:32,038
+a builder.
+
+472
+00:15:30,239 --> 00:15:34,119
+So, that's a systems thinker, and in
+
+473
+00:15:32,038 --> 00:15:35,439
+some ways it's like an organization of
+
+474
+00:15:34,119 --> 00:15:37,279
+one, like that the person that you're
+
+475
+00:15:35,440 --> 00:15:39,119
+hiring has to also think like a
+
+476
+00:15:37,279 --> 00:15:40,678
+miniature company. You have all of these
+
+477
+00:15:39,119 --> 00:15:41,678
+miniature departments, you're building,
+
+478
+00:15:40,678 --> 00:15:43,199
+you're thinking about ethics, you're
+
+479
+00:15:41,678 --> 00:15:44,959
+asking the right questions, and then
+
+480
+00:15:43,200 --> 00:15:46,960
+you're continually evolving like a
+
+481
+00:15:44,960 --> 00:15:49,320
+company would, which is also a really
+
+482
+00:15:46,960 --> 00:15:51,519
+interesting way to to think about it.
+
+483
+00:15:49,320 --> 00:15:53,119
+>> Yeah, in a way it's related to earlier
+
+484
+00:15:51,519 --> 00:15:55,158
+uh we talked about scientists, and I was
+
+485
+00:15:53,119 --> 00:15:57,639
+thinking about how AI can actually help
+
+486
+00:15:55,158 --> 00:15:59,399
+us be across more disciplines. So, you
+
+487
+00:15:57,639 --> 00:16:01,840
+don't necessarily need to find another
+
+488
+00:15:59,399 --> 00:16:03,798
+expert to be able to do some progress.
+
+489
+00:16:01,840 --> 00:16:05,639
+You can actually use technology in order
+
+490
+00:16:03,798 --> 00:16:07,959
+to actually work more across
+
+491
+00:16:05,639 --> 00:16:11,000
+disciplines. Similarly, in other domains
+
+492
+00:16:07,960 --> 00:16:12,359
+actually now when I hear about uh you
+
+493
+00:16:11,000 --> 00:16:14,918
+know, people with no experience with
+
+494
+00:16:12,359 --> 00:16:18,320
+coding using live coding to actually do
+
+495
+00:16:14,918 --> 00:16:20,158
+basic uh coding, and therefore enable
+
+496
+00:16:18,320 --> 00:16:22,320
+empowers them to actually do more with
+
+497
+00:16:20,158 --> 00:16:25,519
+that. And similarly, when people can
+
+498
+00:16:22,320 --> 00:16:27,679
+actually uh sketch out some uh you know,
+
+499
+00:16:25,519 --> 00:16:30,359
+product design and so forth. So, this
+
+500
+00:16:27,678 --> 00:16:32,918
+notion of everyone can play roles in
+
+501
+00:16:30,359 --> 00:16:34,679
+different ways by using technology,
+
+502
+00:16:32,918 --> 00:16:37,199
+again I think it's going to accelerate,
+
+503
+00:16:34,678 --> 00:16:39,759
+and this is incredibly important. By the
+
+504
+00:16:37,200 --> 00:16:43,719
+way, it will always we looked into, for
+
+505
+00:16:39,759 --> 00:16:46,239
+example, uh product leaders uh as uh
+
+506
+00:16:43,719 --> 00:16:47,879
+people that would have uh computer
+
+507
+00:16:46,239 --> 00:16:50,000
+science degree or engineering degree or
+
+508
+00:16:47,879 --> 00:16:51,479
+something quite important to know how to
+
+509
+00:16:50,000 --> 00:16:53,359
+make those connections, how to build
+
+510
+00:16:51,479 --> 00:16:55,359
+those bridges. So, a lot of what we do
+
+511
+00:16:53,359 --> 00:16:57,599
+is really bringing together things, and
+
+512
+00:16:55,359 --> 00:17:00,160
+I think that to your point, the ability
+
+513
+00:16:57,599 --> 00:17:03,119
+for every person to actually play more
+
+514
+00:17:00,159 --> 00:17:05,118
+roles in doing that is very empowering.
+
+515
+00:17:03,119 --> 00:17:07,119
+As is, by the way, the ability to ask
+
+516
+00:17:05,118 --> 00:17:09,879
+questions and get analysis, and
+
+517
+00:17:07,118 --> 00:17:13,000
+practically get uh kind of a, if you
+
+518
+00:17:09,880 --> 00:17:16,160
+will, a small seminar work done on your
+
+519
+00:17:13,000 --> 00:17:17,920
+behalf with an with a uh with a system
+
+520
+00:17:16,160 --> 00:17:21,519
+that can give you a very quick
+
+521
+00:17:17,920 --> 00:17:23,719
+acceleration of taking decisions, of
+
+522
+00:17:21,519 --> 00:17:26,160
+helping you to also decide what you need
+
+523
+00:17:23,719 --> 00:17:27,759
+to build as well as how to build it.
+
+524
+00:17:26,160 --> 00:17:30,000
+>> And I think I feel like I wouldn't do my
+
+525
+00:17:27,759 --> 00:17:31,519
+job if I didn't share a prediction with
+
+526
+00:17:30,000 --> 00:17:33,318
+you. I have a feeling so right now we
+
+527
+00:17:31,519 --> 00:17:35,078
+have electrical engineers, but when
+
+528
+00:17:33,318 --> 00:17:37,078
+something goes wrong in your house, you
+
+529
+00:17:35,078 --> 00:17:38,198
+call an electrician. So if you think
+
+530
+00:17:37,078 --> 00:17:39,719
+about this future with ambient
+
+531
+00:17:38,199 --> 00:17:41,719
+intelligence and maybe there's AI that
+
+532
+00:17:39,719 --> 00:17:43,599
+you can just talk to your wall, what is
+
+533
+00:17:41,719 --> 00:17:46,239
+that role going to be an AI-trician
+
+534
+00:17:43,598 --> 00:17:48,239
+where the person you call to fix the AI
+
+535
+00:17:46,239 --> 00:17:50,199
+embedded in your house and your device?
+
+536
+00:17:48,239 --> 00:17:51,400
+Who's that going to be? I I wonder what
+
+537
+00:17:50,199 --> 00:17:52,839
+what that world's going to look like and
+
+538
+00:17:51,400 --> 00:17:53,319
+I have a feeling we'll be hiring for
+
+539
+00:17:52,838 --> 00:17:55,039
+that.
+
+540
+00:17:53,318 --> 00:17:57,799
+>> I'm sure many here are getting calls
+
+541
+00:17:55,039 --> 00:17:58,239
+from family to fix the Wi-Fi at home. So
+
+542
+00:17:57,799 --> 00:18:00,039
+>> Yeah.
+
+543
+00:17:58,239 --> 00:18:01,239
+>> Hopefully hopefully we can solve that
+
+544
+00:18:00,039 --> 00:18:04,318
+problem at some point.
+
+545
+00:18:01,239 --> 00:18:06,001
+>> think I work in IT, so
+
+546
+00:18:04,318 --> 00:18:06,598
+>> Here you go.
+
+547
+00:18:06,001 --> 00:18:10,198
+[laughter]
+
+548
+00:18:06,598 --> 00:18:12,879
+>> So if we're to to move to the present
+
+549
+00:18:10,199 --> 00:18:14,800
+for a second with all of this, it feels
+
+550
+00:18:12,880 --> 00:18:16,199
+pretty cool what's in the pipeline, what
+
+551
+00:18:14,799 --> 00:18:17,799
+will be possible, the problems that
+
+552
+00:18:16,199 --> 00:18:20,199
+we'll be able to solve, the systems
+
+553
+00:18:17,799 --> 00:18:21,639
+thinkers that we're training. What would
+
+554
+00:18:20,199 --> 00:18:24,279
+be keeping you up at night in this
+
+555
+00:18:21,640 --> 00:18:25,652
+moment?
+
+556
+00:18:24,279 --> 00:18:27,118
+>> Uh
+
+557
+00:18:25,652 --> 00:18:29,318
+[snorts] you know, it's
+
+558
+00:18:27,118 --> 00:18:31,438
+the the one thing that I I think is is
+
+559
+00:18:29,318 --> 00:18:35,078
+really because the opportunity is so
+
+560
+00:18:31,439 --> 00:18:36,759
+vast and so broad and practically
+
+561
+00:18:35,078 --> 00:18:38,000
+everything that we look around is
+
+562
+00:18:36,759 --> 00:18:39,078
+something we can do it to make it
+
+563
+00:18:38,000 --> 00:18:40,479
+better.
+
+564
+00:18:39,078 --> 00:18:42,039
+I think that the biggest thing on my
+
+565
+00:18:40,479 --> 00:18:44,680
+mind is how do we make sure that we're
+
+566
+00:18:42,039 --> 00:18:46,639
+really meeting the moment and taking the
+
+567
+00:18:44,680 --> 00:18:47,959
+right opportunities to work on and to
+
+568
+00:18:46,640 --> 00:18:49,599
+tackle.
+
+569
+00:18:47,959 --> 00:18:51,799
+There's huge variability on what we can
+
+570
+00:18:49,598 --> 00:18:54,598
+do. We can use now technology and you
+
+571
+00:18:51,799 --> 00:18:56,959
+know, we have an amazing talent that
+
+572
+00:18:54,598 --> 00:18:58,958
+every project, every effort, everything
+
+573
+00:18:56,959 --> 00:19:00,680
+that we do can make a difference. The
+
+574
+00:18:58,959 --> 00:19:02,759
+question is how do we do the biggest
+
+575
+00:19:00,680 --> 00:19:04,239
+difference that we can? And again, if I
+
+576
+00:19:02,759 --> 00:19:06,640
+think about the opportunity that we have
+
+577
+00:19:04,239 --> 00:19:08,719
+today to take
+
+578
+00:19:06,640 --> 00:19:11,839
+societal problems, anything from health
+
+579
+00:19:08,719 --> 00:19:14,199
+care to crisis resilience to education
+
+580
+00:19:11,838 --> 00:19:16,279
+to energy development.
+
+581
+00:19:14,199 --> 00:19:18,680
+In all of those, there's an opportunity
+
+582
+00:19:16,279 --> 00:19:21,118
+to actually to have an opportunity that
+
+583
+00:19:18,680 --> 00:19:23,640
+can make impact on so many people in
+
+584
+00:19:21,118 --> 00:19:25,759
+such a profound way.
+
+585
+00:19:23,640 --> 00:19:28,000
+And making the right choices of how to
+
+586
+00:19:25,759 --> 00:19:29,598
+actually go after the right opportunity
+
+587
+00:19:28,000 --> 00:19:31,640
+is to me one thing that I think
+
+588
+00:19:29,598 --> 00:19:34,039
+everybody should worry about or think
+
+589
+00:19:31,640 --> 00:19:36,280
+about because of the urgency.
+
+590
+00:19:34,039 --> 00:19:38,399
+And again, I'm incredibly optimistic
+
+591
+00:19:36,279 --> 00:19:40,799
+about how we can actually use innovation
+
+592
+00:19:38,400 --> 00:19:43,119
+and technology and working together in
+
+593
+00:19:40,799 --> 00:19:46,198
+order to actually address and
+
+594
+00:19:43,118 --> 00:19:49,000
+give a positive impact on on people's
+
+595
+00:19:46,199 --> 00:19:50,599
+lives, daily life, business, but also
+
+596
+00:19:49,000 --> 00:19:52,199
+importantly on all the societal
+
+597
+00:19:50,598 --> 00:19:53,479
+challenges that we have. Think about
+
+598
+00:19:52,199 --> 00:19:55,400
+health care.
+
+599
+00:19:53,479 --> 00:19:57,759
+That's huge opportunity for us to
+
+600
+00:19:55,400 --> 00:19:59,280
+actually save lives, improve lives, and
+
+601
+00:19:57,759 --> 00:20:01,358
+we're already seeing good progress on
+
+602
+00:19:59,279 --> 00:20:03,239
+that. So, that's actually the main
+
+603
+00:20:01,358 --> 00:20:05,478
+question on my mind is how do I actually
+
+604
+00:20:03,239 --> 00:20:06,519
+get the fastest and the most effective
+
+605
+00:20:05,479 --> 00:20:08,519
+way?
+
+606
+00:20:06,519 --> 00:20:11,160
+And also, because there are so many
+
+607
+00:20:08,519 --> 00:20:13,439
+opportunities when I as when I think
+
+608
+00:20:11,160 --> 00:20:15,439
+about the Google research organization
+
+609
+00:20:13,439 --> 00:20:17,839
+and what we're doing and the teams, the
+
+610
+00:20:15,439 --> 00:20:20,040
+amazing talent that we have one question
+
+611
+00:20:17,838 --> 00:20:22,118
+that we're constantly asking: on the one
+
+612
+00:20:20,039 --> 00:20:24,719
+hand, we can have a lot of impact here
+
+613
+00:20:22,118 --> 00:20:26,679
+and now and very soon. On the other
+
+614
+00:20:24,719 --> 00:20:28,359
+hand, actually, an important mission
+
+615
+00:20:26,680 --> 00:20:30,239
+that we have is really to look into
+
+616
+00:20:28,358 --> 00:20:32,478
+what's on the horizon, what's around the
+
+617
+00:20:30,239 --> 00:20:34,680
+corner, what are the new innovation or
+
+618
+00:20:32,479 --> 00:20:37,199
+things that nobody was thinking about
+
+619
+00:20:34,680 --> 00:20:39,119
+yet that are going to make big impact
+
+620
+00:20:37,199 --> 00:20:40,519
+into the future. A lot of the things
+
+621
+00:20:39,118 --> 00:20:43,478
+that currently were working on,
+
+622
+00:20:40,519 --> 00:20:45,439
+actually, were not were not on the radar
+
+623
+00:20:43,479 --> 00:20:47,239
+just a few years ago or sometimes a few
+
+624
+00:20:45,439 --> 00:20:49,439
+months ago. So, what are the next things
+
+625
+00:20:47,239 --> 00:20:51,519
+that we can uncover, we can actually
+
+626
+00:20:49,439 --> 00:20:53,560
+make the next big jumps in every area
+
+627
+00:20:51,519 --> 00:20:55,559
+that we have? I think the opportunity is
+
+628
+00:20:53,559 --> 00:20:56,799
+exciting and is there, and it's
+
+629
+00:20:55,559 --> 00:20:58,438
+something, by the way, that we
+
+630
+00:20:56,799 --> 00:21:00,959
+encourage. We actually spent here a few
+
+631
+00:20:58,439 --> 00:21:02,560
+days now asking what are the big
+
+632
+00:21:00,959 --> 00:21:04,599
+questions that we need to ask in all
+
+633
+00:21:02,559 --> 00:21:07,198
+levels, and importantly, how can we
+
+634
+00:21:04,598 --> 00:21:09,358
+bring everybody in collaboration so as
+
+635
+00:21:07,199 --> 00:21:10,880
+to we can focus on the next big
+
+636
+00:21:09,358 --> 00:21:11,958
+questions and have the biggest possible
+
+637
+00:21:10,880 --> 00:21:13,079
+impact.
+
+638
+00:21:11,959 --> 00:21:14,599
+>> I think
+
+639
+00:21:13,078 --> 00:21:16,639
+the bigger the questions become and the
+
+640
+00:21:14,598 --> 00:21:18,559
+more advanced technologies that we get
+
+641
+00:21:16,640 --> 00:21:20,599
+to to solve these problems with, I think
+
+642
+00:21:18,559 --> 00:21:21,719
+we're all going to be up later. I think
+
+643
+00:21:20,598 --> 00:21:23,559
+that that's what the future looks like
+
+644
+00:21:21,719 --> 00:21:25,160
+too. Everybody working all night with
+
+645
+00:21:23,559 --> 00:21:26,958
+their agents. Yoav, see it's been a
+
+646
+00:21:25,160 --> 00:21:28,279
+pleasure. Thank you all so much.
+
+647
+00:21:26,959 --> 00:21:29,199
+>> Thank you so much.
+
+648
+00:21:28,279 --> 00:21:32,239
+Thanks, Sonali.
+
+649
+00:21:29,199 --> 00:21:32,239
+>> Thank you all. [applause] All right.
