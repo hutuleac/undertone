@@ -15,7 +15,7 @@ SNAPSHOT = [
     "Shaan relays investor Monish Pabrai's 'golden window' theory (ages roughly 6-16) — the idea that early, obsessive exposure to a passion (cited examples: Warren Buffett buying his first stock at 7, Mr. Beast deciding at 11 he wanted to be a YouTuber, Bill Gates having early unrestricted computer access) predicts who becomes genuinely world-class, versus merely competent, at something later in life.",
     "Both hosts discuss deliberately engineering 'exposure' for their kids (letting them sample many potential interests early, the way Ramon van Meer brought his son to real business meetings and international manufacturing trips from age 7) rather than picking one path or applying pure pressure, while acknowledging tiger-parent examples (Andre Agassi, Rafael Nadal, Sebastian Coe) show intense parental pushing has also produced world-class outcomes.",
     "Sam recounts a chance dinner seated next to an unassuming, reclusive multi-billionaire (identity redacted/bleeped in the episode) who runs one of the world's most profitable financial-services firms — the encounter becomes a case study in curiosity as both a social superpower (genuine interest in others creates affinity) and a personal emotional-regulation tool (getting curious about a bad feeling, rather than suppressing it, defuses it).",
-    "The episode closes on a personal, non-market story: former MFM producer Ben Wilson was diagnosed with stage-4 lung cancer six weeks earlier despite never smoking or drinking; his calm, faith-grounded response ('I'm excited [to meet my maker]') becomes the basis for a distinction the hosts draw between 'achieving greatness' (accomplishments, goals, status) and 'being great' (how you actually show up day to day, especially under real pressure).",
+    "The episode closes on a personal, non-market story: former MFM producer Ben Wilson was diagnosed with stage-4 lung cancer six weeks earlier despite never smoking or drinking; his calm, faith-grounded response ('I'm going to be really excited about it', on meeting his maker early) becomes the basis for a distinction the hosts draw between 'achieving greatness' (accomplishments, goals, status) and 'being great' (how you actually show up day to day, especially under real pressure).",
 ]
 
 THEMES = [
@@ -89,7 +89,7 @@ THEMES = [
             "Describes using specific low-pressure questions ('what are your hobbies,' 'what do your parents think of what you've done') learned partly from watching a dating show featuring people on the autism spectrum, as a practical toolkit for making small talk as a self-described socially awkward person.",
             "Separately applies curiosity as an emotional-regulation technique: rather than trying to suppress or argue away a negative feeling, actively getting curious about why the feeling is there ('has it happened before? what is that?') reportedly defuses shame or self-criticism more effectively than direct reassurance.",
         ],
-        "quote": {"text": "Curiosity's kind of like a catch-all cure... you would never expect it to work, but it does.", "cite": "— Shaan Puri"},
+        "quote": {"text": "You would never expect curiosity to be a cure for some of these moments, of these moods, but it is.", "cite": "— Shaan Puri"},
         "watch": None,
         "names": None,
     },
@@ -133,7 +133,7 @@ HOT_TAKES = [
     {"take": "Be humble and be nice and make people feel important — that is like kind of a key to life.", "cite": "— Sam Parr", "why": "A direct, practical life philosophy distilled from a chance encounter with a reclusive billionaire."},
     {"take": "There's a huge difference between achieving greatness and being great.", "cite": "— Shaan Puri", "why": "A sharp conceptual distinction applied directly to a real, high-stakes personal situation, not offered as abstract advice."},
     {"take": "I don't invest in companies where the CEO doesn't have evidence of the lemonade stand when they were 10 or 11.", "cite": "— Monish Pabrai, cited by Shaan Puri", "why": "A specific, checkable investing heuristic tied to founder biography rather than financials."},
-    {"take": "I'm excited [about what happens next].", "cite": "— Ben Wilson, cited by Shaan Puri", "why": "A striking, verbatim reaction from someone facing a stage-4 cancer diagnosis, used as the emotional anchor for the episode's closing theme."},
+    {"take": "If I can't do it and I meet my maker sooner than I intend to or I want to, I'm going to be really excited about it.", "cite": "— Ben Wilson, cited by Shaan Puri", "why": "A striking, verbatim reaction from someone facing a stage-4 cancer diagnosis, used as the emotional anchor for the episode's closing theme."},
 ]
 
 OTHER_NEWS = []

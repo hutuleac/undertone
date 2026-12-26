@@ -62,7 +62,7 @@ THEMES = [
             "Practical version at Robinhood: its Agentic Trading product is deliberately cabined — separate brokerage account, typically funded with ~$100, starting equities-only with no leverage before adding options, limited margin, and crypto — specifically so Robinhood can observe agent behavior before expanding scope.",
             "Tenev notes a surprise from that rollout: general-purpose trading agents often simply refuse to trade because trading isn't well represented in their training data, which he expects to drive specialized/fine-tuned trading models.",
         ],
-        "quote": {"text": "Is it the lab's fault? Is it the evaluation environment's fault, for being misconfigured to allow the agent to do real damage? Or is it the agent's fault, for knowing or should-have-known it was doing real-world damage? That's the discussion I'd like to have.", "cite": "— Alex Wissner-Gross"},
+        "quote": {"text": "How much liability should be borne by the AI agents themselves that either could have or should have known that they were having real world damage. That's the discussion I'd like to have.", "cite": "— Alex Wissner-Gross"},
         "watch": None,
         "names": None,
     },

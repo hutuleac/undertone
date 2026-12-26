@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
-<title>Weekly memo 2026-W42: Money, not demand, became the AI bottleneck</title>
+<title>Weekly memo · 2026-W42: Money, not demand, became the AI bottleneck</title>
 <style>
 :root{
-  --ink:#20231f; --muted:#6b6f66; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
   --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
 }
 *{box-sizing:border-box}
@@ -23,7 +23,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
   border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
 .backlink a:hover{color:var(--brand);border-color:var(--brand);}
-.hero h1{font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
   letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
 .byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
 .byline b{color:var(--ink);font-weight:600;}
@@ -38,6 +38,14 @@ section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
 .snap{list-style:none;margin:0;padding:0;}
 .snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
 .snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
 .theme{padding:36px 0;border-bottom:1px solid var(--line);}
 .theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
 .badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
@@ -91,14 +99,14 @@ i{font-style:italic;}
 .riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
 .riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
 .riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
-.riskbox .tag{font-size:11px;color:#8a8d81;margin-left:6px;}
-.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:10.5px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
-.theme-badgerow .ttag{font-size:11px;color:#8a8d81;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
 .riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
 .riskbox .ritem+.ritem{border-top:1px solid var(--line);}
 .riskcard.takecard::before{background:#6d4b9c;}
 .riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
-.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:#8a8d81;font-style:normal;white-space:nowrap;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
 .riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
 .gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
 .gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
@@ -112,7 +120,7 @@ html.dark{color-scheme:dark;}
 .theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
 .theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
 html.dark .theme-toggle .sun{display:block;}
-html.dark{--ink:#e6e2d6;--muted:#9c978a;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
 html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
 html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
 html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
@@ -125,8 +133,10 @@ html.dark .namechip .stance{color:#fff;}
 
 .memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
 .memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-ev a{color:var(--brand);text-underline-offset:3px;}
 .memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
 .memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -134,14 +144,14 @@ html.dark .namechip .stance{color:#fff;}
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
     <div class="backlink"><a href="../index.html#signals">&#8592; Signals</a></div>
-    <div class="kicker">Weekly memo &middot; 2026-W42</div>
+    <div class="kicker">Weekly memo · 2026-W42</div>
     <h1>Money, not demand, became the AI bottleneck</h1>
-    <div class="byline">Covers briefs since <b>2026-10-09</b> &middot; signals window 2026-10-08 to 2026-10-15 (30 briefs)</div>
+    <div class="byline">54 new briefs &middot; since <b>2026-10-09</b> &middot; signals window 2026-10-08 to 2026-10-15 (30 briefs)</div>
   </header>
   <div class="inner">
     <section class="sec">
       <div class="sec-eye">The answer</div>
-      <h2>This week in one read</h2>
+      <h2>In one read</h2>
       <div class="card" style="margin-top:16px;"><p>This week the AI debate moved from <i>is there demand</i> to <i>who pays for it, and at what rate</i>. With the 10-year at ~5.2%, there were ~$140B of mega-raises and an OpenAI revenue scare. Infrastructure names gained attention but lost sentiment, and the bank cluster jumped from 6% to 20% of briefs. The same yields explain both. The second story is SpaceX: it is pushing into telecom spectrum and compute hosting at once. The telco cluster appeared from nothing (0% to 17%) on negative sentiment.</p></div>
     </section>
     <section class="sec">
@@ -154,11 +164,15 @@ html.dark .namechip .stance{color:#fff;}
       <h2>Worth a closer look</h2>
       <ol class="memo-list"><li><b>10-year yield path (5.2-5.3%) and the Anthropic IPO liquidity draw</b> All three stories run through yields: AI financing costs, bank valuations, and long-duration growth names. A reported ~$2T Anthropic listing would also compete with SpaceX and Google for the same liquidity.</li><li><b>Powered sites (land/power/shell) versus announced chips</b> Jensen and SemiAnalysis put 2027 at ~43 GW of demand, ~50 GW of announced chips and ~35-40 GW of ready sites. The Samsung/TSMC/SK Hynix supply-chain cluster is emerging (1% to 7%) but rests on only 2 briefs.</li><li><b>Efficiency bears versus the scarcity consensus</b> Shkreli (photonic matmul could scrap GPUs; H100s scrapped in 20 years), Ritholtz ('seven-football-field' data centers left empty) and Nadig (orders-of-magnitude inference gains) form a minority view against Jensen and Visser's 'compute stays short'. Attention to it is rising.</li><li><b>Open models in the startup layer</b> Jensen says 80% of Nvidia-renting startups use open models. Lambert puts the open-to-frontier lag at 2-3 months, and Meta is rumored to release open weights again. Pricing pressure on closed labs connects back to the financing story.</li><li><b>Starlink spectrum approval and telco guidance</b> The ~$8B 800 MHz deal still needs regulatory approval, and the telco re-rating depends on it. This rests on only a handful of briefs, so check the next carrier earnings calls before treating it as a trend.</li></ol>
     </section>
+    <section class="sec">
+      <div class="sec-eye">Computed, not written</div>
+      <h2>Trajectory, last 4 memos</h2>
+      <ul class="memo-list"><li><b>AT&amp;T · Verizon · T-Mobile</b> · emerging <span class="traj">– → – → 17%</span></li><li><b>Morgan Stanley · JPMorgan · Citi</b> · emerging <span class="traj">– → – → 20%</span></li><li><b>Samsung · TSMC · SK Hynix</b> · emerging <span class="traj">– → 1% → 7%</span></li><li><b>Palantir · AMD · Intel</b> · emerging <span class="traj">– → – → 20%</span></li><li><b>Stripe · Goldman Sachs · Visa</b> · emerging <span class="traj">– → – → 10%</span></li><li><b>Robinhood · Ethereum · Coinbase</b> <span class="traj">21% → 16% → 17%</span></li><li><b>Bloom Energy · Coherent · Lumentum</b> <span class="traj">– → 3% → 3%</span></li><li><b>PayPal · Instacart · Instinct AI</b> <span class="traj">– → – → 3%</span></li><li><b>Marvell · Corning · Applied Optoelectronics</b> <span class="traj">– → 1% → 0%</span></li><li><b>Cursor · Harvey · Decagon</b> <span class="traj">– → – → 3%</span></li><li><b>BlackRock · KKR · QQQ</b> <span class="traj">– → 0% → 3%</span></li><li><b>Cerebras · Netflix · ARM</b> <span class="traj">5% → 2% → 3%</span></li><li><b>Palo Alto Networks · ServiceNow · CrowdStrike</b> <span class="traj">– → 5% → 0%</span></li><li><b>Bending Spoons · Figma · Micro1</b> <span class="traj">– → 2% → 0%</span></li></ul>
+    </section>
     <section class="sec" style="border-bottom:none;">
       <div class="sec-eye">Computed, not written</div>
       <h2>What moved since the last memo</h2>
-      <ul class="memo-list"><li><b>New names:</b> new: Standard Chartered, Intercontinental Exchange, Grain Management</li><li><b>Narratives:</b> new: AT&amp;T · Verizon · T-Mobile; new: Morgan Stanley · JPMorgan · Citi; Samsung · TSMC · SK Hynix 1% → 7%; new: Palantir · AMD · Intel; new: Stripe · Goldman Sachs · Visa; new: PayPal · Instacart · Instinct AI; new: Cursor · Harvey · Decagon; Palo Alto Networks · ServiceNow · CrowdStrike 5% → 0%; faded: Goldman Sachs · PayPal · Morgan Stanley; faded: DeepSeek · CoreWeave · Nebius; faded: Shopify · Expedia · Reddit; faded: Eli Lilly · Silver · MicroStrategy; faded: Gold · Circle · ARK; faded: Uber · Waymo · Unitree; faded: Dell · Caterpillar · GE Vernova</li></ul>
-      <p class="memo-ev">Signals measure what your sources talk about and how they lean, not prices. Market briefs only; windows are counted in briefs.</p>
+      <ul class="memo-list"><li><b>New names:</b> new: Standard Chartered, Intercontinental Exchange, Grain Management</li><li>new: AT&amp;T · Verizon · T-Mobile (17%, 5 briefs)</li><li>new: Morgan Stanley · JPMorgan · Citi (20%, 6 briefs)</li><li>Samsung · TSMC · SK Hynix 1% → 7% (1 → 2 briefs)</li><li>new: Palantir · AMD · Intel (20%, 6 briefs)</li><li>new: Stripe · Goldman Sachs · Visa (10%, 3 briefs)</li><li>new: PayPal · Instacart · Instinct AI (3%, 1 briefs)</li><li>new: Cursor · Harvey · Decagon (3%, 1 briefs)</li><li>Palo Alto Networks · ServiceNow · CrowdStrike 5% → 0% (5 → 0 briefs)</li><li>faded: Goldman Sachs · PayPal · Morgan Stanley</li><li>faded: DeepSeek · CoreWeave · Nebius</li><li>faded: Shopify · Expedia · Reddit</li><li>faded: Eli Lilly · Silver · MicroStrategy</li><li>faded: Gold · Circle · ARK</li><li>faded: Uber · Waymo · Unitree</li><li>faded: Dell · Caterpillar · GE Vernova</li></ul><p class="memo-ev">Signals measure what your sources talk about and how they lean, not prices. Market briefs only; windows are counted in briefs.</p>
     </section>
   </div>
 </div>

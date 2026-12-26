@@ -188,7 +188,7 @@ RISKS = [
 ]
 
 HOT_TAKES = [
-    {"take": "Comparing AI chips to enriched uranium is lunacy — it's a lousy, illogical analogy.", "cite": "— Jensen Huang", "why": "A direct, blunt rejection of a specific analogy attributed to a named rival CEO (Dario Amodei), not a hedge."},
+    {"take": "Comparing AI to anything that you just mentioned is lunacy.", "cite": "— Jensen Huang", "why": "A direct, blunt rejection of a specific analogy attributed to a named rival CEO (Dario Amodei), not a hedge."},
     {"take": "The day that DeepSeek comes out on Huawei first, that is a horrible outcome for our nation.", "cite": "— Jensen Huang", "why": "A specific, falsifiable prediction about a named competitor lab and a named rival chipmaker."},
     {"take": "It's still okay to have regrets — I didn't deeply internalize that OpenAI and Anthropic needed multi-billion-dollar strategic backing no VC could provide. That was my miss.", "cite": "— Jensen Huang", "why": "A rare, specific admission of a strategic error by Nvidia's own CEO, on the record."},
     {"take": "I don't think the United States is a loser. Our industry is now a loser? That losing mindset makes no sense to me.", "cite": "— Jensen Huang", "why": "A pointed, personal dismissal of the premise behind export-control advocacy, not a neutral policy statement."},

@@ -10,7 +10,7 @@ META = {
 
 SNAPSHOT = [
     "Jordi Visser argues the 'AI midcycle slowdown' is over and markets are underpricing a coming repricing of consumer-agent plays (Apple, Meta) as compute demand shifts from coding agents to consumer agents.",
-    "Meta and xAI's cost/affordability announcements aren't really a price war, per Visser — they're revenue-strategy repositioning, since OpenAI and Anthropic already own the enterprise fight and models are commoditizing.",
+    "Meta and xAI's cost/affordability announcements aren't really a price war, per Visser — they're revenue-strategy repositioning, since OpenAI and Anthropic are at war over the enterprise side and models are commoditizing.",
     "The recent memory/semiconductor correction (Micron, Samsung, SK Hynix) is read as a leverage unwind across systematic, Korean, and ETF flows, not a fundamentals problem — Samsung is still on pace for record earnings.",
     "Bitcoin bottom thesis: first RSI divergence since the last cycle peak, AI capital rotation treated Bitcoin as a high-beta short alongside software names, and Visser expects a multi-year bull market once short covering gives way to a break above the 200-day moving average.",
     "Treasury Secretary Bessent's NY Economic Club speech is flagged as confirming the administration wants digital assets, tokenization, and stablecoins built into the new financial 'guardrails' — a structural tailwind layered on top of the technical bottom call.",
@@ -26,7 +26,7 @@ THEMES = [
         "badge": "High conviction",
         "status": "MIDCYCLE SLOWDOWN CALLED OVER",
         "title": "Not a price war: Meta and xAI's cost-cutting moves are revenue-strategy repositioning as consumer agents become the next compute step function",
-        "lead": "Visser reframes Meta's and xAI's affordability announcements as an admission that OpenAI and Anthropic already own the enterprise fight, and argues markets are about to reprice Apple and Meta as consumer agents — not coding agents — become the next major driver of compute demand.",
+        "lead": "Visser reframes Meta's and xAI's affordability announcements as choosing other revenue while OpenAI and Anthropic fight over the enterprise side, and argues markets are about to reprice Apple and Meta as consumer agents — not coding agents — become the next major driver of compute demand.",
         "bullets": [
             "Visser's framing: AI players split into two camps — OpenAI/Anthropic fighting for enterprise revenue, versus Meta/Apple/Google/Amazon focused on consumer agents, advertising, and personal AI assistants (plus a cloud-rental business in Amazon/Google/Microsoft's case).",
             "He expects query routing to cheaper/more efficient models based on task complexity to structurally lower compute costs over time, which he reads as the real driver behind Meta and xAI's cost messaging — not desperation.",
@@ -179,8 +179,8 @@ HOT_TAKES = [
      "cite": '— Jordi Visser', "why": 'A conditional, dated, falsifiable call tied to his own Fed view.'},
     {"take": 'Intelligence is not the same as oil. The only thing that slows down AI is the data centers, the gas turbines — the physical stuff that cannot be made quickly.',
      "cite": '— Jordi Visser', "why": "His rebuttal to the 'AI capex is the next fracking bust' comparison."},
-    {"take": 'OpenAI and Anthropic already own the enterprise fight.',
-     "cite": '— Jordi Visser', "why": "Reframes Meta's and xAI's affordability announcements as repositioning after a loss, not a price war."},
+    {"take": 'These models are just going to be commoditized.',
+     "cite": '— Jordi Visser', "why": "Reframes Meta's and xAI's affordability announcements as a choice of revenue source, not a price war."},
 ]
 
 OTHER_NEWS = []

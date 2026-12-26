@@ -170,7 +170,7 @@ RISKS = [
 HOT_TAKES = [
     {"take": "Are you so deranged that your customers believe you're never quitting, you're never leaving? That's the moat.",
      "cite": '— Jason', "why": "His answer to code and software both being commoditized: the founder's obsession is what's left to defend."},
-    {"take": 'Human logins to CRMs and ERPs are already obsolete now that agents can act on the underlying data directly.',
+    {"take": 'As far as humans interacting, logging in, taking actions, like getting more licenses, all this stuff, it is so dead in my view.',
      "cite": '— Josh Serota', "why": "The 'is software dead' position, argued on a show whose audience largely sells software."},
     {"take": 'Some have tried to frame distillation as harmful, but it is important to protect the principle that you can learn from anything you can observe.',
      "cite": '— Mark Zuckerberg, quoted on the show', "why": "The panel's counterpoint: Meta's own legal record runs against its manifesto."},

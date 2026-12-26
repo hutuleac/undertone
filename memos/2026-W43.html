@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
-<title>Weekly memo 2026-W43: AI infra gets louder while its credit gets questioned</title>
+<title>Weekly memo · 2026-W43: AI infra gets louder while its credit gets questioned</title>
 <style>
 :root{
-  --ink:#20231f; --muted:#6b6f66; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
   --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
 }
 *{box-sizing:border-box}
@@ -23,7 +23,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
   border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
 .backlink a:hover{color:var(--brand);border-color:var(--brand);}
-.hero h1{font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
   letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
 .byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
 .byline b{color:var(--ink);font-weight:600;}
@@ -38,6 +38,14 @@ section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
 .snap{list-style:none;margin:0;padding:0;}
 .snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
 .snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
 .theme{padding:36px 0;border-bottom:1px solid var(--line);}
 .theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
 .badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
@@ -91,14 +99,14 @@ i{font-style:italic;}
 .riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
 .riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
 .riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
-.riskbox .tag{font-size:11px;color:#8a8d81;margin-left:6px;}
-.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:10.5px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
-.theme-badgerow .ttag{font-size:11px;color:#8a8d81;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
 .riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
 .riskbox .ritem+.ritem{border-top:1px solid var(--line);}
 .riskcard.takecard::before{background:#6d4b9c;}
 .riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
-.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:#8a8d81;font-style:normal;white-space:nowrap;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
 .riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
 .gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
 .gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
@@ -112,7 +120,7 @@ html.dark{color-scheme:dark;}
 .theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
 .theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
 html.dark .theme-toggle .sun{display:block;}
-html.dark{--ink:#e6e2d6;--muted:#9c978a;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
 html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
 html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
 html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
@@ -125,8 +133,10 @@ html.dark .namechip .stance{color:#fff;}
 
 .memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
 .memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-ev a{color:var(--brand);text-underline-offset:3px;}
 .memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
 .memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -134,14 +144,14 @@ html.dark .namechip .stance{color:#fff;}
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
     <div class="backlink"><a href="../index.html#signals">&#8592; Signals</a></div>
-    <div class="kicker">Weekly memo &middot; 2026-W43</div>
+    <div class="kicker">Weekly memo · 2026-W43</div>
     <h1>AI infra gets louder while its credit gets questioned</h1>
-    <div class="byline">Covers briefs since <b>2026-10-15</b> &middot; signals window 2026-10-10 to 2026-10-19 (30 briefs)</div>
+    <div class="byline">26 new briefs &middot; since <b>2026-10-15</b> &middot; signals window 2026-10-10 to 2026-10-19 (30 briefs)</div>
   </header>
   <div class="inner">
     <section class="sec">
       <div class="sec-eye">The answer</div>
-      <h2>This week in one read</h2>
+      <h2>In one read</h2>
       <div class="card" style="margin-top:16px;"><p>The AI-infra cluster rose from 16% to 23% of briefs on rising sentiment (0.64 to 0.69), but the conversation moved to balance sheets: a CoreWeave default scare, hedge-fund leverage unwinding, and Hut 8 pitched as the debt-not-dilution alternative. Banks stayed in the conversation (9% to 13%) while their sentiment flipped hard negative (0.78 to -0.44). Crypto attention fell (20% to 13%) with sentiment unchanged, the classic quiet-bull setup.</p></div>
     </section>
     <section class="sec">
@@ -154,11 +164,15 @@ html.dark .namechip .stance{color:#fff;}
       <h2>Worth a closer look</h2>
       <ol class="memo-list"><li><b>CoreWeave credit vs. non-dilutive builders (Hut 8)</b> If the CDS scare spreads, the market should start separating AI-infra names by financing structure; Hut 8's case rests on one speaker who owns it.</li><li><b>Bank sentiment flip</b> Largest sentiment swing this week, but mostly one voice (Visser) plus rates; watch whether other channels pick up the agent-derating story.</li><li><b>Crypto attention trough</b> Falling share with unchanged bullish sentiment is a contrarian setup; Jackson's regime model is the dissent to track.</li><li><b>SemiAnalysis as a cited source</b> First new name in two briefs: a research shop whose compute forecasts (43 GW in 2027) are becoming the reference number.</li></ol>
     </section>
+    <section class="sec">
+      <div class="sec-eye">Computed, not written</div>
+      <h2>Trajectory, last 4 memos</h2>
+      <ul class="memo-list"><li><b>Palantir · AMD · Intel</b> · emerging <span class="traj">– → – → 20% → 23%</span></li><li><b>Morgan Stanley · JPMorgan · Citi</b> · emerging <span class="traj">– → – → 20% → 13%</span></li><li><b>AT&amp;T · Verizon · T-Mobile</b> · emerging <span class="traj">– → – → 17% → 7%</span></li><li><b>Micron · Goldman Sachs · Visa</b> · emerging <span class="traj">– → – → 10% → 10%</span></li><li><b>PayPal · Anduril · Instacart</b> · emerging <span class="traj">– → – → 3% → 7%</span></li><li><b>Robinhood · Ethereum · Coinbase</b> <span class="traj">21% → 16% → 17% → 13%</span></li><li><b>Bloom Energy · Lumentum · Cisco</b> <span class="traj">– → 3% → 3% → 3%</span></li><li><b>Dell · Caterpillar · GE Vernova</b> <span class="traj">2% → 1% → – → 3%</span></li><li><b>Marvell · Corning · Applied Optoelectronics</b> <span class="traj">– → 1% → 0% → 0%</span></li><li><b>Cursor · Harvey · Decagon</b> <span class="traj">– → – → 3% → 3%</span></li><li><b>BlackRock · KKR · QQQ</b> <span class="traj">– → 0% → 3% → 3%</span></li><li><b>Cerebras · Netflix · ARM</b> <span class="traj">5% → 2% → 3% → 3%</span></li><li><b>Bending Spoons · Figma · Micro1</b> <span class="traj">– → 2% → 0% → 0%</span></li></ul>
+    </section>
     <section class="sec" style="border-bottom:none;">
       <div class="sec-eye">Computed, not written</div>
       <h2>What moved since the last memo</h2>
-      <ul class="memo-list"><li><b>New names:</b> new: SemiAnalysis; dropped off: Standard Chartered, Intercontinental Exchange, Grain Management</li><li><b>Narratives:</b> Morgan Stanley · JPMorgan · Citi 20% → 13%; AT&amp;T · Verizon · T-Mobile 17% → 7%; now emerging: PayPal · Anduril · Instacart; new: Dell · Caterpillar · GE Vernova; faded: Samsung · TSMC · SK Hynix</li></ul>
-      <p class="memo-ev">Signals measure what your sources talk about and how they lean, not prices. Market briefs only; windows are counted in briefs.</p>
+      <ul class="memo-list"><li><b>New names:</b> new: SemiAnalysis; dropped off: Standard Chartered, Intercontinental Exchange, Grain Management</li><li>Morgan Stanley · JPMorgan · Citi 20% → 13% (6 → 4 briefs)</li><li>AT&amp;T · Verizon · T-Mobile 17% → 7% (5 → 2 briefs)</li><li>now emerging: PayPal · Anduril · Instacart</li><li>new: Dell · Caterpillar · GE Vernova (3%, 1 briefs)</li><li>faded: Samsung · TSMC · SK Hynix</li></ul><p class="memo-ev">Signals measure what your sources talk about and how they lean, not prices. Market briefs only; windows are counted in briefs.</p>
     </section>
   </div>
 </div>

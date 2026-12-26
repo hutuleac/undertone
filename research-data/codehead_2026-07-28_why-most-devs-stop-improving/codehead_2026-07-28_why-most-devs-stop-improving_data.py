@@ -101,7 +101,7 @@ HOT_TAKES = [
      "cite": '— CodeHead', "why": 'Makes stagnation a structural incentive problem rather than a personal failing.'},
     {"take": "What changed is that it's a choice now instead of a hiding spot.",
      "cite": '— CodeHead', "why": 'Admits his years-long refusal to touch React or Go was fear of looking like a beginner, not principle.'},
-    {"take": "The senior dev solving every problem exactly as they did in year one is correctly reading their company's incentives.",
+    {"take": "Companies promote based on tenure far more often than they promote based on range or curiosity.",
      "cite": '— CodeHead', "why": "The video's sharpest claim, and the least flattering to the companies employing those devs."},
 ]
 
