@@ -1,0 +1,250 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "The Only 31 Minutes You Need To Take Back Control Of Your Life | Rick Rubin Motivation",
+  "channel": "Aerondight",
+  "speakers": "Rick Rubin (guest), with an unnamed doctor and podcast host",
+  "date": "2026-12-22",
+  "video_url": "https://www.youtube.com/watch?v=4yUn8DoJfwY",
+  "thread_line": "5 threads · you first, then outward · criticism without the person · the audience comes last · how little we know · depression, sauna and ice",
+  "category": "life",
+  "region": ""
+ },
+ "snapshot": [
+  "Rick Rubin talks with a doctor who hosts a podcast, about changing your life, working with artists and getting through depression.",
+  "Look after yourself first, then family, then the neighbourhood. You can't start with the planet.",
+  "Criticism works when you both look at the thing, not at each other.",
+  "The audience comes last because it wants the best you can make.",
+  "Johnny Cash's first album with Rubin was the living-room demo, not the studio version.",
+  "Rubin has had two bouts of depression. Sunlight, a new schedule, food and training helped."
+ ],
+ "themes": [
+  {
+   "id": "small-circles",
+   "tags": [
+    "mindset",
+    "relationships",
+    "career"
+   ],
+   "color": "green",
+   "badge": "Principle",
+   "status": "YOUR OWN MASK FIRST",
+   "title": "You have more choices than your story allows",
+   "lead": "If work or a relationship brings no joy, change it. Going through the motions helps nobody.",
+   "bullets": [
+    "Someone else might do your job with passion.",
+    "To help the world, begin small: yourself, family, neighbourhood, town.",
+    "**Metta meditation** works the same way: a year of wishing yourself well, a year for your family, and by the fifth year the planet.",
+    "Many of us repeat yesterday. Living artfully means making each choice count, also with partners and children.",
+    "The question isn't whether you're Da Vinci, but whether you're better than yesterday."
+   ],
+   "quote": {
+    "text": "If you want to save the world, save yourself",
+    "cite": "— Rick Rubin"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "not-personal",
+   "tags": [
+    "relationships",
+    "career"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "THESE LYRICS, NOT YOUR LYRICS",
+   "title": "Put the work on the table and criticise it together",
+   "lead": "It's how to be honest with someone 20,000 people cheer for every night.",
+   "bullets": [
+    "Your words aren't good enough is an attack. Can we make these lyrics better is teamwork.",
+    "Be specific and talk about something outside you both. A model on the table is easier to discuss than an idea in the air.",
+    "Listen well and people tell you who they are and what they want, right after saying they don't know.",
+    "When you're too close to your work, ask someone what it makes them feel. If it's the opposite of what you meant, change it.",
+    "The same goes for how you talk to yourself. Athletes taught Rubin to replace I can't with I haven't done it yet."
+   ],
+   "quote": {
+    "text": "we're working together for the best thing to occur",
+    "cite": "— Rick Rubin"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "audience-last",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "amber",
+   "badge": "Counterintuitive take",
+   "status": "IN SERVICE TO THE AUDIENCE",
+   "title": "The audience comes last, for its own good",
+   "lead": "Making something for others waters it down.",
+   "bullets": [
+    "Music began as a hobby. The only hope was to sell enough to make the next record.",
+    "**Linkin Park** had outgrown their style. Rubin encouraged them to make what interested them. It split the fans and gave the band a longer future.",
+    "Radiohead's Kid A disappointed Rubin at first too, and is now a favourite.",
+    "Keep the first fragment that excited you and compare. If the finished work isn't at least as good, the effort was wasted.",
+    "With **Johnny Cash**, the songs played on a guitar in the living room beat every studio version, so the demo became the album.",
+    "More hours don't mean better. You can go past the best version."
+   ],
+   "quote": {
+    "text": "In service to the audience, they have to come last.",
+    "cite": "— Rick Rubin"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "not-knowing",
+   "tags": [
+    "mindset",
+    "health"
+   ],
+   "color": "amber",
+   "badge": "Counterintuitive take",
+   "status": "EMBRACE HOW LITTLE WE KNOW",
+   "title": "Rules give you an average result",
+   "lead": "A rule can be useful, but it's there to be tested.",
+   "bullets": [
+    "A brain surgeon friend removed a tumour next to the speech area while the patient kept talking. The patient still spoke past the point the textbook called the limit, so the surgeon went on.",
+    "Asked how much of medical teaching is right, the surgeon said maybe half.",
+    "Rubin doesn't like hearing you're right, because then someone else is wrong.",
+    "Limits you choose for one project are different: they give it a shape.",
+    "Stuck in old patterns? Try another instrument, another tuning, someone else's beat. Failed tries teach too."
+   ],
+   "quote": {
+    "text": "I'm not sure that average is anything to aspire to.",
+    "cite": "— Rick Rubin"
+   },
+   "watch": "The surgery is a friend's story, retold by Rubin.",
+   "names": null
+  },
+  {
+   "id": "depression",
+   "tags": [
+    "health",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Personal story",
+   "status": "BEFORE AND AFTER",
+   "title": "Depression made Rubin more grounded",
+   "lead": "One harmless comment touched something never touched before, and it lasted a long time.",
+   "bullets": [
+    "It felt like dying and had nothing to do with outside events. That is what separates it from ordinary difficulties: hopelessness without a reason.",
+    "Before, nothing seemed to touch Rubin, and other people's problems were hard to understand. Empathy came afterwards.",
+    "There was a second, milder bout, and none since changing schedule, sunlight and diet.",
+    "Four rounds of very hot sauna and very cold water bring the best mood of Rubin's life. Worries disappear in the heat.",
+    "Rubin once weighed about 100 pounds more and hardly moved, until athletes offered to train together."
+   ],
+   "quote": {
+    "text": "nothing else in your life will be a challenge",
+    "cite": "— Rick Rubin"
+   },
+   "watch": "This is one person's experience; sauna and ice came long after the first depression.",
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "title": "Replace I can't with I haven't done it yet for a week.",
+   "tag": "Mindset"
+  },
+  {
+   "title": "In your next feedback talk, put the work between you and say this, not your.",
+   "tag": "Relationships"
+  },
+  {
+   "title": "Save the first version that excited you and compare before you finish.",
+   "tag": "Creativity"
+  },
+  {
+   "title": "If you're stuck, change the tool before you change the goal.",
+   "tag": "Creativity"
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "the audience comes last",
+   "cite": "— Rick Rubin",
+   "why": "",
+   "theme": "audience-last"
+  },
+  {
+   "take": "You may run out of energy, but not creativity.",
+   "cite": "— Rick Rubin",
+   "why": "",
+   "theme": "not-knowing"
+  },
+  {
+   "take": "I don't want to be right. I just want to know.",
+   "cite": "— Rick Rubin",
+   "why": "",
+   "theme": "not-knowing"
+  }
+ ],
+ "claims": [],
+ "relations": [],
+ "other_news": [
+  {
+   "icon": "🎸",
+   "title": "The host, who wants to write songs after five books, is told to treat it as a hobby and expect to find a voice around the fifth album.",
+   "tag": "Creativity"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Metta meditation",
+   "def": "Repeating wishes of kindness, first for yourself and later for wider circles of people."
+  },
+  {
+   "term": "Nu metal",
+   "def": "A style from around 2000 that mixes metal with rap."
+  }
+ ],
+ "playbook": [
+  {
+   "name": "Criticise work without hurting the person",
+   "when": "before any feedback talk",
+   "steps": [
+    "Put the work where you can both see it.",
+    "Say what it makes you feel, not whether it is good.",
+    "Be specific: this line, this part.",
+    "Ask whether that is what they meant.",
+    "Look for the improvement together."
+   ]
+  },
+  {
+   "name": "Break an old pattern",
+   "when": "when everything you make sounds the same",
+   "steps": [
+    "List how you usually start.",
+    "Change one tool: instrument, place or format.",
+    "Try several, including ones that will fail.",
+    "Keep what surprised you."
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Kid A, by Radiohead",
+   "by": "Rick Rubin",
+   "note": "An album that disappointed at first and became a favourite."
+  },
+  {
+   "kind": "person",
+   "name": "Johnny Cash",
+   "by": "Rick Rubin",
+   "note": "The living-room demos became the first album they made together."
+  },
+  {
+   "kind": "person",
+   "name": "Linkin Park",
+   "by": "Rick Rubin",
+   "note": "Changed direction, lost some fans and gained a longer career."
+  }
+ ]
+}
