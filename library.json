@@ -47796,6 +47796,37 @@
    ]
   },
   {
+   "html": "eric-jorgenson_2026-01-29_naval-ravikant-s-biggest-interview.html",
+   "title": "Naval Ravikant's Biggest Interview",
+   "channel": "Eric Jorgenson",
+   "date": "2026-01-29",
+   "speakers": "Naval Ravikant (guest), Eric Jorgenson (host, author of The Almanack of Naval Ravikant)",
+   "thread_line": "13 threads · Naval Ravikant on wealth as knowledge · judgment and taste · AI and software engineers · his Impossible Computer Company · peace over happiness · enlightenment · relationships · heresies",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "career",
+    "consumer",
+    "family",
+    "health",
+    "mindset",
+    "policy",
+    "relationships",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "impossible-computer-company",
+     "ticker": null,
+     "display": "Impossible Computer Company",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "beyond-coding_2026-01-21_google-aws-veteran-what-top-tier-software-architects-do-differently.html",
    "title": "Google & AWS Veteran: What Top Tier Software Architects Do Differently",
    "channel": "Beyond Coding",
