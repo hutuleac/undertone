@@ -296,7 +296,7 @@ def _page(kicker, title, byline, sections):
 <body>
 <div class="page">
   <header class="hero">
-    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    {g.THEME_BTN}
     <div class="backlink"><a href="../index.html#signals">&#8592; Signals</a></div>
     <div class="kicker">{esc(kicker)}</div>
     <h1>{esc(title)}</h1>

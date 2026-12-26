@@ -82,6 +82,12 @@ def link(r, up="../"):
     return f'{up}{r["html"]}' + (f'#{r["theme_id"]}' if r["theme_id"] else "")
 
 
+def more_btn(n):
+    """Reveals the hidden rows of the list right before it."""
+    return (f'<button class="more" onclick="this.previousElementSibling.querySelectorAll(\'[hidden]\').forEach(e=>e.hidden=false);this.remove()">'
+            f'Show {n} more</button>') if n > 0 else ""
+
+
 def chart(rows, now, esc):
     start = now - dt.timedelta(days=DAYS)
     x = lambda d: round(100 * (dt.date.fromisoformat(d) - start).days / DAYS, 2)
@@ -102,8 +108,7 @@ def chart(rows, now, esc):
             + (f' <small>{esc(note)}</small>' if note else "") + f'</div><div class="track">{dots}</div>'
             f'<div class="now"><span class="st s{last["side"] + 1}">{esc(word(last))}</span> '
             f'<a href="{esc(link(last))}">{esc(last["date"])}</a><p>{esc(last["blurb"])}</p></div></li>')
-    more = (f'<button class="more" onclick="this.previousElementSibling.querySelectorAll(\'[hidden]\').forEach(e=>e.hidden=false);this.remove()">'
-            f'Show {len(rows) - ROWS} more</button>') if len(rows) > ROWS else ""
+    more = more_btn(len(rows) - ROWS)
     return (f'<ul class="pos"><li class="axis" aria-hidden="true"><div class="who"></div><div class="track">{"".join(months)}</div>'
             f'<div class="now"></div></li>{"".join(out)}</ul>{more}')
 
@@ -155,16 +160,16 @@ def quotes(db, where, args, esc):
     return "".join(out)
 
 
-def lead_items(rows, esc):
+def lead_items(rows, esc, shown=None):
     import generate as g
     out = []
-    for r in rows:
+    for i, r in enumerate(rows):
         who = r["who"] or f'A speaker on {r["channel"]}'
         tie = {"knows_of": "describes it", "works_with": "works with it", "board": "is on the board"}.get(r["tie"], r["tie"] or "mentions it")
         t = r["t_sec"]
         at = (f' <a class="play" href="https://www.youtube.com/watch?v={esc(r["brief_id"])}&amp;t={max(0, t - 2)}s" target="_blank" '
               f'rel="noopener">&#9654; {t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}</a>') if t is not None else ""
-        out.append(f'<li><b>{g.lead_name(r)}</b><p>{esc(r["what"] or "")}</p><small>{esc(who)} {esc(tie)}, '
+        out.append(f'<li{" hidden" if shown and i >= shown else ""}><b>{g.lead_name(r)}</b><p>{esc(r["what"] or "")}</p><small>{esc(who)} {esc(tie)}, '
                    f'<a href="{esc(link(r))}">{esc(r["date"])}</a>{at}</small></li>')
     return "".join(out)
 
@@ -222,7 +227,15 @@ CSS = """
 .ties small{display:inline;}
 .key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
 .more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
-@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}
+/* phone: a track keeps only the lanes it uses, and one dot says nothing the date below doesn't */
+.pos li:not(.axis) .track{height:44px;}
+.pos li:not(.axis) .track:not(:has(.s0)){height:32px;background-position:0 78%;}.track:not(:has(.s0)) .s2{top:22%;}.track:not(:has(.s0)) .s1{top:78%;}
+.pos li:not(.axis) .track:not(:has(.s2)){height:32px;background-position:0 22%;}.track:not(:has(.s2)) .s1{top:22%;}.track:not(:has(.s2)) .s0{top:78%;}
+.pos li:not(.axis) .track:not(:has(.s0,.s1)),.pos li:not(.axis) .track:not(:has(.s0,.s2)),.pos li:not(.axis) .track:not(:has(.s1,.s2)){height:18px;background-position:0 50%;}
+.track:not(:has(.s0,.s1)) .d,.track:not(:has(.s0,.s2)) .d,.track:not(:has(.s1,.s2)) .d{top:50%;}
+.pos li:not(.axis) .track:not(:has(.d~.d)){display:none;}
+.dl a,.now a{padding:8px 0;}}
 """
 
 
@@ -332,7 +345,7 @@ def leads_page(db):
     rows = leads(db, "1", ())
     named = [r for r in rows if r["name"]]
     hidden = [r for r in rows if not r["name"]]
-    dl = lambda rs: f'<ul class="dl">{lead_items(rs, g.esc)}</ul>'
+    dl = lambda rs: f'<ul class="dl">{lead_items(rs, g.esc, 20)}</ul>{more_btn(len(rs) - 20)}'
     return write("leads", memo._page(
         "Off the radar", "Stakes and unnamed companies",
         "Companies speakers say they back, and ones they describe without naming. Names in quotation marks are caption spellings, not confirmed.",

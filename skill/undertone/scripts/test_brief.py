@@ -41,4 +41,7 @@ assert hidden("Arm's chips slip", ("Arm (ARM)", "OWNS")) == [], "a possessive co
 assert hidden("Farmers slip", ("Arm (ARM)", "OWNS")) == ["a: Arm (ARM)"], "whole words only"
 assert hidden("Google slips", ("Alphabet (GOOGL)", "OWNS"), ("Arm (ARM)", "OWNS")) == [], "one held company in view is enough"
 assert hidden("Chips slip", ("Arm (ARM)", "POSITIVE VIEW")) == [], "views are not positions"
+assert g.topics("3 threads · rates · gold") == "rates · gold" and g.topics(None) == ""
+import dossier
+assert dossier.more_btn(0) == "" and "Show 5 more" in dossier.more_btn(5)
 print("brief ok")

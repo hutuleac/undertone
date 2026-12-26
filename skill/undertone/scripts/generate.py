@@ -307,6 +307,9 @@ html.dark .namechip .stance{color:#fff;}
   .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
   .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
   .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:11.5px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:12.5px;}
 }
 @media screen and (max-width:640px){
   .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
@@ -450,7 +453,10 @@ td.idx-thread span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:v
 mark{background:#f3dcb0;color:inherit;border-radius:2px;padding:0 1px;}
 html.dark mark{background:#5c4422;}
 @media (max-width:640px){
-  .grp summary{flex-wrap:wrap;}
+  .grp summary{flex-wrap:wrap;position:relative;padding-left:34px;}
+  .grp summary::before{position:absolute;left:14px;top:19px;}
+  .hitrow{display:block;}.htype{display:inline-block;margin:0 0 7px;}
+  .idx-title a,.hit-meta a{padding-top:7px;padding-bottom:7px;border-bottom:none;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;}
   .grp summary .cnt{white-space:normal;}
   table.idx,table.idx tbody{display:block;}
   table.idx thead{display:none;}
@@ -489,10 +495,14 @@ def social_meta(title, desc):
             f'<meta property="og:image" content="{SITE_URL}og.png">\n<meta name="twitter:card" content="summary_large_image">')
 
 
+def topics(line):
+    """A thread_line without its count: "6 threads · rates · gold" -> "rates · gold"."""
+    return re.sub(r"^\d+ threads?\s*[·:—]?\s*", "", line or "")
+
+
 def describe(meta):
     """Search/share description: the topics first, the thread count dropped, the channel last."""
-    topics = re.sub(r"^\d+ threads?\s*[·:—]?\s*", "", meta.get("thread_line") or "")
-    return " · ".join(x for x in (topics, meta["channel"]) if x)
+    return " · ".join(x for x in (topics(meta.get("thread_line")), meta["channel"]) if x)
 
 
 def slugify(s):
@@ -564,6 +574,7 @@ addEventListener('hashchange',hash);hash();
 })();"""
 
 
+THEME_BTN = '<button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>'
 DISCLAIMER = '<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>'
 
 
@@ -823,7 +834,7 @@ def build_html(data):
 <body>
 <div class="page brief">
   <header class="hero">
-    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    {THEME_BTN}
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
     <div class="kicker">A YouTube Research Brief</div>
     <h1>{esc(META['title'])}</h1>
@@ -1161,7 +1172,7 @@ def _render_chrono_view(briefs):
         f'<td class="idx-date">{esc(b["date"])}{_cat_mark(b)}</td>'
         f'<td class="idx-channel" title="{esc(b["channel"])}">{esc(b["channel"])}</td>'
         f'<td class="idx-title"><a href="{esc(b["html"])}">{esc(b["title"])}</a></td>'
-        f'<td class="idx-thread"><span title="{esc(b["thread_line"])}">{esc(b["thread_line"])}</span></td></tr>'
+        f'<td class="idx-thread"><span title="{esc(b["thread_line"])}">{esc(topics(b["thread_line"]) or b["thread_line"])}</span></td></tr>'
         for b in briefs
     ) or '<tr><td colspan="4" class="empty">No briefs found yet.</td></tr>'
     return f"""<table class="idx">
@@ -1186,7 +1197,7 @@ def _render_channel_view(briefs):
         rows = "".join(
             f'<li{_cat_attrs(b)} data-row="{_search_blob(channel, b["title"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))}"><span class="idx-date">{esc(b["date"])}</span> {_cat_mark(b)} '
             f'<a href="{esc(b["html"])}">{esc(b["title"])}</a> '
-            f'<span class="idx-thread">{esc(b["thread_line"])}</span></li>'
+            f'<span class="idx-thread">{esc(topics(b["thread_line"]) or b["thread_line"])}</span></li>'
             for b in items
         )
         out.append(

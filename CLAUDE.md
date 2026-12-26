@@ -64,7 +64,8 @@ Key things baked into the current skill that aren't obvious from a first read:
 - **Phone layout (Dec 2026):** up to 640px a brief shows each theme as title + lead, with details, relationships and
   glossary behind a tap (`fold_btn`, `FOLD_JS`, one media block in `CSS`). Everything stays in the HTML and is open on
   desktop, in print and without JS. Test: `test_brief.py`. So title + lead must stand alone: `check_quotes.py` prints
-  `lead (info only)` when a held, bought or sold company is missing from title, lead and status. `thread_line` topics open the Google/share description (`describe`). Not built: a sticky theme bar with reading progress.
+  `lead (info only)` when a held, bought or sold company is missing from title, lead and status. `thread_line` topics open the Google/share description (`describe`).
+  Dossier tracks on phones keep only the lanes in use and hide single dots (CSS in `dossier.py`). Not built: a sticky theme bar with reading progress.
 - **Channel names feed brief slugs.** Never rename `channel` in a data file to merge channels — it
   creates duplicate briefs. Merge display names via `CHANNEL_ALIASES` in `generate.py` and add the
   speaker string as an alias in `kb/entities.json`.
