@@ -156,6 +156,9 @@ Key things baked into the current skill that aren't obvious from a first read:
 - **NEXT, 2026-12-27: scheduled memo routine** (approved, not created yet). User creates it in claude.ai >
   Claude Code, then we run it once as a test and check the result. Fridays 07:00 UTC, prompt = "Follow
   skill/yt-stocks-brain/ref/scheduled-memo.md". Creating it needs a claude.ai cloud environment with push access to this repo.
+- **From Mon 2026-12-28: weekly memo** for the week ending 2026-12-27 (includes the 15 briefs
+  added on 12-26). If the routine above isn't running yet, write it by hand: `ref/weekly-memo.md`. The December
+  monthly memo follows in January.
 - **Claim outcomes:** `kb/claim_outcomes.json` exists but stays empty by design (direction over
   precision). Only fill it if the user asks for speaker track records.
 - **Fixing a brief after the root data file is deleted:** edit
