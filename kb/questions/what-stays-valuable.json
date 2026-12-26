@@ -16,7 +16,8 @@
     "Jonathan Chen": "oOpF0ZXSXuk#deskilling-future",
     "Andrew Ng": "o-wv_szZ0V0#ai-bad-for-learning-learnvector",
     "Marissa Mayer": "wUjO8qWBHeg#ai-bigger",
-    "CodeHead": "8hLMqx-KS8w#ai-dependency-atrophy"
+    "CodeHead": "8hLMqx-KS8w#ai-dependency-atrophy",
+    "Naval Ravikant": "3TafDme-GCc#ai-leverage"
    },
    "quote": {
     "q": "human creativity without strong foundations is an oxymoron",
@@ -156,10 +157,11 @@
    },
    "b": {
     "h": "Not the part that matters",
-    "text": "Mollick calls mapping your own thinking into a workflow \"kind of made up\": delegate as you would to a team. Ng says people hold years of context that never reaches the AI.",
+    "text": "Mollick calls mapping your own thinking into a workflow \"kind of made up\": delegate as you would to a team. Ng says people hold years of context that never reaches the AI. Ravikant says the best judgment can no longer be explained, and then it is taste.",
     "who": {
      "Ethan Mollick": "sHHYVvG_C4Q#managing-agents",
-     "Andrew Ng": "o-wv_szZ0V0#human-context-advantage"
+     "Andrew Ng": "o-wv_szZ0V0#human-context-advantage",
+     "Naval Ravikant": "3TafDme-GCc#judgment-taste"
     }
    },
    "reading": "The yes side works where decisions repeat and you can see how they turned out. Judgment you use often and can score is the most exposed; one-off calls with hidden context are the least."
