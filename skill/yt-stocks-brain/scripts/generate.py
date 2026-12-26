@@ -1450,7 +1450,7 @@ def build_index():
     question_matches = question.candidates(con)
     con.close()
     memos = [(f'{m.get("week") or m["month"]} · {m.get("title") or "memo"}', p[:-5] + ".html")
-             for m, p in ((json.load(open(p, encoding="utf-8")), p) for p in memo.month_paths() + memo.memo_paths())
+             for m, p in ((json.load(open(p, encoding="utf-8")), p) for p in memo.newest_first())
              if os.path.exists(p[:-5] + ".html")]
 
     n_cat = {c: sum(b["category"] == c for b in briefs) for c in CATS}

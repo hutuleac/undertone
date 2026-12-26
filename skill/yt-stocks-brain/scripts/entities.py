@@ -95,7 +95,8 @@ class Registry:
                 self._warn(f"alias '{a}' claimed by both '{other}' and '{key}' in {self.path}")
         if e.get("ticker"):
             other = self.ticker.setdefault(e["ticker"], key)
-            if other != key:
+            # a coin and a listed company can really share a symbol (Stacks / Seagate, both STX)
+            if other != key and (self.ents[other].get("kind") == "crypto") == (e.get("kind") == "crypto"):
                 self._warn(f"ticker {e['ticker']} on both '{other}' and '{key}' in {self.path}")
 
     def _learn(self, key, raw):
@@ -209,6 +210,12 @@ def _selftest():
                "anthropic": {"name": "Anthropic", "ticker": None, "kind": "company", "aliases": []},
                "david-sacks": {"name": "David Sacks", "ticker": None, "kind": "person", "aliases": ["sacks"]}},
               open(p, "w"))
+    co, coin = ({"name": n, "ticker": "STX", "kind": k, "aliases": []} for n, k in (("Seagate", "company"), ("Stacks", "crypto")))
+    for other, warns in ((coin, 0), ({**coin, "kind": "company"}, 1)):
+        pair = os.path.join(os.path.dirname(p), "pair.json")
+        with open(pair, "w") as f:
+            json.dump({"seagate": co, "stacks": other}, f)
+        assert len(Registry(pair).warnings) == warns, "a coin may share a company's ticker, two companies may not"
     r = Registry(p)
     assert r.resolve("NVIDIA") == r.resolve("Nvidia (comparison)") == "nvidia"
     assert r.resolve("Meta Platforms (META)") == "meta"

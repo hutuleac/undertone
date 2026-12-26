@@ -18,6 +18,7 @@ import os
 import re
 import sqlite3
 import sys
+import tempfile
 
 import signals
 from build_kb import DB_PATH
@@ -49,6 +50,11 @@ def month_paths():
     """Monthly memo JSON paths, newest first."""
     return sorted((p for p in glob.glob(os.path.join(MEMO_DIR, "*.json"))
                    if MONTH_RE.match(os.path.basename(p)[:-5])), reverse=True)
+
+
+def newest_first():
+    """Every memo path, weekly and monthly, latest written first (weekly first on the same day)."""
+    return sorted(memo_paths() + month_paths(), key=lambda p: (_load(p)["date"], "-W" in os.path.basename(p)), reverse=True)
 
 
 def is_due(today=None):
@@ -137,7 +143,10 @@ def _covered(week):
 
 
 def followup(prev, html_ids, db):
-    """Previous memo's watch items with `entities` -> how often they came up in these briefs."""
+    """Previous memo's watch items with `entities` -> how often they came up in these briefs.
+    Counted over market briefs: life and dev briefs rarely name companies and would dilute the share."""
+    marks = ",".join("?" * len(html_ids)) or "NULL"
+    html_ids = [r[0] for r in db.execute(f"SELECT html FROM briefs WHERE category = 'market' AND html IN ({marks})", html_ids)]
     out = []
     for w in (prev or {}).get("watch", []):
         keys = w.get("entities") or []
@@ -148,7 +157,7 @@ def followup(prev, html_ids, db):
         rows = db.execute(q, [*keys, *html_ids]).fetchall()
         net = signals._net([signals.direction(s, c) for _, s, c in rows])
         n = len({r[0] for r in rows})
-        out.append(f'{w["title"]}: {n} of {len(html_ids)} new briefs'
+        out.append(f'{w["title"]}: {n} of {len(html_ids)} new market briefs'
                    + (f', sentiment {signals.sent_label(net)}' if n and net is not None else ""))
     return out
 
@@ -278,6 +287,7 @@ def _page(kicker, title, byline, sections):
 <style>{g.CSS}
 .memo-h{{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}}
 .memo-ev{{font-size:13px;color:var(--muted);margin:10px 0 0;}}
+.memo-ev a{{color:var(--brand);text-underline-offset:3px;}}
 .memo-list{{margin:16px 0 0;padding-left:20px;line-height:1.6;}}
 .memo-list li{{margin-bottom:8px;}}
 .traj{{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}}
@@ -396,6 +406,19 @@ def _selftest():
     assert a["narratives"][0]["label"] == "pq story" and "label" not in a["narratives"][1]
     assert trajectory([b], a)[0] == ("pq story", ["21%", "30%"], False)
     assert trajectory([b], a)[1] == ("S · T · U", ["–", "9%"], False)
+    db = sqlite3.connect(":memory:")
+    db.executescript("""CREATE TABLE briefs (id, html, category); CREATE TABLE mentions (brief_id, entity_key, stance, conviction);
+        INSERT INTO briefs VALUES (1, 'a', 'market'), (2, 'b', 'market'), (3, 'c', 'life');
+        INSERT INTO mentions VALUES (1, 'x', NULL, NULL), (3, 'x', NULL, NULL);""")
+    fu = followup({"watch": [{"title": "X", "entities": ["x"]}]}, ["a", "b", "c"], db)
+    assert fu[0].startswith("X: 1 of 2 new market briefs"), fu
+    global MEMO_DIR
+    keep, MEMO_DIR = MEMO_DIR, tempfile.mkdtemp()
+    for k, d in (("2026-11", "2026-12-01"), ("2026-W52", "2026-12-22"), ("2026-W53", "2026-12-26"), ("2026-12", "2027-01-04"), ("2027-W01", "2027-01-04")):
+        with open(os.path.join(MEMO_DIR, f"{k}.json"), "w") as f:
+            json.dump({"date": d}, f)
+    assert [os.path.basename(p)[:-5] for p in newest_first()] == ["2027-W01", "2026-12", "2026-W53", "2026-W52", "2026-11"]
+    MEMO_DIR = keep
     assert week_key(dt.date(2026, 10, 3)) == "2026-W40"
     assert last_month(dt.date(2026, 1, 15)) == "2025-12"
     print("memo selftest ok")

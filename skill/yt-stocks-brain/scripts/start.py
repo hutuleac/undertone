@@ -4,6 +4,7 @@ start.py — one call from URL to cleaned transcript.
 
     python3 start.py <url|video_id> [outdir]      # outdir defaults to cwd (use the scratchpad)
 
+0. Fast-forwards the repo from GitHub (warns and goes on if it can't).
 1. Duplicate check: exits 3 if research-data/ already holds this video id.
 2. Metadata via yt-dlp --print (title|channel|date), best effort.
 3. Transcript: yt-dlp auto-captions, falling back to fetch_transcript_api.py on 429 / failure.
@@ -40,6 +41,11 @@ def main():
     vid = video_id(sys.argv[1])
     out = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else os.getcwd()
     os.makedirs(out, exist_ok=True)
+
+    # the scheduled memo routine pushes to main; start from its commit or the brief's push is refused
+    pull = run(["git", "-C", REPO, "pull", "--ff-only", "-q"])
+    if pull.returncode:
+        print("warning: repo not synced with GitHub:", pull.stderr.strip().split("\n")[-1])
 
     hit = glob.glob(os.path.join(REPO, "research-data", "*", "*.json"))
     for f in hit:

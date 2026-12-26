@@ -272,7 +272,8 @@ def render(data, memos=()):
                f'with the {w["prior_briefs"]} before them. It shows attention and lean, not price action.</p></details>')
     hubs = data.get("hubs", [])
     if hubs:
-        out.append(f'<p class="sig-note" data-search="{esc(" ".join(f"{n} {t or ''}" for n, t in hubs).lower())}">'
+        hub_search = " ".join(f"{n} {t or ''}" for n, t in hubs).lower()
+        out.append(f'<p class="sig-note" data-search="{esc(hub_search)}">'
                    f'Named in most briefs, so not clustered: {esc(", ".join(n for n, _ in hubs))}. '
                    'Find their briefs under Briefs or Companies.</p>')
     out.append(section("Emerging narratives", f"Taking a growing share of recent briefs, not yet mainstream "

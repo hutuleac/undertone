@@ -156,15 +156,15 @@ Key things baked into the current skill that aren't obvious from a first read:
 - **NEXT, 2026-12-27: scheduled memo routine** (approved, not created yet). User creates it in claude.ai >
   Claude Code, then we run it once as a test and check the result. Fridays 07:00 UTC, prompt = "Follow
   skill/yt-stocks-brain/ref/scheduled-memo.md". Creating it needs a claude.ai cloud environment with push access to this repo.
-- **Weekly memo W53 was written early, on Sat 2026-12-26** (covers all briefs up to then). Next weekly memo is
-  due in W01 (from Mon 2027-01-04), with the December monthly memo. By hand if the routine isn't running: `ref/weekly-memo.md`.
+- **Weekly memo W53 was written early, on Sat 2026-12-26** (covers all briefs up to then). Next: the December
+  monthly memo is due from Fri 2027-01-01, the next weekly in W01 (from Mon 2027-01-04). By hand if the routine isn't running: `ref/weekly-memo.md`.
 - **Claim outcomes:** `kb/claim_outcomes.json` exists but stays empty by design (direction over
   precision). Only fill it if the user asks for speaker track records.
 - **Fixing a brief after the root data file is deleted:** edit
   `research-data/<slug>/<slug>_data.py` in place and run `generate.py` against that path.
 
 ## Sibling repo
-**YT-Lessons** (`~/Projects/OpenCode/YT-Lessons`, remote `hutuleac/YT-Lessons`) turns short-form
+**YT-Lessons** (`~/Projects/YT-Lessons`, remote `hutuleac/YT-Lessons`) turns short-form
 video into teaching lessons via the **youtube-lessons** skill. Different artifact — a brief is for
 recall, a lesson is for comprehension. Short-form content goes there, not here; don't force a
 300-word short through this repo's theme structure.
