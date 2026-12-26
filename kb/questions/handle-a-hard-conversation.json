@@ -1,0 +1,262 @@
+{
+ "title": "How do you handle a hard conversation?",
+ "answer_h": "Calm first, listen first, soon",
+ "answer": [
+  "Get yourself calm, then say their side out loud until they agree you've got it. Only then talk about the problem, and say what you see and want rather than what's wrong with them.",
+  "Don't wait for a perfect moment. The argument does less damage than the weeks of distance around it."
+ ],
+ "agree": [
+  {
+   "h": "Make them feel heard before you solve anything",
+   "text": "People can't work on a problem with you while they're still trying to be understood. Saying their view out loud doesn't mean you agree.",
+   "who": {
+    "Chris Voss": "oP-pm2zv1ms#feeling-heard",
+    "Annie Lalla": "oP-pm2zv1ms#under-the-fight",
+    "Joe Hudson": "bi23y0x-MhA#hard-conversations-self-talk"
+   },
+   "quote": {
+    "q": "you can never problem solve until people feel heard",
+    "who": "Chris Voss",
+    "ref": "oP-pm2zv1ms#feeling-heard"
+   }
+  },
+  {
+   "h": "Calm yourself first",
+   "text": "You can't control what they say. You can control your breath, your voice and what you rehearsed beforehand.",
+   "who": {
+    "Jefferson Fisher": "oP-pm2zv1ms#staying-calm",
+    "Chris Voss": "oP-pm2zv1ms#staying-calm",
+    "Joe Hudson": "bi23y0x-MhA#hard-conversations-self-talk"
+   },
+   "quote": {
+    "q": "make the first word your breath",
+    "who": "Jefferson Fisher",
+    "ref": "oP-pm2zv1ms#staying-calm"
+   }
+  },
+  {
+   "h": "Say what you see, not what they are",
+   "text": "A view invites a question. A verdict invites a fight.",
+   "who": {
+    "Jefferson Fisher": "oP-pm2zv1ms#words-to-swap",
+    "Sam Horn": "oP-pm2zv1ms#words-to-swap",
+    "Joe Hudson": "bi23y0x-MhA#hard-conversations-self-talk"
+   },
+   "quote": {
+    "q": "Have something to learn, not something to prove.",
+    "who": "Jefferson Fisher",
+    "ref": "oP-pm2zv1ms#words-to-swap"
+   }
+  },
+  {
+   "h": "Repair quickly",
+   "text": "Couples and companies get hurt less by the conflict itself than by how long it stays open.",
+   "who": {
+    "Aaron Freeman": "oP-pm2zv1ms#argument-hangover",
+    "Jocelyn Freeman": "oP-pm2zv1ms#argument-hangover",
+    "Joe Hudson": "bi23y0x-MhA#hard-conversations-self-talk"
+   },
+   "quote": {
+    "q": "How quickly do they have the hard conversation and how quickly do they resolve it?",
+    "who": "Joe Hudson",
+    "ref": "bi23y0x-MhA#hard-conversations-self-talk"
+   }
+  },
+  {
+   "h": "Being kind includes saying no",
+   "text": "Giving in to keep the peace comes back later as resentment.",
+   "who": {
+    "Joe Hudson": "mdYvVIWqg_8#love-boundaries-marriage",
+    "Chris Voss": "6nAK2ynFWYI#polite-no",
+    "Jefferson Fisher": "6nAK2ynFWYI#common-ground"
+   },
+   "quote": {
+    "q": "You can't actually love without boundaries.",
+    "who": "Joe Hudson",
+    "ref": "mdYvVIWqg_8#love-boundaries-marriage"
+   }
+  }
+ ],
+ "catch": {
+  "eye": "Good intentions, wrong effect",
+  "title": "The catch: what feels helpful can make it worse",
+  "now_h": "What you say to help",
+  "later_h": "What they hear",
+  "now": [
+   {
+    "text": "You explain your reasons.",
+    "src": "Chris Voss",
+    "ref": "cW_TrIDdcYM#feel-heard"
+   },
+   {
+    "text": "You share a similar story of your own.",
+    "src": "Chris Voss",
+    "ref": "6nAK2ynFWYI#common-ground"
+   },
+   {
+    "text": "\"I don't want you to think I'm a jerk.\"",
+    "src": "Chris Voss",
+    "ref": "6nAK2ynFWYI#accusations-audit"
+   }
+  ],
+  "later": [
+   {
+    "text": "That you think you're smarter than they are.",
+    "src": "Chris Voss",
+    "ref": "cW_TrIDdcYM#feel-heard"
+   },
+   {
+    "text": "That you've stolen their story.",
+    "src": "Chris Voss",
+    "ref": "6nAK2ynFWYI#common-ground"
+   },
+   {
+    "text": "That you're a jerk. Denying it plants the idea; saying \"I'm going to look like a jerk\" removes it.",
+    "src": "Chris Voss",
+    "ref": "6nAK2ynFWYI#accusations-audit"
+   }
+  ],
+  "reading": "All three move the attention to you. If you're not sure what to say, describe their side instead."
+ },
+ "splits": [
+  {
+   "q": "Does saying sorry help?",
+   "a": {
+    "h": "Yes, for some people",
+    "text": "Voss says about a third of people can't think until they get an apology. One written line calmed a hostile counterpart whom Voss's team had given up on.",
+    "who": {
+     "Chris Voss": "oP-pm2zv1ms#apologies"
+    }
+   },
+   "b": {
+    "h": "Not on its own",
+    "text": "The Freemans say a default sorry means less each time and shows nothing was learned. Westbrook calls it a Band-Aid, and makes amends by asking how to put it right.",
+    "who": {
+     "Aaron Freeman": "oP-pm2zv1ms#apologies",
+     "Jocelyn Freeman": "oP-pm2zv1ms#apologies",
+     "Tim Westbrook": "oP-pm2zv1ms#apologies"
+    }
+   },
+   "reading": "Say it once and name what you did. Then say what will be different."
+  },
+  {
+   "q": "Should you look for common ground?",
+   "a": {
+    "h": "Yes, and say it out loud",
+    "text": "In a study Cialdini describes, 30% of email negotiations ended with no deal. When people swapped personal details first, it was 6%.",
+    "who": {
+     "Robert Cialdini": "6nAK2ynFWYI#common-ground"
+    }
+   },
+   "b": {
+    "h": "No, understand them instead",
+    "text": "Voss says matching their story with yours makes them feel squashed. Fisher aims for connected understanding, whether or not anything is shared.",
+    "who": {
+     "Chris Voss": "6nAK2ynFWYI#common-ground",
+     "Jefferson Fisher": "6nAK2ynFWYI#common-ground"
+    }
+   },
+   "reading": "It's about timing. Find what you share before the hard part starts. Once they're telling you something painful, leave your own story out."
+  },
+  {
+   "q": "Now, or after it cools?",
+   "a": {
+    "h": "Now",
+    "text": "Hudson judges a company's health by how fast the hard conversation happens and how fast it's resolved.",
+    "who": {
+     "Joe Hudson": "bi23y0x-MhA#hard-conversations-self-talk"
+    }
+   },
+   "b": {
+    "h": "Give it time",
+    "text": "Fisher says every argument has an ignition and a cooling phase, and time does part of the work. The Freemans take a break and name when they'll be back.",
+    "who": {
+     "Jefferson Fisher": "oP-pm2zv1ms#staying-calm",
+     "Aaron Freeman": "oP-pm2zv1ms#argument-hangover"
+    }
+   },
+   "reading": "Take hours, not weeks, and always say when you'll come back to it."
+  }
+ ],
+ "outlier": {
+  "h": "The fight isn't about the dishes",
+  "text": "Annie Lalla says the words in a fight at home are mostly a distraction. Hug first, then respond to the feeling, then fix the problem. Lalla also says a complaining partner is standing up for the best version of you. One listener called that idea a flamethrower for manipulation.",
+  "quote": {
+   "q": "every fight is actually some form of I don't feel seen, heard, understood, respected",
+   "who": "Annie Lalla",
+   "ref": "oP-pm2zv1ms#under-the-fight"
+  }
+ },
+ "methods": [
+  {
+   "name": "Say it back",
+   "when": "Any disagreement",
+   "steps": [
+    "Before you answer, describe their view and how they feel about it.",
+    "Keep going until they say \"that's right\".",
+    "\"You're right\" doesn't count. It often means they want you to stop.",
+    "Then stay silent and let them speak."
+   ],
+   "who": {
+    "Chris Voss": "cW_TrIDdcYM#feel-heard"
+   }
+  },
+  {
+   "name": "Name the worst first",
+   "when": "Bad news, or ending something",
+   "steps": [
+    "Write down the worst things they could think of you.",
+    "Say them first: \"This is going to sound harsh.\"",
+    "Pause.",
+    "Say the thing plainly."
+   ],
+   "who": {
+    "Chris Voss": "6nAK2ynFWYI#accusations-audit"
+   }
+  },
+  {
+   "name": "One breath before you speak",
+   "when": "Someone provokes you",
+   "steps": [
+    "Breathe in twice through the nose.",
+    "Breathe out slowly.",
+    "Then answer: \"I see things differently.\""
+   ],
+   "who": {
+    "Jefferson Fisher": "oP-pm2zv1ms#staying-calm"
+   }
+  },
+  {
+   "name": "Repair after a fight",
+   "when": "You're still distant afterwards",
+   "steps": [
+    "Take a break and say when you'll be back.",
+    "Work out what you expected and never said.",
+    "Own your part out loud first.",
+    "Agree what you'll do next time."
+   ],
+   "who": {
+    "Aaron Freeman": "oP-pm2zv1ms#argument-hangover",
+    "Jocelyn Freeman": "oP-pm2zv1ms#argument-hangover"
+   }
+  },
+  {
+   "name": "The polite no",
+   "when": "An offer or request you can't accept",
+   "steps": [
+    "Thank them for being generous.",
+    "Say: \"I'm afraid it just doesn't work for me.\"",
+    "Don't give a reason they can argue with.",
+    "Wait for them to improve it."
+   ],
+   "who": {
+    "Chris Voss": "6nAK2ynFWYI#polite-no"
+   }
+  }
+ ],
+ "limits": [
+  "Voss, Fisher, the Freemans and Hudson all sell training or coaching in this.",
+  "Voss's methods come from hostage and business negotiation, and the success rates are Voss's own figures.",
+  "This is for ordinary conflict. It isn't advice for a relationship where you don't feel safe."
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "title": "How do you raise a capable child?",
+ "answer_h": "Stay close, don't rescue",
+ "answer": [
+  "Let them struggle with things they can handle while you stay calm beside them. Hold the limit, accept the feeling, and teach the skill later, when everyone is calm.",
+  "The rest is time and example. They copy how you treat each other more than what you tell them."
+ ],
+ "agree": [
+  {
+   "h": "Let them do hard things",
+   "text": "Being left out, losing or waiting is practice. If you remove every struggle, they never find out they can cope.",
+   "who": {
+    "Dr. Becky Kennedy": "cZsGxbTu6cg#happiness-vs-resilience",
+    "Niels Hoven": "JW3Q8Qd4Xxc#acceleration-in-school",
+    "Esther Wojcicki": "lrIVD2eyPb8#work-and-kids"
+   },
+   "quote": {
+    "q": "You want your kids to get good at struggling.",
+    "who": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#happiness-vs-resilience"
+   }
+  },
+  {
+   "h": "They learn from what they see",
+   "text": "Your calm, your apologies and your marriage teach more than your advice.",
+   "who": {
+    "Annie Lalla": "oP-pm2zv1ms#kids",
+    "Tucker Carlson": "oP-pm2zv1ms#kids",
+    "Dr. Becky Kennedy": "cZsGxbTu6cg#feelings-outrun-skills"
+   },
+   "quote": {
+    "q": "everything flows from your marriage",
+    "who": "Tucker Carlson",
+    "ref": "oP-pm2zv1ms#kids"
+   }
+  },
+  {
+   "h": "Time is what they count",
+   "text": "Not special trips, but dinners, bedtimes and weekends you don't give away.",
+   "who": {
+    "Brian Tracy": "wRtc8L4szek#family",
+    "Ryan Pineda": "aAoNmjEyVGs#windows-identity",
+    "Jerry Kezhaya": "oP-pm2zv1ms#kids"
+   },
+   "quote": {
+    "q": "how does a child spell the word love? And the answer is t i m e.",
+    "who": "Brian Tracy",
+    "ref": "wRtc8L4szek#family"
+   }
+  },
+  {
+   "h": "Show them the world, then follow their interest",
+   "text": "Most people never find what they love because they never get to try it. Offer a lot and force little.",
+   "who": {
+    "Shaan Puri": "p80UFZeAAos#exposure-parenting",
+    "Esther Wojcicki": "lrIVD2eyPb8#work-and-kids",
+    "Sam Parr": "p80UFZeAAos#exposure-parenting"
+   },
+   "quote": {
+    "q": "I don't think the world by default does a good job of giving you exposure.",
+    "who": "Shaan Puri",
+    "ref": "p80UFZeAAos#exposure-parenting"
+   }
+  },
+  {
+   "h": "Teach the skill instead of scolding",
+   "text": "Bad behaviour usually means a feeling was bigger than the skill to handle it. Show them what to do instead.",
+   "who": {
+    "Dr. Becky Kennedy": "cZsGxbTu6cg#feelings-outrun-skills",
+    "Sam Horn": "oP-pm2zv1ms#kids"
+   },
+   "quote": {
+    "q": "feelings that overpower skills that gap is what manifests in bad behavior",
+    "who": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#feelings-outrun-skills"
+   }
+  }
+ ],
+ "catch": {
+  "eye": "Now or later",
+  "title": "The catch: what makes today easier makes later harder",
+  "now_h": "Easier today",
+  "later_h": "Harder later",
+  "now": [
+   {
+    "text": "You call the coach to get them on the team.",
+    "src": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#happiness-vs-resilience"
+   },
+   {
+    "text": "You end every upset with a sweet or a show.",
+    "src": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#two-jobs"
+   },
+   {
+    "text": "You rely on threats and punishment.",
+    "src": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#feelings-outrun-skills"
+   }
+  ],
+  "later": [
+   {
+    "text": "They can't cope the first time nobody calls.",
+    "src": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#happiness-vs-resilience"
+   },
+   {
+    "text": "On a plane there's no way out, and they haven't learned to sit with it.",
+    "src": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#two-jobs"
+   },
+   {
+    "text": "By about 15 they're bigger than you and the threats mean nothing.",
+    "src": "Dr. Becky Kennedy",
+    "ref": "cZsGxbTu6cg#feelings-outrun-skills"
+   }
+  ],
+  "reading": "Before you fix it, ask whether they could handle this with you next to them. If yes, stay and don't fix it."
+ },
+ "splits": [
+  {
+   "q": "Children first, or marriage first?",
+   "a": {
+    "h": "Marriage first",
+    "text": "Carlson says parents spend too much time at children's sports events and not enough with each other, and that a happy marriage makes happy children.",
+    "who": {
+     "Tucker Carlson": "oP-pm2zv1ms#kids"
+    }
+   },
+   "b": {
+    "h": "Children first",
+    "text": "Susan Wojcicki's family remembers a rule of no work dinners, so the evening was for the children. Pineda plans around the 18 years they live at home.",
+    "who": {
+     "Ryan Pineda": "aAoNmjEyVGs#windows-identity",
+     "Susan Wojcicki's family": "lrIVD2eyPb8#work-and-kids"
+    }
+   },
+   "reading": "Both take the time from work, not from each other. Start there."
+  },
+  {
+   "q": "Does an early start matter?",
+   "a": {
+    "h": "Yes, if they're obsessed",
+    "text": "Puri retells investor Monish Pabrai's idea of a golden window, roughly ages 6 to 16, when a free run at one passion can make someone world-class.",
+    "who": {
+     "Shaan Puri": "p80UFZeAAos#golden-window-theory"
+    }
+   },
+   "b": {
+    "h": "No, many bloom late",
+    "text": "On Pineda's show they've watched star ten-year-olds fade and late starters take off. You don't have to be a stud at 10.",
+    "who": {
+     "Ryan Pineda": "aAoNmjEyVGs#windows-identity"
+    }
+   },
+   "reading": "Make room for an obsession if one appears. Don't manufacture it. Puri also says you don't need it to do well."
+  },
+  {
+   "q": "Can a screen teach them?",
+   "a": {
+    "h": "Yes, if it's built for that",
+    "text": "Hoven built a reading app so that children of about 3 to 5 can teach themselves, in 15 to 30 minutes a day.",
+    "who": {
+     "Niels Hoven": "JW3Q8Qd4Xxc#readiness-funnel"
+    }
+   },
+   "b": {
+    "h": "Careful, it can skip the struggle",
+    "text": "Kennedy fears that AI gives children a way around every hard task and feeling, and that people will then seem difficult by comparison.",
+    "who": {
+     "Dr. Becky Kennedy": "cZsGxbTu6cg#ai-shortcut"
+    }
+   },
+   "reading": "Ask who is doing the work. If the child is, it's practice. If the app is, it's a shortcut."
+  }
+ ],
+ "outlier": {
+  "h": "It's fine to argue in front of them",
+  "text": "Annie Lalla says children don't need parents who never fight. They need to see you make up. Otherwise they decide it's their job to fix it, so tell them it isn't.",
+  "quote": {
+   "q": "You don't have to do anything. We've got this.",
+   "who": "Annie Lalla",
+   "ref": "oP-pm2zv1ms#kids"
+  }
+ },
+ "methods": [
+  {
+   "name": "A limit that works",
+   "when": "They won't stop",
+   "steps": [
+    "Say what you will do, not what they must do.",
+    "\"If you're not off the couch when I get there, I'll lift you down.\"",
+    "Do it calmly.",
+    "Name the feeling in a few words, then stop talking."
+   ],
+   "who": {
+    "Dr. Becky Kennedy": "cZsGxbTu6cg#two-jobs"
+   }
+  },
+  {
+   "name": "Rehearse it later",
+   "when": "The same fight keeps happening",
+   "steps": [
+    "Wait until everyone is calm.",
+    "Act out the scene together.",
+    "Practise the better move, such as hands back and step away.",
+    "Swap roles and make it silly."
+   ],
+   "who": {
+    "Dr. Becky Kennedy": "cZsGxbTu6cg#teach-after-the-fire"
+   }
+  },
+  {
+   "name": "45 more seconds",
+   "when": "They're upset and going round in circles",
+   "steps": [
+    "Sit with them and listen.",
+    "Say it makes sense that they feel this way.",
+    "Give it about 45 more seconds.",
+    "Move on to something else, and come back to it that evening."
+   ],
+   "who": {
+    "Dr. Becky Kennedy": "cZsGxbTu6cg#teach-after-the-fire"
+   }
+  },
+  {
+   "name": "The repair talk",
+   "when": "You got it wrong, even years ago",
+   "steps": [
+    "Say what you did that may not have felt good.",
+    "Tell them they were probably right to feel that way.",
+    "Say what you're changing.",
+    "Don't promise to be perfect."
+   ],
+   "who": {
+    "Dr. Becky Kennedy": "cZsGxbTu6cg#triggers-and-repair"
+   }
+  },
+  {
+   "name": "The dinner game",
+   "when": "They've stopped talking to you",
+   "steps": [
+    "Eat together every night.",
+    "Ask everyone the same few questions every night.",
+    "Answer them yourself too.",
+    "Keep going for months. It took that long in the Kezhaya family."
+   ],
+   "who": {
+    "Jerry Kezhaya": "oP-pm2zv1ms#kids"
+   }
+  }
+ ],
+ "limits": [
+  "This page leans on one expert. Kennedy is a psychologist who sells books and a parenting programme.",
+  "Hoven sells the reading app, and Tim Ferriss, who interviewed Hoven, is an investor in it.",
+  "The others are parents describing their own families. The golden window is a pattern seen in winners, not a study."
+ ]
+}

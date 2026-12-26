@@ -1,0 +1,260 @@
+{
+ "title": "How do you hire, and when do you let someone go?",
+ "answer_h": "Slow in, clear, then quick out",
+ "answer": [
+  "Hire slowly, for a problem you can describe, and ask for proof they've solved one like it. Then say exactly what good looks like and tell people early when they miss it.",
+  "If you've been clear and it still isn't working, act soon. The people you should have let go and didn't cause more trouble than the ones you did."
+ ],
+ "agree": [
+  {
+   "h": "Ask for proof, not promises",
+   "text": "A résumé and a good chat tell you little. Ask what they did themselves, and how.",
+   "who": {
+    "Patty McCord": "kzdfpcLzqug#hiring",
+    "Codie Sanchez": "MkP37sMi4KY#speed-and-a-players",
+    "Shaan Puri": "TVpLs0F1zpA#ai-in-hiring",
+    "Verne Harnish": "kzdfpcLzqug#hiring"
+   },
+   "quote": {
+    "q": "I don't want just credentials, I want receipts.",
+    "who": "Codie Sanchez",
+    "ref": "MkP37sMi4KY#speed-and-a-players"
+   }
+  },
+  {
+   "h": "Don't rush the hire",
+   "text": "Being busy is what makes a quick yes tempting, and it's when you miss the small warning signs.",
+   "who": {
+    "Brian Tracy": "xw9X0fQzd80#slow-thinking",
+    "Arianna Huffington": "kzdfpcLzqug#hiring",
+    "Codie Sanchez": "MkP37sMi4KY#speed-and-a-players"
+   },
+   "quote": {
+    "q": "you can notice the little red flags that otherwise you would miss",
+    "who": "Arianna Huffington",
+    "ref": "kzdfpcLzqug#hiring"
+   }
+  },
+  {
+   "h": "Say what good looks like",
+   "text": "Many people improve once someone finally tells them what was expected.",
+   "who": {
+    "Gino Wickman": "kzdfpcLzqug#right-seat",
+    "Keith Cunningham": "xw9X0fQzd80#standards-dashboards",
+    "Sam Horn": "kzdfpcLzqug#accountability"
+   },
+   "quote": {
+    "q": "What is your understanding of our agreement?",
+    "who": "Sam Horn",
+    "ref": "kzdfpcLzqug#accountability"
+   }
+  },
+  {
+   "h": "Check the seat before the person",
+   "text": "A good person can be in the wrong job. If their work frustrates you, look at the role first.",
+   "who": {
+    "Jim Collins": "4eOFHZ7JaJQ#seats-punch-card",
+    "Gino Wickman": "kzdfpcLzqug#right-seat",
+    "Patty McCord": "kzdfpcLzqug#letting-go"
+   },
+   "quote": {
+    "q": "if you spend emotional energy feeling frustrated with what people are not you've got them in the wrong seat",
+    "who": "Jim Collins",
+    "ref": "4eOFHZ7JaJQ#seats-punch-card"
+   }
+  },
+  {
+   "h": "When it's over, be quick and kind",
+   "text": "Keep it short, don't debate it, and help them land well.",
+   "who": {
+    "Cameron Herold": "kzdfpcLzqug#letting-go",
+    "Patty McCord": "kzdfpcLzqug#letting-go",
+    "Brian Tracy": "wRtc8L4szek#zero"
+   },
+   "quote": {
+    "q": "there's just never a good time to fire somebody",
+    "who": "Cameron Herold",
+    "ref": "kzdfpcLzqug#letting-go"
+   }
+  }
+ ],
+ "catch": {
+  "eye": "Who pays for waiting",
+  "title": "The catch: keeping someone feels kind, and others pay for it",
+  "now_h": "Why you keep them",
+  "later_h": "What it costs",
+  "now": [
+   {
+    "text": "You don't want to hurt someone who is struggling.",
+    "src": "Jordan Peterson",
+    "ref": "kzdfpcLzqug#best-people"
+   },
+   {
+    "text": "They're excellent at the job, even if they're a jerk.",
+    "src": "Arianna Huffington",
+    "ref": "kzdfpcLzqug#best-people"
+   },
+   {
+    "text": "After a wave of hiring, letting people go looks heartless.",
+    "src": "Mircea Varga, on the jewellery chain Teilor",
+    "ref": "CMDAQmPl3uU#tiriac-teilor-hard-calls"
+   }
+  ],
+  "later": [
+   {
+    "text": "Weak performers can hoard information and push down anyone who threatens them.",
+    "src": "Jordan Peterson",
+    "ref": "kzdfpcLzqug#best-people"
+   },
+   {
+    "text": "One such person was toxic for the whole newsroom, and was let go.",
+    "src": "Arianna Huffington",
+    "ref": "kzdfpcLzqug#best-people"
+   },
+   {
+    "text": "40 people leave so that 600 can stay.",
+    "src": "Mircea Varga, on the jewellery chain Teilor",
+    "ref": "CMDAQmPl3uU#tiriac-teilor-hard-calls"
+   }
+  ],
+  "reading": "When you're unsure, ask who is quietly doing that person's work. They're the ones you may lose."
+ },
+ "splits": [
+  {
+   "q": "Fire at the first thought, or give three chances?",
+   "a": {
+    "h": "At the first thought",
+    "text": "Tracy passes on a consultant's rule: when it crosses your mind, it's already over. Sanchez calls keeping the wrong person while you're growing flat-out stupid.",
+    "who": {
+     "Brian Tracy": "wRtc8L4szek#zero",
+     "Codie Sanchez": "MkP37sMi4KY#speed-and-a-players"
+    }
+   },
+   "b": {
+    "h": "Three strikes",
+    "text": "Wickman shows people where they fall short, with three examples for each issue, and gives them 30 days, then 30 more. Horn first asks whether the rule was ever clear.",
+    "who": {
+     "Gino Wickman": "kzdfpcLzqug#right-seat",
+     "Sam Horn": "kzdfpcLzqug#accountability"
+    }
+   },
+   "reading": "Use the first thought as the day you speak to them, not the day you fire them. If you've already been clear, the first group is right."
+  },
+  {
+   "q": "A track record, or hunger?",
+   "a": {
+    "h": "A track record",
+    "text": "Parr keeps hiring underdogs with energy and no experience, and says it mostly fails next to someone pricier who has done it before.",
+    "who": {
+     "Sam Parr": "YdjjKdAgkpk#five-levels"
+    }
+   },
+   "b": {
+    "h": "How fast they're improving",
+    "text": "Mosseri looks for drive, quick learning and self-awareness, and cares more about where someone is heading than where they are today.",
+    "who": {
+     "Adam Mosseri": "CN8c1edTCew#management"
+    }
+   },
+   "reading": "Puri's answer is that it depends: buy experience when you know exactly what you need. Choose the fast learner when the job is still being invented."
+  },
+  {
+   "q": "Can you make someone accountable?",
+   "a": {
+    "h": "Yes, with a clear process",
+    "text": "Cunningham has each person report their own numbers and explain any gap. Horn agrees the rule in their own words and books a follow-up two weeks later.",
+    "who": {
+     "Keith Cunningham": "xw9X0fQzd80#standards-dashboards",
+     "Sam Horn": "kzdfpcLzqug#accountability"
+    }
+   },
+   "b": {
+    "h": "No, you hire it",
+    "text": "Herold says people show up motivated or they don't, and a bonus won't change that.",
+    "who": {
+     "Cameron Herold": "kzdfpcLzqug#accountability"
+    }
+   },
+   "reading": "A process won't create drive, but it shows you within weeks who has it."
+  }
+ ],
+ "outlier": {
+  "h": "A team of stars can lose",
+  "text": "Simon Sinek once put all the top students on one team in a marketing class. As Sinek remembers it, they never came first, because each worked for themselves, and average teams who relied on each other beat them. Sinek's model is the Navy SEALs.",
+  "quote": {
+   "q": "They fear letting down their teammates more than death.",
+   "who": "Simon Sinek",
+   "ref": "zZu1Ff-Lvt4#high-performing-teams"
+  }
+ },
+ "methods": [
+  {
+   "name": "Hire for the gap",
+   "when": "Before you write the job ad",
+   "steps": [
+    "Picture the team doing amazing work in six months.",
+    "Work back to what's missing today.",
+    "Write the ad around that problem, not years of experience.",
+    "Look for someone who has solved it before."
+   ],
+   "who": {
+    "Patty McCord": "kzdfpcLzqug#hiring"
+   }
+  },
+  {
+   "name": "The \"was it you?\" question",
+   "when": "In the interview",
+   "steps": [
+    "Ask for something exceptional they've done.",
+    "Listen for what they did and what the team did.",
+    "Ask how they decided, step by step."
+   ],
+   "who": {
+    "Shaan Puri": "TVpLs0F1zpA#ai-in-hiring"
+   }
+  },
+  {
+   "name": "Pay them to leave",
+   "when": "After the first week of training",
+   "steps": [
+    "Finish the first week.",
+    "Offer a real sum to anyone who wants to quit.",
+    "At Zappos it was $2,000. Under 3% took it in 2007 and under 1% in 2008."
+   ],
+   "who": {
+    "Tony Hsieh": "xw9X0fQzd80#hire-and-pay"
+   }
+  },
+  {
+   "name": "Three strikes",
+   "when": "Someone isn't meeting the standard",
+   "steps": [
+    "Show them where they fall short, with three examples for each issue.",
+    "Give them 30 days to improve.",
+    "Review it, and give 30 more.",
+    "If nothing has changed, end it."
+   ],
+   "who": {
+    "Gino Wickman": "kzdfpcLzqug#right-seat"
+   }
+  },
+  {
+   "name": "The short goodbye",
+   "when": "The decision is made",
+   "steps": [
+    "Say it isn't working, because of results or fit.",
+    "Have the separation pay ready.",
+    "Don't argue the details.",
+    "Help them find what's next."
+   ],
+   "who": {
+    "Cameron Herold": "kzdfpcLzqug#letting-go"
+   }
+  }
+ ],
+ "limits": [
+  "These are the bosses' views. Nobody who was let go is speaking here.",
+  "Wickman, Cunningham, Horn, Harnish and Tracy sell books, systems or coaching on this.",
+  "Notice, severance and dismissal rules depend on your country. Most of these speakers work in the US or Canada."
+ ]
+}

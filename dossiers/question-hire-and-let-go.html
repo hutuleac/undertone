@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Question: How do you hire, and when do you let someone go?</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+
+.q-ans{font-family:var(--serif);font-size:clamp(19px,1.7vw,25px);line-height:1.45;margin:14px 0 0;max-width:62ch;text-wrap:pretty;}
+.q-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 44px;margin:14px 0 0;}
+.q-grid h3,.q-split h3{font-size:17px;margin:0 0 4px;font-weight:600;}
+.q-it{padding:16px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55;}
+.q-it p,.q-split p{margin:0;}
+.q-n{display:flex;align-items:center;gap:4px;margin:0 0 8px;font-size:12.5px;color:var(--muted);}
+.q-n i{width:8px;height:8px;border-radius:50%;background:var(--brand);}.q-n span{margin-left:5px;}
+.q-who{margin:8px 0 0!important;font-size:13px;line-height:1.7;color:var(--muted);}
+.q-who a,.q-it small a{color:var(--muted);text-underline-offset:3px;}
+.q-it blockquote{margin:10px 0 0;font-family:var(--serif);font-size:17px;line-height:1.45;}
+.q-it blockquote small{display:block;font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin-top:3px;}
+.q-play{color:var(--brand)!important;margin-left:6px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.q-two{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin:14px 0 0;}
+.q-two h3{font-size:17px;margin:0 0 10px;font-weight:600;}
+.q-read,.q-split .q-read{margin:18px 0 0;font-size:15.5px;line-height:1.55;max-width:80ch;}.q-read b{color:var(--brand);}
+.q-split{padding:22px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55;}
+.q-split>h3{font-family:var(--serif);font-size:20px;}
+.q-it ol{margin:8px 0 0;padding-left:20px;}.q-it li{margin-bottom:5px;}
+.q-when{color:var(--muted);font-size:13.5px;}
+@media (max-width:760px){.q-two{grid-template-columns:1fr;row-gap:22px;}}
+
+.pos{list-style:none;margin:18px 0 0;padding:0;}
+.pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
+.d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
+.d::after{content:"";position:absolute;inset:-7px;}
+.d.c2{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;}.d.c3{width:14px;height:14px;margin:-7px 0 0 -7px;}
+.d.s2{top:16%;background:var(--pos);}.d.s1{top:50%;background:var(--mid);}.d.s0{top:84%;background:var(--neg);}
+.d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
+:root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
+.st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
+.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.dl a,.now a{color:var(--muted);text-underline-offset:3px;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ties small{display:inline;}
+.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#topics">&#8592; Topics</a></div>
+    <div class="kicker">Question</div>
+    <h1>How do you hire, and when do you let someone go?</h1>
+    <div class="byline">15 people in 10 briefs, through 2026-12-23</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The short answer</div>
+      <h2>Slow in, clear, then quick out</h2>
+      <p class="q-ans">Hire slowly, for a problem you can describe, and ask for proof they've solved one like it. Then say exactly what good looks like and tell people early when they miss it.</p><p class="q-ans">If you've been clear and it still isn't working, act soon. The people you should have let go and didn't cause more trouble than the ones you did.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Most named first</div>
+      <h2>What they agree on</h2>
+      <div class="q-grid"><div class="q-it"><div class="q-n"><i></i><i></i><i></i><i></i><span>4 people</span></div><h3>Ask for proof, not promises</h3><p>A résumé and a good chat tell you little. Ask what they did themselves, and how.</p><blockquote>&ldquo;I don't want just credentials, I want receipts.&rdquo;<small><a href="../codie-sanchez_2026-08-30_20-years-of-money-advice-in-22-minutes.html#speed-and-a-players">Codie Sanchez</a><a class="q-play" href="https://www.youtube.com/watch?v=MkP37sMi4KY&amp;t=1142s" target="_blank" rel="noopener">&#9654; 0:19:04</a></small></blockquote><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#hiring">Patty McCord</a>, <a href="../codie-sanchez_2026-08-30_20-years-of-money-advice-in-22-minutes.html#speed-and-a-players">Codie Sanchez</a>, <a href="../my-first-million_2026-08-26_how-a-5b-founder-is-using-ai-3-tutorials.html#ai-in-hiring">Shaan Puri</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#hiring">Verne Harnish</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><span>3 people</span></div><h3>Don't rush the hire</h3><p>Being busy is what makes a quick yes tempting, and it's when you miss the small warning signs.</p><blockquote>&ldquo;you can notice the little red flags that otherwise you would miss&rdquo;<small><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#hiring">Arianna Huffington</a><a class="q-play" href="https://www.youtube.com/watch?v=kzdfpcLzqug&amp;t=386s" target="_blank" rel="noopener">&#9654; 0:06:28</a></small></blockquote><p class="q-who"><a href="../genius-network-highlights_2026-12-09_if-you-only-watch-one-business-video-make-it-this-one-richard-branson-dan-sullivan-brian-tracy.html#slow-thinking">Brian Tracy</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#hiring">Arianna Huffington</a>, <a href="../codie-sanchez_2026-08-30_20-years-of-money-advice-in-22-minutes.html#speed-and-a-players">Codie Sanchez</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><span>3 people</span></div><h3>Say what good looks like</h3><p>Many people improve once someone finally tells them what was expected.</p><blockquote>&ldquo;What is your understanding of our agreement?&rdquo;<small><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#accountability">Sam Horn</a><a class="q-play" href="https://www.youtube.com/watch?v=kzdfpcLzqug&amp;t=2309s" target="_blank" rel="noopener">&#9654; 0:38:31</a></small></blockquote><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#right-seat">Gino Wickman</a>, <a href="../genius-network-highlights_2026-12-09_if-you-only-watch-one-business-video-make-it-this-one-richard-branson-dan-sullivan-brian-tracy.html#standards-dashboards">Keith Cunningham</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#accountability">Sam Horn</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><span>3 people</span></div><h3>Check the seat before the person</h3><p>A good person can be in the wrong job. If their work frustrates you, look at the role first.</p><blockquote>&ldquo;if you spend emotional energy feeling frustrated with what people are not you've got them in the wrong seat&rdquo;<small><a href="../tim-ferriss_2026-03-05_jim-collins-what-to-make-of-a-life.html#seats-punch-card">Jim Collins</a><a class="q-play" href="https://www.youtube.com/watch?v=4eOFHZ7JaJQ&amp;t=4033s" target="_blank" rel="noopener">&#9654; 1:07:15</a></small></blockquote><p class="q-who"><a href="../tim-ferriss_2026-03-05_jim-collins-what-to-make-of-a-life.html#seats-punch-card">Jim Collins</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#right-seat">Gino Wickman</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#letting-go">Patty McCord</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><span>3 people</span></div><h3>When it's over, be quick and kind</h3><p>Keep it short, don't debate it, and help them land well.</p><blockquote>&ldquo;there's just never a good time to fire somebody&rdquo;<small><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#letting-go">Cameron Herold</a><a class="q-play" href="https://www.youtube.com/watch?v=kzdfpcLzqug&amp;t=2645s" target="_blank" rel="noopener">&#9654; 0:44:07</a></small></blockquote><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#letting-go">Cameron Herold</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#letting-go">Patty McCord</a>, <a href="../luke-belmar_2026-11-20_luke-belmar-visits-brian-tracy-for-final-masterclass.html#zero">Brian Tracy</a></p></div></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Who pays for waiting</div>
+      <h2>The catch: keeping someone feels kind, and others pay for it</h2>
+      <div class="q-two"><div><h3>Why you keep them</h3><div class="q-it"><p>You don't want to hurt someone who is struggling.</p><small><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#best-people">Jordan Peterson</a></small></div><div class="q-it"><p>They're excellent at the job, even if they're a jerk.</p><small><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#best-people">Arianna Huffington</a></small></div><div class="q-it"><p>After a wave of hiring, letting people go looks heartless.</p><small><a href="../radu-constantin_2026-10-09_ex-cfo-tiriac-romantismul-in-afaceri-te-lasa-fara-bani-mai-repede-decat-crezi-mircea-varga-gd.html#tiriac-teilor-hard-calls">Mircea Varga, on the jewellery chain Teilor</a></small></div></div><div><h3>What it costs</h3><div class="q-it"><p>Weak performers can hoard information and push down anyone who threatens them.</p><small><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#best-people">Jordan Peterson</a></small></div><div class="q-it"><p>One such person was toxic for the whole newsroom, and was let go.</p><small><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#best-people">Arianna Huffington</a></small></div><div class="q-it"><p>40 people leave so that 600 can stay.</p><small><a href="../radu-constantin_2026-10-09_ex-cfo-tiriac-romantismul-in-afaceri-te-lasa-fara-bani-mai-repede-decat-crezi-mircea-varga-gd.html#tiriac-teilor-hard-calls">Mircea Varga, on the jewellery chain Teilor</a></small></div></div></div><p class="q-read"><b>Takeaway.</b> When you're unsure, ask who is quietly doing that person's work. They're the ones you may lose.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Both sides, side by side</div>
+      <h2>Where they split</h2>
+      <div class="q-split"><h3>Fire at the first thought, or give three chances?</h3><div class="q-two"><div><h3>At the first thought</h3><p>Tracy passes on a consultant's rule: when it crosses your mind, it's already over. Sanchez calls keeping the wrong person while you're growing flat-out stupid.</p><p class="q-who"><a href="../luke-belmar_2026-11-20_luke-belmar-visits-brian-tracy-for-final-masterclass.html#zero">Brian Tracy</a>, <a href="../codie-sanchez_2026-08-30_20-years-of-money-advice-in-22-minutes.html#speed-and-a-players">Codie Sanchez</a></p></div><div><h3>Three strikes</h3><p>Wickman shows people where they fall short, with three examples for each issue, and gives them 30 days, then 30 more. Horn first asks whether the rule was ever clear.</p><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#right-seat">Gino Wickman</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#accountability">Sam Horn</a></p></div></div><p class="q-read"><b>Takeaway.</b> Use the first thought as the day you speak to them, not the day you fire them. If you've already been clear, the first group is right.</p></div><div class="q-split"><h3>A track record, or hunger?</h3><div class="q-two"><div><h3>A track record</h3><p>Parr keeps hiring underdogs with energy and no experience, and says it mostly fails next to someone pricier who has done it before.</p><p class="q-who"><a href="../my-first-million_2026-12-23_how-to-stay-dangerous-in-the-ai-era.html#five-levels">Sam Parr</a></p></div><div><h3>How fast they're improving</h3><p>Mosseri looks for drive, quick learning and self-awareness, and cares more about where someone is heading than where they are today.</p><p class="q-who"><a href="../silicon-valley-girl_2026-11-17_head-of-instagram-reveals-how-the-top-1-actually-work-with-ai.html#management">Adam Mosseri</a></p></div></div><p class="q-read"><b>Takeaway.</b> Puri's answer is that it depends: buy experience when you know exactly what you need. Choose the fast learner when the job is still being invented.</p></div><div class="q-split"><h3>Can you make someone accountable?</h3><div class="q-two"><div><h3>Yes, with a clear process</h3><p>Cunningham has each person report their own numbers and explain any gap. Horn agrees the rule in their own words and books a follow-up two weeks later.</p><p class="q-who"><a href="../genius-network-highlights_2026-12-09_if-you-only-watch-one-business-video-make-it-this-one-richard-branson-dan-sullivan-brian-tracy.html#standards-dashboards">Keith Cunningham</a>, <a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#accountability">Sam Horn</a></p></div><div><h3>No, you hire it</h3><p>Herold says people show up motivated or they don't, and a bonus won't change that.</p><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#accountability">Cameron Herold</a></p></div></div><p class="q-read"><b>Takeaway.</b> A process won't create drive, but it shows you within weeks who has it.</p></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">The outlier</div>
+      <h2>A team of stars can lose</h2>
+      <div class="q-it" style="border:0"><p>Simon Sinek once put all the top students on one team in a marketing class. As Sinek remembers it, they never came first, because each worked for themselves, and average teams who relied on each other beat them. Sinek's model is the Navy SEALs.</p><blockquote>&ldquo;They fear letting down their teammates more than death.&rdquo;<small><a href="../simon-sinek_2026-11-06_leading-through-complexity-parts-1-2-simon-sinek.html#high-performing-teams">Simon Sinek</a></small></blockquote></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Steps taken from the videos</div>
+      <h2>What to try</h2>
+      <div class="q-grid"><div class="q-it"><h3>Hire for the gap</h3><p class="q-when">Before you write the job ad</p><ol><li>Picture the team doing amazing work in six months.</li><li>Work back to what's missing today.</li><li>Write the ad around that problem, not years of experience.</li><li>Look for someone who has solved it before.</li></ol><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#hiring">Patty McCord</a></p></div><div class="q-it"><h3>The "was it you?" question</h3><p class="q-when">In the interview</p><ol><li>Ask for something exceptional they've done.</li><li>Listen for what they did and what the team did.</li><li>Ask how they decided, step by step.</li></ol><p class="q-who"><a href="../my-first-million_2026-08-26_how-a-5b-founder-is-using-ai-3-tutorials.html#ai-in-hiring">Shaan Puri</a></p></div><div class="q-it"><h3>Pay them to leave</h3><p class="q-when">After the first week of training</p><ol><li>Finish the first week.</li><li>Offer a real sum to anyone who wants to quit.</li><li>At Zappos it was $2,000. Under 3% took it in 2007 and under 1% in 2008.</li></ol><p class="q-who"><a href="../genius-network-highlights_2026-12-09_if-you-only-watch-one-business-video-make-it-this-one-richard-branson-dan-sullivan-brian-tracy.html#hire-and-pay">Tony Hsieh</a></p></div><div class="q-it"><h3>Three strikes</h3><p class="q-when">Someone isn't meeting the standard</p><ol><li>Show them where they fall short, with three examples for each issue.</li><li>Give them 30 days to improve.</li><li>Review it, and give 30 more.</li><li>If nothing has changed, end it.</li></ol><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#right-seat">Gino Wickman</a></p></div><div class="q-it"><h3>The short goodbye</h3><p class="q-when">The decision is made</p><ol><li>Say it isn't working, because of results or fit.</li><li>Have the separation pay ready.</li><li>Don't argue the details.</li><li>Help them find what's next.</li></ol><p class="q-who"><a href="../genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html#letting-go">Cameron Herold</a></p></div></div>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Worth keeping in mind</div>
+      <h2>Who is speaking</h2>
+      <ul class="memo-list"><li>These are the bosses' views. Nobody who was let go is speaking here.</li><li>Wickman, Cunningham, Horn, Harnish and Tracy sell books, systems or coaching on this.</li><li>Notice, severance and dismissal rules depend on your country. Most of these speakers work in the US or Canada.</li></ul>
+    </section>
+  </div>
+</div>
+<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+</body>
+</html>
