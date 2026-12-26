@@ -104,7 +104,7 @@ THEMES = [
         "badge": "Contested",
         "status": "OPEN QUESTION — WHERE IN THE CYCLE",
         "title": "Micron is either the cheapest stock in the market or a classic cycle peak",
-        "lead": "The numbers were astonishing, yet the low multiple tells him the market doesn't trust future growth.",
+        "lead": "Astonishing numbers, yet the low multiple tells him the market doubts the growth; he holds AMD and Broadcom, to be sold in euphoria.",
         "bullets": [
             "The report: revenue **+360%**, margins of 87%, EPS +700%, solid guidance and $19B of share buybacks in just 8 days.",
             "If the growth lasts, he sees probably the best risk-reward in the market. If not, the low P/E is justified, because cyclical stocks look cheapest when profits peak.",

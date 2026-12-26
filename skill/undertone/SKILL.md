@@ -79,8 +79,8 @@ relationships, creativity or business/founder wisdom with no primary investing a
 founders-podcast riff on habits, systems and stories). Tie-break: `market` if there's an
 investable angle worth indexing; otherwise `dev` for tools/workflows/craft, `life` for
 perspectives and personal frameworks. This one field decides
-which `index.html` tab the brief appears under (Section 6) and which color/badge vocabulary applies
-below.
+which `index.html` filter the brief appears under (Markets / Dev / Life) and which color/badge vocabulary
+applies below.
 
 **Content type** (decide before drafting; most videos fit one row):
 
@@ -99,9 +99,7 @@ Then read across the WHOLE transcript and group related facts into **3-6 self-co
 hyperscaler capex debate," "a new harness-design practice," "a supplement stack change"), not a
 content-type bucket. A theme pulls together whatever applies to it: a stance/conviction if it's
 an investment view, a company/product mini-profile, a pull-quote, a "not settled yet" watch-flag,
-a reusable workflow — all in one card. This is the single most important step: it replaces the
-old pattern of splitting the same facts across a Conviction Map table, a Companies table, a Tech
-table, and a Quotes section. **If a fact would appear in two theme cards, it belongs in whichever
+a reusable workflow — all in one card. This is the single most important step. **If a fact would appear in two theme cards, it belongs in whichever
 one it's most central to — mention it once, not twice.**
 
 For each theme, capture:
@@ -114,11 +112,16 @@ For each theme, capture:
   briefs in the graph, so never coin a new one per video — the generator warns on unknown tags;
   if none fits, pick the nearest and move on.
 - `title` — a specific, concrete headline (not a category name)
-- `lead` — one bold sentence giving the point before any detail. The whole line already renders
-  bold via CSS — don't wrap it in `**...**`, that's redundant (harmless if you do, just pointless).
-- `bullets` — 3-5 short, concrete, evidence-carrying bullets as the norm; flex to 6-7 rather than
-  cutting a fact when a thread is genuinely dense (e.g. an earnings-call theme with many distinct
-  guided figures) — never a dense paragraph either way (see Section 7).
+- `lead` — one sentence giving the point before any detail, under ~150 characters, no `**` (CSS bolds it).
+  **On a phone the title and lead are all a reader sees until they tap**, so together they must make
+  sense alone: who, what, and the company plus the action (holds, buys, sells) or the deciding number
+  when the theme has one. No riddles, no "he explains why". Lines like "Making something for others
+  waters it down" fail; "Visser is adding Anthropic, SpaceX and Tesla while trimming compute names" works.
+  Moving a fact out of the lead means it goes into a bullet, never lost. `finish.py` prints
+  `lead (info only)` when a held, bought or sold company is missing from the title, lead and status; fix it unless the
+  holding is beside the theme's point.
+- `bullets` — 5-7 short, concrete, evidence-carrying bullets, **the strongest first**, one fact each;
+  fewer when the thread is thin, never padded, never a dense paragraph (see Section 7).
   **Emphasis for scanning:** text fields across the brief (bullets, `SNAPSHOT`, `TAKEAWAYS` titles,
   `OTHER_NEWS`) support `**bold**` and `*italic*` markdown. The renderer also auto-bolds
   the first `$`-amount, `%`, or `(TICKER)` in each bullet/snapshot/news line for you — don't
@@ -185,8 +188,10 @@ a sponsor segment interrupts an otherwise substantive discussion mid-transcript,
 sponsor material and continue capturing the surrounding content normally.
 
 ### 5. Fill in the remaining sections
-- `SNAPSHOT` — 5-8 scannable bullets, the one-paragraph read of the whole video (unchanged from
-  before; this is a bulleted list, never one dense paragraph).
+- `META["thread_line"]` — `"6 threads · topic · topic · …"`. Everything after the count opens the Google and
+  share description, so put the most searched-for names and topics first ("Micron's cycle peak", not "the cycle").
+- `SNAPSHOT` — 5-8 scannable bullets, the quick read of the whole video, strongest first; a bulleted
+  list, never one dense paragraph.
 - `TAKEAWAYS` — 4-6 short, imperative, DISTINCT actions. If a takeaway just restates a theme's
   bullet verbatim, cut it — takeaways are the "so what do I do" layer, not a recap. `tag` is a
   short topic category (1-3 words: "Markets", "Macro", "AI ethics", "Health", "Energy",
@@ -269,7 +274,7 @@ pushes with no Co-Authored-By trailer. **It refuses to commit** while a new enti
 any check is flagged: fix the brief; for a name flagged only because the caption spells it
 differently ("cues" for QQQ, "SKHEX" for SK Hynix) pass `--heard key=variant` once and it never
 flags again; `--accept-flags` only after reading every remaining flag. Add `--no-push` to hold.
-Output layout, index tabs and correction passes: `ref/outputs.md`.
+Output layout, index sections and correction passes: `ref/outputs.md`.
 
 ### 7. Quality check before finishing
 - Re-scan the full cleaned transcript against the drafted data lists: every named number, company/

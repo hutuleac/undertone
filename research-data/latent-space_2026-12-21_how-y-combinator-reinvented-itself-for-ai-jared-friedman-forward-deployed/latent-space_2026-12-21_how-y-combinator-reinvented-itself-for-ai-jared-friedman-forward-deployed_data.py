@@ -50,7 +50,7 @@ THEMES = [
         "badge": "Internal rollout",
         "status": "PUBLIC VERSION PLANNED OVER THE NEXT YEAR",
         "title": "Bookface is turning into the operating system for running a YC startup",
-        "lead": "YC is building first-version tools for the smallest companies, a segment SaaS vendors underserve because it makes bad customers.",
+        "lead": "YC builds tools for tiny startups that SaaS vendors avoid as bad customers, and its partners code with YC-funded Conductor and Capy.",
         "bullets": [
             "Bookface, the once-secret founder network Gary Tan hand-coded in the early 2010s, now carries sales, marketing, research, fundraising, hiring and legal tools.",
             "Success metric: share of the latest batch using a tool as its primary way to do the job, e.g. the new founder-only sales CRM.",
@@ -75,7 +75,7 @@ THEMES = [
         "badge": "Rising trend",
         "status": "YC PUSHING HARD IN RECENT MONTHS",
         "title": "Post-training open models is back, and inference is now a real cost line",
-        "lead": "Friedman says open models are near enough to frontier that tuning them beats frontier for a narrow job, cheaply and without rare expertise.",
+        "lead": "Friedman says tuned open models beat frontier on a narrow job, cheaply and without rare expertise; YC-funded Wafer and Deepgram help run its partner avatar.",
         "bullets": [
             "The first wave collapsed (host's example: **Harvey** vs Legora, where Harvey's own legal post-training was overtaken by better base models); the unlock now is better open models, tooling firms, and Claude Code or Codex doing the work.",
             "Office Hour Simulator, an AI avatar of a YC partner, is stitched from five YC companies: Lemon Slice (talking face), Wafer (hosted brain on GLM), Deepgram (speech-to-text), Ploy (3D loading screen), and Corgi (physical booths in its cafés, about a hundred planned).",
@@ -101,8 +101,9 @@ THEMES = [
         "badge": "Binding constraint",
         "status": "YC GPU CAPACITY FULLY BOOKED",
         "title": "Compute is short at every layer, and money alone does not buy it",
-        "lead": "The data center build-out is, by Friedman's account, the largest in history by dollars even inflation-adjusted, and it is hitting limits everywhere.",
+        "lead": "The data center build-out is hitting limits everywhere, and YC-funded Boom Supersonic now sells its gas turbines into the shortage.",
         "bullets": [
+            "Friedman calls it the largest build-out in history by dollars, even adjusted for inflation.",
             "YC assembled a GPU cluster with Together AI and others; capacity was booked out instantly, so plans to open it to startups generally are on hold (partner Ankit is sourcing more).",
             "Nat Friedman and Daniel Gross pioneered the investor-run cluster early with Andromeda; he expects more firms to copy it.",
             "Chip limits: **TSMC** wafer output, **ASML** machine output, and likely ASML's own suppliers.",
@@ -150,7 +151,7 @@ THEMES = [
         "badge": "Emerging category",
         "status": "MAKE SOMETHING AGENTS WANT",
         "title": "Products built for agents: inboxes, phone numbers, databases",
-        "lead": "Services designed to keep bots out leave room for an agent-friendly version of each one.",
+        "lead": "Services designed to keep bots out leave room for an agent-friendly version of each, as recent YC startup Agent Phone does with phone numbers.",
         "bullets": [
             "**Agent Mail** gives agents inboxes, since Gmail, Yahoo and Hotmail block bots by design; **Agent Phone** does the same for phone numbers.",
             "Supabase (founded 2020 for hobby and new programmers) took off in 2025 and again in early 2026 because agents pick it: easy to spin up, good docs, no anti-bot walls.",
@@ -175,7 +176,7 @@ THEMES = [
         "badge": "Rising share",
         "status": "OVER 20% OF THE LATEST BATCH",
         "title": "Hard tech surges: space data centers, robotics, biocomputers, biotech",
-        "lead": "More founders, far more venture money after SpaceX and Anduril, and models that can do science are pushing YC into atoms.",
+        "lead": "More founders, far more venture money after SpaceX and Anduril, and models that can do science push YC into atoms, like StarCloud's orbital data centers.",
         "bullets": [
             "Hard tech went from roughly 5-10% of a batch to over 20%; Friedman says this is not because software is finished.",
             "**Star Cloud** has flown test GPUs to orbit and handled radiation and power; heat is hard because vacuum carries none away. Large commercial data centers expected over the next few years.",

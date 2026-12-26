@@ -22,7 +22,7 @@ precision**: which narratives are emerging, which are fading, and which new name
    managers"). Labels carry forward to matching clusters in later memos, so names stay stable
    across weeks and in the monthly trajectory.
 3. `python3 <skill-folder>/scripts/memo.py render memos/<ISO-week>.json` → `memos/<week>.html`,
-   index rebuilt with the link on the Signals tab. "What moved", "Trajectory" and the watch-list
+   index rebuilt with the link in the Signals section. "What moved", "Trajectory" and the watch-list
    follow-up are computed, not written.
 4. Commit `memos/` with the message `Add weekly memo <ISO-week>: <title>` and a short body, then push.
 

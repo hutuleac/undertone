@@ -2,6 +2,7 @@
 import re
 from types import SimpleNamespace
 
+import check_quotes
 import generate as g
 
 
@@ -28,4 +29,16 @@ assert "Read the source" in page("https://pomp.substack.com/p/x") and "Watch on 
 assert 'href=""' not in page("") and "Watch on YouTube" not in page("")
 assert h.count("Not investment advice") == 1
 assert "None" not in g.claim_line({"who": None, "claim": "Copper doubles", "by": "2027"}) and ":</b>" not in g.claim_line({"claim": "x"})
+assert g.describe({"channel": "C", "thread_line": "3 threads · rates · gold"}) == "rates · gold · C", "description opens with the topics"
+assert g.describe({"channel": "C", "thread_line": "3 threads: rates"}) == "rates · C"
+assert g.describe({"channel": "C"}) == "C"
+assert 'content="2 threads' not in h and "2 threads" in h, "the count stays on the page, not in the description"
+reg = {"alphabet": {"name": "Alphabet", "ticker": "GOOGL", "aliases": ["google"]}, "arm": {"name": "Arm", "ticker": "ARM", "aliases": []}}
+def hidden(title, *names):
+    return check_quotes.hidden_positions([{"id": "a", "title": title, "lead": "", "names": [{"name": n, "stance": s} for n, s in names]}], reg)
+assert hidden("Google slips", ("Alphabet (GOOGL)", "OWNS")) == [], "an alias counts as naming it"
+assert hidden("Arm's chips slip", ("Arm (ARM)", "OWNS")) == [], "a possessive counts"
+assert hidden("Farmers slip", ("Arm (ARM)", "OWNS")) == ["a: Arm (ARM)"], "whole words only"
+assert hidden("Google slips", ("Alphabet (GOOGL)", "OWNS"), ("Arm (ARM)", "OWNS")) == [], "one held company in view is enough"
+assert hidden("Chips slip", ("Arm (ARM)", "POSITIVE VIEW")) == [], "views are not positions"
 print("brief ok")

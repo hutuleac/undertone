@@ -489,6 +489,12 @@ def social_meta(title, desc):
             f'<meta property="og:image" content="{SITE_URL}og.png">\n<meta name="twitter:card" content="summary_large_image">')
 
 
+def describe(meta):
+    """Search/share description: the topics first, the thread count dropped, the channel last."""
+    topics = re.sub(r"^\d+ threads?\s*[·:—]?\s*", "", meta.get("thread_line") or "")
+    return " · ".join(x for x in (topics, meta["channel"]) if x)
+
+
 def slugify(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
     s = re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()
@@ -810,7 +816,7 @@ def build_html(data):
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>(function(){{var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{{t=localStorage.getItem('theme')}}catch(e){{}}function a(){{d.classList.toggle('dark',t?t==='dark':m.matches)}}a();m.addEventListener('change',function(){{if(!t)a()}});window.toggleTheme=function(){{t=d.classList.contains('dark')?'light':'dark';try{{localStorage.setItem('theme',t)}}catch(e){{}}a()}}}})();</script>
 <title>Research: {esc(META['title'])}</title>
-{social_meta(META['title'], f"{META['channel']} · {thread_line}")}
+{social_meta(META['title'], describe(META))}
 <style>{CSS}</style>
 <script>document.documentElement.classList.add('js')</script>
 </head>

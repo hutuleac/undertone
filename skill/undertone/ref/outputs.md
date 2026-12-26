@@ -24,10 +24,9 @@ upload date giving chronological order within each creator):
 
 Filename convention: lowercase, non-alphanumerics → single hyphen, diacritics stripped, date as
 `YYYY-MM-DD` (from `META["date"]`). Example: `jordi-visser_2026-08-09_the-ai-crash-is-over.html`.
-After generating, move the raw transcript and cleaned `.txt` into that same `research-data/<slug>/`
-folder, and delete the data-file copy from the working directory root (the archived copy in
-`research-data/` is the one that persists) — the working folder root should only ever gain the
-finished `.html` plus the refreshed `index.html`.
+`finish.py` copies the transcripts into `research-data/<slug>/`. Keep the data file you fill in in the
+scratchpad: the working folder root only gains the finished `.html` plus the refreshed `index.html`,
+`search-hits.json` and `library.json`.
 
 **Fixing a brief after the root data file is gone:** edit the archived
 `research-data/<slug>/<slug>_data.py` in place and run `generate.py` against that path. It

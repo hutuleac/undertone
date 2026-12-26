@@ -1,7 +1,7 @@
 """
 Per-video data for youtube-research-brief. Copy this file, fill in every field, then:
 
-    python3 <skill-folder>/generate.py <this-file>
+    python3 <skill-folder>/scripts/generate.py <this-file>
 
 See SKILL.md Section 3 (coverage/inventory) and Section 4 (themes, incl. category-conditional
 color/badge/names rules) for what belongs where and the rules for each field (dedup, labeling,
@@ -14,10 +14,11 @@ META = {
     "speakers": "",
     "date": "",           # YYYY-MM-DD, video upload date — drives filename + index sort order
     "video_url": "",
-    "thread_line": "",    # e.g. "5 threads · short summary of each thread"
+    "thread_line": "",    # e.g. "5 threads · topic · topic"; most searched-for names first,
+                          # they open the Google/share description
     "category": "market", # "market" (investing/AI-news, default), "dev" (dev/systems/knowledge/
-                           # AI-workflow) or "life" (life/family/mindset/business perspectives) — drives which index.html tab the brief appears in
-    "region": "",         # "ro" for Romanian-language videos (Romania tab); empty otherwise
+                           # AI-workflow) or "life" (life/family/mindset/business perspectives) — drives which index.html filter shows the brief
+    "region": "",         # "ro" for Romanian-language videos (Romania filter); empty otherwise
 }
 
 SNAPSHOT = [
@@ -35,10 +36,10 @@ THEMES = [
         "badge": "",           # e.g. "High conviction" / "Contested" / "Speculative" / "Recommendation"
         "status": "",          # one caps line of context, e.g. "RELEASED JULY 27, 2026"
         "title": "",           # specific, concrete headline (not a category name)
-        "lead": "",            # one bold sentence giving the point before any detail — already
-                               # renders bold via CSS, don't wrap in **...**
+        "lead": "",            # one sentence, under ~150 chars, no **. Phones show only title + lead:
+                               # name the company and action, or the deciding number
         "bullets": [
-            # 3-5 short, concrete, evidence-carrying bullets; flex to 6-7 for dense threads.
+            # 5-7 short, concrete, evidence-carrying bullets, strongest first, one fact each.
             # **bold**/*italic* markdown supported; the renderer auto-bolds the first $/%/
             # (TICKER) in each line for you — only hand-bold a line that has none of those but
             # still has one keyword worth anchoring (max one bold phrase per line).

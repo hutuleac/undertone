@@ -17,6 +17,7 @@ case and punctuation, so caption-noise tightening passes but a paraphrase or inv
 not. Prints quotes under 70% overlap. Quoted spans of 6+ words inside bullets, leads, watch lines,
 snapshot, takeaways and other news are checked too, at 50% (tightened lines pass; a paraphrase or
 translation in quotation marks does not): drop the quotation marks or use the speaker's words.
+Also prints, without flagging, themes whose status, title and lead hide the company held, bought or sold.
 Exit 1 if anything is flagged; finish.py refuses to commit on exit 1 unless --accept-flags.
 Censored words (f***ing) and quotes merged across a speaker turn trip it legitimately.
 """
@@ -115,6 +116,24 @@ def check_who(brief):
     return len(bad)
 
 
+HELD = {"OWNS", "BUYING-ADDING", "SELLING-REDUCING"}
+
+def hidden_positions(themes, reg):
+    """Themes whose status, title and lead (all a phone shows before a tap) name none of the companies held, bought or sold."""
+    by_name = {a: e for e in reg.values() if isinstance(e, dict) for a in [e["name"].lower(), *e.get("aliases", [])]}
+    out = []
+    for t in themes:
+        held = [n["name"] for n in t.get("names") or [] if n.get("stance") in HELD]
+        shown = f" {' '.join(re.sub(r"'s$", "", w) for w in words(' '.join(t.get(k) or '' for k in ('status', 'title', 'lead'))))} "
+        def visible(name):
+            plain = re.sub(r"\s*\(.*?\)", "", name)
+            e = by_name.get(name.lower()) or by_name.get(plain.lower()) or {}
+            forms = [plain, e.get("name", ""), *e.get("aliases", []), e.get("ticker") or ""]
+            return any(f" {' '.join(words(f))} " in shown for f in forms if words(f))
+        if held and not any(map(visible, held)):
+            out.append(f"{t['id']}: {', '.join(held)}")
+    return out
+
 def garbled_numbers(text):
     """Captions drop digits ("from 200 to,400"). Printed for review, never blocking."""
     for m in list(re.finditer(r"(?<![\d,.]),\d{3}\b", text))[:8]:
@@ -155,6 +174,10 @@ def main():
     print(f"{len(items)} quotes/takes checked, {bad} flagged")
     bad += check_names(d, tw)
     check_who(brief)
+    root = os.path.abspath(os.path.join(d, "..", ".."))
+    reg = json.load(open(os.path.join(root, "kb", "entities.json"), encoding="utf-8"))
+    for h in hidden_positions(brief.get("themes", []), reg):
+        print(f"lead (info only): held, bought or sold but not in the status, title or lead -> {h}")
     sys.exit(1 if bad else 0)
 
 
