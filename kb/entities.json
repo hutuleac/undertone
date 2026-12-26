@@ -673,6 +673,7 @@
   "kavak": {"name": "Kavak", "ticker": null, "kind": "company", "aliases": []},
   "keith-ferrazzi": {"name": "Keith Ferrazzi", "ticker": null, "kind": "person", "aliases": []},
   "ken-griffin": {"name": "Ken Griffin", "ticker": null, "kind": "person", "aliases": []},
+  "ken-honda": {"name": "Ken Honda", "ticker": null, "kind": "person", "aliases": []},
   "kevin-paffrath": {"name": "Kevin Paffrath", "ticker": null, "kind": "person", "aliases": ["kevin @ meet kevin"]},
   "kevin-rose": {"name": "Kevin Rose", "ticker": null, "kind": "person", "aliases": []},
   "kevin-ryan": {"name": "Kevin Ryan", "ticker": null, "kind": "person", "aliases": []},
