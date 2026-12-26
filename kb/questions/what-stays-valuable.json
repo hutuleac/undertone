@@ -1,0 +1,85 @@
+{
+ "title": "What stays valuable in your work when AI does the execution?",
+ "answer": [
+  "Choosing what is worth doing, telling good from bad, and answering for the result. Around that sit two things AI can't hand you: people who trust you, and work they can see.",
+  "The harder part is keeping it. The same AI that improves today's result can weaken the skill you need to judge it, so the real question is which parts you still do yourself."
+ ],
+ "agree": [
+  {"h": "Know the fundamentals first", "text": "You can't direct or check work you never learned to do. This has the widest agreement, across economics, medicine and programming.",
+   "who": {"Daron Acemoglu": "0lsasYuzhL4#education-skills", "Robert C. Martin": "zcLPGC-tvgk#learning-strategic-programming", "Karim Lakhani": "vFOnDsy58NU#learning-ladder", "Ethan Mollick": "sHHYVvG_C4Q#four-skills-taste", "Jonathan Chen": "oOpF0ZXSXuk#deskilling-future", "Andrew Ng": "o-wv_szZ0V0#ai-bad-for-learning-learnvector", "Marissa Mayer": "wUjO8qWBHeg#ai-bigger", "CodeHead": "8hLMqx-KS8w#ai-dependency-atrophy"},
+   "quote": {"q": "human creativity without strong foundations is an oxymoron", "who": "Daron Acemoglu", "ref": "0lsasYuzhL4#education-skills"}},
+  {"h": "Tell good from bad", "text": "AI gives you a hundred versions. Someone still has to know which one is right, and that comes from practice and context, not from a prompt.",
+   "who": {"Ethan Mollick": "sHHYVvG_C4Q#four-skills-taste", "Karim Lakhani": "vFOnDsy58NU#adversarial-taste", "Shishir Mehrotra": "JEZVl3BkSLk#ai-not-replace", "Andrew Ng": "o-wv_szZ0V0#human-context-advantage", "Yossi Matias": "W4TATlqBD0A#friction-judgment"},
+   "quote": {"q": "in the area where you are narrowly aiming you need to stand out you need a differentiator", "who": "Ethan Mollick", "ref": "sHHYVvG_C4Q#four-skills-taste"}},
+  {"h": "Choose the right problem", "text": "Execution moves down the ladder to AI. Deciding what to solve, and whether it should be built at all, moves up in value.",
+   "who": {"Shishir Mehrotra": "JEZVl3BkSLk#pshe-ladder", "Yossi Matias": "W4TATlqBD0A#friction-judgment", "Yoav Shoham": "QXTsBpkZ5Ao#what-stays-human", "Vanessa Parli": "QXTsBpkZ5Ao#next-generation"},
+   "quote": {"q": "the hardest thing is to know what to want", "who": "Yoav Shoham", "ref": "QXTsBpkZ5Ao#what-stays-human"}},
+  {"h": "Answer for the result", "text": "The agent does the work and a person still owns the outcome. \"The AI said so\" is not a defence.",
+   "who": {"Cristian Ionesi": "hWcCF5SAnnM#accountable-programmer", "Satish (Dell)": "QXTsBpkZ5Ao#what-stays-human", "Simon Sinek": "zZu1Ff-Lvt4#ai-data-point", "Karim Lakhani": "vFOnDsy58NU#three-modes"},
+   "quote": {"q": "I have fired people who have told me the AI gave me that.", "who": "Karim Lakhani", "ref": "vFOnDsy58NU#three-modes"}},
+  {"h": "Be someone people trust", "text": "Buyers, patients and teams still want a person. What only people can do gains value as everything below it gets cheap.",
+   "who": {"Wade Foster": "TVpLs0F1zpA#agent-fleets-and-org-structure", "Peter Cobabe": "L75ZRZXfRNQ#what-stays-human", "Jonathan Chen": "oOpF0ZXSXuk#human-plus-ai", "Felix Rieseberg": "D-SVFneJ_Nk#empathy-and-careers"},
+   "quote": {"q": "knowing everything doesn't make you somebody who's worthy of trust", "who": "Jonathan Chen", "ref": "oOpF0ZXSXuk#human-plus-ai"}},
+  {"h": "Have work people can see", "text": "Anyone can polish a CV with AI, so finished projects speak louder than applications and degrees.",
+   "who": {"Daniel Shapiro": "iIHrpyXol0s#standing-out", "Shishir Mehrotra": "JEZVl3BkSLk#skip-recruiting", "Felix Rieseberg": "D-SVFneJ_Nk#empathy-and-careers", "Cristian Ionesi": "hWcCF5SAnnM#juniors-context"},
+   "quote": {"q": "show work to get work", "who": "Daniel Shapiro", "ref": "iIHrpyXol0s#standing-out"}}
+ ],
+ "catch": {
+  "now": [
+   {"text": "GPT-4 alone diagnosed better than doctors who had access to it.", "src": "Jonathan Chen, on their own study", "ref": "oOpF0ZXSXuk#human-plus-ai"},
+   {"text": "In a trial with 70 doctors, those who saw the AI's view before forming their own did better.", "src": "Host citing a trial Chen co-authored", "ref": "oOpF0ZXSXuk#human-plus-ai"},
+   {"text": "One person with AI matched the output of a two-person team at P&G.", "src": "Karim Lakhani, on their own study", "ref": "vFOnDsy58NU#expertise-curve"}
+  ],
+  "later": [
+   {"text": "Doctors found more polyps with AI. When it was switched off, they did worse than before they ever had it.", "src": "Jonathan Chen, on another team's study", "ref": "oOpF0ZXSXuk#deskilling-future"},
+   {"text": "133 patent lawyers judged better with AI. Once it was removed, only the senior ones kept the gain.", "src": "Host, in the Yossi Matias interview", "ref": "W4TATlqBD0A#friction-judgment"},
+   {"text": "Of 244 consultants, 27% handed everything to AI. They learned the least.", "src": "Host citing Karim Lakhani's study", "ref": "vFOnDsy58NU#three-modes"}
+  ],
+  "reading": "Leaning on AI can be right for today's result and wrong for your skill at the same time. So decide per task. If you only need the result, let AI go first. If you need to stay good at it, go first yourself."
+ },
+ "splits": [
+  {"q": "Can your judgment be written down and handed over?",
+   "a": {"h": "Yes, much of it", "text": "Jones turns dozens of past decisions into a skill the agent improves by itself. Rieseberg distils years of feedback into rules. Cherny says code review and the decision to ship are already automated on their team.",
+         "who": {"Nate B Jones": "we5kyHc751I#hill-climbing", "Felix Rieseberg": "D-SVFneJ_Nk#process-over-output", "Boris Cherny": "Ghu6Od2nCuA#quality"}},
+   "b": {"h": "Not the part that matters", "text": "Mollick calls mapping your own thinking into a workflow \"kind of made up\": delegate as you would to a team. Ng says people hold years of context that never reaches the AI.",
+         "who": {"Ethan Mollick": "sHHYVvG_C4Q#managing-agents", "Andrew Ng": "o-wv_szZ0V0#human-context-advantage"}},
+   "reading": "The yes side works where decisions repeat and you can see how they turned out. Judgment you use often and can score is the most exposed; one-off calls with hidden context are the least."},
+  {"q": "Specialist or generalist?",
+   "a": {"h": "Generalist", "text": "Aslam says specialization is dead and hires motivated generalists, because many small bets survive a shock better than one big one.",
+         "who": {"Kasim Aslam": "L75ZRZXfRNQ#jobs-dispute"}},
+   "b": {"h": "Deep first, then wide", "text": "Mollick puts deep knowledge first among four skills, before wide knowledge, agency and taste. Shapiro says real craft in marketing, finance, law or sales is worth more once you add AI.",
+         "who": {"Ethan Mollick": "sHHYVvG_C4Q#four-skills-taste", "Daniel Shapiro": "iIHrpyXol0s#ai-jobs-2027"}},
+   "reading": "Both sides reject the narrow specialist who only does their part. Go deep in one thing, then let AI widen the rest."},
+  {"q": "Who is most exposed?",
+   "a": {"h": "Juniors", "text": "Biriș expects junior programmers to disappear, along with other jobs that are easy to replace.",
+         "who": {"Sergiu Biriș": "h8P0ibXimwA#ai-jobs-humanoids"}},
+   "b": {"h": "The middle", "text": "Lakhani sees more risk for middle managers, because juniors pick up AI without fear. Mosseri would look at how fast someone improves, not where they stand today.",
+         "who": {"Karim Lakhani": "vFOnDsy58NU#expertise-curve", "Adam Mosseri": "CN8c1edTCew#management"}},
+   "reading": "Neither side points at age. The risk sits with anyone who only passes work along."}
+ ],
+ "outlier": {"h": "It may be the wrong question: own shares, don't sell hours",
+  "text": "Dave Blundin says AI's gains go to owners, so being more valuable at work may not mean being paid more. The advice is to find an employer where staff are shareholders, or own something yourself. Blundin is a venture investor, so this is also the investor's side of the table.",
+  "quote": {"q": "Almost all value is going to capital gains through ownership and equity and not to payroll.", "who": "Dave Blundin", "ref": "s5BFumpCH_Q#careers-equity"}},
+ "methods": [
+  {"name": "Go first, then ask", "when": "Writing, ideas, anything where your own angle matters",
+   "steps": ["Write your ideas or first draft yourself, before opening AI.", "Then ask AI for more options and compare them with yours.", "Keep what is better, and keep your own voice."],
+   "who": {"Ethan Mollick": "sHHYVvG_C4Q#managing-agents"}},
+  {"name": "Make AI argue against you", "when": "Before a decision or a proposal",
+   "steps": ["Ask for the counterargument first, before any answer.", "Ask for three reasons the plan fails, then for red flags and black swans.", "Have a fresh session attack the result. Never let the one that did the work grade itself."],
+   "who": {"Karim Lakhani": "vFOnDsy58NU#adversarial-taste", "Felix Rieseberg": "D-SVFneJ_Nk#verification"}},
+  {"name": "Keep the choice points", "when": "Handing a longer job to an agent",
+   "steps": ["Name the points where it must check in with you.", "Ask for several different examples there, and pick one.", "Say what good and bad look like.", "Watch closely at the start, when it drifts most."],
+   "who": {"Ethan Mollick": "sHHYVvG_C4Q#managing-agents"}},
+  {"name": "Turn your judgment into a tool", "when": "People keep bringing you the same hard call",
+   "steps": ["Collect dozens of past decisions and set some aside for testing.", "Talk the odd ones through with an agent until your hidden reasons come out.", "Let it redo the old cases, see where it disagrees with you, and revise.", "Test it on the cases you set aside, with the labels hidden.", "Remove bad habits from the data, such as saying yes to whoever pushes hardest."],
+   "who": {"Nate B Jones": "we5kyHc751I#test-the-judgment"}},
+  {"name": "Practise where it's cheap to fail", "when": "Learning to judge or to lead, at any level",
+   "steps": ["Pick a small side project, ideally with a friend.", "Repeat the same skill often, with fast feedback.", "Put the result where people can see it."],
+   "who": {"Shishir Mehrotra": "JEZVl3BkSLk#skip-recruiting"}}
+ ],
+ "limits": [
+  "Most of these people sell, build or teach AI, or did well from their own path. Their agreement is a strong hint, not proof.",
+  "The studies above are as told in the videos, some of them by the host. Ng and CodeHead also mention research on lost skills without naming a study.",
+  "The clips from Kasim Aslam and Peter Cobabe come from a compilation without dates, so they may be older than the brief."
+ ]
+}

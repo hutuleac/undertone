@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Question: What stays valuable in your work when AI does the execution?</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+
+.q-ans{font-family:var(--serif);font-size:clamp(19px,1.7vw,25px);line-height:1.45;margin:14px 0 0;max-width:62ch;text-wrap:pretty;}
+.q-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 44px;margin:14px 0 0;}
+.q-grid h3,.q-split h3{font-size:17px;margin:0 0 4px;font-weight:600;}
+.q-it{padding:16px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55;}
+.q-it p,.q-split p{margin:0;}
+.q-n{display:flex;align-items:center;gap:4px;margin:0 0 8px;font-size:12.5px;color:var(--muted);}
+.q-n i{width:8px;height:8px;border-radius:50%;background:var(--brand);}.q-n span{margin-left:5px;}
+.q-who{margin:8px 0 0!important;font-size:13px;line-height:1.7;color:var(--muted);}
+.q-who a,.q-it small a{color:var(--muted);text-underline-offset:3px;}
+.q-it blockquote{margin:10px 0 0;font-family:var(--serif);font-size:17px;line-height:1.45;}
+.q-it blockquote small{display:block;font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin-top:3px;}
+.q-play{color:var(--brand)!important;margin-left:6px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.q-two{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin:14px 0 0;}
+.q-two h3{font-size:17px;margin:0 0 10px;font-weight:600;}
+.q-read,.q-split .q-read{margin:18px 0 0;font-size:15.5px;line-height:1.55;max-width:80ch;}.q-read b{color:var(--brand);}
+.q-split{padding:22px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55;}
+.q-split>h3{font-family:var(--serif);font-size:20px;}
+.q-it ol{margin:8px 0 0;padding-left:20px;}.q-it li{margin-bottom:5px;}
+.q-when{color:var(--muted);font-size:13.5px;}
+@media (max-width:760px){.q-two{grid-template-columns:1fr;row-gap:22px;}}
+
+.pos{list-style:none;margin:18px 0 0;padding:0;}
+.pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
+.d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
+.d::after{content:"";position:absolute;inset:-7px;}
+.d.c2{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;}.d.c3{width:14px;height:14px;margin:-7px 0 0 -7px;}
+.d.s2{top:16%;background:var(--pos);}.d.s1{top:50%;background:var(--mid);}.d.s0{top:84%;background:var(--neg);}
+.d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
+:root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
+.st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
+.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.dl a,.now a{color:var(--muted);text-underline-offset:3px;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ties small{display:inline;}
+.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+@media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#topics">&#8592; Topics</a></div>
+    <div class="kicker">Question</div>
+    <h1>What stays valuable in your work when AI does the execution?</h1>
+    <div class="byline">25 people in 22 briefs, through 2026-12-23</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The short answer</div>
+      <h2>What holds its value</h2>
+      <p class="q-ans">Choosing what is worth doing, telling good from bad, and answering for the result. Around that sit two things AI can't hand you: people who trust you, and work they can see.</p><p class="q-ans">The harder part is keeping it. The same AI that improves today's result can weaken the skill you need to judge it, so the real question is which parts you still do yourself.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Most named first</div>
+      <h2>What they agree on</h2>
+      <div class="q-grid"><div class="q-it"><div class="q-n"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span>8 people</span></div><h3>Know the fundamentals first</h3><p>You can't direct or check work you never learned to do. This has the widest agreement, across economics, medicine and programming.</p><blockquote>&ldquo;human creativity without strong foundations is an oxymoron&rdquo;<small><a href="../silicon-valley-girl_2026-10-06_nobel-economist-how-to-stay-valuable-as-ai-changes-work-daron-acemoglu.html#education-skills">Daron Acemoglu</a><a class="q-play" href="https://www.youtube.com/watch?v=0lsasYuzhL4&amp;t=1890s" target="_blank" rel="noopener">&#9654; 0:31:32</a></small></blockquote><p class="q-who"><a href="../silicon-valley-girl_2026-10-06_nobel-economist-how-to-stay-valuable-as-ai-changes-work-daron-acemoglu.html#education-skills">Daron Acemoglu</a>, <a href="../matt-pocock_2026-08-19_live-uncle-bob-on-software-fundamentals-in-the-age-of-ai.html#learning-strategic-programming">Robert C. Martin</a>, <a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#learning-ladder">Karim Lakhani</a>, <a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#four-skills-taste">Ethan Mollick</a>, <a href="../silicon-valley-girl_2026-09-25_stanford-doctor-never-tell-ai-what-you-think-is-wrong-with-you.html#deskilling-future">Jonathan Chen</a>, <a href="../silicon-valley-girl_2026-08-28_the-biggest-opportunities-in-ai-aren-t-where-you-think.html#ai-bad-for-learning-learnvector">Andrew Ng</a>, <a href="../silicon-valley-girl_2026-12-15_former-yahoo-ceo-how-to-find-your-next-big-ai-idea-without-copying-marissa-mayer.html#ai-bigger">Marissa Mayer</a>, <a href="../codehead_2026-07-28_why-most-devs-stop-improving.html#ai-dependency-atrophy">CodeHead</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><i></i><i></i><span>5 people</span></div><h3>Tell good from bad</h3><p>AI gives you a hundred versions. Someone still has to know which one is right, and that comes from practice and context, not from a prompt.</p><blockquote>&ldquo;in the area where you are narrowly aiming you need to stand out you need a differentiator&rdquo;<small><a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#four-skills-taste">Ethan Mollick</a><a class="q-play" href="https://www.youtube.com/watch?v=sHHYVvG_C4Q&amp;t=951s" target="_blank" rel="noopener">&#9654; 0:15:53</a></small></blockquote><p class="q-who"><a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#four-skills-taste">Ethan Mollick</a>, <a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#adversarial-taste">Karim Lakhani</a>, <a href="../silicon-valley-girl_2026-09-08_superhuman-ceo-how-to-position-yourself-now-before-the-next-ai-phase-2026-2027.html#ai-not-replace">Shishir Mehrotra</a>, <a href="../silicon-valley-girl_2026-08-28_the-biggest-opportunities-in-ai-aren-t-where-you-think.html#human-context-advantage">Andrew Ng</a>, <a href="../silicon-valley-girl_2026-12-08_google-s-head-of-research-the-ai-shift-most-people-are-missing.html#friction-judgment">Yossi Matias</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><i></i><span>4 people</span></div><h3>Choose the right problem</h3><p>Execution moves down the ladder to AI. Deciding what to solve, and whether it should be built at all, moves up in value.</p><blockquote>&ldquo;the hardest thing is to know what to want&rdquo;<small><a href="../imagination-in-action_2026-09-30_what-happens-when-ai-becomes-part-of-us-the-next-endeavor-2026.html#what-stays-human">Yoav Shoham</a><a class="q-play" href="https://www.youtube.com/watch?v=QXTsBpkZ5Ao&amp;t=1277s" target="_blank" rel="noopener">&#9654; 0:21:19</a></small></blockquote><p class="q-who"><a href="../silicon-valley-girl_2026-09-08_superhuman-ceo-how-to-position-yourself-now-before-the-next-ai-phase-2026-2027.html#pshe-ladder">Shishir Mehrotra</a>, <a href="../silicon-valley-girl_2026-12-08_google-s-head-of-research-the-ai-shift-most-people-are-missing.html#friction-judgment">Yossi Matias</a>, <a href="../imagination-in-action_2026-09-30_what-happens-when-ai-becomes-part-of-us-the-next-endeavor-2026.html#what-stays-human">Yoav Shoham</a>, <a href="../imagination-in-action_2026-09-30_what-happens-when-ai-becomes-part-of-us-the-next-endeavor-2026.html#next-generation">Vanessa Parli</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><i></i><span>4 people</span></div><h3>Answer for the result</h3><p>The agent does the work and a person still owns the outcome. "The AI said so" is not a defence.</p><blockquote>&ldquo;I have fired people who have told me the AI gave me that.&rdquo;<small><a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#three-modes">Karim Lakhani</a><a class="q-play" href="https://www.youtube.com/watch?v=vFOnDsy58NU&amp;t=0s" target="_blank" rel="noopener">&#9654; 0:00:00</a></small></blockquote><p class="q-who"><a href="../it-school_2026-12-22_sfarsitul-programarii-clasice-ce-trebuie-sa-stii-acum-cristian-ionesi.html#accountable-programmer">Cristian Ionesi</a>, <a href="../imagination-in-action_2026-09-30_what-happens-when-ai-becomes-part-of-us-the-next-endeavor-2026.html#what-stays-human">Satish (Dell)</a>, <a href="../simon-sinek_2026-11-06_leading-through-complexity-parts-1-2-simon-sinek.html#ai-data-point">Simon Sinek</a>, <a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#three-modes">Karim Lakhani</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><i></i><span>4 people</span></div><h3>Be someone people trust</h3><p>Buyers, patients and teams still want a person. What only people can do gains value as everything below it gets cheap.</p><blockquote>&ldquo;knowing everything doesn't make you somebody who's worthy of trust&rdquo;<small><a href="../silicon-valley-girl_2026-09-25_stanford-doctor-never-tell-ai-what-you-think-is-wrong-with-you.html#human-plus-ai">Jonathan Chen</a><a class="q-play" href="https://www.youtube.com/watch?v=oOpF0ZXSXuk&amp;t=0s" target="_blank" rel="noopener">&#9654; 0:00:02</a></small></blockquote><p class="q-who"><a href="../my-first-million_2026-08-26_how-a-5b-founder-is-using-ai-3-tutorials.html#agent-fleets-and-org-structure">Wade Foster</a>, <a href="../genius-network-highlights_2026-12-18_where-ai-takes-us-next-peter-diamandis-ray-kurzweil-dan-sullivan.html#what-stays-human">Peter Cobabe</a>, <a href="../silicon-valley-girl_2026-09-25_stanford-doctor-never-tell-ai-what-you-think-is-wrong-with-you.html#human-plus-ai">Jonathan Chen</a>, <a href="../silicon-valley-girl_2026-10-20_claude-engineering-lead-why-giving-ai-full-access-changes-everything.html#empathy-and-careers">Felix Rieseberg</a></p></div><div class="q-it"><div class="q-n"><i></i><i></i><i></i><i></i><span>4 people</span></div><h3>Have work people can see</h3><p>Anyone can polish a CV with AI, so finished projects speak louder than applications and degrees.</p><blockquote>&ldquo;show work to get work&rdquo;<small><a href="../silicon-valley-girl_2026-12-01_linkedin-ceo-founders-are-up-70-ai-now-does-the-boring-part.html#standing-out">Daniel Shapiro</a><a class="q-play" href="https://www.youtube.com/watch?v=iIHrpyXol0s&amp;t=750s" target="_blank" rel="noopener">&#9654; 0:12:32</a></small></blockquote><p class="q-who"><a href="../silicon-valley-girl_2026-12-01_linkedin-ceo-founders-are-up-70-ai-now-does-the-boring-part.html#standing-out">Daniel Shapiro</a>, <a href="../silicon-valley-girl_2026-09-08_superhuman-ceo-how-to-position-yourself-now-before-the-next-ai-phase-2026-2027.html#skip-recruiting">Shishir Mehrotra</a>, <a href="../silicon-valley-girl_2026-10-20_claude-engineering-lead-why-giving-ai-full-access-changes-everything.html#empathy-and-careers">Felix Rieseberg</a>, <a href="../it-school_2026-12-22_sfarsitul-programarii-clasice-ce-trebuie-sa-stii-acum-cristian-ionesi.html#juniors-context">Cristian Ionesi</a></p></div></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">What the studies say</div>
+      <h2>The catch: better results, weaker skills</h2>
+      <div class="q-two"><div><h3>With AI, today</h3><div class="q-it"><p>GPT-4 alone diagnosed better than doctors who had access to it.</p><small><a href="../silicon-valley-girl_2026-09-25_stanford-doctor-never-tell-ai-what-you-think-is-wrong-with-you.html#human-plus-ai">Jonathan Chen, on their own study</a></small></div><div class="q-it"><p>In a trial with 70 doctors, those who saw the AI's view before forming their own did better.</p><small><a href="../silicon-valley-girl_2026-09-25_stanford-doctor-never-tell-ai-what-you-think-is-wrong-with-you.html#human-plus-ai">Host citing a trial Chen co-authored</a></small></div><div class="q-it"><p>One person with AI matched the output of a two-person team at P&amp;G.</p><small><a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#expertise-curve">Karim Lakhani, on their own study</a></small></div></div><div><h3>Your skill, later</h3><div class="q-it"><p>Doctors found more polyps with AI. When it was switched off, they did worse than before they ever had it.</p><small><a href="../silicon-valley-girl_2026-09-25_stanford-doctor-never-tell-ai-what-you-think-is-wrong-with-you.html#deskilling-future">Jonathan Chen, on another team's study</a></small></div><div class="q-it"><p>133 patent lawyers judged better with AI. Once it was removed, only the senior ones kept the gain.</p><small><a href="../silicon-valley-girl_2026-12-08_google-s-head-of-research-the-ai-shift-most-people-are-missing.html#friction-judgment">Host, in the Yossi Matias interview</a></small></div><div class="q-it"><p>Of 244 consultants, 27% handed everything to AI. They learned the least.</p><small><a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#three-modes">Host citing Karim Lakhani's study</a></small></div></div></div><p class="q-read"><b>Takeaway.</b> Leaning on AI can be right for today's result and wrong for your skill at the same time. So decide per task. If you only need the result, let AI go first. If you need to stay good at it, go first yourself.</p>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Both sides, side by side</div>
+      <h2>Where they split</h2>
+      <div class="q-split"><h3>Can your judgment be written down and handed over?</h3><div class="q-two"><div><h3>Yes, much of it</h3><p>Jones turns dozens of past decisions into a skill the agent improves by itself. Rieseberg distils years of feedback into rules. Cherny says code review and the decision to ship are already automated on their team.</p><p class="q-who"><a href="../ai-news-strategy-daily-nate-b-jones_2026-12-23_3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model.html#hill-climbing">Nate B Jones</a>, <a href="../silicon-valley-girl_2026-10-20_claude-engineering-lead-why-giving-ai-full-access-changes-everything.html#process-over-output">Felix Rieseberg</a>, <a href="../lex-fridman_2026-12-20_anthropic-claude-claude-code-ai-agents-the-future-of-programming-lex-fridman-podcast-507.html#quality">Boris Cherny</a></p></div><div><h3>Not the part that matters</h3><p>Mollick calls mapping your own thinking into a workflow "kind of made up": delegate as you would to a team. Ng says people hold years of context that never reaches the AI.</p><p class="q-who"><a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#managing-agents">Ethan Mollick</a>, <a href="../silicon-valley-girl_2026-08-28_the-biggest-opportunities-in-ai-aren-t-where-you-think.html#human-context-advantage">Andrew Ng</a></p></div></div><p class="q-read"><b>Takeaway.</b> The yes side works where decisions repeat and you can see how they turned out. Judgment you use often and can score is the most exposed; one-off calls with hidden context are the least.</p></div><div class="q-split"><h3>Specialist or generalist?</h3><div class="q-two"><div><h3>Generalist</h3><p>Aslam says specialization is dead and hires motivated generalists, because many small bets survive a shock better than one big one.</p><p class="q-who"><a href="../genius-network-highlights_2026-12-18_where-ai-takes-us-next-peter-diamandis-ray-kurzweil-dan-sullivan.html#jobs-dispute">Kasim Aslam</a></p></div><div><h3>Deep first, then wide</h3><p>Mollick puts deep knowledge first among four skills, before wide knowledge, agency and taste. Shapiro says real craft in marketing, finance, law or sales is worth more once you add AI.</p><p class="q-who"><a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#four-skills-taste">Ethan Mollick</a>, <a href="../silicon-valley-girl_2026-12-01_linkedin-ceo-founders-are-up-70-ai-now-does-the-boring-part.html#ai-jobs-2027">Daniel Shapiro</a></p></div></div><p class="q-read"><b>Takeaway.</b> Both sides reject the narrow specialist who only does their part. Go deep in one thing, then let AI widen the rest.</p></div><div class="q-split"><h3>Who is most exposed?</h3><div class="q-two"><div><h3>Juniors</h3><p>Biriș expects junior programmers to disappear, along with other jobs that are easy to replace.</p><p class="q-who"><a href="../sandu-babasan_2026-09-28_cum-face-singur-munca-unei-echipe-intregi-cu-ai-i-sergiu-biris-i-sbp-79.html#ai-jobs-humanoids">Sergiu Biriș</a></p></div><div><h3>The middle</h3><p>Lakhani sees more risk for middle managers, because juniors pick up AI without fear. Mosseri would look at how fast someone improves, not where they stand today.</p><p class="q-who"><a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#expertise-curve">Karim Lakhani</a>, <a href="../silicon-valley-girl_2026-11-17_head-of-instagram-reveals-how-the-top-1-actually-work-with-ai.html#management">Adam Mosseri</a></p></div></div><p class="q-read"><b>Takeaway.</b> Neither side points at age. The risk sits with anyone who only passes work along.</p></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">The one who disagrees with the question</div>
+      <h2>It may be the wrong question: own shares, don't sell hours</h2>
+      <div class="q-it" style="border:0"><p>Dave Blundin says AI's gains go to owners, so being more valuable at work may not mean being paid more. The advice is to find an employer where staff are shareholders, or own something yourself. Blundin is a venture investor, so this is also the investor's side of the table.</p><blockquote>&ldquo;Almost all value is going to capital gains through ownership and equity and not to payroll.&rdquo;<small><a href="../peter-h-diamandis_2026-09-22_ask-the-mates-anything-round-2-moonshots-ama-293.html#careers-equity">Dave Blundin</a><a class="q-play" href="https://www.youtube.com/watch?v=s5BFumpCH_Q&amp;t=1845s" target="_blank" rel="noopener">&#9654; 0:30:47</a></small></blockquote></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Steps taken from the videos</div>
+      <h2>What to try</h2>
+      <div class="q-grid"><div class="q-it"><h3>Go first, then ask</h3><p class="q-when">Writing, ideas, anything where your own angle matters</p><ol><li>Write your ideas or first draft yourself, before opening AI.</li><li>Then ask AI for more options and compare them with yours.</li><li>Keep what is better, and keep your own voice.</li></ol><p class="q-who"><a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#managing-agents">Ethan Mollick</a></p></div><div class="q-it"><h3>Make AI argue against you</h3><p class="q-when">Before a decision or a proposal</p><ol><li>Ask for the counterargument first, before any answer.</li><li>Ask for three reasons the plan fails, then for red flags and black swans.</li><li>Have a fresh session attack the result. Never let the one that did the work grade itself.</li></ol><p class="q-who"><a href="../silicon-valley-girl_2026-10-30_harvard-ai-professor-the-people-most-at-risk-from-ai-arent-who-you-think.html#adversarial-taste">Karim Lakhani</a>, <a href="../silicon-valley-girl_2026-10-20_claude-engineering-lead-why-giving-ai-full-access-changes-everything.html#verification">Felix Rieseberg</a></p></div><div class="q-it"><h3>Keep the choice points</h3><p class="q-when">Handing a longer job to an agent</p><ol><li>Name the points where it must check in with you.</li><li>Ask for several different examples there, and pick one.</li><li>Say what good and bad look like.</li><li>Watch closely at the start, when it drifts most.</li></ol><p class="q-who"><a href="../silicon-valley-girl_2026-11-03_whartons-top-ai-professor-stop-starting-software-companies-the-real-ai-money-is-here.html#managing-agents">Ethan Mollick</a></p></div><div class="q-it"><h3>Turn your judgment into a tool</h3><p class="q-when">People keep bringing you the same hard call</p><ol><li>Collect dozens of past decisions and set some aside for testing.</li><li>Talk the odd ones through with an agent until your hidden reasons come out.</li><li>Let it redo the old cases, see where it disagrees with you, and revise.</li><li>Test it on the cases you set aside, with the labels hidden.</li><li>Remove bad habits from the data, such as saying yes to whoever pushes hardest.</li></ol><p class="q-who"><a href="../ai-news-strategy-daily-nate-b-jones_2026-12-23_3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model.html#test-the-judgment">Nate B Jones</a></p></div><div class="q-it"><h3>Practise where it's cheap to fail</h3><p class="q-when">Learning to judge or to lead, at any level</p><ol><li>Pick a small side project, ideally with a friend.</li><li>Repeat the same skill often, with fast feedback.</li><li>Put the result where people can see it.</li></ol><p class="q-who"><a href="../silicon-valley-girl_2026-09-08_superhuman-ceo-how-to-position-yourself-now-before-the-next-ai-phase-2026-2027.html#skip-recruiting">Shishir Mehrotra</a></p></div></div>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Worth keeping in mind</div>
+      <h2>Who is speaking</h2>
+      <ul class="memo-list"><li>Most of these people sell, build or teach AI, or did well from their own path. Their agreement is a strong hint, not proof.</li><li>The studies above are as told in the videos, some of them by the host. Ng and CodeHead also mention research on lost skills without naming a study.</li><li>The clips from Kasim Aslam and Peter Cobabe come from a compilation without dates, so they may be older than the brief.</li><li>11 of the 22 videos come from one show, Silicon Valley Girl, so many of these people were asked similar questions.</li></ul>
+    </section>
+  </div>
+</div>
+<script>(function(){var d=new Date().toISOString().slice(0,10);
+document.querySelectorAll('[data-due]').forEach(function(e){if(e.dataset.due<d)e.remove()});
+document.querySelectorAll('.next').forEach(function(u){if(!u.children.length)u.closest('section').remove()});})();</script>
+</body>
+</html>

@@ -85,6 +85,7 @@ from build_kb import DB_PATH as KB_PATH, build as build_kb
 import dossier
 import enrich
 import memo
+import question
 import signals
 from entities import Registry, split_list as _split_entity_list
 
@@ -1132,6 +1133,11 @@ def _render_dossier_links(cat, group):
     return f'<div class="dos-list">{"".join(links)}</div>'
 
 
+def _render_question_links(pages):
+    """Question pages listed above the topics; dos-lead lines stay visible during a search."""
+    return "".join(f'<p class="dos-lead"><a href="{esc(p)}">{esc(t)}</a> One question, answered across the Life and Dev briefs.</p>' for t, p in pages)
+
+
 LEADS_LINK = ('<p class="dos-lead"><a href="dossiers/leads.html">Stakes and unnamed companies</a> '
               'What speakers say they back, and companies they describe without naming.</p>')
 
@@ -1439,6 +1445,7 @@ def build_index():
     kb_warnings = build_kb(briefs, reg, stances=STANCES)
     con = dossier.connect()
     cat = dossier.build_all(con)
+    questions = question.build_all(con)
     con.close()
     memos = [(f'{m.get("week") or m["month"]} · {m.get("title") or "memo"}', p[:-5] + ".html")
              for m, p in ((json.load(open(p, encoding="utf-8")), p) for p in memo.month_paths() + memo.memo_paths())
@@ -1495,7 +1502,7 @@ def build_index():
     <div id="view-channel" class="view">{_render_channel_view(briefs)}</div>
     <div id="view-entity" class="view">{LEADS_LINK}{entity_html}</div>
     <div id="view-people" class="view">{_render_dossier_links(cat, "People")}</div>
-    <div id="view-topics" class="view">{_render_dossier_links(cat, "Topics")}</div>
+    <div id="view-topics" class="view">{_render_question_links(questions)}{_render_dossier_links(cat, "Topics")}</div>
     <div id="view-signals" class="view">{signals_html}</div>
     <div id="view-content" class="view"><div id="hits-mount"></div></div>
   </div>

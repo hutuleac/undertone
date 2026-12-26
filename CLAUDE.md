@@ -95,6 +95,11 @@ Key things baked into the current skill that aren't obvious from a first read:
   prints `lead?` lines so they aren't missed. Older briefs: `kb/leads_backfill.json` (keyed by video id,
   171 rows; every older transcript passed through a wide first-person filter and the hits read, so
   stakes phrased unusually can still be missing; plain positions in listed shares stay in stances). Table `leads` in `brain.db`, page `dossiers/leads.html`.
+- **Question pages (Dec 2026, pilot):** one real question answered across Life and Dev briefs: what people agree on,
+  where they split, what to try. Content is hand-written in `kb/questions/<slug>.json` (sources are
+  `<video id>#<theme id>`), rendered by `scripts/question.py` on every rebuild to `dossiers/question-<slug>.html`,
+  linked above Topics. Check speakers in the transcript, not the brief: hosts often cite the study or say the line.
+  `question.py check` tests quotes and sources.
 - **Asking questions:** the `ask-brain` skill (`skill/ask-brain/`, symlinked from `~/.claude/skills`)
   runs `scripts/ask.py --who --entity --topic --text --since --side`.
 - **Coverage is checked mechanically, not from memory:**
