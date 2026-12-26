@@ -7306,6 +7306,15 @@
      "color": "green"
     },
     {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
      "key": "anything",
      "ticker": null,
      "display": "Anything",

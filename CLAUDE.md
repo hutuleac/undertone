@@ -153,8 +153,8 @@ Key things baked into the current skill that aren't obvious from a first read:
     summary only.
 
 ## Backlog (agreed, not built — Oct 2026)
-- **NEXT, 2026-12-27: scheduled memo routine** (approved, not created yet). User creates it in claude.ai >
-  Claude Code, then we run it once as a test and check the result. Fridays 07:00 UTC, prompt = "Follow
+- **NEXT, 2026-12-27: scheduled memo routine** (approved, not created yet: the API needs a cloud environment id and none is known
+  on this Mac). User creates the environment in claude.ai > Claude Code, then we create the routine, run it once and check the result. Fridays 07:00 UTC, prompt = "Follow
   skill/yt-stocks-brain/ref/scheduled-memo.md". Creating it needs a claude.ai cloud environment with push access to this repo.
 - **Weekly memo W53 was written early, on Sat 2026-12-26** (covers all briefs up to then). Next: the December
   monthly memo is due from Fri 2027-01-01, the next weekly in W01 (from Mon 2027-01-04). By hand if the routine isn't running: `ref/weekly-memo.md`.

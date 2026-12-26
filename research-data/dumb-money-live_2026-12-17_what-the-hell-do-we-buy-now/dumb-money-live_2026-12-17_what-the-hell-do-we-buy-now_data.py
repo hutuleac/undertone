@@ -100,7 +100,7 @@ THEMES = [
         "title": "Google's search cracks vs Meta's AI ad machine",
         "lead": "Chris loves Google as a frontier-model company but fears the search business and incumbent caution, while Meta could win the AI ad race.",
         "bullets": [
-            "His Google position is about 25% of his Amazon position and he wants to sell some; Dave would hold even less.",
+            "One host says he has too much Google and wants to sell some; one holds about **25%** as much Google as Amazon and is told to make the gap far wider.",
             "Search is roughly 80-85% of revenue; Chris saw cracks a year ago, the world saw them last quarter, and he expects deeper cracks next earnings.",
             "Incumbents 'are just not capable of being bold': Google runs like a government, while Anthropic and OpenAI still think like startups; Dave worked at Yahoo for a decade.",
             "Meta, as the largest ad company, could lift ad efficiency **200-300%** with AI targeting; Dave sees Muse as a new product category beyond the feed.",
@@ -155,6 +155,7 @@ THEMES = [
             "Jordan: negative dealer gamma makes moves fast both ways; Chris ignores technicals such as the death cross.",
             "Cyber risk: Prudential 401k holders were locked out about 12 days in a hack its spokespeople linked to AI; rumors of four unreleased Anthropic models.",
             "'2,000 years of math breakthroughs in two weeks'; Chris expects physics breakthroughs in one to two years, possibly solving energy after the Iran crisis; Jordan wants a room-temperature superconductor.",
+            "Chris says a multitude of stock market crashes is possible over the next year, with the financial system freezing for hours to days; he stays almost fully invested, with leverage in check.",
             "Micron beat and raised after the bell but fell 5% after hours after rising 7.5% in the day.",
         ],
         "quote": {"text": "You know what the best thing is to be right now, Dave? A financial influencer with no ethics.", "cite": "— Chris Camillo"},
@@ -181,6 +182,7 @@ HOT_TAKES = [
 ]
 
 CLAIMS = [
+    {"who": "Chris Camillo", "claim": "There could be a multitude of stock market crashes over the next year, with the financial system freezing for hours to days at a time.", "metric": "stock market crashes", "target": "several", "by": "2027-12", "condition": None, "entity": None, "theme": "headline-market"},
     {"who": "Andy Jassy (cited by Jordan Giesige)", "claim": "AWS reaches $1 trillion in annualized revenue over the next decade.", "metric": "AWS annualized revenue", "target": "$1 trillion", "by": "next decade", "condition": None, "entity": "Amazon (AMZN)"},
     {"who": "Chris Camillo", "claim": "Amazon and a few cash-rich firms buy stranded data-center projects at deep discounts.", "metric": "data-center acquisitions", "target": "deep discount buyouts", "by": "two to four years", "condition": None, "entity": "Amazon (AMZN)"},
     {"who": "Chris Camillo", "claim": "Amazon's Anthropic stake, about $400B, could grow to a trillion quickly.", "metric": "Anthropic stake value", "target": "$1 trillion", "by": None, "condition": None, "entity": "Amazon (AMZN)"},

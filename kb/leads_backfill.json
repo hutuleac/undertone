@@ -62,7 +62,8 @@
     {"name": "d-Matrix", "what": "Inference chips that stack memory on compute to get past the bandwidth limits of HBM.", "who": "Pat Gelsinger", "tie": "invested", "sector": "semis", "quote": "we have a company Dmatrix", "heard": "Dmatrix"}],
   "WbqaKKLNlaI": [
     {"name": null, "what": "One of a handful of AI prediction companies trying to forecast markets; he would not say which.", "who": "Chris Camillo", "tie": "advises", "sector": "finance", "quote": "I'm advising one of the large uh prediction AI companies"},
-    {"name": "Anthropic", "what": "Claude maker; holds a stake but thinks a $30-40T valuation would run into governments, unlike Amazon.", "who": "Chris Camillo", "tie": "invested", "sector": "ai-infra", "quote": "I'm invested in Anthropic"}],
+    {"name": "Anthropic", "what": "Claude maker; holds a stake but thinks a $30-40T valuation would run into governments, unlike Amazon.", "who": "Chris Camillo", "tie": "invested", "sector": "ai-infra", "quote": "I'm invested in Anthropic"},
+    {"name": null, "what": "One of the listed positions beside Nvidia, Micron and Robinhood that make up most of his portfolio outside Amazon; the captions garble the name.", "who": "Chris Camillo", "tie": "invested", "sector": null, "quote": "I got Vive, I got Micron, I got Robinhood", "heard": "Vive"}],
   "ipR3gsHE9U0": [
     {"name": null, "what": "One of \"the big three\" humanoid robot companies, backed eight years ago.", "who": "Chris Camillo", "tie": "invested", "sector": "robotics", "quote": "the founders of one of the big three robot companies"},
     {"name": null, "what": "A couple of Japanese companies, one making the scanning equipment that tests chips before they go into the rack.", "who": "Chris Camillo", "tie": "invested", "sector": "semis", "quote": "I'm invested in a couple foreign companies in Japan"}],

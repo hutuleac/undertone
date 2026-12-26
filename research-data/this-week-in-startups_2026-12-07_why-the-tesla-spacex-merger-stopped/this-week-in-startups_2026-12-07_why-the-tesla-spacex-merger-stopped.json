@@ -37,7 +37,7 @@
     "Calacanis's read on the gap: Tesla holders (no gains in four or five years) want about $800 a share, while SpaceX is depressed because the AI trade is off.",
     "His trigger: SpaceX near **$200** (52-week high 225), roughly a $2.5 trillion value, and the deal would already be done.",
     "Case for combining: shared talent, shared bets on super intelligence, chips and Optimus, and resilience across timelines. X, xAI and Cursor already sit inside SpaceX.",
-    "Counterpoint he raises himself: spun-out parts earn higher valuations; a conglomerate is more forgiving for management but does not optimise valuation.",
+    "Counterpoint he raises himself: spun-out parts earn higher valuations; a conglomerate is more forgiving for management but does not optimise valuation. His example: YouTube, search, Android and Waymo would be worth more apart than inside Google.",
     "Political clock: a Democratic win in 2028 could mean 8-12 anti-M&A years."
    ],
    "quote": {
@@ -59,6 +59,13 @@
      "stance": "OWNS",
      "conviction": "Medium",
      "horizon": "Q2 2027"
+    },
+    {
+     "name": "Alphabet (GOOGL)",
+     "blurb": "YouTube, search, Android and Waymo seen as worth more apart",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     }
    ]
   },
@@ -202,6 +209,7 @@
     "Harris: few staff are quitting in protest, which he takes as evidence against the doom stories.",
     "Eric S. Raymond claims Huang's ouster from Nvidia was about his open-source support, not spies or chip exports. Calacanis sees something to it, as parallel efforts rather than one plot.",
     "His mechanism: holders of Anthropic or OpenAI stakes leaking or lobbying, e.g. pointing Congress and journalists at **MegaSpeed**.",
+    "Calacanis said Huang was competing with his own customers once he started buying open source, and heard through a back channel that Huang wasn't pleased with that framing.",
     "Open source is the main headwind for both labs, he argues; a guest on the show that day had moved 90% of token usage to open-source models."
    ],
    "quote": {
