@@ -3,7 +3,7 @@
  "date": "2026-12-26",
  "since": "2026-12-22",
  "title": "The rally fixed prices, not the financing",
- "summary": "AI stocks bounced hard after the Lutnick hearing, but the people buying them now talk about when to leave. Demand is still not the dispute: debt, a 5% 10-year yield and one chip supply chain are. Read it as thin evidence, because only 15 of the 53 new briefs are about markets and one channel drives most of the AI infra jump.",
+ "summary": "AI stocks bounced hard after the Lutnick hearing, and the loudest buyer already has an exit plan. Demand for 2027 is not the dispute. How the buildout is financed, and whether demand holds after 2028, now are. Read it as thin evidence, because only 15 of the 53 new briefs are about markets and one channel drives most of the AI infra jump.",
  "insights": [
   {
    "title": "Lenders, not stock buyers, now set the pace of the buildout",
@@ -23,20 +23,18 @@
    ]
   },
   {
-   "title": "The bulls are buying with an exit date",
+   "title": "The debate moves to what happens after 2027",
    "bullets": [
-    "Grow Your Wealth put $18,000 of new cash plus the last META shares into Nvidia on December 18. Five days later Nvidia was on the exit list with AMD, Broadcom, Nebius and IREN.",
-    "The plan is to sell into euphoria by the second half of 2027, with VIX under 14. AM also uses VIX 14 as the point to adjust portfolios.",
-    "Ives moved the capex peak up from 2028 to 2027. Alden expects chip earnings to rise in 2027, but with much lower percentage growth.",
-    "AI infra / neoclouds went from 10% to 30% of briefs, back to its earlier 31%. Five of those 9 briefs are Grow Your Wealth, who owns the names.",
+    "FundaAI, cited by Grow Your Wealth, asks whether paid AI use can absorb the buildout after 2028. Grow Your Wealth calls it the central question and has no answer.",
+    "One voice already has an exit plan: Grow Your Wealth put $18,000 of new cash plus the proceeds of the last 100 META shares into Nvidia, and means to sell it with AMD, Broadcom, Nebius and IREN into euphoria by the second half of 2027.",
+    "Ives moved the capex peak up from 2028 to 2027. Alden expects chip earnings to rise in 2027, but with much lower percentage growth. Ives rejects the sharp 2028 drop he says the market is pricing in.",
+    "AI infra / neoclouds went from 10% to 30% of briefs, back to its earlier 31%. Six of those 9 briefs are Grow Your Wealth, who owns the names.",
     "Pal disagrees outright: it is never going to be a demand problem."
    ],
    "evidence": [
-    "growyourwealth_2026-12-18_am-vandut-ultimele-meta-si-am-cumparat-nvidia.html",
     "growyourwealth_2026-12-23_pre-pce-morning-why-he-plans-to-leave-ai-chips-on-euphoria-the-331-0-export-vote-and-starship-s-double-catch.html",
-    "growyourwealth_2026-12-24_semiconductorii-revin-iar-eu-imi-schimb-strategia-din-2027.html",
+    "growyourwealth_2026-12-18_am-vandut-ultimele-meta-si-am-cumparat-nvidia.html",
     "anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html",
-    "am_2026-12-20_materialul-video-de-duminica-by-am-20-12-2026.html",
     "vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html",
     "raoul-pal-the-journey-man_2026-12-24_raoul-pal-what-happens-when-ai-becomes-100x-smarter.html"
    ]
@@ -47,7 +45,7 @@
     "Software margins vs AI spend is the only emerging narrative: 3% to 10% of briefs, with sentiment from -0.33 to +0.43. That is still just 3 briefs.",
     "Ives ranks cybersecurity first and a software comeback second, with cyber budgets doubling in three to four years.",
     "Alden agrees the hacking threat is here but keeps security stocks in the \"too hard pile\". Burry, cited earlier in December, is short CrowdStrike and Palo Alto.",
-    "Navan went from $8 to about $32 after replacing most frontier-model use with its own small model. The account comes from its CEO.",
+    "Navan recovered from $8 to about $32. Its CEO credits investors seeing that it is not SaaS. Separately, it replaced most frontier-model use with its own small model.",
     "That is also the threat to the labs: Ives calls open-weight models Anthropic's biggest headwind."
    ],
    "evidence": [
@@ -88,7 +86,7 @@
   },
   {
    "title": "Navan as the test of owning your AI",
-   "why": "New name, 3 briefs, sentiment +0.83. Two of the three are from Pompliano and the bullish price call is the CEO's own, so look for an outside view.",
+   "why": "New name, 3 briefs, sentiment +0.83. They come from its CEO, Pompliano's show and a16z describing a portfolio company, so look for an outside view.",
    "entities": [
     "navan"
    ]
@@ -512,7 +510,7 @@
     "sent_recent": 0.67,
     "sent_prior": 0.78,
     "emerging": false,
-    "label": "power producers"
+    "label": "AI power / Vistra-Vertiv"
    },
    {
     "members": [
