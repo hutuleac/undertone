@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: How I Built the Most AI-Pilled Company in the World | Jacob Sansbury</title>
+<meta name="description" content="Spawn&#x27;s Claude agents in Slack · shipping to production without approval · $3 million a month in tokens · no wikis · games built from inside · Peter Yang">
+<meta property="og:site_name" content="underTone">
+<meta property="og:title" content="How I Built the Most AI-Pilled Company in the World | Jacob Sansbury">
+<meta property="og:description" content="Spawn&#x27;s Claude agents in Slack · shipping to production without approval · $3 million a month in tokens · no wikis · games built from inside · Peter Yang">
+<meta property="og:image" content="https://hutuleac.github.io/undertone/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:14px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:16px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:11.5px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:12.5px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="page brief">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>How I Built the Most AI-Pilled Company in the World | Jacob Sansbury</h1>
+    <div class="byline">
+      Channel: <b>Peter Yang</b> &middot; Speaker: <b>Jacob Sansbury (guest, founder of Spawn), Peter Yang (host)</b> &middot; <b>2026-12-06</b>
+      <div class="stats-line"><span class="threads">5 threads · Spawn's Claude agents in Slack · shipping to production without approval · $3 million a month in tokens · no wikis · games built from inside &middot; </span><a href="https://www.youtube.com/watch?v=LD0UjRTQSEk" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li>Spawn, a game-making platform with about 10 employees, spent around <b>$3 million</b> on Claude in one month, according to host Peter Yang.</li><li>Named agents live in Slack, take bug reports and ship to production without human approval.</li><li>Safety comes from <b>fast rollback</b>: any part of the product can be reversed within 30 seconds.</li><li>No wikis. Agents read every meeting, message and email since 2024 and work out the answer each time.</li><li>Jacob Sansbury thinks a company of fewer than 20 people can go public.</li><li>The best games on Spawn still come from people with taste who stay close to the work.</li></ol></div>
+    </section>
+
+    
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
+    
+<section class="theme fold" id="agent-fleet">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">In use</span>
+    <span class="theme-status">SPAWN'S SETUP</span><span class="ttag">dev-workflow</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Spawn runs on named Claude agents that work like colleagues in Slack</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Each agent has a job, such as product manager, builder, engine, platform or community, and checks Slack between tasks as a person would.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Bugs arrive three ways: Discord reports, automatic alarms on errors and speed, and agents that <b>use the product</b> and note every problem.</li><li><span class="dot" style="background:#3f6b2e;"></span>Every Discord report gets an agent, enters the task list and is worked on until finished.</li><li><span class="dot" style="background:#3f6b2e;"></span>Half of the ten or so people are engineers. The rest are former creators, community managers and operations.</li><li><span class="dot" style="background:#3f6b2e;"></span>The fleet makes the product 1 to <b>2%</b> better every day. Rethinking basics happens separately, in a modified Claude Code, with agents focused on one goal.</li><li><span class="dot" style="background:#3f6b2e;"></span>The main agents all run Claude Fable at very high effort, with Opus for many sub-agents. Sansbury says any other model wouldn't work.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sansbury doesn't push for fast replies; people work badly that way too.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;They actually use the product entirely.&#8221;<cite>— Jacob Sansbury</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="no-gate">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Bold practice</span>
+    <span class="theme-status">SHIPPING EVERY HOUR</span><span class="ttag">dev-workflow</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Spawn dropped human approval after agents' fixes kept passing</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">After two weeks of approving nearly every fix, the team removed the gate. A bug that waited all night for a sleeping human settled it.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Changes go to staging first, then to everyone about once an hour, over roughly five minutes.</li><li><span class="dot" style="background:#8a6918;"></span>A bug that broke the homepage was rolled back in about <b>45 seconds</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Autonomy grew one problem at a time: draft fixes, then ship them, then react to live alarms. When one agent had too many inputs, they split it.</li><li><span class="dot" style="background:#8a6918;"></span>Every message carries a trust level, since anyone on Discord can copy the founder's name and photo. The team attacks its own system all the time.</li><li><span class="dot" style="background:#8a6918;"></span>Sansbury does care about outages, but sees a break by an agent as no worse than one by a human.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;we might as well just remove the gate and let it work in its own loop&#8221;<cite>— Jacob Sansbury</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is a game platform with quick rollback, and one bad change did reach a small set of devices while the team slept.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="token-roi">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contested</span>
+    <span class="theme-status">$3 MILLION A MONTH</span><span class="ttag">software</span><span class="ttag">career</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Spawn asks how many token dollars it can use well, not how few</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Spending is tracked token by token, yet Sansbury worries more about what they would miss by spending too little.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>You can see which tokens were wasted, which is impossible with people's minutes.</li><li><span class="dot" style="background:#8a6918;"></span>The return is measured in the product: how complex games get, how fast they run, on how many devices.</li><li><span class="dot" style="background:#8a6918;"></span>Headcount stays at 10 to 15. The agents do about a <b>thousand people's</b> work, which Sansbury says is why this wouldn't suit a company of a thousand.</li><li><span class="dot" style="background:#8a6918;"></span>The familiar problem returns: nobody knows what everyone is doing, so leaders stay close to the main bottleneck.</li><li><span class="dot" style="background:#8a6918;"></span>Sansbury says Apple gives engineers <b>$300 </b>a day in tokens, and Spawn spends at least 10 to 100 times that.</li><li><span class="dot" style="background:#8a6918;"></span>Yang's objection: this is easier for a startup than for a company already paying thousands of people.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;it's possible to build a company that IPOs with less than 20 people&#8221;<cite>— Jacob Sansbury</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Sansbury is the founder and shows no revenue figures. Creating on Spawn is free, and players can only pay creators.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="no-wikis">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Counterintuitive take</span>
+    <span class="theme-status">PRIMARY SOURCES ONLY</span><span class="ttag">dev-workflow</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">No wikis: agents reread the company's full history for each answer</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Summaries always lose the detail your next question needs, so Spawn stores the originals and lets agents work out the answer.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The codebase holds every meeting, Slack and Discord message and many emails, back to the call in <b>2024</b> where they decided to start Spawn.</li><li><span class="dot" style="background:#3f6b2e;"></span>It records why ideas failed as well as what was decided.</li><li><span class="dot" style="background:#3f6b2e;"></span>For a big question, the history is split over roughly 700 context windows. Each agent answers from its part, and the answers raise new questions.</li><li><span class="dot" style="background:#3f6b2e;"></span>This is more than search: the whole history gets read.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;almost every question needs a different wiki page&#8221;<cite>— Jacob Sansbury</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="games-inside">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Product</span>
+    <span class="theme-status">WHAT SPAWN MAKES</span><span class="ttag">software</span><span class="ttag">consumer</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">On Spawn you build a game from inside it, with friends and an agent</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Ask the agent Savi for mountains and they rise around you, with no reload. Sansbury's bet is that quick tries lead to good games.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Most games on the homepage took <b>a couple of days</b>; some creators spend weeks.</li><li><span class="dot" style="background:#3f6b2e;"></span>The hard part is the engine. When the ground rises, every player has to stay on top of it, in multiplayer too.</li><li><span class="dot" style="background:#3f6b2e;"></span>The team tested 250 people editing one world and rebuilt the way Git stores code to cope.</li><li><span class="dot" style="background:#3f6b2e;"></span>Savi also builds tools, dashboards and A/B tests, which creators can share as mods.</li><li><span class="dot" style="background:#3f6b2e;"></span>The worst and best games use the same AI, so the gap is human taste. Sansbury calls it an Iron Man suit, not a replacement.</li><li><span class="dot" style="background:#3f6b2e;"></span>Leaving a loop running overnight doesn't give a good game: creators have to stay close to it.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sansbury left Robinhood, which had bought their last startup, and <b>$20 </b>to 25 million in equity, to work on something they love.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It's more of an Iron Man suit than a replacement.&#8221;<cite>— Jacob Sansbury</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Spawn<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Jacob Sansbury: Platform for making and playing multiplayer games with an AI agent; about 10 employees.</span></div></div>
+      
+    </div>
+  </div>
+</section>
+
+    <section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div><h2>The Playbook</h2><div class="playbook"><div class="card"><div class="sec-eye">agents already draft good fixes</div><h3>Give an agent autonomy step by step</h3><ol><li>Let one agent read bug reports and draft fixes.</li><li>Approve each one and give feedback.</li><li>When you approve nearly all of them, remove the gate.</li><li>Connect live alarms so it can react while you sleep.</li><li>Split the agent in two when it gets too many inputs.</li></ol></div></div></section>
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">⏪</div><div class="tline"><span class="cat">Reliability:</span> <span class="txt">Get rollback under a minute before you let any agent ship alone</span></div></div><div class="irow"><div class="ic">🚪</div><div class="tline"><span class="cat">Autonomy:</span> <span class="txt">Count how often you reject an agent's work; remove the approval step only where it is almost never</span></div></div><div class="irow"><div class="ic">🗄️</div><div class="tline"><span class="cat">Knowledge:</span> <span class="txt">Save raw meetings and messages where agents can read them, instead of polishing summaries</span></div></div><div class="irow"><div class="ic">🛡️</div><div class="tline"><span class="cat">Security:</span> <span class="txt">Label each input to an agent by how far it can be trusted</span></div></div><div class="irow"><div class="ic">🎨</div><div class="tline"><span class="cat">Creative work:</span> <span class="txt">Stay in the loop on anything where taste decides, and make many quick tries</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;I think it's possible to build a company that IPOs with less than 20 people.&#8221; <cite>— Jacob Sansbury</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;I think if anything, I think it's fewer people.&#8221; <cite>— Jacob Sansbury</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;the agents are better at dealing with phishing attacks than most human teams that I've seen&#8221; <cite>— Jacob Sansbury</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Jacob Sansbury:</b> A company can go public with fewer than 20 people <span class="cmeta">employees at IPO · under 20</span></div><div class="ritem"><b>Jacob Sansbury:</b> Spawn stays at 10 to 15 people <span class="cmeta">headcount · 10-15</span> <span class="tag">Spawn</span></div><div class="ritem"><b>Jacob Sansbury:</b> Spawn grows beyond games into many kinds of content, as YouTube did after music videos <span class="cmeta">content types on Spawn · beyond games · a few years</span> <span class="tag">Spawn</span></div></div></div>
+    </section>
+
+    <section class="sec fold">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Spawn</b> <span class="rel">customer of</span> <b>Anthropic</b> &mdash; runs its agent fleet on Claude, around $3M in one month per the host</div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎮</div><div><div class="title">Yang regrets that many game developers <b>dislike AI</b>. Sansbury blames one-shot games, which give it a bad name. <span class="tag">Games</span></div></div></div></div></div>
+    </section>
+
+    <section class="sec" id="leads"><div class="sec-eye">Said on air, easy to miss</div><h2>Stakes &amp; Unnamed Companies</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#6d4b9c;"><div class="ritem"><b>Spawn</b> <span class="rel">Jacob Sansbury founded</span> &mdash; Platform where people build and play multiplayer games from inside the game with an AI agent; started in 2024, about 10 employees, free to create.</div></div></div></section>
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>How I built the most AI-pilled company in the world</b> <span class="rel">article</span> &mdash; Sansbury's own post, which led to this interview. <span class="tag">Jacob Sansbury</span></div><div class="ritem"><b>David Holz (Midjourney)</b> <span class="rel">person</span> &mdash; Urged Sansbury to write the lessons down. <span class="tag">Jacob Sansbury</span></div><div class="ritem"><b>Claude Fable and Opus</b> <span class="rel">tool</span> &mdash; Fable for the main agents, Opus for sub-agents. <span class="tag">Jacob Sansbury</span></div><div class="ritem"><b>Claude Code</b> <span class="rel">tool</span> &mdash; A modified version joins the agent network for deeper projects. <span class="tag">Jacob Sansbury</span></div></div></div></section>
+
+    <section class="sec fold" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Token</b> &mdash; The unit of text a model reads or writes, and what you pay for.</div><div><b>Context window</b> &mdash; How much a model can read at once.</div><div><b>Staging</b> &mdash; A copy of the product where changes are tried before users see them.</div></div></div>
+    </section>
+  </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
+</div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
+})();</script>
+<script>function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'← Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to…',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();</script>
+</body>
+</html>
