@@ -202,7 +202,7 @@ HOT_TAKES = [
      "cite": '— Blue Macellari, on AI content', "why": 'Said while admitting she sounds like a crazy person, after a standards effort collapsed over credentials.'},
     {"take": "Everybody's biggest client was Three Arrows Capital, and nobody knew.",
      "cite": '— Blue Macellari', "why": "Her diagnosis of the last cycle: it wasn't counterparty risk people misread, it was systemic exposure they couldn't see."},
-    {"take": 'AI sucked a lot of the air out of the room — the marginal buyer of the SpaceX IPO is a Solana holder.',
+    {"take": 'For your marginal crypto buyer, AI sucked a lot of air out of the room.',
      "cite": '— Blue Macellari', "why": "Explains crypto's underperformance as the same risk budget going to AI equities instead."},
     {"take": "I think you've got 5 years to make as much money as possible.",
      "cite": '— Raoul Pal', "why": 'His standing window, restated here as the frame for the whole conversation.'},

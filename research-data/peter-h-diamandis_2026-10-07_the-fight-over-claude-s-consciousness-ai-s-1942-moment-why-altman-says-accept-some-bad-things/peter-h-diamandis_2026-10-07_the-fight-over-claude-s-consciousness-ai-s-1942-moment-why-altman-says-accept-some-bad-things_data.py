@@ -234,7 +234,7 @@ HOT_TAKES = [
     {"take": "I think Mustafa... is on the wrong side of history here.", "cite": "— Alexander Wissner-Gross", "why": "Sharp disagreement on AI personhood"},
     {"take": "We're going to create AI personhood socially before we create it legally or scientifically.", "cite": "— Salim Ismail", "why": "Prediction about order of events"},
     {"take": "We're going to live in a solar system with the equivalent of trillions of humans.", "cite": "— Alexander Wissner-Gross", "why": "Numeric extrapolation by end of decade"},
-    {"take": "Treating nuclear power like a big knob... that was the stupidest thing.", "cite": "— Dave Blundin", "why": "Blunt dismissal of the risk-knob framing"},
+    {"take": "We treated it like a big old knob. We're like, well, we don't want to tolerate the risk. Let's dial all progress to near zero. That was the stupidest thing.", "cite": "— Dave Blundin", "why": "Blunt dismissal of the risk-knob framing"},
 ]
 
 CLAIMS = [

@@ -135,7 +135,7 @@ RELATIONS = [
 ]
 
 HOT_TAKES = [
-    {"take": "Bitcoin is the best hedge fund that's ever existed.", "cite": "— Jordi Visser", "why": "The episode's title claim — a direct, checkable comparison between Bitcoin's return/drawdown profile and history's most talked-about hedge fund run."},
+    {"take": "Arguably Bitcoin is the best hedge fund ever.", "cite": "— Jordi Visser", "why": "The episode's title claim — a direct, checkable comparison between Bitcoin's return/drawdown profile and history's most talked-about hedge fund run."},
     {"take": "Over the course of the next 5 years, AI will destroy all public companies — meaning it will destroy the growth certainty of all companies going forward.", "cite": "— Jordi Visser", "why": "A dated, sweeping structural call about every public company's terminal value, not just a sector view."},
     {"take": "Compute scarcity is a reality, and I don't care what anyone says about all the CDS on the hyperscalers.", "cite": "— Jordi Visser", "why": "A flat dismissal of a live bear-case data point (widening hyperscaler CDS spreads) that others read as a warning sign."},
     {"take": "I actually like what Kevin Warsh is doing. I believe using old academic models is going to be a problem.", "cite": "— Jordi Visser", "why": "An explicit endorsement of the Fed doing nothing, against a market that wanted a clearer signal."},

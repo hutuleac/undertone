@@ -217,11 +217,13 @@ def build(briefs, reg, path=DB_PATH, stances=()):
             db.executemany("INSERT INTO theme_topics VALUES (?,?,?,?)",
                            [(bid, t.get("id"), *x) for x in enrich.theme_topics(t, topics)])
         ppl = enrich.people(b["speakers"], b["channel"])
+        # one-word names are registered per show ('AM @ AM', see Registry.resolve_who)
+        find = lambda n: reg.find(n) or reg.find(f"{n} @ {b['channel']}")
         claim_who = Counter(k for c in d.get("claims") or []
                             for k in reg.resolve_who(c.get("who"), b["speakers"], b["channel"])[0])
         for e in b["entities"]:
             holders = [(k, "stated") for k in e.get("who_keys") or []] \
-                or [enrich.attribute(e.get("blurb"), ppl, claim_who, reg.find)]
+                or [enrich.attribute(e.get("blurb"), ppl, claim_who, find)]
             conv = None if e["conviction"] == "None" else e["conviction"]
             for who, basis in holders:
                 db.execute("INSERT INTO mentions VALUES (?,?,?,?,?,?,?,?,?,?,?)",
@@ -242,7 +244,7 @@ def build(briefs, reg, path=DB_PATH, stances=()):
             speakers, note = reg.resolve_who(c.get("who"), b["speakers"], b["channel"])
             o = outcomes.get(cid) or {}
             db.execute("INSERT INTO claims VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                       (cid, bid, c.get("who"), note, c.get("claim"), c.get("metric"),
+                       (cid, bid, c.get("who") or f"A speaker on {b['channel']}", note, c.get("claim"), c.get("metric"),
                         c.get("target"), c.get("by"), due, c.get("condition"), c.get("entity"),
                         c.get("theme") or enrich.match_theme(" ".join(str(c.get(k) or "") for k in ("claim", "metric", "entity")), bags),
                         o.get("status"), o.get("resolved_on"), o.get("evidence")))

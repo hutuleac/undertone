@@ -55,7 +55,7 @@
    "title": "AGI is a red herring; the real gap is pilot vs production",
    "lead": "The industry overreacts to ill-defined terms and underrates how unreliable-in-the-tail models block deployment.",
    "bullets": [
-    "Shoham: AI uses \"ill-defined and imprecise terms and builds mountains around them\"; intelligence is not one thing.",
+    "Shoham: AI uses ill-defined and imprecise terms and builds mountains around them; intelligence is not one thing.",
     "Boardrooms and earnings calls are full of experimentation, but apps that are **95% brilliant and 5% total garbage** are a nonstarter.",
     "Satish (Dell): the gap is real but **narrowing**; nobody is fine-tuning or waiting for the newest model anymore.",
     "Dell runs frontier models plus **N-1 and N-2 models**; many N-2 models are \"good enough.\"",

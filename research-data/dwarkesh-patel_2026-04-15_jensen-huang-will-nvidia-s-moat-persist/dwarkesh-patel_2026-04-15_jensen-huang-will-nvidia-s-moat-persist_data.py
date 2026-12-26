@@ -51,7 +51,7 @@ THEMES = [
         "color": "green",
         "badge": "High conviction",
         "status": "STATED — up to $250B in commitments, 2-3yr bottleneck horizon",
-        "title": "The $250B supply-chain lock-up — and Jensen's \"no bottleneck lasts more than 2-3 years\" claim",
+        "title": "The $250B supply-chain lock-up — and Jensen's claim that no bottleneck lasts more than 2-3 years",
         "lead": "**Nvidia has locked up an estimated $100-250B in upstream commitments across foundries, memory, and packaging — Jensen says every remaining physical bottleneck resolves within 2-3 years given a firm demand signal.**",
         "bullets": [
             "Recent filings reportedly show close to $100B in purchase commitments with foundries, memory, and packaging partners; SemiAnalysis has estimated the true figure could reach $250B — Jensen says much of this is explicit contracting, but a larger share is implicit: suppliers investing upstream because they trust Nvidia's downstream demand will absorb it.",
@@ -174,7 +174,7 @@ THEMES = [
 TAKEAWAYS = [
     {"icon": "\U0001F4CA", "tag": "Markets", "title": "Track Nvidia's reported market-share trend directly — Jensen's central defense against the TPU/ASIC threat is the claim that Nvidia's share is growing, not shrinking."},
     {"icon": "\U0001F4B0", "tag": "Markets", "title": "Watch for confirmation of the full scale of Nvidia's OpenAI (~$30B) and Anthropic (~$10B) stakes — these are reported figures Jensen doesn't precisely confirm or deny in the conversation."},
-    {"icon": "\U0001F3ED", "tag": "Semis", "title": "Track CoWoS/HBM packaging capacity expansion as the real-time test of Jensen's \"no bottleneck lasts more than 2-3 years\" claim."},
+    {"icon": "\U0001F3ED", "tag": "Semis", "title": "Track CoWoS/HBM packaging capacity expansion as the real-time test of Jensen's claim that no bottleneck lasts more than 2-3 years."},
     {"icon": "\U0001F1E8\U0001F1F3", "tag": "Geopolitics", "title": "Watch for any US export-policy shift on China chip sales — this is the one thread in the interview where Jensen is actively lobbying for a policy change, not just describing Nvidia's business."},
     {"icon": "\U0001F4B5", "tag": "AI", "title": "Watch for wider rollout of premium, latency-based inference pricing tiers (the Groq-adjacent move) as a signal that Nvidia's per-token economics are shifting beyond flat throughput pricing."},
 ]

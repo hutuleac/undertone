@@ -137,6 +137,7 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
 .fold-btn{display:none;}
 @media (max-width:640px){
   .hero{padding:14px 18px 12px;}
@@ -218,7 +219,7 @@ html.dark .namechip .stance{color:#fff;}
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">STATED — up to $250B in commitments, 2-3yr bottleneck horizon</span><span class="ttag">ai-infra</span><span class="ttag">semis</span>
   </div>
-  <h2 style="border-left:4px solid #3f6b2e;">The $250B supply-chain lock-up — and Jensen's "no bottleneck lasts more than 2-3 years" claim</h2>
+  <h2 style="border-left:4px solid #3f6b2e;">The $250B supply-chain lock-up — and Jensen's claim that no bottleneck lasts more than 2-3 years</h2>
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Nvidia has locked up an estimated $100-250B in upstream commitments across foundries, memory, and packaging — Jensen says every remaining physical bottleneck resolves within 2-3 years given a firm demand signal.</b></p>
@@ -318,7 +319,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">What to do with this</div>
       <h2>Best Actionable Takeaways</h2>
-      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📊</div><div class="tline"><span class="cat">Markets:</span> <span class="txt">Track Nvidia's reported market-share trend directly — Jensen's central defense against the TPU/ASIC threat is the claim that Nvidia's share is growing, not shrinking.</span></div></div><div class="irow"><div class="ic">💰</div><div class="tline"><span class="cat">Markets:</span> <span class="txt">Watch for confirmation of the full scale of Nvidia's OpenAI (~<b>$30B</b>) and Anthropic (~$10B) stakes — these are reported figures Jensen doesn't precisely confirm or deny in the conversation.</span></div></div><div class="irow"><div class="ic">🏭</div><div class="tline"><span class="cat">Semis:</span> <span class="txt">Track CoWoS/HBM packaging capacity expansion as the real-time test of Jensen's "no bottleneck lasts more than 2-3 years" claim.</span></div></div><div class="irow"><div class="ic">🇨🇳</div><div class="tline"><span class="cat">Geopolitics:</span> <span class="txt">Watch for any US export-policy shift on China chip sales — this is the one thread in the interview where Jensen is actively lobbying for a policy change, not just describing Nvidia's business.</span></div></div><div class="irow"><div class="ic">💵</div><div class="tline"><span class="cat">AI:</span> <span class="txt">Watch for wider rollout of premium, latency-based inference pricing tiers (the Groq-adjacent move) as a signal that Nvidia's per-token economics are shifting beyond flat throughput pricing.</span></div></div></div></div>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📊</div><div class="tline"><span class="cat">Markets:</span> <span class="txt">Track Nvidia's reported market-share trend directly — Jensen's central defense against the TPU/ASIC threat is the claim that Nvidia's share is growing, not shrinking.</span></div></div><div class="irow"><div class="ic">💰</div><div class="tline"><span class="cat">Markets:</span> <span class="txt">Watch for confirmation of the full scale of Nvidia's OpenAI (~<b>$30B</b>) and Anthropic (~$10B) stakes — these are reported figures Jensen doesn't precisely confirm or deny in the conversation.</span></div></div><div class="irow"><div class="ic">🏭</div><div class="tline"><span class="cat">Semis:</span> <span class="txt">Track CoWoS/HBM packaging capacity expansion as the real-time test of Jensen's claim that no bottleneck lasts more than 2-3 years.</span></div></div><div class="irow"><div class="ic">🇨🇳</div><div class="tline"><span class="cat">Geopolitics:</span> <span class="txt">Watch for any US export-policy shift on China chip sales — this is the one thread in the interview where Jensen is actively lobbying for a policy change, not just describing Nvidia's business.</span></div></div><div class="irow"><div class="ic">💵</div><div class="tline"><span class="cat">AI:</span> <span class="txt">Watch for wider rollout of premium, latency-based inference pricing tiers (the Groq-adjacent move) as a signal that Nvidia's per-token economics are shifting beyond flat throughput pricing.</span></div></div></div></div>
     </section>
 
     <section class="sec">
@@ -356,6 +357,7 @@ html.dark .namechip .stance{color:#fff;}
       <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>CUDA</b> &mdash; Nvidia's software layer that lets researchers write flexible, general-purpose code (e.g. in PyTorch) and have it compiled down to run at high speed on Nvidia GPUs — the ecosystem Jensen calls Nvidia's central moat.</div><div><b>CoWoS (Chip-on-Wafer-on-Substrate)</b> &mdash; TSMC's advanced chip-packaging technology used to combine logic dies with HBM memory into a single AI accelerator package; once a major supply bottleneck.</div><div><b>HBM (High-Bandwidth Memory)</b> &mdash; The specialized, tightly-stacked memory used in AI accelerators, made primarily by SK Hynix, Samsung, and Micron, and packaged directly alongside the logic die.</div><div><b>Systolic array</b> &mdash; A grid-like chip architecture (used in Google's TPUs) hard-wired for repeated matrix-multiply operations — efficient for standard AI math but far less flexible than a general-purpose GPU.</div><div><b>EUV (Extreme Ultraviolet) lithography</b> &mdash; The advanced chip-manufacturing technology, made by ASML, required to produce the most cutting-edge process nodes; a key reason China's domestic chipmaking is currently capped around the 7-nanometer node.</div></div></div>
     </section>
   </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
 </div>
 <script>(function(){
 var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');

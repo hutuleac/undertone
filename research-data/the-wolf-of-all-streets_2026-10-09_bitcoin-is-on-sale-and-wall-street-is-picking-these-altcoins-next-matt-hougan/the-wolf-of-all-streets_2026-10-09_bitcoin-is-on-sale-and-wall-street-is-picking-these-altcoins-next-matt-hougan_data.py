@@ -172,7 +172,7 @@ HOT_TAKES = [
     {"take": "Eventually in a year and a half, we'll be talking about the rise of active crypto strategies.", "cite": "— Matt Hougan", "why": "Dated product-cycle prediction"},
     {"take": "I think we're close to the point where what people want is the Citrini portfolio. The whole thing.", "cite": "— Matt Hougan", "why": "Predicts basket ETFs over single-asset"},
     {"take": "When I look at the top 50, I think I could find 20 to 25 projects that have a real shot on goal.", "cite": "— Matt Hougan", "why": "Quantified view on altcoin survivorship"},
-    {"take": "It's not an investment product unless you are trading daily.", "cite": "— Scott Melker", "why": "Dismisses 3x leveraged ETFs"},
+    {"take": "You don't want to be participating in these unless you are trading daily. This is not an investment product.", "cite": "— Scott Melker", "why": "Dismisses 3x leveraged ETFs"},
 ]
 
 CLAIMS = [

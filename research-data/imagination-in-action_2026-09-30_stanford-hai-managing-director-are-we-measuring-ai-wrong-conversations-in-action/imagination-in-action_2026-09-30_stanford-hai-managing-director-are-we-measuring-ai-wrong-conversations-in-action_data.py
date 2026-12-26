@@ -110,7 +110,7 @@ HOT_TAKES = [
     {"take": "I think you're measuring the wrong thing.", "cite": "— Alex", "why": "challenges the Index's whole focus"},
     {"take": "Assume that measures of AI capabilities are thoroughly cooked. This is a solved problem.", "cite": "— Alex", "why": "dismisses AI capability measurement"},
     {"take": "Recursive self-improvement is here. The AI is improving day by day.", "cite": "— Alex", "why": "strong framing claim"},
-    {"take": "GDP, nominal and real, arguably goes haywire in the presence of true abundance.", "cite": "— Alex", "why": "contrarian macro claim"},
+    {"take": "We have GDP nominal and real. We have other macroeconomic measures, but arguably those go haywire in the presence of true abundance.", "cite": "— Alex", "why": "contrarian macro claim"},
 ]
 
 CLAIMS = []

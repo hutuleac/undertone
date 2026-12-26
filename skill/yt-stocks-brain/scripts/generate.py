@@ -287,6 +287,7 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
 .fold-btn{display:none;}
 @media (max-width:640px){
   .hero{padding:14px 18px 12px;}
@@ -556,6 +557,9 @@ addEventListener('hashchange',hash);hash();
 })();"""
 
 
+DISCLAIMER = '<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>'
+
+
 def plural(n, word):
     return f"{n} {word}{'s' * (n != 1)}"
 
@@ -745,7 +749,8 @@ def claim_line(c):
     head = " · ".join(esc(x) for x in (c.get("metric"), c.get("target"), c.get("by")) if x)
     tail = f' <i>if {esc(c["condition"])}</i>' if c.get("condition") else ""
     ent = f' <span class="tag">{esc(c["entity"])}</span>' if c.get("entity") else ""
-    return (f'<b>{esc(c.get("who",""))}:</b> {emph(c.get("claim",""), auto=False)}'
+    who = f'<b>{esc(c["who"])}:</b> ' if c.get("who") else ""
+    return (f'{who}{emph(c.get("claim",""), auto=False)}'
             + (f' <span class="cmeta">{head}</span>' if head else "") + tail + ent)
 
 
@@ -873,6 +878,7 @@ def build_html(data):
       <div{' class="fold-body"' if data.GLOSSARY else ''} style="margin-top:16px;">{render_glossary(data.GLOSSARY)}</div>
     </section>
   </div>
+{DISCLAIMER}
 </div>
 <script>{FOLD_JS}</script>
 </body>
@@ -1582,6 +1588,7 @@ def build_index():
     <div id="view-signals" class="view">{signals_html}</div>
     <div id="view-content" class="view"><div id="hits-mount"></div></div>
   </div>
+  {DISCLAIMER}
 </div>
 <script>{INDEX_JS}</script>
 </body>

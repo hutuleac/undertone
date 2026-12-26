@@ -57,7 +57,7 @@ THEMES = [
             "Result of bad counting, in his view: $40 trillion of debt, a trillion dollar annual expense and continued money printing.",
         ],
         "quote": {"text": "Just buy the assets that they're going to make go up in price and chill.", "cite": "— Anthony Pompliano"},
-        "watch": "Pompliano holds Bitcoin as most of his portfolio, so \"buy the assets they print into\" is also his own position.",
+        "watch": "Pompliano holds Bitcoin as most of his portfolio, so the advice to buy the assets they print into is also his own position.",
         "names": None,
     },
     {
@@ -115,7 +115,7 @@ THEMES = [
         "title": "AI first drained Bitcoin, then agents may become its demand",
         "lead": "Capital rotated from crypto into AI; now AI profit rotation and agent payments are a tailwind for Bitcoin.",
         "bullets": [
-            "Short term, capital chased returns from crypto to AI; Korea was the clearest example (\"crypto is old news, we gamble on AI stocks\").",
+            "Short term, capital chased returns from crypto to AI; Korea was the clearest example (\"crypto that's old news. We gambling on the AI stocks now\").",
             "He tweeted in May or June that it would be \"glorious\" when AI profits rotate back into Bitcoin; the replies called him an idiot.",
             "Bitcoin then jumped from **$65K to $85K**, from well down on the year to roughly flat, as AI trades cooled.",
             "Investors now ask which memory, power, data center and chip names are sustainable, or whether to front-run Bitcoin's return.",

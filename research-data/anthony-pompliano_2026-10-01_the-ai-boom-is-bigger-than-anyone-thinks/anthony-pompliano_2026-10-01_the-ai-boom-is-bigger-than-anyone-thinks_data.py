@@ -174,7 +174,7 @@ HOT_TAKES = [
     {"take": "We're less than 15% through what the spending trend's going to be the next 3 to 4 years. It's 4 to 5 trillion dollars.", "cite": "— Dan Ives", "why": "numeric forward call"},
     {"take": "You don't have equilibrium till late 2028, early 2029 in terms of chips.", "cite": "— Dan Ives", "why": "dated"},
     {"take": "More jobs will be created by AI than taken away over the next decade.", "cite": "— Dan Ives", "why": "contrarian dated call"},
-    {"take": "The SaaS apocalypse was a fictional narrative.", "cite": "— Dan Ives", "why": "dismissal"},
+    {"take": "The SaaS apocalypse, I think it was a fictional narrative.", "cite": "— Dan Ives", "why": "dismissal"},
     {"take": "I think that the private large lab models are in way more trouble than people realize.", "cite": "— Anthony Pompliano", "why": "contrarian call"},
     {"take": "A good product does not equal a good company.", "cite": "— Anthony Pompliano", "why": "dismissal"},
 ]

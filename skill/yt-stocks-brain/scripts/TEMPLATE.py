@@ -46,8 +46,8 @@ THEMES = [
         "quote": None,         # {"text": "...", "cite": "— speaker"} or None
         "watch": None,         # str caveat ("this isn't settled") or None
         "names": None,         # [{"name": "Nvidia (NVDA)", "blurb": "...",
-                               #   "who": "Valentin Dragu",     # who holds this view: full name, required with
-                               #                                # 2+ speakers; two views = two entries
+                               #   "who": "Valentin Dragu",     # who holds this view: full name if clear, else omit;
+                               #                                # two views = two entries
                                #   "stance": "POSITIVE VIEW",   # OWNS | BUYING-ADDING | WATCHING |
                                #                                # POSITIVE VIEW | NEGATIVE VIEW |
                                #                                # CASUAL MENTION | UNCERTAIN |
@@ -82,7 +82,7 @@ CLAIMS = [
     # {"who": "Jensen Huang", "claim": "China reaches native advanced lithography",
     #  "metric": "lithography capability", "target": "native/advanced", "by": "2030",
     #  "condition": None, "entity": "China", "theme": "theme-id"}
-    # who + claim required; at least one of metric/target/by; entity = ticker/company/asset or None.
+    # claim required, who None if unclear; at least one of metric/target/by; entity = ticker/company/asset or None.
 ]
 
 RELATIONS = [

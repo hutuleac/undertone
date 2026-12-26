@@ -97,7 +97,7 @@ THEMES = [
             "Frames data centers explicitly as the direct successor to room-sized early mainframe computers — physically massive, power- and cooling-intensive centralized processing hubs that current AI queries depend on end-to-end.",
             "Argues the efficiency alternative (better local/edge processing, or eventually more radical options like undersea or space-based compute) is a real long-term risk to the current buildout thesis, and that 'we're going to destroy a lot of jobs' and stranded capital if the industry over-invests in a centralized model that gets displaced by more efficient distributed compute.",
         ],
-        "quote": {"text": "We're building all these data centers and thinking they're going to be there for a while... this bet is not only risky, it's a gamble that's very unlikely to be the core of our society.", "cite": "— David Stout"},
+        "quote": {"text": "The bet we're making with data centers is not only risky, but it's a gamble that's very unlikely to be the core of our society.", "cite": "— David Stout"},
         "watch": "This is explicitly Stout's own contrarian, business-interested view (as the founder of an edge/on-device AI company) rather than an industry consensus position.",
         "names": None,
     },
@@ -145,7 +145,7 @@ HOT_TAKES = [
     {"take": "Morality cannot be regulated. I believe the best possible future for AI is one that mimics the Second Amendment — you have the right to own AI.", "cite": "— David Stout", "why": "A specific, provocative policy framing for AI ownership rights, not a generic optimism statement."},
     {"take": "There's nothing about AI that scares me. There are things about people and companies that scare me.", "cite": "— David Stout", "why": "A direct rejection of AI-risk framing in favor of a specific institutional-power critique."},
     {"take": "Once everyone has the same intelligence, how do you defeat your competitor? You can't.", "cite": "— David Stout", "why": "A checkable, contrarian business thesis directly against the value of frontier foundation-model access, made by a competing AI company's founder."},
-    {"take": "We're making a bad investment as a country [on data centers].", "cite": "— David Stout", "why": "A blunt, specific criticism of a multi-hundred-billion-dollar national infrastructure trend, backed by a historical analogy."},
+    {"take": "We're making a bad investment as a country if we continue to do that.", "cite": "— David Stout", "why": "A blunt, specific criticism of a multi-hundred-billion-dollar national infrastructure trend, backed by a historical analogy."},
     {"take": "Some of the people who have treated me the worst in business have been people who advertise faith.", "cite": "— David Stout", "why": "A candid, self-critical admission that cuts against his own stated Christian identity rather than flattering it."},
 ]
 

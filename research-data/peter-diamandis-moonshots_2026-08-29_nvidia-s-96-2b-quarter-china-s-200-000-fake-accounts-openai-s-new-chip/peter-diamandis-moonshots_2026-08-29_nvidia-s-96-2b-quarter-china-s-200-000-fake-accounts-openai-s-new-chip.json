@@ -135,9 +135,9 @@
    "lead": "**Video generation now makes up roughly 70% of all AI token consumption in China — Alex's read: American labs are revenue-maxing on enterprise LLM use cases, Chinese labs aren't, so they default to video.**",
    "bullets": [
     "Alibaba's Wan 3.0 can generate 30-second single-pass videos from documents, spreadsheets, slides, and web pages, priced at $0.05-0.20 per second of generated video (roughly $20K-60K for a 90-minute film) — announced a day after Alibaba's largest-ever private follow-on offering on the Hong Kong exchange, at $10.2B.",
-    "Runway's co-founder reports video generation is now ~70% of Chinese AI token consumption, growing faster than Claude Code grew in the US — framed as \"America is LLM-pilled, China is world-model-pilled.\"",
+    "Runway's co-founder reports video generation is now ~70% of Chinese AI token consumption, growing faster than Claude Code grew in the US — framed as America is LLM-pilled, China is world-model-pilled.",
     "Alex's explanation: when OpenAI tried video generation, Anthropic \"ran away with their lunch\" on revenue-per-token via code-gen; Chinese labs, by contrast, give model weights away for free and aren't optimizing for revenue per token, so spending compute on video is relatively costless for them.",
-    "Dave's framing of the actual race: it isn't world models vs. language models toward recursive self-improvement (RSI) — it's simply about smarter engineers with more cash and training chips. He credits DeepMind's Demis Hassabis with first conceiving an RSI-focused strategy but says Google's bureaucracy blocked him from acting on it, while Anthropic's Dario Amodei executed on a pure \"model that improves itself through better code and training\" focus first.",
+    "Dave's framing of the actual race: it isn't world models vs. language models toward recursive self-improvement (RSI) — it's simply about smarter engineers with more cash and training chips. He credits DeepMind's Demis Hassabis with first conceiving an RSI-focused strategy but says Google's bureaucracy blocked him from acting on it, while Anthropic's Dario Amodei executed on a pure \"model that can improve itself through better code and better training ideas\" focus first.",
     "Omnimodal capability gap flagged by Alex: Fable 5's visual reasoning is comparatively weak versus its language capability; he expects Anthropic to close that gap within 6-12 months, possibly via acquisition.",
     "Cultural-influence angle (citing absent guest Immad Mostaque's prior point that AI is a highly persuasive, culture-spreading force): China is on track to become the dominant global producer of video content in any language, while domestically restricting content (e.g., blood shown green in games/video) even as it exports unrestricted content abroad."
    ],
@@ -296,7 +296,7 @@
     "Dave connects this to Moderna's recently reported melanoma vaccine result (its stock rose on the news) as a platform technology applicable to other cancers — arguing the real prize is repeatable, scalable regenerative medicine (teeth, limbs, organs) rather than one-off results."
    ],
    "quote": {
-    "text": "I saw approximately no AI [in the enamel research] — take this, but multiply it by many orders of magnitude for what's coming.",
+    "text": "There was approximately no AI as I can see, then take this but multiply it by many orders of magnitude.",
     "cite": "— Alex Wissner-Gross"
    },
    "watch": null,
@@ -380,7 +380,7 @@
     "Salim flags a real tension this creates: weather doesn't respect political or property boundaries, so a region seeding clouds could be accused of depriving a downstream neighbor of rainfall they'd otherwise have received."
    ],
    "quote": {
-    "text": "We've already been geoengineering the world for 100 years in a horrible, uncontrolled, unmeasurable way — this lets us do it consciously instead of unconsciously.",
+    "text": "We've already been geoengineering the world for 100 years in a horrible, uncontrolled, unmeasurable way.",
     "cite": "— Salim Ismail"
    },
    "watch": null,

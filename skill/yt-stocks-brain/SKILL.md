@@ -53,7 +53,8 @@ negative, plus how strongly and over what horizon — feeds per-entity `stance`)
 number or a date attached** (feeds `CLAIMS`), **any stated tie between two named entities**
 (acquires, partners, supplies, invests in, competes with — feeds `RELATIONS`), and **who said it**
 when speakers disagree (attribute the bullet to the speaker; a panel disagreement is signal, not
-noise). Also register upcoming catalysts the speaker points at (an earnings date, a launch, a
+noise). **The information matters more than its author:** a good quote, stake, price or view on a company is
+kept even when you can't tell who said it. Leave `who` out and cite the show; never drop it, never guess a name. Also register upcoming catalysts the speaker points at (an earnings date, a launch, a
 ruling, a rate decision) — those go in `CLAIMS` with the date as `by`. For a short, single-topic video a direct read-and-place pass is
 enough; past the thresholds below, write the list.
 
@@ -86,7 +87,7 @@ below.
 | Type | What changes |
 |---|---|
 | 1 guest + host interview | `who` = the guest; host views only when stated as their own; hot takes are the main yield |
-| Panel (3+ speakers) | attribute every bullet; disagreement becomes one `Contested` theme, each side named in `watch` or bullets |
+| Panel (3+ speakers) | attribute what you can, keep the rest unattributed; disagreement becomes one `Contested` theme, each side named in `watch` or bullets |
 | Host-vs-guest debate | one theme per question, both positions in it, no winner declared |
 | Solo market update | claims and dated catalysts dominate; list the upcoming dates |
 | Market + health/life stretch | stays `market`; give the non-market themes non-market badges and no `names` |
@@ -135,7 +136,7 @@ For each theme, capture:
 - `names` (optional) — see the category-conditional rules below; omit entirely (`None`) when a
   theme has no company/product/person worth naming, which is common and fine outside `market`.
   Each entry is `{"name", "blurb", "who", "stance", "conviction", "horizon", "levels"}`. `who` is the
-  full name of the person holding that view, required whenever the video has 2+ speakers; two people
+  full name of the person holding that view, when it is clear from the transcript; two people
   with different views on one company are **two entries**, never one blended blurb. Omit it for a
   view nobody in particular owns. `levels` (optional) holds prices they stated:
   `[{"type": "entry|target|exit|sold|support|fair_value", "value": "$90", "date": None}]`. `stance` is one of
@@ -200,7 +201,7 @@ sponsor material and continue capturing the surrounding content normally.
   least one of the three is filled; `condition` is the speaker's own "if" or `None`; `entity` is
   the `"Company (TICKER)"`, asset, or region the call is about, or `None`. Include upcoming
   catalysts the speaker points at (earnings dates, launches, rulings) with the date as `by`.
-  Write `who` as the speaker's full name (`"David Sacks"`, not `"Sacks"`; several speakers
+  `who` is `None` when the speaker isn't clear. Otherwise write the speaker's full name (`"David Sacks"`, not `"Sacks"`; several speakers
   joined with ` / `; provenance in parens: `"Polymarket (cited by Jason Calacanis)"`) and `by` as
   an ISO date or month (`"2026-10-30"`, `"2026-12"`) whenever the speaker gave one — relative
   spans ("12-18 months") are fine when that's all they said. Both feed per-speaker track
@@ -285,7 +286,7 @@ Output layout, index tabs and correction passes: `ref/outputs.md`.
 - Entities (printed by `finish.py`): every row is a company, fund, organization or investable
   asset. A country, product name or concept means that `names` entry moves into `bullets`.
 - Graph fields are complete and vocabulary-clean: every `names` entry in a `market` brief has a
-  `stance`; every `CLAIMS` row has `who` plus at least one of `metric`/`target`/`by`; every
+  `stance`; every `CLAIMS` row has at least one of `metric`/`target`/`by`; every
   `RELATIONS` row uses a verb from the fixed set and canonical entity strings; every theme has
   `tags`. `generate.py` prints a `warning:` line for any unknown tag, stance or verb — a clean
   run has none.

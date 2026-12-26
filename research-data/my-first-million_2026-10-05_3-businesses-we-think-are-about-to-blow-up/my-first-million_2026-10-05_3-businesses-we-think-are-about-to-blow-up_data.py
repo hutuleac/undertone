@@ -29,7 +29,7 @@ THEMES = [
         "title": "Oxytocin as the next biohack: a \"magic pill\" for pair bonding",
         "lead": "A near-unregulated bonding hormone is being repackaged as a divorce and loneliness fix, and the hosts think consumer telehealth brands are next to sell it.",
         "bullets": [
-            "Palmer Luckey (Oculus, Anduril founder) answered \"what would you start with from zero?\" with **oxytocin doping for marriage counseling**; the hosts rate the pitch itself a textbook first-principles answer (divorce hits ~50% of people).",
+            "Palmer Luckey (Oculus, Anduril founder) answered the question of what he would start with from zero with **oxytocin doping for marriage counseling**; the hosts rate the pitch itself a textbook first-principles answer (divorce hits ~50% of people).",
             "What it is: the hormone released in mothers at birth, in men after sex, and when you make eye contact with your dog; prairie voles with high levels bond for life.",
             "Human studies cited are tiny: people on oxytocin sat ~15 cm further from an attractive stranger and looked at them less; it acts like a \"highlighter\", amplifying the existing feeling (warmth, or distance from an abusive partner) rather than acting as a love potion.",
             "Where it is sold: a nasal spray (not a pill or injection) bought as powder from chemical suppliers (Sigma-Aldrich named, ~1 kg available) or via \"sciences/pharmaceuticals\" sites with no prescription; the Reddit community r/oxytocin, largely autistic and PTSD users, keeps daily dose journals.",

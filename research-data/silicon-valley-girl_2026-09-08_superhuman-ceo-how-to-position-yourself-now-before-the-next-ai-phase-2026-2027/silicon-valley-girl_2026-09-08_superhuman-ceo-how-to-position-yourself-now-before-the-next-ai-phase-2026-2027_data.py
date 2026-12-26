@@ -93,7 +93,7 @@ THEMES = [
             "Best answer he's gotten mapped it on two axes — is it safe for people, and is it capital- or operating-expense heavy — producing four distinct go-to-market strategies: put one in every home like a phone if it's safe and cheap to use; sell to governments like airports if it's safe but expensive; use it for low-stakes disposal (e.g. garbage) if it's unsafe and cheap; use it for high-stakes cases with no alternative (e.g. shipping organs to Africa) if it's unsafe and expensive",
             "He recommends practicing the skill on genuinely low-stakes problems — he's tested the teleportation question on 5-year-olds, who sometimes reach the sharper safety question (\"does it explode?\") faster than adults do",
         ],
-        "quote": {"text": "It's not about finding the right answer — it's about asking the right question.", "cite": "— Shishir Mehrotra"},
+        "quote": {"text": "The hard part is not finding the right answer. It is about asking the right question.", "cite": "— Shishir Mehrotra"},
         "watch": None,
         "names": None,
     },

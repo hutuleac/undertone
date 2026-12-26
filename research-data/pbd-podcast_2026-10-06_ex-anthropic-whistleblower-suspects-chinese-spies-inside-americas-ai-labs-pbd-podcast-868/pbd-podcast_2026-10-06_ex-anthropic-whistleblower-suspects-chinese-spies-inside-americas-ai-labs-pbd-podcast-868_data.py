@@ -176,7 +176,7 @@ TAKEAWAYS = [
 ]
 
 HOT_TAKES = [
-    {"take": "I'm 90% sure. It's almost certain that they have spies at OpenAI and Anthropic.", "cite": "— Jacob Coxon", "why": "Specific probability on espionage"},
+    {"take": "90%. Yeah, definitely. It's almost certain that they have [spies at OpenAI and Anthropic].", "cite": "— Jacob Coxon", "why": "Specific probability on espionage"},
     {"take": "This is a super weapon technology that really should be nationalized.", "cite": "— Jacob Coxon", "why": "Calls for nationalization"},
     {"take": "In four years if Dario wanted to destroy OpenAI, he could. Quite plausibly, yes.", "cite": "— Jacob Coxon", "why": "Dated capability claim"},
     {"take": "As an investor, I would long Anthropic. Definitely.", "cite": "— Jacob Coxon", "why": "Investment stance despite safety critique"},

@@ -71,7 +71,7 @@ THEMES = [
             "**Joe Rogan**, \"the number one podcaster in the world\", averages ~3-hour episodes; friends told him to do 22 or 44 minutes to match the average American commute.",
             "If something feels too long, reframe it as too boring and make it more interesting. Content should be as long as it's interesting.",
             "A+ delivery with C- content is a \"death trap\": hours lost on packaging and post-production instead of finding interesting things to say.",
-            "Evidence: sort by oldest. Chris Williamson's early videos; Mr. Beast in his bedroom in a white t-shirt counting to 100,000; Rogan's first episode with After Effects snowflakes and an old webcam. \"Find heat first before you find polish.\"",
+            "Evidence: sort by oldest. Chris Williamson's early videos; Mr. Beast in his bedroom in a white t-shirt counting to 100,000; Rogan's first episode with After Effects snowflakes and an old webcam. They always \"find heat first before they find polish.\"",
             "**Binge bank**: when eight people are viewing, build one binge-worthy hour (6-8 posts, videos or episodes, a \"first season\") so anyone who binges it walks away asking why nobody is talking about this person.",
         ],
         "quote": {"text": "There's no such thing as too long, only too boring.", "cite": "— Shaan Puri"},

@@ -289,7 +289,7 @@
     "Alex calls municipal hostility \"absolutely insane\" given Cambridge's ~$1B budget and participatory budgeting; he proposes a fund paying stipends from fixed-income coupons, since most data-center capex is credit, not equity.",
     "Salim prefers bottom-up ownership (a crowdfunded Bogotá skyscraper) and notes data centers are ~16% of Virginia's GDP.",
     "**Nvidia DSX Pod**: a pre-tested data center in a shipping container that cuts setup from 6 months to 14 days, uses closed-loop cooling (up to 54M liters of water a day saved at large sites) and up to 30% less power; deliveries start in 2027 via Dell, Foxconn and Schneider Electric.",
-    "Dave: the minimum unit is a ~$5M NVL72 (72+ GPUs, ~2x performance), so $5-35M per container, \"bigger than an Airbnb, smaller than a hotel\" and bankable locally; he likens it to an early franchise, like a Cybercab.",
+    "Dave: the minimum unit is a ~$5M NVL72 (72+ GPUs, ~2x performance), so $5-35M per container, bigger than an Airbnb, smaller than a hotel and bankable locally; he likens it to an early franchise, like a Cybercab.",
     "Alex sees the reversal of the compute form factor: from mainframes down to phones, now back up to the shipping-container computer as \"the packet of civilization\". Dave says Rob Fiser's Provocative data center would have taken two weeks instead of 1.5 years."
    ],
    "quote": {

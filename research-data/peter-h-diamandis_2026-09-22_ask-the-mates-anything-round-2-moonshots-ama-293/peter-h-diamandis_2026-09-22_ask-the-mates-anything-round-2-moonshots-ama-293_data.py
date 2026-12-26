@@ -189,7 +189,7 @@ THEMES = [
             "A caller losing vision to choroideremia (about two-thirds lost) asked what reverses sight first; **Peter:** David Sinclair's ER-100 — an AAV injection of three Yamanaka factors, in NAION and macular degeneration — is in phase 1; BCI can bypass the eyes to the visual cortex and add ultraviolet/infrared.",
             "**Alex:** Science Corp and Neuralink's Blindsight are the two leading BCI-vision efforts — \"not medical advice, but I would count in a few years on having superhuman vision.\"",
             "Sandra (neurodivergent coaching, functional fitness, EU-based) asked how to spread longevity escape velocity; **Peter:** evidence after evidence — the fear diet comes from \"Crisis News Network\" CNN.",
-            "Peter's evidence reel: Dario saying human lifespan doubles in 5-10 years, Demis Hassabis on curing all disease in 10 years, Sinclair's ER-100 trials, and Alex Zhavoronkov's **Insilico Medicine** \"delivering a phase 3 drug\" extending life \"3 to 6 years\"; adoption goes \"that's crazy → it's happening → I want some.\"",
+            "Peter's evidence reel: Dario saying human lifespan doubles in 5-10 years, Demis Hassabis on curing all disease in 10 years, Sinclair's ER-100 trials, and Alex Zhavoronkov's **Insilico Medicine** \"delivering a phase 3 drug\" extending life \"3 to 6 years\"; adoption goes from \"that's crazy to it's happening to I want some.\"",
         ],
         "quote": {"text": "Not show me the money, show them the data.", "cite": "— Peter Diamandis"},
         "watch": "Peter attributes the caller's inherited condition to late-onset gene expression and states the Insilico life-extension figure loosely as he recalled it.",

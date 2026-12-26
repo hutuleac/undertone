@@ -309,6 +309,7 @@ def _page(kicker, title, byline, sections):
       {body}
     </section>
 ''' for i, (eye, h, body) in enumerate(sections))}  </div>
+{g.DISCLAIMER}
 </div>
 </body>
 </html>"""

@@ -39,7 +39,7 @@ THEMES = [
             "S&P PEG ratio (forward P/E versus earnings growth) is at its **lowest level since 1998** — earnings growth is outrunning valuation, which he says contradicts any \"stocks are a bubble\" claim unless you're calling for an outright market collapse.",
         ],
         "quote": {"text": "Everyone in X, everyone in there, the same people who were saying AI is a bubble are telling you that the bond market is going to explode higher and it's going to create problems... Guys, don't believe the hype.", "cite": "— Jordi Visser"},
-        "watch": "He concedes yields could still rise (\"could they go to five and a half on the 10-year? Sure\") — his point is that this is a range-bound risk, not a crisis, not that yields can't move at all.",
+        "watch": "He concedes yields could still rise (\"Do I think they could go to five and a half, 10 year yields? Sure\") — his point is that this is a range-bound risk, not a crisis, not that yields can't move at all.",
         "names": None,
     },
     {

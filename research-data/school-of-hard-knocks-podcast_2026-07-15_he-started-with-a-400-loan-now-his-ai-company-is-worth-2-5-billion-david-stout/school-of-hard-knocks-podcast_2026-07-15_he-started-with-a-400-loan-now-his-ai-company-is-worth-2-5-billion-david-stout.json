@@ -139,7 +139,7 @@
     "Argues the efficiency alternative (better local/edge processing, or eventually more radical options like undersea or space-based compute) is a real long-term risk to the current buildout thesis, and that 'we're going to destroy a lot of jobs' and stranded capital if the industry over-invests in a centralized model that gets displaced by more efficient distributed compute."
    ],
    "quote": {
-    "text": "We're building all these data centers and thinking they're going to be there for a while... this bet is not only risky, it's a gamble that's very unlikely to be the core of our society.",
+    "text": "The bet we're making with data centers is not only risky, but it's a gamble that's very unlikely to be the core of our society.",
     "cite": "— David Stout"
    },
    "watch": "This is explicitly Stout's own contrarian, business-interested view (as the founder of an edge/on-device AI company) rather than an industry consensus position.",
@@ -214,7 +214,7 @@
    "why": "A checkable, contrarian business thesis directly against the value of frontier foundation-model access, made by a competing AI company's founder."
   },
   {
-   "take": "We're making a bad investment as a country [on data centers].",
+   "take": "We're making a bad investment as a country if we continue to do that.",
    "cite": "— David Stout",
    "why": "A blunt, specific criticism of a multi-hundred-billion-dollar national infrastructure trend, backed by a historical analogy."
   },

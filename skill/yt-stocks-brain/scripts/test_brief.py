@@ -26,4 +26,6 @@ assert "fold-btn" not in g.render_theme({"id": "b", "title": "T", "lead": "L"}),
 assert "Watch on YouTube" in h
 assert "Read the source" in page("https://pomp.substack.com/p/x") and "Watch on YouTube" not in page("https://pomp.substack.com/p/x")
 assert 'href=""' not in page("") and "Watch on YouTube" not in page("")
+assert h.count("Not investment advice") == 1
+assert "None" not in g.claim_line({"who": None, "claim": "Copper doubles", "by": "2027"}) and ":</b>" not in g.claim_line({"claim": "x"})
 print("brief ok")

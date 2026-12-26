@@ -154,7 +154,7 @@ RELATIONS = [
 HOT_TAKES = [
     {"take": "Google at under $300 is a very big opportunity for the future because it will remain one of the largest companies.", "cite": "— Alex Marian", "why": "A deliberately contrarian call against the market's negative reaction to Google's first negative free cash flow in over a decade."},
     {"take": "I wouldn't buy IBM no matter how much it drops.", "cite": "— Alex Marian", "why": "An absolute, unhedged avoidance call on a stock others might see as newly cheap after a bad quarter."},
-    {"take": "Oracle is really having a meltdown — 64% on such a company is a meltdown, not a correction.", "cite": "— Valentin Dragu", "why": "Explicitly distinguishes Oracle's decline from a normal buyable pullback, staking a specific risk classification."},
+    {"take": "Oracle is really having a meltdown because 64% on such a company is a meltdown.", "cite": "— Valentin Dragu", "why": "Explicitly distinguishes Oracle's decline from a normal buyable pullback, staking a specific risk classification."},
     {"take": "We are not in the capital market to fall in love with a company or a CEO.", "cite": "— Valentin Dragu", "why": "Justifies exiting their own Oracle position near its highs despite stated admiration for Larry Ellison, a specific and checkable trading decision."},
     {"take": "What China is doing is good for America and for us as investors, because it forces Americans to be increasingly efficient and productive.", "cite": "— Valentin Dragu", "why": "A contrarian framing of Chinese AI competition as bullish for US investors rather than purely a threat."},
 ]

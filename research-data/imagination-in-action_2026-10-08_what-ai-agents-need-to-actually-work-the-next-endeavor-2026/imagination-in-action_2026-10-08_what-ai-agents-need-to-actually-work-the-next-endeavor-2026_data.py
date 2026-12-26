@@ -122,7 +122,7 @@ TAKEAWAYS = [
 ]
 
 HOT_TAKES = [
-    {"take": "It's actually so... hands down evals.", "cite": "— Melissa Valentine", "why": "names evals the most underestimated factor"},
+    {"take": "My answer is like hands down evals.", "cite": "— Melissa Valentine", "why": "names evals the most underestimated factor"},
     {"take": "A warehouse or any SQL database is something that was created for humans... we have a strong hunch that this is not the AI native way to hold data for the models.", "cite": "— Liran Zvibel", "why": "challenges SQL/warehouse model"},
     {"take": "I think the end is going to be a lot closer to going back to a data lake.", "cite": "— Liran Zvibel", "why": "architecture prediction"},
     {"take": "Context in isolation is sort of a silly thing to go after, because how do you even know you're done?", "cite": "— Satyen Sangani", "why": "dismisses standalone context-building"},

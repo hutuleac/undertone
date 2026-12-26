@@ -137,6 +137,7 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
 .fold-btn{display:none;}
 @media (max-width:640px){
   .hero{padding:14px 18px 12px;}
@@ -356,6 +357,7 @@ html.dark .namechip .stance{color:#fff;}
       <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Pre-training</b> &mdash; Training a base model on huge volumes of mixed data; the most compute-heavy, highest-stakes stage.</div><div><b>SFT</b> &mdash; Supervised fine-tuning: showing the model example inputs and desired outputs to seed behaviors.</div><div><b>RL</b> &mdash; Reinforcement learning on graded tasks to make desired behaviors reliable.</div><div><b>Big model smell</b> &mdash; Meta's metric for real capability: small gap between in-distribution and out-of-distribution performance.</div><div><b>Distillation</b> &mdash; Training a smaller model to mimic a bigger one, packing strong capability into cheaper models.</div><div><b>Talent density</b> &mdash; Few people, each as strong as possible, with lots of compute per researcher.</div><div><b>Active memory</b> &mdash; Meta's term for the model itself managing long-term memory and context compaction.</div></div></div>
     </section>
   </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
 </div>
 <script>(function(){
 var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');

@@ -137,6 +137,7 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
 .fold-btn{display:none;}
 @media (max-width:640px){
   .hero{padding:14px 18px 12px;}
@@ -228,7 +229,7 @@ html.dark .namechip .stance{color:#fff;}
     <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Hugging Face</b><span>Open-source AI model hosting platform (~3 million hosted models) acquired by Nvidia for $13B.</span></div><div class="namechip"><b>Poolside</b><span>AI coding-model startup Nvidia invested roughly $9B into the prior week, described as an acquihire of ~100 employees.</span></div></div>
-      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The 'Nvidia is quietly building a cloud business' read is explicitly framed by the hosts as a conspiracy theory ("can I put my tinfoil hound on") — not confirmed by Nvidia.</div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The 'Nvidia is quietly building a cloud business' read is explicitly framed by the hosts as a conspiracy theory (one asks to put the tinfoil hat on) — not confirmed by Nvidia.</div></div>
     </div>
   </div>
 </section>
@@ -356,6 +357,7 @@ html.dark .namechip .stance{color:#fff;}
       <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Jalapeno</b> &mdash; OpenAI's in-house custom AI chip (an ASIC), built to reduce reliance on Nvidia GPUs; not yet proven at data-center scale.</div><div><b>ASIC</b> &mdash; An application-specific integrated circuit — a chip custom-built for one narrow task, as opposed to a general-purpose GPU like Nvidia's.</div><div><b>Open weights / open-source models</b> &mdash; Publicly downloadable model weights anyone can fine-tune and deploy, as opposed to closed frontier models like GPT or Claude.</div><div><b>In-context learning (robotics)</b> &mdash; A robot learning a new physical task from watching a single demonstration video, rather than being explicitly hardcoded to perform it.</div><div><b>Zero Data Retention (ZDR)</b> &mdash; An enterprise compliance commitment where an AI vendor doesn't retain or reuse a customer's data for its own purposes, including model training.</div><div><b>Distillation</b> &mdash; A technique for training a smaller or more efficient model to mimic a larger model's outputs, used here to help chips lacking frontier-training capability still perform well at inference.</div></div></div>
     </section>
   </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
 </div>
 <script>(function(){
 var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');

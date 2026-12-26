@@ -16,7 +16,7 @@ SNAPSHOT = [
     "Unit math he cites: territories at **10 cents a person**, ~$20 profit per install after royalty, a van good for ~200 installs a day (~$1.2M capacity).",
     "Next in Leadership: a free survey plus a live peer interview graded by AI that places people where their skills pay most.",
     "Core belief: recreate the Homestead-era land of opportunity — his Swiss great-great-grandfather got free Nebraska land for hard work.",
-    "Mindset lessons: \"multiply a hero, not a zero\"; mentally work for yourself long before you physically do.",
+    "Mindset lessons: look for \"a hero that I can multiply, not a zero\"; mentally work for yourself long before you physically do.",
 ]
 
 THEMES = [

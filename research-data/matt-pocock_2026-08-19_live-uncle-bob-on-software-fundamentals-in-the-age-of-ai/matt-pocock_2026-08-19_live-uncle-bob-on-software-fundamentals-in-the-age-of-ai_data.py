@@ -27,7 +27,7 @@ THEMES = [
         "badge": "Structural critique",
         "status": "PRACTICE SHIFT, DEC 2025-AUG 2026",
         "title": "Prompt-based \"steering\" documents don't hold — deterministic tools in an enforced loop do",
-        "lead": "Martin's first instinct was to write Claude.md-style instruction documents (\"here's how you do TDD, here's what clean code looks like\"); he found models treat that content as soft guidance that decays with context length, not as rules.",
+        "lead": "Martin's first instinct was to write Claude.md-style instruction documents (\"here's how you do test-driven development. Here's how you do clean code\"); he found models treat that content as soft guidance that decays with context length, not as rules.",
         "bullets": [
             "His early prompts grew into 5-10 page documents describing TDD and clean-code rules; he says models treat those rules \"in the Pirates of the Caribbean sense... more like guidelines.\"",
             "Root cause per his own research: 'lost in the middle' — content at the very start and very end of a context window keeps priority, content in the middle gets effectively ignored as the window grows, no matter how important it was when written.",

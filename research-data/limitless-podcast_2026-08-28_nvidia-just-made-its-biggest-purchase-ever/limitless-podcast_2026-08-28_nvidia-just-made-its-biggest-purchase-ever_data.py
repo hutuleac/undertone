@@ -65,7 +65,7 @@ THEMES = [
             "That dovetails with last week's news of Nvidia raising $500B partly to back purchases that circle back to itself — if Nvidia can't sell chips elsewhere, it could sell them to its own newly-acquired Hugging Face-run cloud business.",
         ],
         "quote": None,
-        "watch": "The 'Nvidia is quietly building a cloud business' read is explicitly framed by the hosts as a conspiracy theory (\"can I put my tinfoil hound on\") — not confirmed by Nvidia.",
+        "watch": "The 'Nvidia is quietly building a cloud business' read is explicitly framed by the hosts as a conspiracy theory (one asks to put the tinfoil hat on) — not confirmed by Nvidia.",
         "names": [
             {"name": "Hugging Face", "blurb": "Open-source AI model hosting platform (~3 million hosted models) acquired by Nvidia for $13B."},
             {"name": "Poolside", "blurb": "AI coding-model startup Nvidia invested roughly $9B into the prior week, described as an acquihire of ~100 employees."},

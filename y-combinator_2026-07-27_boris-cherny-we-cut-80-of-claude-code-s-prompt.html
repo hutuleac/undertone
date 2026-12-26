@@ -137,6 +137,7 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
 .fold-btn{display:none;}
 @media (max-width:640px){
   .hero{padding:14px 18px 12px;}
@@ -356,6 +357,7 @@ html.dark .namechip .stance{color:#fff;}
       <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Ablation (prompt engineering)</b> &mdash; Deleting a system prompt (or parts of it) entirely, then adding lines back one at a time only when the model demonstrably needs them — used to test which instructions are actually necessary for a given model generation rather than accumulating legacy instructions indefinitely.</div><div><b>Product overhang / unhobbling</b> &mdash; The gap between what a model can already do and what a given product's design actually lets it express; 'hobbling' describes a product getting in the way of a model's real capability, and 'unhobbling' describes redesigning the product to close that gap.</div><div><b>Dynamic workflows</b> &mdash; A Claude Code feature that lets a single task be broken into staged, sequenced-and-parallel batches of many agents running inside a sandboxed environment, functioning as a new form of test-time compute for very large or multi-stage tasks.</div><div><b>Loops and routines</b> &mdash; Scheduled, repeating single-task prompts in Claude Code — a 'loop' runs locally (cron-style), a 'routine' runs fully in the cloud — used for recurring maintenance work like dead-code cleanup or test-suite upkeep.</div></div></div>
     </section>
   </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
 </div>
 <script>(function(){
 var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');

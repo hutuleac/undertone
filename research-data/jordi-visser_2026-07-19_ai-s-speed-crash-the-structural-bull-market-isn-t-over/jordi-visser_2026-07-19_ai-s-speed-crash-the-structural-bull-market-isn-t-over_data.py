@@ -178,7 +178,7 @@ HOT_TAKES = [
     {"take": "The compute demand is insatiable. Don't listen to anything you hear from people that argue otherwise.", "cite": "— Jordi Visser", "why": "A flat, repeated dismissal of the AI-overbuild bear case, staked directly against a circulating debt-crisis narrative."},
     {"take": "AI equals memory, and I'm going to keep saying that AI equals memory.", "cite": "— Jordi Visser", "why": "A deliberately simplified, repeatable thesis he's staking his Micron re-entry on."},
     {"take": "In 2030, I don't know if we're going to know any company that will have a three-year horizon where they're guaranteed to be around.", "cite": "— Jordi Visser", "why": "A sweeping, dated claim about corporate survivability tied directly to Demis Hassabis's AGI timeline."},
-    {"take": "Bitcoin has a moat. It's the purest AI trade because it cannot be disrupted from AI — it's built on scarcity and there is no competition for it.", "cite": "— Jordi Visser", "why": "A structural claim placing Bitcoin outside his own AI-disruption thesis, comparing its 'moat' to gold and religion."},
+    {"take": "It cannot be disrupted from AI because it's built on scarcity and there is no competition for it... Bitcoin has a moat.", "cite": "— Jordi Visser", "why": "A structural claim placing Bitcoin outside his own AI-disruption thesis, comparing its 'moat' to gold and religion."},
     {"take": "The odds on the tote board are now fair. I have been doing little buys on this this week.", "cite": "— Jordi Visser", "why": "A personal, checkable trading decision (citing his father's betting analogy) made in real time during a selloff."},
 ]
 

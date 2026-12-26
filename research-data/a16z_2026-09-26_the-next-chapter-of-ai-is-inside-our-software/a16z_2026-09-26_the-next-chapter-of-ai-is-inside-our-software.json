@@ -172,7 +172,7 @@
    "bullets": [
     "Jev (described as the fastest adoption of an AI model since ChatGPT): read text, then **choose among given options** rather than generate; cheaper, faster and more accurate because it can be trained just for that.",
     "Text prompting is an inefficient interface: no user study shows full natural language is efficient, and fewer than half of people ask good questions in a meeting.",
-    "Output is probabilistic: \"this is 80% customer service\" feeds an if-statement, tying back to **50 years of probabilistic programming and simulation** (the 1960 *theory of simulation* book); \"the coolest place in CS will be probabilistic programming.\"",
+    "Output is probabilistic: \"this is 80% customer service\" feeds an if-statement, tying back to **50 years of probabilistic programming and simulation** (the 1960 *theory of simulation* book); \"the coolest place to be in computer science is going to be in probabilistic programming.\"",
     "This could make software more stochastic; the labs didn't build it because they are \"trying to create beings,\" and beings speak natural language.",
     "Platform dynamics: once a platform reaches critical mass it is overwhelmed keeping things running, so innovation moves up the stack (the Apple \"sherlocking\" example) — \"the center of innovation has just moved.\""
    ],

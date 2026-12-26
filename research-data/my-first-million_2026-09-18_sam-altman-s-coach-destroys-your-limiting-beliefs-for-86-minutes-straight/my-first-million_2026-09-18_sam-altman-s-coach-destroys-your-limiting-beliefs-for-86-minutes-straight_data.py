@@ -95,7 +95,7 @@ THEMES = [
         "bullets": [
             "Conflict is where the broken machine is shown: a company's health is **two metrics**, how quickly the hard conversation happens and how quickly it resolves; both yellers and avoiders fail them.",
             "Resistance to the conversation: fear of being abandoned or unloved, it is a waste of energy, or **it will destroy something** (the person leaves and the sales team collapses).",
-            "Tactics: don't solve the problem for them (\"sales are off, I need a plan by tomorrow\" rather than \"make more calls\"), ask open questions first, and be vulnerable (\"I feel we've lost trust, that sucks for me\").",
+            "Tactics: don't solve the problem for them (\"sales are off, I need a plan by tomorrow\" rather than \"make more calls\"), ask open questions first, and be vulnerable (\"I feel like we've lost trust\").",
             "Energy should point at the **CEO's happiness**: if investing, pick the one person stoked, the CEO; self-reliant CEOs resist this because it makes them the authority.",
             "Inner state decides how feedback lands: \"you're such a dick\" vs \"you're being a dick, that's okay\"; he calls the calm one **vagal authority**.",
             "Self-talk cycles: overt abuse, relentless to-do lists, and \"hidden\" cheerleading (\"you've got this\"), which undermines like telling Michael Jordan he can shoot. Repetition marks negative self-talk, and when it dies thoughts become epiphanies.",
@@ -154,7 +154,7 @@ THEMES = [
 TAKEAWAYS = [
     {"icon": "\U0001F9EA", "tag": "Mindset", "title": "Run one experiment a week on a single topic instead of adopting a self-improvement checklist."},
     {"icon": "\U0001F525", "tag": "Careers", "title": "Test the grind belief: pick one week of only enjoyable work and note what actually changes in output."},
-    {"icon": "\U0001F5E3️", "tag": "Leadership", "title": "Have the hard conversation within days, and hand the problem back as \"bring me a plan by tomorrow\"."},
+    {"icon": "\U0001F5E3️", "tag": "Leadership", "title": "Have the hard conversation within days, and hand the problem back by asking for a plan by tomorrow."},
     {"icon": "\U0001F4A5", "tag": "Emotions", "title": "Visualize the worst case of a fear and feel it slowly, then check whether it still drives your decisions."},
     {"icon": "⏸️", "tag": "Health", "title": "When a trigger hits, pause 1-2 seconds and notice what it is like to be you, without trying to fix it."},
     {"icon": "\U0001F64F", "tag": "Relationships", "title": "Thank five people a day to loosen a self-reliance pattern."},

@@ -76,7 +76,7 @@ THEMES = [
             "A 4-5 week program with safety/OSHA and \"job site ready\" certification; Meta guarantees graduates a job on its sites, and the credential is portable.",
             "The unlock: trainees are paid what the job pays during training — waitresses, Uber drivers and home-health aides can't afford unpaid courses.",
             "Results: ~40,000 applied in four months, 250 graduated, 90% retention; Sacks' estimate is 500,000 open trade jobs over the next couple of years. Pittsburgh welders earn $100-120K.",
-            "Deliberately not branded Meta; partners include the Associated Builders and Contractors, and Ruth Porat's Google-led workforce alliance (with Larry Fink's BlackRock), which Meta is joining — \"we compete on models... not on people.\"",
+            "Deliberately not branded Meta; partners include the Associated Builders and Contractors, and Ruth Porat's Google-led workforce alliance (with Larry Fink's BlackRock), which Meta is joining — they \"might compete on models and products, but we don't want to compete on people.\"",
             "GM's Mary Barra asked for 1,000 workers; NABTU's Sean McGarvey and the building trades now oppose the backlash and will back only pro-data-center candidates.",
         ],
         "quote": {"text": "We might compete on models and products, but we don't want to compete on people.", "cite": "— Dina Powell McCormick"},

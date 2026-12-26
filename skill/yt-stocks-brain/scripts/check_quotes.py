@@ -104,14 +104,14 @@ def check_names(slug_dir, tw):
 
 
 def check_who(brief):
-    """With 2+ speakers, every real stance needs its holder: two views on one company are two rows."""
+    """Stances with no named holder, for information: the view is kept either way and never blocks a commit."""
     meta = brief.get("meta", {})
     if len(people(meta.get("speakers"), meta.get("channel"))) < 2:
         return 0
     bad = [n["name"] for t in brief.get("themes", []) for n in t.get("names") or []
            if n.get("stance") not in (None, "CASUAL MENTION") and not n.get("who")]
     if bad:
-        print(f"who: {len(bad)} stances without a holder (names.who): {', '.join(bad[:12])}")
+        print(f"who (info only): {len(bad)} stances without a named holder: {', '.join(bad[:12])}")
     return len(bad)
 
 
@@ -153,7 +153,8 @@ def main():
             bad += 1
             print(f"{score:.0%} {kind}: {line[:110]}")
     print(f"{len(items)} quotes/takes checked, {bad} flagged")
-    bad += check_names(d, tw) + check_who(brief)
+    bad += check_names(d, tw)
+    check_who(brief)
     sys.exit(1 if bad else 0)
 
 

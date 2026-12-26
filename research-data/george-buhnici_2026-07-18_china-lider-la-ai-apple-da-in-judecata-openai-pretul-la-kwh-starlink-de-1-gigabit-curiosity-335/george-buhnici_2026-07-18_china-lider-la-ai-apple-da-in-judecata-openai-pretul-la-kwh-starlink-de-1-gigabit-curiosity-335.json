@@ -33,7 +33,7 @@
    "lead": "**Buhnici opens with a risky call, flagged as such:** the overnight launch of Kimi K3 (Moonshot AI) will shake up how US labs price their AI models.",
    "bullets": [
     "Kimi K3 (2.8 trillion parameters, 1-million-token context window) shows up on the Arena AI leaderboard tens of points above Fable 5 (Anthropic) and GPT-5.6 on extra high, plus above GLM 5.2 — on subscriptions somewhat cheaper than Anthropic's.",
-    "Radu tempers the hype: the real gap is about 40-50 points out of 1,600+, proportionally smaller than the chart suggests — \"like braking distance, 54m versus 56m,\" not a crushing lead.",
+    "Radu tempers the hype: the real gap is about 40-50 points out of 1,600+, proportionally smaller than the chart suggests — like braking distance, 54m versus 56m, not a crushing lead.",
     "xAI's Grok 4.5 is now available on Romanian IPs (it was US-only), and Buhnici declares it his new default model for an open-code agent, just $1 more per million tokens than Sonnet.",
     "Chinese labs already cover 80% of the efficient open-source model market, and Moonshot AI said it will publish Kimi K3's weights by month-end, allowing it to run on your own hardware.",
     "Buhnici speculates (flagged as speculation) that part of Chinese models' performance may come from distillation — training on US models' answers obtained through bulk-bought subscriptions or a third party (returning to an earlier discussion of SK Telecom and Project Glasswing).",
@@ -68,7 +68,7 @@
    "bullets": [
     "A developer (called \"Cyber Satoshi\" in the discussion) found while working with Grok that his whole code database had been copied into an xAI Google Drive bucket, though the task needed only ~115-120KB of context.",
     "xAI publicly said it offers opt-out and zero data retention (ZDR), but Buhnici and Radu note the free opt-out only works on enterprise plans — on free and Pro plans, everything you enter stays on their servers.",
-    "Buhnici's general rule: \"when it's free, you're the product\" — and it applies just as much to paid Pro/business plans, whose privacy clauses allow partial data retention to improve the service.",
+    "Buhnici's general rule: when it's free, you're the product — and it applies just as much to paid Pro/business plans, whose privacy clauses allow partial data retention to improve the service.",
     "Radu adds a less discussed angle: even on enterprise ZDR, some information still flows back to the provider, as far as legally allowed, to improve the model — the fine print is everywhere, just better hidden.",
     "Practical conclusion for anyone building something innovative: the only relatively safe way to protect a real competitive edge is running models locally, at the cost of less knowledge than a frontier cloud model."
    ],
@@ -122,13 +122,13 @@
    "badge": "Contested",
    "status": "WATCH — Romania lacks the power infrastructure yet",
    "title": "Nvidia Discusses Investing in Romania, but Power Is the Real Bottleneck",
-   "lead": "**An Nvidia vice-president held talks with Romanian officials** about Romania becoming \"the Norway of Central and Eastern Europe\" for data centers — but Buhnici argues the lack of stable, cheap power makes that impossible in the short term.",
+   "lead": "**An Nvidia vice-president held talks with Romanian officials** about Romania becoming the Norway of Central and Eastern Europe for data centers — but Buhnici argues the lack of stable, cheap power makes that impossible in the short term.",
    "bullets": [
     "Any hyperscaler (a company investing heavily in AI infrastructure) needs a high-voltage grid connection permit for megawatt-to-gigawatt loads — the consumption of whole cities — in an area with steady, predictably priced power.",
     "Nuclearelectrica took a loan (possibly from the World Bank) to refurbish Cernavoda reactor 1 — which, with reactors 3 and 4 still unbuilt, would leave Romania with only reactor 2 running in the short term.",
     "He ties this directly to the recent episode when the price per kWh hit €1 at peak after a Cernavoda reactor shut down — Buhnici doesn't think it was an isolated accident and expects it to recur.",
     "His long-term fix: urgent power generation from any source except coal (natural gas, untapped hydro in unprotected areas, geothermal — citing untapped potential north of Bucharest, now used only for spa hot water).",
-    "Extra concern: if the US state becomes a shareholder in AI labs (see previous theme), the Romanian parallel is that the state has long owned Hidroelectrica and Nuclearelectrica without making the needed investments — \"for years we only cared about extracting profit... without investing.\""
+    "Extra concern: if the US state becomes a shareholder in AI labs (see previous theme), the Romanian parallel is that the state has long owned Hidroelectrica and Nuclearelectrica without making the needed investments — for years we only cared about extracting profit... without investing."
    ],
    "quote": {
     "text": "Pana nu dam drumul la reactoarele 3 si 4, nu cred ca ne permitem deocamdata sa primim centre de date in Romania.",
@@ -188,7 +188,7 @@
     "Practical takeaway: he set up a Telegram bot (built with an AI model) that alerts him to any desync on the server, moving from occasional manual checks to proactive monitoring — and reused the freed server capacity for automatic video conversion."
    ],
    "quote": {
-    "text": "Mi se pare mult mai important in momentul de fata sa stai sa iti faci update de securitate la orice — la telefon, la aplicatii — decat sa amani update-urile.",
+    "text": "Mi se pare mult mai important in momentul de fata sa stai sa iti faci update de securitate la orice, la telefon.",
     "cite": "— George Buhnici"
    },
    "watch": null,
