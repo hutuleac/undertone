@@ -254,7 +254,7 @@
   "chamath-palihapitiya": {"name": "Chamath Palihapitiya", "ticker": null, "kind": "person", "aliases": []},
   "chander-nagpal": {"name": "Chander Nagpal", "ticker": null, "kind": "person", "aliases": []},
   "changan": {"name": "Changan", "ticker": null, "kind": "company", "aliases": []},
-  "charity-water": {"name": "charity: water", "ticker": null, "kind": "company", "aliases": []},
+  "charity-water": {"name": "charity: water", "ticker": null, "kind": "org", "aliases": []},
   "charles-schwab": {"name": "Charles Schwab", "ticker": "SCHW", "kind": "company", "aliases": ["charles schwab (schw)"]},
   "charlie-alessio-rastani": {"name": "Charlie @ Alessio Rastani", "ticker": null, "kind": "person", "aliases": []},
   "charlie-o-neill": {"name": "Charlie O'Neill", "ticker": null, "kind": "person", "aliases": []},
