@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Lyn Alden: Nothing Stops This Train - BTC, AI Equities, Bond Market Analysis</h1>
     <div class="byline">
       Channel: <b>Bitcoin Magazine</b> &middot; Speaker: <b>Lyn Alden</b> &middot; <b>2026-10-05</b>
-      <div class="stats-line">5 threads · fiscal dominance · AI deflation vs money printing · Fed backstop · gold and Bitcoin · stablecoins and yen &middot; <a href="https://www.youtube.com/watch?v=g7ZRC7Bhc3I" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · fiscal dominance · AI deflation vs money printing · Fed backstop · gold and Bitcoin · stablecoins and yen &middot; </span><a href="https://www.youtube.com/watch?v=g7ZRC7Bhc3I" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="the-train">
+<section class="theme fold" id="the-train">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">High conviction</span>
     <span class="theme-status">FISCAL DOMINANCE IS LOCKED IN</span><span class="ttag">macro-rates</span><span class="ttag">policy</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Polarization, demographics and interest expense make the deficit hard to stop, and the Fed's inflation tools lose potency.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>"The train" is US fiscal deficits (a Breaking Bad reference): political polarization blocks change, and entitlements assume each generation is bigger than the last.</li><li><span class="dot" style="background:#8a6918;"></span>40 years of falling rates offset rising debt; now debt is over <b>100%</b> of GDP, rates bounced off zero, and interest expense is a major deficit component.</li><li><span class="dot" style="background:#8a6918;"></span>Fiscal dominance: with deficits near <b>7%</b> of GDP, higher rates blow out the deficit more than they slow bank lending, so the 1970s-style rate cure works only mixed.</li><li><span class="dot" style="background:#8a6918;"></span>Levers that help at the margin: getting oil flowing, trimming parts of the deficit.</li><li><span class="dot" style="background:#8a6918;"></span>An over-indebted country that controls its currency defaults via purchasing power, not nominally, so some inflation is inevitable.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>"The train" is US fiscal deficits (a Breaking Bad reference): political polarization blocks change, and entitlements assume each generation is bigger than the last.</li><li><span class="dot" style="background:#8a6918;"></span>40 years of falling rates offset rising debt; now debt is over <b>100%</b> of GDP, rates bounced off zero, and interest expense is a major deficit component.</li><li><span class="dot" style="background:#8a6918;"></span>Fiscal dominance: with deficits near <b>7%</b> of GDP, higher rates blow out the deficit more than they slow bank lending, so the 1970s-style rate cure works only mixed.</li><li><span class="dot" style="background:#8a6918;"></span>Levers that help at the margin: getting oil flowing, trimming parts of the deficit.</li><li><span class="dot" style="background:#8a6918;"></span>An over-indebted country that controls its currency defaults via purchasing power, not nominally, so some inflation is inevitable.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Nothing stops those trains.&#8221;<cite>— Lyn Alden</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-abundance">
+<section class="theme fold" id="ai-abundance">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">INFLATION IS A SPECTRUM</span><span class="ttag">ai-infra</span><span class="ttag">macro-rates</span><span class="ttag">finance</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Price deflation from abundance is not monetary deflation, and the scarce end of the spectrum keeps absorbing the money printing.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Spectrum: truly scarce (fine art, waterfront property, Bitcoin), less scarce (gold, high-quality houses, energy), abundant (grains, textiles, manufactured goods, semiconductors).</li><li><span class="dot" style="background:#3f6b2e;"></span>The 1990s combined the tech boom with peak US demographics (labor force participation peaked around 1999-2000).</li><li><span class="dot" style="background:#3f6b2e;"></span>Automation, IT and offshoring made abundant goods cheap despite money printing, so price gains concentrated in scarce assets.</li><li><span class="dot" style="background:#3f6b2e;"></span>AI does the same to white-collar services (translating, editing, posters), with Moore's law pushing costs lower.</li><li><span class="dot" style="background:#3f6b2e;"></span>Real-world physical goods and scarce assets are not made cheap by AI; abundance only changes how much inflation people <i>feel</i>; war, bottlenecks or stagnation make it feel worse.</li><li><span class="dot" style="background:#3f6b2e;"></span>Pushes back on Silicon Valley "age of abundance" talk (Elon Musk cited) that conflates price deflation with monetary deflation.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Spectrum: truly scarce (fine art, waterfront property, Bitcoin), less scarce (gold, high-quality houses, energy), abundant (grains, textiles, manufactured goods, semiconductors).</li><li><span class="dot" style="background:#3f6b2e;"></span>The 1990s combined the tech boom with peak US demographics (labor force participation peaked around 1999-2000).</li><li><span class="dot" style="background:#3f6b2e;"></span>Automation, IT and offshoring made abundant goods cheap despite money printing, so price gains concentrated in scarce assets.</li><li><span class="dot" style="background:#3f6b2e;"></span>AI does the same to white-collar services (translating, editing, posters), with Moore's law pushing costs lower.</li><li><span class="dot" style="background:#3f6b2e;"></span>Real-world physical goods and scarce assets are not made cheap by AI; abundance only changes how much inflation people <i>feel</i>; war, bottlenecks or stagnation make it feel worse.</li><li><span class="dot" style="background:#3f6b2e;"></span>Pushes back on Silicon Valley "age of abundance" talk (Elon Musk cited) that conflates price deflation with monetary deflation.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="fed-backstop">
+<section class="theme fold" id="fed-backstop">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Conditional</span>
     <span class="theme-status">BOND MARKET LIQUIDITY</span><span class="ttag">macro-rates</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The bond market is volatile but orderly; a disorder event forces the Fed to buy, even with inflation above target.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Today yields are up but liquidity is fine and the market is still made.</li><li><span class="dot" style="background:#8a6918;"></span>Precedents: Bank of England emergency temporary QE during the 2022 UK gilt crisis; March 2020 off-the-run Treasuries broke and the Fed bought hundreds of billions, then trillions.</li><li><span class="dot" style="background:#8a6918;"></span>Softer tools: standing liquidity facilities, easing bank regulation so banks hold more Treasuries, or direct buying (narratively hard with inflation above target).</li><li><span class="dot" style="background:#8a6918;"></span>Hallmark of late fiscal dominance: the Fed growing its balance sheet despite above-target inflation.</li><li><span class="dot" style="background:#8a6918;"></span>Even while raising rates the Fed is mildly expanding its balance sheet (not buying the long end) to keep bank reserves ample after liquidity problems late last year.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Today yields are up but liquidity is fine and the market is still made.</li><li><span class="dot" style="background:#8a6918;"></span>Precedents: Bank of England emergency temporary QE during the 2022 UK gilt crisis; March 2020 off-the-run Treasuries broke and the Fed bought hundreds of billions, then trillions.</li><li><span class="dot" style="background:#8a6918;"></span>Softer tools: standing liquidity facilities, easing bank regulation so banks hold more Treasuries, or direct buying (narratively hard with inflation above target).</li><li><span class="dot" style="background:#8a6918;"></span>Hallmark of late fiscal dominance: the Fed growing its balance sheet despite above-target inflation.</li><li><span class="dot" style="background:#8a6918;"></span>Even while raising rates the Fed is mildly expanding its balance sheet (not buying the long end) to keep bank reserves ample after liquidity problems late last year.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="gold-bitcoin">
+<section class="theme fold" id="gold-bitcoin">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">HOLDING BOTH</span><span class="ttag">crypto</span><span class="ttag">finance</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Fiscal dominance should lift high-quality scarce assets over the long run, with waves of surges and corrections along the way.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Gold: briefly touched about <b>$5,000</b> intraday, corrected to about $4,000, which she calls a very reasonable level; long-term bullish but needs more consolidation.</li><li><span class="dot" style="background:#3f6b2e;"></span>She was far more bullish on gold at <b>$2,000 </b>or less; holds it alongside Bitcoin as a balanced pair serving different tail risks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin is about an order of magnitude smaller than gold and more volatile; gold skews sovereign and older, Bitcoin skews younger and institutional/retail.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin bottomed around <b>$58K</b> and moved quickly higher; a move to $100K is smaller and a "trader question" (liquidity, chart, momentum, fast money returning).</li><li><span class="dot" style="background:#3f6b2e;"></span>Rotation logic: AI stocks become multi-trillion-dollar companies that struggle to keep multiplying; Bitcoin sub-<b>$2 trillion</b> with little leverage chasing it is a less crowded risk-on trade (unlike memory stocks at their peak).</li><li><span class="dot" style="background:#3f6b2e;"></span>Egypt experience (visits every year since 2019, months at a time): official inflation about <b>15%</b>; locals use gold, real estate and dollars as stores of value, with some Bitcoin interest.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Gold: briefly touched about <b>$5,000</b> intraday, corrected to about $4,000, which she calls a very reasonable level; long-term bullish but needs more consolidation.</li><li><span class="dot" style="background:#3f6b2e;"></span>She was far more bullish on gold at <b>$2,000 </b>or less; holds it alongside Bitcoin as a balanced pair serving different tail risks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin is about an order of magnitude smaller than gold and more volatile; gold skews sovereign and older, Bitcoin skews younger and institutional/retail.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin bottomed around <b>$58K</b> and moved quickly higher; a move to $100K is smaller and a "trader question" (liquidity, chart, momentum, fast money returning).</li><li><span class="dot" style="background:#3f6b2e;"></span>Rotation logic: AI stocks become multi-trillion-dollar companies that struggle to keep multiplying; Bitcoin sub-<b>$2 trillion</b> with little leverage chasing it is a less crowded risk-on trade (unlike memory stocks at their peak).</li><li><span class="dot" style="background:#3f6b2e;"></span>Egypt experience (visits every year since 2019, months at a time): official inflation about <b>15%</b>; locals use gold, real estate and dollars as stores of value, with some Bitcoin interest.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;You still want to own the highest quality scarce things and obviously Bitcoin is among the best.&#8221;<cite>— Lyn Alden</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">OWNS · High · long term</span></b><span>Holder; counter-cyclical, less crowded risk-on asset versus AI stocks.</span></div><div class="namechip"><b>Gold<span class="stance" style="background:#3f6b2e;">OWNS · Medium · long term</span></b><span>Holder; $4,000 reasonable, needs consolidation after the run.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Alden runs Lyn Alden Investment Strategy and says she is a holder of both gold and Bitcoin.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="stablecoins-yen">
+<section class="theme fold" id="stablecoins-yen">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Recommendation</span>
     <span class="theme-status">STABLECOINS AND JAPAN</span><span class="ttag">crypto</span><span class="ttag">macro-rates</span><span class="ttag">geopolitics</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Both are macro-scale but not game-changing next to $2 trillion of annual deficits.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Stablecoins create some new dollar demand (reaching places physical dollars or banks can't, cross-border payments, small business balances), but strengthening of the dollar is marginal.</li><li><span class="dot" style="background:#8a6918;"></span>She cites a roughly year-old <b>Citi</b> report projecting stablecoins through 2030 with bull, base and bear cases; potential demand in the hundreds of billions, only part of it new.</li><li><span class="dot" style="background:#8a6918;"></span>Yen: Scott Bessent has an edge; the question is how big. Japan holds well over <b>$1 trillion</b> in reserves, plus its giant pension system as a "nuclear option" to repatriate foreign assets.</li><li><span class="dot" style="background:#8a6918;"></span>Japan has a very positive net international investment position and a current account surplus of dividends and interest.</li><li><span class="dot" style="background:#8a6918;"></span>Intervention playbook: jolt leveraged yen shorts when weakening turns disorderly, repeatable for years; so don't aggressively trade against it.</li><li><span class="dot" style="background:#8a6918;"></span>Her stance: long Japanese assets that are not the yen (corporations are structurally short the yen); yen is a consolidation with firepower to micromanage it.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Stablecoins create some new dollar demand (reaching places physical dollars or banks can't, cross-border payments, small business balances), but strengthening of the dollar is marginal.</li><li><span class="dot" style="background:#8a6918;"></span>She cites a roughly year-old <b>Citi</b> report projecting stablecoins through 2030 with bull, base and bear cases; potential demand in the hundreds of billions, only part of it new.</li><li><span class="dot" style="background:#8a6918;"></span>Yen: Scott Bessent has an edge; the question is how big. Japan holds well over <b>$1 trillion</b> in reserves, plus its giant pension system as a "nuclear option" to repatriate foreign assets.</li><li><span class="dot" style="background:#8a6918;"></span>Japan has a very positive net international investment position and a current account surplus of dividends and interest.</li><li><span class="dot" style="background:#8a6918;"></span>Intervention playbook: jolt leveraged yen shorts when weakening turns disorderly, repeatable for years; so don't aggressively trade against it.</li><li><span class="dot" style="background:#8a6918;"></span>Her stance: long Japanese assets that are not the yen (corporations are structurally short the yen); yen is a consolidation with firepower to micromanage it.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -278,6 +316,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Citi stablecoin report (through 2030, bull/base/bear), Scott Bessent's yen-intervention comments, Elon Musk's age-of-abundance framing, Breaking Bad (origin of "nothing stops this train"). <span class="tag">Sources</span></div></div></div><div class="irow"><div class="ic">🇪🇬</div><div><div class="title">Egypt inflation of 10-<b>15%</b> is background noise locally; Egyptians store value in gold, real estate and dollars. <span class="tag">Macro</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Fiscal dominance</b> &mdash; A regime where government debt and deficits constrain the central bank, so monetary tools lose effectiveness against inflation.</div><div><b>Off-the-run Treasuries</b> &mdash; Older, less liquid Treasury securities, which stopped trading in March 2020.</div><div><b>Net international investment position</b> &mdash; A country's foreign assets minus its foreign liabilities; Japan's is strongly positive.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Fiscal dominance</b> &mdash; A regime where government debt and deficits constrain the central bank, so monetary tools lose effectiveness against inflation.</div><div><b>Off-the-run Treasuries</b> &mdash; Older, less liquid Treasury securities, which stopped trading in March 2020.</div><div><b>Net international investment position</b> &mdash; A country's foreign assets minus its foreign liabilities; Japan's is strongly positive.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

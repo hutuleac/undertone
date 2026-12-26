@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>The Best Trade Is Still Ahead with Jordi Visser</h1>
     <div class="byline">
       Channel: <b>Raoul Pal The Journey Man</b> &middot; Speaker: <b>Raoul Pal, Jordi Visser</b> &middot; <b>2026-09-10</b>
-      <div class="stats-line">6 threads · why the bond-yield panic is overblown, both hosts' exploding personal AI-agent spend, Jordi's tokenization thesis, a no-rebalance Bitcoin/Nasdaq portfolio, compute/energy as a bullish friction, and Jordi's AI-written book &middot; <a href="https://www.youtube.com/watch?v=WNHJSVbjCpk" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · why the bond-yield panic is overblown, both hosts' exploding personal AI-agent spend, Jordi's tokenization thesis, a no-rebalance Bitcoin/Nasdaq portfolio, compute/energy as a bullish friction, and Jordi's AI-written book &middot; </span><a href="https://www.youtube.com/watch?v=WNHJSVbjCpk" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="bond-panic-overblown">
+<section class="theme fold" id="bond-panic-overblown">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">POSITIVE VIEW — no yield-panic trade</span><span class="ttag">macro-rates</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Jordi Visser argues the 30-year-yield panic is a social-media-driven chart illusion that ignores total return, record profit margins, and hiring data that actually proves AI productivity.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The 20+ year Treasury ETF is down only <b>3%</b> year-to-date on total return — the "worst bond collapse in 20 years" framing comes from cherry-picked yield charts, not total-return reality; he notes anyone who sold Treasuries at last May's 30-year yield highs would be down ~70% versus holding.</li><li><span class="dot" style="background:#3f6b2e;"></span>He names Ray Dalio and Stanley Druckenmiller ("the op-ed from Druck") as sources of the bearish bond narrative he's arguing against, and credits Treasury Secretary Scott Bessent with actively managing the supply problem — negotiating swap lines with Japan, China, South Korea and the UAE to keep foreign buyers absorbing issuance while pushing for a weaker dollar and steeper yield curve.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Global bank stocks are up 30% year-over-year</b> — his signal that markets aren't pricing real credit stress; he treats the stock market's rate of change as a discounting mechanism that would already be flashing red if a real problem existed.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uses <b>Amazon</b> as his central productivity proof: an 8-year transformation into an AI/robotics-driven company with rising margins and earnings while barely hiring — his model for what the broader economy looks like once it "catches up."</li><li><span class="dot" style="background:#3f6b2e;"></span>Historical framework: pre-1997, 10-year Treasury yields traded ~200bps above nominal GDP; at today's ~<b>6%</b> nominal GDP that implies ~8.5% yields, yet the 10-year sits around 4.75% — he reads this gap as evidence yields are already anchored low, not poised to spiral.</li><li><span class="dot" style="background:#3f6b2e;"></span>His structural point: record profits + near-zero hiring (excluding healthcare, unaffected by AI for now, with essentially no net hiring for 20 months) is itself the evidence of AI productivity gains that GDP accounting isn't built to capture.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The 20+ year Treasury ETF is down only <b>3%</b> year-to-date on total return — the "worst bond collapse in 20 years" framing comes from cherry-picked yield charts, not total-return reality; he notes anyone who sold Treasuries at last May's 30-year yield highs would be down ~70% versus holding.</li><li><span class="dot" style="background:#3f6b2e;"></span>He names Ray Dalio and Stanley Druckenmiller ("the op-ed from Druck") as sources of the bearish bond narrative he's arguing against, and credits Treasury Secretary Scott Bessent with actively managing the supply problem — negotiating swap lines with Japan, China, South Korea and the UAE to keep foreign buyers absorbing issuance while pushing for a weaker dollar and steeper yield curve.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Global bank stocks are up 30% year-over-year</b> — his signal that markets aren't pricing real credit stress; he treats the stock market's rate of change as a discounting mechanism that would already be flashing red if a real problem existed.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uses <b>Amazon</b> as his central productivity proof: an 8-year transformation into an AI/robotics-driven company with rising margins and earnings while barely hiring — his model for what the broader economy looks like once it "catches up."</li><li><span class="dot" style="background:#3f6b2e;"></span>Historical framework: pre-1997, 10-year Treasury yields traded ~200bps above nominal GDP; at today's ~<b>6%</b> nominal GDP that implies ~8.5% yields, yet the 10-year sits around 4.75% — he reads this gap as evidence yields are already anchored low, not poised to spiral.</li><li><span class="dot" style="background:#3f6b2e;"></span>His structural point: record profits + near-zero hiring (excluding healthcare, unaffected by AI for now, with essentially no net hiring for 20 months) is itself the evidence of AI productivity gains that GDP accounting isn't built to capture.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;This is the most the biggest marketing scam I've ever seen in terms of people so fixated on this quote unquote collapse in bonds around the globe on 30-year yields.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Amazon (AMZN)</b><span>Cited as the proof-of-concept for AI/robotics-driven productivity: rising margins and earnings over 8 years with minimal hiring growth.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser frames higher yields as ultimately healthy ("weaker places, companies go out of business — that was going to happen with AI anyway") rather than a risk to his own thesis — a view that assumes the Fed/Treasury combination ("Walsh" playing tight, Bessent managing supply) holds.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="agent-spend-explosion">
+<section class="theme fold" id="agent-spend-explosion">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Casual mention</span>
     <span class="theme-status">PERSONAL ANECDOTE, NOT A MARKET CALL</span><span class="ttag">dev-workflow</span><span class="ttag">ai-infra</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Raoul and Jordi describe agent demand as effectively infinite — the more you deploy, the more your time and money get absorbed, not freed.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Raoul: monthly AI subscription spend jumped from a couple thousand dollars to <b>$11,000</b> on top of his Mac subscription; he says his time is now "completely saturated" — taken from sports and other leisure, not freed up as promised.</li><li><span class="dot" style="background:#65695f;"></span>Jordi is running <b>75 agents</b> across Grok/Grokbot, Hermes, Claude and (previously) OpenClaw, and says managing them ate roughly two hours of his mornings before he built a dedicated "chief of staff"/COO agent just to keep the others coordinated and fix breakages (dropped connections, a Google Drive integration going down, etc.).</li><li><span class="dot" style="background:#65695f;"></span>Concrete use cases described: a fully automated personalized morning "newspaper" curated from chosen sites and cross-referenced against trending X posts; shipping a new feature on Real Vision's GMI portal 40 minutes after an idea came in by email, with Jordi doing nothing but dictating notes via voice.</li><li><span class="dot" style="background:#65695f;"></span>When Jordi's video-editing software abruptly shut down mid-week, he ran an agent "staff meeting" (his words: "literally like being a managing director at Morgan Stanley") that picked Google Slides as the fix and coached him through learning it well enough to rebuild a 100-slide video workflow in days.</li><li><span class="dot" style="background:#65695f;"></span>Raoul separately floats that AI agents' real bottleneck input isn't just energy/compute but <b>data</b> — he expects an agent-driven data marketplace to become one of the largest markets that will ever exist, with no visible prices, functioning as a hidden market for information rights.</li><li><span class="dot" style="background:#65695f;"></span>Both say they know essentially <b>zero</b> non-technology people their own age (near 60) using AI as actively as they are — even people at hedge funds are mostly delegating AI use to junior analysts rather than using it themselves.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Raoul: monthly AI subscription spend jumped from a couple thousand dollars to <b>$11,000</b> on top of his Mac subscription; he says his time is now "completely saturated" — taken from sports and other leisure, not freed up as promised.</li><li><span class="dot" style="background:#65695f;"></span>Jordi is running <b>75 agents</b> across Grok/Grokbot, Hermes, Claude and (previously) OpenClaw, and says managing them ate roughly two hours of his mornings before he built a dedicated "chief of staff"/COO agent just to keep the others coordinated and fix breakages (dropped connections, a Google Drive integration going down, etc.).</li><li><span class="dot" style="background:#65695f;"></span>Concrete use cases described: a fully automated personalized morning "newspaper" curated from chosen sites and cross-referenced against trending X posts; shipping a new feature on Real Vision's GMI portal 40 minutes after an idea came in by email, with Jordi doing nothing but dictating notes via voice.</li><li><span class="dot" style="background:#65695f;"></span>When Jordi's video-editing software abruptly shut down mid-week, he ran an agent "staff meeting" (his words: "literally like being a managing director at Morgan Stanley") that picked Google Slides as the fix and coached him through learning it well enough to rebuild a 100-slide video workflow in days.</li><li><span class="dot" style="background:#65695f;"></span>Raoul separately floats that AI agents' real bottleneck input isn't just energy/compute but <b>data</b> — he expects an agent-driven data marketplace to become one of the largest markets that will ever exist, with no visible prices, functioning as a hidden market for information rights.</li><li><span class="dot" style="background:#65695f;"></span>Both say they know essentially <b>zero</b> non-technology people their own age (near 60) using AI as actively as they are — even people at hedge funds are mostly delegating AI use to junior analysts rather than using it themselves.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;It's infinite demand. And the more you use it, the more it fills up. And that's why anyone who thinks that they're going to get free time from AI, it's the opposite.&#8221;<cite>— Raoul Pal</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="tokenization-thesis">
+<section class="theme fold" id="tokenization-thesis">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">POSITIVE VIEW — building product around it</span><span class="ttag">crypto</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser argues tokenization will disrupt asset management the way AI is disrupting labor, replacing stock-picking alpha with volume-driven "toll collector" economics.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Core disruption argument: asset managers are judged on human-narratable track records, not pure returns — he argues if Bitcoin had a human manager telling its story, it would already be worth trillions more given it's been the best-performing asset of the last 15 years; younger investors are comfortable with no human narrator at all.</li><li><span class="dot" style="background:#3f6b2e;"></span>Structural example: aggregator hedge funds like <b>Millennium</b> and <b>D.E. Shaw</b> run a "mother ship" (capital allocation, compliance) plus many pods of uncorrelated return streams — he expects tokenization to let those pods (and eventually whole strategies) become individually investable, collapsing management fees industry-wide.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Nvidia (NVDA)</b> as his flagship example that fundamentals-driven alpha is dying: the stock was effectively flat from October to his most recent taping despite blowing away earnings and guiding <b>70%</b> revenue growth for next year versus a <b>44%</b> street estimate — he says in an earlier era that kind of beat would have moved the stock hard.</li><li><span class="dot" style="background:#3f6b2e;"></span>He's built a public equal-weight basket across ~10 crypto sectors that also includes public stocks like <b>Circle (CRCL)</b>, <b>Robinhood (HOOD)</b>, and <b>PayPal (PYPL)</b> — its correlation to Bitcoin is "close to one," reinforcing his view that the crypto/tokenization trade and digital-asset exposure are converging into one basket.</li><li><span class="dot" style="background:#3f6b2e;"></span>Names <b>Robinhood</b> specifically as the best-positioned "middle ground" platform for merging traditional and crypto retail communities, citing its event community and rapid on-chain trading-volume growth.</li><li><span class="dot" style="background:#3f6b2e;"></span>On the dollar: he sees two opposing forces — tokenization initially strengthens the dollar by making the most attractive US assets (equities, <b>SpaceX</b>) instantly investable to global capital, but weakens US geopolitical <i>control</i> over money flow as stablecoins let value bypass SWIFT and sanctions over time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites <b>Axie Infinity</b> as the case study that first pulled him into crypto — evidence a virtual economy can function as a real economic model, which he says is directly relevant to how tokenized economies will behave.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 5 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Core disruption argument: asset managers are judged on human-narratable track records, not pure returns — he argues if Bitcoin had a human manager telling its story, it would already be worth trillions more given it's been the best-performing asset of the last 15 years; younger investors are comfortable with no human narrator at all.</li><li><span class="dot" style="background:#3f6b2e;"></span>Structural example: aggregator hedge funds like <b>Millennium</b> and <b>D.E. Shaw</b> run a "mother ship" (capital allocation, compliance) plus many pods of uncorrelated return streams — he expects tokenization to let those pods (and eventually whole strategies) become individually investable, collapsing management fees industry-wide.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Nvidia (NVDA)</b> as his flagship example that fundamentals-driven alpha is dying: the stock was effectively flat from October to his most recent taping despite blowing away earnings and guiding <b>70%</b> revenue growth for next year versus a <b>44%</b> street estimate — he says in an earlier era that kind of beat would have moved the stock hard.</li><li><span class="dot" style="background:#3f6b2e;"></span>He's built a public equal-weight basket across ~10 crypto sectors that also includes public stocks like <b>Circle (CRCL)</b>, <b>Robinhood (HOOD)</b>, and <b>PayPal (PYPL)</b> — its correlation to Bitcoin is "close to one," reinforcing his view that the crypto/tokenization trade and digital-asset exposure are converging into one basket.</li><li><span class="dot" style="background:#3f6b2e;"></span>Names <b>Robinhood</b> specifically as the best-positioned "middle ground" platform for merging traditional and crypto retail communities, citing its event community and rapid on-chain trading-volume growth.</li><li><span class="dot" style="background:#3f6b2e;"></span>On the dollar: he sees two opposing forces — tokenization initially strengthens the dollar by making the most attractive US assets (equities, <b>SpaceX</b>) instantly investable to global capital, but weakens US geopolitical <i>control</i> over money flow as stablecoins let value bypass SWIFT and sanctions over time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites <b>Axie Infinity</b> as the case study that first pulled him into crypto — evidence a virtual economy can function as a real economic model, which he says is directly relevant to how tokenized economies will behave.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If volumes and velocity are going up, the toll collectors are going to start making the money... you get paid as the house by the volume.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)</b><span>Core reference point throughout — the asset he argues tokenization's disruption ultimately reinforces as the scarce store of value.</span></div><div class="namechip"><b>Millennium, D.E. Shaw</b><span>Named as multi-pod aggregator hedge funds he expects to be restructured by tokenization of individual return streams.</span></div><div class="namechip"><b>Nvidia (NVDA)</b><span>Stock flat since October despite guiding 70% revenue growth vs. 44% street estimate — his example that fundamentals-driven stock alpha is fading.</span></div><div class="namechip"><b>Circle (CRCL), Robinhood (HOOD), PayPal (PYPL)</b><span>Public-market components of Visser's equal-weight crypto-adjacent basket, which correlates near-1 with Bitcoin.</span></div><div class="namechip"><b>SpaceX</b><span>Cited as an example of a US asset so attractive it will crowd out global capital once tokenized/investable.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">One named hedge fund reference in this segment (heard as "Marshall Waste", discussing already deploying agentic cost-cutting) could not be confidently resolved from auto-captions and was left out of the names index — see Risks.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="no-rebalance-portfolio">
+<section class="theme fold" id="no-rebalance-portfolio">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">OWNS — never sold, never rebalanced</span><span class="ttag">crypto</span><span class="ttag">finance</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Both hosts argue most active portfolio management is wasted effort chasing control, when a static Bitcoin/equities split since the Bitcoin whitepaper has already beaten most strategies.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Jordi says he has <b>never sold a Bitcoin</b> and has never taken money out of digital assets back into a bank account, ever — appreciation only, by design, because he doesn't need to spend the money (states he owns one home in Maine and drives a 2021 Tesla).</li><li><span class="dot" style="background:#3f6b2e;"></span>Their shared framework: split a portfolio roughly a third each into Nasdaq, S&amp;P 500, and Bitcoin since the Bitcoin whitepaper and never rebalance — Jordi's point is that even without rebalancing (which skews the mix toward ~97-<b>98%</b> Bitcoin over time), the compounding has outperformed most active strategies.</li><li><span class="dot" style="background:#3f6b2e;"></span>His crypto allocation beyond Bitcoin: a Zcash position for the privacy narrative, plus a market-cap-weighted basket of <b>3-5 dominant smart-contract chains</b> — currently led by <b>Ethereum</b> and <b>Solana</b>, with <b>Hyperliquid</b> treated separately as "a business built on blockchain" rather than pure infrastructure.</li><li><span class="dot" style="background:#3f6b2e;"></span>He expects <b>Ethereum to outperform Bitcoin over the next year</b>, crediting the tokenization/stablecoin boom and Ethereum's "trust factor" — its longevity and merge history make it the chain institutions and banks are most likely to build financial rails on.</li><li><span class="dot" style="background:#3f6b2e;"></span>Psychological framing for why people over-trade instead of doing this: it's about a sense of control/agency, not expected returns — he compares it to people who call themselves poor while flying to the Hamptons, chasing "the next big thing" instead of just compounding a diversified position they already have.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 4 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Jordi says he has <b>never sold a Bitcoin</b> and has never taken money out of digital assets back into a bank account, ever — appreciation only, by design, because he doesn't need to spend the money (states he owns one home in Maine and drives a 2021 Tesla).</li><li><span class="dot" style="background:#3f6b2e;"></span>Their shared framework: split a portfolio roughly a third each into Nasdaq, S&amp;P 500, and Bitcoin since the Bitcoin whitepaper and never rebalance — Jordi's point is that even without rebalancing (which skews the mix toward ~97-<b>98%</b> Bitcoin over time), the compounding has outperformed most active strategies.</li><li><span class="dot" style="background:#3f6b2e;"></span>His crypto allocation beyond Bitcoin: a Zcash position for the privacy narrative, plus a market-cap-weighted basket of <b>3-5 dominant smart-contract chains</b> — currently led by <b>Ethereum</b> and <b>Solana</b>, with <b>Hyperliquid</b> treated separately as "a business built on blockchain" rather than pure infrastructure.</li><li><span class="dot" style="background:#3f6b2e;"></span>He expects <b>Ethereum to outperform Bitcoin over the next year</b>, crediting the tokenization/stablecoin boom and Ethereum's "trust factor" — its longevity and merge history make it the chain institutions and banks are most likely to build financial rails on.</li><li><span class="dot" style="background:#3f6b2e;"></span>Psychological framing for why people over-trade instead of doing this: it's about a sense of control/agency, not expected returns — he compares it to people who call themselves poor while flying to the Hamptons, chasing "the next big thing" instead of just compounding a diversified position they already have.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Since the Bitcoin white paper, you don't need to do anything else. You're outperforming everything that needs to happen.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)</b><span>Never sold, no rebalancing — roughly a third of his and Raoul's shared idiot-proof portfolio framework.</span></div><div class="namechip"><b>Ethereum (ETH)</b><span>Expected to outperform Bitcoin over the next year on tokenization/stablecoin demand and institutional trust factor.</span></div><div class="namechip"><b>Zcash (ZEC)</b><span>Held for the privacy-coin narrative, a smaller position alongside Bitcoin.</span></div><div class="namechip"><b>Solana (SOL), Hyperliquid (HYPE)</b><span>Other components of his market-cap-weighted smart-contract-chain basket; Hyperliquid treated as a blockchain-based business rather than pure infrastructure.</span></div></div>
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="compute-bottleneck-and-humanoids">
+<section class="theme fold" id="compute-bottleneck-and-humanoids">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">SPECULATIVE — 5+ year horizon</span><span class="ttag">robotics</span><span class="ttag">energy</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser argues the compute shortage is buying society time to adjust to AI, and that humanoid robots' first real economic role will be dangerous industrial and mining jobs, not household delivery.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>His central claim: without the current compute shortage relative to AI capability, "it would be a much more dystopian world" — friction from politics, human behavior, and physics is slowing AGI's real-world rollout enough for people to adjust, which he now views as a positive rather than a bottleneck to fear.</li><li><span class="dot" style="background:#8a6918;"></span>Notes the shift toward world models over pure LLMs — cites Google's video-trained models and a recently released video-generation model he calls "Atlas" (from World Labs) as evidence "you cannot tell what's film, what's not film" anymore, and mentions his own <b>Tesla</b> rental in Napa that drove itself the entire trip.</li><li><span class="dot" style="background:#8a6918;"></span>Full self-driving is technologically ready but not socially accepted yet, which he expects to delay humanoid robot adoption even longer — Optimus-style robots will be deployed first in restricted environments (factory lines, service centers) because they lack the visual-spatial awareness to navigate the open human world.</li><li><span class="dot" style="background:#8a6918;"></span>His specific economic call: humanoids' biggest impact over the next 5 years will be in mining and other dangerous manufacturing jobs (he notes China is already doing this) — pushing down the input cost of commodities like oil, copper and gold, though he says this growth will not go "parabolic."</li><li><span class="dot" style="background:#8a6918;"></span>In a recent debate (his words, "in the last 48 hours") with an unnamed famous macro investor over gold versus Bitcoin, he argued AI will eventually be able to "hack" the supply side of any resource including gold (he cites a CERN example) — reinforcing his preference for Bitcoin's digital scarcity over physical scarcity that AI/robotics could eventually erode.</li><li><span class="dot" style="background:#8a6918;"></span>On the US data-center political backlash: he's become less worried, crediting "behind-the-meter" power innovation (repurposed airplane turbines as gas turbines, underused natural gas pipeline capacity) with solving the bottleneck faster than politics could block it — and argues the current slower build-out pace is protecting the bond market from a bigger overbuild-driven shock.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>His central claim: without the current compute shortage relative to AI capability, "it would be a much more dystopian world" — friction from politics, human behavior, and physics is slowing AGI's real-world rollout enough for people to adjust, which he now views as a positive rather than a bottleneck to fear.</li><li><span class="dot" style="background:#8a6918;"></span>Notes the shift toward world models over pure LLMs — cites Google's video-trained models and a recently released video-generation model he calls "Atlas" (from World Labs) as evidence "you cannot tell what's film, what's not film" anymore, and mentions his own <b>Tesla</b> rental in Napa that drove itself the entire trip.</li><li><span class="dot" style="background:#8a6918;"></span>Full self-driving is technologically ready but not socially accepted yet, which he expects to delay humanoid robot adoption even longer — Optimus-style robots will be deployed first in restricted environments (factory lines, service centers) because they lack the visual-spatial awareness to navigate the open human world.</li><li><span class="dot" style="background:#8a6918;"></span>His specific economic call: humanoids' biggest impact over the next 5 years will be in mining and other dangerous manufacturing jobs (he notes China is already doing this) — pushing down the input cost of commodities like oil, copper and gold, though he says this growth will not go "parabolic."</li><li><span class="dot" style="background:#8a6918;"></span>In a recent debate (his words, "in the last 48 hours") with an unnamed famous macro investor over gold versus Bitcoin, he argued AI will eventually be able to "hack" the supply side of any resource including gold (he cites a CERN example) — reinforcing his preference for Bitcoin's digital scarcity over physical scarcity that AI/robotics could eventually erode.</li><li><span class="dot" style="background:#8a6918;"></span>On the US data-center political backlash: he's become less worried, crediting "behind-the-meter" power innovation (repurposed airplane turbines as gas turbines, underused natural gas pipeline capacity) with solving the bottleneck faster than politics could block it — and argues the current slower build-out pace is protecting the bond market from a bigger overbuild-driven shock.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Tesla (TSLA)</b><span>Jordi's rental car in Napa drove itself the entire trip — cited as evidence full self-driving is already functionally ready.</span></div><div class="namechip"><b>World Labs</b><span>Maker of the "Atlas" video-generation/world-model product he cites as evidence AI-generated video is now indistinguishable from film.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The gold-vs-Bitcoin "AI will hack the supply side of everything" argument and the humanoid-driven commodity deflation call are both his own framing in real-time conversation, not backed by a study cited in this episode.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="everything-code-book">
+<section class="theme fold" id="everything-code-book">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Confirmed event</span>
     <span class="theme-status">PRE-ORDER OPEN</span><span class="ttag">dev-workflow</span><span class="ttag">consumer</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The Everything Code is billed as the first major-publisher book built this way, and Visser says the process is fully disclosed to readers.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Publisher (Pan Macmillan / Harriman House) trained an AI on Jordi's existing content and his own supplied material; the AI built the narrative structure, which he then worked with an editor to craft further — he says this collapsed the time to write a full book from what would normally take far longer.</li><li><span class="dot" style="background:#65695f;"></span>When asked directly whether he's worried about a Wall Street Journal-style backlash over undisclosed AI authorship, he says the entire premise of the book is that its AI-assisted process is disclosed upfront, not hidden.</li><li><span class="dot" style="background:#65695f;"></span>Raoul notes he's absorbed more of the ideas from hearing Jordi discuss the book across multiple podcast appearances than from any single explanation — framed as his own reason for planning to buy the book anyway.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Publisher (Pan Macmillan / Harriman House) trained an AI on Jordi's existing content and his own supplied material; the AI built the narrative structure, which he then worked with an editor to craft further — he says this collapsed the time to write a full book from what would normally take far longer.</li><li><span class="dot" style="background:#65695f;"></span>When asked directly whether he's worried about a Wall Street Journal-style backlash over undisclosed AI authorship, he says the entire premise of the book is that its AI-assisted process is disclosed upfront, not hidden.</li><li><span class="dot" style="background:#65695f;"></span>Raoul notes he's absorbed more of the ideas from hearing Jordi discuss the book across multiple podcast appearances than from any single explanation — framed as his own reason for planning to buy the book anyway.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;The whole thing is disclosed — this is the first book ever done this way, and it's written by me. It's all my content, crafted.&#8221;<cite>— Jordi Visser</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is Visser promoting his own forthcoming, disclosed commercial product within the conversation.</div></div>
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Jordi Visser:</b> Nvidia revenue growth beats street estimate <span class="cmeta">revenue growth guidance · 70% vs. 44% street estimate · next year</span> <i>if his own citation of Nvidia's guidance</i> <span class="tag">Nvidia (NVDA)</span></div><div class="ritem"><b>Jordi Visser:</b> Ethereum outperforms Bitcoin <span class="cmeta">relative performance · ETH beats BTC · next year</span> <i>if his own dated call, credits tokenization/stablecoin demand</i> <span class="tag">Ethereum (ETH)</span></div><div class="ritem"><b>Jordi Visser:</b> humanoid robots deflate commodity input costs <span class="cmeta">commodity prices (oil, copper, gold) · declining, but not parabolic · next 5 years</span> <i>if his own speculative framing</i></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Millennium</b> <span class="rel">competes with</span> <b>D.E. Shaw</b> &mdash; named together as multi-pod aggregator hedge funds Visser expects tokenization to restructure</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Millennium</b> <span class="rel">competes with</span> <b>D.E. Shaw</b> &mdash; named together as multi-pod aggregator hedge funds Visser expects tokenization to restructure</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Demark indicators</b> &mdash; A technical-analysis system tracking exhaustion/reversal signals across daily, weekly, and monthly timeframes — Visser cites these stacking up near peak bond-market fear.</div><div><b>Toll collector</b> &mdash; Visser's term for an entity that profits from transaction volume and velocity rather than from picking winning assets — his framing for where value accrues as fundamentals-driven stock alpha fades.</div><div><b>Behind-the-meter (power)</b> &mdash; On-site power generation or solutions that bypass the public grid — cited as the innovation (repurposed turbines, spare pipeline gas) solving the US data-center energy bottleneck faster than politics can block it.</div><div><b>Axie Infinity</b> &mdash; A play-to-earn crypto game Visser cites as the case study that first drew him into crypto, and as an early model for how a virtual/tokenized economy can function.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Demark indicators</b> &mdash; A technical-analysis system tracking exhaustion/reversal signals across daily, weekly, and monthly timeframes — Visser cites these stacking up near peak bond-market fear.</div><div><b>Toll collector</b> &mdash; Visser's term for an entity that profits from transaction volume and velocity rather than from picking winning assets — his framing for where value accrues as fundamentals-driven stock alpha fades.</div><div><b>Behind-the-meter (power)</b> &mdash; On-site power generation or solutions that bypass the public grid — cited as the innovation (repurposed turbines, spare pipeline gas) solving the US data-center energy bottleneck faster than politics can block it.</div><div><b>Axie Infinity</b> &mdash; A play-to-earn crypto game Visser cites as the case study that first drew him into crypto, and as an early model for how a virtual/tokenized economy can function.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

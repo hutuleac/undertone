@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>FOCUS ON YOURSELF AND STAY SILENT IN 2027 | JOE DISPENZA MOTIVATIONAL SPEECH</h1>
     <div class="byline">
       Channel: <b>Dark Chaos</b> &middot; Speaker: <b>Joe Dispenza (guest), Steven Bartlett (host)</b> &middot; <b>2026-12-19</b>
-      <div class="stats-line">5 threads · rehearse the day before it starts · stress narrows, space opens · the accident that began it · what Dispenza says the data shows · the price of a mission &middot; <a href="https://www.youtube.com/watch?v=Mv_OlcAp2mI" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · rehearse the day before it starts · stress narrows, space opens · the accident that began it · what Dispenza says the data shows · the price of a mission &middot; </span><a href="https://www.youtube.com/watch?v=Mv_OlcAp2mI" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="rehearse">
+<section class="theme fold" id="rehearse">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Workflow</span>
     <span class="theme-status">BEFORE THE PHONE</span><span class="ttag">mindset</span><span class="ttag">health</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Most of the day runs on habit. A morning rehearsal makes some of it conscious.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Ask what the best version of you would do today, then name two thoughts, two behaviours and two emotions you want to change.</li><li><span class="dot" style="background:#3f6b2e;"></span>Rehearse the situation in which you usually slip, and how you'll act.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bring up the feeling you want, such as gratitude or calm, often enough that it also comes with open eyes.</li><li><span class="dot" style="background:#3f6b2e;"></span>Review in the evening without blame. Repetition does the work.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bartlett admits to being dragged out of bed by the phone and repeating the same reactions for two years. The reply: you'll change when the old way becomes boring.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dispenza gets up around 4:30, because nobody writes at that hour, and keeps up to two hours free. First comes thinking about the purpose, then the practice.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Ask what the best version of you would do today, then name two thoughts, two behaviours and two emotions you want to change.</li><li><span class="dot" style="background:#3f6b2e;"></span>Rehearse the situation in which you usually slip, and how you'll act.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bring up the feeling you want, such as gratitude or calm, often enough that it also comes with open eyes.</li><li><span class="dot" style="background:#3f6b2e;"></span>Review in the evening without blame. Repetition does the work.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bartlett admits to being dragged out of bed by the phone and repeating the same reactions for two years. The reply: you'll change when the old way becomes boring.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dispenza gets up around 4:30, because nobody writes at that hour, and keeps up to two hours free. First comes thinking about the purpose, then the practice.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;it's repetition that causes the change&#8221;<cite>— Joe Dispenza</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="open-focus">
+<section class="theme fold" id="open-focus">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">FROM NARROW TO WIDE</span><span class="ttag">mindset</span><span class="ttag">health</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The mind jumps between every person and problem it can't control.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>In Dispenza's account, stress makes parts of the brain work out of step, which feels like obsessing and overanalysing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Turning attention to the space around you, to nothing in particular, slows it down and brings the parts back together.</li><li><span class="dot" style="background:#3f6b2e;"></span>The aim is a relaxed heart and an awake mind.</li><li><span class="dot" style="background:#3f6b2e;"></span>What people want underneath, Dispenza argues, is to feel whole. Someone who feels whole stops chasing.</li><li><span class="dot" style="background:#3f6b2e;"></span>The day's intention was simple: be relaxed, awake and present.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>In Dispenza's account, stress makes parts of the brain work out of step, which feels like obsessing and overanalysing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Turning attention to the space around you, to nothing in particular, slows it down and brings the parts back together.</li><li><span class="dot" style="background:#3f6b2e;"></span>The aim is a relaxed heart and an awake mind.</li><li><span class="dot" style="background:#3f6b2e;"></span>What people want underneath, Dispenza argues, is to feel whole. Someone who feels whole stops chasing.</li><li><span class="dot" style="background:#3f6b2e;"></span>The day's intention was simple: be relaxed, awake and present.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;the more relaxed you are in your heart, the more awake you are in your brain&#8221;<cite>— Joe Dispenza</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="accident">
+<section class="theme fold" id="accident">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Personal story</span>
     <span class="theme-status">PALM SPRINGS, 1986</span><span class="ttag">health</span><span class="ttag">mindset</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The mind kept running to the worst outcome, and it took weeks to steer it elsewhere.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Four surgeons advised long steel rods along the spine. Dispenza, in the twenties and afraid of a life on painkillers, refused.</li><li><span class="dot" style="background:#8a6918;"></span>The hardest part wasn't pain but attention: knowing what to do and still sliding back.</li><li><span class="dot" style="background:#8a6918;"></span>When feeling and movement returned a little, the practice became a life's work.</li><li><span class="dot" style="background:#8a6918;"></span>The question left for listeners is what if the worst thing that happened to you was the best.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Four surgeons advised long steel rods along the spine. Dispenza, in the twenties and afraid of a life on painkillers, refused.</li><li><span class="dot" style="background:#8a6918;"></span>The hardest part wasn't pain but attention: knowing what to do and still sliding back.</li><li><span class="dot" style="background:#8a6918;"></span>When feeling and movement returned a little, the practice became a life's work.</li><li><span class="dot" style="background:#8a6918;"></span>The question left for listeners is what if the worst thing that happened to you was the best.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;we tend to focus on the worst thing that could happen instead of the best thing that could happen&#8221;<cite>— Joe Dispenza</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is one person's recovery and one person's choice, told decades later.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="claims">
+<section class="theme fold" id="claims">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">MEDITATION AS MEDICINE</span><span class="ttag">health</span><span class="ttag">biotech</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The claims go far beyond relaxation.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Dispenza says 75 to 85 percent of participants respond, against about 25 percent in a drug study.</li><li><span class="dot" style="background:#8a6918;"></span>Seven days are said to be enough for the body to make chemicals that work better than any drug.</li><li><span class="dot" style="background:#8a6918;"></span>A participant is described as losing years of severe facial nerve pain in a moment.</li><li><span class="dot" style="background:#8a6918;"></span>In mystical states, brain scans are said to look like those of people on psilocybin.</li><li><span class="dot" style="background:#8a6918;"></span>Machines producing random numbers are said to behave less randomly in a room full of meditators.</li><li><span class="dot" style="background:#8a6918;"></span>The plan for ten years: more papers, a research centre and studies on cancer and chronic illness.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Dispenza says 75 to 85 percent of participants respond, against about 25 percent in a drug study.</li><li><span class="dot" style="background:#8a6918;"></span>Seven days are said to be enough for the body to make chemicals that work better than any drug.</li><li><span class="dot" style="background:#8a6918;"></span>A participant is described as losing years of severe facial nerve pain in a moment.</li><li><span class="dot" style="background:#8a6918;"></span>In mystical states, brain scans are said to look like those of people on psilocybin.</li><li><span class="dot" style="background:#8a6918;"></span>Machines producing random numbers are said to behave less randomly in a room full of meditators.</li><li><span class="dot" style="background:#8a6918;"></span>The plan for ten years: more papers, a research centre and studies on cancer and chronic illness.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;what we're doing is no longer pseudoscience&#8221;<cite>— Joe Dispenza</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Dispenza's own organisation runs the events, collects the data with a team at the University of California, San Diego, and sells courses and vitamins.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="mission-cost">
+<section class="theme fold" id="mission-cost">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Personal story</span>
     <span class="theme-status">SIX TIME ZONES IN FOUR WEEKS</span><span class="ttag">career</span><span class="ttag">relationships</span><span class="ttag">mindset</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Bartlett asks what the success costs.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Events sell out in minutes and waiting lists reach 10,000, yet Dispenza won't move them online: something happens when people are together.</li><li><span class="dot" style="background:#3f6b2e;"></span>Companies, doctors and nonprofits asked for more, and each yes left less time for research and new meditations.</li><li><span class="dot" style="background:#3f6b2e;"></span>The price is relationships and being away. A team that shares the mission makes it possible.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hard days feel like overload, not sadness, and pass with time to sort things out.</li><li><span class="dot" style="background:#3f6b2e;"></span>Happiness here means not needing anyone or anything to make you happy.</li><li><span class="dot" style="background:#3f6b2e;"></span>As president for a day, Dispenza would start with teachers' pay and schools that teach people to question.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Events sell out in minutes and waiting lists reach 10,000, yet Dispenza won't move them online: something happens when people are together.</li><li><span class="dot" style="background:#3f6b2e;"></span>Companies, doctors and nonprofits asked for more, and each yes left less time for research and new meditations.</li><li><span class="dot" style="background:#3f6b2e;"></span>The price is relationships and being away. A team that shares the mission makes it possible.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hard days feel like overload, not sadness, and pass with time to sort things out.</li><li><span class="dot" style="background:#3f6b2e;"></span>Happiness here means not needing anyone or anything to make you happy.</li><li><span class="dot" style="background:#3f6b2e;"></span>As president for a day, Dispenza would start with teachers' pay and schools that teach people to question.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I don't need anyone or anything to make me happy&#8221;<cite>— Joe Dispenza</cite></div>
       
       
@@ -278,6 +316,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -290,12 +329,24 @@ html.dark .namechip .stance{color:#fff;}
     
     <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Peace gathering projects</b> <span class="rel">study</span> &mdash; Cited for the claim that crime falls while groups meditate and returns afterwards. <span class="tag">Joe Dispenza</span></div></div></div></section>
 
-    <section class="sec" style="border-bottom:none;">
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Brain coherence</b> &mdash; Dispenza's term for different parts of the brain working in step.</div><div><b>Alpha waves</b> &mdash; A slower brain rhythm linked with calm wakefulness.</div><div><b>Heart rate variability</b> &mdash; How much the time between heartbeats changes, used as a sign of stress and recovery.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Brain coherence</b> &mdash; Dispenza's term for different parts of the brain working in step.</div><div><b>Alpha waves</b> &mdash; A slower brain rhythm linked with calm wakefulness.</div><div><b>Heart rate variability</b> &mdash; How much the time between heartbeats changes, used as a sign of stress and recovery.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>The Future of Software &amp; The Power Of One Person | DHH &amp; Tobi Lütke</h1>
     <div class="byline">
       Channel: <b>David Senra</b> &middot; Speaker: <b>David Heinemeier Hansson (co-owner of 37signals, creator of Ruby on Rails, guest), Tobi Lütke (founder and CEO of Shopify, guest), David Senra (host)</b> &middot; <b>2026-12-13</b>
-      <div class="stats-line">7 threads · SaaS repriced · one person with an idea · prompting with open questions · starting from zero · why most software is bad · open models or two winners · earnest optimism &middot; <a href="https://www.youtube.com/watch?v=AabK-NTWK5s" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">7 threads · SaaS repriced · one person with an idea · prompting with open questions · starting from zero · why most software is bad · open models or two winners · earnest optimism &middot; </span><a href="https://www.youtube.com/watch?v=AabK-NTWK5s" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="saas-repriced">
+<section class="theme fold" id="saas-repriced">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Repricing</span>
     <span class="theme-status">30x IN 2021, 2.5x NOW</span><span class="ttag">software</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">What looked like the industry's final form was the money and training that made AI possible.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>Valuations peaked in 2021 at around 30 times. <b>Bending Spoons</b> now sets the price at two and a half.</li><li><span class="dot" style="background:#a23f22;"></span>Hansson says pure software could be zeroed out within 18 months, and includes 37signals in that.</li><li><span class="dot" style="background:#a23f22;"></span>Lütke sees Web 2.0 as the way to build up the capital and skills that started the AI age.</li><li><span class="dot" style="background:#a23f22;"></span>Senra mentions friends who took Amex's former travel business private for <b>$6.8 billion</b>, and a long talk with their technology chief about the mess in its old systems.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Valuations peaked in 2021 at around 30 times. <b>Bending Spoons</b> now sets the price at two and a half.</li><li><span class="dot" style="background:#a23f22;"></span>Hansson says pure software could be zeroed out within 18 months, and includes 37signals in that.</li><li><span class="dot" style="background:#a23f22;"></span>Lütke sees Web 2.0 as the way to build up the capital and skills that started the AI age.</li><li><span class="dot" style="background:#a23f22;"></span>Senra mentions friends who took Amex's former travel business private for <b>$6.8 billion</b>, and a long talk with their technology chief about the mess in its old systems.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;if there's ever been a moment where pure software could get zeroed out within the next 18 months&#8221;<cite>— David Heinemeier Hansson</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bending Spoons (BSP)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>David Heinemeier Hansson: Buys software companies cheaply and now sets the price for them, at about 2.5 times.</span></div><div class="namechip"><b>37signals<span class="stance" style="background:#8a6918;">UNCERTAIN</span></b><span>David Heinemeier Hansson: Hansson's own company of about 60 people. It could go bankrupt tomorrow, as an exercise in starting over.</span></div><div class="namechip"><b>Shopify (SHOP)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Tobi Lütke: Lütke's company: 7,000 people, handpicked, and a pleasure to run.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Lütke runs Shopify and Hansson co-owns 37signals, so both speak about their own companies.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="one-person">
+<section class="theme fold" id="one-person">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">NO LONGER A GATED CLUB</span><span class="ttag">software</span><span class="ttag">dev-workflow</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Early Web 2.0 needed skill or capital. Many people had ideas and got nowhere.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Engineers held a quiet veto over what got built. Hansson admits using it on business partner Jason Fried's ideas.</li><li><span class="dot" style="background:#3f6b2e;"></span>Fourth-generation shopkeepers knew retail far better than Lütke, but Lütke could write code. Now they can build their own prototype.</li><li><span class="dot" style="background:#3f6b2e;"></span>Being first sets the terms: Peter Steinberger defined a whole category with OpenClaw.</li><li><span class="dot" style="background:#3f6b2e;"></span>The first nine months of Rails were the best, before the map was drawn. Hansson didn't expect another chance.</li><li><span class="dot" style="background:#3f6b2e;"></span>37signals built its foundations with seven to nine people. Shopify was profitable with seven people after six years.</li><li><span class="dot" style="background:#3f6b2e;"></span>Could Shopify run with 300? Perhaps, says Lütke, but why would you want to?</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Engineers held a quiet veto over what got built. Hansson admits using it on business partner Jason Fried's ideas.</li><li><span class="dot" style="background:#3f6b2e;"></span>Fourth-generation shopkeepers knew retail far better than Lütke, but Lütke could write code. Now they can build their own prototype.</li><li><span class="dot" style="background:#3f6b2e;"></span>Being first sets the terms: Peter Steinberger defined a whole category with OpenClaw.</li><li><span class="dot" style="background:#3f6b2e;"></span>The first nine months of Rails were the best, before the map was drawn. Hansson didn't expect another chance.</li><li><span class="dot" style="background:#3f6b2e;"></span>37signals built its foundations with seven to nine people. Shopify was profitable with seven people after six years.</li><li><span class="dot" style="background:#3f6b2e;"></span>Could Shopify run with 300? Perhaps, says Lütke, but why would you want to?</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Now ideas are suddenly worth a lot more&#8221;<cite>— David Heinemeier Hansson</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="open-prompts">
+<section class="theme fold" id="open-prompts">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Workflow</span>
     <span class="theme-status">PLEASE DO INVESTIGATE</span><span class="ttag">dev-workflow</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Ask for a specific thing and you may get it. Hand over a problem and you may get something you couldn't have imagined.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>On the early Rails team, Hansson answered good ideas with <b>PDI</b>, please do investigate. Lütke calls that the original prompt.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hansson used to pass on 20 years of advice. Now the prompts are almost childlike: this should be faster.</li><li><span class="dot" style="background:#3f6b2e;"></span>Lütke's trick: tell the agent a brilliant friend found a tenfold speedup and ask for help finding it. It came back with six times, on code already well tuned.</li><li><span class="dot" style="background:#3f6b2e;"></span>Agents are as good at strategy and studying competitors as at code, says Hansson.</li><li><span class="dot" style="background:#3f6b2e;"></span>You still choose. Two people with the same model and the same problem end up with different products.</li><li><span class="dot" style="background:#3f6b2e;"></span>The price: Hansson went from 40 hours a week to days of 16, and is losing patience with how slowly people talk.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>On the early Rails team, Hansson answered good ideas with <b>PDI</b>, please do investigate. Lütke calls that the original prompt.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hansson used to pass on 20 years of advice. Now the prompts are almost childlike: this should be faster.</li><li><span class="dot" style="background:#3f6b2e;"></span>Lütke's trick: tell the agent a brilliant friend found a tenfold speedup and ask for help finding it. It came back with six times, on code already well tuned.</li><li><span class="dot" style="background:#3f6b2e;"></span>Agents are as good at strategy and studying competitors as at code, says Hansson.</li><li><span class="dot" style="background:#3f6b2e;"></span>You still choose. Two people with the same model and the same problem end up with different products.</li><li><span class="dot" style="background:#3f6b2e;"></span>The price: Hansson went from 40 hours a week to days of 16, and is losing patience with how slowly people talk.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I don't want to project manage. I want a PDI.&#8221;<cite>— David Heinemeier Hansson</cite></div>
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="zeroed-out">
+<section class="theme fold" id="zeroed-out">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">WHAT IF IT ALL WENT TOMORROW?</span><span class="ttag">career</span><span class="ttag">mindset</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Imagine losing everything except what's in your head. Which tools would you want?</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Hansson practises this stoic exercise for fun, and it has shaped a career.</li><li><span class="dot" style="background:#3f6b2e;"></span>If you mastered one valuable tool, you can master another. Not doing it is a choice.</li><li><span class="dot" style="background:#3f6b2e;"></span>Don't tie who you are to one project, even after 20 years of Rails.</li><li><span class="dot" style="background:#3f6b2e;"></span>Lütke would be thrilled to start again if Shopify no longer needed a founder.</li><li><span class="dot" style="background:#3f6b2e;"></span>Some people will lose their jobs; that is what productivity means. The answer is more pies, and plans B, C and D for people's careers.</li><li><span class="dot" style="background:#3f6b2e;"></span>Lütke burned out trying to code and run a public company, then went back to running it like an engineer, HR included.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Hansson practises this stoic exercise for fun, and it has shaped a career.</li><li><span class="dot" style="background:#3f6b2e;"></span>If you mastered one valuable tool, you can master another. Not doing it is a choice.</li><li><span class="dot" style="background:#3f6b2e;"></span>Don't tie who you are to one project, even after 20 years of Rails.</li><li><span class="dot" style="background:#3f6b2e;"></span>Lütke would be thrilled to start again if Shopify no longer needed a founder.</li><li><span class="dot" style="background:#3f6b2e;"></span>Some people will lose their jobs; that is what productivity means. The answer is more pies, and plans B, C and D for people's careers.</li><li><span class="dot" style="background:#3f6b2e;"></span>Lütke burned out trying to code and run a public company, then went back to running it like an engineer, HR included.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;their skill is clearly their ability to become masters of a tool of value&#8221;<cite>— Tobi Lütke</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bad-software">
+<section class="theme fold" id="bad-software">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">CHINA'S CARS, AMERICA'S SOFTWARE</span><span class="ttag">software</span><span class="ttag">consumer</span><span class="ttag">geopolitics</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Behind every smooth checkout is someone who cared and won.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Hansson's favourite software of the year is a supermarket self-checkout in Copenhagen, faster than getting your phone out.</li><li><span class="dot" style="background:#8a6918;"></span>Excellent people threaten careers around them, so companies push back. Agents need no budget, and a working prototype reaches the CEO.</li><li><span class="dot" style="background:#8a6918;"></span>Hansson puts <b>97%</b> of the world's best developers in America. China and Japan make superb hardware and poor software.</li><li><span class="dot" style="background:#8a6918;"></span>Chinese cars are frightening for American industry. Even Ford's CEO didn't want to give one back.</li><li><span class="dot" style="background:#8a6918;"></span>Hansson says a ban has just passed on Chinese cars in America until 2042. Without the best rivals, skills fade.</li><li><span class="dot" style="background:#8a6918;"></span>If AI spreads the skill, the whole world's output should rise.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Hansson's favourite software of the year is a supermarket self-checkout in Copenhagen, faster than getting your phone out.</li><li><span class="dot" style="background:#8a6918;"></span>Excellent people threaten careers around them, so companies push back. Agents need no budget, and a working prototype reaches the CEO.</li><li><span class="dot" style="background:#8a6918;"></span>Hansson puts <b>97%</b> of the world's best developers in America. China and Japan make superb hardware and poor software.</li><li><span class="dot" style="background:#8a6918;"></span>Chinese cars are frightening for American industry. Even Ford's CEO didn't want to give one back.</li><li><span class="dot" style="background:#8a6918;"></span>Hansson says a ban has just passed on Chinese cars in America until 2042. Without the best rivals, skills fade.</li><li><span class="dot" style="background:#8a6918;"></span>If AI spreads the skill, the whole world's output should rise.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;software is shittier than it's ever been&#8221;<cite>— David Heinemeier Hansson</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Ford (F)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low</span></b><span>David Heinemeier Hansson: Its CEO drove a Chinese car and didn't want to go back to a Ford.</span></div><div class="namechip"><b>Shopify (SHOP)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>David Heinemeier Hansson: The checkout Hansson holds up as the standard others miss.</span></div></div>
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="open-models">
+<section class="theme fold" id="open-models">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">FIGHT FOR OPEN WEIGHTS</span><span class="ttag">ai-infra</span><span class="ttag">policy</span><span class="ttag">software</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Web went to Google and Meta, mobile to Apple and Google. AI will repeat it without an effort.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Hansson wants models you can run yourself. Congress is weighing limits, as it once heard arguments against open source.</li><li><span class="dot" style="background:#8a6918;"></span>Sam Altman and Dario Amodei have trillions behind them, Hansson argues, so fearing open models shows a lack of confidence.</li><li><span class="dot" style="background:#8a6918;"></span>Rules in Washington bind only America. The rest of the world will do as it likes.</li><li><span class="dot" style="background:#8a6918;"></span>Microsoft was determined to kill open source and lost. The whole internet runs on it.</li><li><span class="dot" style="background:#8a6918;"></span>Lütke's frame is <b>Baptists and bootleggers</b>: sincere believers preach, and those who gain push from behind. In AI the believers are effective altruists, says Lütke.</li><li><span class="dot" style="background:#8a6918;"></span>Lütke wants broad participation, not intelligence locked away in one or two companies.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Hansson wants models you can run yourself. Congress is weighing limits, as it once heard arguments against open source.</li><li><span class="dot" style="background:#8a6918;"></span>Sam Altman and Dario Amodei have trillions behind them, Hansson argues, so fearing open models shows a lack of confidence.</li><li><span class="dot" style="background:#8a6918;"></span>Rules in Washington bind only America. The rest of the world will do as it likes.</li><li><span class="dot" style="background:#8a6918;"></span>Microsoft was determined to kill open source and lost. The whole internet runs on it.</li><li><span class="dot" style="background:#8a6918;"></span>Lütke's frame is <b>Baptists and bootleggers</b>: sincere believers preach, and those who gain push from behind. In AI the believers are effective altruists, says Lütke.</li><li><span class="dot" style="background:#8a6918;"></span>Lütke wants broad participation, not intelligence locked away in one or two companies.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;the two companies are going to dominate everything&#8221;<cite>— David Heinemeier Hansson</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Microsoft (MSFT)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>David Heinemeier Hansson: The giant that tried and failed to kill open source.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Both have built careers and companies on open source.</div></div>
@@ -274,7 +313,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="optimism">
+<section class="theme fold" id="optimism">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">TEN THOUSAND YEARS OF EVIDENCE</span><span class="ttag">mindset</span><span class="ttag">policy</span>
@@ -283,9 +322,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Cynics never look foolish. Optimists risk it and have usually been too cautious.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Pessimists are useful when they name real dangers. Talk of extinction crowds out talk about schools and jobs, says Lütke.</li><li><span class="dot" style="background:#3f6b2e;"></span>Teaching everyone of the same age at the same speed made sense when teachers were scarce.</li><li><span class="dot" style="background:#3f6b2e;"></span>Accept the costs openly: about 42,000 people a year die on American roads, and nobody gives up cars.</li><li><span class="dot" style="background:#3f6b2e;"></span>Inventors are poor at predicting what follows. Nobody expected the bomb to bring a cold war.</li><li><span class="dot" style="background:#3f6b2e;"></span>After the 2001 crash, programmers washed dishes. Today's change comes without the ruins.</li><li><span class="dot" style="background:#3f6b2e;"></span>In 2025 Hansson was joking about potato farming. Lütke's internal letters changed that view.</li><li><span class="dot" style="background:#3f6b2e;"></span>To win people over, let them build something.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Pessimists are useful when they name real dangers. Talk of extinction crowds out talk about schools and jobs, says Lütke.</li><li><span class="dot" style="background:#3f6b2e;"></span>Teaching everyone of the same age at the same speed made sense when teachers were scarce.</li><li><span class="dot" style="background:#3f6b2e;"></span>Accept the costs openly: about 42,000 people a year die on American roads, and nobody gives up cars.</li><li><span class="dot" style="background:#3f6b2e;"></span>Inventors are poor at predicting what follows. Nobody expected the bomb to bring a cold war.</li><li><span class="dot" style="background:#3f6b2e;"></span>After the 2001 crash, programmers washed dishes. Today's change comes without the ruins.</li><li><span class="dot" style="background:#3f6b2e;"></span>In 2025 Hansson was joking about potato farming. Lütke's internal letters changed that view.</li><li><span class="dot" style="background:#3f6b2e;"></span>To win people over, let them build something.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;to be earnestly optimistic and work towards making that true&#8221;<cite>— David Heinemeier Hansson</cite></div>
       
       
@@ -313,10 +353,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>David Heinemeier Hansson:</b> Pure software companies could be zeroed out within the next 18 months. <span class="cmeta">pure software businesses · zeroed out · 2028-06</span></div><div class="ritem"><b>David Heinemeier Hansson:</b> No Chinese cars will be sold in America until 2042 at the earliest. <span class="cmeta">Chinese cars sold in the US · none · 2042</span></div><div class="ritem"><b>David Heinemeier Hansson:</b> By default, two companies will dominate AI. <span class="cmeta">companies dominating AI · 2</span> <i>if if nobody puts in the effort to keep models open</i></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>37signals</b> <span class="rel">endorses</span> <b>Shopify (SHOP)</b> &mdash; Hansson holds up its checkout as the standard.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>37signals</b> <span class="rel">endorses</span> <b>Shopify (SHOP)</b> &mdash; Hansson holds up its checkout as the standard.</div></div></div>
     </section>
 
     <section class="sec">
@@ -328,12 +369,24 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec" id="leads"><div class="sec-eye">Said on air, easy to miss</div><h2>Stakes &amp; Unnamed Companies</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#6d4b9c;"><div class="ritem"><b>Not named <small>software</small></b> <span class="rel">David Senra knows of</span> &mdash; Buyers who took American Express's former business travel company private for $6.8 billion and are now dealing with its old systems.</div></div></div></section>
     <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Ruby on Rails</b> <span class="rel">tool</span> &mdash; The framework that made one programmer able to outpace a hundred. <span class="tag">Tobi Lütke</span></div><div class="ritem"><b>Omarchy</b> <span class="rel">tool</span> &mdash; Hansson's Linux system, used to give people a direct, positive experience of AI. <span class="tag">David Heinemeier Hansson</span></div><div class="ritem"><b>David Foster Wallace</b> <span class="rel">person</span> &mdash; Diagnosed the culture of irony and cynicism decades ago. <span class="tag">David Heinemeier Hansson</span></div><div class="ritem"><b>Marc Andreessen</b> <span class="rel">person</span> &mdash; Said the inventors of a technology are the wrong people to ask about its future. <span class="tag">David Senra</span></div><div class="ritem"><b>Daniel Ek</b> <span class="rel">person</span> &mdash; Counts building in Stockholm, outside the echo chamber, as an advantage. <span class="tag">David Senra</span></div></div></div></section>
 
-    <section class="sec" style="border-bottom:none;">
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Open-weight model</b> &mdash; An AI model you can download and run on your own machines.</div><div><b>Baptists and bootleggers</b> &mdash; Policies pushed by sincere believers in public and by those who profit behind the scenes.</div><div><b>Negative visualization</b> &mdash; Imagining a loss in advance so it frightens you less.</div><div><b>Web 2.0</b> &mdash; The wave of online software and social sites that began around 2003.</div><div><b>Valuation multiple</b> &mdash; How many years of sales or profit a buyer pays for a company.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Open-weight model</b> &mdash; An AI model you can download and run on your own machines.</div><div><b>Baptists and bootleggers</b> &mdash; Policies pushed by sincere believers in public and by those who profit behind the scenes.</div><div><b>Negative visualization</b> &mdash; Imagining a loss in advance so it frightens you less.</div><div><b>Web 2.0</b> &mdash; The wave of online software and social sites that began around 2003.</div><div><b>Valuation multiple</b> &mdash; How many years of sales or profit a buyer pays for a company.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

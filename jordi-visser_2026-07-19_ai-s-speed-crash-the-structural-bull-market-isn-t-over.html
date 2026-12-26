@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>AI's Speed Crash: The Structural Bull Market Isn't Over</h1>
     <div class="byline">
       Channel: <b>Jordi Visser</b> &middot; Speaker: <b>Jordi Visser (solo)</b> &middot; <b>2026-07-19</b>
-      <div class="stats-line">6 threads · tech momentum's worst 18-day unwind since 1998 as a market-structure story rather than a business-cycle one, a blowout bank earnings season confirming 'as good as it gets,' Visser rebuilding his Micron position on a technical setup, Warsh's 'reform not hawkish' Fed framing plus Demis Hassabis's AGI essay, Ethereum's best month since last August, and a portfolio update after a ~40% thematic-portfolio correction. &middot; <a href="https://www.youtube.com/watch?v=tAUIFAptWvo" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · tech momentum's worst 18-day unwind since 1998 as a market-structure story rather than a business-cycle one, a blowout bank earnings season confirming 'as good as it gets,' Visser rebuilding his Micron position on a technical setup, Warsh's 'reform not hawkish' Fed framing plus Demis Hassabis's AGI essay, Ethereum's best month since last August, and a portfolio update after a ~40% thematic-portfolio correction. &middot; </span><a href="https://www.youtube.com/watch?v=tAUIFAptWvo" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="speed-crash-structure">
+<section class="theme fold" id="speed-crash-structure">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">WATCHING — expects this volatility regime to persist</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Visser's core argument:</b> markets are shifting from the old 'manias, panics, and crashes' framework to 'bubbles, parabolas, and speed crashes' — faster up, faster down, structurally different — driven increasingly by AI-agent trading, momentum-chasing, and vol-controlled leverage that unwinds violently when volatility spikes.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>The Morgan Stanley tech momentum factor's 18-day rate of change hit -<b>40%</b>, the worst unwind in Bloomberg's published data going back to 1998 — industrial momentum (his other AI-proxy factor) gave up even more than tech.</li><li><span class="dot" style="background:#8a6918;"></span>Explicitly distances this from a 2007-style credit unwind: spreads are not widening and there's no recession signal (his own recession marker, S&amp;P 500 year-over-year turning negative, isn't close to triggering) — he had a real recession signal in September 2007 and doesn't have one now.</li><li><span class="dot" style="background:#8a6918;"></span>Cites a Bank of England warning about AI agents causing market meltdowns, and personal data points he tracks: as of May, Robinhood opened its platform to agent-driven trading, and he sees a growing 'bubble of optimized portfolios' where investors mistakenly believe their risk control is tighter than it actually is.</li><li><span class="dot" style="background:#8a6918;"></span>Compares the current volatility spike directly to other recent single-asset speed crashes he's tracked: gold's biggest 3-day move in 35 years, silver's <b>40%</b> five-day fall, and Bitcoin's own 40% drawdowns in 18-day windows — arguing this pattern (fast, violent, then digesting) is becoming the new normal across assets, not just AI names.</li><li><span class="dot" style="background:#8a6918;"></span>His read on the path forward: he doesn't expect a big straight bounce, but also isn't worried this correction is systemic — small caps 'didn't budge' during the selloff and sector-momentum data show this as a rotation (industrials and tech reverting after being 'way out of whack') rather than broad-based deleveraging.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>The Morgan Stanley tech momentum factor's 18-day rate of change hit -<b>40%</b>, the worst unwind in Bloomberg's published data going back to 1998 — industrial momentum (his other AI-proxy factor) gave up even more than tech.</li><li><span class="dot" style="background:#8a6918;"></span>Explicitly distances this from a 2007-style credit unwind: spreads are not widening and there's no recession signal (his own recession marker, S&amp;P 500 year-over-year turning negative, isn't close to triggering) — he had a real recession signal in September 2007 and doesn't have one now.</li><li><span class="dot" style="background:#8a6918;"></span>Cites a Bank of England warning about AI agents causing market meltdowns, and personal data points he tracks: as of May, Robinhood opened its platform to agent-driven trading, and he sees a growing 'bubble of optimized portfolios' where investors mistakenly believe their risk control is tighter than it actually is.</li><li><span class="dot" style="background:#8a6918;"></span>Compares the current volatility spike directly to other recent single-asset speed crashes he's tracked: gold's biggest 3-day move in 35 years, silver's <b>40%</b> five-day fall, and Bitcoin's own 40% drawdowns in 18-day windows — arguing this pattern (fast, violent, then digesting) is becoming the new normal across assets, not just AI names.</li><li><span class="dot" style="background:#8a6918;"></span>His read on the path forward: he doesn't expect a big straight bounce, but also isn't worried this correction is systemic — small caps 'didn't budge' during the selloff and sector-momentum data show this as a rotation (industrials and tech reverting after being 'way out of whack') rather than broad-based deleveraging.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Markets are moving from manias, panics, and crashes to bubbles, parabolas, and speed crashes — faster up, faster down, and structurally different.&#8221;<cite>— Jordi Visser</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser explicitly says he doesn't expect this higher-volatility regime to go away — he expects '100-year storm' vol events to recur far more often as portfolios get more crowded and AI-agent trading grows.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="earnings-as-good-as-gets">
+<section class="theme fold" id="earnings-as-good-as-gets">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">WATCHING — earnings strength read as broad-based, not narrow</span><span class="ttag">finance</span><span class="ttag">ai-infra</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>A blowout Q2 bank earnings season is used to directly rebut the AI-debt-bubble narrative</b> Visser says he got asked about at least ten times this week.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>JPMorgan beat by <b>34%</b> and traded up 10% near all-time highs — Visser says he can't find a prior instance of JPMorgan making that kind of move on an earnings beat while already near highs; Goldman Sachs beat by 45% and hit an all-time high; Morgan Stanley beat by 18%; JB Hunt beat by 10%.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jamie Dimon's characterization ('getting as close as it gets to as good as it gets') is read as broad-based strength across consumer banking, credit cards, commercial lending, investment banking, trading, payments, and wealth management — not a narrow pocket of strength.</li><li><span class="dot" style="background:#3f6b2e;"></span>Directly addresses AI-infrastructure debt fears: hyperscaler debt-to-equity is 'next to nothing,' and the debt that exists funds compute buildout to fill contractual backlogs (RPOs) they already can't service — explicitly excludes OpenAI and Anthropic from this comfort, noting the leading US model companies would likely be protected by government policy given the China race regardless.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uses David Solomon's similar commentary (Goldman's AI-infrastructure financing/M&amp;A business) and near-all-time-tight junk spreads as further evidence credit markets aren't pricing distress — dismisses circulating 'Zero Hedge'-style debt-crisis framing as noise.</li><li><span class="dot" style="background:#3f6b2e;"></span>States plainly that compute demand is 'insatiable' and that the industry won't have enough compute for the billions of agents coming within the next four years, regardless of near-term earnings volatility in individual names.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 4 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>JPMorgan beat by <b>34%</b> and traded up 10% near all-time highs — Visser says he can't find a prior instance of JPMorgan making that kind of move on an earnings beat while already near highs; Goldman Sachs beat by 45% and hit an all-time high; Morgan Stanley beat by 18%; JB Hunt beat by 10%.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jamie Dimon's characterization ('getting as close as it gets to as good as it gets') is read as broad-based strength across consumer banking, credit cards, commercial lending, investment banking, trading, payments, and wealth management — not a narrow pocket of strength.</li><li><span class="dot" style="background:#3f6b2e;"></span>Directly addresses AI-infrastructure debt fears: hyperscaler debt-to-equity is 'next to nothing,' and the debt that exists funds compute buildout to fill contractual backlogs (RPOs) they already can't service — explicitly excludes OpenAI and Anthropic from this comfort, noting the leading US model companies would likely be protected by government policy given the China race regardless.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uses David Solomon's similar commentary (Goldman's AI-infrastructure financing/M&amp;A business) and near-all-time-tight junk spreads as further evidence credit markets aren't pricing distress — dismisses circulating 'Zero Hedge'-style debt-crisis framing as noise.</li><li><span class="dot" style="background:#3f6b2e;"></span>States plainly that compute demand is 'insatiable' and that the industry won't have enough compute for the billions of agents coming within the next four years, regardless of near-term earnings volatility in individual names.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The compute demand is insatiable. Don't listen to anything you hear from people that argue otherwise.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>JPMorgan (JPM)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Beat estimates by 34% and traded up 10% near all-time highs on the report.</span></div><div class="namechip"><b>Goldman Sachs (GS)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Beat estimates by 45% and hit a new all-time high.</span></div><div class="namechip"><b>Morgan Stanley (MS)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Beat estimates by 18%.</span></div><div class="namechip"><b>UnitedHealth (UNH)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low</span></b><span>Referenced in passing as 'a dead company' within a broader discussion of insurers.</span></div></div>
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="micron-rebuild">
+<section class="theme fold" id="micron-rebuild">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">BUYING-ADDING — rebuilding after a June exit</span><span class="ttag">semis</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Visser is actively buying Micron back</b> after selling his last shares in early June, citing both fresh fundamental news (rising DRAM prices, new long-term contracts) and a technical pattern he's traded successfully before in Nvidia and Amazon.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>DRAM prices across multiple product generations (three, four, and five) are all still rising — memory remains in shortage, with suppliers signing long-term contracts and Micron's earnings estimates getting revised up dramatically since his exit.</li><li><span class="dot" style="background:#3f6b2e;"></span>States his short, memorable thesis directly: 'AI equals memory,' and says he's bought some shares even above his average exit price, explicitly not trying to time the exact bottom.</li><li><span class="dot" style="background:#3f6b2e;"></span>Technical case: Micron reclaimed its VWAP early in Friday's session with the biggest first-hour volume since its peak — read as a possible trend-change signal — and Visser is watching for a head-and-shoulders neckline break followed by an immediate reversal higher, a pattern he says previously worked in Nvidia (2023-24) and originally sent him to Silicon Valley to study Amazon's similar behavior back in 2013.</li><li><span class="dot" style="background:#3f6b2e;"></span>Direct historical comparison: Nvidia was a roughly 12-bagger before topping, then returned about <b>48%</b> over the following two years (still 20%+ compounded) — Visser doesn't expect Micron's next leg to repeat its prior violent multiple expansion, noting Micron's current multiple is roughly six times lower than Nvidia's was at its peak.</li><li><span class="dot" style="background:#3f6b2e;"></span>Frames the setup explicitly as probabilistic, not certain: 'my gut tells me this is where we are in Micron right now,' while acknowledging the pattern could play out differently.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>DRAM prices across multiple product generations (three, four, and five) are all still rising — memory remains in shortage, with suppliers signing long-term contracts and Micron's earnings estimates getting revised up dramatically since his exit.</li><li><span class="dot" style="background:#3f6b2e;"></span>States his short, memorable thesis directly: 'AI equals memory,' and says he's bought some shares even above his average exit price, explicitly not trying to time the exact bottom.</li><li><span class="dot" style="background:#3f6b2e;"></span>Technical case: Micron reclaimed its VWAP early in Friday's session with the biggest first-hour volume since its peak — read as a possible trend-change signal — and Visser is watching for a head-and-shoulders neckline break followed by an immediate reversal higher, a pattern he says previously worked in Nvidia (2023-24) and originally sent him to Silicon Valley to study Amazon's similar behavior back in 2013.</li><li><span class="dot" style="background:#3f6b2e;"></span>Direct historical comparison: Nvidia was a roughly 12-bagger before topping, then returned about <b>48%</b> over the following two years (still 20%+ compounded) — Visser doesn't expect Micron's next leg to repeat its prior violent multiple expansion, noting Micron's current multiple is roughly six times lower than Nvidia's was at its peak.</li><li><span class="dot" style="background:#3f6b2e;"></span>Frames the setup explicitly as probabilistic, not certain: 'my gut tells me this is where we are in Micron right now,' while acknowledging the pattern could play out differently.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;AI equals memory, and I'm going to keep saying that AI equals memory.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Micron (MU)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High</span></b><span>Rebuilding the position after exiting in early June, on rising DRAM prices, new long-term contracts, and an early technical trend-change signal.</span></div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>Held alongside Marvell as his only remaining semiconductor positions; used as the historical pattern reference for Micron's current setup.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser is explicit the head-and-shoulders neckline break-and-reverse pattern hasn't actually happened yet in Micron — he's describing what he's watching for, not a confirmed signal.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="warsh-reform-agi">
+<section class="theme fold" id="warsh-reform-agi">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">WATCHING — cooling inflation data supports no July hike</span><span class="ttag">macro-rates</span><span class="ttag">ai-infra</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Two threads converge on the same point for Visser:</b> the Fed should be weighted toward forward-looking data given how fast AI is compressing the economy's pace of change, and the most credible AI-lab voice on timing says AGI itself is near.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>This week's inflation data came in soft across the board: sticky core CPI (Atlanta Fed) at new lows, trueflation at new lows, core CPI turned down, and trimmed mean also soft — Visser reiterates his view that Kevin Warsh is 'rhetorically hawkish about the inflation outcome but intellectually reformist,' and that people are broadly misreading him.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites Warsh's own language (in a European interview and congressional testimony) that AI will raise prices but that shouldn't automatically be called inflation, and that decisions should weight forward-looking data more heavily than backward-looking prints given the pace of AI-driven change.</li><li><span class="dot" style="background:#3f6b2e;"></span>Highlights Demis Hassabis's essay on AGI as the most credible timing signal he tracks: Hassabis first floated an AGI timeline (~2030) back in 2010, and his newer writing frames AGI as 'probably only a few short years away' — a civilizational transformation comparable to the discovery of fire or electricity, not routine technological innovation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uses this AGI framing to reinforce his broader public-company disruption thesis: by 2030, he doesn't expect confidence that any given public company (even 'physical' businesses) has a guaranteed 3-year horizon, given the pace of AI-driven scientific and business breakthroughs Hassabis describes.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes Morgan Stanley data showing continued capex strength (rebutting 'capex is slowing' narratives) and dismisses the idea that a new open-weight model beating a frontier model (a recurring weekly headline) signals 'the end of Anthropic' or any single lab.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>This week's inflation data came in soft across the board: sticky core CPI (Atlanta Fed) at new lows, trueflation at new lows, core CPI turned down, and trimmed mean also soft — Visser reiterates his view that Kevin Warsh is 'rhetorically hawkish about the inflation outcome but intellectually reformist,' and that people are broadly misreading him.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites Warsh's own language (in a European interview and congressional testimony) that AI will raise prices but that shouldn't automatically be called inflation, and that decisions should weight forward-looking data more heavily than backward-looking prints given the pace of AI-driven change.</li><li><span class="dot" style="background:#3f6b2e;"></span>Highlights Demis Hassabis's essay on AGI as the most credible timing signal he tracks: Hassabis first floated an AGI timeline (~2030) back in 2010, and his newer writing frames AGI as 'probably only a few short years away' — a civilizational transformation comparable to the discovery of fire or electricity, not routine technological innovation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uses this AGI framing to reinforce his broader public-company disruption thesis: by 2030, he doesn't expect confidence that any given public company (even 'physical' businesses) has a guaranteed 3-year horizon, given the pace of AI-driven scientific and business breakthroughs Hassabis describes.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes Morgan Stanley data showing continued capex strength (rebutting 'capex is slowing' narratives) and dismisses the idea that a new open-weight model beating a frontier model (a recurring weekly headline) signals 'the end of Anthropic' or any single lab.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It would be a huge mistake for a central banker to be making decisions based on one month's data... when you're staring at something this powerful.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Referenced in the context of open-weight models beating frontier benchmarks — Visser dismisses the idea that this signals Anthropic's decline.</span></div></div>
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ethereum-best-month">
+<section class="theme fold" id="ethereum-best-month">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">WATCHING — Bitcoin still technically in a bear market</span><span class="ttag">crypto</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Bitcoin remains technically stuck</b>, but Visser highlights Ethereum's quiet outperformance and a cluster of institutional tokenization news as evidence the crypto ecosystem is entering its early-adoption phase.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin bounced between its 20-day and 50-day moving averages all week without a clean breakout — still technically in a bear market by Visser's own read, though not showing signs of breaking to new lows either.</li><li><span class="dot" style="background:#3f6b2e;"></span>Ethereum, by contrast, is having its best month since August of the prior year (+<b>17%</b> month-to-date), with its 20-day crossing above its 50-day and a trendline break — Visser reiterates Ethereum as 'the one to watch' if the agent-revolution thesis plays out, since agent-driven activity should disproportionately benefit Ethereum's ecosystem.</li><li><span class="dot" style="background:#3f6b2e;"></span>Stripe has reportedly put in a bid for PayPal — Visser connects this to Stripe's October 2024 acquisition of stablecoin infrastructure from Bridge for <b>$1.1 billion</b>, framing both as the same stablecoin/payments consolidation story; PayPal sits in his (still-unreleased) 40-name crypto thematic index, due out for subscribers in late September/early October.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites a wave of institutional tokenization news from the same week: JPMorgan, BlackRock, and Goldman Sachs tokenizing stocks and treasuries; Bitcoin banking-adoption reportedly reaching <b>32%</b> average integration among major financial institutions; and growing open interest in blockchain-based prediction markets.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes Japan reclassified Bitcoin/crypto as financial assets and South Korea wrote crypto into its state asset rulebook (after 76 years) and moved toward allowing spot Bitcoin ETFs this same week — puts Clarity Act passage odds at roughly <b>40%</b> (below 50%), important for the US but, in his view, less consequential for crypto globally than the agent-driven adoption wave itself.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin bounced between its 20-day and 50-day moving averages all week without a clean breakout — still technically in a bear market by Visser's own read, though not showing signs of breaking to new lows either.</li><li><span class="dot" style="background:#3f6b2e;"></span>Ethereum, by contrast, is having its best month since August of the prior year (+<b>17%</b> month-to-date), with its 20-day crossing above its 50-day and a trendline break — Visser reiterates Ethereum as 'the one to watch' if the agent-revolution thesis plays out, since agent-driven activity should disproportionately benefit Ethereum's ecosystem.</li><li><span class="dot" style="background:#3f6b2e;"></span>Stripe has reportedly put in a bid for PayPal — Visser connects this to Stripe's October 2024 acquisition of stablecoin infrastructure from Bridge for <b>$1.1 billion</b>, framing both as the same stablecoin/payments consolidation story; PayPal sits in his (still-unreleased) 40-name crypto thematic index, due out for subscribers in late September/early October.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites a wave of institutional tokenization news from the same week: JPMorgan, BlackRock, and Goldman Sachs tokenizing stocks and treasuries; Bitcoin banking-adoption reportedly reaching <b>32%</b> average integration among major financial institutions; and growing open interest in blockchain-based prediction markets.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes Japan reclassified Bitcoin/crypto as financial assets and South Korea wrote crypto into its state asset rulebook (after 76 years) and moved toward allowing spot Bitcoin ETFs this same week — puts Clarity Act passage odds at roughly <b>40%</b> (below 50%), important for the US but, in his view, less consequential for crypto globally than the agent-driven adoption wave itself.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Ethereum is the one to watch... having its best month, up 17% month-to-date since August of last year.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">OWNS · Medium · Q4 2026</span></b><span>Still technically in a bear market, oscillating between its 20-day and 50-day moving averages; not expected to clear the 200-day before Q4.</span></div><div class="namechip"><b>Ethereum (ETH)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High</span></b><span>Best month since August of the prior year (+17% MTD); called 'the one to watch' for the agent-revolution thesis.</span></div><div class="namechip"><b>PayPal (PYPL)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Reported acquisition target of a Stripe bid; sits in Visser's unreleased 40-name crypto thematic index as a stablecoin/payments play.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser explicitly doesn't expect Bitcoin to break above its 200-day moving average before Q4 (October/November) at the earliest — he frames a breakout as a second-half story, not an immediate signal.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="portfolio-recap">
+<section class="theme fold" id="portfolio-recap">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">OWNS — Nvidia, Marvell, Bitcoin, Ethereum, silver</span><span class="ttag">finance</span><span class="ttag">semis</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>A direct update on his own positioning after a rough week:</b> his 100-name thematic portfolio has corrected roughly 40% from its peak, which he calls a 'fairly normal correction' after the size of the prior move.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>The S&amp;P fell <b>1.5%</b> and the Nasdaq 4% on the week while small caps 'didn't budge' — Visser reads this divergence as confirming the selloff is sector rotation and factor unwinds, not a systemic risk-off event.</li><li><span class="dot" style="background:#8a6918;"></span>Marvell is his largest single position behind only Eli Lilly overall, and his biggest remaining semiconductor holding besides Nvidia — down <b>62%</b> from its highs, which he calls 'painful' but notes he's still net profitable on the position after selling some on the way up.</li><li><span class="dot" style="background:#8a6918;"></span>Holds small positions in several other semi-adjacent names (Entegris, FLNC, Kimoris among those mentioned) that are also down; the only two semiconductor names he still owns outright are Marvell and Nvidia.</li><li><span class="dot" style="background:#8a6918;"></span>Most of the proceeds from names he exited were rotated into Bitcoin, Ethereum, and silver — notes these haven't bounced much in absolute terms but have held up meaningfully better than AI names on a relative basis.</li><li><span class="dot" style="background:#8a6918;"></span>Closing framing: Apple's own price action this week (bad Siri-related news, stock still rallying) is offered as a second way to play the consumer-agent thesis beyond pure infrastructure names — 'you can play it through that way or you can play it through crypto.'</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 3 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>The S&amp;P fell <b>1.5%</b> and the Nasdaq 4% on the week while small caps 'didn't budge' — Visser reads this divergence as confirming the selloff is sector rotation and factor unwinds, not a systemic risk-off event.</li><li><span class="dot" style="background:#8a6918;"></span>Marvell is his largest single position behind only Eli Lilly overall, and his biggest remaining semiconductor holding besides Nvidia — down <b>62%</b> from its highs, which he calls 'painful' but notes he's still net profitable on the position after selling some on the way up.</li><li><span class="dot" style="background:#8a6918;"></span>Holds small positions in several other semi-adjacent names (Entegris, FLNC, Kimoris among those mentioned) that are also down; the only two semiconductor names he still owns outright are Marvell and Nvidia.</li><li><span class="dot" style="background:#8a6918;"></span>Most of the proceeds from names he exited were rotated into Bitcoin, Ethereum, and silver — notes these haven't bounced much in absolute terms but have held up meaningfully better than AI names on a relative basis.</li><li><span class="dot" style="background:#8a6918;"></span>Closing framing: Apple's own price action this week (bad Siri-related news, stock still rallying) is offered as a second way to play the consumer-agent thesis beyond pure infrastructure names — 'you can play it through that way or you can play it through crypto.'</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;This is a fairly normal correction, particularly after a big move.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Marvell (MRVL)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Down 62% from highs, his second-largest position after Eli Lilly and his largest semiconductor holding besides Nvidia; still held.</span></div><div class="namechip"><b>Apple (AAPL)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Rallied despite bad Siri-related news this week; offered as an alternative way to play the consumer-agent thesis.</span></div><div class="namechip"><b>Silver<span class="stance" style="background:#3f6b2e;">OWNS · Low</span></b><span>Received rotated proceeds from exited AI positions; hasn't bounced much in absolute terms but held up relatively well.</span></div></div>
       
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Jordi Visser:</b> tech momentum factor's 18-day unwind severity, relative to history <span class="cmeta">18-day rate of change · -40%, the worst on record back to 1998</span> <i>if based on Morgan Stanley/Bloomberg data</i></div><div class="ritem"><b>Demis Hassabis (cited by Jordi Visser):</b> AGI arrival timing <span class="cmeta">AGI arrival · probably only a few short years away</span> <i>if from his own essay; he first floated a ~2030 timeline in 2010</i></div><div class="ritem"><b>Jordi Visser:</b> Ethereum's month-to-date performance versus its recent history <span class="cmeta">MTD return · +17%, best month since August of the prior year · July 2026</span> <span class="tag">Ethereum (ETH)</span></div><div class="ritem"><b>Jordi Visser:</b> probability of the Clarity Act passing <span class="cmeta">passage probability · roughly 40% (below 50%)</span> <i>if his own estimate</i></div><div class="ritem"><b>Jordi Visser:</b> no public company will have a guaranteed 3-year survival horizon given AGI-driven disruption <span class="cmeta">corporate survival confidence · no guaranteed 3-year horizon for any company · 2030</span> <i>if conditional on Demis Hassabis's AGI timeline being correct</i></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Stripe</b> <span class="rel">acquires</span> <b>PayPal (PYPL)</b> &mdash; Reported bid; Stripe previously acquired stablecoin infrastructure from Bridge for $1.1 billion in October 2024, per Jordi Visser</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Stripe</b> <span class="rel">acquires</span> <b>PayPal (PYPL)</b> &mdash; Reported bid; Stripe previously acquired stablecoin infrastructure from Bridge for $1.1 billion in October 2024, per Jordi Visser</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎤</div><div><div class="title">Sources referenced this episode: a Bank of England warning about AI agents causing market meltdowns; Demis Hassabis's essay on AGI; a lengthy discussion on the Pomp podcast this week about AI model routers and open-source adoption timelines; Morgan Stanley capex commentary rebutting 'capex is slowing' narratives. <span class="tag">Sources cited</span></div></div></div><div class="irow"><div class="ic">🇯🇵</div><div><div class="title">Japan reclassified Bitcoin and crypto as financial assets this week; South Korea wrote crypto into its state asset rulebook (its first update in 76 years) and moved toward allowing spot Bitcoin ETFs. <span class="tag">Regulatory</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Vol-controlled strategy</b> &mdash; A trading strategy (systematic or discretionary) that automatically reduces position size as realized volatility rises — a mechanical source of forced selling when volatility spikes, independent of any change in fundamentals.</div><div><b>Head and shoulders (neckline break)</b> &mdash; A technical chart pattern signaling a potential trend reversal; Visser specifically watches for a break below the pattern's 'neckline' followed by an immediate reversal back above it as a bullish continuation signal within an intact uptrend.</div><div><b>VWAP (volume-weighted average price)</b> &mdash; The average price a security has traded at throughout the day, weighted by volume — traders use a stock reclaiming its VWAP early in a session as a signal of shifting intraday momentum.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Vol-controlled strategy</b> &mdash; A trading strategy (systematic or discretionary) that automatically reduces position size as realized volatility rises — a mechanical source of forced selling when volatility spikes, independent of any change in fundamentals.</div><div><b>Head and shoulders (neckline break)</b> &mdash; A technical chart pattern signaling a potential trend reversal; Visser specifically watches for a break below the pattern's 'neckline' followed by an immediate reversal back above it as a bullish continuation signal within an intact uptrend.</div><div><b>VWAP (volume-weighted average price)</b> &mdash; The average price a security has traded at throughout the day, weighted by volume — traders use a stock reclaiming its VWAP early in a session as a signal of shifting intraday momentum.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

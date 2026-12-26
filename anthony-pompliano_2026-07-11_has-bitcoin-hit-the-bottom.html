@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Has Bitcoin Hit The Bottom?</h1>
     <div class="byline">
       Channel: <b>Anthony Pompliano</b> &middot; Speaker: <b>Anthony Pompliano (host), Jordi Visser (guest)</b> &middot; <b>2026-07-11</b>
-      <div class="stats-line">5 threads · consumer agents repricing Apple/Meta, the memory-stock correction as leverage unwind not a bubble, Bitcoin's bottom thesis tied to Fed/Bessent tailwinds, a grab-bag of other trades (Eli Lilly, regional banks, gold/oil), and why compute demand isn't like oil demand &middot; <a href="https://www.youtube.com/watch?v=TP9AEulCw9g" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · consumer agents repricing Apple/Meta, the memory-stock correction as leverage unwind not a bubble, Bitcoin's bottom thesis tied to Fed/Bessent tailwinds, a grab-bag of other trades (Eli Lilly, regional banks, gold/oil), and why compute demand isn't like oil demand &middot; </span><a href="https://www.youtube.com/watch?v=TP9AEulCw9g" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="consumer-agents-repricing">
+<section class="theme fold" id="consumer-agents-repricing">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">MIDCYCLE SLOWDOWN CALLED OVER</span><span class="ttag">ai-infra</span><span class="ttag">consumer</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser reframes Meta's and xAI's affordability announcements as choosing other revenue while OpenAI and Anthropic fight over the enterprise side, and argues markets are about to reprice Apple and Meta as consumer agents — not coding agents — become the next major driver of compute demand.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Visser's framing: AI players split into two camps — OpenAI/Anthropic fighting for enterprise revenue, versus Meta/Apple/Google/Amazon focused on consumer agents, advertising, and personal AI assistants (plus a cloud-rental business in Amazon/Google/Microsoft's case).</li><li><span class="dot" style="background:#3f6b2e;"></span>He expects query routing to cheaper/more efficient models based on task complexity to structurally lower compute costs over time, which he reads as the real driver behind Meta and xAI's cost messaging — not desperation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cited spend example: Dylan Patel of SemiAnalysis went from <b>$100,000</b>/month in AI spend (December) to an $11M annualized run-rate now, and says productivity gains are funding the increase rather than forcing cutbacks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser's stated rule for surviving this cycle: 'your AI budget should be expanding every single year, no questions asked' — a company cutting AI spend to hit a fixed dollar target is, in his view, signaling it's going out of business.</li><li><span class="dot" style="background:#3f6b2e;"></span>Apple's Siri 'personal intelligence' launch made the stock hit all-time highs before selling off, then a memory-price-hike announcement knocked it down more than <b>10%</b> off the highs — but with no further news the stock recovered fully, which Visser reads as 'a bullish reaction to bad news.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Cited Goldman Sachs estimate: consumer agents will consume roughly 30x the compute that coding agents consume — Visser's takeaway is there is no such thing as excess AI compute capacity right now.</li><li><span class="dot" style="background:#3f6b2e;"></span>His forward call: expect Apple and Meta to get repriced as consumer-agent ROIC becomes visible over the next six months; he's more convinced on Apple than Meta, citing Meta's weaker technical chart picture.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 2 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Visser's framing: AI players split into two camps — OpenAI/Anthropic fighting for enterprise revenue, versus Meta/Apple/Google/Amazon focused on consumer agents, advertising, and personal AI assistants (plus a cloud-rental business in Amazon/Google/Microsoft's case).</li><li><span class="dot" style="background:#3f6b2e;"></span>He expects query routing to cheaper/more efficient models based on task complexity to structurally lower compute costs over time, which he reads as the real driver behind Meta and xAI's cost messaging — not desperation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cited spend example: Dylan Patel of SemiAnalysis went from <b>$100,000</b>/month in AI spend (December) to an $11M annualized run-rate now, and says productivity gains are funding the increase rather than forcing cutbacks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser's stated rule for surviving this cycle: 'your AI budget should be expanding every single year, no questions asked' — a company cutting AI spend to hit a fixed dollar target is, in his view, signaling it's going out of business.</li><li><span class="dot" style="background:#3f6b2e;"></span>Apple's Siri 'personal intelligence' launch made the stock hit all-time highs before selling off, then a memory-price-hike announcement knocked it down more than <b>10%</b> off the highs — but with no further news the stock recovered fully, which Visser reads as 'a bullish reaction to bad news.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Cited Goldman Sachs estimate: consumer agents will consume roughly 30x the compute that coding agents consume — Visser's takeaway is there is no such thing as excess AI compute capacity right now.</li><li><span class="dot" style="background:#3f6b2e;"></span>His forward call: expect Apple and Meta to get repriced as consumer-agent ROIC becomes visible over the next six months; he's more convinced on Apple than Meta, citing Meta's weaker technical chart picture.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If you're not spending more money every year, you're going out of business.&#8221;<cite>— Dylan Patel (SemiAnalysis), quoted by Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Apple (AAPL)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · 6 months</span></b><span>Visser expects it to be repriced as consumer-agent compute demand becomes visible; describes its post-Siri-announcement selloff-then-recovery as bullish.</span></div><div class="namechip"><b>Meta (META)<span class="stance" style="background:#8a6918;">UNCERTAIN · Medium</span></b><span>Visser is 'not convinced yet' on Meta specifically, citing a weaker technical chart than Apple's despite sharing the same consumer-agent thesis.</span></div></div>
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="memory-stock-correction">
+<section class="theme fold" id="memory-stock-correction">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Reduced — long-term positive view</span>
     <span class="theme-status">SOLD NEAR THE TOP, STILL BULLISH ON THE MULTI-YEAR TREND</span><span class="ttag">semis</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser sold his Micron position as speculative leverage became obvious, but frames the whole memory-sector correction as systematic/ETF deleveraging rather than a fundamentals problem, and expects Micron materially higher once the unwind finishes.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Visser sold out of Micron (near ~1,300, expects to have to buy back above where he sold) once he saw leverage building in Korean investor positioning, macro strategies, and fundamental long/short books that had shifted from calling memory 'expensive' to bragging it had '5 years to go.'</li><li><span class="dot" style="background:#8a6918;"></span>Historical framing: a &gt;<b>20%</b> correction over a 10-day window has happened only twice in 25 years for this cohort — during COVID and shortly after the Lehman Brothers collapse — and Samsung is still near all-time highs despite a recent ~20% pullback.</li><li><span class="dot" style="background:#8a6918;"></span>Samsung is on pace to earn roughly <b>$217 billion</b> this year alone — more than its combined earnings over the prior 40 years — which Visser cites as evidence this is 'not a bubble; the earnings are massive.'</li><li><span class="dot" style="background:#8a6918;"></span>SK Hynix's ADR issuance was heavily oversubscribed, but Visser notes many buyers were long-only managers who'd missed the initial rally — a sign of late, not early, positioning.</li><li><span class="dot" style="background:#8a6918;"></span>He identifies three sources of forced deleveraging that have now largely played out: systematic/quant strategies cutting leverage, Korean investors cutting leverage, and a 2x leveraged Hong Kong memory ETF down <b>62%</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Forward call: still expects Micron to reach 4,000-5,000 (versus a prior high near 1,300) before this cycle is done, though he expects the move from here to be harder-won than the initial 100-to-500 run.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Visser sold out of Micron (near ~1,300, expects to have to buy back above where he sold) once he saw leverage building in Korean investor positioning, macro strategies, and fundamental long/short books that had shifted from calling memory 'expensive' to bragging it had '5 years to go.'</li><li><span class="dot" style="background:#8a6918;"></span>Historical framing: a &gt;<b>20%</b> correction over a 10-day window has happened only twice in 25 years for this cohort — during COVID and shortly after the Lehman Brothers collapse — and Samsung is still near all-time highs despite a recent ~20% pullback.</li><li><span class="dot" style="background:#8a6918;"></span>Samsung is on pace to earn roughly <b>$217 billion</b> this year alone — more than its combined earnings over the prior 40 years — which Visser cites as evidence this is 'not a bubble; the earnings are massive.'</li><li><span class="dot" style="background:#8a6918;"></span>SK Hynix's ADR issuance was heavily oversubscribed, but Visser notes many buyers were long-only managers who'd missed the initial rally — a sign of late, not early, positioning.</li><li><span class="dot" style="background:#8a6918;"></span>He identifies three sources of forced deleveraging that have now largely played out: systematic/quant strategies cutting leverage, Korean investors cutting leverage, and a 2x leveraged Hong Kong memory ETF down <b>62%</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Forward call: still expects Micron to reach 4,000-5,000 (versus a prior high near 1,300) before this cycle is done, though he expects the move from here to be harder-won than the initial 100-to-500 run.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;I still think you'll see 4,000, 5,000 in Micron before this is done.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Micron (MU)<span class="stance" style="background:#8a6918;">WATCHING · High</span></b><span>Sold near the top on visible leverage buildup, targets 4,000-5,000 before this cycle ends.</span></div><div class="namechip"><b>Samsung, SK Hynix<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Cited as evidence the memory correction is a leverage unwind, not a fundamentals problem, given record earnings and oversubscribed ADR demand.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser explicitly sold his Micron position and is currently on the sidelines waiting to re-enter — the long-term price target is a standing view, not a current holding.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bitcoin-bottom-thesis">
+<section class="theme fold" id="bitcoin-bottom-thesis">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">NEAR THE BOTTOM OF THE RANGE — MULTI-YEAR BULL CALL</span><span class="ttag">crypto</span><span class="ttag">macro-rates</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser combines a technical signal (first RSI divergence since the cycle peak) with a macro thesis (AI absorbed the capital that would have gone to crypto) and a policy tailwind (Bessent's speech naming digital assets as part of the administration's financial guardrails) into a multi-year Bitcoin bull call.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Technical signal: Visser got his first 4-hour RSI bullish divergence since the last cycle peak — price made a new low breaking below <b>$60,000 </b>while RSI printed higher than at the prior low — his trading rule is to buy back above $60k with a stop below the recent lows.</li><li><span class="dot" style="background:#3f6b2e;"></span>His range call: 'near' the bottom for the next year — allows for a further dip to <b>$45</b>-50k — but expects Bitcoin above $100k a year out, saying the percentage entry point won't matter much if that call is right.</li><li><span class="dot" style="background:#3f6b2e;"></span>Macro framing: Bitcoin got traded as a high-beta short alongside software names (Salesforce, Adobe, Workday) as the AI infrastructure trade pulled capital out of everything else — meaning its recent weakness is a byproduct of the broader software/momentum unwind, not a crypto-specific problem.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bottoming sequence per Visser: short covering first (already underway), then a shift once price breaks the 200-day moving average (roughly <b>$76</b>-77k, about 20% above current levels at time of taping).</li><li><span class="dot" style="background:#3f6b2e;"></span>Fed setup: he estimates a 35-<b>40%</b> chance the Fed hikes at the July 29 FOMC meeting; a hike would likely be framed as a one-off 'credibility hike,' which he reads as bullish for the long end of the curve and, by extension, for Bitcoin.</li><li><span class="dot" style="background:#3f6b2e;"></span>Policy tailwind: Treasury Secretary Bessent's NY Economic Club speech explicitly named digital assets, tokenization, and stablecoins as part of the administration's strategy to keep control of the global financial system — Visser ties this directly to his multi-year bull thesis and a coming YouTube series shifting to ~<b>70%</b> crypto content.</li><li><span class="dot" style="background:#3f6b2e;"></span>Michael Saylor's second large Bitcoin sale had minimal market impact — Visser reads Bitcoin trading higher a week after that sale as a bullish signal, and expects the episode to stop being a market talking point.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Technical signal: Visser got his first 4-hour RSI bullish divergence since the last cycle peak — price made a new low breaking below <b>$60,000 </b>while RSI printed higher than at the prior low — his trading rule is to buy back above $60k with a stop below the recent lows.</li><li><span class="dot" style="background:#3f6b2e;"></span>His range call: 'near' the bottom for the next year — allows for a further dip to <b>$45</b>-50k — but expects Bitcoin above $100k a year out, saying the percentage entry point won't matter much if that call is right.</li><li><span class="dot" style="background:#3f6b2e;"></span>Macro framing: Bitcoin got traded as a high-beta short alongside software names (Salesforce, Adobe, Workday) as the AI infrastructure trade pulled capital out of everything else — meaning its recent weakness is a byproduct of the broader software/momentum unwind, not a crypto-specific problem.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bottoming sequence per Visser: short covering first (already underway), then a shift once price breaks the 200-day moving average (roughly <b>$76</b>-77k, about 20% above current levels at time of taping).</li><li><span class="dot" style="background:#3f6b2e;"></span>Fed setup: he estimates a 35-<b>40%</b> chance the Fed hikes at the July 29 FOMC meeting; a hike would likely be framed as a one-off 'credibility hike,' which he reads as bullish for the long end of the curve and, by extension, for Bitcoin.</li><li><span class="dot" style="background:#3f6b2e;"></span>Policy tailwind: Treasury Secretary Bessent's NY Economic Club speech explicitly named digital assets, tokenization, and stablecoins as part of the administration's strategy to keep control of the global financial system — Visser ties this directly to his multi-year bull thesis and a coming YouTube series shifting to ~<b>70%</b> crypto content.</li><li><span class="dot" style="background:#3f6b2e;"></span>Michael Saylor's second large Bitcoin sale had minimal market impact — Visser reads Bitcoin trading higher a week after that sale as a bullish signal, and expects the episode to stop being a market talking point.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If they don't [hike], then I think Bitcoin will be above 70,000 when that time comes.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · multi-year</span></b><span>Multi-year bull call built on a technical bottom signal, AI-capital-rotation unwind, and an explicit administration policy tailwind toward tokenization and stablecoins.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The July 29 FOMC hike probability (35-40%) is Visser's own subjective estimate, not a market-implied or sourced figure.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="other-names-in-play">
+<section class="theme fold" id="other-names-in-play">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Mixed conviction, several names</span>
     <span class="theme-status">GRAB-BAG OF SECONDARY IDEAS</span><span class="ttag">biotech</span><span class="ttag">finance</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser's other current areas of interest span a high-conviction healthcare holding, a structural bank-consolidation thesis, and a gold/silver call that's explicitly conditional on his own Fed/Bitcoin view being right.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Eli Lilly: says he wouldn't sell even if it tripled from here, citing conviction in AI-accelerated drug discovery and the company's own sovereign AI compute (cites roughly 1,000 Blackwell chips on its campus used with biotech partners).</li><li><span class="dot" style="background:#8a6918;"></span>Insurance and regional banks are named as sectors starting to show AI-driven productivity benefits; he expects consolidation within regional/midsize banks as AI-driven headcount reduction makes take-privates and M&amp;A more immediately accretive, given how hard outright bank takeovers are under current regulation.</li><li><span class="dot" style="background:#8a6918;"></span>Gold and silver: a conditional call, not a debasement-trade resurgence — his logic is that if his Bitcoin/Fed thesis plays out (no hike, or a dovish 'credibility hike'), gold and silver benefit from the same setup.</li><li><span class="dot" style="background:#8a6918;"></span>Oil/Iran conflict: despite renewed on-and-off conflict headlines, Visser says the investment community has stopped reacting to Iran-related news; oil has stayed range-bound (<b>$65</b>-80) with elevated crack spreads but no back-end curve stress, which he reads as the market pricing this as a temporary flare-up rather than a supply shock.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · 1 name</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Eli Lilly: says he wouldn't sell even if it tripled from here, citing conviction in AI-accelerated drug discovery and the company's own sovereign AI compute (cites roughly 1,000 Blackwell chips on its campus used with biotech partners).</li><li><span class="dot" style="background:#8a6918;"></span>Insurance and regional banks are named as sectors starting to show AI-driven productivity benefits; he expects consolidation within regional/midsize banks as AI-driven headcount reduction makes take-privates and M&amp;A more immediately accretive, given how hard outright bank takeovers are under current regulation.</li><li><span class="dot" style="background:#8a6918;"></span>Gold and silver: a conditional call, not a debasement-trade resurgence — his logic is that if his Bitcoin/Fed thesis plays out (no hike, or a dovish 'credibility hike'), gold and silver benefit from the same setup.</li><li><span class="dot" style="background:#8a6918;"></span>Oil/Iran conflict: despite renewed on-and-off conflict headlines, Visser says the investment community has stopped reacting to Iran-related news; oil has stayed range-bound (<b>$65</b>-80) with elevated crack spreads but no back-end curve stress, which he reads as the market pricing this as a temporary flare-up rather than a supply shock.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Eli Lilly (LLY)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Says he wouldn't sell even on a 3x move, citing AI-accelerated drug discovery and the company's own sovereign AI compute buildout.</span></div></div>
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="compute-not-oil">
+<section class="theme fold" id="compute-not-oil">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">STRUCTURALLY BULLISH ON COMPUTE DEMAND</span><span class="ttag">robotics</span><span class="ttag">ai-infra</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A breakthrough tendon-based robotic hand demo becomes the jumping-off point for Visser's pushback on the 'AI capex is like the fracking bust' bear case: oil demand is a physically constrained linear function, intelligence demand is exponential, and the real bottleneck is data centers and turbines, not the economics of compute itself.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>1X's tendon-based robotic hand demo (versus prior rigid, componentized robotic hand designs) reportedly went viral for demonstrating fine-motor tasks — screwing in a lightbulb, picking a cherry without crushing it — after decades of the hand being robotics' hardest unsolved problem.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser's read: this level of dexterity was likely developed with AI assistance, which he frames as the 'second boost' to robotics — AI-accelerated design work compounding into faster humanoid robot progress.</li><li><span class="dot" style="background:#3f6b2e;"></span>Direct rebuttal to a bear case he says he's hearing from subscribers (AI capex ROIC risk = the fracking bust): oil demand grows linearly with nominal GDP and is physically capped by extraction, while intelligence usage grows exponentially as token prices fall — the constraint is data centers and gas turbines, which can't be built quickly, not compute economics.</li><li><span class="dot" style="background:#3f6b2e;"></span>Longer-term framing tying it together: he expects the same compounding pattern that took coding models from Opus 4.5 to 4.6 to 4.7 to eventually extend into consumer agents and then into science itself (citing Dario Amodei, Sam Altman, and Greg Brockman's shared framing that solving math unlocks solving cancer and energy) — with robots eventually building robots via recursive self-improvement.</li><li><span class="dot" style="background:#3f6b2e;"></span>References a prior Moonshots podcast comment from Dave Blondin, who said he personally underestimated how fast humanoid robot deployment would scale once Tesla-style manufacturing insight kicked in.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>1X's tendon-based robotic hand demo (versus prior rigid, componentized robotic hand designs) reportedly went viral for demonstrating fine-motor tasks — screwing in a lightbulb, picking a cherry without crushing it — after decades of the hand being robotics' hardest unsolved problem.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser's read: this level of dexterity was likely developed with AI assistance, which he frames as the 'second boost' to robotics — AI-accelerated design work compounding into faster humanoid robot progress.</li><li><span class="dot" style="background:#3f6b2e;"></span>Direct rebuttal to a bear case he says he's hearing from subscribers (AI capex ROIC risk = the fracking bust): oil demand grows linearly with nominal GDP and is physically capped by extraction, while intelligence usage grows exponentially as token prices fall — the constraint is data centers and gas turbines, which can't be built quickly, not compute economics.</li><li><span class="dot" style="background:#3f6b2e;"></span>Longer-term framing tying it together: he expects the same compounding pattern that took coding models from Opus 4.5 to 4.6 to 4.7 to eventually extend into consumer agents and then into science itself (citing Dario Amodei, Sam Altman, and Greg Brockman's shared framing that solving math unlocks solving cancer and energy) — with robots eventually building robots via recursive self-improvement.</li><li><span class="dot" style="background:#3f6b2e;"></span>References a prior Moonshots podcast comment from Dave Blondin, who said he personally underestimated how fast humanoid robot deployment would scale once Tesla-style manufacturing insight kicked in.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Intelligence is not the same as oil... The only thing that slows down AI is the data centers, the gas turbines — the physical stuff which cannot be made quickly.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>1X<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Maker of a tendon-based robotic hand demo cited as evidence AI-assisted robotics R&amp;D is accelerating.</span></div></div>
       
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Jordi Visser:</b> Bitcoin trades above $100k <span class="cmeta">BTC price · $100,000+ · 1 year out</span> <span class="tag">Bitcoin (BTC)</span></div><div class="ritem"><b>Jordi Visser:</b> Bitcoin could dip further before bottoming <span class="cmeta">BTC price · $45,000-50,000</span> <i>if near-term downside case</i> <span class="tag">Bitcoin (BTC)</span></div><div class="ritem"><b>Jordi Visser:</b> Micron reaches a new high multiple of its prior peak <span class="cmeta">MU price · 4,000-5,000</span> <span class="tag">Micron (MU)</span></div><div class="ritem"><b>Jordi Visser:</b> Fed hikes at the July FOMC meeting <span class="cmeta">probability · 35-40% · July 29, 2026</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Eli Lilly (LLY)</b> <span class="rel">customer of</span> <b>Nvidia (NVDA)</b> &mdash; Roughly 1,000 Blackwell chips on campus used with biotech partners for AI-accelerated drug discovery.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Eli Lilly (LLY)</b> <span class="rel">customer of</span> <b>Nvidia (NVDA)</b> &mdash; Roughly 1,000 Blackwell chips on campus used with biotech partners for AI-accelerated drug discovery.</div></div></div>
     </section>
 
     <section class="sec">
@@ -290,12 +329,24 @@ html.dark .namechip .stance{color:#fff;}
     
     
 
-    <section class="sec" style="border-bottom:none;">
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>RSI divergence</b> &mdash; When an asset's price makes a new low but the Relative Strength Index (RSI) indicator makes a higher low — often read as an early reversal signal.</div><div><b>200-day moving average</b> &mdash; A widely watched long-term trend indicator; a sustained break above it is often treated as confirmation of a new bullish trend.</div><div><b>Crack spread</b> &mdash; The price differential between crude oil and refined products like gasoline, reflecting refining margins.</div><div><b>ARR (annualized run-rate)</b> &mdash; A company's current revenue or spend rate projected out over a full year.</div><div><b>FOMC</b> &mdash; The Federal Open Market Committee — the Federal Reserve body that sets US interest rate policy.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>RSI divergence</b> &mdash; When an asset's price makes a new low but the Relative Strength Index (RSI) indicator makes a higher low — often read as an early reversal signal.</div><div><b>200-day moving average</b> &mdash; A widely watched long-term trend indicator; a sustained break above it is often treated as confirmation of a new bullish trend.</div><div><b>Crack spread</b> &mdash; The price differential between crude oil and refined products like gasoline, reflecting refining margins.</div><div><b>ARR (annualized run-rate)</b> &mdash; A company's current revenue or spend rate projected out over a full year.</div><div><b>FOMC</b> &mdash; The Federal Open Market Committee — the Federal Reserve body that sets US interest rate policy.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Why Bitcoin Wins No Matter What The Fed Does</h1>
     <div class="byline">
       Channel: <b>Anthony Pompliano</b> &middot; Speaker: <b>Anthony Pompliano, Jordi Visser</b> &middot; <b>2026-09-12</b>
-      <div class="stats-line">6 threads · rates don't matter to an AI/digital economy, Ethereum's quarter, Robinhood's tokenization bridge, a week of AI escalation (Astra, Navier-Stokes, hacks), Bessent/Trump/Warsh aligned on AI+crypto, and the $2T club of unprofitable giants &middot; <a href="https://www.youtube.com/watch?v=Uzc3tBB9pLg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · rates don't matter to an AI/digital economy, Ethereum's quarter, Robinhood's tokenization bridge, a week of AI escalation (Astra, Navier-Stokes, hacks), Bessent/Trump/Warsh aligned on AI+crypto, and the $2T club of unprofitable giants &middot; </span><a href="https://www.youtube.com/watch?v=Uzc3tBB9pLg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="rates-dont-matter">
+<section class="theme fold" id="rates-dont-matter">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">FED DECISION PENDING — 81% odds of a 25bp hike (Polymarket, morning of taping)</span><span class="ttag">macro-rates</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser's central argument: this economy no longer transmits through interest rates, so the market's rate/oil anxiety is a category error.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>Zero</b> measured rate-sensitivity in the AI trade, per Visser's own weekend research video — despite recurring "these companies can't handle higher rates, their CDS is blowing out" chatter.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Core CPI at 2.4%</b> year-over-year; Kevin Warsh has publicly disputed how core PCE is calculated and is assembling a group to rework the metric.</li><li><span class="dot" style="background:#3f6b2e;"></span>Oil's sixth-month contract is up <b>20%</b> year-over-year despite doomer predictions (including a widely-wrong call that California would run out of gasoline in July); pipelines are reportedly being built to reduce the Strait of Hormuz's strategic importance.</li><li><span class="dot" style="background:#3f6b2e;"></span>Contrast with 2022: that hiking cycle came off ultra-low rates, no AI capex boom, a fresh recession, and ~9-<b>10%</b> inflation — a fundamentally different setup than today's 25bp debate.</li><li><span class="dot" style="background:#3f6b2e;"></span>Historically 10-year yields ran ~200bp above nominal GDP (which would put them near 8% now); that relationship broke in 1997 during the <b>Asian financial crisis</b> and never fully returned outside recessions — Visser reads today's lower yields as the economy no longer being housing/auto-debt sensitive.</li><li><span class="dot" style="background:#3f6b2e;"></span>The S&amp;P 500 was roughly unchanged since <b>June 2nd</b> as of taping, despite the AI progress described below — Visser's evidence that the market is completely mispriced relative to what's actually happening.</li><li><span class="dot" style="background:#3f6b2e;"></span>His framework for why people get this wrong: <b>static</b> thinkers (tariffs → inflation, full stop) vs. <b>dynamic</b> thinkers (tariffs → does domestic manufacturing respond? do other policy tools blunt it?) — he maps most AI/crypto-adjacent, terminally-online people as dynamic and most traditional-finance doomers as static.</li><li><span class="dot" style="background:#3f6b2e;"></span>He mocks the <b>midterm-elections-will-kill-this-rally</b> narrative (Dems expected to win) as another static, headline-driven worry that will just get retroactively credited to "Trump paid for it" once the market moves higher anyway.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>Zero</b> measured rate-sensitivity in the AI trade, per Visser's own weekend research video — despite recurring "these companies can't handle higher rates, their CDS is blowing out" chatter.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Core CPI at 2.4%</b> year-over-year; Kevin Warsh has publicly disputed how core PCE is calculated and is assembling a group to rework the metric.</li><li><span class="dot" style="background:#3f6b2e;"></span>Oil's sixth-month contract is up <b>20%</b> year-over-year despite doomer predictions (including a widely-wrong call that California would run out of gasoline in July); pipelines are reportedly being built to reduce the Strait of Hormuz's strategic importance.</li><li><span class="dot" style="background:#3f6b2e;"></span>Contrast with 2022: that hiking cycle came off ultra-low rates, no AI capex boom, a fresh recession, and ~9-<b>10%</b> inflation — a fundamentally different setup than today's 25bp debate.</li><li><span class="dot" style="background:#3f6b2e;"></span>Historically 10-year yields ran ~200bp above nominal GDP (which would put them near 8% now); that relationship broke in 1997 during the <b>Asian financial crisis</b> and never fully returned outside recessions — Visser reads today's lower yields as the economy no longer being housing/auto-debt sensitive.</li><li><span class="dot" style="background:#3f6b2e;"></span>The S&amp;P 500 was roughly unchanged since <b>June 2nd</b> as of taping, despite the AI progress described below — Visser's evidence that the market is completely mispriced relative to what's actually happening.</li><li><span class="dot" style="background:#3f6b2e;"></span>His framework for why people get this wrong: <b>static</b> thinkers (tariffs → inflation, full stop) vs. <b>dynamic</b> thinkers (tariffs → does domestic manufacturing respond? do other policy tools blunt it?) — he maps most AI/crypto-adjacent, terminally-online people as dynamic and most traditional-finance doomers as static.</li><li><span class="dot" style="background:#3f6b2e;"></span>He mocks the <b>midterm-elections-will-kill-this-rally</b> narrative (Dems expected to win) as another static, headline-driven worry that will just get retroactively credited to "Trump paid for it" once the market moves higher anyway.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;This is not an interest rate sensitive market... the AI trade has nothing to do with tenure rates at this point.&#8221;<cite>— Jordi Visser</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is Visser's own framing of "restrictive" thresholds and rate sensitivity — a real, disputed macro question, not a settled fact.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="market-structure">
+<section class="theme fold" id="market-structure">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status"></span><span class="ttag">finance</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser breaks market participants into three buckets, and says AI agents are exploiting the predictable, rules-bound reactions of human traders.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Bucket one: active hedge fund traders bound by hard drawdown limits (e.g. a <b>5%</b> cap on a market-neutral book) who must react emotionally to data like PPI prints.</li><li><span class="dot" style="background:#8a6918;"></span>Bucket two: AI agents with no emotional constraints, whose only job is to front-run the predictable reactions of bucket one — sell when the humans sell, then reverse the next day with no memory of yesterday.</li><li><span class="dot" style="background:#8a6918;"></span>Bucket three: retail/long-horizon traders (Visser now counts himself here) who can treat the resulting herky-jerky, low-consistency moves as entry-point opportunities rather than signals.</li><li><span class="dot" style="background:#8a6918;"></span>Visser's read: this dynamic is making short-term trading harder for professional managers, while rewarding people who can ignore the noise and hold a medium-term view (e.g. "S&amp;P earnings up <b>20%</b> next year, no recession").</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Bucket one: active hedge fund traders bound by hard drawdown limits (e.g. a <b>5%</b> cap on a market-neutral book) who must react emotionally to data like PPI prints.</li><li><span class="dot" style="background:#8a6918;"></span>Bucket two: AI agents with no emotional constraints, whose only job is to front-run the predictable reactions of bucket one — sell when the humans sell, then reverse the next day with no memory of yesterday.</li><li><span class="dot" style="background:#8a6918;"></span>Bucket three: retail/long-horizon traders (Visser now counts himself here) who can treat the resulting herky-jerky, low-consistency moves as entry-point opportunities rather than signals.</li><li><span class="dot" style="background:#8a6918;"></span>Visser's read: this dynamic is making short-term trading harder for professional managers, while rewarding people who can ignore the noise and hold a medium-term view (e.g. "S&amp;P earnings up <b>20%</b> next year, no recession").</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser's own trading experience runs a hedge-fund/prop background; this is his read on market microstructure, not disclosed order-flow data.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ethereum-robinhood">
+<section class="theme fold" id="ethereum-robinhood">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">Q3-TO-DATE — Ethereum ~2x Bitcoin's return; S&amp;P 500/Nasdaq roughly flat</span><span class="ttag">crypto</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser's two live examples of tokenization actually happening: Ethereum's standout quarter and Robinhood's business-model shift.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>Ethereum (ETH)</b> is the best-performing major asset (&gt;$100B market cap) quarter-to-date, roughly double Bitcoin's gain, while the S&amp;P 500 and Nasdaq sit near flat — a low-correlation setup Visser thinks precedes stocks catching up alongside crypto.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Robinhood (HOOD)</b> now earns more revenue from prediction markets than from stock trading, and Morgan Stanley upgraded the stock this week — explicitly <i>not</i> for crypto revenue, but because Robinhood is becoming Apple-like: multiple service revenue streams.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robinhood Chain (built on Ethereum via Arbitrum) is driving 24/7 active trading volumes, currently dominated by memecoins — which Visser frames as the leading edge of a broader tokenization wave, not the point itself.</li><li><span class="dot" style="background:#3f6b2e;"></span>He contrasts Robinhood's collaborative trading-community culture (from attending a Robinhood event) with the traditionally combative culture of Wall Street trading floors.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robinhood, Moomoo, and Interactive Brokers now all offer agentic/paper-trading tools; Visser is releasing a GitHub-based backtesting tool for subscribers and frames agentic trading practice as an entrepreneurship on-ramp for kids (he mentions his son uses agents daily).</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 3 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>Ethereum (ETH)</b> is the best-performing major asset (&gt;$100B market cap) quarter-to-date, roughly double Bitcoin's gain, while the S&amp;P 500 and Nasdaq sit near flat — a low-correlation setup Visser thinks precedes stocks catching up alongside crypto.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Robinhood (HOOD)</b> now earns more revenue from prediction markets than from stock trading, and Morgan Stanley upgraded the stock this week — explicitly <i>not</i> for crypto revenue, but because Robinhood is becoming Apple-like: multiple service revenue streams.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robinhood Chain (built on Ethereum via Arbitrum) is driving 24/7 active trading volumes, currently dominated by memecoins — which Visser frames as the leading edge of a broader tokenization wave, not the point itself.</li><li><span class="dot" style="background:#3f6b2e;"></span>He contrasts Robinhood's collaborative trading-community culture (from attending a Robinhood event) with the traditionally combative culture of Wall Street trading floors.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robinhood, Moomoo, and Interactive Brokers now all offer agentic/paper-trading tools; Visser is releasing a GitHub-based backtesting tool for subscribers and frames agentic trading practice as an entrepreneurship on-ramp for kids (he mentions his son uses agents daily).</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Robinhood merges not just these technologies together — I think it merges this community aspect.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Ethereum (ETH)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Best-performing major asset quarter-to-date, ~2x Bitcoin's return.</span></div><div class="namechip"><b>Robinhood (HOOD)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Morgan Stanley-upgraded on multi-revenue-stream thesis; prediction markets now outearn stock trading.</span></div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>Underperformed Ethereum this quarter but still outpaced flat US equity indices.</span></div></div>
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="valuing-crypto">
+<section class="theme fold" id="valuing-crypto">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Speculative framework</span>
     <span class="theme-status"></span><span class="ttag">crypto</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser is writing a paper on how to value crypto, built around an analogy to how nobody could value the internet in the 1990s either.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>In the dot-com era, Amazon was valued on "eyeballs" and clicks — metrics that, in hindsight, meant nothing; Visser thinks crypto is at the same pre-metric stage now.</li><li><span class="dot" style="background:#65695f;"></span>He interviewed a figure with roots in Napster, the Ethereum Foundation, and the Solana Foundation for the paper (name garbled in captions as "William Goyabber" — likely blockchain writer William Mougayar) about valuing Ethereum as an ecosystem comparable to the early internet.</li><li><span class="dot" style="background:#65695f;"></span>Visser ran that person's ~2015 TED talk on blockchain through ChatGPT against what's actually happened since: roughly <b>8.5/10</b> on the overall vision, but only <b>5/10</b> when broken into individual predicted components.</li><li><span class="dot" style="background:#65695f;"></span>His framing: the world is shifting from valuing companies on revenue to valuing them on <b>trust</b> and <b>velocity/volume of flow</b> — with Bitcoin and Ethereum benefiting most from the trust side as AI-era hacking risk rises.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>In the dot-com era, Amazon was valued on "eyeballs" and clicks — metrics that, in hindsight, meant nothing; Visser thinks crypto is at the same pre-metric stage now.</li><li><span class="dot" style="background:#65695f;"></span>He interviewed a figure with roots in Napster, the Ethereum Foundation, and the Solana Foundation for the paper (name garbled in captions as "William Goyabber" — likely blockchain writer William Mougayar) about valuing Ethereum as an ecosystem comparable to the early internet.</li><li><span class="dot" style="background:#65695f;"></span>Visser ran that person's ~2015 TED talk on blockchain through ChatGPT against what's actually happened since: roughly <b>8.5/10</b> on the overall vision, but only <b>5/10</b> when broken into individual predicted components.</li><li><span class="dot" style="background:#65695f;"></span>His framing: the world is shifting from valuing companies on revenue to valuing them on <b>trust</b> and <b>velocity/volume of flow</b> — with Bitcoin and Ethereum benefiting most from the trust side as AI-era hacking risk rises.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The interviewee's name could not be confidently resolved from auto-captions; treat the attribution as approximate.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-week">
+<section class="theme fold" id="ai-week">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested event</span>
     <span class="theme-status">WEEK OF SEPTEMBER 8, 2026</span><span class="ttag">ai-infra</span><span class="ttag">policy</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser: "There was like a year's worth of progress in the last seven days," citing a cluster of releases, claims, and security incidents.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>OpenAI's <b>Astra</b> release: Visser calls it a step-function beyond Grok ("Grockbot"), combining agentic execution, chat, image generation, and work tools in one system; he cites Greg Brockman's TBPN interview describing everything now converging inside ChatGPT.</li><li><span class="dot" style="background:#8a6918;"></span>OpenAI reportedly solved the <b>Navier-Stokes equation</b> using brute-force compute (~100,000 GPUs) — Visser argues this reopens terminal-value questions for physical/mining companies 5+ years out, though not near-term earnings.</li><li><span class="dot" style="background:#8a6918;"></span>Jensen Huang publicly declared OpenAI had reached AGI the same week Bessent made his "I am the house" comment — timing Visser reads as the market completely mispricing the pace of AI progress.</li><li><span class="dot" style="background:#8a6918;"></span>A separate controversy: accusations that OpenAI may have trained on mathematician-submitted problems before appearing to "solve" a century-old open problem — an open ethics question, not a settled one.</li><li><span class="dot" style="background:#8a6918;"></span>Security incidents same week: Boston Scientific hacked and warned it won't hit earnings guidance for the rest of the year (also hitting Stryker's stock); a UK power plant hack; and a report that Iran fed war plans and target lists to Claude, which reportedly flagged the activity rather than assisting.</li><li><span class="dot" style="background:#8a6918;"></span>An ex-Anthropic employee who quit after six weeks claiming AI "will kill everybody" was amplified by the doomer crowd; Visser and Pompliano treat this skeptically as more attention-driven than substantive, alongside a Paul Tudor Jones WSJ op-ed and a Greg Jensen (Bridgewater) warning, both flagged the same week.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>OpenAI's <b>Astra</b> release: Visser calls it a step-function beyond Grok ("Grockbot"), combining agentic execution, chat, image generation, and work tools in one system; he cites Greg Brockman's TBPN interview describing everything now converging inside ChatGPT.</li><li><span class="dot" style="background:#8a6918;"></span>OpenAI reportedly solved the <b>Navier-Stokes equation</b> using brute-force compute (~100,000 GPUs) — Visser argues this reopens terminal-value questions for physical/mining companies 5+ years out, though not near-term earnings.</li><li><span class="dot" style="background:#8a6918;"></span>Jensen Huang publicly declared OpenAI had reached AGI the same week Bessent made his "I am the house" comment — timing Visser reads as the market completely mispricing the pace of AI progress.</li><li><span class="dot" style="background:#8a6918;"></span>A separate controversy: accusations that OpenAI may have trained on mathematician-submitted problems before appearing to "solve" a century-old open problem — an open ethics question, not a settled one.</li><li><span class="dot" style="background:#8a6918;"></span>Security incidents same week: Boston Scientific hacked and warned it won't hit earnings guidance for the rest of the year (also hitting Stryker's stock); a UK power plant hack; and a report that Iran fed war plans and target lists to Claude, which reportedly flagged the activity rather than assisting.</li><li><span class="dot" style="background:#8a6918;"></span>An ex-Anthropic employee who quit after six weeks claiming AI "will kill everybody" was amplified by the doomer crowd; Visser and Pompliano treat this skeptically as more attention-driven than substantive, alongside a Paul Tudor Jones WSJ op-ed and a Greg Jensen (Bridgewater) warning, both flagged the same week.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;I don't know if you heard the Boston Scientific news this week... they had a hacking and they basically said they're not going to meet their earnings numbers for the rest of this year.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>OpenAI<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Astra release and reported Navier-Stokes solve; also Jensen Huang's AGI claim about the company.</span></div><div class="namechip"><b>Anthropic (via Claude)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Reportedly flagged Iran's alleged attempt to use Claude for war planning; also the ex-employee doomer exit story.</span></div><div class="namechip"><b>Boston Scientific, Stryker<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low</span></b><span>Boston Scientific hacked, warned on earnings; Stryker's stock affected in sympathy.</span></div><div class="namechip"><b>Galvanic<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>Anthony Pompliano: Critical-infrastructure cybersecurity startup Anthony Pompliano is an investor in, founded by an ex-White House staffer.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The Navier-Stokes solve, the Iran/Claude story, and the OpenAI training-on-submissions allegation are all reported/discussed claims from this news cycle, not independently verified by the hosts.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="washington-alignment">
+<section class="theme fold" id="washington-alignment">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status"></span><span class="ttag">policy</span><span class="ttag">crypto</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Visser's argument: betting bearish on AI or crypto right now means betting against an aligned White House, Treasury, and incoming Fed chair.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Bessent said this week the <b>US "cannot lose the AI race to China"</b>; Visser notes AI company leadership is in constant, direct contact with the White House.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bessent, on Steve Bannon's War Room, said: "if the Bloomberg terminal bros are upset with me, then so be it" — Visser reads this as Bessent finding his political voice and becoming the more assertive half of a "carrot and stick" duo with Trump.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin Warsh (Fed nominee) is described as pro-crypto, pro-Bitcoin, and a believer — per Alan Greenspan's precedent — that the Fed must adapt its framework to AI-driven productivity change.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser dismisses the Michael Burry / Jim Chanos bear case (that AI chips depreciate too fast to justify capex) by citing Gavin Baker's point (via a Patrick O'Shaughnessy podcast conversation about a month prior) that H100 resale/rental prices are <i>higher</i> now than a year ago, while cloud providers' underlying costs are falling — implying faster-than-expected profits.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser also frames Fed politics bluntly: he expects Kevin Warsh not to raise rates for the same reason Powell cut before the last election — "if you have a job, you have a boss."</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Bessent said this week the <b>US "cannot lose the AI race to China"</b>; Visser notes AI company leadership is in constant, direct contact with the White House.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bessent, on Steve Bannon's War Room, said: "if the Bloomberg terminal bros are upset with me, then so be it" — Visser reads this as Bessent finding his political voice and becoming the more assertive half of a "carrot and stick" duo with Trump.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin Warsh (Fed nominee) is described as pro-crypto, pro-Bitcoin, and a believer — per Alan Greenspan's precedent — that the Fed must adapt its framework to AI-driven productivity change.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser dismisses the Michael Burry / Jim Chanos bear case (that AI chips depreciate too fast to justify capex) by citing Gavin Baker's point (via a Patrick O'Shaughnessy podcast conversation about a month prior) that H100 resale/rental prices are <i>higher</i> now than a year ago, while cloud providers' underlying costs are falling — implying faster-than-expected profits.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser also frames Fed politics bluntly: he expects Kevin Warsh not to raise rates for the same reason Powell cut before the last election — "if you have a job, you have a boss."</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Why would you bet against this? Like, why would you be fighting against it?&#8221;<cite>— Jordi Visser</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is Visser's political read on Fed independence and administration alignment — a contested framing, not a factual claim about Fed decision-making.</div></div>
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Market (Polymarket, per Visser):</b> Fed hikes 25bp at the pending FOMC meeting <span class="cmeta">probability · 81% · September 2026</span></div><div class="ritem"><b>Market (Polymarket, per Visser):</b> Clarity Act passes this year <span class="cmeta">probability · under 20% · end of 2026</span></div><div class="ritem"><b>Jordi Visser:</b> Clarity Act passage would trigger a faster-than-expected Bitcoin move by unlocking pension-fund allocation <span class="cmeta">BTC price reaction</span> <i>if Clarity Act passes</i> <span class="tag">Bitcoin (BTC)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Robinhood (HOOD)</b> <span class="rel">partners with</span> <b>Ethereum (ETH)</b> &mdash; Robinhood Chain built on Ethereum via Arbitrum as its tokenization bridge.</div><div class="ritem"><b>Iran</b> <span class="rel">customer of</span> <b>Anthropic (via Claude)</b> &mdash; Reportedly attempted to use Claude for war planning; Anthropic reportedly flagged the activity.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>2 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Robinhood (HOOD)</b> <span class="rel">partners with</span> <b>Ethereum (ETH)</b> &mdash; Robinhood Chain built on Ethereum via Arbitrum as its tokenization bridge.</div><div class="ritem"><b>Iran</b> <span class="rel">customer of</span> <b>Anthropic (via Claude)</b> &mdash; Reportedly attempted to use Claude for war planning; Anthropic reportedly flagged the activity.</div></div></div>
     </section>
 
     <section class="sec">
@@ -309,12 +349,24 @@ html.dark .namechip .stance{color:#fff;}
     
     
 
-    <section class="sec" style="border-bottom:none;">
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Clarity Act</b> &mdash; Proposed US crypto market-structure legislation; Visser sees its passage as the key near-term catalyst for pension-fund entry into crypto.</div><div><b>Robinhood Chain</b> &mdash; Robinhood's blockchain infrastructure, built on Ethereum via Arbitrum, hosting 24/7 tokenized trading currently dominated by memecoin volume.</div><div><b>Static vs. dynamic thinkers</b> &mdash; Visser's framework for people who reason linearly from past patterns (static) versus those who adapt reasoning to new information and feedback loops (dynamic).</div><div><b>$2 trillion club</b> &mdash; Visser's grouping of Bitcoin, SpaceX, Anthropic, and OpenAI — all roughly $2T valuations, none profitable at that scale, together worth roughly $8T.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Clarity Act</b> &mdash; Proposed US crypto market-structure legislation; Visser sees its passage as the key near-term catalyst for pension-fund entry into crypto.</div><div><b>Robinhood Chain</b> &mdash; Robinhood's blockchain infrastructure, built on Ethereum via Arbitrum, hosting 24/7 tokenized trading currently dominated by memecoin volume.</div><div><b>Static vs. dynamic thinkers</b> &mdash; Visser's framework for people who reason linearly from past patterns (static) versus those who adapt reasoning to new information and feedback loops (dynamic).</div><div><b>$2 trillion club</b> &mdash; Visser's grouping of Bitcoin, SpaceX, Anthropic, and OpenAI — all roughly $2T valuations, none profitable at that scale, together worth roughly $8T.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

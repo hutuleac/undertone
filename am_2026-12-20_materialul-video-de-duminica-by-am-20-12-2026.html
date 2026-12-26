@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Materialul Video de Duminica by AM (20.12.2026)</h1>
     <div class="byline">
       Channel: <b>AM</b> &middot; Speaker: <b>AM</b> &middot; <b>2026-12-20</b>
-      <div class="stats-line">6 threads · half the capital in TLT and the volatility view · the AI bottleneck moves to energy · OpenAI's IPO and the Oracle position · Ethereum over everything else in crypto · chart calls on AI and growth names · space, politics and the Democratic Senate &middot; <a href="" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · half the capital in TLT and the volatility view · the AI bottleneck moves to energy · OpenAI's IPO and the Oracle position · Ethereum over everything else in crypto · chart calls on AI and growth names · space, politics and the Democratic Senate</span></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="tlt-volatility">
+<section class="theme fold" id="tlt-volatility">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Defensive core</span>
     <span class="theme-status">OWNS TLT — PULLBACK POSSIBLE</span><span class="ttag">finance</span><span class="ttag">macro-rates</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The bond position pays cash flow and funds rebalancing, which matters because volatility has fallen fast enough to snap back.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span><b>TLT</b> is there for cash flow and growth with less pain. If anything falls, AM can rebalance out of it.</li><li><span class="dot" style="background:#8a6918;"></span>Volatility dropped very hard in just five days, which can lead to a pullback useful for new purchases by anyone with cash left. Spring may or may not bring a new low.</li><li><span class="dot" style="background:#8a6918;"></span>At <b>VIX 14</b> AM will urge followers to adjust their portfolios. That isn't a call to sell everything: anyone who felt bad during the last drop should resize while the market is up, because it's cyclical.</li><li><span class="dot" style="background:#8a6918;"></span>The S&amp;P 500 rose very fast into a high zone that rejected it once. A direct break could run hard before a pause; AM also wants to see distribution volume.</li><li><span class="dot" style="background:#8a6918;"></span>Tech can still spike higher. The Russell 2000 and speculative companies lag, and catching up would help balance; the Dow looks fine. A dollar that breaks up, falls back into its range and then drops would be excellent for stocks.</li><li><span class="dot" style="background:#8a6918;"></span>Know why you own each company before you buy it, and avoid large positions in a single name.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>TLT</b> is there for cash flow and growth with less pain. If anything falls, AM can rebalance out of it.</li><li><span class="dot" style="background:#8a6918;"></span>Volatility dropped very hard in just five days, which can lead to a pullback useful for new purchases by anyone with cash left. Spring may or may not bring a new low.</li><li><span class="dot" style="background:#8a6918;"></span>At <b>VIX 14</b> AM will urge followers to adjust their portfolios. That isn't a call to sell everything: anyone who felt bad during the last drop should resize while the market is up, because it's cyclical.</li><li><span class="dot" style="background:#8a6918;"></span>The S&amp;P 500 rose very fast into a high zone that rejected it once. A direct break could run hard before a pause; AM also wants to see distribution volume.</li><li><span class="dot" style="background:#8a6918;"></span>Tech can still spike higher. The Russell 2000 and speculative companies lag, and catching up would help balance; the Dow looks fine. A dollar that breaks up, falls back into its range and then drops would be excellent for stocks.</li><li><span class="dot" style="background:#8a6918;"></span>Know why you own each company before you buy it, and avoid large positions in a single name.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Sunt agresiv intr-o parte pentru ca am siguranta ca, oricat s-ar intampla, ma pot rebalansa din TLT.&#8221;<cite>— AM</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>TLT<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Half of the capital; cash flow, growth potential and a source of funds for rebalancing.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">AM says plainly that nobody can know what the market does; the spring low is framed as a maybe.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="energy-bottleneck">
+<section class="theme fold" id="energy-bottleneck">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">OWNS VISTRA — PHASE TWO OF AI</span><span class="ttag">energy</span><span class="ttag">ai-infra</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Chips have stabilized and compute has become more predictable; phase two depends on solving power, and large contracts show it is being solved.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>AI development can continue only if the energy problem is solved. AM points to big contracts involving <b>Meta, Amazon, Google, Microsoft and NextEra</b> as proof of progress.</li><li><span class="dot" style="background:#3f6b2e;"></span>Constellation Energy and Vistra are already selling their capacity.</li><li><span class="dot" style="background:#3f6b2e;"></span>AM decided to hold a healthy proportion of <b>Vistra</b>: its Texas location, where most data centers are being built, favors it. It fell sharply in autumn on political changes in Texas.</li><li><span class="dot" style="background:#3f6b2e;"></span>On the chart, Vistra is being accepted in its zone; confirmation would open the upper zones.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bloom Energy's contract with SpaceX revived interest that had faded. Vertiv and other components are also of interest.</li><li><span class="dot" style="background:#3f6b2e;"></span>The method is to look for an asymmetric bet, study competitors for a fast disruptor and prefer companies the market <b>depends on</b>.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 5 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>AI development can continue only if the energy problem is solved. AM points to big contracts involving <b>Meta, Amazon, Google, Microsoft and NextEra</b> as proof of progress.</li><li><span class="dot" style="background:#3f6b2e;"></span>Constellation Energy and Vistra are already selling their capacity.</li><li><span class="dot" style="background:#3f6b2e;"></span>AM decided to hold a healthy proportion of <b>Vistra</b>: its Texas location, where most data centers are being built, favors it. It fell sharply in autumn on political changes in Texas.</li><li><span class="dot" style="background:#3f6b2e;"></span>On the chart, Vistra is being accepted in its zone; confirmation would open the upper zones.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bloom Energy's contract with SpaceX revived interest that had faded. Vertiv and other components are also of interest.</li><li><span class="dot" style="background:#3f6b2e;"></span>The method is to look for an asymmetric bet, study competitors for a fast disruptor and prefer companies the market <b>depends on</b>.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Eu consider ca bottleneck-ul s-a mutat din zona de cipuri in zona de energie.&#8221;<cite>— AM</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Vistra (VST)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Healthy portfolio share; Texas location near data-center growth.</span></div><div class="namechip"><b>Constellation (CEG)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Already selling its capacity.</span></div><div class="namechip"><b>Bloom Energy (BE)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>SpaceX contract revived interest.</span></div><div class="namechip"><b>Vertiv (VRT)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Of interest as part of the power and components theme.</span></div><div class="namechip"><b>NextEra (NEE)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named among the large energy contracts.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">AM holds Vistra. Part of the case came from a friend's analysis of a political combination around Bridgewater and energy, whose details aren't given.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="openai-oracle">
+<section class="theme fold" id="openai-oracle">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Owns</span>
     <span class="theme-status">OWNS ORACLE — ABOUT 10% OF PORTFOLIO</span><span class="ttag">ai-infra</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Strong new OpenAI releases made AM revisit the belief that AGI was far away, and a 2027 listing could reignite the AI wave.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The press narrative says SoftBank could go bankrupt because of OpenAI. AM's reminder: <b>Masayoshi Son</b> has fallen more than 90% at least twice and recovered each time with concentrated bets.</li><li><span class="dot" style="background:#3f6b2e;"></span>After Anthropic's Claude launches, OpenAI had gone a long time without a major release, then shipped several strong ones. That shifted AM's view.</li><li><span class="dot" style="background:#3f6b2e;"></span>AM expects OpenAI to list around <b>summer 2027</b>. The IPO could restart the wave the company began, and Oracle benefits directly.</li><li><span class="dot" style="background:#3f6b2e;"></span>Oracle is accumulating, has jumped above AM's reference zone after serious capitulation volume and could reach the 200 zone.</li><li><span class="dot" style="background:#3f6b2e;"></span>Combined exposure is about <b>10%</b> of the portfolio in shares and options: roughly eight puts sold and closed at a 50-60% profit on the premium, and eight calls bought about 50% cheaper.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The press narrative says SoftBank could go bankrupt because of OpenAI. AM's reminder: <b>Masayoshi Son</b> has fallen more than 90% at least twice and recovered each time with concentrated bets.</li><li><span class="dot" style="background:#3f6b2e;"></span>After Anthropic's Claude launches, OpenAI had gone a long time without a major release, then shipped several strong ones. That shifted AM's view.</li><li><span class="dot" style="background:#3f6b2e;"></span>AM expects OpenAI to list around <b>summer 2027</b>. The IPO could restart the wave the company began, and Oracle benefits directly.</li><li><span class="dot" style="background:#3f6b2e;"></span>Oracle is accumulating, has jumped above AM's reference zone after serious capitulation volume and could reach the 200 zone.</li><li><span class="dot" style="background:#3f6b2e;"></span>Combined exposure is about <b>10%</b> of the portfolio in shares and options: roughly eight puts sold and closed at a 50-60% profit on the premium, and eight calls bought about 50% cheaper.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Pana atunci credeam ca AGI e departe, iar acum e momentul sa reanalizez.&#8221;<cite>— AM</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Oracle (ORCL)<span class="stance" style="background:#3f6b2e;">OWNS · High · 2027</span></b><span>About 10% combined exposure in shares and options; could reach the 200 zone.</span></div><div class="namechip"><b>OpenAI<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium · summer 2027</span></b><span>Strong recent releases; IPO expected around summer 2027.</span></div><div class="namechip"><b>SoftBank<span class="stance" style="background:#8a6918;">UNCERTAIN · Low</span></b><span>Bankruptcy narrative tied to OpenAI, set against Son's record of recoveries.</span></div><div class="namechip"><b>Anthropic (ANT)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Its Claude launches were the bar OpenAI had to answer.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Oracle is AM's own position, and part of it is in options; AM warns against copying that without understanding them.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="crypto">
+<section class="theme fold" id="crypto">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">ACCUMULATING ETH — NO BITCOIN YET</span><span class="ttag">crypto</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Bitcoin and Ethereum have proven themselves over time; AM is building Ethereum while doubting that crypto's present low will hold.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>AM holds about 73 Ethereum (the figure is unclear in the text) and wants 100. Bitcoin holdings are zero, with a goal of <b>one to three</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Ethereum came out low risk in every scenario of AM's quantum-computing research and has held up better than Bitcoin.</li><li><span class="dot" style="background:#8a6918;"></span>Solana is now going through the <b>test of time</b>; AM gives neither it nor Arbitrum the same weight as Ethereum and Bitcoin.</li><li><span class="dot" style="background:#8a6918;"></span>BitMine was bought in tranches because AM expected it to break lower. A recovery points to the 18 zone; it approved a buyback and has a different model from MicroStrategy.</li><li><span class="dot" style="background:#8a6918;"></span>For equity exposure AM would consider Robinhood, SoFi, Circle, Coinbase, BitMine or Bitcoin ETFs, but not MicroStrategy.</li><li><span class="dot" style="background:#8a6918;"></span>Long-term view: much of <b>real estate</b> will trade in crypto because transfers are easier and fees lower, and Ethereum could be the infrastructure.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 7 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>AM holds about 73 Ethereum (the figure is unclear in the text) and wants 100. Bitcoin holdings are zero, with a goal of <b>one to three</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Ethereum came out low risk in every scenario of AM's quantum-computing research and has held up better than Bitcoin.</li><li><span class="dot" style="background:#8a6918;"></span>Solana is now going through the <b>test of time</b>; AM gives neither it nor Arbitrum the same weight as Ethereum and Bitcoin.</li><li><span class="dot" style="background:#8a6918;"></span>BitMine was bought in tranches because AM expected it to break lower. A recovery points to the 18 zone; it approved a buyback and has a different model from MicroStrategy.</li><li><span class="dot" style="background:#8a6918;"></span>For equity exposure AM would consider Robinhood, SoFi, Circle, Coinbase, BitMine or Bitcoin ETFs, but not MicroStrategy.</li><li><span class="dot" style="background:#8a6918;"></span>Long-term view: much of <b>real estate</b> will trade in crypto because transfers are easier and fees lower, and Ethereum could be the infrastructure.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Crypto incearca o acumulare, dar probabilitatea ca acest minim sa tina este mica in ochii mei&#8221;<cite>— AM</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Ethereum (ETH)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High · long term</span></b><span>About 73 held, aiming for 100; preferred crypto and possible real-estate infrastructure.</span></div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#8a6918;">WATCHING · Medium · long term</span></b><span>None held now; wants one to three.</span></div><div class="namechip"><b>BitMine Immersion (BMNR)<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>Added in tranches; a recovery points to the 18 zone.</span></div><div class="namechip"><b>Solana (SOL)<span class="stance" style="background:#8a6918;">UNCERTAIN · Low</span></b><span>Still going through the test of time.</span></div><div class="namechip"><b>Arbitrum (ARB)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Not given the same importance as Ethereum and Bitcoin.</span></div><div class="namechip"><b>MicroStrategy (MSTR)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Medium</span></b><span>Explicitly left out of the equity routes to crypto.</span></div><div class="namechip"><b>Circle (CRCL), Coinbase (COIN), SoFi (SOFI)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Listed as possible equity exposure to crypto.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Two views sit side by side: this low probably doesn't hold, yet crypto is much more likely to be nearer its bottom than its top. AM also holds Ethereum and BitMine.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="chart-calls">
+<section class="theme fold" id="chart-calls">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Developing</span>
     <span class="theme-status">WATCH — BREAKOUTS AND PULLBACKS</span><span class="ttag">ai-infra</span><span class="ttag">semis</span><span class="ttag">software</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Several growth names look like they are accumulating or rebounding, and AM owns up to selling Meta and AppLovin.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>AMD shows a familiar pattern of news gap, pullback to the gap and explosion, and could go above its <b>all-time high</b>. Palantir's earnings zone was a buying moment.</li><li><span class="dot" style="background:#65695f;"></span><b>Nebius</b> won the community's deep-dive vote with 53% of 1,300 votes. Its 2027 growth estimates are aggressive and come with high capex and negative free cash flow. If the wave continues, AM thinks it breaks its record.</li><li><span class="dot" style="background:#65695f;"></span>AM doesn't own Nebius but is considering longer-dated options while implied volatility is low, risking a few thousand dollars rather than 20,000-50,000.</li><li><span class="dot" style="background:#65695f;"></span>Meta was a good sale overall, though with an acknowledged mistake; a breakout would bring regret, but the decision stands. Selling <b>AppLovin</b> was a bad decision.</li><li><span class="dot" style="background:#65695f;"></span>Robinhood has had about 10 negative weeks and needs major crypto euphoria to clear its zone; February could get complicated. Google diluted shareholders, and a small recovery is likely if its zone holds.</li><li><span class="dot" style="background:#65695f;"></span>Cloudflare is back at a record a week after AM said it would fall; the thesis remains growing <b>cyberattacks</b>. CoreWeave is back near its IPO price.</li><li><span class="dot" style="background:#65695f;"></span>IREN lags Rocket Lab and Nebius with more risk, though capitulation volume may mark a local bottom. An unnamed position could return toward <b>$6 </b>on a double bottom if it doesn't dilute.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 10 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>AMD shows a familiar pattern of news gap, pullback to the gap and explosion, and could go above its <b>all-time high</b>. Palantir's earnings zone was a buying moment.</li><li><span class="dot" style="background:#65695f;"></span><b>Nebius</b> won the community's deep-dive vote with 53% of 1,300 votes. Its 2027 growth estimates are aggressive and come with high capex and negative free cash flow. If the wave continues, AM thinks it breaks its record.</li><li><span class="dot" style="background:#65695f;"></span>AM doesn't own Nebius but is considering longer-dated options while implied volatility is low, risking a few thousand dollars rather than 20,000-50,000.</li><li><span class="dot" style="background:#65695f;"></span>Meta was a good sale overall, though with an acknowledged mistake; a breakout would bring regret, but the decision stands. Selling <b>AppLovin</b> was a bad decision.</li><li><span class="dot" style="background:#65695f;"></span>Robinhood has had about 10 negative weeks and needs major crypto euphoria to clear its zone; February could get complicated. Google diluted shareholders, and a small recovery is likely if its zone holds.</li><li><span class="dot" style="background:#65695f;"></span>Cloudflare is back at a record a week after AM said it would fall; the thesis remains growing <b>cyberattacks</b>. CoreWeave is back near its IPO price.</li><li><span class="dot" style="background:#65695f;"></span>IREN lags Rocket Lab and Nebius with more risk, though capitulation volume may mark a local bottom. An unnamed position could return toward <b>$6 </b>on a double bottom if it doesn't dilute.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;cand accelerezi agresiv, nu poti avea si profitabilitate mare.&#8221;<cite>— AM</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nebius (NBIS)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>Not owned; may buy long-dated options, sees a possible record high.</span></div><div class="namechip"><b>AMD (AMD)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Gap-and-pullback pattern; could pass its all-time high.</span></div><div class="namechip"><b>Palantir (PLTR)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>The post-earnings zone was a buying moment.</span></div><div class="namechip"><b>Meta (META)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Sold; a good exit overall that AM is sticking with.</span></div><div class="namechip"><b>AppLovin (APP)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Sold, and regretted.</span></div><div class="namechip"><b>Robinhood (HOOD)<span class="stance" style="background:#8a6918;">WATCHING · Low · February 2027</span></b><span>About 10 negative weeks; needs crypto euphoria.</span></div><div class="namechip"><b>Alphabet (GOOGL)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Diluted; small recovery if its zone holds.</span></div><div class="namechip"><b>Cloudflare (NET)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>At a record; backed by growing cyberattacks.</span></div><div class="namechip"><b>CoreWeave (CRWV)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Back near its IPO price.</span></div><div class="namechip"><b>IREN (IREN)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Lagging and riskier; possible local bottom.</span></div></div>
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="space-politics">
+<section class="theme fold" id="space-politics">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Speculative</span>
     <span class="theme-status">WATCH — DEMOCRATIC SENATE THEMES</span><span class="ttag">space</span><span class="ttag">policy</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">AM is constructive on the space charts and wants to look for companies that a Senate shift toward the Democrats would favor.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Rocket Lab pulled back after a new <b>$6-7 billion</b> acquisition paid entirely in stock, with the target's name unclear in the text. Its technology is strong and the recovery was quick; AM doesn't own it.</li><li><span class="dot" style="background:#65695f;"></span>SpaceX is interesting if it holds above its zone. Tesla is back toward 400 after a large gap, with talk again of the merger <b>Elon Musk</b> wants.</li><li><span class="dot" style="background:#65695f;"></span>AM's feeling is that the Senate is shifting toward the <b>Democrats</b>, which points to themes backed by government spending. Netflix is singled out.</li><li><span class="dot" style="background:#65695f;"></span>Many fear regulation, including in crypto and AI. AM is preparing an analysis of companies that donated to Democratic organizations.</li><li><span class="dot" style="background:#65695f;"></span>One example is EOS: good contracts and a small market cap, but AM doesn't want a large position.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 4 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Rocket Lab pulled back after a new <b>$6-7 billion</b> acquisition paid entirely in stock, with the target's name unclear in the text. Its technology is strong and the recovery was quick; AM doesn't own it.</li><li><span class="dot" style="background:#65695f;"></span>SpaceX is interesting if it holds above its zone. Tesla is back toward 400 after a large gap, with talk again of the merger <b>Elon Musk</b> wants.</li><li><span class="dot" style="background:#65695f;"></span>AM's feeling is that the Senate is shifting toward the <b>Democrats</b>, which points to themes backed by government spending. Netflix is singled out.</li><li><span class="dot" style="background:#65695f;"></span>Many fear regulation, including in crypto and AI. AM is preparing an analysis of companies that donated to Democratic organizations.</li><li><span class="dot" style="background:#65695f;"></span>One example is EOS: good contracts and a small market cap, but AM doesn't want a large position.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;Sentimentul meu este ca Senatul se schimba in favoarea democratilor.&#8221;<cite>— AM</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Rocket Lab (RKLB)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Not owned; strong technology and a quick recovery after the acquisition pullback.</span></div><div class="namechip"><b>SpaceX (SPCX)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Interesting if it holds its zone.</span></div><div class="namechip"><b>Tesla (TSLA)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Back toward 400 with merger talk.</span></div><div class="namechip"><b>Netflix (NFLX)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Singled out among politically favored themes.</span></div></div>
       
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>AM:</b> OpenAI goes public around summer 2027. <span class="cmeta">IPO · listed · 2027-08</span> <span class="tag">OpenAI</span></div><div class="ritem"><b>AM:</b> Oracle could reach the 200 zone. <span class="cmeta">ORCL price · ~200</span> <span class="tag">Oracle (ORCL)</span></div><div class="ritem"><b>AM:</b> A BitMine recovery would lead toward the 18 zone. <span class="cmeta">BMNR price · ~18</span> <i>if if it recovers</i> <span class="tag">BitMine Immersion (BMNR)</span></div><div class="ritem"><b>AM:</b> AMD can go above its all-time high. <span class="cmeta">AMD price · above all-time high</span> <span class="tag">AMD (AMD)</span></div><div class="ritem"><b>AM:</b> Nebius breaks above its all-time high. <span class="cmeta">NBIS price · above all-time high</span> <i>if if the wave doesn't stop</i> <span class="tag">Nebius (NBIS)</span></div><div class="ritem"><b>AM:</b> AM will urge followers to adjust portfolios when the VIX reaches 14. <span class="cmeta">VIX · 14</span></div><div class="ritem"><b>AM:</b> The market could make a new low in spring 2027, or not. <span class="cmeta">market low · new low possible · 2027-05</span></div><div class="ritem"><b>AM:</b> Things may get complicated for Robinhood in February 2027. <span class="cmeta">HOOD price · at risk · 2027-02</span> <i>if without major crypto euphoria</i> <span class="tag">Robinhood (HOOD)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Bloom Energy (BE)</b> <span class="rel">supplies</span> <b>SpaceX (SPCX)</b> &mdash; contract that revived interest in Bloom</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Bloom Energy (BE)</b> <span class="rel">supplies</span> <b>SpaceX (SPCX)</b> &mdash; contract that revived interest in Bloom</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🇸🇬</div><div><div class="title">In Singapore last summer, bankers, traders and crypto people on stage all agreed on crypto's direction. AM took that unanimity as a reason to look the other way. <span class="tag">Sentiment</span></div></div></div><div class="irow"><div class="ic">📰</div><div><div class="title">Outside views referenced: a friend's political and energy analysis around Bridgewater, and Valentin's comparison of an unnamed position with Palantir. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>TLT</b> &mdash; An ETF holding long-dated US Treasury bonds; it pays income and rises when long-term yields fall.</div><div><b>Asymmetric bet</b> &mdash; A position whose possible gain is much larger than its possible loss.</div><div><b>Capitulation volume</b> &mdash; Very heavy trading as holders give up and sell, often seen near a low.</div><div><b>Implied volatility</b> &mdash; The future price swing priced into options; when it is low, options cost less.</div><div><b>Double bottom</b> &mdash; A chart pattern where price tests the same low twice before rising.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>TLT</b> &mdash; An ETF holding long-dated US Treasury bonds; it pays income and rises when long-term yields fall.</div><div><b>Asymmetric bet</b> &mdash; A position whose possible gain is much larger than its possible loss.</div><div><b>Capitulation volume</b> &mdash; Very heavy trading as holders give up and sell, often seen near a low.</div><div><b>Implied volatility</b> &mdash; The future price swing priced into options; when it is low, options cost less.</div><div><b>Double bottom</b> &mdash; A chart pattern where price tests the same low twice before rising.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

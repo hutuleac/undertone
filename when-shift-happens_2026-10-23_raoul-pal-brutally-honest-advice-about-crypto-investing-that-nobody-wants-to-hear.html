@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Raoul Pal: Brutally Honest Advice About Crypto Investing (that nobody wants to hear)</h1>
     <div class="byline">
       Channel: <b>When Shift Happens</b> &middot; Speaker: <b>Raoul Pal (Real Vision), host</b> &middot; <b>2026-10-23</b>
-      <div class="stats-line">3 threads · responsibility for copy-traders · expect 50% drawdowns · the few layer-ones that matter &middot; <a href="https://www.youtube.com/watch?v=5kzElDGNZXY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">3 threads · responsibility for copy-traders · expect 50% drawdowns · the few layer-ones that matter &middot; </span><a href="https://www.youtube.com/watch?v=5kzElDGNZXY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="copy-trade-responsibility">
+<section class="theme fold" id="copy-trade-responsibility">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">FOLLOWERS BOUGHT LATER</span><span class="ttag">crypto</span><span class="ttag">finance</span><span class="ttag">mindset</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Pal says his Sui weighting was his choice given his income and risk, and that copying a trade without the thesis is what hurts people.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>The host recalls Pal saying on an earlier episode that he was massively overweight Sui at more than <b>70%</b>; Pal now says he can't tell people percentages because they copy without doing the work.</li><li><span class="dot" style="background:#8a6918;"></span>He cites income, industry knowledge and risk tolerance as why his sizing doesn't transfer: if it fails he is 'still absolutely fine'.</li><li><span class="dot" style="background:#8a6918;"></span>Followers who bought much later feel burned; Pal says he feels responsible, that his thesis is yet to be proven and needs a full up cycle first.</li><li><span class="dot" style="background:#8a6918;"></span>His fix: add into weakness. Buying at 70, 75, 80 cents lowers the average entry, so the original entry level matters less over time.</li><li><span class="dot" style="background:#8a6918;"></span>He says he published a 'don't mess this up' thesis, even NFTs and t-shirts of it, but people bought the high anyway; he adds that he isn't telling anyone to buy.</li><li><span class="dot" style="background:#8a6918;"></span>The host says that since Celsius and FTX he doesn't advise anyone to buy crypto; Pal answers with 'here's what I'm doing, but I don't think you should do it'.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>The host recalls Pal saying on an earlier episode that he was massively overweight Sui at more than <b>70%</b>; Pal now says he can't tell people percentages because they copy without doing the work.</li><li><span class="dot" style="background:#8a6918;"></span>He cites income, industry knowledge and risk tolerance as why his sizing doesn't transfer: if it fails he is 'still absolutely fine'.</li><li><span class="dot" style="background:#8a6918;"></span>Followers who bought much later feel burned; Pal says he feels responsible, that his thesis is yet to be proven and needs a full up cycle first.</li><li><span class="dot" style="background:#8a6918;"></span>His fix: add into weakness. Buying at 70, 75, 80 cents lowers the average entry, so the original entry level matters less over time.</li><li><span class="dot" style="background:#8a6918;"></span>He says he published a 'don't mess this up' thesis, even NFTs and t-shirts of it, but people bought the high anyway; he adds that he isn't telling anyone to buy.</li><li><span class="dot" style="background:#8a6918;"></span>The host says that since Celsius and FTX he doesn't advise anyone to buy crypto; Pal answers with 'here's what I'm doing, but I don't think you should do it'.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Sui (SUI)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Pal's large position; still comfortable but won't discuss sizing</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Pal co-founded Real Vision, which is building copy trading in, and he holds the position he discusses.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="expect-drawdowns">
+<section class="theme fold" id="expect-drawdowns">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Principle</span>
     <span class="theme-status">VOLATILITY</span><span class="ttag">crypto</span><span class="ttag">mindset</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Newcomers should accept that the day they buy is rarely the low and that large drawdowns happen even in winning trades.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Host: newcomers will probably be down at least <b>50%</b> at some point, and each new position probably will be too, even if it rises first.</li><li><span class="dot" style="background:#8a6918;"></span>Pal: nobody knows when it comes, today or in a year; his 'don't mess this up' thesis said to expect <b>35%</b> pullbacks in Bitcoin alone, and about 70% further down the risk curve.</li><li><span class="dot" style="background:#8a6918;"></span>History: Solana fell <b>80%</b> in 2020 mid-bull run, and Ethereum did the same in 2017; these fell 50-70% and still ended up around 50x.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 points · 3 names</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Host: newcomers will probably be down at least <b>50%</b> at some point, and each new position probably will be too, even if it rises first.</li><li><span class="dot" style="background:#8a6918;"></span>Pal: nobody knows when it comes, today or in a year; his 'don't mess this up' thesis said to expect <b>35%</b> pullbacks in Bitcoin alone, and about 70% further down the risk curve.</li><li><span class="dot" style="background:#8a6918;"></span>History: Solana fell <b>80%</b> in 2020 mid-bull run, and Ethereum did the same in 2017; these fell 50-70% and still ended up around 50x.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Solana (SOL)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Fell 80% mid-bull in 2020 before multiplying</span></div><div class="namechip"><b>Ethereum (ETH)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Fell similarly in 2017 and ended up 50x</span></div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Expect 35% pullbacks</span></div></div>
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="few-layer-ones">
+<section class="theme fold" id="few-layer-ones">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">LAYER-ONE THESIS</span><span class="ttag">crypto</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Pal sees very few layer-ones with adoption and a technology stack different from Solana or Ethereum, and Sui is the only one he sees joining the top three.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Thesis: three to five layer-ones become systemically important and capture <b>80%</b> of the entire market for block space.</li><li><span class="dot" style="background:#3f6b2e;"></span>He sees no other chain besides Sui that can get into the top three, alongside Solana and Ethereum.</li><li><span class="dot" style="background:#3f6b2e;"></span>NEAR is built for a different purpose; Avalanche is a possibility he can see.</li><li><span class="dot" style="background:#3f6b2e;"></span>Because so few qualify, he thinks you can build a basket and assume a couple don't work out.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Thesis: three to five layer-ones become systemically important and capture <b>80%</b> of the entire market for block space.</li><li><span class="dot" style="background:#3f6b2e;"></span>He sees no other chain besides Sui that can get into the top three, alongside Solana and Ethereum.</li><li><span class="dot" style="background:#3f6b2e;"></span>NEAR is built for a different purpose; Avalanche is a possibility he can see.</li><li><span class="dot" style="background:#3f6b2e;"></span>Because so few qualify, he thinks you can build a basket and assume a couple don't work out.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I don't see another one outside of Sui that can get into the top three.&#8221;<cite>— Raoul Pal</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Avalanche (AVAX)<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Pal can see possibility there</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Pal holds Sui and co-founded Real Vision, which publishes crypto research.</div></div>
@@ -240,6 +276,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -249,12 +286,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Pal's earlier podcast appearance and his 'don't mess this up' thesis (published with NFTs and t-shirts); no outside publications named <span class="tag">Sources</span></div></div></div><div class="irow"><div class="ic">📣</div><div><div class="title">Real Vision plans to build copy trading in, aiming for discussion of thesis and why rather than blind copying <span class="tag">Product</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Block space</b> &mdash; The capacity of a blockchain to process transactions, which layer-ones compete to sell.</div><div><b>Layer-one</b> &mdash; A base blockchain such as Ethereum, Solana or Sui, as opposed to apps or networks built on top.</div><div><b>Copy trading</b> &mdash; Mirroring another investor's trades, entry and size without doing your own analysis.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Block space</b> &mdash; The capacity of a blockchain to process transactions, which layer-ones compete to sell.</div><div><b>Layer-one</b> &mdash; A base blockchain such as Ethereum, Solana or Sui, as opposed to apps or networks built on top.</div><div><b>Copy trading</b> &mdash; Mirroring another investor's trades, entry and size without doing your own analysis.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

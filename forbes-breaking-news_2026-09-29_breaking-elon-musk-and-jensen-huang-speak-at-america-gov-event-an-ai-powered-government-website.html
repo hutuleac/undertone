@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>BREAKING: Elon Musk And Jensen Huang Speak At America.Gov Event, An AI-Powered Government Website</h1>
     <div class="byline">
       Channel: <b>Forbes Breaking News</b> &middot; Speaker: <b>Elon Musk (SpaceX/Tesla/xAI), Jensen Huang (Nvidia), Tom Brown (Anthropic co-founder), moderator (unnamed government host)</b> &middot; <b>2026-09-29</b>
-      <div class="stats-line">5 threads · power as the GDP lever · orbital compute &amp; Starship · 'SI factories' reindustrialize · agent containment &amp; the joint safety declaration · Opus 5.5 for ordinary Americans &middot; <a href="https://www.youtube.com/watch?v=Gf-KssYwepc" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · power as the GDP lever · orbital compute &amp; Starship · 'SI factories' reindustrialize · agent containment &amp; the joint safety declaration · Opus 5.5 for ordinary Americans &middot; </span><a href="https://www.youtube.com/watch?v=Gf-KssYwepc" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="power-equals-gdp">
+<section class="theme fold" id="power-equals-gdp">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">THESIS — 1% MORE POWER ≈ 1% MORE GDP</span><span class="ttag">energy</span><span class="ttag">ai-infra</span><span class="ttag">geopolitics</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Both CEOs put energy at the base of the stack. The US wins on chips, algorithms and software but has to scale power generation and fabs to keep up with China.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Jensen: superintelligence reinvents every layer of the computing stack, and generative computing runs on energy first, then land, power and shell, then chips, algorithms and apps. The US is world-class in chip design and algorithms, so the job is enabling power delivery.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen credits <b>Trump's pro-energy stance</b>: without it 'it would have been impossible' to build the data centers.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon: 'we're winning on software… anything intellectual or digital', but China has about 3x US electricity production. The long-term challenge is power plus enough logic and memory fab capacity in the US 'or a safe region'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon's math: US average consumption is ~500 GW, so 5 GW of steady-state supply is <b>1%</b> more power, which he says maps to ~1% more GDP because intelligence per watt keeps rising (better GPUs, better algorithms).</li><li><span class="dot" style="background:#3f6b2e;"></span>Moderator: SpaceX's publicly discussed 10 GW would be ~<b>25%</b> of all US power additions, with rocket engineers helping build turbines. Elon: that's ~2% of GDP 'with the Rubin'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen's version: 1% of US GDP is ~$300B, so 5 GW ≈ $300B, or roughly <b>$60B per gigawatt</b> per year (his first guess was $40-50B).</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Jensen: superintelligence reinvents every layer of the computing stack, and generative computing runs on energy first, then land, power and shell, then chips, algorithms and apps. The US is world-class in chip design and algorithms, so the job is enabling power delivery.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen credits <b>Trump's pro-energy stance</b>: without it 'it would have been impossible' to build the data centers.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon: 'we're winning on software… anything intellectual or digital', but China has about 3x US electricity production. The long-term challenge is power plus enough logic and memory fab capacity in the US 'or a safe region'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon's math: US average consumption is ~500 GW, so 5 GW of steady-state supply is <b>1%</b> more power, which he says maps to ~1% more GDP because intelligence per watt keeps rising (better GPUs, better algorithms).</li><li><span class="dot" style="background:#3f6b2e;"></span>Moderator: SpaceX's publicly discussed 10 GW would be ~<b>25%</b> of all US power additions, with rocket engineers helping build turbines. Elon: that's ~2% of GDP 'with the Rubin'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen's version: 1% of US GDP is ~$300B, so 5 GW ≈ $300B, or roughly <b>$60B per gigawatt</b> per year (his first guess was $40-50B).</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I would bet anyone that 1% increase in power usage corresponds to roughly 1% increase in GDP.&#8221;<cite>— Elon Musk</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Jensen: rising compute per watt is what turns each GW into ~$60B a year of output; Rubin cited for the 10 GW math.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Both speakers sell into this math: Jensen supplies the GPUs whose output per watt drives the $/GW figure, and Elon is building the 10 GW. The GDP-per-watt ratio was worked out live on stage.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="orbital-compute-starship">
+<section class="theme fold" id="orbital-compute-starship">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">STARSHIP FIRST ORBIT — STARLINK V3 DEPLOYED</span><span class="ttag">space</span><span class="ttag">energy</span><span class="ttag">ai-infra</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Elon argues space unlocks far more energy than the ground, and that high returns on AI compute already justify today's launch costs.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>SpaceX with Tesla aims for <b>200 GW of solar production a year</b>. In space panels get nameplate output or better, versus 1/5 to 1/8 on the ground plus 'enormous batteries', because 'it's essentially always sunny in space'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Orbital compute 'is going to be a very big deal'. Google is about to send TPUs up, and an H100 went into orbit last year. Jensen: 'Putting Nvidia computing in space is the best way to get there.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Launch costs are still high, but compute returns are so good that orbit is 'quite affordable… this is the perfect time to do it'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Monday's flight took Starship to orbit for the first time and deployed <b>Starlink V3</b> satellites with a 737-sized wingspan, the largest payload to orbit since Skylab. Elon expects a weekly or twice-weekly cadence next year.</li><li><span class="dot" style="background:#3f6b2e;"></span>Starship's job list: ~1 million tons to the Moon or Mars for a self-growing city, plus 'at least a few hundred gigawatts a year' of AI compute. 200 GW a year would be a <b>40%</b> annual jump in US energy use, and 'it might end up being a terawatt one day'.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>SpaceX with Tesla aims for <b>200 GW of solar production a year</b>. In space panels get nameplate output or better, versus 1/5 to 1/8 on the ground plus 'enormous batteries', because 'it's essentially always sunny in space'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Orbital compute 'is going to be a very big deal'. Google is about to send TPUs up, and an H100 went into orbit last year. Jensen: 'Putting Nvidia computing in space is the best way to get there.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Launch costs are still high, but compute returns are so good that orbit is 'quite affordable… this is the perfect time to do it'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Monday's flight took Starship to orbit for the first time and deployed <b>Starlink V3</b> satellites with a 737-sized wingspan, the largest payload to orbit since Skylab. Elon expects a weekly or twice-weekly cadence next year.</li><li><span class="dot" style="background:#3f6b2e;"></span>Starship's job list: ~1 million tons to the Moon or Mars for a self-growing city, plus 'at least a few hundred gigawatts a year' of AI compute. 200 GW a year would be a <b>40%</b> annual jump in US energy use, and 'it might end up being a terawatt one day'.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It's essentially always sunny in space.&#8221;<cite>— Elon Musk</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>SpaceX<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · weekly launches in 2027</span></b><span>First orbital Starship flight carried Starlink V3; weekly cadence targeted next year; launch vehicle for hundreds of GW a year of orbital compute.</span></div><div class="namechip"><b>Tesla (TSLA)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Partner with SpaceX on a 200 GW/year solar production target.</span></div><div class="namechip"><b>Alphabet (GOOGL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Sending TPUs into orbit; Elon: 'Google agrees' on orbital compute.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Every figure here is Elon's own target for his own companies (SpaceX, Tesla), stated at a promotional government event.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="si-factories-jobs">
+<section class="theme fold" id="si-factories-jobs">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">10-20 GW/YEAR BUILDOUT — ~1M JOBS</span><span class="ttag">ai-infra</span><span class="ttag">energy</span><span class="ttag">career</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Jensen renames data centers 'superintelligence factories' and pitches them as the first real US re-industrialization in 50 years, and Elon says xAI's host region now has more jobs than people.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Jensen: they're not data centers but <b>SI factories</b>, because they produce economic value instead of storing data. Each one is a power plant, computing, networking and cooling in one complex system.</li><li><span class="dot" style="background:#3f6b2e;"></span>The US is building 10-20 GW a year, which Jensen estimates creates ~1 million jobs in power plants, construction, cooling and pipe-fitting. That's 'the first time in 50 years we are re-industrializing the United States'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen wants an economy 'that includes white collar jobs and blue collar jobs'. The industry must do better partnering with communities as data centers arrive 'so quickly'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon on <b>Colossus</b> and Macrohard: the region went from unemployment to a job shortage, 'there's more jobs than there are people', and xAI 'might have doubled their tax budget'. It offers half-price Starlink and is building a $250M water recycling plant.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen: for the first time, market forces fund sustainable energy (fusion, fission, small and large reactors, battery storage) without government subsidies.</li><li><span class="dot" style="background:#3f6b2e;"></span>The moderator credits the two with 'more than <b>$5T</b>' of 401(k) wealth. Elon: 'Jensen's done five trillion by himself.' Jensen: 'around three and a half'.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Jensen: they're not data centers but <b>SI factories</b>, because they produce economic value instead of storing data. Each one is a power plant, computing, networking and cooling in one complex system.</li><li><span class="dot" style="background:#3f6b2e;"></span>The US is building 10-20 GW a year, which Jensen estimates creates ~1 million jobs in power plants, construction, cooling and pipe-fitting. That's 'the first time in 50 years we are re-industrializing the United States'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen wants an economy 'that includes white collar jobs and blue collar jobs'. The industry must do better partnering with communities as data centers arrive 'so quickly'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon on <b>Colossus</b> and Macrohard: the region went from unemployment to a job shortage, 'there's more jobs than there are people', and xAI 'might have doubled their tax budget'. It offers half-price Starlink and is building a $250M water recycling plant.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen: for the first time, market forces fund sustainable energy (fusion, fission, small and large reactors, battery storage) without government subsidies.</li><li><span class="dot" style="background:#3f6b2e;"></span>The moderator credits the two with 'more than <b>$5T</b>' of 401(k) wealth. Elon: 'Jensen's done five trillion by himself.' Jensen: 'around three and a half'.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If you do things for the community, they will reciprocate.&#8221;<cite>— Elon Musk</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>xAI<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Colossus/Macrohard: turned regional unemployment into a job shortage, roughly doubled the local tax base, $250M water recycling plant.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The community benefits at Colossus are the operator's own account, and the ~1M jobs figure is Jensen's on-stage estimate ('let's just estimate').</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="agent-safety-declaration">
+<section class="theme fold" id="agent-safety-declaration">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Confirmed event</span>
     <span class="theme-status">JOINT SI SAFETY DECLARATION SIGNED</span><span class="ttag">policy</span><span class="ttag">ai-infra</span><span class="ttag">software</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Jensen frames agent safety as containment plus out-of-band monitoring, and the CEOs left a White House lunch with a signed joint safety declaration.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Jensen's model: training is 'fairly safe', but during evaluation and deployment the agent must be tightly contained and monitored in real time. 'Even though you have it contained, you should never trust that it's contained.' It's like giving an employee limited rights and checking on them.</li><li><span class="dot" style="background:#8a6918;"></span>Nvidia's new <b>open agent safety framework</b> uses OpenShell, a 'browser for agents' that isolates them with only the rights they need, and a <b>BlueField</b> chip that watches the agent out-of-band and escalates policy violations.</li><li><span class="dot" style="background:#8a6918;"></span>The analogy from Nvidia's blog: fear of stolen credit cards once held back the internet, and making it safe enabled Amazon, Netflix, Google and X. Jensen: safety and capability are 'one and the same'. Autopilot is both more advanced and safer, and the trade-off 'those are false choices'.</li><li><span class="dot" style="background:#8a6918;"></span>Jensen on values ('say something controversial'): an SI with judgment is like a <b>steak knife</b> that cuts medium-well but refuses rare meat. In cybersecurity a defender's moves look like an attacker's, so he questions 'how much judgment you really want these tools to have'.</li><li><span class="dot" style="background:#8a6918;"></span>The <b>joint declaration</b> covers joint monitoring, board special committees and 'grading each other's homework'. It also requires internal controls, documented product intentions, internal and third-party external audits, and sharing best practices. Jensen: 'a lot of teeth' and it should be the industry standard. The White House will publish it soon.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Jensen's model: training is 'fairly safe', but during evaluation and deployment the agent must be tightly contained and monitored in real time. 'Even though you have it contained, you should never trust that it's contained.' It's like giving an employee limited rights and checking on them.</li><li><span class="dot" style="background:#8a6918;"></span>Nvidia's new <b>open agent safety framework</b> uses OpenShell, a 'browser for agents' that isolates them with only the rights they need, and a <b>BlueField</b> chip that watches the agent out-of-band and escalates policy violations.</li><li><span class="dot" style="background:#8a6918;"></span>The analogy from Nvidia's blog: fear of stolen credit cards once held back the internet, and making it safe enabled Amazon, Netflix, Google and X. Jensen: safety and capability are 'one and the same'. Autopilot is both more advanced and safer, and the trade-off 'those are false choices'.</li><li><span class="dot" style="background:#8a6918;"></span>Jensen on values ('say something controversial'): an SI with judgment is like a <b>steak knife</b> that cuts medium-well but refuses rare meat. In cybersecurity a defender's moves look like an attacker's, so he questions 'how much judgment you really want these tools to have'.</li><li><span class="dot" style="background:#8a6918;"></span>The <b>joint declaration</b> covers joint monitoring, board special committees and 'grading each other's homework'. It also requires internal controls, documented product intentions, internal and third-party external audits, and sharing best practices. Jensen: 'a lot of teeth' and it should be the industry standard. The White House will publish it soon.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Even though you have it contained, you should never trust that it's contained.&#8221;<cite>— Jensen Huang</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Launched an open agent safety framework: OpenShell containment plus BlueField out-of-band monitoring.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Nvidia's safety answer is also a new product line (BlueField, OpenShell). The declaration text wasn't read out, and the official who convened it is garbled in the captions.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="opus-everyday">
+<section class="theme fold" id="opus-everyday">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Confirmed event</span>
     <span class="theme-status">OPUS 5.5 RELEASED THIS WEEK</span><span class="ttag">software</span><span class="ttag">consumer</span><span class="ttag">health</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Tom Brown pitches steady 'more IQ points per release' progress. The CEOs' own examples are research reports and medical second opinions.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Tom Brown (Anthropic co-founder): Opus 5.5 'continues the normal progress'. The visible change is being able to delegate longer tasks than before.</li><li><span class="dot" style="background:#3f6b2e;"></span>The less visible change: a huge amount of software will be written by models, so everyday products get higher quality and cheaper over time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen uses <b>Claude</b> for comparative research: he lists every question, asks for a report with charts, and gets in about 3 minutes what used to take 4-8 hours of weekend reading.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon: AI will become essential in professional and private life. He's heard 'many' cases where people submitted X-rays or MRIs, the AI caught what a doctor missed, and 'but for AI, they would have died'.</li><li><span class="dot" style="background:#3f6b2e;"></span>The moderator cites stories of superintelligence finding life-saving new uses for existing drugs.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Tom Brown (Anthropic co-founder): Opus 5.5 'continues the normal progress'. The visible change is being able to delegate longer tasks than before.</li><li><span class="dot" style="background:#3f6b2e;"></span>The less visible change: a huge amount of software will be written by models, so everyday products get higher quality and cheaper over time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jensen uses <b>Claude</b> for comparative research: he lists every question, asks for a report with charts, and gets in about 3 minutes what used to take 4-8 hours of weekend reading.</li><li><span class="dot" style="background:#3f6b2e;"></span>Elon: AI will become essential in professional and private life. He's heard 'many' cases where people submitted X-rays or MRIs, the AI caught what a doctor missed, and 'but for AI, they would have died'.</li><li><span class="dot" style="background:#3f6b2e;"></span>The moderator cites stories of superintelligence finding life-saving new uses for existing drugs.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Nothing gives me more joy than… just watch it go, and it comes back and it creates a beautiful report.&#8221;<cite>— Jensen Huang</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Anthropic<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Opus 5.5: longer delegable tasks; Jensen uses Claude for research reports.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The medical rescue stories are anecdotes Elon has heard ('I've heard many such cases'), not cited cases. Tom Brown is promoting his own company's model.</div></div>
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Elon Musk:</b> Each 1% increase in US power use (~5 GW) yields ~1% GDP growth; 10 GW adds ~2%. <span class="cmeta">GDP per GW · ~1% GDP per 5 GW</span></div><div class="ritem"><b>Jensen Huang:</b> Each gigawatt of AI capacity generates about $60B of economic output per year. <span class="cmeta">annual output per GW · ~$60B</span> <span class="tag">Nvidia (NVDA)</span></div><div class="ritem"><b>Jensen Huang:</b> A 10-20 GW/year US buildout creates about 1 million jobs. <span class="cmeta">jobs from buildout · ~1,000,000</span> <i>if at 10-20 GW/year</i></div><div class="ritem"><b>Elon Musk:</b> SpaceX and Tesla reach 200 GW per year of solar production. <span class="cmeta">solar production · 200 GW/year</span> <span class="tag">SpaceX</span></div><div class="ritem"><b>Elon Musk:</b> Starship reaches a weekly or twice-weekly launch cadence next year. <span class="cmeta">Starship cadence · weekly to twice weekly · 2027</span> <span class="tag">SpaceX</span></div><div class="ritem"><b>Elon Musk:</b> Starship launches at least a few hundred GW a year of AI compute, possibly a terawatt eventually. <span class="cmeta">orbital compute launched · few hundred GW/year to 1 TW</span> <span class="tag">SpaceX</span></div><div class="ritem"><b>Elon Musk:</b> A self-growing Moon or Mars city needs about 1 million tons delivered to the surface. <span class="cmeta">tonnage to surface · ~1,000,000 tons</span> <span class="tag">SpaceX</span></div><div class="ritem"><b>Elon Musk:</b> The White House publishes the joint SI safety declaration. <span class="cmeta">declaration publication · published · soon</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>SpaceX</b> <span class="rel">partners with</span> <b>Tesla (TSLA)</b> &mdash; joint 200 GW/year solar production target</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>SpaceX</b> <span class="rel">partners with</span> <b>Tesla (TSLA)</b> &mdash; joint 200 GW/year solar production target</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🇺🇸</div><div><div class="title">The event launched <b>America.gov</b>, an AI-powered government website. The moderator framed the US as leading every tech revolution (Wright brothers, the Moon, the internet) and called the 'super intelligence' rebrand 'good branding'. Tom Brown arrived late after a wrong turn. <span class="tag">Policy</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>SI factory</b> &mdash; Jensen's term for AI data centers, which produce economic value (tokens, intelligence) rather than store data.</div><div><b>OpenShell</b> &mdash; Nvidia's containment layer, a 'browser for agents' that isolates them and limits their rights.</div><div><b>BlueField</b> &mdash; Nvidia's DPU chip, used here to monitor agent behavior out-of-band, outside the agent's sandbox.</div><div><b>Out-of-band monitoring</b> &mdash; Watching a system from separate hardware it can't reach or tamper with.</div><div><b>Nameplate capacity</b> &mdash; A generator's rated maximum output; ground solar delivers a fraction of it.</div><div><b>Colossus / Macrohard</b> &mdash; xAI's large compute clusters, which Elon says transformed their host region's job market.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>SI factory</b> &mdash; Jensen's term for AI data centers, which produce economic value (tokens, intelligence) rather than store data.</div><div><b>OpenShell</b> &mdash; Nvidia's containment layer, a 'browser for agents' that isolates them and limits their rights.</div><div><b>BlueField</b> &mdash; Nvidia's DPU chip, used here to monitor agent behavior out-of-band, outside the agent's sandbox.</div><div><b>Out-of-band monitoring</b> &mdash; Watching a system from separate hardware it can't reach or tamper with.</div><div><b>Nameplate capacity</b> &mdash; A generator's rated maximum output; ground solar delivers a fraction of it.</div><div><b>Colossus / Macrohard</b> &mdash; xAI's large compute clusters, which Elon says transformed their host region's job market.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

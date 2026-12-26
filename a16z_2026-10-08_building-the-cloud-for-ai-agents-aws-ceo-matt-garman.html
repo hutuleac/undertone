@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Building the Cloud for AI Agents | AWS CEO Matt Garman</h1>
     <div class="byline">
       Channel: <b>a16z</b> &middot; Speaker: <b>Matt Garman (AWS CEO), Raghu Raghuram (a16z)</b> &middot; <b>2026-10-08</b>
-      <div class="stats-line">5 threads · capex and capacity allocation · custom silicon · a cloud agents can use · enterprise agent trust and evals · data-center legitimacy &middot; <a href="https://www.youtube.com/watch?v=rn_afJaPldg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · capex and capacity allocation · custom silicon · a cloud agents can use · enterprise agent trust and evals · data-center legitimacy &middot; </span><a href="https://www.youtube.com/watch?v=rn_afJaPldg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="capex-capacity">
+<section class="theme fold" id="capex-capacity">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">AWS 2026 CAPEX ~ $220B</span><span class="ttag">ai-infra</span><span class="ttag">energy</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Garman says demand is large enough that AWS keeps spending, and defends the build with diversification and customer ROI.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>AWS revenue is about <b>$169</b>-170B growing 37%; 2026 capex is about $220B, bigger than any company has spent in a year, with no slowdown expected.</li><li><span class="dot" style="background:#3f6b2e;"></span>It will buy 2 million Nvidia GPUs over the next couple of years; elasticity in GPU capacity has largely gone away.</li><li><span class="dot" style="background:#3f6b2e;"></span>Allocation: it could sell every accelerator to the big labs but chooses not to; it says yes to about <b>60%</b> of startup requests, sometimes later, elsewhere or in a different configuration.</li><li><span class="dot" style="background:#3f6b2e;"></span>Startups are the lifeblood: AWS estimates 30-<b>40%</b> of revenue comes from companies that were startups in AWS's lifetime, and new ones start at a $1B valuation with $200M of funding.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bubble case: neocloud concentration of 30-<b>60%</b> with one or two customers, against single-digit percentages at AWS; most usage is core compute, storage and inference inside production apps.</li><li><span class="dot" style="background:#3f6b2e;"></span>Analogies: not every billion-dollar startup makes it, as in VC; and the internet bubble left Google and Amazon standing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Planning changed: it brings its own power (solar, nuclear, behind-the-meter), where 15 years ago a utility just added tens of megawatts, and plans multiple years out on chips and memory.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 6 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>AWS revenue is about <b>$169</b>-170B growing 37%; 2026 capex is about $220B, bigger than any company has spent in a year, with no slowdown expected.</li><li><span class="dot" style="background:#3f6b2e;"></span>It will buy 2 million Nvidia GPUs over the next couple of years; elasticity in GPU capacity has largely gone away.</li><li><span class="dot" style="background:#3f6b2e;"></span>Allocation: it could sell every accelerator to the big labs but chooses not to; it says yes to about <b>60%</b> of startup requests, sometimes later, elsewhere or in a different configuration.</li><li><span class="dot" style="background:#3f6b2e;"></span>Startups are the lifeblood: AWS estimates 30-<b>40%</b> of revenue comes from companies that were startups in AWS's lifetime, and new ones start at a $1B valuation with $200M of funding.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bubble case: neocloud concentration of 30-<b>60%</b> with one or two customers, against single-digit percentages at AWS; most usage is core compute, storage and inference inside production apps.</li><li><span class="dot" style="background:#3f6b2e;"></span>Analogies: not every billion-dollar startup makes it, as in VC; and the internet bubble left Google and Amazon standing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Planning changed: it brings its own power (solar, nuclear, behind-the-meter), where 15 years ago a utility just added tens of megawatts, and plans multiple years out on chips and memory.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It turns out there's never one constraint, there's always just the latest constraint.&#8221;<cite>— Matt Garman</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Amazon (AMZN)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · next decade</span></b><span>AWS parent; Garman is AWS CEO, citing ~$220B 2026 capex and 37% growth</span></div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High · next couple of years</span></b><span>AWS announced it is buying 2 million Nvidia GPUs over the next couple of years</span></div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named among large frontier-lab customers AWS invests in</span></div><div class="namechip"><b>OpenAI<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named among large frontier-lab customers; workloads migrating to Bedrock</span></div><div class="namechip"><b>Meta (META)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named as a large AWS customer alongside the frontier labs</span></div><div class="namechip"><b>Salesforce (CRM), JPMorgan (JPM)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Large enterprise customers needing fewer GPUs or accelerators, sometimes Trainium, sometimes Nvidia</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Garman runs the business whose capex and demand he is describing; the 'no bubble' view comes from the seller of the capacity.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="supply-chain-datacenters">
+<section class="theme fold" id="supply-chain-datacenters">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">SUPPLY CONSTRAINTS ROTATE</span><span class="ttag">ai-infra</span><span class="ttag">energy</span><span class="ttag">policy</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Every month a different input binds, and Garman says the industry has under-explained why data centers benefit communities.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>He read <i>The Goal</i> in undergrad: when one bottleneck clears, another appears. Power now, then memory, TSMC capacity, HBM, networking, connectors, disk drives, SSDs.</li><li><span class="dot" style="background:#8a6918;"></span>AWS tracks tens to hundreds of thousands of components and began mapping four to five tiers down the supply chain about a decade ago, after the Thailand floods caused a disk-drive crisis.</li><li><span class="dot" style="background:#8a6918;"></span>Location matters: power can exist in Indonesia but not Germany, so capacity is not fully fungible; construction labor is at a premium.</li><li><span class="dot" style="background:#8a6918;"></span>Garman says data centers mostly use free-air cooling and very little water, and AWS is among the largest renewable buyers each year.</li><li><span class="dot" style="background:#8a6918;"></span>He cites a county where residents pay <b>$5,000 </b>a year less in taxes because of an AWS site, and says the industry needs to say so, as it would about Netflix.</li><li><span class="dot" style="background:#8a6918;"></span>A few bad operators who ignore regulations cause angst for everyone, and he wants good citizens highlighted.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>He read <i>The Goal</i> in undergrad: when one bottleneck clears, another appears. Power now, then memory, TSMC capacity, HBM, networking, connectors, disk drives, SSDs.</li><li><span class="dot" style="background:#8a6918;"></span>AWS tracks tens to hundreds of thousands of components and began mapping four to five tiers down the supply chain about a decade ago, after the Thailand floods caused a disk-drive crisis.</li><li><span class="dot" style="background:#8a6918;"></span>Location matters: power can exist in Indonesia but not Germany, so capacity is not fully fungible; construction labor is at a premium.</li><li><span class="dot" style="background:#8a6918;"></span>Garman says data centers mostly use free-air cooling and very little water, and AWS is among the largest renewable buyers each year.</li><li><span class="dot" style="background:#8a6918;"></span>He cites a county where residents pay <b>$5,000 </b>a year less in taxes because of an AWS site, and says the industry needs to say so, as it would about Netflix.</li><li><span class="dot" style="background:#8a6918;"></span>A few bad operators who ignore regulations cause angst for everyone, and he wants good citizens highlighted.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The community-benefit claims come from an operator of those sites.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="custom-silicon">
+<section class="theme fold" id="custom-silicon">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Confirmed event</span>
     <span class="theme-status">TRAINIUM 3 IN MARKET, 4 ANNOUNCED</span><span class="ttag">semis</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">AWS says its chip path started as a virtualization-tax fix and now runs most Bedrock inference.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>About 13-14 years ago it offloaded network virtualization to a card, then storage; it acquired a startup whose ARM cores did this, giving a bare-metal server with no VM access for AWS.</li><li><span class="dot" style="background:#3f6b2e;"></span>Those ARM cores became Graviton: <b>20%</b> cheaper and 20% better performance for five to six years; over 90% of its top 100 customers use it and some halved their server count.</li><li><span class="dot" style="background:#3f6b2e;"></span>Trainium is now in its third generation and sold out until about the end of next year; startups building on it number half a dozen to a dozen.</li><li><span class="dot" style="background:#3f6b2e;"></span>The majority of Bedrock traffic runs on Trainium, and Garman says it is maybe the best inference chip on the market for cost and absolute performance, despite the name.</li><li><span class="dot" style="background:#3f6b2e;"></span>Trainium 4 is announced, not launched; Anthropic and OpenAI have deals to build on Trainium.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>About 13-14 years ago it offloaded network virtualization to a card, then storage; it acquired a startup whose ARM cores did this, giving a bare-metal server with no VM access for AWS.</li><li><span class="dot" style="background:#3f6b2e;"></span>Those ARM cores became Graviton: <b>20%</b> cheaper and 20% better performance for five to six years; over 90% of its top 100 customers use it and some halved their server count.</li><li><span class="dot" style="background:#3f6b2e;"></span>Trainium is now in its third generation and sold out until about the end of next year; startups building on it number half a dozen to a dozen.</li><li><span class="dot" style="background:#3f6b2e;"></span>The majority of Bedrock traffic runs on Trainium, and Garman says it is maybe the best inference chip on the market for cost and absolute performance, despite the name.</li><li><span class="dot" style="background:#3f6b2e;"></span>Trainium 4 is announced, not launched; Anthropic and OpenAI have deals to build on Trainium.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Performance and cost-performance claims are AWS's own about its own silicon.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="cloud-for-agents">
+<section class="theme fold" id="cloud-for-agents">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">NEW BUILDING BLOCKS</span><span class="ttag">ai-infra</span><span class="ttag">software</span><span class="ttag">dev-workflow</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">AWS is tuning old services and adding new primitives, because agents care about tail latency, throwaway databases and scoped permissions.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Agents notice P999 latency on S3 that people don't; Garman says this is why agentic workflows perform better on AWS.</li><li><span class="dot" style="background:#3f6b2e;"></span>AWS Context (in beta) builds a layer so agents find data across Aurora, S3 and other stores.</li><li><span class="dot" style="background:#3f6b2e;"></span>New accounts need no VPC or IAM setup, no credit card, and work from a Gmail login in under 30 seconds, with no migration needed later.</li><li><span class="dot" style="background:#3f6b2e;"></span>Customers tell coding agents (Kiro, Claude, Codex) to deploy on AWS; databases can start in 3 seconds.</li><li><span class="dot" style="background:#3f6b2e;"></span>Agents want disposable databases, so five-nines durability is arguably over-engineered; AWS wants one resource that can be thrown away or grow into production.</li><li><span class="dot" style="background:#3f6b2e;"></span>New primitives: compute sandboxes, gateways, time-boxed, fine-grained agent permissions instead of a person's credentials; Firecracker microVMs, built about 10 years ago, underpin many sandbox startups.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Agents notice P999 latency on S3 that people don't; Garman says this is why agentic workflows perform better on AWS.</li><li><span class="dot" style="background:#3f6b2e;"></span>AWS Context (in beta) builds a layer so agents find data across Aurora, S3 and other stores.</li><li><span class="dot" style="background:#3f6b2e;"></span>New accounts need no VPC or IAM setup, no credit card, and work from a Gmail login in under 30 seconds, with no migration needed later.</li><li><span class="dot" style="background:#3f6b2e;"></span>Customers tell coding agents (Kiro, Claude, Codex) to deploy on AWS; databases can start in 3 seconds.</li><li><span class="dot" style="background:#3f6b2e;"></span>Agents want disposable databases, so five-nines durability is arguably over-engineered; AWS wants one resource that can be thrown away or grow into production.</li><li><span class="dot" style="background:#3f6b2e;"></span>New primitives: compute sandboxes, gateways, time-boxed, fine-grained agent permissions instead of a person's credentials; Firecracker microVMs, built about 10 years ago, underpin many sandbox startups.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="enterprise-agents-trust">
+<section class="theme fold" id="enterprise-agents-trust">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status">TRUST AND EVALS ARE THE GATE</span><span class="ttag">software</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Garman says customers get value from simple agents but won't go autonomous until guardrails, permissions and evals exist.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Most enterprise agents are simple and non-autonomous; advice is to redesign work, not have an agent repeat Bob's steps 1-5, since agents can try 50 things in parallel.</li><li><span class="dot" style="background:#8a6918;"></span>Nervousness about an agent deleting a production database is, he says, holding enterprises back, maybe appropriately.</li><li><span class="dot" style="background:#8a6918;"></span>Evals, labeled data, production measurement and drift are problems he says nobody has solved well.</li><li><span class="dot" style="background:#8a6918;"></span>AWS forward-deployed engineers run about 45 days, teach customers to build evals and label data, then leave so no one is stuck paying consultants.</li><li><span class="dot" style="background:#8a6918;"></span>Data stays in the customer's VPC on Bedrock and model providers never see prompts; Garman says Bedrock growth is exploding.</li><li><span class="dot" style="background:#8a6918;"></span>Customers post-train open-weights models on proprietary data mostly in SageMaker, and AWS is ramping open-weights support.</li><li><span class="dot" style="background:#8a6918;"></span>A security service called Continuum (as captioned) uses powerful models to find and prioritize vulnerabilities; security will need to run at machine speed.</li><li><span class="dot" style="background:#8a6918;"></span>Internally, Amazon Quick went to every employee, HR and finance teams build agents, and 'frontier teams' have agents write all code; pods shrink from 10 people to 3-4.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Most enterprise agents are simple and non-autonomous; advice is to redesign work, not have an agent repeat Bob's steps 1-5, since agents can try 50 things in parallel.</li><li><span class="dot" style="background:#8a6918;"></span>Nervousness about an agent deleting a production database is, he says, holding enterprises back, maybe appropriately.</li><li><span class="dot" style="background:#8a6918;"></span>Evals, labeled data, production measurement and drift are problems he says nobody has solved well.</li><li><span class="dot" style="background:#8a6918;"></span>AWS forward-deployed engineers run about 45 days, teach customers to build evals and label data, then leave so no one is stuck paying consultants.</li><li><span class="dot" style="background:#8a6918;"></span>Data stays in the customer's VPC on Bedrock and model providers never see prompts; Garman says Bedrock growth is exploding.</li><li><span class="dot" style="background:#8a6918;"></span>Customers post-train open-weights models on proprietary data mostly in SageMaker, and AWS is ramping open-weights support.</li><li><span class="dot" style="background:#8a6918;"></span>A security service called Continuum (as captioned) uses powerful models to find and prioritize vulnerabilities; security will need to run at machine speed.</li><li><span class="dot" style="background:#8a6918;"></span>Internally, Amazon Quick went to every employee, HR and finance teams build agents, and 'frontier teams' have agents write all code; pods shrink from 10 people to 3-4.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;We want to train our customers to be able to do this themselves... they don't want to be beholden to an external workforce for the next five years.&#8221;<cite>— Matt Garman</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">AWS sells Bedrock, SageMaker, Quick and the forward-deployed services it recommends here.</div></div>
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Matt Garman:</b> Amazon spends about $220 billion in capex in 2026 and does not expect to slow down soon. <span class="cmeta">Amazon 2026 capex · $220B · 2026</span> <span class="tag">Amazon (AMZN)</span></div><div class="ritem"><b>Matt Garman:</b> AWS buys 2 million Nvidia GPUs over the next couple of years. <span class="cmeta">Nvidia GPUs purchased by AWS · 2 million · 2028</span> <span class="tag">Nvidia (NVDA)</span></div><div class="ritem"><b>Matt Garman:</b> Trainium capacity stays sold out until roughly the end of next year. <span class="cmeta">Trainium capacity availability · sold out · 2027-12</span> <span class="tag">Amazon (AMZN)</span></div><div class="ritem"><b>Matt Garman:</b> AWS pod sizes can drop from about 10 people to three or four as agents write the code. <span class="cmeta">product team size · 3-4 people</span> <span class="tag">Amazon (AMZN)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">customer of</span> <b>Nvidia (NVDA)</b> &mdash; buying 2 million GPUs over the next couple of years</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>Anthropic</b> &mdash; Trainium-based build deal; capacity customer</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>OpenAI</b> &mdash; Trainium-based build deal; workloads migrating to Bedrock</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>Salesforce (CRM)</b> &mdash; large enterprise accelerator customer</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>JPMorgan (JPM)</b> &mdash; large enterprise accelerator customer</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">customer of</span> <b>Nvidia (NVDA)</b> &mdash; buying 2 million GPUs over the next couple of years</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>Anthropic</b> &mdash; Trainium-based build deal; capacity customer</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>OpenAI</b> &mdash; Trainium-based build deal; workloads migrating to Bedrock</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>Salesforce (CRM)</b> &mdash; large enterprise accelerator customer</div><div class="ritem"><b>Amazon (AMZN)</b> <span class="rel">supplies</span> <b>JPMorgan (JPM)</b> &mdash; large enterprise accelerator customer</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: <i>The Goal</i> (Goldratt, read in undergrad) for the constraint framing; the Thailand floods disk-drive crisis; Andy Jassy's public bullishness on AWS potential. <span class="tag">Sources</span></div></div></div><div class="irow"><div class="ic">🚨</div><div><div class="title">The host's question raised the Hugging Face attack and AI extinction-risk debate; Garman's answer was that CEOs ask how to trust agents (permissions, sandboxing, guardrails, human in the loop). <span class="tag">Security</span></div></div></div><div class="irow"><div class="ic">🧑‍💻</div><div><div class="title">Garman interned at AWS in 2005 and his project was to identify which customers would care; the answer was startups. <span class="tag">History</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Bedrock</b> &mdash; AWS's managed model service; Garman says prompts and data stay in the customer's VPC and are never seen by the model provider.</div><div><b>Trainium</b> &mdash; AWS's custom AI accelerator, now used heavily for inference as well as training.</div><div><b>Graviton</b> &mdash; AWS's ARM-based server CPU, pitched as 20% cheaper with 20% better performance.</div><div><b>Firecracker</b> &mdash; AWS's lightweight microVM tech, used by many agent-sandbox startups for fast spin-up and a strong security boundary.</div><div><b>Forward-deployed engineer (FDE)</b> &mdash; A vendor engineer embedded with a customer to build a first agent system and transfer the skills.</div><div><b>Neocloud</b> &mdash; A GPU-focused cloud provider outside the big three, often with high customer concentration.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Bedrock</b> &mdash; AWS's managed model service; Garman says prompts and data stay in the customer's VPC and are never seen by the model provider.</div><div><b>Trainium</b> &mdash; AWS's custom AI accelerator, now used heavily for inference as well as training.</div><div><b>Graviton</b> &mdash; AWS's ARM-based server CPU, pitched as 20% cheaper with 20% better performance.</div><div><b>Firecracker</b> &mdash; AWS's lightweight microVM tech, used by many agent-sandbox startups for fast spin-up and a strong security boundary.</div><div><b>Forward-deployed engineer (FDE)</b> &mdash; A vendor engineer embedded with a customer to build a first agent system and transfer the skills.</div><div><b>Neocloud</b> &mdash; A GPU-focused cloud provider outside the big three, often with high customer concentration.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

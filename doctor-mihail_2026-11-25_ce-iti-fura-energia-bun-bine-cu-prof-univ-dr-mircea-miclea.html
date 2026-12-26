@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Ce îți fură energia | Bun Bine | cu prof. univ. dr. Mircea Miclea</h1>
     <div class="byline">
       Channel: <b>Doctor Mihail</b> &middot; Speaker: <b>Mircea Miclea (professor of cognitive psychology, Babes-Bolyai University, guest), Doctor Mihail (host)</b> &middot; <b>2026-11-25</b>
-      <div class="stats-line">6 threads · own the first hours of the day · simplify to what matters · you are what you do · emotion, habit and surroundings · tiredness as a message · better, never optimal &middot; <a href="https://www.youtube.com/watch?v=79eGw44Sw9k" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · own the first hours of the day · simplify to what matters · you are what you do · emotion, habit and surroundings · tiredness as a message · better, never optimal &middot; </span><a href="https://www.youtube.com/watch?v=79eGw44Sw9k" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="first-hours">
+<section class="theme fold" id="first-hours">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">YOUR HAND ON THE CONTROLS</span><span class="ttag">mindset</span><span class="ttag">health</span><span class="ttag">career</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Switching attention drains the same resource you need for thinking, planning and staying calm.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Going from one email to the next, then a text, a post and a headline looks easy, yet uses more than one demanding task. Reasoning, creativity and control over emotions suffer afterwards.</li><li><span class="dot" style="background:#3f6b2e;"></span>Decide the day before what you'll start with. For Miclea it is patients, reading or writing with a clear head.</li><li><span class="dot" style="background:#3f6b2e;"></span>The feeling of control matters for mental health. When you see no link between what you do and what happens to you, anxiety and depression follow (<b>learned helplessness</b>).</li><li><span class="dot" style="background:#3f6b2e;"></span>The director of a factory with 8,000 people solved ten problems before reaching the office at 6:20 and burned out, with a suicide attempt. The change was simple: nobody comes in between 8 and 10. Ten years later the director still calls to say thank you.</li><li><span class="dot" style="background:#3f6b2e;"></span>In an office job, group similar things: one morning only for one-to-ones, one afternoon only for suppliers.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Going from one email to the next, then a text, a post and a headline looks easy, yet uses more than one demanding task. Reasoning, creativity and control over emotions suffer afterwards.</li><li><span class="dot" style="background:#3f6b2e;"></span>Decide the day before what you'll start with. For Miclea it is patients, reading or writing with a clear head.</li><li><span class="dot" style="background:#3f6b2e;"></span>The feeling of control matters for mental health. When you see no link between what you do and what happens to you, anxiety and depression follow (<b>learned helplessness</b>).</li><li><span class="dot" style="background:#3f6b2e;"></span>The director of a factory with 8,000 people solved ten problems before reaching the office at 6:20 and burned out, with a suicide attempt. The change was simple: nobody comes in between 8 and 10. Ten years later the director still calls to say thank you.</li><li><span class="dot" style="background:#3f6b2e;"></span>In an office job, group similar things: one morning only for one-to-ones, one afternoon only for suppliers.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;esti personaj principal in viata ta, nu esti o nota de subsol la vietile altora&#8221;<cite>— Mircea Miclea</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="simplify">
+<section class="theme fold" id="simplify">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">TWO QUESTIONS AT NIGHT</span><span class="ttag">mindset</span><span class="ttag">relationships</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Too many choices make us sadder than people who had fewer.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Pick one of three and you give up two; pick one of ten and you give up nine that might have been better. Psychologists call it <b>opportunity cost</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>We also give one event four interpretations, and then have to cope with all four.</li><li><span class="dot" style="background:#3f6b2e;"></span>Keep two lists of people: a short one whose opinion you spend energy on, and everyone else.</li><li><span class="dot" style="background:#3f6b2e;"></span>In a stressful period Miclea borrowed from Kant's starry sky and moral law, and asked only two things each evening: did I fight the good fight today, and can I still enjoy the bush in flower under my window?</li><li><span class="dot" style="background:#3f6b2e;"></span>Brancusi called simplicity complexity resolved. Einstein's notebooks from Bern have the word simplify in the margin again and again.</li><li><span class="dot" style="background:#3f6b2e;"></span>The Athenian elite worked in order to reach free time for thinking. The word school comes from it.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Pick one of three and you give up two; pick one of ten and you give up nine that might have been better. Psychologists call it <b>opportunity cost</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>We also give one event four interpretations, and then have to cope with all four.</li><li><span class="dot" style="background:#3f6b2e;"></span>Keep two lists of people: a short one whose opinion you spend energy on, and everyone else.</li><li><span class="dot" style="background:#3f6b2e;"></span>In a stressful period Miclea borrowed from Kant's starry sky and moral law, and asked only two things each evening: did I fight the good fight today, and can I still enjoy the bush in flower under my window?</li><li><span class="dot" style="background:#3f6b2e;"></span>Brancusi called simplicity complexity resolved. Einstein's notebooks from Bern have the word simplify in the margin again and again.</li><li><span class="dot" style="background:#3f6b2e;"></span>The Athenian elite worked in order to reach free time for thinking. The word school comes from it.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Am dus lupta cea buna sau nu?&#8221;<cite>— Mircea Miclea</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="actions">
+<section class="theme fold" id="actions">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Counterintuitive take</span>
     <span class="theme-status">NO HIDDEN TRUE SELF</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Identity isn't buried in the past. You write it over and over through what you do.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Confidence comes mostly from results. Ask your brain whether to trust you and it checks the files: a day on a beach in Bali felt good but proves nothing.</li><li><span class="dot" style="background:#8a6918;"></span>Two people take the same photo on a summit. One climbed, the other was teleported there. Only the first learned something about themselves.</li><li><span class="dot" style="background:#8a6918;"></span>Avoid everything difficult and you become a collection of things you didn't do, which feels like emptiness.</li><li><span class="dot" style="background:#8a6918;"></span>If you stop acting, the past stays in charge, because nothing has been written over it.</li><li><span class="dot" style="background:#8a6918;"></span>Choose with reasons and with the heart. If imagining it doesn't move you, you may only be copying someone else's house or holiday.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Confidence comes mostly from results. Ask your brain whether to trust you and it checks the files: a day on a beach in Bali felt good but proves nothing.</li><li><span class="dot" style="background:#8a6918;"></span>Two people take the same photo on a summit. One climbed, the other was teleported there. Only the first learned something about themselves.</li><li><span class="dot" style="background:#8a6918;"></span>Avoid everything difficult and you become a collection of things you didn't do, which feels like emptiness.</li><li><span class="dot" style="background:#8a6918;"></span>If you stop acting, the past stays in charge, because nothing has been written over it.</li><li><span class="dot" style="background:#8a6918;"></span>Choose with reasons and with the heart. If imagining it doesn't move you, you may only be copying someone else's house or holiday.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Noi suntem ceea ce facem, mai ales ceea ce facem in mod repetat.&#8221;<cite>— Mircea Miclea</cite></div>
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="follow-through">
+<section class="theme fold" id="follow-through">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">THREE LEVERS</span><span class="ttag">mindset</span><span class="ttag">health</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Ten good arguments don't get you to the gym.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>Emotion:</b> picture how you will feel afterwards. The brain acts on emotions it expects, like the pride of being seen in a red convertible.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Habit:</b> repeat it 18 to 360 times, until you do it without asking what you gain. A habit no longer depends on mood, just as you drive equally well when sad.</li><li><span class="dot" style="background:#3f6b2e;"></span>What looks like ambition is often routine: whoever reads three hours every day turns down the beer without a fight.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Surroundings:</b> a patient who had to swim could only go at lunch, so the kit stood by the desk, at home and in the car boot.</li><li><span class="dot" style="background:#3f6b2e;"></span>Monks didn't reach virtue by willpower alone. They moved to a monastery, then to the desert, where there was less to tempt them.</li><li><span class="dot" style="background:#3f6b2e;"></span>Moving about 40 minutes, four times a week, has an effect similar in size to a drug for anxiety or depression.</li><li><span class="dot" style="background:#3f6b2e;"></span>All this raises your chances. It guarantees nothing.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>Emotion:</b> picture how you will feel afterwards. The brain acts on emotions it expects, like the pride of being seen in a red convertible.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Habit:</b> repeat it 18 to 360 times, until you do it without asking what you gain. A habit no longer depends on mood, just as you drive equally well when sad.</li><li><span class="dot" style="background:#3f6b2e;"></span>What looks like ambition is often routine: whoever reads three hours every day turns down the beer without a fight.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Surroundings:</b> a patient who had to swim could only go at lunch, so the kit stood by the desk, at home and in the car boot.</li><li><span class="dot" style="background:#3f6b2e;"></span>Monks didn't reach virtue by willpower alone. They moved to a monastery, then to the desert, where there was less to tempt them.</li><li><span class="dot" style="background:#3f6b2e;"></span>Moving about 40 minutes, four times a week, has an effect similar in size to a drug for anxiety or depression.</li><li><span class="dot" style="background:#3f6b2e;"></span>All this raises your chances. It guarantees nothing.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Emotiile sunt principalul combustibil care ne mana.&#8221;<cite>— Mircea Miclea</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="rest">
+<section class="theme fold" id="rest">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">CHANGE ACTIVITY, DON'T LIE DOWN</span><span class="ttag">health</span><span class="ttag">mindset</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Push past it and you still produce, but only old solutions.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Creativity is the first thing to go when resources run out. The brain then reshapes answers from the past.</li><li><span class="dot" style="background:#3f6b2e;"></span>Do that for 20 years and an open mind becomes a rigid one. Nothing is damaged; it has been trained that way.</li><li><span class="dot" style="background:#3f6b2e;"></span>The best rest is a different activity: after hard reading, move your body. Using other areas quiets the tired ones.</li><li><span class="dot" style="background:#3f6b2e;"></span>In nature, attention is pulled from outside by wind, smells and colours, the reverse of concentrating on a goal. For the same reason, don't take Kant to the botanical garden.</li><li><span class="dot" style="background:#3f6b2e;"></span>Work that expresses who you are and is slightly above your level can bring <b>flow</b>, and then you hardly need a break.</li><li><span class="dot" style="background:#3f6b2e;"></span>For sleep, Miclea cites recent studies: six to seven hours are enough for an adult, not eight.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Creativity is the first thing to go when resources run out. The brain then reshapes answers from the past.</li><li><span class="dot" style="background:#3f6b2e;"></span>Do that for 20 years and an open mind becomes a rigid one. Nothing is damaged; it has been trained that way.</li><li><span class="dot" style="background:#3f6b2e;"></span>The best rest is a different activity: after hard reading, move your body. Using other areas quiets the tired ones.</li><li><span class="dot" style="background:#3f6b2e;"></span>In nature, attention is pulled from outside by wind, smells and colours, the reverse of concentrating on a goal. For the same reason, don't take Kant to the botanical garden.</li><li><span class="dot" style="background:#3f6b2e;"></span>Work that expresses who you are and is slightly above your level can bring <b>flow</b>, and then you hardly need a break.</li><li><span class="dot" style="background:#3f6b2e;"></span>For sleep, Miclea cites recent studies: six to seven hours are enough for an adult, not eight.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Oboseala e un mesaj din partea creierului.&#8221;<cite>— Mircea Miclea</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="better">
+<section class="theme fold" id="better">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">VERSION 10.1, THEN 11.2</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">In a world that keeps changing, a best solution doesn't exist.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Evolution doesn't optimise either. It only produces something better than before, as Darwin and Dawkins describe. The Japanese Kaizen idea is the same.</li><li><span class="dot" style="background:#3f6b2e;"></span>Do it by area: you may be done proving yourself at work and still need to improve things with your children or your moods.</li><li><span class="dot" style="background:#3f6b2e;"></span>Everyday problems need a <b>bricoleur</b>: someone who takes bits from many places and combines them for the situation at hand.</li><li><span class="dot" style="background:#3f6b2e;"></span>When arguments balance out, psychologist Ellen Langer has students flip a coin and then make the choice a good one, an audience member recalled. You can't know the other road.</li><li><span class="dot" style="background:#3f6b2e;"></span>Managers often pick what is easiest to justify to the board, not what is best. Comparing yourself with other firms serves as the excuse.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Evolution doesn't optimise either. It only produces something better than before, as Darwin and Dawkins describe. The Japanese Kaizen idea is the same.</li><li><span class="dot" style="background:#3f6b2e;"></span>Do it by area: you may be done proving yourself at work and still need to improve things with your children or your moods.</li><li><span class="dot" style="background:#3f6b2e;"></span>Everyday problems need a <b>bricoleur</b>: someone who takes bits from many places and combines them for the situation at hand.</li><li><span class="dot" style="background:#3f6b2e;"></span>When arguments balance out, psychologist Ellen Langer has students flip a coin and then make the choice a good one, an audience member recalled. You can't know the other road.</li><li><span class="dot" style="background:#3f6b2e;"></span>Managers often pick what is easiest to justify to the board, not what is best. Comparing yourself with other firms serves as the excuse.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Sa producem constant versiuni mai bune ale noastre.&#8221;<cite>— Mircea Miclea</cite></div>
       
       
@@ -297,6 +336,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -309,12 +349,24 @@ html.dark .namechip .stance{color:#fff;}
     
     <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Creierul si natura</b> <span class="rel">book</span> &mdash; On how nature rests attention; translated into Romanian by Miclea's colleagues. <span class="tag">Mircea Miclea</span></div><div class="ritem"><b>Linistea si creierul</b> <span class="rel">book</span> &mdash; Same author, on silence and the brain. <span class="tag">Mircea Miclea</span></div><div class="ritem"><b>The Selfish Gene</b> <span class="rel">book</span> &mdash; Richard Dawkins, for the point that evolution improves but never optimises. <span class="tag">Mircea Miclea</span></div><div class="ritem"><b>Ellen Langer</b> <span class="rel">person</span> &mdash; Harvard psychologist: flip a coin, then make the decision work. <span class="tag">audience member</span></div><div class="ritem"><b>Mihaly Csikszentmihalyi</b> <span class="rel">person</span> &mdash; Wrote the book on flow. <span class="tag">Mircea Miclea</span></div><div class="ritem"><b>Constantin Brancusi</b> <span class="rel">person</span> &mdash; Simplicity is complexity resolved. <span class="tag">Mircea Miclea</span></div></div></div></section>
 
-    <section class="sec" style="border-bottom:none;">
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Learned helplessness</b> &mdash; Giving up because nothing you did in the past seemed to change anything.</div><div><b>Emotional forecasting</b> &mdash; Imagining how you will feel after doing something, which already pushes you to act.</div><div><b>Somatic marker</b> &mdash; A bodily signal, such as a faster heartbeat, that tells you a choice is really yours.</div><div><b>Lateral inhibition</b> &mdash; When using one part of the brain quiets another.</div><div><b>Flow</b> &mdash; Being so absorbed in fitting, slightly hard work that you don't feel tired.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Learned helplessness</b> &mdash; Giving up because nothing you did in the past seemed to change anything.</div><div><b>Emotional forecasting</b> &mdash; Imagining how you will feel after doing something, which already pushes you to act.</div><div><b>Somatic marker</b> &mdash; A bodily signal, such as a faster heartbeat, that tells you a choice is really yours.</div><div><b>Lateral inhibition</b> &mdash; When using one part of the brain quiets another.</div><div><b>Flow</b> &mdash; Being so absorbed in fitting, slightly hard work that you don't feel tired.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

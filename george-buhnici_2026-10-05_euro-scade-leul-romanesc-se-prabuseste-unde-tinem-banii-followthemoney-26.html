@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>EURO SCADE, LEUL ROMÂNESC SE PRĂBUȘEȘTE - UNDE ȚINEM BANII? - #FollowTheMoney 26</h1>
     <div class="byline">
       Channel: <b>George Buhnici</b> &middot; Speaker: <b>Andrei (host), George Buhnici</b> &middot; <b>2026-10-05</b>
-      <div class="stats-line">6 threads · government nomination · leu and ratings · bond selloff vs record stocks · oil and diesel · BMW case study · Bitcoin bottom &middot; <a href="https://www.youtube.com/watch?v=Iw3PdnBiy_0" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · government nomination · leu and ratings · bond selloff vs record stocks · oil and diesel · BMW case study · Bitcoin bottom &middot; </span><a href="https://www.youtube.com/watch?v=Iw3PdnBiy_0" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="government-nomination">
+<section class="theme fold" id="government-nomination">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">LIVE, CONSULTATIONS AT COTROCENI · 5 OCT 2026</span><span class="ttag">romania</span><span class="ttag">policy</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Nicusor Dan says this is the last attempt before early elections; the hosts expect Sorin Grindeanu but see any government struggling in Parliament.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Dan's consultations were running live; Grindeanu or Nazare were the names floated, while <b>Victor Ponta</b> said he knew only of two nominations: Grindeanu and himself.</li><li><span class="dot" style="background:#8a6918;"></span><b>Ilie Bolojan</b> reportedly yielded, agreeing to vote a government he is not part of to unblock the situation.</li><li><span class="dot" style="background:#8a6918;"></span>George's labeled speculation: US pressure explains Bolojan's move, citing Marco Rubio telling NBC that Kimberly Guilfoyle (caption garbled) is Trump's emissary; he says he would like to be proven wrong.</li><li><span class="dot" style="background:#8a6918;"></span>Breaking news during the show: a possible surprise "skittle", career diplomat <b>Luca Niculescu</b>, as a feint before the real nomination; UDMR said it will not govern with PSD.</li><li><span class="dot" style="background:#8a6918;"></span>AUR: Simion said he votes no government until Calin Georgescu is released; Petru Ciorpaiu said he did not know Simion would skip Cotroceni; Lulea was confirmed out of AUR.</li><li><span class="dot" style="background:#8a6918;"></span>Grindeanu said he has no more red lines, after months of red lines; hosts note Romania had a full government for 4 months of 2026, then an interim one for five months and counting.</li><li><span class="dot" style="background:#8a6918;"></span>Digi24 debate clip (Daniel Zamfir and others talking over each other) is used as a metaphor for the coalition; the hosts note the national team plays Sweden that night.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Dan's consultations were running live; Grindeanu or Nazare were the names floated, while <b>Victor Ponta</b> said he knew only of two nominations: Grindeanu and himself.</li><li><span class="dot" style="background:#8a6918;"></span><b>Ilie Bolojan</b> reportedly yielded, agreeing to vote a government he is not part of to unblock the situation.</li><li><span class="dot" style="background:#8a6918;"></span>George's labeled speculation: US pressure explains Bolojan's move, citing Marco Rubio telling NBC that Kimberly Guilfoyle (caption garbled) is Trump's emissary; he says he would like to be proven wrong.</li><li><span class="dot" style="background:#8a6918;"></span>Breaking news during the show: a possible surprise "skittle", career diplomat <b>Luca Niculescu</b>, as a feint before the real nomination; UDMR said it will not govern with PSD.</li><li><span class="dot" style="background:#8a6918;"></span>AUR: Simion said he votes no government until Calin Georgescu is released; Petru Ciorpaiu said he did not know Simion would skip Cotroceni; Lulea was confirmed out of AUR.</li><li><span class="dot" style="background:#8a6918;"></span>Grindeanu said he has no more red lines, after months of red lines; hosts note Romania had a full government for 4 months of 2026, then an interim one for five months and counting.</li><li><span class="dot" style="background:#8a6918;"></span>Digi24 debate clip (Daniel Zamfir and others talking over each other) is used as a metaphor for the coalition; the hosts note the national team plays Sweden that night.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Anticipatele nu sunt o sperietoare. Ar trebui sa fie o realitate. Doar ca nu avem curaj sa o facem.&#8221;<cite>— George Buhnici</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">George flags his own Cotroceni scene as conspiracy speculation, not confirmed; the nomination itself had not been announced when the segments were taped.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="leu-and-rating">
+<section class="theme fold" id="leu-and-rating">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Negative direction</span>
     <span class="theme-status">S&amp;P KEPT INVESTMENT GRADE, OUTLOOK NEGATIVE</span><span class="ttag">romania</span><span class="ttag">macro-rates</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Hosts agree the direction for the leu is one-way; the open question is how fast, and BNR keeps buying time.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>S&amp;P's verdict last week: no downgrade to junk, but outlook negative; the chances of avoiding junk next year are "not the happiest"; no further rating events expected this year.</li><li><span class="dot" style="background:#a23f22;"></span>A skeptic argues Romania already borrows like a junk country; Romania borrows at about <b>7.7%</b>, the US at 5%+.</li><li><span class="dot" style="background:#a23f22;"></span>Interim government plus lack of predictability and stability keeps lenders cautious, despite a better 2026 deficit outlook after late-2025 tax measures.</li><li><span class="dot" style="background:#a23f22;"></span>Euro/leu has risen about 10 bani recently; Andrei expects leu to hold about <b>5.34-5.40</b> per euro to year-end barring a spike if early elections are called; the "realistic" rate market people cite is closer to 5.5 than 5.35.</li><li><span class="dot" style="background:#a23f22;"></span>Dollar at its strongest versus the euro since May 2025 (about 1.12 per euro); DXY broke out above 100 to a higher high, first time since April 2025, after ranging between about 95 and 100.</li><li><span class="dot" style="background:#a23f22;"></span>USD/RON around <b>4.76</b>; Andrei expects it to pass 5 RON in coming months (last above 5 in 2022, peaking near 5.18-5.2) if DXY keeps gaining.</li><li><span class="dot" style="background:#a23f22;"></span>CFA Romania (president Adrian Codarlas) forecast: EUR/RON 5.4-5.5 at end-2027, inflation 4-<b>5%</b> versus 6.2% latest, growth 0-0.5%, which the hosts call stagflation and optimistic.</li><li><span class="dot" style="background:#a23f22;"></span>Inflation debate (viewer comments from Tadro and Claudiu): exporters gain from a weak leu, not from inflation itself; central banks target <b>2%</b> so debt-based growth stays workable; Brazil, Argentina, Turkey and Iran currencies used as worse comparisons.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>S&amp;P's verdict last week: no downgrade to junk, but outlook negative; the chances of avoiding junk next year are "not the happiest"; no further rating events expected this year.</li><li><span class="dot" style="background:#a23f22;"></span>A skeptic argues Romania already borrows like a junk country; Romania borrows at about <b>7.7%</b>, the US at 5%+.</li><li><span class="dot" style="background:#a23f22;"></span>Interim government plus lack of predictability and stability keeps lenders cautious, despite a better 2026 deficit outlook after late-2025 tax measures.</li><li><span class="dot" style="background:#a23f22;"></span>Euro/leu has risen about 10 bani recently; Andrei expects leu to hold about <b>5.34-5.40</b> per euro to year-end barring a spike if early elections are called; the "realistic" rate market people cite is closer to 5.5 than 5.35.</li><li><span class="dot" style="background:#a23f22;"></span>Dollar at its strongest versus the euro since May 2025 (about 1.12 per euro); DXY broke out above 100 to a higher high, first time since April 2025, after ranging between about 95 and 100.</li><li><span class="dot" style="background:#a23f22;"></span>USD/RON around <b>4.76</b>; Andrei expects it to pass 5 RON in coming months (last above 5 in 2022, peaking near 5.18-5.2) if DXY keeps gaining.</li><li><span class="dot" style="background:#a23f22;"></span>CFA Romania (president Adrian Codarlas) forecast: EUR/RON 5.4-5.5 at end-2027, inflation 4-<b>5%</b> versus 6.2% latest, growth 0-0.5%, which the hosts call stagflation and optimistic.</li><li><span class="dot" style="background:#a23f22;"></span>Inflation debate (viewer comments from Tadro and Claudiu): exporters gain from a weak leu, not from inflation itself; central banks target <b>2%</b> so debt-based growth stays workable; Brazil, Argentina, Turkey and Iran currencies used as worse comparisons.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;Cursul realist despre care vorbesc oamenii din piata este mai aproape de 55 decat de 535.&#8221;<cite>— Andrei</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Hosts and commenters disagree on whether Romania "escaped" junk; they also separate the exchange-rate story from the inflation story.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bond-selloff">
+<section class="theme fold" id="bond-selloff">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">WHO IS THE IMPOSTOR?</span><span class="ttag">macro-rates</span><span class="ttag">finance</span><span class="ttag">geopolitics</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Normally inversely correlated assets are all rising together; Andrei expects dominoes to fall by early 2027 at the latest.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>5 October 2026: Nasdaq at an all-time high, S&amp;P near one, bond yields at levels not seen since the early 2000s, dollar rising, crypto strong.</li><li><span class="dot" style="background:#8a6918;"></span>France 10-year yield up almost a full point from 3.7% in early July to <b>4.86%</b>, equal to the rise from September 2022 to July 2026 over four years.</li><li><span class="dot" style="background:#8a6918;"></span>Fed raised rates; US yields climbing despite Trump's weekly assurances about Iran; Scott Bessent's "house on fire" with no firefighters.</li><li><span class="dot" style="background:#8a6918;"></span>Milkshake theory of the dollar: rising rates drain liquidity and the strongest currency becomes the refuge, even though Trump historically preferred a weaker dollar for exports.</li><li><span class="dot" style="background:#8a6918;"></span>George: interest rises when the lender doubts repayment; investors with skin in the game have the last word; he cites his interview with Dumitru Bortun, who says Nicusor Dan is lying.</li><li><span class="dot" style="background:#8a6918;"></span>Oligarchs make money in high-rate economies and park it in low-rate ones; with the US paying <b>5%</b>+ and able to print, why take other risks? Reference: Thomas Sowell's Basic Economics.</li><li><span class="dot" style="background:#8a6918;"></span>Europe is hit hardest: Russian gas gone, Hormuz blocked in 2026, voters seeking nostalgia alternatives; France is again in protests with fires.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>5 October 2026: Nasdaq at an all-time high, S&amp;P near one, bond yields at levels not seen since the early 2000s, dollar rising, crypto strong.</li><li><span class="dot" style="background:#8a6918;"></span>France 10-year yield up almost a full point from 3.7% in early July to <b>4.86%</b>, equal to the rise from September 2022 to July 2026 over four years.</li><li><span class="dot" style="background:#8a6918;"></span>Fed raised rates; US yields climbing despite Trump's weekly assurances about Iran; Scott Bessent's "house on fire" with no firefighters.</li><li><span class="dot" style="background:#8a6918;"></span>Milkshake theory of the dollar: rising rates drain liquidity and the strongest currency becomes the refuge, even though Trump historically preferred a weaker dollar for exports.</li><li><span class="dot" style="background:#8a6918;"></span>George: interest rises when the lender doubts repayment; investors with skin in the game have the last word; he cites his interview with Dumitru Bortun, who says Nicusor Dan is lying.</li><li><span class="dot" style="background:#8a6918;"></span>Oligarchs make money in high-rate economies and park it in low-rate ones; with the US paying <b>5%</b>+ and able to print, why take other risks? Reference: Thomas Sowell's Basic Economics.</li><li><span class="dot" style="background:#8a6918;"></span>Europe is hit hardest: Russian gas gone, Hormuz blocked in 2026, voters seeking nostalgia alternatives; France is again in protests with fires.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Cine minte? Cine este impostorul?&#8221;<cite>— Andrei</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Both hosts speculate on timing; Andrei says he cannot say which instrument is wrong.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="oil-diesel-hormuz">
+<section class="theme fold" id="oil-diesel-hormuz">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Active crisis</span>
     <span class="theme-status">REFINED-PRODUCT SQUEEZE</span><span class="ttag">energy</span><span class="ttag">geopolitics</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The crisis has moved from crude to refined product: attacked refineries and thin refining capacity.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>Bloomberg chart: crude exports through Hormuz near the start-of-year level, approaching <b>20 million barrels per day</b>; hosts note some tankers pass with transponders off and others are attacked.</li><li><span class="dot" style="background:#a23f22;"></span>Diesel at all-time highs while crude is below its 2022 and early-2026 peaks; refined product costs more to ship and refineries in the Gulf and Russia (Ukrainian drones) were hit.</li><li><span class="dot" style="background:#a23f22;"></span>G7 and OPEC plan to release over <b>100 million barrels</b> of diesel and crude from emergency stocks; the US strategic reserve is at a level not seen since 1982.</li><li><span class="dot" style="background:#a23f22;"></span>Talk of a US diesel export ban; US pump price near <b>$6</b> a gallon; Trump reportedly used the ban as leverage on Europe; Romania buys US diesel in dollars.</li><li><span class="dot" style="background:#a23f22;"></span>Mediators are Pakistan or Qatar; Trump said he had no interest in negotiating, then two days later said talks were close.</li><li><span class="dot" style="background:#a23f22;"></span>Security spillovers listed by George: a Fly Dubai incident with an Omani pilot, a Russian drone that hit a block in Galati, the Rahova blast, Iranian attacks on the UK prompting US bombers to leave the base.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Bloomberg chart: crude exports through Hormuz near the start-of-year level, approaching <b>20 million barrels per day</b>; hosts note some tankers pass with transponders off and others are attacked.</li><li><span class="dot" style="background:#a23f22;"></span>Diesel at all-time highs while crude is below its 2022 and early-2026 peaks; refined product costs more to ship and refineries in the Gulf and Russia (Ukrainian drones) were hit.</li><li><span class="dot" style="background:#a23f22;"></span>G7 and OPEC plan to release over <b>100 million barrels</b> of diesel and crude from emergency stocks; the US strategic reserve is at a level not seen since 1982.</li><li><span class="dot" style="background:#a23f22;"></span>Talk of a US diesel export ban; US pump price near <b>$6</b> a gallon; Trump reportedly used the ban as leverage on Europe; Romania buys US diesel in dollars.</li><li><span class="dot" style="background:#a23f22;"></span>Mediators are Pakistan or Qatar; Trump said he had no interest in negotiating, then two days later said talks were close.</li><li><span class="dot" style="background:#a23f22;"></span>Security spillovers listed by George: a Fly Dubai incident with an Omani pilot, a Russian drone that hit a block in Galati, the Rahova blast, Iranian attacks on the UK prompting US bombers to leave the base.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Andrei notes he cannot confirm the Bloomberg-based export figures independently.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bmw-case-study">
+<section class="theme fold" id="bmw-case-study">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Structural critique</span>
     <span class="theme-status">GEORGE'S EUROPEAN AUTOS STUDY</span><span class="ttag">consumer</span><span class="ttag">finance</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A once-efficient automaker now earns so little that holding cash in US bonds looks rational, and keeping the business floating is the only counterargument.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>Ten years ago BMW had the best operating margin in autos, <b>13-16%</b>, helped by stamping technology and the entry-level 1 Series.</li><li><span class="dot" style="background:#a23f22;"></span>BMW's CEO guides this year to a <b>2-3%</b> operating margin, with weakness lasting to the end of the decade and recovery in the early 2030s; a BMW layoff of hundreds of managers and thousands of staff was announced.</li><li><span class="dot" style="background:#a23f22;"></span>Volkswagen has announced over <b>100,000</b> job cuts; BMW is dropping the 2 Series Active Tourer, a family car at the entrance of the middle class.</li><li><span class="dot" style="background:#a23f22;"></span>Causes: expensive post-Russian-gas energy, late EV transition, Chinese competition moving into premium, and supplier steel changing quality so robot welds fail.</li><li><span class="dot" style="background:#a23f22;"></span>Ferrari logic: always make one car fewer than demanded to hold price (controlled deflation).</li><li><span class="dot" style="background:#a23f22;"></span>Counter-argument: you must keep the business alive to return to higher margins; Andrei's reply: subscriptions like heated seats do not lift margins enough.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Ten years ago BMW had the best operating margin in autos, <b>13-16%</b>, helped by stamping technology and the entry-level 1 Series.</li><li><span class="dot" style="background:#a23f22;"></span>BMW's CEO guides this year to a <b>2-3%</b> operating margin, with weakness lasting to the end of the decade and recovery in the early 2030s; a BMW layoff of hundreds of managers and thousands of staff was announced.</li><li><span class="dot" style="background:#a23f22;"></span>Volkswagen has announced over <b>100,000</b> job cuts; BMW is dropping the 2 Series Active Tourer, a family car at the entrance of the middle class.</li><li><span class="dot" style="background:#a23f22;"></span>Causes: expensive post-Russian-gas energy, late EV transition, Chinese competition moving into premium, and supplier steel changing quality so robot welds fail.</li><li><span class="dot" style="background:#a23f22;"></span>Ferrari logic: always make one car fewer than demanded to hold price (controlled deflation).</li><li><span class="dot" style="background:#a23f22;"></span>Counter-argument: you must keep the business alive to return to higher margins; Andrei's reply: subscriptions like heated seats do not lift margins enough.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>BMW<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low · to end of decade</span></b><span>Case study: operating margin guided 2-3% versus 13-16% a decade ago.</span></div><div class="namechip"><b>Volkswagen<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low</span></b><span>Over 100,000 job cuts announced; restructuring slow.</span></div><div class="namechip"><b>Ferrari (RACE)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Produces one car fewer than demand to keep prices up.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">George notes friends in factories as the source for supplier-quality claims.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bitcoin-bottom">
+<section class="theme fold" id="bitcoin-bottom">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Medium conviction</span>
     <span class="theme-status">BITCOIN ~$85,170 AFTER REJECTION AT $87,000</span><span class="ttag">crypto</span><span class="ttag">finance</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Crypto looks too stable while bonds and equities diverge; any panic could come first, then liquidity benefits crypto.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin tested <b>$87,000</b> early in the week, was rejected, and trades near $85,170; Ethereum around <b>$2,693</b> with very low daily volatility.</li><li><span class="dot" style="background:#3f6b2e;"></span>Strategy's Michael Saylor reported buying only <b>334 BTC</b> last week, below the level that would pressure markets; STRC has not yet issued heavily.</li><li><span class="dot" style="background:#3f6b2e;"></span>First hint of a Coinbase premium in a long time, a sign of US institutional and ETF inflows.</li><li><span class="dot" style="background:#3f6b2e;"></span>Andrei is about <b>90%</b> convinced the bottom is in; the direction is up even if it ranges; panic could still come first.</li><li><span class="dot" style="background:#3f6b2e;"></span>2020 black swan reminder: Bitcoin went from about <b>$10,000 </b>to $3,600 in weeks, then rallied.</li><li><span class="dot" style="background:#3f6b2e;"></span>Since US ETFs the cycle changed: the drawdown was about <b>50%</b> versus 70-90% historically, suggesting shorter, milder cycles.</li><li><span class="dot" style="background:#3f6b2e;"></span>Crypto may be the industry that profits from a bond or liquidity crisis, after a panic; altcoins with predictable revenue look better.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 4 names · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Bitcoin tested <b>$87,000</b> early in the week, was rejected, and trades near $85,170; Ethereum around <b>$2,693</b> with very low daily volatility.</li><li><span class="dot" style="background:#3f6b2e;"></span>Strategy's Michael Saylor reported buying only <b>334 BTC</b> last week, below the level that would pressure markets; STRC has not yet issued heavily.</li><li><span class="dot" style="background:#3f6b2e;"></span>First hint of a Coinbase premium in a long time, a sign of US institutional and ETF inflows.</li><li><span class="dot" style="background:#3f6b2e;"></span>Andrei is about <b>90%</b> convinced the bottom is in; the direction is up even if it ranges; panic could still come first.</li><li><span class="dot" style="background:#3f6b2e;"></span>2020 black swan reminder: Bitcoin went from about <b>$10,000 </b>to $3,600 in weeks, then rallied.</li><li><span class="dot" style="background:#3f6b2e;"></span>Since US ETFs the cycle changed: the drawdown was about <b>50%</b> versus 70-90% historically, suggesting shorter, milder cycles.</li><li><span class="dot" style="background:#3f6b2e;"></span>Crypto may be the industry that profits from a bond or liquidity crisis, after a panic; altcoins with predictable revenue look better.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Rejected at $87K, near $85K; Andrei says the bear market is finished.</span></div><div class="namechip"><b>Ethereum (ETH)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Around $2,693 on very low volatility.</span></div><div class="namechip"><b>Strategy (MSTR)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Michael Saylor's weekly purchase of 334 BTC.</span></div><div class="namechip"><b>Coinbase (COIN)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Coinbase premium indicator hints at US institutional inflows.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">George says crypto has become "too stable" and expects strong volatility soon; he warns of a self-fulfilling prophecy.</div></div>
@@ -297,6 +336,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🇧🇷</div><div><div class="title">Brazil: first-round results (unofficial) favor the son of Jair Bolsonaro; Brazilian stocks had their best day since 2020, which George compares to the market mood after Trump's 2024 win. <span class="tag">Politics</span></div></div></div><div class="irow"><div class="ic">🤖</div><div><div class="title">Trump is renaming artificial intelligence to "superintelligence", after the Gulf of Mexico and Lake Ontario renames; the hosts promised to cover why later. <span class="tag">AI</span></div></div></div><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Bloomberg (Hormuz export chart), S&amp;P (rating verdict), CFA Romania (2027 forecast), Digi24 (debate), NBC (Rubio comments), Dumitru Bortun interview, Thomas Sowell's Basic Economics, Michael Saylor weekly BTC update, Cryptoviner market update. <span class="tag">Sources</span></div></div></div><div class="irow"><div class="ic">⚽</div><div><div class="title">George wore the national-team shirt hoping it marks a bottom for Romania and its football team. <span class="tag">Culture</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>DXY</b> &mdash; The US dollar index against a basket of major currencies.</div><div><b>Milkshake theory</b> &mdash; Rising rates drain global liquidity so the dollar, as the refuge, strengthens.</div><div><b>Coinbase premium</b> &mdash; Bitcoin's price gap on Coinbase versus other exchanges, read as US institutional demand.</div><div><b>STRC</b> &mdash; Strategy's preferred-stock product used to fund Bitcoin purchases.</div><div><b>BNR</b> &mdash; National Bank of Romania, the central bank defending the leu.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>DXY</b> &mdash; The US dollar index against a basket of major currencies.</div><div><b>Milkshake theory</b> &mdash; Rising rates drain global liquidity so the dollar, as the refuge, strengthens.</div><div><b>Coinbase premium</b> &mdash; Bitcoin's price gap on Coinbase versus other exchanges, read as US institutional demand.</div><div><b>STRC</b> &mdash; Strategy's preferred-stock product used to fund Bitcoin purchases.</div><div><b>BNR</b> &mdash; National Bank of Romania, the central bank defending the leu.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

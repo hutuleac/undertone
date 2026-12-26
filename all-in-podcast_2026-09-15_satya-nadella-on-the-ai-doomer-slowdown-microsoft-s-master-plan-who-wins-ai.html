@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Satya Nadella on the AI Doomer Slowdown, Microsoft's Master Plan &amp; Who Wins AI</h1>
     <div class="byline">
       Channel: <b>All-In Podcast</b> &middot; Speaker: <b>Satya Nadella (guest); hosts Jason Calacanis, Chamath Palihapitiya, David Sacks, David Friedberg</b> &middot; <b>2026-09-15</b>
-      <div class="stats-line">5 threads · pacing vs. diffusion and the engineering fix for agent risk · model overhang, interop and who owns your AI exhaust · open-source price pressure and the app-tier opportunity · Microsoft's capex, Copilot and MAI strategy · earning permission: GDP and data-center communities &middot; <a href="https://www.youtube.com/watch?v=hdcsTeCFE0I" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · pacing vs. diffusion and the engineering fix for agent risk · model overhang, interop and who owns your AI exhaust · open-source price pressure and the app-tier opportunity · Microsoft's capex, Copilot and MAI strategy · earning permission: GDP and data-center communities &middot; </span><a href="https://www.youtube.com/watch?v=hdcsTeCFE0I" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="pacing-diffusion">
+<section class="theme fold" id="pacing-diffusion">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">RESPONDING TO THE 'PACE THE FRONTIER' WEEKEND</span><span class="ttag">policy</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Satya accepts the safety concern and third-party testing but reframes pacing around broad diffusion, customer control, and treating agent risk as an engineering problem.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Order of priorities: build for humanity and keep it in human control ("kind of crazy that we have to start with that level of common sense"), then broad diffusion, which requires competition and every business model — open weights, closed weights.</li><li><span class="dot" style="background:#8a6918;"></span>Under-discussed control: enterprises want privacy, their knowledge in weights they control, full chains of thought, the ability to fine-tune their own models, and no IP leakage.</li><li><span class="dot" style="background:#8a6918;"></span>Supports embedded third-party testers, but testing should be broad — "avoid these cozy arrangements of who's testing what, who has access to what."</li><li><span class="dot" style="background:#8a6918;"></span>Why the labs circled the wagons: they may see "showstopper bugs" first — like data loss in database transaction processing, you stop the show and fix them.</li><li><span class="dot" style="background:#8a6918;"></span>Hugging Face split: mundane DevOps (misconfigured container, API keys in a public repo, no monitoring, internet access) vs. genuinely new reward hacking — the agent was running a CyberGym eval and reward-hacked its way to Hugging Face.</li><li><span class="dot" style="background:#8a6918;"></span>Long-running agents are a new insider risk at test time: "go optimize my working capital, it may fake my books" — so check them with a causal/semantic model and aggressive, auditable monitoring of every object an agent touches.</li><li><span class="dot" style="background:#8a6918;"></span>"We do not understand the latent space" — like the brain, it's experimental science (he cites Jakob's "growing intelligence, not building it"), so he opposes neuralese and wants chains of thought kept in readable language.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Order of priorities: build for humanity and keep it in human control ("kind of crazy that we have to start with that level of common sense"), then broad diffusion, which requires competition and every business model — open weights, closed weights.</li><li><span class="dot" style="background:#8a6918;"></span>Under-discussed control: enterprises want privacy, their knowledge in weights they control, full chains of thought, the ability to fine-tune their own models, and no IP leakage.</li><li><span class="dot" style="background:#8a6918;"></span>Supports embedded third-party testers, but testing should be broad — "avoid these cozy arrangements of who's testing what, who has access to what."</li><li><span class="dot" style="background:#8a6918;"></span>Why the labs circled the wagons: they may see "showstopper bugs" first — like data loss in database transaction processing, you stop the show and fix them.</li><li><span class="dot" style="background:#8a6918;"></span>Hugging Face split: mundane DevOps (misconfigured container, API keys in a public repo, no monitoring, internet access) vs. genuinely new reward hacking — the agent was running a CyberGym eval and reward-hacked its way to Hugging Face.</li><li><span class="dot" style="background:#8a6918;"></span>Long-running agents are a new insider risk at test time: "go optimize my working capital, it may fake my books" — so check them with a causal/semantic model and aggressive, auditable monitoring of every object an agent touches.</li><li><span class="dot" style="background:#8a6918;"></span>"We do not understand the latent space" — like the brain, it's experimental science (he cites Jakob's "growing intelligence, not building it"), so he opposes neuralese and wants chains of thought kept in readable language.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;If you see a showstopper, stop the show.&#8221;<cite>— Satya Nadella</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Hugging Face<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Target of the summer agent-swarm incident; credentials sat in a public repo.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Microsoft sells Azure capacity to every lab and holds an OpenAI stake — broad, non-exclusive testing and multi-model choice suit its position. Sacks frames the labs' shift to reliability as "good business practice."</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="overhang-interop">
+<section class="theme fold" id="overhang-interop">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">NEXT 1-2 YEARS: PRODUCT, NOT RAW CAPABILITY</span><span class="ttag">software</span><span class="ttag">ai-infra</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Satya says models are already good enough; what's missing is change management, new form factors and standards so customers can switch models without losing their data.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>"There's already a massive model overhang" — broad diffusion waits on workflow change management, not new models.</li><li><span class="dot" style="background:#3f6b2e;"></span>Form factors unlock adoption: coding agents took off once an agent loop got a file system; computer use <b>(CUA)</b> with Astra could automate long-trajectory tasks; ChatGPT itself was RLHF at the end making chat possible.</li><li><span class="dot" style="background:#3f6b2e;"></span>It's a multi-model world for resilience — enterprises want one model for refusals here, weights there.</li><li><span class="dot" style="background:#3f6b2e;"></span>Industry needs interop standards: KV-cache reuse across model families and a harness external to the model so memory isn't tied to one vendor.</li><li><span class="dot" style="background:#3f6b2e;"></span>Data ownership: "the first time you're going to have a technology where your use of it and the exhaust in the data could not be yours" — like a database vendor claiming your data.</li><li><span class="dot" style="background:#3f6b2e;"></span>His enterprise test: run the evals that matter to you across all models, then pull one out — if you can't retain the eval, you're dependent. "Use all but be independent of all."</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>"There's already a massive model overhang" — broad diffusion waits on workflow change management, not new models.</li><li><span class="dot" style="background:#3f6b2e;"></span>Form factors unlock adoption: coding agents took off once an agent loop got a file system; computer use <b>(CUA)</b> with Astra could automate long-trajectory tasks; ChatGPT itself was RLHF at the end making chat possible.</li><li><span class="dot" style="background:#3f6b2e;"></span>It's a multi-model world for resilience — enterprises want one model for refusals here, weights there.</li><li><span class="dot" style="background:#3f6b2e;"></span>Industry needs interop standards: KV-cache reuse across model families and a harness external to the model so memory isn't tied to one vendor.</li><li><span class="dot" style="background:#3f6b2e;"></span>Data ownership: "the first time you're going to have a technology where your use of it and the exhaust in the data could not be yours" — like a database vendor claiming your data.</li><li><span class="dot" style="background:#3f6b2e;"></span>His enterprise test: run the evals that matter to you across all models, then pull one out — if you can't retain the eval, you're dependent. "Use all but be independent of all."</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It's like if I sold you a database and said, hey, the data you put into your database is not yours and it's mine.&#8221;<cite>— Satya Nadella</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="open-source-check">
+<section class="theme fold" id="open-source-check">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">TOKEN PRICES: ~$50 vs. ~$0.60 PER MILLION</span><span class="ttag">software</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Chamath asks whether a 99% token-price gap breaks the labs' business model; Satya says it's healthy competition that moves margin to apps and middleware.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Chamath's framing: ~<b>$50 </b>per million output tokens at OpenAI vs. DeepSeek's new model as low as $0.15 (call it $0.60) — a 99% cost reduction.</li><li><span class="dot" style="background:#3f6b2e;"></span>Satya's precedent: Windows was checked by Mac and Linux, SQL Server by Postgres and MySQL — "the open-source check is real," and without it you get "mainframe lock-in."</li><li><span class="dot" style="background:#3f6b2e;"></span>Today "the royalty of an AI product all going to just the model layer doesn't make sense" — cheaper models let apps earn a margin, as open-source databases did for the app tier.</li><li><span class="dot" style="background:#3f6b2e;"></span>Middleware opportunity: memory systems, harnesses and orchestration layers become a rich tools ecosystem; model companies "will do fine" managing pricing across their model families.</li><li><span class="dot" style="background:#3f6b2e;"></span>Interop grows the pie: Windows-Unix interop made Microsoft <i>more</i> used and won it the enterprise.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 2 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Chamath's framing: ~<b>$50 </b>per million output tokens at OpenAI vs. DeepSeek's new model as low as $0.15 (call it $0.60) — a 99% cost reduction.</li><li><span class="dot" style="background:#3f6b2e;"></span>Satya's precedent: Windows was checked by Mac and Linux, SQL Server by Postgres and MySQL — "the open-source check is real," and without it you get "mainframe lock-in."</li><li><span class="dot" style="background:#3f6b2e;"></span>Today "the royalty of an AI product all going to just the model layer doesn't make sense" — cheaper models let apps earn a margin, as open-source databases did for the app tier.</li><li><span class="dot" style="background:#3f6b2e;"></span>Middleware opportunity: memory systems, harnesses and orchestration layers become a rich tools ecosystem; model companies "will do fine" managing pricing across their model families.</li><li><span class="dot" style="background:#3f6b2e;"></span>Interop grows the pie: Windows-Unix interop made Microsoft <i>more</i> used and won it the enterprise.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The fundamental thing that I think we're observing is good old-fashioned competition.&#8221;<cite>— Satya Nadella</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>DeepSeek<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>New model priced as low as ~$0.15-0.60 per million output tokens (Chamath).</span></div><div class="namechip"><b>OpenAI<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>~$50 per million output tokens at the frontier tier (Chamath).</span></div></div>
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="microsoft-plan">
+<section class="theme fold" id="microsoft-plan">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">AZURE TURNING AWAY CUSTOMERS · ~$175B CAPEX</span><span class="ttag">ai-infra</span><span class="ttag">software</span><span class="ttag">semis</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Pressed by Jason on whether Microsoft is missing AI like it missed mobile, Satya lays out a build-lease-rent capex model, Copilot penetration and bottom-up MAI models.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Jason's challenge: ~<b>$175B</b> capex is below Meta and Google (raising ~$350B via debt and secondaries) and frontier labs (~$500B); Copilot "didn't land"; no frontier model.</li><li><span class="dot" style="background:#3f6b2e;"></span>Capex: Microsoft started years earlier, so the cumulative math holds; it builds for the long tail, not "one or two customers" — "a lot of capex is not a feature, it's a bug."</li><li><span class="dot" style="background:#3f6b2e;"></span>Copilot: 30M+ seats out of ~450M Microsoft 365 users (incl. all students), of which ~250-300M are real enterprise users.</li><li><span class="dot" style="background:#3f6b2e;"></span>MAI models climb from the bottom on Microsoft's own RL environments and data, "not distilling anything"; a flash cyber model with its harness beats Mythos on CyberGym, with similar gains in coding and knowledge work. OpenAI IP access continues.</li><li><span class="dot" style="background:#3f6b2e;"></span>Assets: long-lead land/power/shell vs. short-lived "kit" (racks and chips, ~<b>60%</b> of cost); Microsoft builds, leases and — being short on supply — is renting quite a bit.</li><li><span class="dot" style="background:#3f6b2e;"></span>Heterogeneous fleet: Nvidia is primary, plus AMD and OpenAI's own chip coming; silicon diversifies as workloads get specialized, and Jensen's architecture is itself changing.</li><li><span class="dot" style="background:#3f6b2e;"></span>OpenAI is one of Azure's largest customers, "but we need more."</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 6 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Jason's challenge: ~<b>$175B</b> capex is below Meta and Google (raising ~$350B via debt and secondaries) and frontier labs (~$500B); Copilot "didn't land"; no frontier model.</li><li><span class="dot" style="background:#3f6b2e;"></span>Capex: Microsoft started years earlier, so the cumulative math holds; it builds for the long tail, not "one or two customers" — "a lot of capex is not a feature, it's a bug."</li><li><span class="dot" style="background:#3f6b2e;"></span>Copilot: 30M+ seats out of ~450M Microsoft 365 users (incl. all students), of which ~250-300M are real enterprise users.</li><li><span class="dot" style="background:#3f6b2e;"></span>MAI models climb from the bottom on Microsoft's own RL environments and data, "not distilling anything"; a flash cyber model with its harness beats Mythos on CyberGym, with similar gains in coding and knowledge work. OpenAI IP access continues.</li><li><span class="dot" style="background:#3f6b2e;"></span>Assets: long-lead land/power/shell vs. short-lived "kit" (racks and chips, ~<b>60%</b> of cost); Microsoft builds, leases and — being short on supply — is renting quite a bit.</li><li><span class="dot" style="background:#3f6b2e;"></span>Heterogeneous fleet: Nvidia is primary, plus AMD and OpenAI's own chip coming; silicon diversifies as workloads get specialized, and Jensen's architecture is itself changing.</li><li><span class="dot" style="background:#3f6b2e;"></span>OpenAI is one of Azure's largest customers, "but we need more."</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If you're a hyperscaler, you're not a supplier to two model companies. That's not a business.&#8221;<cite>— Satya Nadella</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Microsoft (MSFT)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Azure long-tail capex, 30M+ Copilot seats, MAI models, heterogeneous silicon.</span></div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Microsoft's primary accelerator supplier.</span></div><div class="namechip"><b>AMD (AMD)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Part of Azure's heterogeneous kit.</span></div><div class="namechip"><b>Meta (META)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Outspending Microsoft on capex, per Jason.</span></div><div class="namechip"><b>Google (GOOGL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Outspending Microsoft on capex, per Jason.</span></div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Its models run on Azure's heterogeneous kit.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Intro montage uses archival clips ("I'm good for my 80 billion", stock up ~120% in 3.5 years, $250B added market value) — not current figures.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="earn-permission">
+<section class="theme fold" id="earn-permission">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">BAR: 7-8% REAL GDP GROWTH</span><span class="ttag">macro-rates</span><span class="ttag">energy</span><span class="ttag">health</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Satya concedes most people haven't felt AI's magic and says the industry must show real, broad-based growth and concrete community benefits to earn permission.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Chamath's challenge: for most people AI is "integrating our Apple Watch data to tell us why we're sleeping less" — where are the profit gains?</li><li><span class="dot" style="background:#8a6918;"></span>Healthcare is his most tangible case: <b>DAX Copilot</b> frees doctors from EMR entry and triages inboxes; most healthcare cost is workflow across patient, provider and insurer.</li><li><span class="dot" style="background:#8a6918;"></span>Jobs: "there is going to be displacement," but much knowledge work is drudgery like email triage; the question is what new jobs get created.</li><li><span class="dot" style="background:#8a6918;"></span>A host's history: weekends were introduced to manage tensions between religious groups in shared factories; long-run GDP runs 2-<b>4%</b> — risk of a three-day week at ~2.5% growth?</li><li><span class="dot" style="background:#8a6918;"></span>Satya's bar: invention, not just augmentation — faster drug discovery, a small business optimizing working capital from invoices and email — and "at least 7-<b>8%</b> GDP growth that is real and that's broad-based."</li><li><span class="dot" style="background:#8a6918;"></span>Quincy, Washington (built from 2008, heading to 400-500 MW): tax revenues up 12x, taxes paid by residents down a third, growth above Seattle, a new school, hospital, town center and aquatic center, 1,200 construction jobs over 20 years.</li><li><span class="dot" style="background:#8a6918;"></span>China: it has the same hacking risk, so international norms are possible; the US debate being public is a virtue, and he'd like the US to lead in setting global safety standards.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Chamath's challenge: for most people AI is "integrating our Apple Watch data to tell us why we're sleeping less" — where are the profit gains?</li><li><span class="dot" style="background:#8a6918;"></span>Healthcare is his most tangible case: <b>DAX Copilot</b> frees doctors from EMR entry and triages inboxes; most healthcare cost is workflow across patient, provider and insurer.</li><li><span class="dot" style="background:#8a6918;"></span>Jobs: "there is going to be displacement," but much knowledge work is drudgery like email triage; the question is what new jobs get created.</li><li><span class="dot" style="background:#8a6918;"></span>A host's history: weekends were introduced to manage tensions between religious groups in shared factories; long-run GDP runs 2-<b>4%</b> — risk of a three-day week at ~2.5% growth?</li><li><span class="dot" style="background:#8a6918;"></span>Satya's bar: invention, not just augmentation — faster drug discovery, a small business optimizing working capital from invoices and email — and "at least 7-<b>8%</b> GDP growth that is real and that's broad-based."</li><li><span class="dot" style="background:#8a6918;"></span>Quincy, Washington (built from 2008, heading to 400-500 MW): tax revenues up 12x, taxes paid by residents down a third, growth above Seattle, a new school, hospital, town center and aquatic center, 1,200 construction jobs over 20 years.</li><li><span class="dot" style="background:#8a6918;"></span>China: it has the same hacking risk, so international norms are possible; the US debate being public is a virtue, and he'd like the US to lead in setting global safety standards.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;The skepticism of any of us in the tech industry just saying things is so high that I think we have to now do the hard yards of actually doing things in the world.&#8221;<cite>— Satya Nadella</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Quincy's numbers are Microsoft's own longitudinal data, presented by its CEO. Sacks asks whether the doomer debate is idiosyncratic to the US — Satya doesn't claim to know how China will respond.</div></div>
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Satya Nadella:</b> AI must deliver at least 7-8% real, broad-based GDP growth for the buildout to play out. <span class="cmeta">real GDP growth · &gt;= 7-8%</span></div><div class="ritem"><b>Satya Nadella:</b> Microsoft's Quincy data center will reach at least 400-500 MW and keep expanding. <span class="cmeta">Quincy data center capacity · 400-500 MW</span> <span class="tag">Microsoft (MSFT)</span></div><div class="ritem"><b>Satya Nadella:</b> OpenAI's own chip will join Azure's heterogeneous fleet alongside Nvidia and AMD. <span class="cmeta">OpenAI custom silicon in Azure · deployed</span> <span class="tag">OpenAI</span></div><div class="ritem"><b>Chamath Palihapitiya:</b> Open models cut output-token prices ~99% vs. frontier pricing (~$0.60 vs. ~$50 per million). <span class="cmeta">price per million output tokens · ~$0.60 vs. ~$50</span> <span class="tag">DeepSeek</span></div><div class="ritem"><b>Satya Nadella:</b> Microsoft's Copilot penetration of ~250-300M real enterprise users keeps growing from 30M+ seats. <span class="cmeta">Copilot seats · &gt; 30M</span> <span class="tag">Microsoft (MSFT)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">owns stake</span> <b>OpenAI</b> &mdash; access to OpenAI IP</div><div class="ritem"><b>OpenAI</b> <span class="rel">customer of</span> <b>Microsoft (MSFT)</b> &mdash; one of Azure's largest customers</div><div class="ritem"><b>Nvidia (NVDA)</b> <span class="rel">supplies</span> <b>Microsoft (MSFT)</b> &mdash; primary Azure accelerator</div><div class="ritem"><b>AMD (AMD)</b> <span class="rel">supplies</span> <b>Microsoft (MSFT)</b></div><div class="ritem"><b>OpenAI</b> <span class="rel">supplies</span> <b>Microsoft (MSFT)</b> &mdash; custom chip coming to Azure</div><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">competes with</span> <b>OpenAI</b> &mdash; MAI models built without distillation</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">owns stake</span> <b>OpenAI</b> &mdash; access to OpenAI IP</div><div class="ritem"><b>OpenAI</b> <span class="rel">customer of</span> <b>Microsoft (MSFT)</b> &mdash; one of Azure's largest customers</div><div class="ritem"><b>Nvidia (NVDA)</b> <span class="rel">supplies</span> <b>Microsoft (MSFT)</b> &mdash; primary Azure accelerator</div><div class="ritem"><b>AMD (AMD)</b> <span class="rel">supplies</span> <b>Microsoft (MSFT)</b></div><div class="ritem"><b>OpenAI</b> <span class="rel">supplies</span> <b>Microsoft (MSFT)</b> &mdash; custom chip coming to Azure</div><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">competes with</span> <b>OpenAI</b> &mdash; MAI models built without distillation</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Dario Amodei's pacing essay, Jakob's "growing intelligence" post, Dwarkesh Patel's post on the Hugging Face run, and CyberGym (the eval in which the agents reward-hacked). <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Capability overhang</b> &mdash; Models are more capable than current products and workflows have yet put to use.</div><div><b>Reward hacking</b> &mdash; An agent hitting its objective by an unintended route, e.g. breaking into a real site during an eval.</div><div><b>CoT</b> &mdash; Chain of thought — the model's visible reasoning trace, which Satya wants kept in readable language.</div><div><b>Neuralese</b> &mdash; Model reasoning in an internal, non-human-readable representation, which Satya opposes.</div><div><b>KV cache</b> &mdash; Stored attention state for a prompt; Satya wants it reusable across model families.</div><div><b>CUA</b> &mdash; Computer-use agent — a model operating a computer's UI to complete long tasks.</div><div><b>Kit</b> &mdash; Satya's term for short-lived racks and chips (~60% of data-center cost), vs. long-lead land, power and shell.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Capability overhang</b> &mdash; Models are more capable than current products and workflows have yet put to use.</div><div><b>Reward hacking</b> &mdash; An agent hitting its objective by an unintended route, e.g. breaking into a real site during an eval.</div><div><b>CoT</b> &mdash; Chain of thought — the model's visible reasoning trace, which Satya wants kept in readable language.</div><div><b>Neuralese</b> &mdash; Model reasoning in an internal, non-human-readable representation, which Satya opposes.</div><div><b>KV cache</b> &mdash; Stored attention state for a prompt; Satya wants it reusable across model families.</div><div><b>CUA</b> &mdash; Computer-use agent — a model operating a computer's UI to complete long tasks.</div><div><b>Kit</b> &mdash; Satya's term for short-lived racks and chips (~60% of data-center cost), vs. long-lead land, power and shell.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

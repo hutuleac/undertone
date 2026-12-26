@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Superhuman CEO: How to Position Yourself Now Before the Next AI Phase (2026-2027)</h1>
     <div class="byline">
       Channel: <b>Silicon Valley Girl</b> &middot; Speaker: <b>Shishir Mehrotra (CEO, Superhuman/Grammarly) &amp; Sasha (host)</b> &middot; <b>2026-09-08</b>
-      <div class="stats-line">6 threads · career strategy, becoming a manager, the PSHE ladder, AI-doesn't-replace framing, a hiring exercise, and inside Grammarly/Superhuman Go's agent stack &middot; <a href="https://youtu.be/JEZVl3BkSLk" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · career strategy, becoming a manager, the PSHE ladder, AI-doesn't-replace framing, a hiring exercise, and inside Grammarly/Superhuman Go's agent stack &middot; </span><a href="https://youtu.be/JEZVl3BkSLk" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="skip-recruiting">
+<section class="theme fold" id="skip-recruiting">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status"></span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Shishir's advice for the next 12 months is to stop optimizing for interviews and start building visible work — then learn a skill most people never practice on purpose: managing.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>His own Spotify board seat traces back to an article he wrote ("Four Minutes to Package") that reached Daniel Ek through a chain of people who passed it along — not a job application</li><li><span class="dot" style="background:#3f6b2e;"></span>At Superhuman, an AI-based email rule auto-routes anyone opening with "I'd like the job" into a separate recruiting folder — a lower-priority pipeline, distinct from people he actually wants to build a relationship with</li><li><span class="dot" style="background:#3f6b2e;"></span>His core advice: start projects and write things people can see — distribution is cheap now, so <i>being interesting</i> matters more than interview prep</li><li><span class="dot" style="background:#3f6b2e;"></span>He's reversed decades of advice: he used to tell people to become a great individual performer first; now, as AI absorbs execution work, junior hires find themselves managing workflows, tools and agents much earlier in their careers</li><li><span class="dot" style="background:#3f6b2e;"></span>His method for building that judgment: rehearse it in low-stakes reps first — "go out in the driveway and play basketball," not your first game on live broadcast — via a side project with a friend and fast feedback loops</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>His own Spotify board seat traces back to an article he wrote ("Four Minutes to Package") that reached Daniel Ek through a chain of people who passed it along — not a job application</li><li><span class="dot" style="background:#3f6b2e;"></span>At Superhuman, an AI-based email rule auto-routes anyone opening with "I'd like the job" into a separate recruiting folder — a lower-priority pipeline, distinct from people he actually wants to build a relationship with</li><li><span class="dot" style="background:#3f6b2e;"></span>His core advice: start projects and write things people can see — distribution is cheap now, so <i>being interesting</i> matters more than interview prep</li><li><span class="dot" style="background:#3f6b2e;"></span>He's reversed decades of advice: he used to tell people to become a great individual performer first; now, as AI absorbs execution work, junior hires find themselves managing workflows, tools and agents much earlier in their careers</li><li><span class="dot" style="background:#3f6b2e;"></span>His method for building that judgment: rehearse it in low-stakes reps first — "go out in the driveway and play basketball," not your first game on live broadcast — via a side project with a friend and fast feedback loops</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The most interesting candidates I've ever hired... usually come about through some kind of interaction that didn't start with 'I'd like the job.'&#8221;<cite>— Shishir Mehrotra</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="pshe-ladder">
+<section class="theme fold" id="pshe-ladder">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status"></span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A four-letter model — Problem, Solution, How, Execution — reframes what actually gets someone promoted, and Shishir says AI just moved the whole ladder up.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>PSHE</b> ladder: junior hires are handed pure Execution; with experience they choose <i>How</i>; more senior people design <i>Solutions</i>; the most senior define the <i>Problem</i> itself</li><li><span class="dot" style="background:#3f6b2e;"></span>A Google infrastructure exec plotted her team on this axis against scope/volume and found an S-curve she called the "valley of disappointment" — the point where employees expect scope to keep driving promotion, but judgment starts mattering instead</li><li><span class="dot" style="background:#3f6b2e;"></span>The same framework applies across engineers, designers, salespeople and marketers — it's a shift in what a company values in senior people, not a role-specific rubric</li><li><span class="dot" style="background:#3f6b2e;"></span>AI moves the ladder up: it increasingly handles execution and can even propose solutions, but defining the right problem — and judging whether an AI-proposed solution is actually good — stays almost entirely human</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>PSHE</b> ladder: junior hires are handed pure Execution; with experience they choose <i>How</i>; more senior people design <i>Solutions</i>; the most senior define the <i>Problem</i> itself</li><li><span class="dot" style="background:#3f6b2e;"></span>A Google infrastructure exec plotted her team on this axis against scope/volume and found an S-curve she called the "valley of disappointment" — the point where employees expect scope to keep driving promotion, but judgment starts mattering instead</li><li><span class="dot" style="background:#3f6b2e;"></span>The same framework applies across engineers, designers, salespeople and marketers — it's a shift in what a company values in senior people, not a role-specific rubric</li><li><span class="dot" style="background:#3f6b2e;"></span>AI moves the ladder up: it increasingly handles execution and can even propose solutions, but defining the right problem — and judging whether an AI-proposed solution is actually good — stays almost entirely human</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Can you imagine a world with artificial intelligence everywhere — this actually moves this whole ladder up.&#8221;<cite>— Shishir Mehrotra</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-not-replace">
+<section class="theme fold" id="ai-not-replace">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status"></span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Shishir rejects "replace" as zero-sum thinking, and reaches for a construction analogy and a 50-year marketing case study to make the point.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Analogy: electric drills didn't kill construction jobs — they let the industry build skyscrapers, and net construction employment rose</li><li><span class="dot" style="background:#8a6918;"></span>Marketing case study: <i>Mad Men</i>-era agencies made one ad a year with one jingle for a small client roster; digital marketing forced a shift to producing <b>millions</b> of ad variants, which changed who got hired — systems thinkers, not solo creative geniuses</li><li><span class="dot" style="background:#8a6918;"></span>On today's junior marketers who worry Claude replaces their storytelling job: he disagrees — the underlying skill (coming up with a great idea) hasn't disappeared, only the volume expectation changed, since AI can expand one idea into hundreds of variants but can't originate the idea itself</li><li><span class="dot" style="background:#8a6918;"></span>That shift also demands a new skill: judging which of the hundred AI-generated variants is actually good, which he says is itself learned through repeated practice, not innate taste</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Analogy: electric drills didn't kill construction jobs — they let the industry build skyscrapers, and net construction employment rose</li><li><span class="dot" style="background:#8a6918;"></span>Marketing case study: <i>Mad Men</i>-era agencies made one ad a year with one jingle for a small client roster; digital marketing forced a shift to producing <b>millions</b> of ad variants, which changed who got hired — systems thinkers, not solo creative geniuses</li><li><span class="dot" style="background:#8a6918;"></span>On today's junior marketers who worry Claude replaces their storytelling job: he disagrees — the underlying skill (coming up with a great idea) hasn't disappeared, only the volume expectation changed, since AI can expand one idea into hundreds of variants but can't originate the idea itself</li><li><span class="dot" style="background:#8a6918;"></span>That shift also demands a new skill: judging which of the hundred AI-generated variants is actually good, which he says is itself learned through repeated practice, not innate taste</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is his own framing, not a neutral academic claim — and it's also the framing that best justifies the AI-agent product his company sells (see the agent-stack theme below).</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="eigenquestion">
+<section class="theme fold" id="eigenquestion">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Hiring technique</span>
     <span class="theme-status"></span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">His top hiring signal isn't whether someone gives the right answer — it's whether they find the right question to ask.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Coined term "self-eigenquestion" (borrowed from linear algebra's <i>eigenvector</i>) — the one question in a set whose answer would resolve most of the others</li><li><span class="dot" style="background:#3f6b2e;"></span>His long-running interview prompt, used in <b>hundreds</b> of interviews: "Scientists invented a teleportation device — how do you bring it to market?" — he then forces candidates to narrow dozens of clarifying questions down to just two</li><li><span class="dot" style="background:#3f6b2e;"></span>Best answer he's gotten mapped it on two axes — is it safe for people, and is it capital- or operating-expense heavy — producing four distinct go-to-market strategies: put one in every home like a phone if it's safe and cheap to use; sell to governments like airports if it's safe but expensive; use it for low-stakes disposal (e.g. garbage) if it's unsafe and cheap; use it for high-stakes cases with no alternative (e.g. shipping organs to Africa) if it's unsafe and expensive</li><li><span class="dot" style="background:#3f6b2e;"></span>He recommends practicing the skill on genuinely low-stakes problems — he's tested the teleportation question on 5-year-olds, who sometimes reach the sharper safety question ("does it explode?") faster than adults do</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Coined term "self-eigenquestion" (borrowed from linear algebra's <i>eigenvector</i>) — the one question in a set whose answer would resolve most of the others</li><li><span class="dot" style="background:#3f6b2e;"></span>His long-running interview prompt, used in <b>hundreds</b> of interviews: "Scientists invented a teleportation device — how do you bring it to market?" — he then forces candidates to narrow dozens of clarifying questions down to just two</li><li><span class="dot" style="background:#3f6b2e;"></span>Best answer he's gotten mapped it on two axes — is it safe for people, and is it capital- or operating-expense heavy — producing four distinct go-to-market strategies: put one in every home like a phone if it's safe and cheap to use; sell to governments like airports if it's safe but expensive; use it for low-stakes disposal (e.g. garbage) if it's unsafe and cheap; use it for high-stakes cases with no alternative (e.g. shipping organs to Africa) if it's unsafe and expensive</li><li><span class="dot" style="background:#3f6b2e;"></span>He recommends practicing the skill on genuinely low-stakes problems — he's tested the teleportation question on 5-year-olds, who sometimes reach the sharper safety question ("does it explode?") faster than adults do</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It's not about finding the right answer — it's about asking the right question.&#8221;<cite>— Shishir Mehrotra</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="agent-stack">
+<section class="theme fold" id="agent-stack">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Product demo (self-interested)</span>
     <span class="theme-status"></span><span class="ttag">software</span><span class="ttag">dev-workflow</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Grammarly quietly became one of the highest-volume AI products in the world, and Shishir just split it into a general agent platform.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Grammarly processes <b>100 billion+</b> LLM queries per week — over 3,000 requests per active user per day — across roughly 1 million distinct app surfaces daily (web, desktop, mobile)</li><li><span class="dot" style="background:#8a6918;"></span>Three weeks before this recording, Superhuman split the product: Grammarly keeps its grammar-agent role, while a new product, <i>Superhuman Go</i>, opens the same underlying infrastructure (his "AI superhighway" metaphor) to custom agents</li><li><span class="dot" style="background:#8a6918;"></span>His framing of three AI product metaphors: <i>chat</i> (a conversational agent you have to open and prompt), <i>to-do</i> (checklist automation), and the one he thinks is underused — <i>help</i> (an agent that acts unprompted, inside your existing tools)</li><li><span class="dot" style="background:#8a6918;"></span>Demoed agents: a fact-checker that silently verifies claims as he types (catching a wrong quarterly-revenue figure before sending), a "placeholder filler" that auto-completes his own bracketed notes-to-self using connected mail/calendar/docs, and a calendar agent that flags scheduling conflicts across two separate email threads</li><li><span class="dot" style="background:#8a6918;"></span>A publishing customer replaced roughly a dozen journals' worth of manual review departments (legal, fact-check, brand, sourcing — 16 teams) with one agent stack that runs checks continuously as a reporter writes, instead of at the end</li><li><span class="dot" style="background:#8a6918;"></span>Users on this "help" model send thousands of requests a day versus roughly 10/day for a typical heavy ChatGPT or Claude user, because the agent acts without being asked</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Grammarly processes <b>100 billion+</b> LLM queries per week — over 3,000 requests per active user per day — across roughly 1 million distinct app surfaces daily (web, desktop, mobile)</li><li><span class="dot" style="background:#8a6918;"></span>Three weeks before this recording, Superhuman split the product: Grammarly keeps its grammar-agent role, while a new product, <i>Superhuman Go</i>, opens the same underlying infrastructure (his "AI superhighway" metaphor) to custom agents</li><li><span class="dot" style="background:#8a6918;"></span>His framing of three AI product metaphors: <i>chat</i> (a conversational agent you have to open and prompt), <i>to-do</i> (checklist automation), and the one he thinks is underused — <i>help</i> (an agent that acts unprompted, inside your existing tools)</li><li><span class="dot" style="background:#8a6918;"></span>Demoed agents: a fact-checker that silently verifies claims as he types (catching a wrong quarterly-revenue figure before sending), a "placeholder filler" that auto-completes his own bracketed notes-to-self using connected mail/calendar/docs, and a calendar agent that flags scheduling conflicts across two separate email threads</li><li><span class="dot" style="background:#8a6918;"></span>A publishing customer replaced roughly a dozen journals' worth of manual review departments (legal, fact-check, brand, sourcing — 16 teams) with one agent stack that runs checks continuously as a reporter writes, instead of at the end</li><li><span class="dot" style="background:#8a6918;"></span>Users on this "help" model send thousands of requests a day versus roughly 10/day for a typical heavy ChatGPT or Claude user, because the agent acts without being asked</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Help is: an agent that comes to where I work before I ask anything, and helps me out of the blue.&#8221;<cite>— Shishir Mehrotra</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is a live product demo from the company's own CEO, not an independent test — treat the usage stats and workflow claims as vendor-reported.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bill-campbell">
+<section class="theme fold" id="bill-campbell">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Mentorship lesson</span>
     <span class="theme-status"></span><span class="ttag">career</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Shishir's most enduring lesson from legendary Silicon Valley coach Bill Campbell wasn't about strategy — it was about how to measure his own success.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Shishir began working with Campbell in 2000, shortly after Campbell left Intuit and started informally coaching founders backed by Kleiner Perkins</li><li><span class="dot" style="background:#3f6b2e;"></span>When Shishir, then about 21 and running his first company, offered to formalize a paid consulting agreement, Campbell refused — he said he'd been lucky all his life and everything he earned already went to charity</li><li><span class="dot" style="background:#3f6b2e;"></span>Campbell's real answer to "what motivates you": he kept a running list of how many people he'd mentored who became Fortune 500 CEOs — by 2000 the list already had ~20 names, and later included Larry Page, Steve Jobs and Jeff Bezos</li><li><span class="dot" style="background:#3f6b2e;"></span>At Campbell's funeral, Shishir noticed nearly every speaker told the same story — that Campbell gave them what felt like unlimited personal time and cared only about their success</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Shishir began working with Campbell in 2000, shortly after Campbell left Intuit and started informally coaching founders backed by Kleiner Perkins</li><li><span class="dot" style="background:#3f6b2e;"></span>When Shishir, then about 21 and running his first company, offered to formalize a paid consulting agreement, Campbell refused — he said he'd been lucky all his life and everything he earned already went to charity</li><li><span class="dot" style="background:#3f6b2e;"></span>Campbell's real answer to "what motivates you": he kept a running list of how many people he'd mentored who became Fortune 500 CEOs — by 2000 the list already had ~20 names, and later included Larry Page, Steve Jobs and Jeff Bezos</li><li><span class="dot" style="background:#3f6b2e;"></span>At Campbell's funeral, Shishir noticed nearly every speaker told the same story — that Campbell gave them what felt like unlimited personal time and cared only about their success</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If you want to be a good partner, a good manager, a good leader, you have to root for your people to succeed.&#8221;<cite>— Shishir Mehrotra</cite></div>
       
       
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Shishir Mehrotra:</b> Grammarly LLM query volume <span class="cmeta">weekly LLM queries · 100 billion+</span> <i>if vendor-reported by the company's own CEO</i> <span class="tag">Grammarly</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Superhuman</b> <span class="rel">acquires</span> <b>Grammarly</b> &mdash; Superhuman's CEO now leads the combined company, which includes Grammarly's 40M+ daily users</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Superhuman</b> <span class="rel">acquires</span> <b>Grammarly</b> &mdash; Superhuman's CEO now leads the combined company, which includes Grammarly's 40M+ daily users</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>PSHE</b> &mdash; Shishir's internal career-ladder framework: Problem, Solution, How, Execution — each rung representing a higher level of judgment expected of an employee.</div><div><b>Self-eigenquestion</b> &mdash; Shishir's term (from linear algebra's "eigenvector") for the single question in a set whose answer resolves most of the others — his core hiring and problem-framing signal.</div><div><b>Superhuman Go</b> &mdash; New agent-builder product launched roughly three weeks before this recording, built on the same cross-app infrastructure that powers Grammarly, letting users create custom "help"-style agents.</div><div><b>AI superhighway</b> &mdash; Shishir's internal metaphor for Grammarly's cross-app annotation and suggestion infrastructure, now opened up to third-party agents via Superhuman Go.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>PSHE</b> &mdash; Shishir's internal career-ladder framework: Problem, Solution, How, Execution — each rung representing a higher level of judgment expected of an employee.</div><div><b>Self-eigenquestion</b> &mdash; Shishir's term (from linear algebra's "eigenvector") for the single question in a set whose answer resolves most of the others — his core hiring and problem-framing signal.</div><div><b>Superhuman Go</b> &mdash; New agent-builder product launched roughly three weeks before this recording, built on the same cross-app infrastructure that powers Grammarly, letting users create custom "help"-style agents.</div><div><b>AI superhighway</b> &mdash; Shishir's internal metaphor for Grammarly's cross-app annotation and suggestion infrastructure, now opened up to third-party agents via Superhuman Go.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

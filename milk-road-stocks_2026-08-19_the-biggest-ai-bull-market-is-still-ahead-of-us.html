@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>The Biggest AI Bull Market Is Still Ahead of Us</h1>
     <div class="byline">
       Channel: <b>Milk Road Stocks</b> &middot; Speaker: <b>LG (host) &amp; Kyle (Milk Road co-owner/market analyst)</b> &middot; <b>2026-08-19</b>
-      <div class="stats-line">4 threads · Goldilocks macro backdrop, the AI-jobs debate, ROI-positive AI stack, barbell portfolio strategy &middot; <a href="https://www.youtube.com/watch?v=2F99aOxwJrg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">4 threads · Goldilocks macro backdrop, the AI-jobs debate, ROI-positive AI stack, barbell portfolio strategy &middot; </span><a href="https://www.youtube.com/watch?v=2F99aOxwJrg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="goldilocks-macro">
+<section class="theme fold" id="goldilocks-macro">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Macro thesis, contested externally</span>
     <span class="theme-status">LIVE — Kyle says the setup has been building since ~June/July 2026</span><span class="ttag">macro-rates</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>AI is lifting earnings without lifting hiring or wages, so growth isn't feeding inflation — which keeps the Fed on hold and stocks grinding higher.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>ISM is above 56 — normally a sign the economy is overheating toward a Fed hike, but unemployment (~<b>4%</b>, still above the ~3% cycle low) and non-farm payrolls (net negative last month) aren't confirming that overheating.</li><li><span class="dot" style="background:#8a6918;"></span>CPI peaked near <b>4.2%</b> earlier this year (driven by oil/Iran war and the Strait of Hormuz closure) and has cooled to 3.4%; oil is at $84 and Kyle expects a slide back into the $60s to keep dragging inflation toward the Fed's 2% target.</li><li><span class="dot" style="background:#8a6918;"></span>Kalshi/Polymarket odds of a September hike were ~<b>60%</b> a couple weeks ago; now the market prices ~71% odds the Fed holds (even ~1.2% odds of a cut), and that hold is priced across nearly every Fed meeting through January.</li><li><span class="dot" style="background:#8a6918;"></span>Kyle's read: capex growth in AI infrastructure is now large enough (he pegs it above the 3.2-<b>3.5%</b> range he references) that even a hike or two wouldn't derail the buildout — but materially higher rates would eventually bite.</li><li><span class="dot" style="background:#8a6918;"></span>Contrast with 2022: that inflation spike was a supply-chain problem; this one has been an energy/oil shock layered on an otherwise cool labor market — a different mechanism, in Kyle's framing.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>ISM is above 56 — normally a sign the economy is overheating toward a Fed hike, but unemployment (~<b>4%</b>, still above the ~3% cycle low) and non-farm payrolls (net negative last month) aren't confirming that overheating.</li><li><span class="dot" style="background:#8a6918;"></span>CPI peaked near <b>4.2%</b> earlier this year (driven by oil/Iran war and the Strait of Hormuz closure) and has cooled to 3.4%; oil is at $84 and Kyle expects a slide back into the $60s to keep dragging inflation toward the Fed's 2% target.</li><li><span class="dot" style="background:#8a6918;"></span>Kalshi/Polymarket odds of a September hike were ~<b>60%</b> a couple weeks ago; now the market prices ~71% odds the Fed holds (even ~1.2% odds of a cut), and that hold is priced across nearly every Fed meeting through January.</li><li><span class="dot" style="background:#8a6918;"></span>Kyle's read: capex growth in AI infrastructure is now large enough (he pegs it above the 3.2-<b>3.5%</b> range he references) that even a hike or two wouldn't derail the buildout — but materially higher rates would eventually bite.</li><li><span class="dot" style="background:#8a6918;"></span>Contrast with 2022: that inflation spike was a supply-chain problem; this one has been an energy/oil shock layered on an otherwise cool labor market — a different mechanism, in Kyle's framing.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;We are seeing the integration and adoption of AI and soon AI agents, which is growing revenues without growing the human count inside of companies... that means the stock market can go much higher without causing inflation to go much higher.&#8221;<cite>— Kyle</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is Kyle's own thesis, coined and pushed on Twitter over the prior two to three months — he acknowledges pullbacks will keep happening and that the Goldilocks window itself won't last forever (he flags a possible end "next year").</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-jobs-debate">
+<section class="theme fold" id="ai-jobs-debate">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Opinion, self-described as contested</span>
     <span class="theme-status"></span><span class="ttag">career</span><span class="ttag">policy</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Kyle argues AI raises profit per employee, so companies will hire more AI-literate workers, not fewer workers overall — near term.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>His framing: as AI makes each employee more productive/profitable, companies want to hire more people who can use AI to capture that extra profit, rather than shrink headcount.</li><li><span class="dot" style="background:#8a6918;"></span>Cites his own two companies as hiring throughout, conditional on candidates using AI.</li><li><span class="dot" style="background:#8a6918;"></span>Robotics/physical automation is the disruption he expects to actually displace labor at scale — but he places that around 2029-2030, calling it a slow scale-out.</li><li><span class="dot" style="background:#8a6918;"></span>Used a personal anecdote to make the case to skeptical, non-AI family members: a school assignment that used to be a 10-page essay can now be a full engineering blueprint, 3D rendering, bill of materials and sourcing plan — the point being AI raises what one person can deliver rather than eliminating the need for people.</li><li><span class="dot" style="background:#8a6918;"></span>Flags the second-order risk himself: more jobs and higher consumption could eventually re-accelerate inflation, unless AI-driven manufacturing/robotics and cheaper energy offset it by pushing the cost of goods down.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>His framing: as AI makes each employee more productive/profitable, companies want to hire more people who can use AI to capture that extra profit, rather than shrink headcount.</li><li><span class="dot" style="background:#8a6918;"></span>Cites his own two companies as hiring throughout, conditional on candidates using AI.</li><li><span class="dot" style="background:#8a6918;"></span>Robotics/physical automation is the disruption he expects to actually displace labor at scale — but he places that around 2029-2030, calling it a slow scale-out.</li><li><span class="dot" style="background:#8a6918;"></span>Used a personal anecdote to make the case to skeptical, non-AI family members: a school assignment that used to be a 10-page essay can now be a full engineering blueprint, 3D rendering, bill of materials and sourcing plan — the point being AI raises what one person can deliver rather than eliminating the need for people.</li><li><span class="dot" style="background:#8a6918;"></span>Flags the second-order risk himself: more jobs and higher consumption could eventually re-accelerate inflation, unless AI-driven manufacturing/robotics and cheaper energy offset it by pushing the cost of goods down.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;It's not that they're going to be able to fast-track their 10-page report — it's that the assignment should no longer be a 10-page report now that they can do so much more.&#8221;<cite>— LG, paraphrasing Kyle's framing</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kyle explicitly says he doesn't know when/if the inflation offset from AI-driven manufacturing materializes — "I'm sure we'll probably get inflation pickup before then, but I don't know."</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-stack-roi">
+<section class="theme fold" id="ai-stack-roi">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">Confirmed by Q2 2026 revenue figures cited in the episode</span><span class="ttag">ai-infra</span><span class="ttag">software</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Infrastructure, model and application layers are all making money on AI spend right now, which Kyle says means the buildout keeps scaling rather than stalling.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Among 117 companies with <b>$500M</b>+ annual revenue, those spending on LLM tokens grew revenue roughly 3x faster than those that didn't, per a chart Kyle cites (source not named beyond "a chart").</li><li><span class="dot" style="background:#3f6b2e;"></span>Semianalysis estimate cited: for every gigawatt of compute Anthropic or OpenAI buys, they can generate ~<b>$100B</b> via inference API revenue — which is why neoclouds selling long-term gigawatt deals at $10B/year, or Elon Musk's cited $30-50B/year gigawatt pricing, still leaves Anthropic/OpenAI several multiples ahead.</li><li><span class="dot" style="background:#3f6b2e;"></span>Anthropic: <b>$65B</b> annualized revenue run rate; Q2 2026 revenue was $11.5B (up 14x year-over-year, up from $4.7B in Q1). OpenAI: $40B annualized run rate, and roughly doubled revenue in about two months.</li><li><span class="dot" style="background:#3f6b2e;"></span>OpenAI's Codex user base more than doubled in a month — 6M users (July 12) to 15M users (August 12).</li><li><span class="dot" style="background:#3f6b2e;"></span>Kyle's year-end 2026 estimates: Anthropic run rate reaching <b>$100</b>-120B, OpenAI $60-80B (combined ~$200B); citing the All-In Podcast (Gavin Baker and, he believes, David Sacks), he references a $250-400B Anthropic run-rate estimate by end of 2027.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cursor and xAI's Grok (newly launched Grok 4.6 and "Grokbot") are named as an emerging third/fourth frontier-model force, currently at an estimated <b>$6</b>-8B revenue run rate and projected to hit $10-20B by year-end — Kyle expects them to start taking share from Anthropic/OpenAI.</li><li><span class="dot" style="background:#3f6b2e;"></span>Moat argument: open-source models are cheaper per-token but lack the enterprise admin/UX layer (user management, agent-building tools, CRM integration, cost controls) that Anthropic and OpenAI have built — which he says is why enterprises keep onboarding into Codex/Anthropic rather than self-building on open weights.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 10 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Among 117 companies with <b>$500M</b>+ annual revenue, those spending on LLM tokens grew revenue roughly 3x faster than those that didn't, per a chart Kyle cites (source not named beyond "a chart").</li><li><span class="dot" style="background:#3f6b2e;"></span>Semianalysis estimate cited: for every gigawatt of compute Anthropic or OpenAI buys, they can generate ~<b>$100B</b> via inference API revenue — which is why neoclouds selling long-term gigawatt deals at $10B/year, or Elon Musk's cited $30-50B/year gigawatt pricing, still leaves Anthropic/OpenAI several multiples ahead.</li><li><span class="dot" style="background:#3f6b2e;"></span>Anthropic: <b>$65B</b> annualized revenue run rate; Q2 2026 revenue was $11.5B (up 14x year-over-year, up from $4.7B in Q1). OpenAI: $40B annualized run rate, and roughly doubled revenue in about two months.</li><li><span class="dot" style="background:#3f6b2e;"></span>OpenAI's Codex user base more than doubled in a month — 6M users (July 12) to 15M users (August 12).</li><li><span class="dot" style="background:#3f6b2e;"></span>Kyle's year-end 2026 estimates: Anthropic run rate reaching <b>$100</b>-120B, OpenAI $60-80B (combined ~$200B); citing the All-In Podcast (Gavin Baker and, he believes, David Sacks), he references a $250-400B Anthropic run-rate estimate by end of 2027.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cursor and xAI's Grok (newly launched Grok 4.6 and "Grokbot") are named as an emerging third/fourth frontier-model force, currently at an estimated <b>$6</b>-8B revenue run rate and projected to hit $10-20B by year-end — Kyle expects them to start taking share from Anthropic/OpenAI.</li><li><span class="dot" style="background:#3f6b2e;"></span>Moat argument: open-source models are cheaper per-token but lack the enterprise admin/UX layer (user management, agent-building tools, CRM integration, cost controls) that Anthropic and OpenAI have built — which he says is why enterprises keep onboarding into Codex/Anthropic rather than self-building on open weights.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If a company can spend money on OpenAI and Anthropic and make money, they're just going to continue to do that.&#8221;<cite>— Kyle</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Anthropic</b><span>$65B annualized run rate; Q2 revenue $11.5B, up 14x YoY; Kyle's estimate of $100-120B run rate by end of 2026, $250-400B by end of 2027 per an All-In Podcast estimate.</span></div><div class="namechip"><b>OpenAI</b><span>$40B annualized run rate; roughly doubled revenue in ~2 months; Codex users doubled from 6M to 15M in a month; Kyle estimates $60-80B run rate by end of 2026.</span></div><div class="namechip"><b>Cursor</b><span>Estimated $6-8B revenue run rate currently, projected $10-20B by year-end; named alongside Grok as an emerging frontier-model challenger.</span></div><div class="namechip"><b>SpaceX</b><span>Named among the capital-rich buyers (with Google, Amazon, Microsoft, Nebius, CoreWeave) able to keep funding data-center and GPU buildout because compute resale is ROI-positive.</span></div><div class="namechip"><b>Google (GOOGL)</b><span>Named among hyperscalers with the capital to keep building data centers; Gemini flagged as a possible but unconfirmed fourth major model player.</span></div><div class="namechip"><b>Amazon (AMZN)</b><span>Named among hyperscalers with capital to keep funding the AI buildout.</span></div><div class="namechip"><b>Microsoft (MSFT)</b><span>Named alongside OpenAI/Anthropic as able to monetize compute spend at a return.</span></div><div class="namechip"><b>Nebius (NBIS)</b><span>Named as a neocloud with the capital and long-term compute deals to keep building out capacity.</span></div><div class="namechip"><b>CoreWeave (CRWV)</b><span>Named as a neocloud with the capital and long-term compute deals to keep building out capacity.</span></div><div class="namechip"><b>DeepSeek</b><span>Cited as an open-source model alternative that lacks the enterprise admin/UX layer Anthropic and OpenAI have built, which Kyle says limits its enterprise displacement of them.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The Anthropic/OpenAI 2027 run-rate figures are Kyle relaying a secondhand estimate from an All-In Podcast discussion, not a company projection — and his own year-end 2026 numbers are explicitly his own back-of-envelope guesses ("let's say").</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="barbell-portfolio">
+<section class="theme fold" id="barbell-portfolio">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction, actioned</span>
     <span class="theme-status">ACTIONED — Milk Road Pro called buys during the July 2026 pullback</span><span class="ttag">finance</span><span class="ttag">ai-infra</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Kyle splits his AI exposure across an infrastructure basket and application-layer earners, and times entries around investor-sentiment fear rather than euphoria.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Model layer (Anthropic, OpenAI) is mostly uninvestable being private — Kyle treats Cursor and Grok/xAI as the closest public-adjacent proxies, though he says their pricing already diverges from a pure frontier-model comp.</li><li><span class="dot" style="background:#3f6b2e;"></span>Infrastructure layer: buy a basket (not single names) of memory, GPU, semis, compute and power plays as long as capex keeps growing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Application layer: buy companies whose earnings improve from integrating AI — Eli Lilly <b>(LLY)</b> is his largest example (biggest biotech by market cap, S&amp;P 500 member, over $1T market cap, showing AI-attributed revenue); he also flags SaaS broadly as a bottom-buy that's since outperformed infrastructure names, despite being down ~50% at its low.</li><li><span class="dot" style="background:#3f6b2e;"></span>Timing: Kyle bought into the Iran-war-driven selloff (spring 2026) and again during the July 2026 pullback, using an investor-sentiment chart to time entries into fear rather than euphoria — he flags today's (August 2026) sentiment as "very bullish" post-rebound, though he still sees room to run since several names (Nebius, Micron) haven't retaken all-time highs.</li><li><span class="dot" style="background:#3f6b2e;"></span>Named July 2026 buys (per Milk Road Pro calls referenced): Micron <b>(MU)</b>, Nebius (NBIS), CoreWeave (CRWV); Nebius fell to $147 from ~$280 during the dip, which Kyle calls roughly a 2x round-trip opportunity.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 11 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Model layer (Anthropic, OpenAI) is mostly uninvestable being private — Kyle treats Cursor and Grok/xAI as the closest public-adjacent proxies, though he says their pricing already diverges from a pure frontier-model comp.</li><li><span class="dot" style="background:#3f6b2e;"></span>Infrastructure layer: buy a basket (not single names) of memory, GPU, semis, compute and power plays as long as capex keeps growing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Application layer: buy companies whose earnings improve from integrating AI — Eli Lilly <b>(LLY)</b> is his largest example (biggest biotech by market cap, S&amp;P 500 member, over $1T market cap, showing AI-attributed revenue); he also flags SaaS broadly as a bottom-buy that's since outperformed infrastructure names, despite being down ~50% at its low.</li><li><span class="dot" style="background:#3f6b2e;"></span>Timing: Kyle bought into the Iran-war-driven selloff (spring 2026) and again during the July 2026 pullback, using an investor-sentiment chart to time entries into fear rather than euphoria — he flags today's (August 2026) sentiment as "very bullish" post-rebound, though he still sees room to run since several names (Nebius, Micron) haven't retaken all-time highs.</li><li><span class="dot" style="background:#3f6b2e;"></span>Named July 2026 buys (per Milk Road Pro calls referenced): Micron <b>(MU)</b>, Nebius (NBIS), CoreWeave (CRWV); Nebius fell to $147 from ~$280 during the dip, which Kyle calls roughly a 2x round-trip opportunity.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;You want to try to time when you enter into different companies or just into the broader market... what you want to do again is wait for fear.&#8221;<cite>— Kyle</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Eli Lilly (LLY)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Kyle's largest application-layer holding example — biggest biotech by market cap, S&amp;P 500, &gt;$1T market cap, showing AI-attributed revenue growth.</span></div><div class="namechip"><b>Micron (MU)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · Medium</span></b><span>Named as a Milk Road Pro buy call during the July 2026 pullback.</span></div><div class="namechip"><b>Nebius (NBIS)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High</span></b><span>Fell to ~$147 from ~$280 in the July 2026 dip, called by Kyle roughly a 2x round-trip; also referenced as an earlier ~$300 entry call back in February.</span></div><div class="namechip"><b>CoreWeave (CRWV)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · Medium</span></b><span>Named as a Milk Road Pro buy call during the July 2026 pullback.</span></div><div class="namechip"><b>AMD<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named in passing as one of the infrastructure-layer names that has rallied alongside Micron and Nebius.</span></div><div class="namechip"><b>Palantir (PLTR)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Cited as an example application-layer company profiting by helping enterprises integrate AI.</span></div><div class="namechip"><b>ServiceNow (NOW)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Cited as an example application-layer company profiting by helping enterprises integrate AI.</span></div><div class="namechip"><b>Salesforce (CRM)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named as an example SaaS company using AI to improve its offering.</span></div><div class="namechip"><b>Robinhood (HOOD)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named as an example of an average company whose AI adoption is improving shipping speed and earnings.</span></div><div class="namechip"><b>Coinbase (COIN)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named as an example of an average company whose AI adoption is improving shipping speed and earnings.</span></div><div class="namechip"><b>SanDisk (SNDK)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · Medium</span></b><span>Named in a list of recent Milk Road Pro dip-buy calls alongside Nebius and SpaceX-adjacent infrastructure names.</span></div></div>
       
@@ -259,6 +296,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -268,12 +306,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>ISM</b> &mdash; Institute for Supply Management index; above 50 signals expansion, and Kyle cites a reading above 56 as a sign the economy is running hot.</div><div><b>Goldilocks economy</b> &mdash; A macro state where growth is strong but not so strong that it forces the Fed to raise rates — Kyle's core argument for why the AI-driven bull market can keep running.</div><div><b>Kalshi / Polymarket</b> &mdash; Prediction markets Kyle cites for real-time odds on Fed rate decisions, used as a probability read on hikes/holds/cuts.</div><div><b>Run rate</b> &mdash; Annualized revenue extrapolated from a recent period (e.g. a quarter x4) — used throughout to describe Anthropic's and OpenAI's growth.</div><div><b>Neocloud</b> &mdash; A newer compute/cloud provider (e.g. Nebius, CoreWeave) selling GPU capacity to AI labs, distinct from legacy hyperscalers.</div><div><b>Barbell strategy</b> &mdash; Kyle's portfolio approach of owning both ends of the AI value chain (infrastructure basket + application-layer earners) rather than concentrating in the middle (model layer).</div><div><b>Inference API</b> &mdash; The pay-per-use API through which companies access AI model outputs (chat, agents) — the revenue channel Kyle says makes each gigawatt of compute worth roughly $100B to Anthropic/OpenAI.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>ISM</b> &mdash; Institute for Supply Management index; above 50 signals expansion, and Kyle cites a reading above 56 as a sign the economy is running hot.</div><div><b>Goldilocks economy</b> &mdash; A macro state where growth is strong but not so strong that it forces the Fed to raise rates — Kyle's core argument for why the AI-driven bull market can keep running.</div><div><b>Kalshi / Polymarket</b> &mdash; Prediction markets Kyle cites for real-time odds on Fed rate decisions, used as a probability read on hikes/holds/cuts.</div><div><b>Run rate</b> &mdash; Annualized revenue extrapolated from a recent period (e.g. a quarter x4) — used throughout to describe Anthropic's and OpenAI's growth.</div><div><b>Neocloud</b> &mdash; A newer compute/cloud provider (e.g. Nebius, CoreWeave) selling GPU capacity to AI labs, distinct from legacy hyperscalers.</div><div><b>Barbell strategy</b> &mdash; Kyle's portfolio approach of owning both ends of the AI value chain (infrastructure basket + application-layer earners) rather than concentrating in the middle (model layer).</div><div><b>Inference API</b> &mdash; The pay-per-use API through which companies access AI model outputs (chat, agents) — the revenue channel Kyle says makes each gigawatt of compute worth roughly $100B to Anthropic/OpenAI.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

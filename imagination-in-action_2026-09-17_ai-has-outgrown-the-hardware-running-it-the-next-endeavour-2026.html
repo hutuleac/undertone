@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>AI Has Outgrown the Hardware Running It | The Next Endeavour 2026</h1>
     <div class="byline">
       Channel: <b>Imagination in Action</b> &middot; Speaker: <b>Andrew Feldman (Cerebras CEO), Atiq Raza (chip-industry veteran), Dave Blundin; moderated by John Werner</b> &middot; <b>2026-09-17</b>
-      <div class="stats-line">6 threads · Cerebras's demand wave · the real bottleneck · architecture after the GPU · China, open source and robots · what speed unlocks · bubble or foundation &middot; <a href="https://www.youtube.com/watch?v=t_zMMjjIjFc" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · Cerebras's demand wave · the real bottleneck · architecture after the GPU · China, open source and robots · what speed unlocks · bubble or foundation &middot; </span><a href="https://www.youtube.com/watch?v=t_zMMjjIjFc" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="cerebras-demand">
+<section class="theme fold" id="cerebras-demand">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">PUBLIC SINCE MAY 2026 — $25B BACKLOG</span><span class="ttag">semis</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Feldman says the inference wave came bigger than any Cerebras forecast — the first time in five startups he guessed a market too small.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>$25B backlog; manufacturing up <b>8x this year and 8x next</b>; entered 2026 with several hundred MW under management, exits with contracts for gigawatts.</li><li><span class="dot" style="background:#3f6b2e;"></span>The wafer-scale chip: 46,000 mm², 4 trillion transistors, roughly <b>$1 million</b> each; pitched as 10-50x faster than a GPU.</li><li><span class="dot" style="background:#3f6b2e;"></span>Solved "a 75-year-old problem" in 2020 and <b>nobody cared</b> — fast AI was pointless while AI was dumb; premise was "probably seven years too early."</li><li><span class="dot" style="background:#3f6b2e;"></span>Chip share only moves on new workloads: Ethernet switching killed Nortel and 3Com in the late 90s; AMD and Intel got zero share of phones in the mid-2000s.</li><li><span class="dot" style="background:#3f6b2e;"></span>Early believers, per Feldman: Atiq Raza, Andy Bechtolsheim and maybe Lip-Bu Tan — "everybody said you're out of your mind."</li><li><span class="dot" style="background:#3f6b2e;"></span>May IPO was the largest semiconductor IPO ever (Dave: biggest IPO of any kind until SpaceX); 1,000+ staff; "the IPO solves nothing" technically.</li><li><span class="dot" style="background:#3f6b2e;"></span>Scale check: <b>$50</b>-60B Cerebras vs ~$5 trillion Nvidia; Feldman's lesson is Nvidia's grit trading near cash for a decade (2003-2013), not CUDA.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>$25B backlog; manufacturing up <b>8x this year and 8x next</b>; entered 2026 with several hundred MW under management, exits with contracts for gigawatts.</li><li><span class="dot" style="background:#3f6b2e;"></span>The wafer-scale chip: 46,000 mm², 4 trillion transistors, roughly <b>$1 million</b> each; pitched as 10-50x faster than a GPU.</li><li><span class="dot" style="background:#3f6b2e;"></span>Solved "a 75-year-old problem" in 2020 and <b>nobody cared</b> — fast AI was pointless while AI was dumb; premise was "probably seven years too early."</li><li><span class="dot" style="background:#3f6b2e;"></span>Chip share only moves on new workloads: Ethernet switching killed Nortel and 3Com in the late 90s; AMD and Intel got zero share of phones in the mid-2000s.</li><li><span class="dot" style="background:#3f6b2e;"></span>Early believers, per Feldman: Atiq Raza, Andy Bechtolsheim and maybe Lip-Bu Tan — "everybody said you're out of your mind."</li><li><span class="dot" style="background:#3f6b2e;"></span>May IPO was the largest semiconductor IPO ever (Dave: biggest IPO of any kind until SpaceX); 1,000+ staff; "the IPO solves nothing" technically.</li><li><span class="dot" style="background:#3f6b2e;"></span>Scale check: <b>$50</b>-60B Cerebras vs ~$5 trillion Nvidia; Feldman's lesson is Nvidia's grit trading near cash for a decade (2003-2013), not CUDA.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The right way to get the timing right in a startup is to be wrong for a long time and not be dead.&#8221;<cite>— Andrew Feldman</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Cerebras<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · 2026-2027</span></b><span>$25B backlog, 8x/8x manufacturing ramp, gigawatt contracts; wafer-scale inference 10-50x GPU speed</span></div><div class="namechip"><b>Nvidia<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>~$5T; Feldman admires its 2003-2013 grind as a near-cash public company; jokes he'd call Jensen to buy him</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Every number here is the CEO describing his own company on stage; Feldman himself warns that as a public-market CEO he sees "everybody selling their own book all the time." Raza notes Cerebras made mistakes that "got corrected before the public knew."</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bottleneck">
+<section class="theme fold" id="bottleneck">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">CONSTRAINT SHIFTS: DATA CENTERS NOW → FABS IN 3 YEARS</span><span class="ttag">ai-infra</span><span class="ttag">energy</span><span class="ttag">semis</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Asked to remove one constraint, Feldman picks data-center availability now and fab capacity in three years; Blundin says the real waste is inside the chip.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Feldman: software moves at software speed, <b>data centers move like real estate</b> — that is holding the whole industry back.</li><li><span class="dot" style="background:#8a6918;"></span>Raza splits it: energy and building data centers "we can't fix"; what goes inside them the people on stage can.</li><li><span class="dot" style="background:#8a6918;"></span>Blundin: burning energy on HBM, "the most expensive chips in the world," to move weights into a GPU for a picosecond and dump them is idiotic; weight-stationary designs are 1,000x-1,000,000x more efficient.</li><li><span class="dot" style="background:#8a6918;"></span>Why they don't exist yet: the supply chain is slow and nobody wants to hardwire an algorithm that software then obsoletes.</li><li><span class="dot" style="background:#8a6918;"></span>Raza: inference is going consumer → enterprise → multi-stage with fan-outs as context windows swell; each step must carry prior context, so it gets far more <b>memory-intensive</b>. In-memory compute is moving from edge to data center, but it also needs workload scheduling.</li><li><span class="dot" style="background:#8a6918;"></span>Whole supply chain "stretched past breaking": memory, CPUs, GPUs, accelerators, PCBs, substrates, power regulators.</li><li><span class="dot" style="background:#8a6918;"></span>Backup gas generators are short; Caterpillar and GE Vernova gear saw "no innovation in 30 years" — now diesel gensets, turbines, fuel cells and power switching are all innovating.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Feldman: software moves at software speed, <b>data centers move like real estate</b> — that is holding the whole industry back.</li><li><span class="dot" style="background:#8a6918;"></span>Raza splits it: energy and building data centers "we can't fix"; what goes inside them the people on stage can.</li><li><span class="dot" style="background:#8a6918;"></span>Blundin: burning energy on HBM, "the most expensive chips in the world," to move weights into a GPU for a picosecond and dump them is idiotic; weight-stationary designs are 1,000x-1,000,000x more efficient.</li><li><span class="dot" style="background:#8a6918;"></span>Why they don't exist yet: the supply chain is slow and nobody wants to hardwire an algorithm that software then obsoletes.</li><li><span class="dot" style="background:#8a6918;"></span>Raza: inference is going consumer → enterprise → multi-stage with fan-outs as context windows swell; each step must carry prior context, so it gets far more <b>memory-intensive</b>. In-memory compute is moving from edge to data center, but it also needs workload scheduling.</li><li><span class="dot" style="background:#8a6918;"></span>Whole supply chain "stretched past breaking": memory, CPUs, GPUs, accelerators, PCBs, substrates, power regulators.</li><li><span class="dot" style="background:#8a6918;"></span>Backup gas generators are short; Caterpillar and GE Vernova gear saw "no innovation in 30 years" — now diesel gensets, turbines, fuel cells and power switching are all innovating.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Well, what we do right now at AI inference is utterly idiotic. The weights do not need to move.&#8221;<cite>— Dave Blundin</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Caterpillar<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Backup generators now short for data centers after decades without innovation</span></div><div class="namechip"><b>GE Vernova<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named alongside Caterpillar as a gen-set/turbine supplier suddenly under data-center demand pressure</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Blundin's 1,000-1,000,000x range is his own estimate, and he says he is starting new companies in this stack.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="architecture">
+<section class="theme fold" id="architecture">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Speculative</span>
     <span class="theme-status">TRANSFORMERS FOR 'SEVERAL YEARS'; PHOTONICS AND EXOTIC COMPUTE BEYOND</span><span class="ttag">semis</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Feldman reduces all computer architecture to three levers, and the panel bets photonics and hardware no one has built yet pull them next.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Framework: every chip is faster cores, better memory/bandwidth, or better IO; Cerebras's bet was memory placed closer to compute to widen the aperture.</li><li><span class="dot" style="background:#65695f;"></span>Blundin, from scratch: all matmuls photonic, transistor math in between; Raza: connectivity definitely goes photonic, compute and memory are an open question.</li><li><span class="dot" style="background:#65695f;"></span>Feldman: transformer-based for at least several years — a dominant design with five or six companies pouring money in; attention is "a big matrix multiply"; proof is shipping volume, not conference slides.</li><li><span class="dot" style="background:#65695f;"></span>Daniela Rus's Liquid AI changes attention granularity and has shown inference 3-4x faster; Kimi K3 mixes one attention layer with three KDA state-space layers, reconciling the two paths.</li><li><span class="dot" style="background:#65695f;"></span><b>New Moore's law</b>: transistor doubling slid from 18 months to 3-4 years, but Feldman says models are getting more than 2x smarter every 18 months — an exponential, not a line.</li><li><span class="dot" style="background:#65695f;"></span>Blundin: fabs cap chip output for 3-4 years; within four years AI invents compute in crystals and liquids, largely in space on solar — "not an Nvidia rack floating around in space."</li><li><span class="dot" style="background:#65695f;"></span>Raza's counter: Moore's law carried its death from day one (atomic limits) and token-efficiency gains will slow the same way.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Framework: every chip is faster cores, better memory/bandwidth, or better IO; Cerebras's bet was memory placed closer to compute to widen the aperture.</li><li><span class="dot" style="background:#65695f;"></span>Blundin, from scratch: all matmuls photonic, transistor math in between; Raza: connectivity definitely goes photonic, compute and memory are an open question.</li><li><span class="dot" style="background:#65695f;"></span>Feldman: transformer-based for at least several years — a dominant design with five or six companies pouring money in; attention is "a big matrix multiply"; proof is shipping volume, not conference slides.</li><li><span class="dot" style="background:#65695f;"></span>Daniela Rus's Liquid AI changes attention granularity and has shown inference 3-4x faster; Kimi K3 mixes one attention layer with three KDA state-space layers, reconciling the two paths.</li><li><span class="dot" style="background:#65695f;"></span><b>New Moore's law</b>: transistor doubling slid from 18 months to 3-4 years, but Feldman says models are getting more than 2x smarter every 18 months — an exponential, not a line.</li><li><span class="dot" style="background:#65695f;"></span>Blundin: fabs cap chip output for 3-4 years; within four years AI invents compute in crystals and liquids, largely in space on solar — "not an Nvidia rack floating around in space."</li><li><span class="dot" style="background:#65695f;"></span>Raza's counter: Moore's law carried its death from day one (atomic limits) and token-efficiency gains will slow the same way.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;With that very simple framework, you understand all of computer architecture. That's all we do. Turns out it's really hard.&#8221;<cite>— Andrew Feldman</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Liquid AI<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Daniela Rus's company; finer-granularity attention/state-space models, 3-4x faster inference shown</span></div></div>
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="china-race">
+<section class="theme fold" id="china-race">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Contested</span>
     <span class="theme-status">OPEN-SOURCE GAP HOLDING AT 4-8 MONTHS; ROBOTS LOST</span><span class="ttag">geopolitics</span><span class="ttag">robotics</span><span class="ttag">ai-infra</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Starving China of Nvidia chips forced quantization and hybrid-model innovation the US is now scrambling to backport.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>Transformers were born in PyTorch on CUDA in FP32; China shrank weights and activations to tiny data types and "it's worked shockingly well."</li><li><span class="dot" style="background:#a23f22;"></span>Blundin: nobody optimized data types since his MIT days in the 1990s; embargo started under Biden, accelerated under Trump — "no party component."</li><li><span class="dot" style="background:#a23f22;"></span>Raza's anecdote: a Stanford-PhD Chinese VC said the GPU cutoff was "the best thing that has happened to me" — now local innovation is investable.</li><li><span class="dot" style="background:#a23f22;"></span>Feldman: open models (Kimi) sit a steady 4-8 months behind OpenAI and Anthropic and he sees no reason it changes in the next several years; China leans on <b>distillation</b> from frontier models.</li><li><span class="dot" style="background:#a23f22;"></span>Frontier edge compounds: OpenAI gave its fast Cerebras inference entirely to its own engineers for the first six months; Dell's fast-follower, tiny-R&amp;D model can't do that.</li><li><span class="dot" style="background:#a23f22;"></span>Raza: being even slightly behind multiplies in agentic workloads, so you spend more on compute even if the model is free.</li><li><span class="dot" style="background:#a23f22;"></span>Robots: "we're getting clobbered" — China is embarrassingly ahead, and Feldman knows of zero credible US actuator makers.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Transformers were born in PyTorch on CUDA in FP32; China shrank weights and activations to tiny data types and "it's worked shockingly well."</li><li><span class="dot" style="background:#a23f22;"></span>Blundin: nobody optimized data types since his MIT days in the 1990s; embargo started under Biden, accelerated under Trump — "no party component."</li><li><span class="dot" style="background:#a23f22;"></span>Raza's anecdote: a Stanford-PhD Chinese VC said the GPU cutoff was "the best thing that has happened to me" — now local innovation is investable.</li><li><span class="dot" style="background:#a23f22;"></span>Feldman: open models (Kimi) sit a steady 4-8 months behind OpenAI and Anthropic and he sees no reason it changes in the next several years; China leans on <b>distillation</b> from frontier models.</li><li><span class="dot" style="background:#a23f22;"></span>Frontier edge compounds: OpenAI gave its fast Cerebras inference entirely to its own engineers for the first six months; Dell's fast-follower, tiny-R&amp;D model can't do that.</li><li><span class="dot" style="background:#a23f22;"></span>Raza: being even slightly behind multiplies in agentic workloads, so you spend more on compute even if the model is free.</li><li><span class="dot" style="background:#a23f22;"></span>Robots: "we're getting clobbered" — China is embarrassingly ahead, and Feldman knows of zero credible US actuator makers.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;Well, it's not great to say but we're getting clobbered in robots.&#8221;<cite>— Andrew Feldman</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>OpenAI<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium · several years</span></b><span>Cerebras customer; gave the fast inference to its own engineers for six months; frontier lead of 4-8 months</span></div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Co-leader of the frontier that open models trail by 4-8 months</span></div><div class="namechip"><b>Dell<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low</span></b><span>Feldman's example of a fast follower spending absurdly little on R&amp;D</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Feldman has a commercial relationship with OpenAI, the frontier lab in his gap comparison.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="speed-unlocks">
+<section class="theme fold" id="speed-unlocks">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">SPEED NOW OUTRANKS MARGINAL INTELLIGENCE</span><span class="ttag">software</span><span class="ttag">ai-infra</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">"Dumb fast" helps no one, but with open, closed and small models all smart, the bottleneck becomes waiting for the answer.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Feldman's test: punish a naughty 12-year-old by setting their phone to <b>dial-up</b> — slowness is punishment.</li><li><span class="dot" style="background:#3f6b2e;"></span>Netflix went from mailing DVDs to being a studio only because the internet got fast; a four-hour download never gets you there.</li><li><span class="dot" style="background:#3f6b2e;"></span>Coding agents and personal agents (Instinct, Muse) die if slow — nobody waits eight minutes for an agent to order a burrito.</li><li><span class="dot" style="background:#3f6b2e;"></span>Law and accounting billing every six minutes would be less offensive with 30x the work done per block; Workday-to-ADP and Salesforce-to-accounting shuffling "all goes away."</li><li><span class="dot" style="background:#3f6b2e;"></span>Blundin: smaller Chinese models like GLM hit near-frontier benchmarks at 4x+ fewer parameters; fit one on a single Cerebras wafer or ten and throughput rises 10-100x.</li><li><span class="dot" style="background:#3f6b2e;"></span>Domain-shrunk models drop knowledge like Taylor Swift's Eras Tour you don't need to design a chip or rocket; Raza adds that edge devices and robots need exactly that.</li><li><span class="dot" style="background:#3f6b2e;"></span>Blundin: vision transformers (16x16 pixel patches treated as words) let a coding agent look at its own GUI and fix it — impossible six months ago; "that unlock is pure speed."</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Feldman's test: punish a naughty 12-year-old by setting their phone to <b>dial-up</b> — slowness is punishment.</li><li><span class="dot" style="background:#3f6b2e;"></span>Netflix went from mailing DVDs to being a studio only because the internet got fast; a four-hour download never gets you there.</li><li><span class="dot" style="background:#3f6b2e;"></span>Coding agents and personal agents (Instinct, Muse) die if slow — nobody waits eight minutes for an agent to order a burrito.</li><li><span class="dot" style="background:#3f6b2e;"></span>Law and accounting billing every six minutes would be less offensive with 30x the work done per block; Workday-to-ADP and Salesforce-to-accounting shuffling "all goes away."</li><li><span class="dot" style="background:#3f6b2e;"></span>Blundin: smaller Chinese models like GLM hit near-frontier benchmarks at 4x+ fewer parameters; fit one on a single Cerebras wafer or ten and throughput rises 10-100x.</li><li><span class="dot" style="background:#3f6b2e;"></span>Domain-shrunk models drop knowledge like Taylor Swift's Eras Tour you don't need to design a chip or rocket; Raza adds that edge devices and robots need exactly that.</li><li><span class="dot" style="background:#3f6b2e;"></span>Blundin: vision transformers (16x16 pixel patches treated as words) let a coding agent look at its own GUI and fix it — impossible six months ago; "that unlock is pure speed."</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If your 12-year-old has been naughty, don't take away their phone. Set it to dial-up rate.&#8221;<cite>— Andrew Feldman</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Netflix<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Analogy: fast internet turned a DVD mailer into a studio</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Feldman sells the fastest inference hardware — speed-as-the-axis is also his book, and he says so himself.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bubble">
+<section class="theme fold" id="bubble">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">"BUMPS" EXPECTED — NOT A PETS.COM</span><span class="ttag">macro-rates</span><span class="ttag">biotech</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The panel expects misallocated capital and a panic, but calls AI the foundation of a new economy, like the internet was.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Feldman: take a 10-15-year view of Pets.com and online pet food is a great business — Chewy, and a big share of what Amazon sells; expect cul-de-sacs to back out of.</li><li><span class="dot" style="background:#3f6b2e;"></span>Blundin: Google was born in the middle of the dot-com collapse; the internet "was never a bubble," people just panicked — "America always overheats."</li><li><span class="dot" style="background:#3f6b2e;"></span>Feldman: someone born in 20 years may never know anyone who dies of cancer or is hit by a drunk driver (car accidents: top killer of healthy adults).</li><li><span class="dot" style="background:#3f6b2e;"></span>Moderator's cautionary tale: DEC — Georges Doriot put in <b>$70,000, </b>it went head-to-head with IBM, then Ken Olsen couldn't imagine people wanting small computers; Olsen came out of MIT's Project Whirlwind.</li><li><span class="dot" style="background:#3f6b2e;"></span>Raza: tools now attacking Navier-Stokes have Terence Tao worried about his own role — warrants a pause on socioeconomic impact.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 2 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Feldman: take a 10-15-year view of Pets.com and online pet food is a great business — Chewy, and a big share of what Amazon sells; expect cul-de-sacs to back out of.</li><li><span class="dot" style="background:#3f6b2e;"></span>Blundin: Google was born in the middle of the dot-com collapse; the internet "was never a bubble," people just panicked — "America always overheats."</li><li><span class="dot" style="background:#3f6b2e;"></span>Feldman: someone born in 20 years may never know anyone who dies of cancer or is hit by a drunk driver (car accidents: top killer of healthy adults).</li><li><span class="dot" style="background:#3f6b2e;"></span>Moderator's cautionary tale: DEC — Georges Doriot put in <b>$70,000, </b>it went head-to-head with IBM, then Ken Olsen couldn't imagine people wanting small computers; Olsen came out of MIT's Project Whirlwind.</li><li><span class="dot" style="background:#3f6b2e;"></span>Raza: tools now attacking Navier-Stokes have Terence Tao worried about his own role — warrants a pause on socioeconomic impact.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;AI will still 20 years from today be the biggest thing that's happened in human history by far.&#8221;<cite>— Dave Blundin</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Chewy<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Proof that the Pets.com idea worked on a 10-15 year view</span></div><div class="namechip"><b>Google<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Born during the dot-com collapse — Blundin's rebuttal to the bubble frame</span></div></div>
       
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Andrew Feldman:</b> Cerebras increases manufacturing 8x this year and 8x again next year. <span class="cmeta">manufacturing capacity · 8x per year · 2027</span> <span class="tag">Cerebras</span></div><div class="ritem"><b>Andrew Feldman:</b> Cerebras ends 2026 with contracts for gigawatts, up from several hundred MW. <span class="cmeta">contracted capacity · gigawatts · end of 2026</span> <span class="tag">Cerebras</span></div><div class="ritem"><b>Andrew Feldman:</b> The industry's binding constraint shifts from data-center availability to fab capacity. <span class="cmeta">binding constraint · fab capacity · 2029</span></div><div class="ritem"><b>Dave Blundin:</b> Weight-stationary inference hardware runs 1,000x-1,000,000x more efficiently once the supply chain catches up. <span class="cmeta">inference efficiency · 1,000x-1,000,000x · 2029</span> <i>if supply chain figured out</i></div><div class="ritem"><b>Andrew Feldman:</b> Open models such as Kimi stay 4-8 months behind OpenAI and Anthropic. <span class="cmeta">open-vs-frontier gap · 4-8 months · next several years</span> <span class="tag">OpenAI</span></div><div class="ritem"><b>Andrew Feldman:</b> AI stays transformer-based. <span class="cmeta">dominant architecture · transformer · next several years</span></div><div class="ritem"><b>Andrew Feldman:</b> Model intelligence more than doubles every 18 months, on an exponential. <span class="cmeta">model intelligence · &gt;2x per 18 months</span></div><div class="ritem"><b>Dave Blundin:</b> Chip supply is fab-constrained for 3-4 years, then AI-invented non-GPU compute comes online. <span class="cmeta">new compute substrates · online · 2030</span></div><div class="ritem"><b>Dave Blundin:</b> Shrunk domain models fitted on one to ten Cerebras wafers gain 10-100x throughput. <span class="cmeta">throughput · 10-100x</span> <i>if parameter count cut ~4x at equal task quality</i> <span class="tag">Cerebras</span></div><div class="ritem"><b>Andrew Feldman:</b> Someone born in 20 years may never know anyone who dies of cancer or is hit by a drunk driver. <span class="cmeta">cancer and drunk-driving deaths · effectively eliminated · 2046</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Cerebras</b> <span class="rel">supplies</span> <b>OpenAI</b> &mdash; big inference deal; OpenAI gave it to its engineers for six months</div><div class="ritem"><b>Cerebras</b> <span class="rel">competes with</span> <b>Nvidia</b> &mdash; wafer-scale inference pitched as 10-50x faster than GPUs</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>2 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Cerebras</b> <span class="rel">supplies</span> <b>OpenAI</b> &mdash; big inference deal; OpenAI gave it to its engineers for six months</div><div class="ritem"><b>Cerebras</b> <span class="rel">competes with</span> <b>Nvidia</b> &mdash; wafer-scale inference pitched as 10-50x faster than GPUs</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎓</div><div><div class="title">Talent: an <b>upside-down labor market</b> — new AI PhDs out of MIT and Stanford are the domain experts and will reverse-mentor mid-career engineers; at the chip layer, experience (logic, place-and-route, fab and IP-vendor relationships) still pays hugely. Blundin calls today's AI-native grads (MIT, Harvard, Princeton, Northeastern; Raza adds Stanford) unlike anything he's seen — unlike Einstein in the patent office, they won't wait years for recognition. <span class="tag">Careers</span></div></div></div><div class="irow"><div class="ic">🧱</div><div><div class="title">What to build (Blundin): just below the transformer, kernel-performance startups like <b>Standard Kernel</b> worth 2-10x in the compute stack; just above it, chain-of-thought looping (under a year old); longer term, full-cell simulators and any domain where you can simulate or create a data feedback loop. <span class="tag">Startups</span></div></div></div><div class="irow"><div class="ic">🐆</div><div><div class="title">Feldman's founder advice: hardware was cool in the late 90s, then uncool for 15-16 years from ~2001 — "the world wants ducks. Don't stop being a leopard." <span class="tag">Careers</span></div></div></div><div class="irow"><div class="ic">📜</div><div><div class="title">Chip history from Raza: saw Shockley in his office, beat Intel when it was so powerful "even Microsoft would not cross the line," introduced out-of-order execution, branch prediction and prefetching; recalls Jensen telling him GPUs would enter data centers, then building CUDA and seeding Stanford labs. Cerebras was originally built for HPC, not AI. Feldman grew up next to Shockley ("his wife gave full-size candy bars at Halloween"). <span class="tag">History</span></div></div></div><div class="irow"><div class="ic">☕</div><div><div class="title">Valley intensity: Feldman's 7 a.m. Sunday coffee meeting in Menlo Park had ~20 other AI meetings around it; stressed "at 11" before and after the boom, per his wife of 33 years (they've danced Argentine tango for 30). Dave recently sold a company for <b>$100M</b> and plans to put it into chips. <span class="tag">Culture</span></div></div></div><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Terence Tao's stated worry about AI solving Navier-Stokes; Daniela Rus's attention research (Liquid AI); Kimi K3 and GLM model architectures. No outside publications or shows cited. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>HBM</b> &mdash; High-bandwidth memory stacked next to GPUs; the panel's example of costly weight-shuttling.</div><div><b>Wafer-scale chip</b> &mdash; Cerebras's single chip built from a whole silicon wafer, keeping memory next to compute.</div><div><b>Quantization</b> &mdash; Shrinking weights/activations from FP32 to smaller data types to cut memory and boost speed.</div><div><b>KDA / state-space layers</b> &mdash; Non-attention sequence layers mixed with attention layers in hybrid models such as Kimi K3.</div><div><b>Vision transformer</b> &mdash; Splits an image into 16x16-pixel patches treated as words so an LLM can read images.</div><div><b>In-memory compute</b> &mdash; Doing math inside memory arrays to cut data movement, once edge-only, now pitched for data centers.</div><div><b>Distillation</b> &mdash; Training a model on a stronger model's outputs — how followers cheaply learn from the frontier.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>HBM</b> &mdash; High-bandwidth memory stacked next to GPUs; the panel's example of costly weight-shuttling.</div><div><b>Wafer-scale chip</b> &mdash; Cerebras's single chip built from a whole silicon wafer, keeping memory next to compute.</div><div><b>Quantization</b> &mdash; Shrinking weights/activations from FP32 to smaller data types to cut memory and boost speed.</div><div><b>KDA / state-space layers</b> &mdash; Non-attention sequence layers mixed with attention layers in hybrid models such as Kimi K3.</div><div><b>Vision transformer</b> &mdash; Splits an image into 16x16-pixel patches treated as words so an LLM can read images.</div><div><b>In-memory compute</b> &mdash; Doing math inside memory arrays to cut data movement, once edge-only, now pitched for data centers.</div><div><b>Distillation</b> &mdash; Training a model on a stronger model's outputs — how followers cheaply learn from the frontier.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

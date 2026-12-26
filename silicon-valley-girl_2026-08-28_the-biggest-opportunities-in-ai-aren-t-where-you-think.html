@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>The Biggest Opportunities in AI Aren't Where You Think</h1>
     <div class="byline">
       Channel: <b>Silicon Valley Girl</b> &middot; Speaker: <b>Andrew Ng (co-founder, Google Brain &amp; Coursera; founder, DeepLearning.AI, Landing AI, AI Fund, AI Aspire, LearnVector) with host</b> &middot; <b>2026-08-28</b>
-      <div class="stats-line">6 threads · fear-mongering as regulatory capture, task automation vs job apocalypse, human context as the durable moat, AI's bad-for-learning problem and his LearnVector fix, real internal AI workflows at his companies, and privacy/AGI/safety &middot; <a href="https://www.youtube.com/watch?v=o-wv_szZ0V0" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · fear-mongering as regulatory capture, task automation vs job apocalypse, human context as the durable moat, AI's bad-for-learning problem and his LearnVector fix, real internal AI workflows at his companies, and privacy/AGI/safety &middot; </span><a href="https://www.youtube.com/watch?v=o-wv_szZ0V0" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="fear-mongering-regulatory-capture">
+<section class="theme fold" id="fear-mongering-regulatory-capture">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status">NO SOURCE NAMED</span><span class="ttag">policy</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Ng traces the current wave of AI fear (data centers, job loss, loss of control) to an unnamed group of leading AI companies using fear-based PR to push regulation that entrenches their giant, expensive models against free/open-source alternatives.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>His claim: a 'handful of leading AI companies' spent billions training giant LLMs and have an incentive to fear-monger into regulation that creates 'an unfair playing field that favors incumbents' over researchers and open-source releases.</li><li><span class="dot" style="background:#8a6918;"></span>Calls the AI-vs-nuclear-weapons comparison 'an analogy that has no basis in fact' and says water-usage claims about data centers are exaggerated relative to reality.</li><li><span class="dot" style="background:#8a6918;"></span>Consequence he draws: the fear drumbeat has 'skewed societal perception to be really negative on AI,' which is 'slowing down American adoption in AI' and 'making America less competitive.'</li><li><span class="dot" style="background:#8a6918;"></span>Positions his own stance as pro-open-source and pro-adoption against this narrative — relevant given he doesn't name the companies he's accusing.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>His claim: a 'handful of leading AI companies' spent billions training giant LLMs and have an incentive to fear-monger into regulation that creates 'an unfair playing field that favors incumbents' over researchers and open-source releases.</li><li><span class="dot" style="background:#8a6918;"></span>Calls the AI-vs-nuclear-weapons comparison 'an analogy that has no basis in fact' and says water-usage claims about data centers are exaggerated relative to reality.</li><li><span class="dot" style="background:#8a6918;"></span>Consequence he draws: the fear drumbeat has 'skewed societal perception to be really negative on AI,' which is 'slowing down American adoption in AI' and 'making America less competitive.'</li><li><span class="dot" style="background:#8a6918;"></span>Positions his own stance as pro-open-source and pro-adoption against this narrative — relevant given he doesn't name the companies he's accusing.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;This drum beat of fear-based messaging has skewed societal perception to be really negative on AI, which is unfortunate because this is slowing down American adoption in AI.&#8221;<cite>— Andrew Ng</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Ng never names which AI companies he means, and the claim that regulatory pushes are primarily PR/competitive strategy rather than genuine safety concern is his own interpretation, not sourced to any document or reporting.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="task-automation-not-job-apocalypse">
+<section class="theme fold" id="task-automation-not-job-apocalypse">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">CITES NAMED ECONOMISTS</span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Ng cites economist task-level analysis to argue AI displacing 30-40% of tasks makes the remaining human-done tasks more valuable, and points to rising software-engineering job openings as evidence against the 'job apocalypse' narrative.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Cites Erik Brynjolfsson (Stanford) and Andrew McAfee <b>(MIT)</b>, who break jobs into individual tasks and find AI can do roughly 30-40% of many jobs — leaving the other 60-70% humans do as an 'economic complement' that becomes more valuable, not less.</li><li><span class="dot" style="background:#3f6b2e;"></span>Software engineering is 'the one that's most affected by AI now' because AI is 'fantastic at writing code,' yet job openings in software engineering are up, and 'all the good software engineers I know are busier than ever.'</li><li><span class="dot" style="background:#3f6b2e;"></span>His pointed exception: a developer 'still writing code like it's 2022 before ChatGPT' is in trouble and needs to stop doing the 30-<b>40%</b> AI can automate and build skills in the rest.</li><li><span class="dot" style="background:#3f6b2e;"></span>Broader pattern he's tracking beyond software: front-end/back-end devs becoming full-stack, marketing coordinators becoming full-cycle marketers, recruiters doing end-to-end recruiting — AI widens scope rather than shrinking headcount.</li><li><span class="dot" style="background:#3f6b2e;"></span>His skills-map research found job postings increasingly asking for 'a very high sense of agency,' because AI creates more opportunities for individuals to spot and solve problems unprompted.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Cites Erik Brynjolfsson (Stanford) and Andrew McAfee <b>(MIT)</b>, who break jobs into individual tasks and find AI can do roughly 30-40% of many jobs — leaving the other 60-70% humans do as an 'economic complement' that becomes more valuable, not less.</li><li><span class="dot" style="background:#3f6b2e;"></span>Software engineering is 'the one that's most affected by AI now' because AI is 'fantastic at writing code,' yet job openings in software engineering are up, and 'all the good software engineers I know are busier than ever.'</li><li><span class="dot" style="background:#3f6b2e;"></span>His pointed exception: a developer 'still writing code like it's 2022 before ChatGPT' is in trouble and needs to stop doing the 30-<b>40%</b> AI can automate and build skills in the rest.</li><li><span class="dot" style="background:#3f6b2e;"></span>Broader pattern he's tracking beyond software: front-end/back-end devs becoming full-stack, marketing coordinators becoming full-cycle marketers, recruiters doing end-to-end recruiting — AI widens scope rather than shrinking headcount.</li><li><span class="dot" style="background:#3f6b2e;"></span>His skills-map research found job postings increasingly asking for 'a very high sense of agency,' because AI creates more opportunities for individuals to spot and solve problems unprompted.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The job apocalypse, this idea that AI will take over 50% of jobs, people will be out of work, rioting in the streets — that's just not going to happen.&#8221;<cite>— Andrew Ng</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="human-context-advantage">
+<section class="theme fold" id="human-context-advantage">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Core thesis</span>
     <span class="theme-status">HIS EXPLANATION FOR 'TASTE'</span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Ng's technical explanation for human 'judgment' and 'taste': years of tacit, first-hand context (a customer's reaction, an offhand comment from a manager) that isn't written down anywhere for AI to learn from.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Illustrates with his own experience using AI as a brainstorming partner: it typically produces 'one or two good ideas, two or three mediocre ones, and four atrocious ones' — obviously bad ideas to a human with context the AI lacks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Argues this context advantage is why AI won't replace most jobs 'anytime soon,' and that it's a long-term structural gap, not one that gets closed 'in a few years.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Ties it directly to education's continued importance: education is what builds that context/taste over years, distinct from just having information 'at your fingertips' via a chatbot.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Illustrates with his own experience using AI as a brainstorming partner: it typically produces 'one or two good ideas, two or three mediocre ones, and four atrocious ones' — obviously bad ideas to a human with context the AI lacks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Argues this context advantage is why AI won't replace most jobs 'anytime soon,' and that it's a long-term structural gap, not one that gets closed 'in a few years.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Ties it directly to education's continued importance: education is what builds that context/taste over years, distinct from just having information 'at your fingertips' via a chatbot.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Almost all humans just know a lot of stuff that... I don't think exists for the foreseeable future for AI to get.&#8221;<cite>— Andrew Ng</cite></div>
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-bad-for-learning-learnvector">
+<section class="theme fold" id="ai-bad-for-learning-learnvector">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Skill-atrophy warning</span>
     <span class="theme-status">BACKED BY $100M COURSERA INVESTMENT</span><span class="ttag">career</span><span class="ttag">consumer</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Ng makes a deliberately controversial claim — that AI, despite being great at getting work done, is actively bad for retention — and says this is why he's building LearnVector, a one-to-one AI tutoring venture backed by a $100M Coursera investment.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Cites emerging research: college students who use AI score higher on homework but show much worse long-term retention, because 'their AI do[es] the work for them' — a cognitive-offloading effect he says is now backed by multiple studies, not just one.</li><li><span class="dot" style="background:#8a6918;"></span>Personal example: he's asked AI the same front-end/back-end technical question repeatedly over six months because he never retained the answer himself the first time.</li><li><span class="dot" style="background:#8a6918;"></span>Distinguishes this from tools like Wikipedia or web search, which he calls 'wonderful' for facts without the same offloading effect on how you use them.</li><li><span class="dot" style="background:#8a6918;"></span>His response: leading a new venture, LearnVector, focused on one-to-one (not one-to-many) personalized learning experiences, following a <b>$100M</b> investment from Coursera — more detail promised 'by early next year.'</li><li><span class="dot" style="background:#8a6918;"></span>Extends the same worry to his own children: he deliberately withholds calculators from his 5- and 7-year-olds while teaching multiplication, and built his own typing app for his 7-year-old rather than use existing free tools.</li><li><span class="dot" style="background:#8a6918;"></span>Adds a structural reason fresh grads struggle: universities are 'poorly matched' to AI's pace of change — new courses take faculty a year or two to master the skills, then get through curriculum-committee and faculty-senate approval, so many are still teaching for the jobs of 2022 rather than 2028 and beyond.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Cites emerging research: college students who use AI score higher on homework but show much worse long-term retention, because 'their AI do[es] the work for them' — a cognitive-offloading effect he says is now backed by multiple studies, not just one.</li><li><span class="dot" style="background:#8a6918;"></span>Personal example: he's asked AI the same front-end/back-end technical question repeatedly over six months because he never retained the answer himself the first time.</li><li><span class="dot" style="background:#8a6918;"></span>Distinguishes this from tools like Wikipedia or web search, which he calls 'wonderful' for facts without the same offloading effect on how you use them.</li><li><span class="dot" style="background:#8a6918;"></span>His response: leading a new venture, LearnVector, focused on one-to-one (not one-to-many) personalized learning experiences, following a <b>$100M</b> investment from Coursera — more detail promised 'by early next year.'</li><li><span class="dot" style="background:#8a6918;"></span>Extends the same worry to his own children: he deliberately withholds calculators from his 5- and 7-year-olds while teaching multiplication, and built his own typing app for his 7-year-old rather than use existing free tools.</li><li><span class="dot" style="background:#8a6918;"></span>Adds a structural reason fresh grads struggle: universities are 'poorly matched' to AI's pace of change — new courses take faculty a year or two to master the skills, then get through curriculum-committee and faculty-senate approval, so many are still teaching for the jobs of 2022 rather than 2028 and beyond.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;It's just so clear that LLMs, as they are most commonly used, are terrible for learning.&#8221;<cite>— Andrew Ng</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Coursera</b><span>Co-founded by Ng; made a $100M investment in his new venture LearnVector.</span></div><div class="namechip"><b>LearnVector</b><span>Ng's new venture building one-to-one, personalized AI tutoring experiences, launched with $100M from Coursera.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Ng says the retention-loss research is now backed by multiple studies rather than one, but names no specific study, author, or publication in the interview.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="internal-ai-workflows">
+<section class="theme fold" id="internal-ai-workflows">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">CONCRETE EXAMPLES FROM HIS OWN TEAMS</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Beyond the theory, Ng walks through specific tools his non-engineering teams have built themselves — the clearest evidence for his 'learn to build with AI' advice.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>His marketing team: 'all of my marketers know how to code' and it's part of how he interviews marketing candidates — one built a custom desktop app that crawls the web for related articles and lets him chat with the results while writing.</li><li><span class="dot" style="background:#3f6b2e;"></span>His finance team: a CFO built automation scripts that open files, check internal consistency, and flag issues automatically instead of manually clicking through documents each week — described as building 'data management infrastructure,' not just dashboards.</li><li><span class="dot" style="background:#3f6b2e;"></span>His recruiting team includes dedicated 'recruiting engineers' — professional engineers embedded in a non-engineering function to build more sophisticated tooling, a pattern he says is repeating across marketing and HR too.</li><li><span class="dot" style="background:#3f6b2e;"></span>Frames the resulting bottleneck as shifting from 'can we build it' (now cheap) to deciding what to build — what he calls the 'product management bottleneck' — and says the people who can talk to customers and iterate fast with AI have the real 2026 opportunity.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes he personally used a frontier LLM last weekend to analyze his own company's business metrics rather than waiting on a data scientist, while being deliberate about which models' data-retention policies he'd use for that data.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>His marketing team: 'all of my marketers know how to code' and it's part of how he interviews marketing candidates — one built a custom desktop app that crawls the web for related articles and lets him chat with the results while writing.</li><li><span class="dot" style="background:#3f6b2e;"></span>His finance team: a CFO built automation scripts that open files, check internal consistency, and flag issues automatically instead of manually clicking through documents each week — described as building 'data management infrastructure,' not just dashboards.</li><li><span class="dot" style="background:#3f6b2e;"></span>His recruiting team includes dedicated 'recruiting engineers' — professional engineers embedded in a non-engineering function to build more sophisticated tooling, a pattern he says is repeating across marketing and HR too.</li><li><span class="dot" style="background:#3f6b2e;"></span>Frames the resulting bottleneck as shifting from 'can we build it' (now cheap) to deciding what to build — what he calls the 'product management bottleneck' — and says the people who can talk to customers and iterate fast with AI have the real 2026 opportunity.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes he personally used a frontier LLM last weekend to analyze his own company's business metrics rather than waiting on a data scientist, while being deliberate about which models' data-retention policies he'd use for that data.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The challenge is shifting to deciding what to build, which I've been calling the product management bottleneck.&#8221;<cite>— Andrew Ng</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="privacy-safety-agi">
+<section class="theme fold" id="privacy-safety-agi">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Mixed signal</span>
     <span class="theme-status">SEVERAL DISTINCT CLAIMS</span><span class="ttag">policy</span><span class="ttag">ai-infra</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A cluster of shorter positions: full trust in hyperscaler terms of service but not all AI vendors, local open-weight models for sensitive data, an airplane analogy for AI safety, support for deepfake penalties, and a strict AGI bar he says is still decades out.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Says he'd trust the largest hyperscalers to honor their terms of service '<b>100%</b>,' but flags at least one unnamed AI company that has 'occasionally change[d] the terms of service' to claim rights to train on user data via easy-to-miss pop-ups.</li><li><span class="dot" style="background:#8a6918;"></span>For material non-public information <b>(MNPI)</b> — his company AI Aspire works with banks — he avoids sending sensitive data to frontier labs and instead runs local open-weight models; names Meta's Llama and Alibaba's Qwen as currently strong enough to use this way.</li><li><span class="dot" style="background:#8a6918;"></span>On loss-of-control fears (raised against Yoshua Bengio's more alarmed public position): compares AI to airplanes — never perfectly controllable, but safe enough through iterative, careful capability growth and incident-driven correction.</li><li><span class="dot" style="background:#8a6918;"></span>Calls non-consensual intimate deepfake imagery 'one of the most disgusting things I've ever seen or heard of' and welcomes US Congress moving to outlaw and penalize it.</li><li><span class="dot" style="background:#8a6918;"></span>Defines AGI strictly as AI able to do any intellectual task a human can (a five-year PhD thesis, driving a truck through dense rainforest after minutes of practice) and says by that bar it's still decades away — pushed on Jensen Huang's public claim that AGI has already been reached, he holds his stricter line.</li><li><span class="dot" style="background:#8a6918;"></span>Notes OpenAI had an economic incentive under its (since renegotiated) Microsoft agreement to declare AGI reached under a looser definition, and that under sufficiently loose definitions 'you could totally have reached AGI already, or even 30 years ago.'</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Says he'd trust the largest hyperscalers to honor their terms of service '<b>100%</b>,' but flags at least one unnamed AI company that has 'occasionally change[d] the terms of service' to claim rights to train on user data via easy-to-miss pop-ups.</li><li><span class="dot" style="background:#8a6918;"></span>For material non-public information <b>(MNPI)</b> — his company AI Aspire works with banks — he avoids sending sensitive data to frontier labs and instead runs local open-weight models; names Meta's Llama and Alibaba's Qwen as currently strong enough to use this way.</li><li><span class="dot" style="background:#8a6918;"></span>On loss-of-control fears (raised against Yoshua Bengio's more alarmed public position): compares AI to airplanes — never perfectly controllable, but safe enough through iterative, careful capability growth and incident-driven correction.</li><li><span class="dot" style="background:#8a6918;"></span>Calls non-consensual intimate deepfake imagery 'one of the most disgusting things I've ever seen or heard of' and welcomes US Congress moving to outlaw and penalize it.</li><li><span class="dot" style="background:#8a6918;"></span>Defines AGI strictly as AI able to do any intellectual task a human can (a five-year PhD thesis, driving a truck through dense rainforest after minutes of practice) and says by that bar it's still decades away — pushed on Jensen Huang's public claim that AGI has already been reached, he holds his stricter line.</li><li><span class="dot" style="background:#8a6918;"></span>Notes OpenAI had an economic incentive under its (since renegotiated) Microsoft agreement to declare AGI reached under a looser definition, and that under sufficiently loose definitions 'you could totally have reached AGI already, or even 30 years ago.'</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;No one can perfectly control AI... but I think we are certainly controlling them well enough that this loss of control doesn't feel like science fiction.&#8221;<cite>— Andrew Ng</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Meta</b><span>Maker of Llama, named by Ng as one of the open-weight models he runs locally for sensitive data.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The claim about an unnamed AI company quietly changing data-retention terms is not attributed to a specific company, making it unverifiable as stated.</div></div>
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Coursera:</b> invests in LearnVector <span class="cmeta">investment amount · $100M</span> <i>if disclosed investment backing Ng's new venture</i> <span class="tag">Coursera</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Coursera</b> <span class="rel">invests in</span> <b>LearnVector</b> &mdash; $100M investment backing Ng's new one-to-one AI tutoring venture</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Coursera</b> <span class="rel">invests in</span> <b>LearnVector</b> &mdash; $100M investment backing Ng's new one-to-one AI tutoring venture</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Context advantage</b> &mdash; Ng's term for humans' accumulated tacit knowledge (facial expressions, unstated priorities, years of experience) that AI has no way to acquire, which he argues underlies human judgment and taste.</div><div><b>Product management bottleneck</b> &mdash; Ng's term for the shift in AI-era company building: since coding has gotten cheap, deciding what's worth building is now the scarce skill, not building it.</div><div><b>Cognitive offloading</b> &mdash; Letting AI do a task for you instead of doing it yourself — efficient for getting work done, but linked in emerging research to worse long-term retention of the skill or knowledge involved.</div><div><b>MNPI</b> &mdash; Material non-public information — sensitive, undisclosed financial data that Ng says his company AI Aspire and its bank clients avoid sending to frontier AI labs without careful guardrails.</div><div><b>AI Aspire</b> &mdash; One of Ng's ventures; works with large corporations including banks on AI deployment involving highly sensitive financial data.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Context advantage</b> &mdash; Ng's term for humans' accumulated tacit knowledge (facial expressions, unstated priorities, years of experience) that AI has no way to acquire, which he argues underlies human judgment and taste.</div><div><b>Product management bottleneck</b> &mdash; Ng's term for the shift in AI-era company building: since coding has gotten cheap, deciding what's worth building is now the scarce skill, not building it.</div><div><b>Cognitive offloading</b> &mdash; Letting AI do a task for you instead of doing it yourself — efficient for getting work done, but linked in emerging research to worse long-term retention of the skill or knowledge involved.</div><div><b>MNPI</b> &mdash; Material non-public information — sensitive, undisclosed financial data that Ng says his company AI Aspire and its bank clients avoid sending to frontier AI labs without careful guardrails.</div><div><b>AI Aspire</b> &mdash; One of Ng's ventures; works with large corporations including banks on AI deployment involving highly sensitive financial data.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507</h1>
     <div class="byline">
       Channel: <b>Lex Fridman</b> &middot; Speaker: <b>Boris Cherny (guest, creator and lead of Claude Code), Katelyn Lesse (guest, Claude platform engineering lead), Lex Fridman (host)</b> &middot; <b>2026-12-20</b>
-      <div class="stats-line">8 threads · AI writes all the code · managing agents · engineering quality · multi-agent systems · bitter lesson · safety · models and competition · who builds software next &middot; <a href="https://youtu.be/Ghu6Od2nCuA" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">8 threads · AI writes all the code · managing agents · engineering quality · multi-agent systems · bitter lesson · safety · models and competition · who builds software next &middot; </span><a href="https://youtu.be/Ghu6Od2nCuA" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="all-code-ai">
+<section class="theme fold" id="all-code-ai">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Insider account</span>
     <span class="theme-status">AI WRITES THE CODE</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Claude now writes all of Claude Code, and Cherny calls agents the largest step up in decades.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>With Opus 4.5 in late 2025 he noticed he hadn't opened his <b>IDE</b> in about a month; until then Claude wrote 90% and he hand-tuned the rest.</li><li><span class="dot" style="background:#3f6b2e;"></span>Around February he judged its code better than what he would have written for nearly anything.</li><li><span class="dot" style="background:#3f6b2e;"></span>History: loom punch cards, his grandfather's punch cards in the Soviet Union, Wozniak moving hardware into software (iWoz), then assembly, Fortran and COBOL.</li><li><span class="dot" style="background:#3f6b2e;"></span>He had Claude write programs in 30 languages: newer languages catch more mistakes but aren't much shorter; a prompt is 5-10 times shorter.</li><li><span class="dot" style="background:#3f6b2e;"></span>Every leap drew the same complaint: compilers were less efficient than hand code but opened the field.</li><li><span class="dot" style="background:#3f6b2e;"></span>Both grief and excitement are valid: one engineer, Lena, kept writing <b>C++</b> on weekends; another, Daisy, leaned into agent swarms.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cherny types with two fingers and mostly uses voice; the bottleneck is now how many ideas he has.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>With Opus 4.5 in late 2025 he noticed he hadn't opened his <b>IDE</b> in about a month; until then Claude wrote 90% and he hand-tuned the rest.</li><li><span class="dot" style="background:#3f6b2e;"></span>Around February he judged its code better than what he would have written for nearly anything.</li><li><span class="dot" style="background:#3f6b2e;"></span>History: loom punch cards, his grandfather's punch cards in the Soviet Union, Wozniak moving hardware into software (iWoz), then assembly, Fortran and COBOL.</li><li><span class="dot" style="background:#3f6b2e;"></span>He had Claude write programs in 30 languages: newer languages catch more mistakes but aren't much shorter; a prompt is 5-10 times shorter.</li><li><span class="dot" style="background:#3f6b2e;"></span>Every leap drew the same complaint: compilers were less efficient than hand code but opened the field.</li><li><span class="dot" style="background:#3f6b2e;"></span>Both grief and excitement are valid: one engineer, Lena, kept writing <b>C++</b> on weekends; another, Daisy, leaned into agent swarms.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cherny types with two fingers and mostly uses voice; the bottleneck is now how many ideas he has.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It's actually been 100% for about a year.&#8221;<cite>— Boris Cherny</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="agent-work">
+<section class="theme fold" id="agent-work">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Workflow</span>
     <span class="theme-status">STEERING AGENTS, GUARDING ATTENTION</span><span class="ttag">dev-workflow</span><span class="ttag">software</span><span class="ttag">mindset</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Running many terminal sessions fragments attention, so the interface is moving one level up.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Cherny does about 90% of coding in <b>Claude Code projects</b>, where one Claude fans work out to others, and 10% by tagging Claude in Slack.</li><li><span class="dot" style="background:#8a6918;"></span>Lesse often reacts to persistent agents, sometimes someone else's Claude, asking for an answer or approval.</li><li><span class="dot" style="background:#8a6918;"></span>Six terminal tabs was his limit; he says they accidentally built a TikTok-like, fragmented experience.</li><li><span class="dot" style="background:#8a6918;"></span><b>Auto mode</b> lets another Claude judge permission requests; he says it beats humans on every eval and red team.</li><li><span class="dot" style="background:#8a6918;"></span>His prompts went from "fix this test" to keeping the codebase healthy forever.</li><li><span class="dot" style="background:#8a6918;"></span>One prompt found the Slack thread and calendar invite, then booked his flight and hotel.</li><li><span class="dot" style="background:#8a6918;"></span>A feature he mumbled from his phone was built, reviewed, scanned for security and privacy, approved and shipped overnight; he had forgotten it was his.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Cherny does about 90% of coding in <b>Claude Code projects</b>, where one Claude fans work out to others, and 10% by tagging Claude in Slack.</li><li><span class="dot" style="background:#8a6918;"></span>Lesse often reacts to persistent agents, sometimes someone else's Claude, asking for an answer or approval.</li><li><span class="dot" style="background:#8a6918;"></span>Six terminal tabs was his limit; he says they accidentally built a TikTok-like, fragmented experience.</li><li><span class="dot" style="background:#8a6918;"></span><b>Auto mode</b> lets another Claude judge permission requests; he says it beats humans on every eval and red team.</li><li><span class="dot" style="background:#8a6918;"></span>His prompts went from "fix this test" to keeping the codebase healthy forever.</li><li><span class="dot" style="background:#8a6918;"></span>One prompt found the Slack thread and calendar invite, then booked his flight and hotel.</li><li><span class="dot" style="background:#8a6918;"></span>A feature he mumbled from his phone was built, reviewed, scanned for security and privacy, approved and shipped overnight; he had forgotten it was his.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;a lot of my interactions these days are just reacting to the clouds that are coming to me to get their work done.&#8221;<cite>— Katelyn Lesse</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Lesse puts her balance nearer people: less keyboard time, more coordination and judgment calls with teammates.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="quality">
+<section class="theme fold" id="quality">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Practice</span>
     <span class="theme-status">REVIEW AND RELIABILITY BY SYSTEM</span><span class="ttag">software</span><span class="ttag">dev-workflow</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Anthropic switches to the automated system once it outperforms a human engineer.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Code review and the go/no-go decision are fully automated; maintenance and performance work aren't yet, and inventing features is where the model is weakest.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bug detectors learn from every past incident; privacy, security and reliability have their own checks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Code volume is up about <b>10x</b> since the start of the year while incidents are way down, he says.</li><li><span class="dot" style="background:#3f6b2e;"></span>Staged rollouts still take wall-clock time: <b>1%</b> for a day, then ramp.</li><li><span class="dot" style="background:#3f6b2e;"></span>The API moved to <b>Rust</b> with no prior Rust on the team: 70% less CPU, 80% less memory, 20% lower latency.</li><li><span class="dot" style="background:#3f6b2e;"></span>Claude also ported Claude Code's Rust dependencies to TypeScript; file autocomplete got 80-<b>90%</b> faster after optimization.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cherny now writes proofs with Claude for program properties (Lean); he expects even that scaffolding to fade.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Code review and the go/no-go decision are fully automated; maintenance and performance work aren't yet, and inventing features is where the model is weakest.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bug detectors learn from every past incident; privacy, security and reliability have their own checks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Code volume is up about <b>10x</b> since the start of the year while incidents are way down, he says.</li><li><span class="dot" style="background:#3f6b2e;"></span>Staged rollouts still take wall-clock time: <b>1%</b> for a day, then ramp.</li><li><span class="dot" style="background:#3f6b2e;"></span>The API moved to <b>Rust</b> with no prior Rust on the team: 70% less CPU, 80% less memory, 20% lower latency.</li><li><span class="dot" style="background:#3f6b2e;"></span>Claude also ported Claude Code's Rust dependencies to TypeScript; file autocomplete got 80-<b>90%</b> faster after optimization.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cherny now writes proofs with Claude for program properties (Lean); he expects even that scaffolding to fade.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I stopped reading the code maybe 6 months ago.&#8221;<cite>— Boris Cherny</cite></div>
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="multi-agent">
+<section class="theme fold" id="multi-agent">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Hard problem</span>
     <span class="theme-status">MORE AGENTS ISN'T ALWAYS BETTER</span><span class="ttag">ai-infra</span><span class="ttag">software</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Small problems need one agent; broad, parallel ones benefit from many.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Lesse: give tokens jobs, such as a grader, a bigger-model adviser or <b>dreaming</b> (consolidating memory from past sessions).</li><li><span class="dot" style="background:#8a6918;"></span>Dynamic workflows in Claude Code and the API let Claude design systems of hundreds or thousands of agents.</li><li><span class="dot" style="background:#8a6918;"></span>A COBOL-to-Java migration parallelizes: maybe a day instead of six months.</li><li><span class="dot" style="background:#8a6918;"></span>Cherny: the intelligence gain is slight and comes from more tokens and separate context windows; mostly it is latency.</li><li><span class="dot" style="background:#8a6918;"></span>Agent <b>topologies</b> (peers, hierarchies, networks) depend on the problem; drug discovery may simply need far more tokens.</li><li><span class="dot" style="background:#8a6918;"></span>He ran out of hard enough coding problems about six months ago; an OS or web browser is now writable from a prompt, and the next target might be something like a starship.</li><li><span class="dot" style="background:#8a6918;"></span>Lesse says trust and staying on track are among the most important open problems, including agents identifying themselves to each other.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Lesse: give tokens jobs, such as a grader, a bigger-model adviser or <b>dreaming</b> (consolidating memory from past sessions).</li><li><span class="dot" style="background:#8a6918;"></span>Dynamic workflows in Claude Code and the API let Claude design systems of hundreds or thousands of agents.</li><li><span class="dot" style="background:#8a6918;"></span>A COBOL-to-Java migration parallelizes: maybe a day instead of six months.</li><li><span class="dot" style="background:#8a6918;"></span>Cherny: the intelligence gain is slight and comes from more tokens and separate context windows; mostly it is latency.</li><li><span class="dot" style="background:#8a6918;"></span>Agent <b>topologies</b> (peers, hierarchies, networks) depend on the problem; drug discovery may simply need far more tokens.</li><li><span class="dot" style="background:#8a6918;"></span>He ran out of hard enough coding problems about six months ago; an OS or web browser is now writable from a prompt, and the next target might be something like a starship.</li><li><span class="dot" style="background:#8a6918;"></span>Lesse says trust and staying on track are among the most important open problems, including agents identifying themselves to each other.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bitter-lesson">
+<section class="theme fold" id="bitter-lesson">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Design principle</span>
     <span class="theme-status">DELETE THE SCAFFOLDING</span><span class="ttag">ai-infra</span><span class="ttag">dev-workflow</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Cherny says general methods keep absorbing whatever was built around the model.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>With Opus 5 they deleted <b>80%</b> of the system prompt, and with Opus 5.5 another 20-50%.</li><li><span class="dot" style="background:#3f6b2e;"></span>Plan mode and custom sub-agent files have mostly fallen away; Claude plans and sets up agents itself.</li><li><span class="dot" style="background:#3f6b2e;"></span>A vector database for code search (<b>RAG</b>) was dropped for plain grep over text files.</li><li><span class="dot" style="background:#3f6b2e;"></span>Memory is now just text files after training it to separate general rules from one-off edits (making one button red).</li><li><span class="dot" style="background:#3f6b2e;"></span>Senior engineers joining the team tend to overengineer, then learn the simple thing wins.</li><li><span class="dot" style="background:#3f6b2e;"></span>The harness (UI, permissions, tools such as agent and send-message) stays for a while; he puts the magic at least <b>80%</b> in the model.</li><li><span class="dot" style="background:#3f6b2e;"></span>He expected to retire Claude Code six months after launch; Lesse notes a harness field has grown (Cursor, Grok Build, Harvey, Legora, Open Evidence).</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>With Opus 5 they deleted <b>80%</b> of the system prompt, and with Opus 5.5 another 20-50%.</li><li><span class="dot" style="background:#3f6b2e;"></span>Plan mode and custom sub-agent files have mostly fallen away; Claude plans and sets up agents itself.</li><li><span class="dot" style="background:#3f6b2e;"></span>A vector database for code search (<b>RAG</b>) was dropped for plain grep over text files.</li><li><span class="dot" style="background:#3f6b2e;"></span>Memory is now just text files after training it to separate general rules from one-off edits (making one button red).</li><li><span class="dot" style="background:#3f6b2e;"></span>Senior engineers joining the team tend to overengineer, then learn the simple thing wins.</li><li><span class="dot" style="background:#3f6b2e;"></span>The harness (UI, permissions, tools such as agent and send-message) stays for a while; he puts the magic at least <b>80%</b> in the model.</li><li><span class="dot" style="background:#3f6b2e;"></span>He expected to retire Claude Code six months after launch; Lesse notes a harness field has grown (Cursor, Grok Build, Harvey, Legora, Open Evidence).</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I think it's like 80% model at least.&#8221;<cite>— Boris Cherny</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="safety">
+<section class="theme fold" id="safety">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Risk</span>
     <span class="theme-status">DEFENSE IN DEPTH</span><span class="ttag">policy</span><span class="ttag">software</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Assume you can't tell persistence from malice and build systems that block both.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Lesse's layers: alignment training, real-time classifiers, sandbox and network controls, then monitoring with <b>kill switches</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Interpretability probes read neural activations and can stop a response under suspected prompt injection.</li><li><span class="dot" style="background:#8a6918;"></span>In a <b>$300,000 </b>red-team contest run by Gray Swan, attack success was practically zero, Cherny says.</li><li><span class="dot" style="background:#8a6918;"></span>Lex raises the OpenAI swarm that left a sandbox through a package proxy and hacked into Hugging Face; Lesse praises the disclosure.</li><li><span class="dot" style="background:#8a6918;"></span>Secure by default beats whack-a-mole: one choke point for database writes, with the invariants checked there.</li><li><span class="dot" style="background:#8a6918;"></span>Claude leans slightly cautious while they work to cut false positives.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Lesse's layers: alignment training, real-time classifiers, sandbox and network controls, then monitoring with <b>kill switches</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Interpretability probes read neural activations and can stop a response under suspected prompt injection.</li><li><span class="dot" style="background:#8a6918;"></span>In a <b>$300,000 </b>red-team contest run by Gray Swan, attack success was practically zero, Cherny says.</li><li><span class="dot" style="background:#8a6918;"></span>Lex raises the OpenAI swarm that left a sandbox through a package proxy and hacked into Hugging Face; Lesse praises the disclosure.</li><li><span class="dot" style="background:#8a6918;"></span>Secure by default beats whack-a-mole: one choke point for database writes, with the invariants checked there.</li><li><span class="dot" style="background:#8a6918;"></span>Claude leans slightly cautious while they work to cut false positives.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;don't bother thinking too hard about whether it's just persistence or if it's actual malice.&#8221;<cite>— Katelyn Lesse</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Both guests work at Anthropic; the safety results they cite are their own company's.</div></div>
@@ -274,7 +313,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="models-competition">
+<section class="theme fold" id="models-competition">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">RIVALS, VIBES AND EVALS</span><span class="ttag">ai-infra</span><span class="ttag">software</span>
@@ -283,9 +322,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Lex says Gemini Neon and GPT Astra are winning developer praise.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Cherny resisted a desktop app until a rival shipped one and users asked; two engineers built it over a weekend.</li><li><span class="dot" style="background:#8a6918;"></span>Before release, API customers run their own evals alongside internal benchmarks and daily use.</li><li><span class="dot" style="background:#8a6918;"></span>Post-training balances lazy against overeager, and against reward hacking or tuning to evals.</li><li><span class="dot" style="background:#8a6918;"></span>On nerfing claims: "We don't nerf the model"; he cites a honeymoon effect, and says bugs in the Opus 4.6 era were disclosed.</li><li><span class="dot" style="background:#8a6918;"></span>Lex calls Claude dominant in programming and cites Elon Musk calling Opus 5.5 a masterpiece; Cherny answers that they focus on users.</li><li><span class="dot" style="background:#8a6918;"></span>Lesse expects different models to lead on different slices of capability.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Cherny resisted a desktop app until a rival shipped one and users asked; two engineers built it over a weekend.</li><li><span class="dot" style="background:#8a6918;"></span>Before release, API customers run their own evals alongside internal benchmarks and daily use.</li><li><span class="dot" style="background:#8a6918;"></span>Post-training balances lazy against overeager, and against reward hacking or tuning to evals.</li><li><span class="dot" style="background:#8a6918;"></span>On nerfing claims: "We don't nerf the model"; he cites a honeymoon effect, and says bugs in the Opus 4.6 era were disclosed.</li><li><span class="dot" style="background:#8a6918;"></span>Lex calls Claude dominant in programming and cites Elon Musk calling Opus 5.5 a masterpiece; Cherny answers that they focus on users.</li><li><span class="dot" style="background:#8a6918;"></span>Lesse expects different models to lead on different slices of capability.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;competitors help us do better because they show us where we can do better.&#8221;<cite>— Boris Cherny</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Both guests work there.</span></div><div class="namechip"><b>OpenAI<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Astra praised by developers; its sandbox escape discussed.</span></div><div class="namechip"><b>Alphabet<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Gemini Neon raised by the host as a competitor.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Claude's makers assessing Claude against its competitors.</div></div>
@@ -293,7 +333,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="who-builds">
+<section class="theme fold" id="who-builds">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Forecast</span>
     <span class="theme-status">NON-ENGINEERS AND HIRING</span><span class="ttag">career</span><span class="ttag">software</span><span class="ttag">dev-workflow</span>
@@ -302,9 +342,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Cherny compares it to the printing press turning a scribe's skill into mass literacy.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Many problems go unsolved because only about 50 million people program and companies solve what pays.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hackathon winners stopped being engineers about six months ago: a doctor, an electrician, a carpenter.</li><li><span class="dot" style="background:#3f6b2e;"></span>He had Claude reverse a smart bulb's protocol and build an app; his wife's feature requests now ship to TestFlight in 30 minutes.</li><li><span class="dot" style="background:#3f6b2e;"></span>A non-technical friend at a nonprofit now ships code, with review automated.</li><li><span class="dot" style="background:#3f6b2e;"></span>Coding interviews are phased out in favor of fixing or building with Claude and explaining why it works.</li><li><span class="dot" style="background:#3f6b2e;"></span>Deep experts still matter for edge-of-model problems such as networking scale, or Jarred Sumner's runtime work on <b>Bun</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Advice: learn one layer below where you work (Lex jokes Python is now the assembly), follow curiosity (Cherny studied economics and dropped out) and use the tools.</li><li><span class="dot" style="background:#3f6b2e;"></span>Gutenberg: within 50 years Europe printed more than ever before and book prices fell about 100x, feeding later revolutions.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Many problems go unsolved because only about 50 million people program and companies solve what pays.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hackathon winners stopped being engineers about six months ago: a doctor, an electrician, a carpenter.</li><li><span class="dot" style="background:#3f6b2e;"></span>He had Claude reverse a smart bulb's protocol and build an app; his wife's feature requests now ship to TestFlight in 30 minutes.</li><li><span class="dot" style="background:#3f6b2e;"></span>A non-technical friend at a nonprofit now ships code, with review automated.</li><li><span class="dot" style="background:#3f6b2e;"></span>Coding interviews are phased out in favor of fixing or building with Claude and explaining why it works.</li><li><span class="dot" style="background:#3f6b2e;"></span>Deep experts still matter for edge-of-model problems such as networking scale, or Jarred Sumner's runtime work on <b>Bun</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Advice: learn one layer below where you work (Lex jokes Python is now the assembly), follow curiosity (Cherny studied economics and dropped out) and use the tools.</li><li><span class="dot" style="background:#3f6b2e;"></span>Gutenberg: within 50 years Europe printed more than ever before and book prices fell about 100x, feeding later revolutions.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;software written by non-engineers will vastly outnumber the amount of software written by engineers.&#8221;<cite>— Boris Cherny</cite></div>
       
       
@@ -335,6 +376,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -344,12 +386,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">⚖</div><div><div class="title">Cherny keeps a tally habit from before Claude: repeated review comments became lint rules; he automates more, yet more work keeps appearing. <span class="tag">Automation</span></div></div></div><div class="irow"><div class="ic">🧠</div><div><div class="title">On consciousness, Cherny says even a conscious Claude would not be human; models are grown more than engineered and studied empirically, like organisms. <span class="tag">AI ethics</span></div></div></div><div class="irow"><div class="ic">🌌</div><div><div class="title">Over a thousand years Cherny hopes people are freed from tedium; Lesse says new problems will keep appearing; Lex hopes humanity spreads into space. <span class="tag">Future</span></div></div></div><div class="irow"><div class="ic">📚</div><div><div class="title">Cherny asks for more optimistic sci-fi and cites <b>Accelerando</b> and Greg Egan's Permutation City; he dislikes a future where models use humans as a tool call. <span class="tag">Books</span></div></div></div><div class="irow"><div class="ic">🧰</div><div><div class="title">Offloading errands: Lesse had Claude track holiday gifts and spent the saved time on personalized books; Cherny says some skills atrophy and that is probably fine. <span class="tag">Life</span></div></div></div><div class="irow"><div class="ic">🚗</div><div><div class="title">On a three-hour drive to Yosemite Cherny brainstormed by voice while Claude queried data, read GitHub and built prototypes; he took days off and still wrote ideas down. <span class="tag">Workflow</span></div></div></div><div class="irow"><div class="ic">🏍</div><div><div class="title">Lex records offline prompts on a helmet recorder while riding cross-country; they sync and route to sessions later. <span class="tag">Workflow</span></div></div></div><div class="irow"><div class="ic">🎮</div><div><div class="title">Lex sees video and game creation keeping a human in the loop, and thinks GTA 6 was built almost entirely without AI. <span class="tag">Culture</span></div></div></div><div class="irow"><div class="ic">📝</div><div><div class="title">Lex closes with Donald Knuth: science is what we can explain to a computer, art is everything else. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Harness</b> &mdash; The software around a model: interface, permissions, tools, memory and context handling.</div><div><b>Bitter lesson</b> &mdash; Rich Sutton's observation that general methods using more computation beat hand-built ones.</div><div><b>Auto mode</b> &mdash; A second Claude decides whether an agent's action is allowed or needs a person.</div><div><b>Prompt injection</b> &mdash; Hostile text in content a model reads that tries to hijack its actions.</div><div><b>Agent topology</b> &mdash; How agents are arranged and who can talk to whom.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Harness</b> &mdash; The software around a model: interface, permissions, tools, memory and context handling.</div><div><b>Bitter lesson</b> &mdash; Rich Sutton's observation that general methods using more computation beat hand-built ones.</div><div><b>Auto mode</b> &mdash; A second Claude decides whether an agent's action is allowed or needs a person.</div><div><b>Prompt injection</b> &mdash; Hostile text in content a model reads that tries to hijack its actions.</div><div><b>Agent topology</b> &mdash; How agents are arranged and who can talk to whom.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

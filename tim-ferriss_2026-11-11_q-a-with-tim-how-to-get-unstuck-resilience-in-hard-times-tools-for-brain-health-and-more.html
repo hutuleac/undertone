@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Q&amp;A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, and More</h1>
     <div class="byline">
       Channel: <b>Tim Ferriss</b> &middot; Speaker: <b>Tim Ferriss</b> &middot; <b>2026-11-11</b>
-      <div class="stats-line">7 threads · Alzheimer's prevention · health data and supplement trust · psychedelics · getting unstuck · resilience · AI and formats · body habits &middot; <a href="https://www.youtube.com/watch?v=f4r3aUiWpQY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">7 threads · Alzheimer's prevention · health data and supplement trust · psychedelics · getting unstuck · resilience · AI and formats · body habits &middot; </span><a href="https://www.youtube.com/watch?v=f4r3aUiWpQY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="alzheimers-prevention">
+<section class="theme fold" id="alzheimers-prevention">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Personal story</span>
     <span class="theme-status">APOE34 CARRIER · NOT MEDICAL ADVICE</span><span class="ttag">health</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">With no consensus treatment, Tim throws "the kitchen sink" at prevention because the disease process starts in the 30s and 40s.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Sauna a few times a week, 20 minutes at <b>170-180°F</b>; hotter is not better and overcooking the head pushes the wrong way.</li><li><span class="dot" style="background:#65695f;"></span>Norwegian 4x4 intervals (four minutes all-out, three off, four rounds); three times a week for six months reportedly produced durable hippocampal changes out to five years.</li><li><span class="dot" style="background:#65695f;"></span>Zone 2 training, light lifts, and urolithin A (Timeline's Mitopure) for mitochondrial health.</li><li><span class="dot" style="background:#65695f;"></span><b>5 mg</b> of over-the-counter lithium orotate; Tommy Wood and Rhonda Patrick are his research touchstones.</li><li><span class="dot" style="background:#65695f;"></span>Environment: dental health, air purifiers, water, and xylitol gum and mouthwash; he tracks heart rate with a Morpheus monitor.</li><li><span class="dot" style="background:#65695f;"></span>A blog post and podcast with the full detail and non-obvious choices are in draft.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Sauna a few times a week, 20 minutes at <b>170-180°F</b>; hotter is not better and overcooking the head pushes the wrong way.</li><li><span class="dot" style="background:#65695f;"></span>Norwegian 4x4 intervals (four minutes all-out, three off, four rounds); three times a week for six months reportedly produced durable hippocampal changes out to five years.</li><li><span class="dot" style="background:#65695f;"></span>Zone 2 training, light lifts, and urolithin A (Timeline's Mitopure) for mitochondrial health.</li><li><span class="dot" style="background:#65695f;"></span><b>5 mg</b> of over-the-counter lithium orotate; Tommy Wood and Rhonda Patrick are his research touchstones.</li><li><span class="dot" style="background:#65695f;"></span>Environment: dental health, air purifiers, water, and xylitol gum and mouthwash; he tracks heart rate with a Morpheus monitor.</li><li><span class="dot" style="background:#65695f;"></span>A blog post and podcast with the full detail and non-obvious choices are in draft.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;prevention is the name of the game&#8221;<cite>— Tim Ferriss</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Tim says none of this cures Alzheimer's, he isn't in the business of treating disease, and he is genetically predisposed (APOE34).</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="health-data-supplements">
+<section class="theme fold" id="health-data-supplements">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Framework</span>
     <span class="theme-status">DATA TO ACTION · TEST BEFORE YOU TRUST</span><span class="ttag">health</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">More biomarkers don't help unless they change the intervention, and "natural" products carry dosing variance that prescription drugs don't.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Quantified self 2.0 must go data, interpretation, action, then behavior change; wearables (he uses Oura) make data trivial, so the gap is the last mile.</li><li><span class="dot" style="background:#8a6918;"></span>Example: a creeping hemoglobin A1C trend; an oral glucose tolerance test helps, but the real problem is getting people to act while still in range.</li><li><span class="dot" style="background:#8a6918;"></span>Fancy Alzheimer's biomarkers don't change clinical intervention today; at best it is harvest now, decrypt later for retroactive analysis.</li><li><span class="dot" style="background:#8a6918;"></span>He was at the first Quantified Self meetup 18 years ago at Kevin Kelly's house; Gary Wolf's new book launched last week.</li><li><span class="dot" style="background:#8a6918;"></span>Examin-style tests of 10 melatonin products labeled <b>3 mg</b> found some with zero and some with up to 20 mg.</li><li><span class="dot" style="background:#8a6918;"></span>His family's males die of heart attacks and he is a cholesterol hyperabsorber; he tested the best-studied, most innocuous drug first (ezetimibe, Zetia), turned out a hyper-responder, and skipped three others.</li><li><span class="dot" style="background:#8a6918;"></span>Natural is not safe by default: hemlock and arsenic are natural, and he would test multiple batches of any herbal product months apart.</li><li><span class="dot" style="background:#8a6918;"></span>Synthetics like LSD or MDMA beat ayahuasca on dose consistency; his first company was expensive because he did the standardizing most skip.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Quantified self 2.0 must go data, interpretation, action, then behavior change; wearables (he uses Oura) make data trivial, so the gap is the last mile.</li><li><span class="dot" style="background:#8a6918;"></span>Example: a creeping hemoglobin A1C trend; an oral glucose tolerance test helps, but the real problem is getting people to act while still in range.</li><li><span class="dot" style="background:#8a6918;"></span>Fancy Alzheimer's biomarkers don't change clinical intervention today; at best it is harvest now, decrypt later for retroactive analysis.</li><li><span class="dot" style="background:#8a6918;"></span>He was at the first Quantified Self meetup 18 years ago at Kevin Kelly's house; Gary Wolf's new book launched last week.</li><li><span class="dot" style="background:#8a6918;"></span>Examin-style tests of 10 melatonin products labeled <b>3 mg</b> found some with zero and some with up to 20 mg.</li><li><span class="dot" style="background:#8a6918;"></span>His family's males die of heart attacks and he is a cholesterol hyperabsorber; he tested the best-studied, most innocuous drug first (ezetimibe, Zetia), turned out a hyper-responder, and skipped three others.</li><li><span class="dot" style="background:#8a6918;"></span>Natural is not safe by default: hemlock and arsenic are natural, and he would test multiple batches of any herbal product months apart.</li><li><span class="dot" style="background:#8a6918;"></span>Synthetics like LSD or MDMA beat ayahuasca on dose consistency; his first company was expensive because he did the standardizing most skip.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;we're not failing from too little information we're failing from too much information&#8221;<cite>— Tim Ferriss</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Tim says he is not a medical professional and to talk to your doctor; he is hoping to work on behavior change with a company he declined to name.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="psychedelics">
+<section class="theme fold" id="psychedelics">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Counterintuitive take</span>
     <span class="theme-status">HIGH POWER · HOMEWORK FIRST</span><span class="ttag">health</span><span class="ttag">mindset</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Tim talks more people out of psychedelics than into them, yet credits them with surfacing hidden problems and removing his fear of death.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Treat them like spinal surgery: do the homework, measure twice and cut once; he would avoid a rented shaman in a canyon for a first experience.</li><li><span class="dot" style="background:#8a6918;"></span>Before them, huge unseen emotional icebergs ran his life, with 17 problems tracing to one or two roots; afterwards it felt like dropping boulders he didn't know he carried.</li><li><span class="dot" style="background:#8a6918;"></span>Swimming analogy: he feared water until his 30s, and Terry Laughlin's Total Immersion (dunk your head, glide, repeat) got him to over a mile in the ocean within months.</li><li><span class="dot" style="background:#8a6918;"></span>Fear extinction: terminal-cancer patients often lose fear of death after an ego-dissolution experience; he credits psychedelics for his own lack of it.</li><li><span class="dot" style="background:#8a6918;"></span>He has cut his frequency sharply as other tools arrived, such as accelerated TMS; too much leaves people stuck in an Alice in Wonderland state.</li><li><span class="dot" style="background:#8a6918;"></span>New: methylone, a shorter, gentler MDMA cousin; Transcend Therapeutics (co-founded by Kevin Ryan) aims to slot it into the health system.</li><li><span class="dot" style="background:#8a6918;"></span>Sub-perceptual doses of some psychedelics show anti-inflammatory effects, and his pet hypothesis is that chronic neuroinflammation downstream of infection explains many benefits; he funds Chuck Nichols' research.</li><li><span class="dot" style="background:#8a6918;"></span>Contraindicated with a family history of schizophrenia or borderline personality disorder; metabolic psychiatry (keto) is his most interesting alternative, citing Chris Palmer and Dom D'Agostino.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Treat them like spinal surgery: do the homework, measure twice and cut once; he would avoid a rented shaman in a canyon for a first experience.</li><li><span class="dot" style="background:#8a6918;"></span>Before them, huge unseen emotional icebergs ran his life, with 17 problems tracing to one or two roots; afterwards it felt like dropping boulders he didn't know he carried.</li><li><span class="dot" style="background:#8a6918;"></span>Swimming analogy: he feared water until his 30s, and Terry Laughlin's Total Immersion (dunk your head, glide, repeat) got him to over a mile in the ocean within months.</li><li><span class="dot" style="background:#8a6918;"></span>Fear extinction: terminal-cancer patients often lose fear of death after an ego-dissolution experience; he credits psychedelics for his own lack of it.</li><li><span class="dot" style="background:#8a6918;"></span>He has cut his frequency sharply as other tools arrived, such as accelerated TMS; too much leaves people stuck in an Alice in Wonderland state.</li><li><span class="dot" style="background:#8a6918;"></span>New: methylone, a shorter, gentler MDMA cousin; Transcend Therapeutics (co-founded by Kevin Ryan) aims to slot it into the health system.</li><li><span class="dot" style="background:#8a6918;"></span>Sub-perceptual doses of some psychedelics show anti-inflammatory effects, and his pet hypothesis is that chronic neuroinflammation downstream of infection explains many benefits; he funds Chuck Nichols' research.</li><li><span class="dot" style="background:#8a6918;"></span>Contraindicated with a family history of schizophrenia or borderline personality disorder; metabolic psychiatry (keto) is his most interesting alternative, citing Chris Palmer and Dom D'Agostino.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;you're using nuclear power.&#8221;<cite>— Roland Griffiths, as recalled by Tim Ferriss</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Tim funds Chuck Nichols' research on low-dose anti-inflammatory effects.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="getting-unstuck">
+<section class="theme fold" id="getting-unstuck">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">COST OF INACTION · SMALLEST NEXT ACTION</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">People stay stuck when the pain isn't painful enough, so Tim makes inaction vivid in writing and then shrinks the next step.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Fear-setting's neglected piece: three columns (<b>1, 3, 10 years</b>) listing the physical, financial and relational cost if nothing changes.</li><li><span class="dot" style="background:#3f6b2e;"></span>Change usually involves less pain and risk, and it is more reversible, than the status quo.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tools beyond drugs: IFS (Dick Schwartz), CBT, DBT, and Atomic Habits; psychedelics can help you watch your life like a film.</li><li><span class="dot" style="background:#3f6b2e;"></span>Intellectual collector to builder: watch Casey Neistat on shipping on a schedule; take the smallest next action and rebuild identity around it.</li><li><span class="dot" style="background:#3f6b2e;"></span>For AI 12 months out, he'd do more defining and eliminating: the 80/20 Principle by Richard Koch and The Effective Executive by Peter Drucker.</li><li><span class="dot" style="background:#3f6b2e;"></span>Advice is easy to give; translating good intentions into behavior is the hard catalytic step; he has watched addicts and friends need rock bottom.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Fear-setting's neglected piece: three columns (<b>1, 3, 10 years</b>) listing the physical, financial and relational cost if nothing changes.</li><li><span class="dot" style="background:#3f6b2e;"></span>Change usually involves less pain and risk, and it is more reversible, than the status quo.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tools beyond drugs: IFS (Dick Schwartz), CBT, DBT, and Atomic Habits; psychedelics can help you watch your life like a film.</li><li><span class="dot" style="background:#3f6b2e;"></span>Intellectual collector to builder: watch Casey Neistat on shipping on a schedule; take the smallest next action and rebuild identity around it.</li><li><span class="dot" style="background:#3f6b2e;"></span>For AI 12 months out, he'd do more defining and eliminating: the 80/20 Principle by Richard Koch and The Effective Executive by Peter Drucker.</li><li><span class="dot" style="background:#3f6b2e;"></span>Advice is easy to give; translating good intentions into behavior is the hard catalytic step; he has watched addicts and friends need rock bottom.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;the pain has to be painful enough.&#8221;<cite>— Tim Ferriss</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="resilience-dark-times">
+<section class="theme fold" id="resilience-dark-times">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">NO SOCIAL APPS · UPSIDE TIME</span><span class="ttag">mindset</span><span class="ttag">health</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Remove the passive feed of rage, calendar deliberate optimism and risk study, and use history to rebuild confidence.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>No social media apps on his phone for about <b>5 years</b>; a one-to-two month fast is, he says, like twenty years of therapy.</li><li><span class="dot" style="background:#3f6b2e;"></span>Calendar upside time (hunting optimistic cases, with an LLM as the front end to YouTube search) and downside time (risks plus what can be done).</li><li><span class="dot" style="background:#3f6b2e;"></span>Platforms sell your attention to advertisers, and people linger on what upsets them more than on what cheers them.</li><li><span class="dot" style="background:#3f6b2e;"></span>He is reading Hard Times by Studs Terkel, an oral history of the Great Depression showing destitution alongside joy and a jingle writer's burst of creativity.</li><li><span class="dot" style="background:#3f6b2e;"></span>Mike Maples Jr.: teaching kids optimism is a parent's job, and optimism and action feed each other.</li><li><span class="dot" style="background:#3f6b2e;"></span>Metalearning (the 4-Hour Chef section of about 80 pages) builds adaptability, and he test-drives it on rock climbing and portrait drawing in Procreate.</li><li><span class="dot" style="background:#3f6b2e;"></span>Exercise to fix your state; handmade, imperfect work and human connection will likely become more valuable.</li><li><span class="dot" style="background:#3f6b2e;"></span>He says he has never been more at peace, and credits tools, not finances; a favorite gifted book is Awareness by Anthony de Mello.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>No social media apps on his phone for about <b>5 years</b>; a one-to-two month fast is, he says, like twenty years of therapy.</li><li><span class="dot" style="background:#3f6b2e;"></span>Calendar upside time (hunting optimistic cases, with an LLM as the front end to YouTube search) and downside time (risks plus what can be done).</li><li><span class="dot" style="background:#3f6b2e;"></span>Platforms sell your attention to advertisers, and people linger on what upsets them more than on what cheers them.</li><li><span class="dot" style="background:#3f6b2e;"></span>He is reading Hard Times by Studs Terkel, an oral history of the Great Depression showing destitution alongside joy and a jingle writer's burst of creativity.</li><li><span class="dot" style="background:#3f6b2e;"></span>Mike Maples Jr.: teaching kids optimism is a parent's job, and optimism and action feed each other.</li><li><span class="dot" style="background:#3f6b2e;"></span>Metalearning (the 4-Hour Chef section of about 80 pages) builds adaptability, and he test-drives it on rock climbing and portrait drawing in Procreate.</li><li><span class="dot" style="background:#3f6b2e;"></span>Exercise to fix your state; handmade, imperfect work and human connection will likely become more valuable.</li><li><span class="dot" style="background:#3f6b2e;"></span>He says he has never been more at peace, and credits tools, not finances; a favorite gifted book is Awareness by Anthony de Mello.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;if you're suffering, you're not alone. There are tools that work.&#8221;<cite>— Tim Ferriss</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-learning-formats">
+<section class="theme fold" id="ai-learning-formats">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Counterintuitive take</span>
     <span class="theme-status">FORMAT EXPERIMENT · ASK FOR IDEAS</span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Tim thinks interview podcasts are exposed to AI and wants audience ideas for lighter formats; for learning AI he says build, don't spend.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>He calls most interview formats islands in the ocean with rising water; as a canary he cites prescriptive non-fiction book sales after ChatGPT 3.5.</li><li><span class="dot" style="background:#65695f;"></span>The Random Show and Q&amp;A are far less effort than researched guest episodes; he has done co-hosted interviews with Kevin Kelly and Danny Hillis.</li><li><span class="dot" style="background:#65695f;"></span>Viewers can post format ideas to him on X with a format hashtag.</li><li><span class="dot" style="background:#65695f;"></span>To get current on AI, skip the <b>$5-10K</b>: ask the tools for 10 one-to-three-hour projects (he is involved with Obo, built for learning) and compare Claude and ChatGPT answers.</li><li><span class="dot" style="background:#65695f;"></span>Even slower models from six months ago are plenty; he has seen hackers do staggering things with older models.</li><li><span class="dot" style="background:#65695f;"></span>A commenter says Claude Code is mind-bendingly good; Tim agrees on what you can build.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>He calls most interview formats islands in the ocean with rising water; as a canary he cites prescriptive non-fiction book sales after ChatGPT 3.5.</li><li><span class="dot" style="background:#65695f;"></span>The Random Show and Q&amp;A are far less effort than researched guest episodes; he has done co-hosted interviews with Kevin Kelly and Danny Hillis.</li><li><span class="dot" style="background:#65695f;"></span>Viewers can post format ideas to him on X with a format hashtag.</li><li><span class="dot" style="background:#65695f;"></span>To get current on AI, skip the <b>$5-10K</b>: ask the tools for 10 one-to-three-hour projects (he is involved with Obo, built for learning) and compare Claude and ChatGPT answers.</li><li><span class="dot" style="background:#65695f;"></span>Even slower models from six months ago are plenty; he has seen hackers do staggering things with older models.</li><li><span class="dot" style="background:#65695f;"></span>A commenter says Claude Code is mind-bendingly good; Tim agrees on what you can build.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;islands in the middle of the ocean with a rising water level.&#8221;<cite>— Tim Ferriss</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Tim discloses he is involved with Obo, an AI learning product he recommends.</div></div>
@@ -274,7 +313,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="body-habits">
+<section class="theme fold" id="body-habits">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">POSTURE · FLEXIBILITY · TEETH</span><span class="ttag">health</span>
@@ -283,9 +322,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Cheap, repeatable habits beat gadgets: meditation for posture, end-range strength for flexibility, xylitol for teeth.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Tech neck: meditate <b>(TM)</b> 20 minutes twice a day in a stacked position; after weeks people complimented his posture.</li><li><span class="dot" style="background:#3f6b2e;"></span>Also a weekly massage (<b>$10</b>-20), self-massage tools for the pectoralis minor, a good chair, and a laptop stand (Roost) so the screen is at eye level.</li><li><span class="dot" style="background:#3f6b2e;"></span>Flexibility: build strength in end ranges per gymnastic strength training with Christopher Sommer, e.g. 20 pike pulses.</li><li><span class="dot" style="background:#3f6b2e;"></span>His teeth: no veneers or whitening strips; he credits xylitol gum and mouthwash bits twice a day, recommended by Tommy Wood, plus a Sonicare.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hugh Jackman's rowing trick (2,000 m in 7 minutes) is elite-level and risky to copy.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Tech neck: meditate <b>(TM)</b> 20 minutes twice a day in a stacked position; after weeks people complimented his posture.</li><li><span class="dot" style="background:#3f6b2e;"></span>Also a weekly massage (<b>$10</b>-20), self-massage tools for the pectoralis minor, a good chair, and a laptop stand (Roost) so the screen is at eye level.</li><li><span class="dot" style="background:#3f6b2e;"></span>Flexibility: build strength in end ranges per gymnastic strength training with Christopher Sommer, e.g. 20 pike pulses.</li><li><span class="dot" style="background:#3f6b2e;"></span>His teeth: no veneers or whitening strips; he credits xylitol gum and mouthwash bits twice a day, recommended by Tommy Wood, plus a Sonicare.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hugh Jackman's rowing trick (2,000 m in 7 minutes) is elite-level and risky to copy.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;meditate twice a day for 20 minutes and you will build the posture.&#8221;<cite>— Tim Ferriss</cite></div>
       
       
@@ -316,6 +356,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -325,12 +366,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎵</div><div><div class="title">Favorite childhood adult fantasy: as a teenage busboy on Long Island he saw Billy Joel tip <b>$20 </b>on a coffee and dreamed of doing the same. <span class="tag">Personal</span></div></div></div><div class="irow"><div class="ic">🐦</div><div><div class="title">Favorite birds: red-tailed hawk (his first falconry bird), hummingbirds, and the superb bird of paradise; he enjoys long meals, long coffees, fiction and Mobland. <span class="tag">Personal</span></div></div></div><div class="irow"><div class="ic">🤝</div><div><div class="title">One-sided friendships: improve communication first with Crucial Conversations and The 15 Commitments of Conscious Leadership (the Hendrickses' work, used at Asana). <span class="tag">Relationships</span></div></div></div><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Tommy Wood, Rhonda Patrick, Peter Attia's Outlive, Examine, Hamilton Morris, Sam Harris, Edward de Bono, Quantified Self meetup and Gary Wolf. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Fear-setting</b> &mdash; Tim's exercise of writing out fears, mitigations and the cost of inaction.</div><div><b>Norwegian 4x4</b> &mdash; Four rounds of four-minute all-out intervals with three-minute rests.</div><div><b>IFS</b> &mdash; Internal Family Systems, a therapy model by Dick Schwartz.</div><div><b>Methylone</b> &mdash; A shorter-acting, gentler MDMA cousin studied for PTSD.</div><div><b>OGTT</b> &mdash; Oral glucose tolerance test, blood draws every 30 minutes for two hours.</div><div><b>Metabolic psychiatry</b> &mdash; Using ketogenic and metabolic approaches to treat mental illness.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Fear-setting</b> &mdash; Tim's exercise of writing out fears, mitigations and the cost of inaction.</div><div><b>Norwegian 4x4</b> &mdash; Four rounds of four-minute all-out intervals with three-minute rests.</div><div><b>IFS</b> &mdash; Internal Family Systems, a therapy model by Dick Schwartz.</div><div><b>Methylone</b> &mdash; A shorter-acting, gentler MDMA cousin studied for PTSD.</div><div><b>OGTT</b> &mdash; Oral glucose tolerance test, blood draws every 30 minutes for two hours.</div><div><b>Metabolic psychiatry</b> &mdash; Using ketogenic and metabolic approaches to treat mental illness.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

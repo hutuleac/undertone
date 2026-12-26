@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>98 days until 2027...Do this and you’ll thank yourself on Jan 1st</h1>
     <div class="byline">
       Channel: <b>My First Million</b> &middot; Speaker: <b>Sam Parr, Shaan Puri (hosts)</b> &middot; <b>2026-09-25</b>
-      <div class="stats-line">6 threads · the 99-day sprint · events under constraint · the jelly-bean lesson for investors · voices, hats and notebooks · creativity as daily reps · Advance Publications and knowing your business &middot; <a href="https://www.youtube.com/watch?v=ymXF_yT1unQ" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · the 99-day sprint · events under constraint · the jelly-bean lesson for investors · voices, hats and notebooks · creativity as daily reps · Advance Publications and knowing your business &middot; </span><a href="https://www.youtube.com/watch?v=ymXF_yT1unQ" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="99-day-sprint">
+<section class="theme fold" id="99-day-sprint">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">99 DAYS LEFT IN 2026</span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The hosts argue 99 days is an eternity if you shrink the container and build systems that make your weaknesses irrelevant.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Framing: 99 days left is 'more important than the New Year's resolution' — treat it like an athlete's fourth quarter and ask whether you've made your mark on the year.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan: quarters are 'so stupid' — make them months (M6, M7) or four-week blocks; the increments we measure in dictate how long things take. Google Calendar's 30-minute default is the example.</li><li><span class="dot" style="background:#3f6b2e;"></span>Parkinson's law, as a host describes it: work expands to fill the time given, like gas filling a container; a meeting moved to 22 minutes gets done in 22.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan's joke: Jewish friends get a three-month head start because Rosh Hashanah is in September, so resolutions start two months early.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam's theory: you can't turn a weakness into a strength, only neutralize it, so build a system where it can't show — like prepaying a trainer to come to your home.</li><li><span class="dot" style="background:#3f6b2e;"></span>His system: mostly personal talk with co-founder Joe all week, one 45-minute weekly slot to raise business complaints, written out in advance; six days later he's 'not actually that angry.'</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Framing: 99 days left is 'more important than the New Year's resolution' — treat it like an athlete's fourth quarter and ask whether you've made your mark on the year.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan: quarters are 'so stupid' — make them months (M6, M7) or four-week blocks; the increments we measure in dictate how long things take. Google Calendar's 30-minute default is the example.</li><li><span class="dot" style="background:#3f6b2e;"></span>Parkinson's law, as a host describes it: work expands to fill the time given, like gas filling a container; a meeting moved to 22 minutes gets done in 22.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan's joke: Jewish friends get a three-month head start because Rosh Hashanah is in September, so resolutions start two months early.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam's theory: you can't turn a weakness into a strength, only neutralize it, so build a system where it can't show — like prepaying a trainer to come to your home.</li><li><span class="dot" style="background:#3f6b2e;"></span>His system: mostly personal talk with co-founder Joe all week, one 45-minute weekly slot to raise business complaints, written out in advance; six days later he's 'not actually that angry.'</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;You can't change your weaknesses... you just create a system where your weakness can't really show itself.&#8221;<cite>— Sam Parr</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="events-under-constraint">
+<section class="theme fold" id="events-under-constraint">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">SECOND IN-PERSON EVENT BEFORE YEAR-END</span><span class="ttag">career</span><span class="ttag">consumer</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Shaan says online saturation puts a premium on in-person events, and a tight deadline and an out-of-pocket budget are what produce good ones.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Shaan wants one more in-person event this year alongside Hoop Group, his annual basketball event that built a network 'around something I'd do for fun'; it's exclusive and basketball-limited, so the new one shouldn't be. No concept yet: 'how long does an idea take?'</li><li><span class="dot" style="background:#3f6b2e;"></span>Constraint as filter: they run events out of pocket and make no money, asking what event is so good they'd pay <b>$150</b>-250K to host it — that 'eliminates like 99 options.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam's precedent: the first Hustle event (HustleCon) was planned from May 15 to July 1, roughly six weeks; about 350 people paid <b>$300, </b>and first-mover advantage let it be scrappy. He ran three events, one every ~9 months, before it became a newsletter.</li><li><span class="dot" style="background:#3f6b2e;"></span>Scrappy fit: a friend behind Summit Series (which ended up buying a mountain) said Burning Man's best move was setting the expectation of 'a piece of dirt' — you build and clean the town.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hosting arc: excitement, then 'I'm scared, this sucks,' then you don't remember the day, then 'I can do this again and make it better' — the hosts compare it to a marathon and giving birth.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Shaan wants one more in-person event this year alongside Hoop Group, his annual basketball event that built a network 'around something I'd do for fun'; it's exclusive and basketball-limited, so the new one shouldn't be. No concept yet: 'how long does an idea take?'</li><li><span class="dot" style="background:#3f6b2e;"></span>Constraint as filter: they run events out of pocket and make no money, asking what event is so good they'd pay <b>$150</b>-250K to host it — that 'eliminates like 99 options.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam's precedent: the first Hustle event (HustleCon) was planned from May 15 to July 1, roughly six weeks; about 350 people paid <b>$300, </b>and first-mover advantage let it be scrappy. He ran three events, one every ~9 months, before it became a newsletter.</li><li><span class="dot" style="background:#3f6b2e;"></span>Scrappy fit: a friend behind Summit Series (which ended up buying a mountain) said Burning Man's best move was setting the expectation of 'a piece of dirt' — you build and clean the town.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hosting arc: excitement, then 'I'm scared, this sucks,' then you don't remember the day, then 'I can do this again and make it better' — the hosts compare it to a marathon and giving birth.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;What's an event so good that I would pay to host it?&#8221;<cite>— Shaan Puri</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The hosts run the events and the podcast they discuss.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="jelly-bean-investing">
+<section class="theme fold" id="jelly-bean-investing">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status">GREENBLATT'S JELLY-BEAN DEMO</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A host retells Joel Greenblatt's demo to argue that independent estimates beat consensus, and that hearing others' numbers wrecks even smart people.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Greenblatt put a jar at the front of an auditorium; about 100 people wrote private guesses, and the average was <b>1,771</b> against 1,776 actual beans — five off.</li><li><span class="dot" style="background:#8a6918;"></span>He then had guesses called out loud; the first said 850, later guessers anchored down, and the average fell to ~900 — about <b>50%</b> off, same people and same jar.</li><li><span class="dot" style="background:#8a6918;"></span>His point: the stock market works the same way. Smart people underperform because they let the news, Jim Cramer, analyst reports and the ticker influence their view of what a business is worth.</li><li><span class="dot" style="background:#8a6918;"></span>Advice: write down your own estimate of true value and ignore the noise. It's hard enough that Buffett, and the host, still tell people to buy low-cost index funds even though they don't.</li><li><span class="dot" style="background:#8a6918;"></span>Related, Buffett's 'too hard' pile: a few investments are obvious yeses, a few obvious duds, and ~<b>90%</b> too close to call, so he keeps a pile on his desk for them and needn't decide.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Greenblatt put a jar at the front of an auditorium; about 100 people wrote private guesses, and the average was <b>1,771</b> against 1,776 actual beans — five off.</li><li><span class="dot" style="background:#8a6918;"></span>He then had guesses called out loud; the first said 850, later guessers anchored down, and the average fell to ~900 — about <b>50%</b> off, same people and same jar.</li><li><span class="dot" style="background:#8a6918;"></span>His point: the stock market works the same way. Smart people underperform because they let the news, Jim Cramer, analyst reports and the ticker influence their view of what a business is worth.</li><li><span class="dot" style="background:#8a6918;"></span>Advice: write down your own estimate of true value and ignore the noise. It's hard enough that Buffett, and the host, still tell people to buy low-cost index funds even though they don't.</li><li><span class="dot" style="background:#8a6918;"></span>Related, Buffett's 'too hard' pile: a few investments are obvious yeses, a few obvious duds, and ~<b>90%</b> too close to call, so he keeps a pile on his desk for them and needn't decide.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;The average of this group of a hundred people was incredibly close... the only thing that changed was hearing what other people thought.&#8221;<cite>— Host, retelling Joel Greenblatt</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The host retells the Greenblatt story from memory and says he's 'trying to get' details right; the hosts say they don't themselves buy index funds.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="voices-hats-notebooks">
+<section class="theme fold" id="voices-hats-notebooks">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Recommendation</span>
     <span class="theme-status">MENTAL TOOLS FROM THE HOSTS</span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The hosts trade practical frames for quieting the internal noise and separating modes of thinking, from a 'roommate' to color-coded notebooks.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Sam, easily influenced, asks 'who am I, and why am I thinking this?' of every thought; a book he calls 'only fine' (Untethered Soul) gave him the frame of treating inner thoughts as a <b>roommate</b>, not you. Shaan's version: the voice in your head is a 'monkey throwing feces.'</li><li><span class="dot" style="background:#65695f;"></span>Shaan's five-voices theory (like <i>Inside Out</i>): the critic (a David Goggins figure that keeps you honest), the mother (protective, slicing your grapes at 19), others, and the last one — you. Meditation, sleep and therapy quiet the rest so you can hear what you want.</li><li><span class="dot" style="background:#65695f;"></span>Six Thinking Hats (Edward de Bono): white for facts, yellow optimistic, black devil's advocate. Sam uses it to ask a pessimist to argue as an optimist, or a creative to argue as a manager and explain the profit.</li><li><span class="dot" style="background:#65695f;"></span>Zach Dell (Base Power), on a podcast: a red notebook for working <i>in</i> the business and a blue one for working <i>on</i> it; the hosts add a third for out-of-business ideas.</li><li><span class="dot" style="background:#65695f;"></span>Sam's kit: a five-year journal (3 minutes a day: what he did, one thing to be grateful for), a content-ideas notebook and a to-do/brainstorm notebook.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Sam, easily influenced, asks 'who am I, and why am I thinking this?' of every thought; a book he calls 'only fine' (Untethered Soul) gave him the frame of treating inner thoughts as a <b>roommate</b>, not you. Shaan's version: the voice in your head is a 'monkey throwing feces.'</li><li><span class="dot" style="background:#65695f;"></span>Shaan's five-voices theory (like <i>Inside Out</i>): the critic (a David Goggins figure that keeps you honest), the mother (protective, slicing your grapes at 19), others, and the last one — you. Meditation, sleep and therapy quiet the rest so you can hear what you want.</li><li><span class="dot" style="background:#65695f;"></span>Six Thinking Hats (Edward de Bono): white for facts, yellow optimistic, black devil's advocate. Sam uses it to ask a pessimist to argue as an optimist, or a creative to argue as a manager and explain the profit.</li><li><span class="dot" style="background:#65695f;"></span>Zach Dell (Base Power), on a podcast: a red notebook for working <i>in</i> the business and a blue one for working <i>on</i> it; the hosts add a third for out-of-business ideas.</li><li><span class="dot" style="background:#65695f;"></span>Sam's kit: a five-year journal (3 minutes a day: what he did, one thing to be grateful for), a content-ideas notebook and a to-do/brainstorm notebook.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;You are not me. You are my roommate.&#8221;<cite>— Host, on negative self-talk</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The roommate and hats ideas are the hosts' own uses; the source of the roommate idea is attributed loosely (the host recalls a line about TM's founder and does not confirm it).</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="creativity-daily-reps">
+<section class="theme fold" id="creativity-daily-reps">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">CREATIVITY AS A SYSTEM</span><span class="ttag">career</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Both hosts say the great creators are systematic, and that output quality comes from keeping the flywheel running, not from waiting for epiphanies.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Jerry Seinfeld's 'two minds': a childlike mind that scribbles ('hang it on the fridge') and, hours later, a ruthless editor who trims. Shaan and Diego made two hats — <b>Rick mode</b> (play, after Rick Rubin) and <b>Prick mode</b> (judge).</li><li><span class="dot" style="background:#3f6b2e;"></span>Writers 'write drunk, edit sober.' Eminem's 'Hi, My Name Is' freestyle looks like an epiphany, but an Anderson Cooper story shows him writing constantly and working ~9-to-4.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan's analogy: an inherited mansion's tub runs brown water first; most turn it off, a few keep it running until it clears — daily reps are why the freestyle moment works. Two hit songs in 24 hours took 'every day for their whole life.'</li><li><span class="dot" style="background:#3f6b2e;"></span>The podcast is a flywheel: skip three months and it would be 'way worse', not better; the more it generates, the better it generates.</li><li><span class="dot" style="background:#3f6b2e;"></span>Counter-example: Tupac, prolific in a short life, said he couldn't write in a nine-month prison stint — he worked best 'like a machine gun in the studio.'</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Jerry Seinfeld's 'two minds': a childlike mind that scribbles ('hang it on the fridge') and, hours later, a ruthless editor who trims. Shaan and Diego made two hats — <b>Rick mode</b> (play, after Rick Rubin) and <b>Prick mode</b> (judge).</li><li><span class="dot" style="background:#3f6b2e;"></span>Writers 'write drunk, edit sober.' Eminem's 'Hi, My Name Is' freestyle looks like an epiphany, but an Anderson Cooper story shows him writing constantly and working ~9-to-4.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan's analogy: an inherited mansion's tub runs brown water first; most turn it off, a few keep it running until it clears — daily reps are why the freestyle moment works. Two hit songs in 24 hours took 'every day for their whole life.'</li><li><span class="dot" style="background:#3f6b2e;"></span>The podcast is a flywheel: skip three months and it would be 'way worse', not better; the more it generates, the better it generates.</li><li><span class="dot" style="background:#3f6b2e;"></span>Counter-example: Tupac, prolific in a short life, said he couldn't write in a nine-month prison stint — he worked best 'like a machine gun in the studio.'</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;All it took was every day for their whole life, and then they had that day.&#8221;<cite>— Shaan Puri</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="advance-know-your-business">
+<section class="theme fold" id="advance-know-your-business">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Recommendation</span>
     <span class="theme-status">PRIVATE FAMILY EMPIRE</span><span class="ttag">consumer</span><span class="ttag">finance</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A host tells the Newhouse story as proof that a simple, unglamorous model held for decades beats chasing prestige, then contrasts Jaguar's rebrand and Nike's drift.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Sam Newhouse (b. ~1895) left school at 13-14 when his father fell ill, learned bookkeeping by mail, and at 15-17 turned around a local newspaper for a percentage and equity; about three years in he bought his first, the Staten Island Advance, with family loans — hence Advance Publications.</li><li><span class="dot" style="background:#8a6918;"></span>His model: it's about selling ads, keep costs down, value a paper on 10-year profit (<b>$8M</b> over ten years means paying $4M; roughly 6-8x earnings). He bought one about every three years for ~60 years at 15-20% annual revenue growth.</li><li><span class="dot" style="background:#8a6918;"></span>Style: no office, a briefcase, handshake deals, no partners or executive team even at ~<b>$1B</b> of revenue in 1980; he drove around visiting each publisher. Advance now does roughly $8B a year.</li><li><span class="dot" style="background:#8a6918;"></span>His sons chased prestige: The New Yorker and Condé Nast (Vanity Fair, Vogue, GQ), hiring star editors (Anna Wintour ~30 years). Advance paid <b>$10M</b> for Reddit, now worth $2-3B, and still holds ~30%.</li><li><span class="dot" style="background:#8a6918;"></span>Today, per the host: Steven Newhouse recently bought Ironman and a mountain-biking event; Advance owns Turnitin (bought for over <b>$1B</b>), ~4% of Warner Bros. Discovery and ~14% of Charter.</li><li><span class="dot" style="background:#8a6918;"></span>Lessons the hosts draw: keep each business independent rather than consolidating the back office; know what you are and stay with it; their own podcast's job-to-be-done is entertainment and inspiration, not business ideas people will execute.</li><li><span class="dot" style="background:#8a6918;"></span>Cautionary tales: Jaguar's rebrand strayed from its 'cool guy car' customer; Nike's premium came from celebrating greatness, and Shaan says it drifted to non-elite athletes. Nike stock is <b>$36 </b>from a $170 peak, a $53B market cap on $46B revenue — ~1x revenue.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 5 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Sam Newhouse (b. ~1895) left school at 13-14 when his father fell ill, learned bookkeeping by mail, and at 15-17 turned around a local newspaper for a percentage and equity; about three years in he bought his first, the Staten Island Advance, with family loans — hence Advance Publications.</li><li><span class="dot" style="background:#8a6918;"></span>His model: it's about selling ads, keep costs down, value a paper on 10-year profit (<b>$8M</b> over ten years means paying $4M; roughly 6-8x earnings). He bought one about every three years for ~60 years at 15-20% annual revenue growth.</li><li><span class="dot" style="background:#8a6918;"></span>Style: no office, a briefcase, handshake deals, no partners or executive team even at ~<b>$1B</b> of revenue in 1980; he drove around visiting each publisher. Advance now does roughly $8B a year.</li><li><span class="dot" style="background:#8a6918;"></span>His sons chased prestige: The New Yorker and Condé Nast (Vanity Fair, Vogue, GQ), hiring star editors (Anna Wintour ~30 years). Advance paid <b>$10M</b> for Reddit, now worth $2-3B, and still holds ~30%.</li><li><span class="dot" style="background:#8a6918;"></span>Today, per the host: Steven Newhouse recently bought Ironman and a mountain-biking event; Advance owns Turnitin (bought for over <b>$1B</b>), ~4% of Warner Bros. Discovery and ~14% of Charter.</li><li><span class="dot" style="background:#8a6918;"></span>Lessons the hosts draw: keep each business independent rather than consolidating the back office; know what you are and stay with it; their own podcast's job-to-be-done is entertainment and inspiration, not business ideas people will execute.</li><li><span class="dot" style="background:#8a6918;"></span>Cautionary tales: Jaguar's rebrand strayed from its 'cool guy car' customer; Nike's premium came from celebrating greatness, and Shaan says it drifted to non-elite athletes. Nike stock is <b>$36 </b>from a $170 peak, a $53B market cap on $46B revenue — ~1x revenue.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Nobody wants to buy the brand of non-excellent athletic performance for an athletic shoe.&#8221;<cite>— Shaan Puri</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Advance Publications<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Newhouse family holding built from local papers; stakes in Reddit, Charter and Warner Bros. Discovery.</span></div><div class="namechip"><b>Reddit (RDDT)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Advance's $10M investment, said to be worth $2-3B; Advance still holds ~30%.</span></div><div class="namechip"><b>Charter Communications (CHTR)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Advance owns ~14%.</span></div><div class="namechip"><b>Warner Bros. Discovery (WBD)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Advance owns ~4%.</span></div><div class="namechip"><b>Nike (NKE)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low</span></b><span>Stock at $36 vs $170 peak, $53B market cap, ~1x revenue; hosts blame brand drift from greatness.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The Newhouse timeline, holdings percentages and Reddit outcome are told from memory and partly hedged ('I think'); Shaan says brand drift is 'one of the popular reasons' for Nike's fall, not the full one.</div></div>
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Shaan Puri:</b> He will host a second in-person event before the end of the year, with no concept yet. <span class="cmeta">new IRL event · launched · end of 2026</span></div><div class="ritem"><b>Shaan Puri:</b> Nike will have a back-to-roots moment: trim product lines, overpay an athlete, and change ad agency. <span class="cmeta">Nike turnaround playbook · back-to-roots reset</span> <span class="tag">Nike (NKE)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Advance Publications</b> <span class="rel">invests in</span> <b>Reddit (RDDT)</b> &mdash; paid ~$10M pre-IPO</div><div class="ritem"><b>Advance Publications</b> <span class="rel">owns stake</span> <b>Reddit (RDDT)</b> &mdash; ~30%</div><div class="ritem"><b>Advance Publications</b> <span class="rel">owns stake</span> <b>Charter Communications (CHTR)</b> &mdash; ~14%</div><div class="ritem"><b>Advance Publications</b> <span class="rel">owns stake</span> <b>Warner Bros. Discovery (WBD)</b> &mdash; ~4%</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Advance Publications</b> <span class="rel">invests in</span> <b>Reddit (RDDT)</b> &mdash; paid ~$10M pre-IPO</div><div class="ritem"><b>Advance Publications</b> <span class="rel">owns stake</span> <b>Reddit (RDDT)</b> &mdash; ~30%</div><div class="ritem"><b>Advance Publications</b> <span class="rel">owns stake</span> <b>Charter Communications (CHTR)</b> &mdash; ~14%</div><div class="ritem"><b>Advance Publications</b> <span class="rel">owns stake</span> <b>Warner Bros. Discovery (WBD)</b> &mdash; ~4%</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎥</div><div><div class="title">A host's sister-in-law, Sydney Glander, is 30, pregnant and being treated for breast cancer, and posts daily TikToks about it with workouts (tens of thousands of views); brands like Kettle &amp; Fire and Chomps have sent free products. Shaan suggests relabeling her hook from 'I have cancer' to 'future cancer survivor' — the identity you publish is hard to switch later. <span class="tag">Creators</span></div></div></div><div class="irow"><div class="ic">🏠</div><div><div class="title">Tales from the house: a host's spouse panicked when a kindergarten teacher's family arrived early to pick up toys; the visiting husband, a real-estate agent, searched every room for their hiding child while the spouse made excuses in each. <span class="tag">Personal</span></div></div></div><div class="irow"><div class="ic">📧</div><div><div class="title">The Hustle's 'zombie email' to never-openers was a hit: it confessed deep secrets (a 12-year-old open-mouth kiss with a cousin) to re-engage people who thought no one was reading. <span class="tag">Marketing</span></div></div></div><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Joel Greenblatt's talk, Untethered Soul, Six Thinking Hats (Edward de Bono), Zach Dell on a podcast (Base Power), Anderson Cooper's story on Eminem, Rick Rubin and Jerry Seinfeld's 'two minds', and an earlier guest, Joe Hudson. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Parkinson's law</b> &mdash; Work expands to fill the time available for it.</div><div><b>Job to be done</b> &mdash; The real reason a customer uses a product, which may differ from what the product literally offers.</div><div><b>Six Thinking Hats</b> &mdash; A method assigning each participant a mode: facts, optimism, caution, creativity, feeling, process.</div><div><b>Too-hard pile</b> &mdash; Buffett's desk pile for investments too close to call, so he needn't decide on them.</div><div><b>Rick mode / Prick mode</b> &mdash; The hosts' names for a playful creating mindset and a ruthless editing mindset.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Parkinson's law</b> &mdash; Work expands to fill the time available for it.</div><div><b>Job to be done</b> &mdash; The real reason a customer uses a product, which may differ from what the product literally offers.</div><div><b>Six Thinking Hats</b> &mdash; A method assigning each participant a mode: facts, optimism, caution, creativity, feeling, process.</div><div><b>Too-hard pile</b> &mdash; Buffett's desk pile for investments too close to call, so he needn't decide on them.</div><div><b>Rick mode / Prick mode</b> &mdash; The hosts' names for a playful creating mindset and a ruthless editing mindset.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

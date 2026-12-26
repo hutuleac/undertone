@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>How to Find the Next 10x Stock Before Everyone Else</h1>
     <div class="byline">
       Channel: <b>Anthony Pompliano</b> &middot; Speaker: <b>Eric Jackson (EMJ Capital), interviewed live by Anthony Pompliano</b> &middot; <b>2026-10-15</b>
-      <div class="stats-line">5 threads · Hut 8's Riverbend campus · Opendoor and being early · concentrated book and selling · Bitcoin regime model vs prediction markets · retail leadership and AI research &middot; <a href="https://www.youtube.com/watch?v=MbKlEvW9YAQ" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · Hut 8's Riverbend campus · Opendoor and being early · concentrated book and selling · Bitcoin regime model vs prediction markets · retail leadership and AI research &middot; </span><a href="https://www.youtube.com/watch?v=MbKlEvW9YAQ" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="hut8-riverbend">
+<section class="theme fold" id="hut8-riverbend">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">HOLDING — SITE VISIT, RIVERBEND PHASE ONE UNDER CONSTRUCTION</span><span class="ttag">ai-infra</span><span class="ttag">energy</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Seeing the site convinced Jackson the AI data-center race is won on coordination and financing, and that Hut 8 is doing both better than most.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Riverbend: <b>649 acres</b>, ~30 minutes north of Baton Rouge, Louisiana; this is only phase one of the first campus, one of ~10 sites Hut plans in Louisiana.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jacobs is the engineering contractor; a whole section is devoted to Vertiv cooling; Hut has had ~15 people living locally on site since February.</li><li><span class="dot" style="background:#3f6b2e;"></span>Transformers and substations bigger than he'd ever seen; United Rentals and Caterpillar <b>(CAT)</b> visibly 'making bank', which explains their 5-year stock runs.</li><li><span class="dot" style="background:#3f6b2e;"></span>Financed with $3.5B of <b>non-recourse debt</b> instead of equity, unlike rivals doing $6B dilutive equity offerings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Total borrowing likely ~<b>$10B</b>; anchor tenant Anthropic via Fluidstack, with Google backstopping financially; his estimate is ~$15B of extra value once the site is lit.</li><li><span class="dot" style="background:#3f6b2e;"></span>Plan: recycle the <b>$15</b>-20B of created value into the next project, Beacon Point in East Texas, without diluting shareholders.</li><li><span class="dot" style="background:#3f6b2e;"></span>Local politics was a 'love fest' (Louisiana governor, Don Jr. present), the opposite of the 'everybody hates AI data centers' narrative; CEO Asher Genoot (32) spoke about community, not AI.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 7 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Riverbend: <b>649 acres</b>, ~30 minutes north of Baton Rouge, Louisiana; this is only phase one of the first campus, one of ~10 sites Hut plans in Louisiana.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jacobs is the engineering contractor; a whole section is devoted to Vertiv cooling; Hut has had ~15 people living locally on site since February.</li><li><span class="dot" style="background:#3f6b2e;"></span>Transformers and substations bigger than he'd ever seen; United Rentals and Caterpillar <b>(CAT)</b> visibly 'making bank', which explains their 5-year stock runs.</li><li><span class="dot" style="background:#3f6b2e;"></span>Financed with $3.5B of <b>non-recourse debt</b> instead of equity, unlike rivals doing $6B dilutive equity offerings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Total borrowing likely ~<b>$10B</b>; anchor tenant Anthropic via Fluidstack, with Google backstopping financially; his estimate is ~$15B of extra value once the site is lit.</li><li><span class="dot" style="background:#3f6b2e;"></span>Plan: recycle the <b>$15</b>-20B of created value into the next project, Beacon Point in East Texas, without diluting shareholders.</li><li><span class="dot" style="background:#3f6b2e;"></span>Local politics was a 'love fest' (Louisiana governor, Don Jr. present), the opposite of the 'everybody hates AI data centers' narrative; CEO Asher Genoot (32) spoke about community, not AI.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I came away thinking like hey this is one of the most misunderstood stocks out there. Usually that's a good sign&#8221;<cite>— Eric Jackson</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Hut 8 (HUT)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Riverbend 649-acre AI campus; non-dilutive debt financing; 'most misunderstood' stock</span></div><div class="namechip"><b>IREN (IREN), Cipher Mining (CIFR), Nebius (NBIS), CoreWeave (CRWV)<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>AI-infra peers he has invested in for ~1.5 years</span></div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Anchor tenant at Riverbend</span></div><div class="namechip"><b>Alphabet (GOOGL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Financial backstop on the Riverbend deal</span></div><div class="namechip"><b>Fluidstack<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Party in the Riverbend tenant structure</span></div><div class="namechip"><b>United Rentals (URI), Caterpillar (CAT)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Picks-and-shovels winners of the data-center buildout</span></div><div class="namechip"><b>Jacobs (J), Vertiv (VRT)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Engineering contractor and cooling supplier on site</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Jackson is a long-time Hut 8 investor and has been 'involved' with the company; the $15B value figure is his own calculation. The model is unproven: this is Hut's first big campus.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="opendoor-early">
+<section class="theme fold" id="opendoor-early">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">High conviction</span>
     <span class="theme-status">HOLDING — DOWN FROM ~$11 PEAK</span><span class="ttag">consumer</span><span class="ttag">software</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Jackson's edge is finding stocks the whole market leaned against, then surviving the wait.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Opendoor ran from ~70 cents (his entry) to almost <b>$11 </b>in a two-month run last year, near the top around September, and has struggled since.</li><li><span class="dot" style="background:#8a6918;"></span>'Nothing's wrong with the stock'; he rates the CEO as hard to beat and blames the ripping 10-year yield for the sell-off.</li><li><span class="dot" style="background:#8a6918;"></span>SaaS was 'supposed to be dead' this year, yet CrowdStrike is up <b>125%</b> YTD and Twilio up 100%; ZoomInfo is down a lot, so the consensus had 'a kernel of truth'.</li><li><span class="dot" style="background:#8a6918;"></span>Being misunderstood is the shared trait of Carvana and Opendoor before their multi-year runs.</li><li><span class="dot" style="background:#8a6918;"></span>Pompliano's counterpoint: retail investors have been right more than wrong, and Wall Street is now having to follow them.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 4 names · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Opendoor ran from ~70 cents (his entry) to almost <b>$11 </b>in a two-month run last year, near the top around September, and has struggled since.</li><li><span class="dot" style="background:#8a6918;"></span>'Nothing's wrong with the stock'; he rates the CEO as hard to beat and blames the ripping 10-year yield for the sell-off.</li><li><span class="dot" style="background:#8a6918;"></span>SaaS was 'supposed to be dead' this year, yet CrowdStrike is up <b>125%</b> YTD and Twilio up 100%; ZoomInfo is down a lot, so the consensus had 'a kernel of truth'.</li><li><span class="dot" style="background:#8a6918;"></span>Being misunderstood is the shared trait of Carvana and Opendoor before their multi-year runs.</li><li><span class="dot" style="background:#8a6918;"></span>Pompliano's counterpoint: retail investors have been right more than wrong, and Wall Street is now having to follow them.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Opendoor (OPEN)<span class="stance" style="background:#3f6b2e;">OWNS · High · 1-3 years</span></b><span>Unfairly punished by rates; patient holders will be paid</span></div><div class="namechip"><b>Carvana (CVNA)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Template for a misunderstood multi-year runner</span></div><div class="namechip"><b>CrowdStrike (CRWD), Twilio (TWLO)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>SaaS winners despite the 'SaaS is dead' narrative</span></div><div class="namechip"><b>ZoomInfo (GTM)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Low</span></b><span>SaaS loser; the kernel of truth in the bear case</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He publicly campaigned for Opendoor, so his read on it is not neutral; he concedes being 'too early' is his most common error.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="concentrated-book">
+<section class="theme fold" id="concentrated-book">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Strategy</span>
     <span class="theme-status">~90% SMALL-CAP GROWTH + CRYPTO</span><span class="ttag">finance</span><span class="ttag">mindset</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Jackson runs far more concentrated than most would tolerate, and his real filter is timing: is the story about to inflect now?</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Smaller-cap growth names (Hut 8, Opendoor, Nextdoor, Dave) plus crypto make up ~<b>90%</b> of what he plays in.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dave makes small ~<b>$200 </b>payday-style loans using a Plaid integration.</li><li><span class="dot" style="background:#3f6b2e;"></span>Biggest mistakes: being right about a story but <b>two years early</b>; the test is whether revenue growth is about to jump from 10% to 30%, and why.</li><li><span class="dot" style="background:#3f6b2e;"></span>Selling starts with knowing yourself: optimists hold too long; he asks whether he misjudged management, was early, or a missed quarter is a blip vs. something ominous.</li><li><span class="dot" style="background:#3f6b2e;"></span>Daily routine: a morning video first thing (often from 5am), then markets and the 10-year, using AI to trace how rate moves hit Opendoor, Hut and the rest; self-described 'ADHD guy' who hops between problems.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 2 names</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Smaller-cap growth names (Hut 8, Opendoor, Nextdoor, Dave) plus crypto make up ~<b>90%</b> of what he plays in.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dave makes small ~<b>$200 </b>payday-style loans using a Plaid integration.</li><li><span class="dot" style="background:#3f6b2e;"></span>Biggest mistakes: being right about a story but <b>two years early</b>; the test is whether revenue growth is about to jump from 10% to 30%, and why.</li><li><span class="dot" style="background:#3f6b2e;"></span>Selling starts with knowing yourself: optimists hold too long; he asks whether he misjudged management, was early, or a missed quarter is a blip vs. something ominous.</li><li><span class="dot" style="background:#3f6b2e;"></span>Daily routine: a morning video first thing (often from 5am), then markets and the 10-year, using AI to trace how rate moves hit Opendoor, Hut and the rest; self-described 'ADHD guy' who hops between problems.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nextdoor (KIND)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>A small-cap name he likes 'a lot right now'</span></div><div class="namechip"><b>Dave (DAVE)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Small-dollar loans via Plaid; in his favoured small-cap bucket</span></div></div>
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="bitcoin-regime-model">
+<section class="theme fold" id="bitcoin-regime-model">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">MODEL IN 'STRESS' SINCE ~$84K</span><span class="ttag">crypto</span><span class="ttag">finance</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Jackson's AI model classifies Bitcoin as bull, mixed or stress roughly 30 days ahead, and right now it says stress.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Models sold to <b>SRXH</b> (announced last December, closed in June); this week they announced turning it into an ETF.</li><li><span class="dot" style="background:#8a6918;"></span>May 26: flipped mixed to stress at ~<b>$77K</b>; six weeks later Bitcoin hit ~$58K.</li><li><span class="dot" style="background:#8a6918;"></span>August 14: back to mixed at ~<b>$62K</b>, before a run as high as ~$87K.</li><li><span class="dot" style="background:#8a6918;"></span>A week before the talk, at ~<b>$84K</b>, it flipped to stress again; the human bull in him would have said 'everything's all good'.</li><li><span class="dot" style="background:#8a6918;"></span>During the talk BTC was ~<b>$81.5K</b>; he joked the model might flip back to mixed tomorrow.</li><li><span class="dot" style="background:#8a6918;"></span>Event Horizon, his new site, uses AI models to find where Kalshi and Polymarket are over-bullish or over-bearish: crypto prices, politics, Supreme Court rulings.</li><li><span class="dot" style="background:#8a6918;"></span>Proof point: on August 12 Polymarket gave <b>3% odds</b> of Bitcoin ending August at $70K; it ended at $79K.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Models sold to <b>SRXH</b> (announced last December, closed in June); this week they announced turning it into an ETF.</li><li><span class="dot" style="background:#8a6918;"></span>May 26: flipped mixed to stress at ~<b>$77K</b>; six weeks later Bitcoin hit ~$58K.</li><li><span class="dot" style="background:#8a6918;"></span>August 14: back to mixed at ~<b>$62K</b>, before a run as high as ~$87K.</li><li><span class="dot" style="background:#8a6918;"></span>A week before the talk, at ~<b>$84K</b>, it flipped to stress again; the human bull in him would have said 'everything's all good'.</li><li><span class="dot" style="background:#8a6918;"></span>During the talk BTC was ~<b>$81.5K</b>; he joked the model might flip back to mixed tomorrow.</li><li><span class="dot" style="background:#8a6918;"></span>Event Horizon, his new site, uses AI models to find where Kalshi and Polymarket are over-bullish or over-bearish: crypto prices, politics, Supreme Court rulings.</li><li><span class="dot" style="background:#8a6918;"></span>Proof point: on August 12 Polymarket gave <b>3% odds</b> of Bitcoin ending August at $70K; it ended at $79K.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;when you get one that really works, it helps take the human emotion out of trading&#8221;<cite>— Eric Jackson</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#8a6918;">UNCERTAIN · Medium · ~30 days</span></b><span>Self-described Bitcoin bull; model currently in stress regime</span></div><div class="namechip"><b>SRXH<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Bought his Bitcoin regime models; turning them into an ETF</span></div><div class="namechip"><b>Polymarket, Kalshi<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Prediction markets Event Horizon bets against when mispriced</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He sold the model to SRXH and is promoting its ETF and his own prediction-market site; the track record cited is his own, and he says it is 'not always right'.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="retail-and-ai">
+<section class="theme fold" id="retail-and-ai">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Practice</span>
     <span class="theme-status">HOW HE WORKS</span><span class="ttag">finance</span><span class="ttag">dev-workflow</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">AI makes retail research easier than ever, but neither a crowd nor a chatbot does the work without someone stepping up.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Public-company CEOs now court retail; his basics: be open, authentic, transparent, and hold <b>video</b> earnings calls instead of audio-only.</li><li><span class="dot" style="background:#65695f;"></span>Online shareholder campaigns need leadership like the military or community groups; in his weekly AMAs most people still prefer typing to taking the mic.</li><li><span class="dot" style="background:#65695f;"></span>Simple prompts ('show me the next Opendoor') waste tokens; better: ask why company A and company B attack the same space differently and who has the edge.</li><li><span class="dot" style="background:#65695f;"></span>His model ranking: ChatGPT most 'artistic' (tweets, PowerPoints), Claude a solid workhorse without the pizzazz, Kimi best and most thorough for coding and website redesign.</li><li><span class="dot" style="background:#65695f;"></span>His son Julian (17) pushed the daily videos outside Drake's house for Opendoor to reach people who don't watch CNBC or Bloomberg; it grew into hip-hop business videos (e.g. will Drake re-sign with Universal Music) with a non-investor following now asking about stocks.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Public-company CEOs now court retail; his basics: be open, authentic, transparent, and hold <b>video</b> earnings calls instead of audio-only.</li><li><span class="dot" style="background:#65695f;"></span>Online shareholder campaigns need leadership like the military or community groups; in his weekly AMAs most people still prefer typing to taking the mic.</li><li><span class="dot" style="background:#65695f;"></span>Simple prompts ('show me the next Opendoor') waste tokens; better: ask why company A and company B attack the same space differently and who has the edge.</li><li><span class="dot" style="background:#65695f;"></span>His model ranking: ChatGPT most 'artistic' (tweets, PowerPoints), Claude a solid workhorse without the pizzazz, Kimi best and most thorough for coding and website redesign.</li><li><span class="dot" style="background:#65695f;"></span>His son Julian (17) pushed the daily videos outside Drake's house for Opendoor to reach people who don't watch CNBC or Bloomberg; it grew into hip-hop business videos (e.g. will Drake re-sign with Universal Music) with a non-investor following now asking about stocks.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Eric Jackson:</b> Once Riverbend is lit, Hut 8 will have created about $15B of extra value on top of ~$10B borrowed. <span class="cmeta">value created at Riverbend · ~$15B</span> <i>if if the campus is built and lit</i> <span class="tag">Hut 8 (HUT)</span></div><div class="ritem"><b>Eric Jackson:</b> Hut 8 will fund the next campus, Beacon Point in East Texas, from Riverbend's created value without equity dilution. <span class="cmeta">equity dilution · none</span> <span class="tag">Hut 8 (HUT)</span></div><div class="ritem"><b>Eric Jackson:</b> Opendoor will be shown to have been unfairly punished, and patient holders will be paid off. <span class="cmeta">Opendoor share price · recovery · 1-3 years</span> <span class="tag">Opendoor (OPEN)</span></div><div class="ritem"><b>Eric Jackson:</b> His Bitcoin regime model flipped to stress at ~$84K, signalling weaker prices over roughly the next 30 days. <span class="cmeta">Bitcoin regime · stress · ~30 days</span> <span class="tag">Bitcoin (BTC)</span></div><div class="ritem"><b>Eric Jackson:</b> SRXH will turn his Bitcoin regime models into an ETF. <span class="cmeta">ETF launch · launched</span> <span class="tag">SRXH</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Anthropic</b> <span class="rel">customer of</span> <b>Hut 8 (HUT)</b> &mdash; anchor tenant at Riverbend</div><div class="ritem"><b>Fluidstack</b> <span class="rel">partners with</span> <b>Hut 8 (HUT)</b> &mdash; Riverbend tenant structure</div><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">partners with</span> <b>Hut 8 (HUT)</b> &mdash; financial backstop for Riverbend</div><div class="ritem"><b>Jacobs (J)</b> <span class="rel">supplies</span> <b>Hut 8 (HUT)</b> &mdash; engineering contractor at Riverbend</div><div class="ritem"><b>Vertiv (VRT)</b> <span class="rel">supplies</span> <b>Hut 8 (HUT)</b> &mdash; cooling systems at Riverbend</div><div class="ritem"><b>Eric Jackson</b> <span class="rel">supplies</span> <b>SRXH</b> &mdash; sold his Bitcoin regime AI models</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Anthropic</b> <span class="rel">customer of</span> <b>Hut 8 (HUT)</b> &mdash; anchor tenant at Riverbend</div><div class="ritem"><b>Fluidstack</b> <span class="rel">partners with</span> <b>Hut 8 (HUT)</b> &mdash; Riverbend tenant structure</div><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">partners with</span> <b>Hut 8 (HUT)</b> &mdash; financial backstop for Riverbend</div><div class="ritem"><b>Jacobs (J)</b> <span class="rel">supplies</span> <b>Hut 8 (HUT)</b> &mdash; engineering contractor at Riverbend</div><div class="ritem"><b>Vertiv (VRT)</b> <span class="rel">supplies</span> <b>Hut 8 (HUT)</b> &mdash; cooling systems at Riverbend</div><div class="ritem"><b>Eric Jackson</b> <span class="rel">supplies</span> <b>SRXH</b> &mdash; sold his Bitcoin regime AI models</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📍</div><div><div class="title">Where to find him: <b>EMJ Capital</b> (his hedge fund), the SRXH stock for the Bitcoin model, and eventhorizon for AI-vs-prediction-market calls. <span class="tag">Sources</span></div></div></div><div class="irow"><div class="ic">📰</div><div><div class="title">Sources referenced: Polymarket and Kalshi odds; no other outside shows or publications named. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Non-recourse debt</b> &mdash; A loan secured only by the project's assets, so lenders can't claim the parent company's other assets if it fails.</div><div><b>Anchor tenant</b> &mdash; The main committed customer whose lease makes a data-center campus financeable.</div><div><b>Regime model</b> &mdash; A model that classifies the market state (bull, mixed, stress/bear) rather than predicting a price.</div><div><b>Prediction market</b> &mdash; An exchange (Polymarket, Kalshi) where traders buy contracts on outcomes; prices read as crowd-implied odds.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Non-recourse debt</b> &mdash; A loan secured only by the project's assets, so lenders can't claim the parent company's other assets if it fails.</div><div><b>Anchor tenant</b> &mdash; The main committed customer whose lease makes a data-center campus financeable.</div><div><b>Regime model</b> &mdash; A model that classifies the market state (bull, mixed, stress/bear) rather than predicting a price.</div><div><b>Prediction market</b> &mdash; An exchange (Polymarket, Kalshi) where traders buy contracts on outcomes; prices read as crowd-implied odds.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

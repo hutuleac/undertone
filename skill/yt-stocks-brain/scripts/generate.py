@@ -67,8 +67,8 @@ a data file for a video.
 - Mobile-first, no hidden columns. There is no data table anywhere in the main content, so
   there is nothing to hide on small screens. Layout is done entirely with flex-wrap:wrap + CSS
   grid auto-fill/auto-fit + clamp() for type/spacing — this reflows continuously from a phone
-  (iPhone-width) to a full desktop window without a single @media breakpoint, and without ever
-  cutting a column of information.
+  (iPhone-width) to a full desktop window. Up to 640px one media block tightens spacing and folds each
+  theme to title + lead (FOLD_JS); everything stays in the HTML and is open on desktop, print and without JS.
 - No external deps, no JS frameworks, no CDNs.
 """
 import glob
@@ -287,6 +287,37 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 """
 
 INDEX_CSS = CSS + """
@@ -510,6 +541,39 @@ NAMES_ACCENT = "#65695f"  # fixed neutral slate — distinct from stance colors,
 WATCH_ACCENT = "#8a6918"  # fixed amber — reads as "caution", regardless of the theme's own stance color
 
 
+# Phones show each theme as title + lead; the rest opens on tap. The content is always in the HTML and
+# folding is CSS under .js + max-width, so desktop, print and no-JS readers get everything open.
+FOLD_JS = """(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();"""
+
+
+def plural(n, word):
+    return f"{n} {word}{'s' * (n != 1)}"
+
+
+def fold_btn(label):
+    return ('<button type="button" class="fold-btn" aria-expanded="false"><span>' + esc(label) + '</span>'
+            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" '
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>')
+
+
+def source_link(url):
+    """Written notes have no video: link what exists under its real name, or nothing."""
+    if not url:
+        return ""
+    label = "Watch on YouTube" if re.search(r"youtu\.?be", url) else "Read the source"
+    return f'<a href="{esc(url)}" target="_blank" rel="noopener">{label} &#8599;</a>'
+
+
 def render_theme(t):
     color = STANCE_COLORS.get(t.get("color", "gray"), STANCE_COLORS["gray"])
     bullets = "".join(
@@ -551,8 +615,12 @@ def render_theme(t):
         )
 
     tags_html = "".join(f'<span class="ttag">{esc(x)}</span>' for x in t.get("tags") or [])
+    inside = [x for x in (plural(len(t["bullets"]), "point") if t.get("bullets") else "",
+                          plural(len(names), "name") if names else "",
+                          "quote" if q else "", "note" if t.get("watch") else "") if x]
+    btn = fold_btn(" · ".join(inside)) if inside else ""
     return f"""
-<section class="theme" id="{t['id']}">
+<section class="theme{' fold' if btn else ''}" id="{t['id']}">
   <div class="theme-badgerow">
     <span class="badge" style="background:{color};">{esc(t.get('badge',''))}</span>
     <span class="theme-status">{esc(t.get('status',''))}</span>{tags_html}
@@ -561,9 +629,10 @@ def render_theme(t):
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">{emph(t.get('lead',''), auto=False)}</p>
-      <ul class="bullets">{bullets}</ul>
+      {btn}
+      <ul class="bullets fold-body">{bullets}</ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       {quote_html}
       {names_html}
       {watch_html}
@@ -737,9 +806,10 @@ def build_html(data):
 <title>Research: {esc(META['title'])}</title>
 {social_meta(META['title'], f"{META['channel']} · {thread_line}")}
 <style>{CSS}</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -747,7 +817,7 @@ def build_html(data):
     <h1>{esc(META['title'])}</h1>
     <div class="byline">
       Channel: <b>{esc(META['channel'])}</b> &middot; Speaker: <b>{esc(META['speakers'])}</b> &middot; <b>{esc(META['date'])}</b>
-      <div class="stats-line">{esc(thread_line)} &middot; <a href="{esc(META['video_url'])}" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">{esc(thread_line)}{" &middot; " if META['video_url'] else ""}</span>{source_link(META['video_url'])}</div>
     </div>
   </header>
   <div class="inner">
@@ -758,6 +828,7 @@ def build_html(data):
     </section>
 
     {render_partnav(parts, data.PLAYBOOK)}
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     {themes_html}
     {render_playbook(data.PLAYBOOK)}
 
@@ -779,10 +850,11 @@ def build_html(data):
       <div style="margin-top:16px;">{render_claims(data.CLAIMS)}</div>
     </section>
 
-    <section class="sec">
+    <section class="sec{' fold' if data.RELATIONS else ''}">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;">{render_relations(data.RELATIONS)}</div>
+      {fold_btn(plural(len(data.RELATIONS), "tie")) if data.RELATIONS else ""}
+      <div{' class="fold-body"' if data.RELATIONS else ''} style="margin-top:16px;">{render_relations(data.RELATIONS)}</div>
     </section>
 
     <section class="sec">
@@ -794,13 +866,15 @@ def build_html(data):
     {render_leads(data.LEADS)}
     {render_references(data.REFERENCES)}
 
-    <section class="sec" style="border-bottom:none;">
+    <section class="sec{' fold' if data.GLOSSARY else ''}" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;">{render_glossary(data.GLOSSARY)}</div>
+      {fold_btn(plural(len(data.GLOSSARY), "term")) if data.GLOSSARY else ""}
+      <div{' class="fold-body"' if data.GLOSSARY else ''} style="margin-top:16px;">{render_glossary(data.GLOSSARY)}</div>
     </section>
   </div>
 </div>
+<script>{FOLD_JS}</script>
 </body>
 </html>"""
     return html

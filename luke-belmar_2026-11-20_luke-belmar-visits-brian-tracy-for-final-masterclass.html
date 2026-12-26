@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Luke Belmar Visits Brian Tracy For Final Masterclass</h1>
     <div class="byline">
       Channel: <b>Luke Belmar</b> &middot; Speaker: <b>Brian Tracy, Luke Belmar</b> &middot; <b>2026-11-20</b>
-      <div class="stats-line">Masterclass playbook · Create, Multiply, Preserve, Live · 15 chapters &middot; <a href="https://youtu.be/wRtc8L4szek" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">Masterclass playbook · Create, Multiply, Preserve, Live · 15 chapters &middot; </span><a href="https://youtu.be/wRtc8L4szek" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     <nav class="partnav" aria-label="Parts"><a href="#part-1">Part I · Create</a><a href="#part-2">Part II · Multiply</a><a href="#part-3">Part III · Preserve</a><a href="#part-4">Part IV · Live</a><a href="#playbook">The playbook</a></nav>
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     <h2 class="part" id="part-1">Part I · Create</h2>
-<section class="theme" id="work">
+<section class="theme fold" id="work">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Personal story</span>
     <span class="theme-status">FROM MOWING LAWNS TO 95 SALESPEOPLE</span><span class="ttag">career</span><span class="ttag">mindset</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The height you reach is set by the depth of your preparation, and unlike a building you can always go back and deepen it.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>At <b>10</b> Tracy mowed lawns, charging $2.50 for work others charged $10 for; within a year he says he earned more than his father.</li><li><span class="dot" style="background:#3f6b2e;"></span>Then dishes, pots and pans, car washing, janitorial floors, a sawmill, a factory line, digging wells: when he asked a new hotel for any job, the manager said nobody had said that before.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Skyscraper analogy:</b> you can tell a building's height by how deep the foundation is dug; yours is knowledge plus skill.</li><li><span class="dot" style="background:#3f6b2e;"></span>Door-to-door on straight commission (<b>$6 </b>on a $20 item), he studied selling and within three years had 95 salespeople in six countries, earning 10x what he had imagined.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Learn, do, learn, do.</b> He reads about 4 books a month, 2-3 hours a day, roughly 6,000 over his career, and still reads books on speaking.</li><li><span class="dot" style="background:#3f6b2e;"></span>On flights he learned Spanish, French and German plus bits of Italian, Russian and Polish, enough to address audiences.</li><li><span class="dot" style="background:#3f6b2e;"></span>His rule: be willing to do anything to get started; eventually you stumble into the work that fits.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>At <b>10</b> Tracy mowed lawns, charging $2.50 for work others charged $10 for; within a year he says he earned more than his father.</li><li><span class="dot" style="background:#3f6b2e;"></span>Then dishes, pots and pans, car washing, janitorial floors, a sawmill, a factory line, digging wells: when he asked a new hotel for any job, the manager said nobody had said that before.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Skyscraper analogy:</b> you can tell a building's height by how deep the foundation is dug; yours is knowledge plus skill.</li><li><span class="dot" style="background:#3f6b2e;"></span>Door-to-door on straight commission (<b>$6 </b>on a $20 item), he studied selling and within three years had 95 salespeople in six countries, earning 10x what he had imagined.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Learn, do, learn, do.</b> He reads about 4 books a month, 2-3 hours a day, roughly 6,000 over his career, and still reads books on speaking.</li><li><span class="dot" style="background:#3f6b2e;"></span>On flights he learned Spanish, French and German plus bits of Italian, Russian and Polish, enough to address audiences.</li><li><span class="dot" style="background:#3f6b2e;"></span>His rule: be willing to do anything to get started; eventually you stumble into the work that fits.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;You can't get worse by doing it.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="goals">
+<section class="theme fold" id="goals">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Framework</span>
     <span class="theme-status">THE TECHNIQUE HE SAYS PEOPLE CREDIT MOST</span><span class="ttag">mindset</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Daily rewriting concentrates you on one-year goals and wears down self-doubt.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>A spiral notebook, a fresh page each morning, <b>10 goals for the next 12 months</b>, about three minutes; wording changes and goals drop off or get achieved. Do it for 30 days.</li><li><span class="dot" style="background:#8a6918;"></span>Write them as already true ("I am excellent at it"); you can also write 10- or 20-year goals, but one-year goals are more visible and motivating.</li><li><span class="dot" style="background:#8a6918;"></span><b>Magic wand question:</b> if one goal could be achieved within 24 hours, which would have the greatest positive impact? Usually family, health, business or money.</li><li><span class="dot" style="background:#8a6918;"></span><b>100-goals story:</b> a young salesman living with his mother wrote 100 goals once over an afternoon, shelved the notebook, and 11 years later ticked off all 100, including marrying a high-school classmate, six business branches and a lake house.</li><li><span class="dot" style="background:#8a6918;"></span>Business Mastery: <b>$5,000 </b>a head, 20-40 per cohort, 1,000 owners over about 7 years, a money-back promise to double income and time off, and he says no refund requests.</li><li><span class="dot" style="background:#8a6918;"></span>Belmar's add: the notebook is a receipt of growth you don't otherwise notice, like a pet you see every day.</li><li><span class="dot" style="background:#8a6918;"></span><b>Two wolves:</b> one of failure, one of success; the one that wins is the one you listen to.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>A spiral notebook, a fresh page each morning, <b>10 goals for the next 12 months</b>, about three minutes; wording changes and goals drop off or get achieved. Do it for 30 days.</li><li><span class="dot" style="background:#8a6918;"></span>Write them as already true ("I am excellent at it"); you can also write 10- or 20-year goals, but one-year goals are more visible and motivating.</li><li><span class="dot" style="background:#8a6918;"></span><b>Magic wand question:</b> if one goal could be achieved within 24 hours, which would have the greatest positive impact? Usually family, health, business or money.</li><li><span class="dot" style="background:#8a6918;"></span><b>100-goals story:</b> a young salesman living with his mother wrote 100 goals once over an afternoon, shelved the notebook, and 11 years later ticked off all 100, including marrying a high-school classmate, six business branches and a lake house.</li><li><span class="dot" style="background:#8a6918;"></span>Business Mastery: <b>$5,000 </b>a head, 20-40 per cohort, 1,000 owners over about 7 years, a money-back promise to double income and time off, and he says no refund requests.</li><li><span class="dot" style="background:#8a6918;"></span>Belmar's add: the notebook is a receipt of growth you don't otherwise notice, like a pet you see every day.</li><li><span class="dot" style="background:#8a6918;"></span><b>Two wolves:</b> one of failure, one of success; the one that wins is the one you listen to.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;You go from positive thinking to positive knowing.&#8221;<cite>— Brian Tracy</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Tracy attributes the results to the subconscious, a "superconscious" universal mind and the law of attraction, and calls it a law that works for everybody. Those are his beliefs; the success stories are his own, from his seminars, which he also sells.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="belief">
+<section class="theme fold" id="belief">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Principle</span>
     <span class="theme-status">MILLIONAIRE AS AN IDENTITY</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Lock the decision in like a safety deposit box; self-doubt is what he says stops most people.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>His figures: <b>8.8 million</b> American millionaires, 8.8% of wage earners, 90% self-made, many of them immigrants who started with nothing.</li><li><span class="dot" style="background:#8a6918;"></span>Jim Rohn: the point is the person you must become. Lose the money and you can rebuild faster, because you already know the language.</li><li><span class="dot" style="background:#8a6918;"></span><b>Self-discipline</b> is the master quality: do what you should, when you should, whether you feel like it or not. He says Napoleon Hill's The Master Key to Riches reveals it only in the last paragraph.</li><li><span class="dot" style="background:#8a6918;"></span>Pareto 80/20: around 24 he heard the top <b>20%</b> earn 80% and decided to be in it. Everyone in the top 20% started in the bottom 20%.</li><li><span class="dot" style="background:#8a6918;"></span>Ask what <b>one skill</b>, if you were excellent at it, would move you into the top 20%, then 10%, then 5%.</li><li><span class="dot" style="background:#8a6918;"></span>Be an optimist who studies self-made people; walk open houses in expensive neighbourhoods and imagine buying them for cash.</li><li><span class="dot" style="background:#8a6918;"></span>Start earlier, work harder, stay later. Self-made billionaires, he says, are up before 6:00 a.m., move their bodies, then read.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>His figures: <b>8.8 million</b> American millionaires, 8.8% of wage earners, 90% self-made, many of them immigrants who started with nothing.</li><li><span class="dot" style="background:#8a6918;"></span>Jim Rohn: the point is the person you must become. Lose the money and you can rebuild faster, because you already know the language.</li><li><span class="dot" style="background:#8a6918;"></span><b>Self-discipline</b> is the master quality: do what you should, when you should, whether you feel like it or not. He says Napoleon Hill's The Master Key to Riches reveals it only in the last paragraph.</li><li><span class="dot" style="background:#8a6918;"></span>Pareto 80/20: around 24 he heard the top <b>20%</b> earn 80% and decided to be in it. Everyone in the top 20% started in the bottom 20%.</li><li><span class="dot" style="background:#8a6918;"></span>Ask what <b>one skill</b>, if you were excellent at it, would move you into the top 20%, then 10%, then 5%.</li><li><span class="dot" style="background:#8a6918;"></span>Be an optimist who studies self-made people; walk open houses in expensive neighbourhoods and imagine buying them for cash.</li><li><span class="dot" style="background:#8a6918;"></span>Start earlier, work harder, stay later. Self-made billionaires, he says, are up before 6:00 a.m., move their bodies, then read.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;You cannot achieve on the outside what you don't believe on the inside.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="capture">
+<section class="theme fold" id="capture">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">YELLOW PAD AND 30 MINUTES OF SILENCE</span><span class="ttag">mindset</span><span class="ttag">dev-workflow</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Two cheap tools: a pad that never leaves your hand, and a quiet half hour with no input.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>He cites an Inc. magazine survey: <b>49 of 50</b> presidents of fast-growing companies named the yellow pad as their most important business tool.</li><li><span class="dot" style="background:#3f6b2e;"></span>Never answer a phone without a pen; if an idea hits while driving, pull over. A missed note can cost 10 or 20 years of work.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Go into the silence:</b> 25-30 minutes, no music, no phone, nothing. Hard the first time, then you look forward to it; with a house full of kids he did it parked by a park.</li><li><span class="dot" style="background:#3f6b2e;"></span>Belmar: Aristotle wrote to Alexander that a leader's first act on waking is a walk. Tracy agrees walking and nature switch on the best parts of the brain.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Writing a book:</b> dump everything you could include, sort into chapters, dictate them conversationally. He has written 92 books, published in up to 55 languages (20 steps free on briantracy.com).</li><li><span class="dot" style="background:#3f6b2e;"></span>In Iran, where he says books cannot be copyrighted, several publishers sell his work in Farsi and he made nothing from millions of copies.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>He cites an Inc. magazine survey: <b>49 of 50</b> presidents of fast-growing companies named the yellow pad as their most important business tool.</li><li><span class="dot" style="background:#3f6b2e;"></span>Never answer a phone without a pen; if an idea hits while driving, pull over. A missed note can cost 10 or 20 years of work.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Go into the silence:</b> 25-30 minutes, no music, no phone, nothing. Hard the first time, then you look forward to it; with a house full of kids he did it parked by a park.</li><li><span class="dot" style="background:#3f6b2e;"></span>Belmar: Aristotle wrote to Alexander that a leader's first act on waking is a walk. Tracy agrees walking and nature switch on the best parts of the brain.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Writing a book:</b> dump everything you could include, sort into chapters, dictate them conversationally. He has written 92 books, published in up to 55 languages (20 steps free on briantracy.com).</li><li><span class="dot" style="background:#3f6b2e;"></span>In Iran, where he says books cannot be copyrighted, several publishers sell his work in Farsi and he made nothing from millions of copies.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Your mind is so powerful, but it's just like a radio station. You got to tune into it.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="compound">
+<section class="theme fold" id="compound">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Framework</span>
     <span class="theme-status">THE 2% FORMULA</span><span class="ttag">mindset</span><span class="ttag">finance</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">His law of incremental improvement: small, locked-in gains compound into a multiple of your income.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span><b>2% a month</b>, about 25% a year, a fifth of a percent a day, to increase your income 10x in 10 years.</li><li><span class="dot" style="background:#8a6918;"></span>A seminar attendee in Seattle joked the formula "doesn't work", then said he had 10x'd in 6 years; Tracy says he did it in about 5 and then did it again.</li><li><span class="dot" style="background:#8a6918;"></span>He says most people could double their productivity in a day.</li><li><span class="dot" style="background:#8a6918;"></span>Reinvest net profit in what already earns: "dance with the one what brung you". Being good at one field does not make you good overnight at another.</li><li><span class="dot" style="background:#8a6918;"></span>His hotel partner's rule: <b>about a third (30%) of investments fail</b> however good the due diligence, so size new bets small.</li><li><span class="dot" style="background:#8a6918;"></span><b>80%</b> of people earn just enough to reach next month, with zero or negative savings.</li><li><span class="dot" style="background:#8a6918;"></span>Belmar: Lincoln would spend 4 of 6 hours sharpening the axe; a long trajectory brings calm instead of all-in bets.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>2% a month</b>, about 25% a year, a fifth of a percent a day, to increase your income 10x in 10 years.</li><li><span class="dot" style="background:#8a6918;"></span>A seminar attendee in Seattle joked the formula "doesn't work", then said he had 10x'd in 6 years; Tracy says he did it in about 5 and then did it again.</li><li><span class="dot" style="background:#8a6918;"></span>He says most people could double their productivity in a day.</li><li><span class="dot" style="background:#8a6918;"></span>Reinvest net profit in what already earns: "dance with the one what brung you". Being good at one field does not make you good overnight at another.</li><li><span class="dot" style="background:#8a6918;"></span>His hotel partner's rule: <b>about a third (30%) of investments fail</b> however good the due diligence, so size new bets small.</li><li><span class="dot" style="background:#8a6918;"></span><b>80%</b> of people earn just enough to reach next month, with zero or negative savings.</li><li><span class="dot" style="background:#8a6918;"></span>Belmar: Lincoln would spend 4 of 6 hours sharpening the axe; a long trajectory brings calm instead of all-in bets.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;About a third of your investments, 30% will fail, no matter how much care you put into them&#8221;<cite>— Tracy, quoting his business partner</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He says 2% a month doubles income in two years and seven months (later 2.7 years). Exactly 2% compounded monthly is about 27% a year and doubles in about 35 months.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="lessons">
+<section class="theme fold" id="lessons">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">NO MISTAKES, ONLY LESSONS</span><span class="ttag">mindset</span><span class="ttag">parenting</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Ask what was learned instead of assigning blame, at work and at home.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Every successful person made major early mistakes, including learning who to work with and who not to.</li><li><span class="dot" style="background:#3f6b2e;"></span>His son Michael was caught shoplifting. Tracy bailed him out, said he wasn't angry, asked what happened, what he learned and what he'd do now, and never raised it again.</li><li><span class="dot" style="background:#3f6b2e;"></span>Michael was put in charge of his own <b>one-month grounding</b>, home after school with Saturdays free, and kept it unsupervised.</li><li><span class="dot" style="background:#3f6b2e;"></span>Team version: <b>"I am responsible and this is what I learned"</b>, with three written lessons. Praise the analysis, and people try more things.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Every successful person made major early mistakes, including learning who to work with and who not to.</li><li><span class="dot" style="background:#3f6b2e;"></span>His son Michael was caught shoplifting. Tracy bailed him out, said he wasn't angry, asked what happened, what he learned and what he'd do now, and never raised it again.</li><li><span class="dot" style="background:#3f6b2e;"></span>Michael was put in charge of his own <b>one-month grounding</b>, home after school with Saturdays free, and kept it unsupervised.</li><li><span class="dot" style="background:#3f6b2e;"></span>Team version: <b>"I am responsible and this is what I learned"</b>, with three written lessons. Praise the analysis, and people try more things.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Don't pay twice for the same real estate.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -274,7 +313,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 <h2 class="part" id="part-2">Part II · Multiply</h2>
-<section class="theme" id="model">
+<section class="theme fold" id="model">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">THE BUSINESS MODEL IS THE PROFIT MODEL</span><span class="ttag">career</span><span class="ttag">consumer</span>
@@ -283,9 +322,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Answer four questions with clarity, then change the design until the numbers rise steadily.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Test: sales and profits <b>steadily up</b> is a good model; erratic is a warning; falling will kill it. He cites Harvard (80% of Fortune 500 presidents said theirs wasn't working) and a study where 199 of 200 troubled companies had obsolete models.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Four questions:</b> what do you sell (as customer happiness), to whom, against whom, and how do you get it to them. The full model has 10 parts, including money and partners.</li><li><span class="dot" style="background:#3f6b2e;"></span>People buy results, not products. Zappos: "we're in the happiness business". A steak house doesn't advertise to vegetarians.</li><li><span class="dot" style="background:#3f6b2e;"></span>Competition is any other use of the money: Carnival competed with land vacations, not other cruise lines.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Jay Abraham's three levers:</b> more sales, bigger sales, more frequent purchases. A new customer costs about 5x keeping one.</li><li><span class="dot" style="background:#3f6b2e;"></span>A 60-location restaurant chain gave regulars a private booking number, their own table and a welcome champagne; visits went from monthly to every two weeks.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Golden triangle:</b> first sale, second sale, referral. Without referrals you eventually go out of business.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Test: sales and profits <b>steadily up</b> is a good model; erratic is a warning; falling will kill it. He cites Harvard (80% of Fortune 500 presidents said theirs wasn't working) and a study where 199 of 200 troubled companies had obsolete models.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Four questions:</b> what do you sell (as customer happiness), to whom, against whom, and how do you get it to them. The full model has 10 parts, including money and partners.</li><li><span class="dot" style="background:#3f6b2e;"></span>People buy results, not products. Zappos: "we're in the happiness business". A steak house doesn't advertise to vegetarians.</li><li><span class="dot" style="background:#3f6b2e;"></span>Competition is any other use of the money: Carnival competed with land vacations, not other cruise lines.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Jay Abraham's three levers:</b> more sales, bigger sales, more frequent purchases. A new customer costs about 5x keeping one.</li><li><span class="dot" style="background:#3f6b2e;"></span>A 60-location restaurant chain gave regulars a private booking number, their own table and a welcome champagne; visits went from monthly to every two weeks.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Golden triangle:</b> first sale, second sale, referral. Without referrals you eventually go out of business.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;No company can live without the second sale.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -293,7 +333,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="improve">
+<section class="theme fold" id="improve">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">ASK CUSTOMERS FACE TO FACE</span><span class="ttag">career</span><span class="ttag">consumer</span>
@@ -302,9 +342,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Sit with customers, ask what it would take to get all their business, and design around how people actually behave.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Ask: what should we do <b>more</b> of, <b>less</b> of, and <b>start</b> doing? Watch competitors, other industries and the leaders; if it works, it is already becoming obsolete.</li><li><span class="dot" style="background:#3f6b2e;"></span>Musk at Twitter fired <b>75%</b> of the technical staff and, in Tracy's account, efficiency and satisfaction did not drop, because the work wasn't valued by customers.</li><li><span class="dot" style="background:#3f6b2e;"></span>You only need one of better, faster, cheaper. Amazon wins on speed and convenience; Bezos started with <b>30%</b>-off books, a week's wait and publishers shipping direct.</li><li><span class="dot" style="background:#3f6b2e;"></span>Unless you sell a commodity, buyers ask "what's in it for me", not price: a <b>$100</b>-a-head restaurant has queues next to a $10 meal.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Expediency theory</b> (from his book Something for Nothing): people take the fastest, easiest route to what they want with little concern for consequences. Build bonuses and offers so the expedient act is the right one.</li><li><span class="dot" style="background:#3f6b2e;"></span>Inertia sets in once a company is comfortable; keep forcing the question of what is not being done yet.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Ask: what should we do <b>more</b> of, <b>less</b> of, and <b>start</b> doing? Watch competitors, other industries and the leaders; if it works, it is already becoming obsolete.</li><li><span class="dot" style="background:#3f6b2e;"></span>Musk at Twitter fired <b>75%</b> of the technical staff and, in Tracy's account, efficiency and satisfaction did not drop, because the work wasn't valued by customers.</li><li><span class="dot" style="background:#3f6b2e;"></span>You only need one of better, faster, cheaper. Amazon wins on speed and convenience; Bezos started with <b>30%</b>-off books, a week's wait and publishers shipping direct.</li><li><span class="dot" style="background:#3f6b2e;"></span>Unless you sell a commodity, buyers ask "what's in it for me", not price: a <b>$100</b>-a-head restaurant has queues next to a $10 meal.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Expediency theory</b> (from his book Something for Nothing): people take the fastest, easiest route to what they want with little concern for consequences. Build bonuses and offers so the expedient act is the right one.</li><li><span class="dot" style="background:#3f6b2e;"></span>Inertia sets in once a company is comfortable; keep forcing the question of what is not being done yet.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The expediency theory says that people always seek the fastest and easiest way to get the thing they want with little concern for the long-term consequences of their behavior.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -312,7 +353,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="team">
+<section class="theme fold" id="team">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">HIRE, LEAD, MAKE PEOPLE FEEL IMPORTANT</span><span class="ttag">career</span><span class="ttag">relationships</span>
@@ -321,9 +362,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Teams copy what you do; they stay when they feel heard and important.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Albert Schweitzer, whose Lambaréné village Tracy worked at for a week: teach at the school of example, "for they will learn at no other".</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Hiring:</b> write down with colleagues the qualities you want, ask strengths, weaknesses and five-year goals, then listen to your gut.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Tuesday meeting:</b> every person is an agenda item (working on what, which problems, what help), and a different person chairs each week. He ran about 22 businesses and often heard it was people's best job.</li><li><span class="dot" style="background:#3f6b2e;"></span>Involve people in decisions that affect them; keep everyone thinking about revenue, because without it nothing is possible.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Dale Carnegie:</b> make people feel important. A big boss he admired wrote down Tracy's answers as if they mattered.</li><li><span class="dot" style="background:#3f6b2e;"></span>Be open to being completely wrong about your most cherished idea: clear on the goal, flexible on the route.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Albert Schweitzer, whose Lambaréné village Tracy worked at for a week: teach at the school of example, "for they will learn at no other".</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Hiring:</b> write down with colleagues the qualities you want, ask strengths, weaknesses and five-year goals, then listen to your gut.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Tuesday meeting:</b> every person is an agenda item (working on what, which problems, what help), and a different person chairs each week. He ran about 22 businesses and often heard it was people's best job.</li><li><span class="dot" style="background:#3f6b2e;"></span>Involve people in decisions that affect them; keep everyone thinking about revenue, because without it nothing is possible.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Dale Carnegie:</b> make people feel important. A big boss he admired wrote down Tracy's answers as if they mattered.</li><li><span class="dot" style="background:#3f6b2e;"></span>Be open to being completely wrong about your most cherished idea: clear on the goal, flexible on the route.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Make people feel important. You can never go wrong making people feel important.&#8221;<cite>— Tracy, citing Dale Carnegie</cite></div>
       
       
@@ -331,7 +373,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="zero">
+<section class="theme fold" id="zero">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Counterintuitive take</span>
     <span class="theme-status">ZERO-BASED THINKING AND LETTING GO</span><span class="ttag">career</span>
@@ -340,9 +382,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Run the question over every person, product, activity and ad spend; if no, get out fast and with dignity.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>From <b>Peter Drucker</b>. The tell is stress, anger or preoccupation. Steve Jobs, he says, found 104 products at Apple with only four profitable.</li><li><span class="dot" style="background:#8a6918;"></span>A friend's rule: the best time to fire someone is the first time it crosses your mind. A founder who planned to wait until Friday let his long-time accountant go that Monday, with severance and a hug.</li><li><span class="dot" style="background:#8a6918;"></span>Never fire on a Friday; offer office space and time to job-hunt. <b>Protect their face:</b> a good person, wrong job at this time.</li><li><span class="dot" style="background:#8a6918;"></span>Be hardest in sales and marketing: cash flow is blood to the brain.</li><li><span class="dot" style="background:#8a6918;"></span>A turnaround team of three (CEO, accountant, marketer) gets 2-6 months and a bonus of several hundred thousand dollars; "Chainsaw" Al Dunlap was the famous, much-hated version.</li><li><span class="dot" style="background:#8a6918;"></span><b>Napoleon's orderly retreat:</b> think a big decision over overnight, then act; a lost battle at five can be won by six.</li><li><span class="dot" style="background:#8a6918;"></span>Stop-loss logic applies: Belmar likens clinging to a product to refusing to cut a losing stock.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>From <b>Peter Drucker</b>. The tell is stress, anger or preoccupation. Steve Jobs, he says, found 104 products at Apple with only four profitable.</li><li><span class="dot" style="background:#8a6918;"></span>A friend's rule: the best time to fire someone is the first time it crosses your mind. A founder who planned to wait until Friday let his long-time accountant go that Monday, with severance and a hug.</li><li><span class="dot" style="background:#8a6918;"></span>Never fire on a Friday; offer office space and time to job-hunt. <b>Protect their face:</b> a good person, wrong job at this time.</li><li><span class="dot" style="background:#8a6918;"></span>Be hardest in sales and marketing: cash flow is blood to the brain.</li><li><span class="dot" style="background:#8a6918;"></span>A turnaround team of three (CEO, accountant, marketer) gets 2-6 months and a bonus of several hundred thousand dollars; "Chainsaw" Al Dunlap was the famous, much-hated version.</li><li><span class="dot" style="background:#8a6918;"></span><b>Napoleon's orderly retreat:</b> think a big decision over overnight, then act; a lost battle at five can be won by six.</li><li><span class="dot" style="background:#8a6918;"></span>Stop-loss logic applies: Belmar likens clinging to a product to refusing to cut a losing stock.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;The very best time to fire someone is the first time it crosses your mind.&#8221;<cite>— Tracy, quoting a consultant friend</cite></div>
       
       
@@ -350,7 +393,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="keep">
+<section class="theme fold" id="keep">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Principle</span>
     <span class="theme-status">RETENTION AND DOWNTURNS</span><span class="ttag">career</span>
@@ -359,9 +402,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Satisfaction matters, but money comes first; the company's survival comes before keeping everyone.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Match any outside offer if the person is good: compare the raise with the cost of rebuilding their knowledge, like a secretary who knew every major customer by voice.</li><li><span class="dot" style="background:#8a6918;"></span>Give raises before they're asked for: every 3-6 months he offered his accountant Helen one.</li><li><span class="dot" style="background:#8a6918;"></span>If they aren't performing, let them leave.</li><li><span class="dot" style="background:#8a6918;"></span>In a long downturn, decide after <b>2-3 months</b>: let people go fairly, with references and a promise to rehire. Delaying can sink the company and those you kept.</li><li><span class="dot" style="background:#8a6918;"></span>His premise: people are lazy, greedy and selfish (three of seven traits he lists) and think of their own families first.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Match any outside offer if the person is good: compare the raise with the cost of rebuilding their knowledge, like a secretary who knew every major customer by voice.</li><li><span class="dot" style="background:#8a6918;"></span>Give raises before they're asked for: every 3-6 months he offered his accountant Helen one.</li><li><span class="dot" style="background:#8a6918;"></span>If they aren't performing, let them leave.</li><li><span class="dot" style="background:#8a6918;"></span>In a long downturn, decide after <b>2-3 months</b>: let people go fairly, with references and a promise to rehire. Delaying can sink the company and those you kept.</li><li><span class="dot" style="background:#8a6918;"></span>His premise: people are lazy, greedy and selfish (three of seven traits he lists) and think of their own families first.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Stop the bleeding before the patient dies.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -369,7 +413,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="focus">
+<section class="theme fold" id="focus">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">LAW OF THREE · EAT THAT FROG · IVY LEE</span><span class="ttag">career</span><span class="ttag">mindset</span>
@@ -378,9 +422,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">He calls this the key to productivity: list, prioritise, finish the top task before anything else.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>Law of three:</b> of your 20-30 monthly tasks, ask which one you'd do before leaving town for a month, then the second and third. Those three are 90% of your contribution.</li><li><span class="dot" style="background:#3f6b2e;"></span>Write tomorrow's list the night before; add nothing without writing it down; work the top item non-stop. Beating procrastination can double the day's output.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>IBM:</b> with 82% of the world computer market, he says, John Akers recast it as an engineering company and sidelined sales; billions in losses followed. Lou Gerstner declared sales eats first, gave everyone a big three, and sales and profits doubled.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Ivy Lee:</b> list everything, pick the six most important, rank them, start at one. In Tracy's telling Andrew Carnegie paid over $25,000 for it and trained everyone on it.</li><li><span class="dot" style="background:#3f6b2e;"></span>Warren Buffett, as quoted: say no to everything but the top two or three tasks.</li><li><span class="dot" style="background:#3f6b2e;"></span>The greatest motivator is the <b>perception of progress</b>.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>Law of three:</b> of your 20-30 monthly tasks, ask which one you'd do before leaving town for a month, then the second and third. Those three are 90% of your contribution.</li><li><span class="dot" style="background:#3f6b2e;"></span>Write tomorrow's list the night before; add nothing without writing it down; work the top item non-stop. Beating procrastination can double the day's output.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>IBM:</b> with 82% of the world computer market, he says, John Akers recast it as an engineering company and sidelined sales; billions in losses followed. Lou Gerstner declared sales eats first, gave everyone a big three, and sales and profits doubled.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Ivy Lee:</b> list everything, pick the six most important, rank them, start at one. In Tracy's telling Andrew Carnegie paid over $25,000 for it and trained everyone on it.</li><li><span class="dot" style="background:#3f6b2e;"></span>Warren Buffett, as quoted: say no to everything but the top two or three tasks.</li><li><span class="dot" style="background:#3f6b2e;"></span>The greatest motivator is the <b>perception of progress</b>.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Procrastination is not only, as they say, the thief of time, it's the thief of life.&#8221;<cite>— Brian Tracy</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The Ivy Lee story is usually told about steel executive Charles M. Schwab, not Andrew Carnegie.</div></div>
@@ -388,7 +433,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 <h2 class="part" id="part-3">Part III · Preserve</h2>
-<section class="theme" id="preserve">
+<section class="theme fold" id="preserve">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">KEEP IT, COMPOUND IT</span><span class="ttag">finance</span>
@@ -397,9 +442,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Financial independence is bought with short-term sacrifice and money that goes in and never comes out.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>10% (or 15-20%) off every paycheck first</b>, from The Richest Man in Babylon. By his research the average American retires with about $31,000 net worth plus Social Security and Medicare.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The wedge:</b> to break Parkinson's Law (expenses rise to meet income), save 50% of every raise. It costs nothing felt. A friend froze his cost of living at 25 and was independent by his early 50s.</li><li><span class="dot" style="background:#3f6b2e;"></span>Billionaire's rule from Forbes: don't lose money. Separate a relative loss (cash flow recovers it) from an absolute one (gone for good); Tracy lost heavily once for not checking a partner's background.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>What he owns:</b> income-producing property, preferably apartments, with partners who put their own money in, plus conservative managed portfolios; no speculation and no debt beyond a small home mortgage.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hire a financial advisor even if you're successful. Every stock trade is a bet against someone studying it 50-60 hours a week.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>10 hours a month</b> reading about money (Wall Street Journal or the Globe and Mail) versus an hour a week arguing over bills.</li><li><span class="dot" style="background:#3f6b2e;"></span>His goal: his wife, 9 years younger, never has to worry about money again. Drucker: profits are the cost of the future.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>10% (or 15-20%) off every paycheck first</b>, from The Richest Man in Babylon. By his research the average American retires with about $31,000 net worth plus Social Security and Medicare.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The wedge:</b> to break Parkinson's Law (expenses rise to meet income), save 50% of every raise. It costs nothing felt. A friend froze his cost of living at 25 and was independent by his early 50s.</li><li><span class="dot" style="background:#3f6b2e;"></span>Billionaire's rule from Forbes: don't lose money. Separate a relative loss (cash flow recovers it) from an absolute one (gone for good); Tracy lost heavily once for not checking a partner's background.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>What he owns:</b> income-producing property, preferably apartments, with partners who put their own money in, plus conservative managed portfolios; no speculation and no debt beyond a small home mortgage.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hire a financial advisor even if you're successful. Every stock trade is a bet against someone studying it 50-60 hours a week.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>10 hours a month</b> reading about money (Wall Street Journal or the Globe and Mail) versus an hour a week arguing over bills.</li><li><span class="dot" style="background:#3f6b2e;"></span>His goal: his wife, 9 years younger, never has to worry about money again. Drucker: profits are the cost of the future.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The only thing easy about money is losing it.&#8221;<cite>— Brian Tracy</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">His allocation reflects his stage of life and wealth. He mentions interest rates having moved from 3% to 7-8% and homes losing about 20%, which dates the conversation to that rate environment.</div></div>
@@ -407,7 +453,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="patience">
+<section class="theme fold" id="patience">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Cautionary tale</span>
     <span class="theme-status">FORCE-FIELD MONEY AND LIFESTYLE CREEP</span><span class="ttag">finance</span><span class="ttag">mindset</span>
@@ -416,9 +462,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Keep an untouchable reserve, delay the big purchases and want only what is on your own goal list.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>After losing most of their money in a first business, his wife Barbara quietly set aside <b>$10,000</b> from the house sale. He says they never had a money problem again and credits a "force field" that attracts opportunity.</li><li><span class="dot" style="background:#8a6918;"></span>A Wells Fargo manager's warning sign: the owner who buys the big house or boat on debt just before cash flow turns. Wait two or three years.</li><li><span class="dot" style="background:#8a6918;"></span><b>Return on life:</b> how much of your life will you spend on a gadget? Belmar: you pay in the time it took to earn, and many wants are marketing, not your goals.</li><li><span class="dot" style="background:#8a6918;"></span>The Millionaire Next Door habit: don't buy new cars (<b>20%</b>+ gone off the lot), buy 2-year-old ex-lease and drive 10-15 years.</li><li><span class="dot" style="background:#8a6918;"></span><b>Law of accelerating acceleration:</b> progress is slow, then most of a big goal arrives in the last 20% of the time.</li><li><span class="dot" style="background:#8a6918;"></span>Phrase it "I am a millionaire by 2030"; a financial plan is a sextant that shows where you are. Allow 10 to 20 years and no get-rich-quick.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>After losing most of their money in a first business, his wife Barbara quietly set aside <b>$10,000</b> from the house sale. He says they never had a money problem again and credits a "force field" that attracts opportunity.</li><li><span class="dot" style="background:#8a6918;"></span>A Wells Fargo manager's warning sign: the owner who buys the big house or boat on debt just before cash flow turns. Wait two or three years.</li><li><span class="dot" style="background:#8a6918;"></span><b>Return on life:</b> how much of your life will you spend on a gadget? Belmar: you pay in the time it took to earn, and many wants are marketing, not your goals.</li><li><span class="dot" style="background:#8a6918;"></span>The Millionaire Next Door habit: don't buy new cars (<b>20%</b>+ gone off the lot), buy 2-year-old ex-lease and drive 10-15 years.</li><li><span class="dot" style="background:#8a6918;"></span><b>Law of accelerating acceleration:</b> progress is slow, then most of a big goal arrives in the last 20% of the time.</li><li><span class="dot" style="background:#8a6918;"></span>Phrase it "I am a millionaire by 2030"; a financial plan is a sextant that shows where you are. Allow 10 to 20 years and no get-rich-quick.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Successful money is patient money.&#8221;<cite>— Brian Tracy</cite></div>
       
       
@@ -426,7 +473,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 <h2 class="part" id="part-4">Part IV · Live</h2>
-<section class="theme" id="family">
+<section class="theme fold" id="family">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Personal story</span>
     <span class="theme-status">MARRIAGE, CHILDREN, NO REGRETS</span><span class="ttag">family</span><span class="ttag">relationships</span><span class="ttag">parenting</span>
@@ -435,9 +482,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Say that family comes first every day and prove it with the calendar.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Together with Barbara since 1977; he says they have never had an argument.</li><li><span class="dot" style="background:#3f6b2e;"></span>She asked him to stop weekend speaking. After sulking he agreed, and every client moved to Fridays or Mondays: <b>no business lost</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Trips rarely over two weeks; no golf or fishing; when not working he was with them, with weekly rituals like Saturday movies.</li><li><span class="dot" style="background:#3f6b2e;"></span>They read about <b>30 parenting books</b>, then he wrote How to Raise Happy, Healthy, Self-Confident Children.</li><li><span class="dot" style="background:#3f6b2e;"></span>Recently he asked each of his four children whether anything he said still hurts; all said no.</li><li><span class="dot" style="background:#3f6b2e;"></span>Belmar's Singapore tycoon: 20,000 hours learning business, next 20,000 learning to be a husband and dad. Jack of all trades, master of life.</li><li><span class="dot" style="background:#3f6b2e;"></span>Closing advice: get clear, work the priorities, put relationships above everything; picture the deathbed and ask what you'd wish you'd done more of.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Together with Barbara since 1977; he says they have never had an argument.</li><li><span class="dot" style="background:#3f6b2e;"></span>She asked him to stop weekend speaking. After sulking he agreed, and every client moved to Fridays or Mondays: <b>no business lost</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Trips rarely over two weeks; no golf or fishing; when not working he was with them, with weekly rituals like Saturday movies.</li><li><span class="dot" style="background:#3f6b2e;"></span>They read about <b>30 parenting books</b>, then he wrote How to Raise Happy, Healthy, Self-Confident Children.</li><li><span class="dot" style="background:#3f6b2e;"></span>Recently he asked each of his four children whether anything he said still hurts; all said no.</li><li><span class="dot" style="background:#3f6b2e;"></span>Belmar's Singapore tycoon: 20,000 hours learning business, next 20,000 learning to be a husband and dad. Jack of all trades, master of life.</li><li><span class="dot" style="background:#3f6b2e;"></span>Closing advice: get clear, work the priorities, put relationships above everything; picture the deathbed and ask what you'd wish you'd done more of.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;How does a child spell the word love? And the answer is t i m e.&#8221;<cite>— Brian Tracy</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The account of the marriage and family is Tracy's own.</div></div>
@@ -468,6 +516,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -477,12 +526,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Books named: Tracy's Goals, Eat That Frog, Something for Nothing and How to Raise Happy, Healthy, Self-Confident Children (audio via Nightingale-Conant); Hill's Think and Grow Rich (new Harper Collins edition with Tracy's introduction); The Richest Man in Babylon; The Millionaire Next Door; Delivering Happiness. <span class="tag">Reading list</span></div></div></div><div class="irow"><div class="ic">🎤</div><div><div class="title">Tracy's career as he tells it: over 90 books, 1,000+ audio and video programs, consulting for more than 1,000 companies (over 100 billion-dollar multinationals), 30+ talks for IBM from 1984, and 21 ways to become a self-made millionaire. <span class="tag">Background</span></div></div></div><div class="irow"><div class="ic">🚢</div><div><div class="title">Side stories: crossing Africa to Johannesburg, working a Norwegian freighter from Halifax to England, and opening speeches in China with the local greeting. <span class="tag">Biography</span></div></div></div><div class="irow"><div class="ic">🪙</div><div><div class="title">Belmar says he made money fast through early crypto and online selling and calls it possibly an anomaly; he offers to buy Tracy some Bitcoin. <span class="tag">Host</span></div></div></div><div class="irow"><div class="ic">🔗</div><div><div class="title">Belmar's framing: time, energy and attention are the only resources you truly have; a leader knows, goes and shows the way (John Maxwell); without cash flow the business perishes. <span class="tag">Host</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Law of three</b> &mdash; Three of your tasks produce about 90% of your value.</div><div><b>Zero-based thinking</b> &mdash; Asking whether, knowing what you now know, you would start this again today.</div><div><b>Expediency theory</b> &mdash; People take the fastest, easiest route to what they want with little regard for long-term consequences.</div><div><b>Golden triangle of sales</b> &mdash; First sale, repeat sale, referral.</div><div><b>The wedge</b> &mdash; Saving half of every income increase so spending can't absorb it.</div><div><b>Parkinson's Law</b> &mdash; As used here: expenses rise to meet income.</div><div><b>Relative vs absolute loss</b> &mdash; A loss your cash flow can recover versus one you never get back.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Law of three</b> &mdash; Three of your tasks produce about 90% of your value.</div><div><b>Zero-based thinking</b> &mdash; Asking whether, knowing what you now know, you would start this again today.</div><div><b>Expediency theory</b> &mdash; People take the fastest, easiest route to what they want with little regard for long-term consequences.</div><div><b>Golden triangle of sales</b> &mdash; First sale, repeat sale, referral.</div><div><b>The wedge</b> &mdash; Saving half of every income increase so spending can't absorb it.</div><div><b>Parkinson's Law</b> &mdash; As used here: expenses rise to meet income.</div><div><b>Relative vs absolute loss</b> &mdash; A loss your cash flow can recover versus one you never get back.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

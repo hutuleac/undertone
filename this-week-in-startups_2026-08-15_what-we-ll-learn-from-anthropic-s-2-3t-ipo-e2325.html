@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>What we'll learn from Anthropic's $2-3T IPO | E2325</h1>
     <div class="byline">
       Channel: <b>This Week in Startups</b> &middot; Speaker: <b>Jason Calacanis (host), Lon Harris (co-host), Sammy Herabi (Wisewell, guest), Punit Puri (Grit Robotics, guest)</b> &middot; <b>2026-08-15</b>
-      <div class="stats-line">5 threads · what Anthropic's S-1 will actually reveal, the Decart deal as a sign M&amp;A is back, a countertop water-purification pitch (and the microplastics case for it), AI-trained robot arms racing to install solar 4x faster, and a Friday off-duty round of dictation gear and media picks &middot; <a href="https://www.youtube.com/watch?v=-4NTVlaeveo" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · what Anthropic's S-1 will actually reveal, the Decart deal as a sign M&amp;A is back, a countertop water-purification pitch (and the microplastics case for it), AI-trained robot arms racing to install solar 4x faster, and a Friday off-duty round of dictation gear and media picks &middot; </span><a href="https://www.youtube.com/watch?v=-4NTVlaeveo" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="anthropic-ipo">
+<section class="theme fold" id="anthropic-ipo">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Confirmed event</span>
     <span class="theme-status">IPO EXPECTED OCTOBER 2026 — reported valuation $2-3T</span><span class="ttag">finance</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>The IPO filing is less about the headline valuation and more about the numbers nobody outside Anthropic has seen yet</b> — revenue composition, compute costs, and how a token-rental business actually depreciates its infrastructure.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>FT reports Anthropic is targeting <b>$2</b>-3 trillion for an October IPO — topping SpaceX's $1.7T record set months earlier; only five companies in history have ever touched a $3T valuation, and investors expect Anthropic's ARR to hit $100-120B by year-end.</li><li><span class="dot" style="background:#8a6918;"></span>New Ramp card-spend data: <b>43.5%</b> of US businesses paid Anthropic for subscriptions/tokens last month vs. 39.7% for OpenAI and 6.2% for Google's AI tools — a swing from 18 months ago when, per Jason, people didn't know what Claude was.</li><li><span class="dot" style="background:#8a6918;"></span>Jason expects the deal to price around 30x topline revenue, and is most interested in what the filing reveals about customer concentration, salary/stock-comp as a share of revenue, compute spend, and how they depreciate data centers and chips depending on whether they're owned, rented, or leased.</li><li><span class="dot" style="background:#8a6918;"></span>He contrasts Anthropic's model (token-rental, enterprise-heavy) with OpenAI's (building its own data centers, consumer-heavy): ChatGPT has roughly a billion users, but Jason estimates maybe 10-20M paying <b>$20</b>/month — around $5B/year, which he pegs at only ~5% the size of Anthropic's enterprise business.</li><li><span class="dot" style="background:#8a6918;"></span>His IPO-investing rule: don't buy at the open. Bankers and CEOs price IPOs to perfection in a hot market, the pop happens, then price falls back once institutions start buying — he cites SpaceX, Figma, Instacart, and Reddit as recent examples of that pattern.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>FT reports Anthropic is targeting <b>$2</b>-3 trillion for an October IPO — topping SpaceX's $1.7T record set months earlier; only five companies in history have ever touched a $3T valuation, and investors expect Anthropic's ARR to hit $100-120B by year-end.</li><li><span class="dot" style="background:#8a6918;"></span>New Ramp card-spend data: <b>43.5%</b> of US businesses paid Anthropic for subscriptions/tokens last month vs. 39.7% for OpenAI and 6.2% for Google's AI tools — a swing from 18 months ago when, per Jason, people didn't know what Claude was.</li><li><span class="dot" style="background:#8a6918;"></span>Jason expects the deal to price around 30x topline revenue, and is most interested in what the filing reveals about customer concentration, salary/stock-comp as a share of revenue, compute spend, and how they depreciate data centers and chips depending on whether they're owned, rented, or leased.</li><li><span class="dot" style="background:#8a6918;"></span>He contrasts Anthropic's model (token-rental, enterprise-heavy) with OpenAI's (building its own data centers, consumer-heavy): ChatGPT has roughly a billion users, but Jason estimates maybe 10-20M paying <b>$20</b>/month — around $5B/year, which he pegs at only ~5% the size of Anthropic's enterprise business.</li><li><span class="dot" style="background:#8a6918;"></span>His IPO-investing rule: don't buy at the open. Bankers and CEOs price IPOs to perfection in a hot market, the pop happens, then price falls back once institutions start buying — he cites SpaceX, Figma, Instacart, and Reddit as recent examples of that pattern.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;It's going to go out at 3 trillion. They're sandbagging with the two trillion.&#8221;<cite>— Jason Calacanis</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Anthropic</b><span>Reported $2-3T October IPO target; ARR expected to hit $100-120B by year-end; leads US enterprise AI spend per Ramp data at 43.5%.</span></div><div class="namechip"><b>OpenAI</b><span>39.7% of US enterprise AI spend per Ramp; contrasted with Anthropic as more consumer-driven and more capex-heavy (building its own data centers).</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Jason's own caveat on the theme: IPO pops are typically followed by a pullback once institutional buying starts — his advice is to wait rather than chase the open.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="decart-ma-wave">
+<section class="theme fold" id="decart-ma-wave">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">In talks — unannounced</span>
     <span class="theme-status">REPORTED ~$6B, largest Anthropic acquisition to date</span><span class="ttag">ai-infra</span><span class="ttag">finance</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Anthropic's talks to buy an Israeli chip-efficiency startup are, in Jason's read, less about the target itself and more a sign that the whole M&amp;A market has thawed</b> for the first time in years.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Anthropic is reportedly in talks to acquire Israeli startup Decart AI for ~<b>$6B</b> — its largest acquisition to date, a 50% premium over Decart's prior valuation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Decart's software makes chips run more efficiently (claims up to 8x throughput gains) across Nvidia, Amazon Trainium, and Google TPUs; it also makes Lucy (a real-time video generation/transformation model) and Oasis (a physics-accurate world model for simulation).</li><li><span class="dot" style="background:#3f6b2e;"></span>Jason frames the price as only ~25 basis points of a <b>$3T</b> Anthropic — 'ticky tacky' at this scale — and notes that going public specifically hands a company a public-stock 'currency' to keep acquiring.</li><li><span class="dot" style="background:#3f6b2e;"></span>He credits the current administration with reopening the M&amp;A market after a multi-year VC 'winter,' citing other recent deals in the same spirit: OpenAI reportedly in talks to buy Jony Ive's design studio for <b>$5</b>-10B, and a roughly $200M acquisition of a podcast with about 20,000 listeners.</li><li><span class="dot" style="background:#3f6b2e;"></span>His venture framework for judging any of these: only 1 in 10 acquisitions needs to work to be worth it — cites Instagram, YouTube, WhatsApp, Android, PowerPoint, and Excel as purchased companies that became massively accretive to their acquirers.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Anthropic is reportedly in talks to acquire Israeli startup Decart AI for ~<b>$6B</b> — its largest acquisition to date, a 50% premium over Decart's prior valuation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Decart's software makes chips run more efficiently (claims up to 8x throughput gains) across Nvidia, Amazon Trainium, and Google TPUs; it also makes Lucy (a real-time video generation/transformation model) and Oasis (a physics-accurate world model for simulation).</li><li><span class="dot" style="background:#3f6b2e;"></span>Jason frames the price as only ~25 basis points of a <b>$3T</b> Anthropic — 'ticky tacky' at this scale — and notes that going public specifically hands a company a public-stock 'currency' to keep acquiring.</li><li><span class="dot" style="background:#3f6b2e;"></span>He credits the current administration with reopening the M&amp;A market after a multi-year VC 'winter,' citing other recent deals in the same spirit: OpenAI reportedly in talks to buy Jony Ive's design studio for <b>$5</b>-10B, and a roughly $200M acquisition of a podcast with about 20,000 listeners.</li><li><span class="dot" style="background:#3f6b2e;"></span>His venture framework for judging any of these: only 1 in 10 acquisitions needs to work to be worth it — cites Instagram, YouTube, WhatsApp, Android, PowerPoint, and Excel as purchased companies that became massively accretive to their acquirers.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Let the good times roll. Let the acquisitions happen. Only one in 10 has to work.&#8221;<cite>— Jason Calacanis</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Decart AI</b><span>Israeli chip-efficiency startup reportedly being acquired by Anthropic for ~$6B, a 50% premium over its prior valuation.</span></div></div>
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="wisewell">
+<section class="theme fold" id="wisewell">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">OWNS — Jason disclosed he is personally negotiating a stake</span><span class="ttag">health</span><span class="ttag">consumer</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Wisewell's pitch is a Dyson/Tesla-style redesign of tap-water purification</b>, backed by a subscription model with utility-level retention and a health argument about what's actually in tap and bottled water.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Product takes tap water through a carbon filter and reverse osmosis, then remineralizes it (sodium, calcium, potassium) through a natural stone filter to restore taste and pH — explicitly designed, per founder Sammy Herabi, in the spirit of Dyson (vacuum, fan) and Tesla (making a 'boring sustainability thing' desirable, with over-the-air updates).</li><li><span class="dot" style="background:#3f6b2e;"></span>Product line: Nano at <b>$29</b>/month for unlimited water; Model One (floor-standing); Sparkle, the flagship at $89/month, with hot/cold/room-temperature dispensing plus Apple Health, Google Health, and NFC integration.</li><li><span class="dot" style="background:#3f6b2e;"></span>Business model stats: ~<b>2%</b> attrition across tens of thousands of subscribers on a standard 2-year commitment, and the average unit is used about 15 times a day — Sammy calls it 'the second most used device to the iPhone in the household.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Health case: the average US water pipe is about 78 years old; a cited nanoplastics study found levels far higher than assumed (roughly 10,000 units/liter assumed vs. ~240,000 microplastics/nanoplastics per liter measured), first raised publicly, per Sammy, on the All-In Podcast's science-corner segment; bottled-water drinkers reportedly ingest about a teaspoon (7g) of plastic, with dementia-afflicted cadavers showing roughly 10x that.</li><li><span class="dot" style="background:#3f6b2e;"></span>Further claims: male fertility down roughly <b>30%</b> tracked against a similar rise in plastic consumption, the first class-action suits against bottled water brands (Fiji named) already filed, and trace pharmaceuticals (SSRIs/antidepressants) detected in wastewater — quantified as about 1% of one normal daily prescribed dose accumulated over 70 years of drinking 2 liters of tap water a day.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jason discloses he is personally negotiating an investment in the company — a direct conflict of interest with his enthusiasm on air — and used harmonic.ai to pull the home water-filter market ahead of the interview, surfacing that the Asia-Pacific region holds about <b>60%</b> of the global point-of-use filtration market and that Brita leads the pitcher-filter category.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Product takes tap water through a carbon filter and reverse osmosis, then remineralizes it (sodium, calcium, potassium) through a natural stone filter to restore taste and pH — explicitly designed, per founder Sammy Herabi, in the spirit of Dyson (vacuum, fan) and Tesla (making a 'boring sustainability thing' desirable, with over-the-air updates).</li><li><span class="dot" style="background:#3f6b2e;"></span>Product line: Nano at <b>$29</b>/month for unlimited water; Model One (floor-standing); Sparkle, the flagship at $89/month, with hot/cold/room-temperature dispensing plus Apple Health, Google Health, and NFC integration.</li><li><span class="dot" style="background:#3f6b2e;"></span>Business model stats: ~<b>2%</b> attrition across tens of thousands of subscribers on a standard 2-year commitment, and the average unit is used about 15 times a day — Sammy calls it 'the second most used device to the iPhone in the household.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Health case: the average US water pipe is about 78 years old; a cited nanoplastics study found levels far higher than assumed (roughly 10,000 units/liter assumed vs. ~240,000 microplastics/nanoplastics per liter measured), first raised publicly, per Sammy, on the All-In Podcast's science-corner segment; bottled-water drinkers reportedly ingest about a teaspoon (7g) of plastic, with dementia-afflicted cadavers showing roughly 10x that.</li><li><span class="dot" style="background:#3f6b2e;"></span>Further claims: male fertility down roughly <b>30%</b> tracked against a similar rise in plastic consumption, the first class-action suits against bottled water brands (Fiji named) already filed, and trace pharmaceuticals (SSRIs/antidepressants) detected in wastewater — quantified as about 1% of one normal daily prescribed dose accumulated over 70 years of drinking 2 liters of tap water a day.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jason discloses he is personally negotiating an investment in the company — a direct conflict of interest with his enthusiasm on air — and used harmonic.ai to pull the home water-filter market ahead of the interview, surfacing that the Asia-Pacific region holds about <b>60%</b> of the global point-of-use filtration market and that Brita leads the pitcher-filter category.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;If I'm drinking out of a Wisewell, then you know I'm on the cap table.&#8221;<cite>— Jason Calacanis</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Wisewell</b><span>Countertop water-purification subscription startup; Jason is personally negotiating an equity stake, disclosed on air as a conflict of interest.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The microplastics/fertility/dementia figures are Sammy's own summary of existing research stated in conversation, without citations shown on screen — treat them as his framing of the literature, not an independently audited review.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="grit-robotics">
+<section class="theme fold" id="grit-robotics">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">POSITIVE VIEW — Series A/B, $32M raised, 18 months old</span><span class="ttag">robotics</span><span class="ttag">energy</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Grit doesn't build robots — it teaches existing robotic arms to install solar panels</b>, aiming at a labor-shortage problem that's about to collide head-on with data-center-driven demand for new power.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The company writes AI software that trains off-the-shelf robotic arms for solar installation; robots are currently deployed in Nevada, with 7 sites completed so far (~35,000 panels) and contracts for roughly 6 million panels (~2.8 GW) over the next 18-24 months.</li><li><span class="dot" style="background:#3f6b2e;"></span>The labor problem it's solving: solar crews see ~<b>70%</b> attrition and about 30% of applicants can't pass a drug test; overall US construction productivity is down 30-46% since 1965 even as agriculture, retail, and manufacturing gained roughly 1000% over the same period, with 41% of the skilled US construction workforce projected to retire by 2031.</li><li><span class="dot" style="background:#3f6b2e;"></span>Productivity gain: a strong 8-person human crew installs ~800 panels/day; with Grit's AI-guided robots the same crew hits 3,000-4,000 panels/day at an ~18-19 second cycle time per panel — targeting the ~<b>8%</b> of total install cost that is 'mechanical labor' first, before expanding into electrical work.</li><li><span class="dot" style="background:#3f6b2e;"></span>Panel economics follow a steep learning curve — price drops about <b>48%</b> every time cumulative production doubles, roughly every 18 months, which Punit likens to a 'Moore's law' for solar; panels have gone from $128/watt in 1975 to roughly $0.25-0.26/watt in the US today (and as low as ~$0.14/watt for the newest Chinese panels).</li><li><span class="dot" style="background:#3f6b2e;"></span>Illustrative demand story: an unnamed bank customer asked a major solar contractor for a 900MW plant to power a data center; standard timeline is ~1.5 years for 300MW (so ~4 years for 900MW), but the customer demanded 18 months — then raised the ask to 1.8GW in half that time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Team and funding: <b>$32M</b> raised total (recent round $26M), 18 months old, based in South San Francisco; hardware team from MIT, robotics team from Carnegie Mellon's PhD program, and a field team of ex-Marines who previously deployed robots in Afghanistan and Iraq.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The company writes AI software that trains off-the-shelf robotic arms for solar installation; robots are currently deployed in Nevada, with 7 sites completed so far (~35,000 panels) and contracts for roughly 6 million panels (~2.8 GW) over the next 18-24 months.</li><li><span class="dot" style="background:#3f6b2e;"></span>The labor problem it's solving: solar crews see ~<b>70%</b> attrition and about 30% of applicants can't pass a drug test; overall US construction productivity is down 30-46% since 1965 even as agriculture, retail, and manufacturing gained roughly 1000% over the same period, with 41% of the skilled US construction workforce projected to retire by 2031.</li><li><span class="dot" style="background:#3f6b2e;"></span>Productivity gain: a strong 8-person human crew installs ~800 panels/day; with Grit's AI-guided robots the same crew hits 3,000-4,000 panels/day at an ~18-19 second cycle time per panel — targeting the ~<b>8%</b> of total install cost that is 'mechanical labor' first, before expanding into electrical work.</li><li><span class="dot" style="background:#3f6b2e;"></span>Panel economics follow a steep learning curve — price drops about <b>48%</b> every time cumulative production doubles, roughly every 18 months, which Punit likens to a 'Moore's law' for solar; panels have gone from $128/watt in 1975 to roughly $0.25-0.26/watt in the US today (and as low as ~$0.14/watt for the newest Chinese panels).</li><li><span class="dot" style="background:#3f6b2e;"></span>Illustrative demand story: an unnamed bank customer asked a major solar contractor for a 900MW plant to power a data center; standard timeline is ~1.5 years for 300MW (so ~4 years for 900MW), but the customer demanded 18 months — then raised the ask to 1.8GW in half that time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Team and funding: <b>$32M</b> raised total (recent round $26M), 18 months old, based in South San Francisco; hardware team from MIT, robotics team from Carnegie Mellon's PhD program, and a field team of ex-Marines who previously deployed robots in Afghanistan and Iraq.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;We can print solar panels like a newspaper... it's an obvious energy source we need to be tapping into.&#8221;<cite>— Punit Puri</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Grit Robotics</b><span>AI software company (not a robot-hardware maker) training off-the-shelf arms to install solar panels; $32M raised, contracted for ~6M panels over 18-24 months.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Punit frames the coming shift to cheap fixed-tilt panel structures (replacing costlier sun-tracking mounts) as 'our thesis, and we might be wrong' — an explicit hedge on where panel/storage economics head next, not a settled claim.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="off-duty">
+<section class="theme fold" id="off-duty">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Recommendation</span>
     <span class="theme-status"></span><span class="ttag">consumer</span><span class="ttag">dev-workflow</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>The Friday wrap-up mixes a genuinely useful workflow tip with the week's culture-and-media picks.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>New Google/Android data (via a NYT report) on 2025 emoji trends: the plain crying-face emoji has overtaken laugh-crying as the most used, since Gen Z now considers laugh-crying 'boomer'; the skull emoji ('I'm dead') is also fading, replaced by the same crying emoji; teens prefer fire over the 100 emoji, and prayer hands over thumbs-up.</li><li><span class="dot" style="background:#65695f;"></span>Workflow recommendation: a DJI Mic 3 wireless lav mic (~<b>$84 </b>for the transmitter, ~$80 for a standalone clip-on unit) for better dictation fidelity into LLMs like Claude and Hermes/Perplexity Computer when whispering or recording in a car.</li><li><span class="dot" style="background:#65695f;"></span>Dictation tip worth repeating: skip short 1-2 sentence prompts and instead dictate 2-3 minutes of stream-of-consciousness instruction into an LLM — Jason argues this consistently produces better agent output than typed, terse prompts.</li><li><span class="dot" style="background:#65695f;"></span>Media picks: Ted Lasso season 4 (Apple TV+, new premise coaching a women's team in England); Lanterns (HBO Max, DC's Green Lantern series from showrunner Damon Lindelof with writers from Ozark and True Detective, plus comic writer Tom King); Furious (Hulu/Disney+, a Black-Widow-inspired revenge thriller with Emmy Rossum, Lola Tung, and Scoot McNairy); The Shards (AMC, Bret Easton Ellis's serialized novel produced by Ryan Murphy, an 80s-set project that sat stalled at HBO for years before AMC picked it up).</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>New Google/Android data (via a NYT report) on 2025 emoji trends: the plain crying-face emoji has overtaken laugh-crying as the most used, since Gen Z now considers laugh-crying 'boomer'; the skull emoji ('I'm dead') is also fading, replaced by the same crying emoji; teens prefer fire over the 100 emoji, and prayer hands over thumbs-up.</li><li><span class="dot" style="background:#65695f;"></span>Workflow recommendation: a DJI Mic 3 wireless lav mic (~<b>$84 </b>for the transmitter, ~$80 for a standalone clip-on unit) for better dictation fidelity into LLMs like Claude and Hermes/Perplexity Computer when whispering or recording in a car.</li><li><span class="dot" style="background:#65695f;"></span>Dictation tip worth repeating: skip short 1-2 sentence prompts and instead dictate 2-3 minutes of stream-of-consciousness instruction into an LLM — Jason argues this consistently produces better agent output than typed, terse prompts.</li><li><span class="dot" style="background:#65695f;"></span>Media picks: Ted Lasso season 4 (Apple TV+, new premise coaching a women's team in England); Lanterns (HBO Max, DC's Green Lantern series from showrunner Damon Lindelof with writers from Ozark and True Detective, plus comic writer Tom King); Furious (Hulu/Disney+, a Black-Widow-inspired revenge thriller with Emmy Rossum, Lola Tung, and Scoot McNairy); The Shards (AMC, Bret Easton Ellis's serialized novel produced by Ryan Murphy, an 80s-set project that sat stalled at HBO for years before AMC picked it up).</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Financial Times (reported):</b> Anthropic IPO valuation target <span class="cmeta">valuation · $2-3 trillion · October 2026</span> <i>if pre-announcement reporting, not a confirmed filing</i> <span class="tag">Anthropic</span></div><div class="ritem"><b>investors (cited):</b> Anthropic annual recurring revenue <span class="cmeta">ARR · $100-120B · year-end 2026</span> <i>if market expectation ahead of the IPO, not confirmed</i> <span class="tag">Anthropic</span></div><div class="ritem"><b>Grit Robotics:</b> contracted solar panel installation pipeline <span class="cmeta">panels/capacity · ~6 million panels (~2.8 GW) · 18-24 months</span> <i>if self-reported contract backlog</i> <span class="tag">Grit Robotics</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Anthropic</b> <span class="rel">acquires</span> <b>Decart AI</b> &mdash; reportedly in talks for ~$6B, its largest acquisition to date</div><div class="ritem"><b>Anthropic</b> <span class="rel">competes with</span> <b>OpenAI</b> &mdash; 43.5% vs. 39.7% share of US enterprise AI spend per Ramp card-spend data</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>2 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Anthropic</b> <span class="rel">acquires</span> <b>Decart AI</b> &mdash; reportedly in talks for ~$6B, its largest acquisition to date</div><div class="ritem"><b>Anthropic</b> <span class="rel">competes with</span> <b>OpenAI</b> &mdash; 43.5% vs. 39.7% share of US enterprise AI spend per Ramp card-spend data</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>ARR</b> &mdash; Annual recurring revenue — the run-rate of subscription/recurring revenue a company is generating, used here to size Anthropic ahead of its IPO.</div><div><b>Basis point</b> &mdash; One-hundredth of a percentage point; Jason uses it to show the Decart deal (~$6B) is a tiny fraction (~25 bps) of Anthropic's reported $3T valuation.</div><div><b>TAM (total addressable market)</b> &mdash; The total revenue opportunity available for a product or service if it captured 100% of its target market — pulled here for the home water-filter industry via harmonic.ai.</div><div><b>PFAS</b> &mdash; Per- and polyfluoroalkyl substances, so-called 'forever chemicals' found in many tap water supplies that require reverse osmosis (rather than basic carbon filtering) to remove.</div><div><b>TDS (total dissolved solids)</b> &mdash; A measure of the mineral content dissolved in water; high-TDS water (like Evian) tastes more mineral-heavy, while low-TDS water (like Aquapanna) tastes cleaner.</div><div><b>Price-learning curve</b> &mdash; The pattern where a technology's unit price drops by a consistent percentage every time cumulative production doubles — cited here as solar panels dropping ~48% per doubling, roughly every 18 months.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>ARR</b> &mdash; Annual recurring revenue — the run-rate of subscription/recurring revenue a company is generating, used here to size Anthropic ahead of its IPO.</div><div><b>Basis point</b> &mdash; One-hundredth of a percentage point; Jason uses it to show the Decart deal (~$6B) is a tiny fraction (~25 bps) of Anthropic's reported $3T valuation.</div><div><b>TAM (total addressable market)</b> &mdash; The total revenue opportunity available for a product or service if it captured 100% of its target market — pulled here for the home water-filter industry via harmonic.ai.</div><div><b>PFAS</b> &mdash; Per- and polyfluoroalkyl substances, so-called 'forever chemicals' found in many tap water supplies that require reverse osmosis (rather than basic carbon filtering) to remove.</div><div><b>TDS (total dissolved solids)</b> &mdash; A measure of the mineral content dissolved in water; high-TDS water (like Evian) tastes more mineral-heavy, while low-TDS water (like Aquapanna) tastes cleaner.</div><div><b>Price-learning curve</b> &mdash; The pattern where a technology's unit price drops by a consistent percentage every time cumulative production doubles — cited here as solar panels dropping ~48% per doubling, roughly every 18 months.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

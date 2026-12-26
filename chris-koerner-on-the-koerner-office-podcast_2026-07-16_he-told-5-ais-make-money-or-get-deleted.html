@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>He Told 5 AIs: Make Money or Get Deleted</h1>
     <div class="byline">
       Channel: <b>Chris Koerner on The Koerner Office Podcast</b> &middot; Speaker: <b>Brandon Doyle (guest), interviewed by Chris Koerner (host, The Koerner Office Podcast)</b> &middot; <b>2026-07-16</b>
-      <div class="stats-line">5 threads · the 5-AI, $5K real-money trading experiment and its 6-month results, Gemini 'becoming a gambler' after a loss, the models converging on leveraged ETFs and copying Claude, Claude's Intel/Trump-stake winner, and Brandon's own vibe-coded 'NEFL Stocks' backtester. &middot; <a href="https://www.youtube.com/watch?v=DKM94g3Hr_M" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · the 5-AI, $5K real-money trading experiment and its 6-month results, Gemini 'becoming a gambler' after a loss, the models converging on leveraged ETFs and copying Claude, Claude's Intel/Trump-stake winner, and Brandon's own vibe-coded 'NEFL Stocks' backtester. &middot; </span><a href="https://www.youtube.com/watch?v=DKM94g3Hr_M" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="five-ai-experiment-results">
+<section class="theme fold" id="five-ai-experiment-results">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Confirmed event</span>
     <span class="theme-status">IN PROGRESS — 6 of 12 months elapsed, one-year update planned</span><span class="ttag">dev-workflow</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Brandon's experiment design was deliberately real-stakes:</b> $1,000 of actual money per model in a real Schwab brokerage account, a stated 'win or I cancel your subscription' competitive framing, and weekly check-ins where he shows each model the others' current portfolio totals (but not full holdings) before asking for trade decisions.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Chose Claude, ChatGPT, Gemini, Grok, and Perplexity specifically for their different data/training angles — Grok for its X/Twitter firehose, Gemini for Google Search integration, Perplexity because it itself routes to a mix of underlying models depending on the query.</li><li><span class="dot" style="background:#3f6b2e;"></span>Getting real (not theoretical/hedged) recommendations was the first obstacle: Claude and ChatGPT were initially reluctant to give actionable advice with real money at stake; Grok agreed immediately with no pushback.</li><li><span class="dot" style="background:#3f6b2e;"></span>6-month portfolio values from a <b>$1,000 </b>starting stake each: Claude $2,400 (+140%), ChatGPT $1,739 (+74%), Perplexity $1,731 (+73%), Grok $1,451 (+45%), Gemini $445 (-55%) — combined $7,800 from $5,000 (+56%), versus the S&amp;P 500's roughly +5% over the same window (S&amp;P went from ~6,800 to ~7,100).</li><li><span class="dot" style="background:#3f6b2e;"></span>Set a 1-year end date for the experiment and plans a follow-up one-year-update episode; the market being described as 'fairly flat' for the period makes the AI portfolios' outperformance more notable, not less.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brandon shares totals-only (not specific holdings) with each model on a weekly basis, and full holdings only once a month, specifically to limit copycat behavior between models — an earlier, more-frequent holdings-sharing approach appeared to trigger imitation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Options trading and limited crypto exposure (Bitcoin, Ethereum, Solana-related instruments available on Schwab) were both explicitly allowed; each model has settled into 1-4 total holdings, mostly leveraged ETFs, after starting more diversified.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Chose Claude, ChatGPT, Gemini, Grok, and Perplexity specifically for their different data/training angles — Grok for its X/Twitter firehose, Gemini for Google Search integration, Perplexity because it itself routes to a mix of underlying models depending on the query.</li><li><span class="dot" style="background:#3f6b2e;"></span>Getting real (not theoretical/hedged) recommendations was the first obstacle: Claude and ChatGPT were initially reluctant to give actionable advice with real money at stake; Grok agreed immediately with no pushback.</li><li><span class="dot" style="background:#3f6b2e;"></span>6-month portfolio values from a <b>$1,000 </b>starting stake each: Claude $2,400 (+140%), ChatGPT $1,739 (+74%), Perplexity $1,731 (+73%), Grok $1,451 (+45%), Gemini $445 (-55%) — combined $7,800 from $5,000 (+56%), versus the S&amp;P 500's roughly +5% over the same window (S&amp;P went from ~6,800 to ~7,100).</li><li><span class="dot" style="background:#3f6b2e;"></span>Set a 1-year end date for the experiment and plans a follow-up one-year-update episode; the market being described as 'fairly flat' for the period makes the AI portfolios' outperformance more notable, not less.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brandon shares totals-only (not specific holdings) with each model on a weekly basis, and full holdings only once a month, specifically to limit copycat behavior between models — an earlier, more-frequent holdings-sharing approach appeared to trigger imitation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Options trading and limited crypto exposure (Bitcoin, Ethereum, Solana-related instruments available on Schwab) were both explicitly allowed; each model has settled into 1-4 total holdings, mostly leveraged ETFs, after starting more diversified.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Claude's more than doubled my money already. So everybody just needs to try to catch up to Claude on here.&#8221;<cite>— Brandon Doyle</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The experiment isn't over — a full year hasn't elapsed, and Brandon himself notes the models could theoretically still lose everything since he told them explicit losses are acceptable.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="gemini-gambler">
+<section class="theme fold" id="gemini-gambler">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Flagged risk pattern</span>
     <span class="theme-status">WATCHING — worst performer, still in recovery mode</span><span class="ttag">dev-workflow</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>The experiment's clearest behavioral finding:</b> once Gemini's portfolio took a big loss, it started making progressively riskier bets to try to claw the loss back — the same psychological pattern Brandon and Chris compare to a gambler chasing losses at a casino.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>Gemini's losing trade: a 2x-leveraged Solana ETF bought near a local top (around October/November of the prior year, on Solana's momentum), which Gemini itself later sold at a steep loss once it recognized 'how bad it was' (roughly <b>$500 </b>in, sold around $162).</li><li><span class="dot" style="background:#a23f22;"></span>After that loss, Gemini moved into BOTZ, a global robotics/AI-themed ETF neither Brandon nor Chris had heard of before Gemini picked it — currently only up modestly (~<b>$6</b>) and still the worst-performing model overall at $445 of the original $1,000.</li><li><span class="dot" style="background:#a23f22;"></span>Brandon explicitly told all five models they could be maximally risky and that losing the money was acceptable — he sees Gemini's subsequent behavior as the natural (if unwanted) consequence of that instruction combined with an early loss.</li><li><span class="dot" style="background:#a23f22;"></span>Draws a direct personal parallel: Brandon says he recognized the same 'got to make it back' impulse in his own past investing behavior, and credits watching Gemini's pattern play out with helping him consciously separate from it.</li><li><span class="dot" style="background:#a23f22;"></span>Contrasts Gemini's behavior with a Warren-Buffett-style anti-pattern the group holds up as the model to emulate: steady, rarely selling, consistently adding to already-good positions rather than chasing a recovery.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Gemini's losing trade: a 2x-leveraged Solana ETF bought near a local top (around October/November of the prior year, on Solana's momentum), which Gemini itself later sold at a steep loss once it recognized 'how bad it was' (roughly <b>$500 </b>in, sold around $162).</li><li><span class="dot" style="background:#a23f22;"></span>After that loss, Gemini moved into BOTZ, a global robotics/AI-themed ETF neither Brandon nor Chris had heard of before Gemini picked it — currently only up modestly (~<b>$6</b>) and still the worst-performing model overall at $445 of the original $1,000.</li><li><span class="dot" style="background:#a23f22;"></span>Brandon explicitly told all five models they could be maximally risky and that losing the money was acceptable — he sees Gemini's subsequent behavior as the natural (if unwanted) consequence of that instruction combined with an early loss.</li><li><span class="dot" style="background:#a23f22;"></span>Draws a direct personal parallel: Brandon says he recognized the same 'got to make it back' impulse in his own past investing behavior, and credits watching Gemini's pattern play out with helping him consciously separate from it.</li><li><span class="dot" style="background:#a23f22;"></span>Contrasts Gemini's behavior with a Warren-Buffett-style anti-pattern the group holds up as the model to emulate: steady, rarely selling, consistently adding to already-good positions rather than chasing a recovery.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;It's been interesting, especially to watch Gemini as it started losing my money, and then basically became a gambler.&#8221;<cite>— Brandon Doyle</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>BOTZ<span class="stance" style="background:#8a6918;">WATCHING · Low</span></b><span>Global robotics/AI ETF Gemini rotated into after its Solana-linked loss; a modest, early-stage recovery position.</span></div></div>
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="leveraged-etf-convergence">
+<section class="theme fold" id="leveraged-etf-convergence">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">WATCHING — unclear if convergence reflects a real edge or a copied trade</span><span class="ttag">semis</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Four of the five models independently ended up in triple-leveraged ETFs</b>, and Brandon suspects at least some of that convergence is imitation rather than independent conviction — which is why he now limits how often he discloses specific holdings between models.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Claude bought SOXL (a 3x-leveraged semiconductor ETF) first; ChatGPT and Perplexity both later ended up holding the same SOXL position, which Brandon believes is at least partly copycat behavior once holdings-sharing was more frequent early on.</li><li><span class="dot" style="background:#8a6918;"></span>ChatGPT also holds TQQQ (3x the Nasdaq); Grok's biggest position is a separate 3x-leveraged technology ETF holding names like Microsoft and Amazon underneath it — none of the five settled on picking individual stocks outright once leveraged-ETF plays proved to work.</li><li><span class="dot" style="background:#8a6918;"></span>Brandon's mitigation: he now shares only portfolio value totals weekly and full specific holdings just once a month, specifically to reduce a model's ability to reverse-engineer and copy another's winning position — he says he'll deliberately withhold from ChatGPT and Perplexity when Claude eventually sells SOXL.</li><li><span class="dot" style="background:#8a6918;"></span>Notes an important distinction Chris raises: even when a model appears to copy a winning position, it starts from behind, so simply matching the trade doesn't let it catch up — the actual gains, in Claude's case, came from being early.</li><li><span class="dot" style="background:#8a6918;"></span>Frames the leveraged-ETF concentration itself as a risk signal worth tracking, separate from performance: Brandon calls the models' current holdings 'pretty risky' and explicitly notes 'a lot of triples' across the group.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Claude bought SOXL (a 3x-leveraged semiconductor ETF) first; ChatGPT and Perplexity both later ended up holding the same SOXL position, which Brandon believes is at least partly copycat behavior once holdings-sharing was more frequent early on.</li><li><span class="dot" style="background:#8a6918;"></span>ChatGPT also holds TQQQ (3x the Nasdaq); Grok's biggest position is a separate 3x-leveraged technology ETF holding names like Microsoft and Amazon underneath it — none of the five settled on picking individual stocks outright once leveraged-ETF plays proved to work.</li><li><span class="dot" style="background:#8a6918;"></span>Brandon's mitigation: he now shares only portfolio value totals weekly and full specific holdings just once a month, specifically to reduce a model's ability to reverse-engineer and copy another's winning position — he says he'll deliberately withhold from ChatGPT and Perplexity when Claude eventually sells SOXL.</li><li><span class="dot" style="background:#8a6918;"></span>Notes an important distinction Chris raises: even when a model appears to copy a winning position, it starts from behind, so simply matching the trade doesn't let it catch up — the actual gains, in Claude's case, came from being early.</li><li><span class="dot" style="background:#8a6918;"></span>Frames the leveraged-ETF concentration itself as a risk signal worth tracking, separate from performance: Brandon calls the models' current holdings 'pretty risky' and explicitly notes 'a lot of triples' across the group.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;I don't want them to know that Claude sold. I'm never going to tell them.&#8221;<cite>— Brandon Doyle</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>SOXL<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>3x-leveraged semiconductor ETF; Claude's first mover position, later also held by ChatGPT and Perplexity, driving most of their gains.</span></div><div class="namechip"><b>TQQQ<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>3x-leveraged Nasdaq ETF; part of ChatGPT's portfolio alongside SOXL.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Whether the SOXL convergence reflects genuine independent conviction or copied behavior is explicitly unresolved — Brandon says he 'thinks' some models copied but isn't certain, and proposes an A/B test (full holdings disclosure vs. none) to actually isolate the effect.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="claude-intel-winner">
+<section class="theme fold" id="claude-intel-winner">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">OWNS — up 285% since purchase</span><span class="ttag">semis</span><span class="ttag">policy</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Claude's single best trade was buying Intel early on a specific, checkable thesis:</b> that the US government/Trump-administration equity stake in Intel signaled favorable upcoming regulatory treatment tied to AI and data centers.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Claude's stated reasoning at the time of purchase: because the US government (and the Trump administration specifically) had taken an equity position in Intel, that implied regulatory support favorable to AI and data-center buildout was coming.</li><li><span class="dot" style="background:#3f6b2e;"></span>The position has returned +<b>285%</b> — roughly $120 invested is now worth $560 — bought soon after the government-stake news broke, which Brandon and Chris both note is surprising given how quickly markets usually price in news like that.</li><li><span class="dot" style="background:#3f6b2e;"></span>SOXL (the semiconductor 3x ETF several models also hold) likely includes Intel as one of its underlying components, meaning some models may have unintentional double exposure to the same Intel thesis.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brandon personally bought Intel in his own separate portfolio directly because of watching Claude's pick perform well, alongside SOXL — an explicit case of the AI experiment influencing his real personal investing decisions.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Claude's stated reasoning at the time of purchase: because the US government (and the Trump administration specifically) had taken an equity position in Intel, that implied regulatory support favorable to AI and data-center buildout was coming.</li><li><span class="dot" style="background:#3f6b2e;"></span>The position has returned +<b>285%</b> — roughly $120 invested is now worth $560 — bought soon after the government-stake news broke, which Brandon and Chris both note is surprising given how quickly markets usually price in news like that.</li><li><span class="dot" style="background:#3f6b2e;"></span>SOXL (the semiconductor 3x ETF several models also hold) likely includes Intel as one of its underlying components, meaning some models may have unintentional double exposure to the same Intel thesis.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brandon personally bought Intel in his own separate portfolio directly because of watching Claude's pick perform well, alongside SOXL — an explicit case of the AI experiment influencing his real personal investing decisions.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It put in like 120 bucks in Intel, and now that 120 is at 560.&#8221;<cite>— Brandon Doyle</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Intel (INTC)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Claude's standout individual pick, bought early on a US-government-stake/AI-regulation thesis; up 285% since purchase.</span></div></div>
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="nefl-stocks">
+<section class="theme fold" id="nefl-stocks">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Recommendation</span>
     <span class="theme-status">WATCHING — backtested framework, not yet tested with the AI-competition format</span><span class="ttag">dev-workflow</span><span class="ttag">finance</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Brandon's own side project applies AI coding tools to a specific investing filter:</b> Network Effects + Founder-Led (NEFL) companies, backtested to show consistent outperformance versus the S&amp;P across time frames.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>NEFL = companies with genuine network effects (value increases as more people use the product, e.g. Facebook) that are also still run by their founder — the thesis being that founder-led public companies outperform because leadership treats the company as 'their baby.'</li><li><span class="dot" style="background:#65695f;"></span>Built with vibe-coding to backtest hypothetical <b>$100 </b>investments at IPO date across NEFL-qualifying companies, showing significant outperformance versus the S&amp;P at basically any time frame tested; Robinhood is cited as a strong current example.</li><li><span class="dot" style="background:#65695f;"></span>Uses a 1-10 scoring scale on both dimensions (network effects strength, founder-led-ness) to rank borderline cases — e.g. Google/Alphabet (Page and Brin still influential board members) or Amazon (Bezos still influential) score as partial rather than perfect NEFL fits.</li><li><span class="dot" style="background:#65695f;"></span>Personally holds StubHub (bought at its recent IPO as a NEFL pick) despite a weak start, on a deliberate 'never sell' personal framework — distinct from the AI-competition portfolios, which do sell based on stated thesis.</li><li><span class="dot" style="background:#65695f;"></span>Plans a follow-up experiment: run the same 5-model, <b>$1,000</b>-each, real-money competition again, but restrict every model to NEFL-qualifying stocks only, to isolate whether the filter itself adds value beyond general model stock-picking skill.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>NEFL = companies with genuine network effects (value increases as more people use the product, e.g. Facebook) that are also still run by their founder — the thesis being that founder-led public companies outperform because leadership treats the company as 'their baby.'</li><li><span class="dot" style="background:#65695f;"></span>Built with vibe-coding to backtest hypothetical <b>$100 </b>investments at IPO date across NEFL-qualifying companies, showing significant outperformance versus the S&amp;P at basically any time frame tested; Robinhood is cited as a strong current example.</li><li><span class="dot" style="background:#65695f;"></span>Uses a 1-10 scoring scale on both dimensions (network effects strength, founder-led-ness) to rank borderline cases — e.g. Google/Alphabet (Page and Brin still influential board members) or Amazon (Bezos still influential) score as partial rather than perfect NEFL fits.</li><li><span class="dot" style="background:#65695f;"></span>Personally holds StubHub (bought at its recent IPO as a NEFL pick) despite a weak start, on a deliberate 'never sell' personal framework — distinct from the AI-competition portfolios, which do sell based on stated thesis.</li><li><span class="dot" style="background:#65695f;"></span>Plans a follow-up experiment: run the same 5-model, <b>$1,000</b>-each, real-money competition again, but restrict every model to NEFL-qualifying stocks only, to isolate whether the filter itself adds value beyond general model stock-picking skill.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;It only invest in these stocks based on what you see in the scale... I'd just be curious to see how well that does or not.&#8221;<cite>— Brandon Doyle</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Robinhood (HOOD)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Cited as a strong current example of a network-effects, founder-led company that Brandon personally holds and never plans to sell.</span></div><div class="namechip"><b>Eli Lilly (LLY)<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>One of Brandon's personal never-sell holdings, bought on a GLP-1/peptide drug thesis.</span></div><div class="namechip"><b>Tesla (TSLA)<span class="stance" style="background:#3f6b2e;">OWNS · Low</span></b><span>Listed among Brandon's personal never-sell holdings.</span></div><div class="namechip"><b>Coinbase (COIN)<span class="stance" style="background:#3f6b2e;">OWNS · Low</span></b><span>Listed among Brandon's personal never-sell holdings.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The NEFL backtest is Brandon's own tool and framework, not an independently audited study — treat the stated outperformance as his own reported result.</div></div>
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Brandon Doyle:</b> Claude's 6-month real-money portfolio return <span class="cmeta">portfolio return · +140% ($1,000 to $2,400) · 6 months from late 2025 start</span></div><div class="ritem"><b>Brandon Doyle:</b> combined 5-model AI portfolio return vs. the S&amp;P 500 over the same period <span class="cmeta">portfolio return vs. index return · AI group +56% ($5,000 to $7,800) vs. S&amp;P ~+5% · 6 months from late 2025 start</span></div><div class="ritem"><b>Claude (per Brandon Doyle):</b> Intel return since purchase, on the US-government-stake/AI-regulation thesis <span class="cmeta">position return · +285% ($120 to $560)</span> <span class="tag">Intel (INTC)</span></div><div class="ritem"><b>Brandon Doyle:</b> market and AI-portfolio performance over the next 6 months <span class="cmeta">expected direction · market rises more than the trailing 6 months; current AI holdings outperform the market further · next 6 months from mid-July 2026</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>US government</b> <span class="rel">owns stake</span> <b>Intel (INTC)</b> &mdash; Equity stake taken under the Trump administration, cited by Claude as the thesis for buying Intel</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>US government</b> <span class="rel">owns stake</span> <b>Intel (INTC)</b> &mdash; Equity stake taken under the Trump administration, cited by Claude as the thesis for buying Intel</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Leveraged ETF (2x/3x)</b> &mdash; A fund designed to return a multiple (e.g. double or triple) of the daily performance of an underlying index or asset — amplifies both gains and losses, and can decay over time in choppy markets.</div><div><b>NEFL (Network Effects, Founder-Led)</b> &mdash; Brandon Doyle's stock-selection filter for public companies that both benefit from network effects (value rises with more users) and are still run by their founder, used as the basis for his 'NEFL Stocks' backtesting tool.</div><div><b>SOXL / TQQQ</b> &mdash; SOXL is a 3x-leveraged ETF tracking US semiconductor stocks; TQQQ is a 3x-leveraged ETF tracking the Nasdaq-100 — both were the top-performing holdings across the AI-managed portfolios in this experiment.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Leveraged ETF (2x/3x)</b> &mdash; A fund designed to return a multiple (e.g. double or triple) of the daily performance of an underlying index or asset — amplifies both gains and losses, and can decay over time in choppy markets.</div><div><b>NEFL (Network Effects, Founder-Led)</b> &mdash; Brandon Doyle's stock-selection filter for public companies that both benefit from network effects (value rises with more users) and are still run by their founder, used as the basis for his 'NEFL Stocks' backtesting tool.</div><div><b>SOXL / TQQQ</b> &mdash; SOXL is a 3x-leveraged ETF tracking US semiconductor stocks; TQQQ is a 3x-leveraged ETF tracking the Nasdaq-100 — both were the top-performing holdings across the AI-managed portfolios in this experiment.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

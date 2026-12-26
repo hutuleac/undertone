@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Cathie Wood &amp; Chamath Make the Call of a LIFETIME!</h1>
     <div class="byline">
       Channel: <b>David Carbutt</b> &middot; Speaker: <b>David Carbutt (narrator); Cathie Wood, Chamath Palihapitiya, David Sacks, Jason Calacanis, David Friedberg, Nikhil Chandhok (clips)</b> &middot; <b>2026-10-03</b>
-      <div class="stats-line">4 threads · AI fear and who is pushing it · labor shortage call · AI as a national race · power grid and nuclear gap &middot; <a href="https://www.youtube.com/watch?v=v6LP047TOqY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">4 threads · AI fear and who is pushing it · labor shortage call · AI as a national race · power grid and nuclear gap &middot; </span><a href="https://www.youtube.com/watch?v=v6LP047TOqY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="fear-narrative">
+<section class="theme fold" id="fear-narrative">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">AMERICAN AI FEAR VS CHINA OPTIMISM</span><span class="ttag">policy</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Chamath says the doom message is scripted and well trafficked; the upside message is not.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Poll read out by Peter Diamandis: <b>80%</b> of Americans fear AI, 73% say no data center in their backyard (more than say no to a nuclear reactor); ~80% pro-AI in China.</li><li><span class="dot" style="background:#8a6918;"></span>Jason Calacanis met Delta flight attendants who said they were relieved to be retiring before AI took their jobs.</li><li><span class="dot" style="background:#8a6918;"></span>Chamath: well-known figures are "deployed with very tightly scripted talking points that all point to doomerism"; the positive side is "not as organized".</li><li><span class="dot" style="background:#8a6918;"></span>Chamath names the sources of the talking points: Dario Amodei (entry-level office jobs warning) and Elon Musk ("you're not going to need to have a job").</li><li><span class="dot" style="background:#8a6918;"></span>David Friedberg: the people behind the talking points want tighter rules and control over who builds AI, which tends to favor the biggest companies.</li><li><span class="dot" style="background:#8a6918;"></span>Nikhil Chandhok (Circle): AI must make housing cheaper, education better and healthcare more accessible; housing alone is about a third of household spending.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Poll read out by Peter Diamandis: <b>80%</b> of Americans fear AI, 73% say no data center in their backyard (more than say no to a nuclear reactor); ~80% pro-AI in China.</li><li><span class="dot" style="background:#8a6918;"></span>Jason Calacanis met Delta flight attendants who said they were relieved to be retiring before AI took their jobs.</li><li><span class="dot" style="background:#8a6918;"></span>Chamath: well-known figures are "deployed with very tightly scripted talking points that all point to doomerism"; the positive side is "not as organized".</li><li><span class="dot" style="background:#8a6918;"></span>Chamath names the sources of the talking points: Dario Amodei (entry-level office jobs warning) and Elon Musk ("you're not going to need to have a job").</li><li><span class="dot" style="background:#8a6918;"></span>David Friedberg: the people behind the talking points want tighter rules and control over who builds AI, which tends to favor the biggest companies.</li><li><span class="dot" style="background:#8a6918;"></span>Nikhil Chandhok (Circle): AI must make housing cheaper, education better and healthcare more accessible; housing alone is about a third of household spending.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;We are not as organized as they are.&#8221;<cite>— Chamath Palihapitiya</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Dario Amodei's warning on entry-level jobs cited as a source of the fear.</span></div><div class="namechip"><b>Circle (CRCL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Nikhil Chandhok's three things AI must fix to win public support.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Friedberg's regulatory-capture point and Chamath's "organized doom" framing come from All-In hosts who are AI investors or advisers; Dario Amodei runs Anthropic, one of the labs the doom talking points are attributed to.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="labor-shortage">
+<section class="theme fold" id="labor-shortage">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">CATHIE WOOD CALL</span><span class="ttag">macro-rates</span><span class="ttag">ai-infra</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">She says job-loss data is not showing up beyond entry level and expects labor shortages in a few years.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Cathie calls the job-loss coverage the "Crisis News Network"; the numbers don't support it, except maybe at entry level.</li><li><span class="dot" style="background:#3f6b2e;"></span>Her logic: AI raises each business's productivity and ROI, so firms want to do more and hire more.</li><li><span class="dot" style="background:#3f6b2e;"></span>"ROI on one person managing a bunch of AI" is far greater than one person working alone.</li><li><span class="dot" style="background:#3f6b2e;"></span>She concedes entry-level roles are where it could hurt first.</li><li><span class="dot" style="background:#3f6b2e;"></span>Rates: she says interest rates rise if growth picks up and should, "that's the market working"; narrator: faster growth means more borrowing demand.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Cathie calls the job-loss coverage the "Crisis News Network"; the numbers don't support it, except maybe at entry level.</li><li><span class="dot" style="background:#3f6b2e;"></span>Her logic: AI raises each business's productivity and ROI, so firms want to do more and hire more.</li><li><span class="dot" style="background:#3f6b2e;"></span>"ROI on one person managing a bunch of AI" is far greater than one person working alone.</li><li><span class="dot" style="background:#3f6b2e;"></span>She concedes entry-level roles are where it could hurt first.</li><li><span class="dot" style="background:#3f6b2e;"></span>Rates: she says interest rates rise if growth picks up and should, "that's the market working"; narrator: faster growth means more borrowing demand.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I actually think we're going to end up with labor shortages and that's what we should go out talking about.&#8221;<cite>— Cathie Wood</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>ARK Invest<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · a few years</span></b><span>Cathie Wood's firm; thesis framed as investing in the singularity by Diamandis.</span></div></div>
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="race-to-win">
+<section class="theme fold" id="race-to-win">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Strong view</span>
     <span class="theme-status">WHITE HOUSE AI LUNCH, SEPT 29</span><span class="ttag">geopolitics</span><span class="ttag">ai-infra</span><span class="ttag">policy</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Once Trump said "whoever wins superintelligence wins", data centers became a national-security issue.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Chamath was at the White House AI lunch that Sacks helped organize; Trump opened with that line, repeated it, then stopped talking.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sacks framed AI as bigger than the industrial revolution (railroads, canals, electrical grid combined) per a Wall Street Journal piece.</li><li><span class="dot" style="background:#3f6b2e;"></span>All-In host analogy: blocking a data center is like blocking tanks being built in WWII.</li><li><span class="dot" style="background:#3f6b2e;"></span>Six leading AI companies signed a voluntary White House accord on superintelligence: safety checks and outside auditors; not a law.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sacks: the US needs more compute than its adversaries, and the "anti-data center crusade" puts it at a severe disadvantage.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sacks says data centers already serve email, banking and video; fix privacy by law, don't ban data centers.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Chamath was at the White House AI lunch that Sacks helped organize; Trump opened with that line, repeated it, then stopped talking.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sacks framed AI as bigger than the industrial revolution (railroads, canals, electrical grid combined) per a Wall Street Journal piece.</li><li><span class="dot" style="background:#3f6b2e;"></span>All-In host analogy: blocking a data center is like blocking tanks being built in WWII.</li><li><span class="dot" style="background:#3f6b2e;"></span>Six leading AI companies signed a voluntary White House accord on superintelligence: safety checks and outside auditors; not a law.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sacks: the US needs more compute than its adversaries, and the "anti-data center crusade" puts it at a severe disadvantage.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sacks says data centers already serve email, banking and video; fix privacy by law, don't ban data centers.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Whoever wins superintelligence wins.&#8221;<cite>— Donald Trump (as relayed by Chamath Palihapitiya)</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Sacks served as the White House AI adviser and co-hosts All-In with Chamath, both of whom invest in AI and compute exposure.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="power-gap">
+<section class="theme fold" id="power-gap">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">POWER, NUCLEAR AND DATA-CENTER FUNDING</span><span class="ttag">energy</span><span class="ttag">ai-infra</span><span class="ttag">geopolitics</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">China doubles its grid every decade while US power output has been nearly flat for 25 years.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Sacks: China doubling its grid every decade; US flat about 25 years. US doubled every decade until the 1970s.</li><li><span class="dot" style="background:#8a6918;"></span>Narrator figures: China more than doubled capacity in a decade; US output up only ~<b>16%</b> in 25 years; one large AI data center uses as much power as a small city.</li><li><span class="dot" style="background:#8a6918;"></span>Beneficiaries beyond chips: power plants, grid equipment and cooling.</li><li><span class="dot" style="background:#8a6918;"></span>Cathie: without the nuclear shutdown and regulation, US electricity prices would be <b>50%</b> of today's.</li><li><span class="dot" style="background:#8a6918;"></span>Microsoft signed a 20-year power deal with a Three Mile Island reactor due to restart in 2027; Meta and Oracle borrowed tens of billions in bonds for data centers.</li><li><span class="dot" style="background:#8a6918;"></span>Cathie: <b>90%</b> of corporate bonds funding data centers are US; the rest of the world has the fear without the animal spirits.</li><li><span class="dot" style="background:#8a6918;"></span>Sacks: the race is not won only by cheapest compute, but it is a huge advantage.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Sacks: China doubling its grid every decade; US flat about 25 years. US doubled every decade until the 1970s.</li><li><span class="dot" style="background:#8a6918;"></span>Narrator figures: China more than doubled capacity in a decade; US output up only ~<b>16%</b> in 25 years; one large AI data center uses as much power as a small city.</li><li><span class="dot" style="background:#8a6918;"></span>Beneficiaries beyond chips: power plants, grid equipment and cooling.</li><li><span class="dot" style="background:#8a6918;"></span>Cathie: without the nuclear shutdown and regulation, US electricity prices would be <b>50%</b> of today's.</li><li><span class="dot" style="background:#8a6918;"></span>Microsoft signed a 20-year power deal with a Three Mile Island reactor due to restart in 2027; Meta and Oracle borrowed tens of billions in bonds for data centers.</li><li><span class="dot" style="background:#8a6918;"></span>Cathie: <b>90%</b> of corporate bonds funding data centers are US; the rest of the world has the fear without the animal spirits.</li><li><span class="dot" style="background:#8a6918;"></span>Sacks: the race is not won only by cheapest compute, but it is a huge advantage.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Regulation is a menace.&#8221;<cite>— Cathie Wood</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Microsoft (MSFT)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>20-year Three Mile Island power deal for data centers, restart due 2027.</span></div><div class="namechip"><b>Meta (META)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Borrowed tens of billions via bonds for data centers.</span></div><div class="namechip"><b>Oracle (ORCL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Borrowed tens of billions via bonds for data centers.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Narrator: sees the fear as real but demand also real, and expects the build-out to pay off; the Three Mile Island reactor's operator is not named in the video.</div></div>
@@ -256,10 +293,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Cathie Wood:</b> America ends up with labor shortages rather than job shortages as AI raises business productivity <span class="cmeta">US labor market · labor shortage · in a few years</span> <span class="tag">ARK Invest</span></div><div class="ritem"><b>Cathie Wood:</b> US electricity prices would be 50% of today's without the nuclear regulation of past decades <span class="cmeta">US electricity price · 50% of current</span> <i>if had nuclear not been regulated</i></div><div class="ritem"><b>Microsoft (cited by narrator):</b> Three Mile Island reactor restarts to power Microsoft data centers <span class="cmeta">reactor restart · restart · 2027</span> <span class="tag">Microsoft (MSFT)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">customer of</span> <b>Three Mile Island reactor</b> &mdash; 20-year power purchase for data centers</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>1 tie</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">customer of</span> <b>Three Mile Island reactor</b> &mdash; 20-year power purchase for data centers</div></div></div>
     </section>
 
     <section class="sec">
@@ -268,12 +306,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Moonshots Live (Peter Diamandis), All-In podcast, Wall Street Journal (Sacks quote on industrial revolution comparison). <span class="tag">Sources</span></div></div></div><div class="irow"><div class="ic">🧠</div><div><div class="title">Narrator: Keynes's 'animal spirits' means economic confidence; Cathie says US still has plenty while the rest of the world shows fear. <span class="tag">Markets</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Compute</b> &mdash; The computing power inside data centers that runs and trains AI models.</div><div><b>Animal spirits</b> &mdash; Keynes's term for the confidence that drives investment and risk-taking.</div><div><b>Crisis News Network</b> &mdash; Cathie Wood's label for media that dwell on AI job-loss fear.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Compute</b> &mdash; The computing power inside data centers that runs and trains AI models.</div><div><b>Animal spirits</b> &mdash; Keynes's term for the confidence that drives investment and risk-taking.</div><div><b>Crisis News Network</b> &mdash; Cathie Wood's label for media that dwell on AI job-loss fear.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

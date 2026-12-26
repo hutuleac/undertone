@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Tesla-SpaceX Merger CANCELLED - What Will Each Stock Do NEXT?</h1>
     <div class="byline">
       Channel: <b>Jo Bhakdi</b> &middot; Speaker: <b>Jo Bhakdi</b> &middot; <b>2026-12-07</b>
-      <div class="stats-line">4 threads · why the deal died · Tesla's reset price · SpaceX unlock · how the two differ &middot; <a href="https://www.youtube.com/watch?v=wy_cUTHHXQ8" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">4 threads · why the deal died · Tesla's reset price · SpaceX unlock · how the two differ &middot; </span><a href="https://www.youtube.com/watch?v=wy_cUTHHXQ8" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="deal-math">
+<section class="theme fold" id="deal-math">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Deal off</span>
     <span class="theme-status">MERGER TALKS TERMINATED FOR NOW</span><span class="ttag">space</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The acquisition died on relative valuation: SpaceX stock lagged so far behind its business that the price no longer worked.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>It was an acquisition by SpaceX, under which Elon Musk's boosted voting shares would have let him control the combined company easily.</li><li><span class="dot" style="background:#a23f22;"></span>SpaceX is worth <b>$1.79T</b> against a plan of about $3T; Tesla is at $1.6T, nearly on par.</li><li><span class="dot" style="background:#a23f22;"></span>Bhakdi's vote ladder: a one-to-one, <b>$420 </b>or $450 offer fails; Tesla holders need about $500.</li><li><span class="dot" style="background:#a23f22;"></span>SpaceX holders would not accept it: he puts Tesla at <b>$10B</b> of earnings at best next year, with Cybercab scaled, against SpaceX at a $200B run rate or more.</li><li><span class="dot" style="background:#a23f22;"></span>Further hurdles: the largest merger in history, SpaceX's national-security technology and Tesla's heavy China exposure.</li><li><span class="dot" style="background:#a23f22;"></span>Dan Ives, read out on stream, said price was always the issue and Tesla needed to be over <b>$475</b>; Bhakdi agrees.</li><li><span class="dot" style="background:#a23f22;"></span>He sees a possible return to talks mid next year, perhaps after the large SpaceX unlock, but nothing for six to nine months.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>It was an acquisition by SpaceX, under which Elon Musk's boosted voting shares would have let him control the combined company easily.</li><li><span class="dot" style="background:#a23f22;"></span>SpaceX is worth <b>$1.79T</b> against a plan of about $3T; Tesla is at $1.6T, nearly on par.</li><li><span class="dot" style="background:#a23f22;"></span>Bhakdi's vote ladder: a one-to-one, <b>$420 </b>or $450 offer fails; Tesla holders need about $500.</li><li><span class="dot" style="background:#a23f22;"></span>SpaceX holders would not accept it: he puts Tesla at <b>$10B</b> of earnings at best next year, with Cybercab scaled, against SpaceX at a $200B run rate or more.</li><li><span class="dot" style="background:#a23f22;"></span>Further hurdles: the largest merger in history, SpaceX's national-security technology and Tesla's heavy China exposure.</li><li><span class="dot" style="background:#a23f22;"></span>Dan Ives, read out on stream, said price was always the issue and Tesla needed to be over <b>$475</b>; Bhakdi agrees.</li><li><span class="dot" style="background:#a23f22;"></span>He sees a possible return to talks mid next year, perhaps after the large SpaceX unlock, but nothing for six to nine months.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;I really do think it was the valuation that destroyed the merger. It was just not making sense mathematically.&#8221;<cite>— Jo Bhakdi</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Bhakdi is long both Tesla and SpaceX.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="tesla-price">
+<section class="theme fold" id="tesla-price">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Recovery call</span>
     <span class="theme-status">DOWN ~9% PRE-MARKET</span><span class="ttag">consumer</span><span class="ttag">robotics</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The sell-off overshoots the merger premium that was in the stock, in his view.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Tesla sat around <b>$378</b>-380 before the merger rally, which he dates from November 25; he puts the premium at about $20 on a $410 price.</li><li><span class="dot" style="background:#8a6918;"></span>He expects Tesla to end the day at <b>$390 </b>or climb back there quickly, not necessarily to $410.</li><li><span class="dot" style="background:#8a6918;"></span>His own position took a hit: short puts and vertical spreads under pressure, hedged by long puts at <b>$370 </b>expiring that day.</li><li><span class="dot" style="background:#8a6918;"></span>Cybercab: he had forecast 10,000 by end of December, now expects over a thousand deployed this year and perhaps 10,000 in Q1.</li><li><span class="dot" style="background:#8a6918;"></span>Registrations on screen: 1,224 Cybercabs and 2,300 Robotaxis.</li><li><span class="dot" style="background:#8a6918;"></span>His math: 100,000 Cybercabs or Robotaxis would double Tesla's net earnings, so 10,000 adds about <b>10%</b>; the slope toward 50,000 is what would move the stock.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Tesla sat around <b>$378</b>-380 before the merger rally, which he dates from November 25; he puts the premium at about $20 on a $410 price.</li><li><span class="dot" style="background:#8a6918;"></span>He expects Tesla to end the day at <b>$390 </b>or climb back there quickly, not necessarily to $410.</li><li><span class="dot" style="background:#8a6918;"></span>His own position took a hit: short puts and vertical spreads under pressure, hedged by long puts at <b>$370 </b>expiring that day.</li><li><span class="dot" style="background:#8a6918;"></span>Cybercab: he had forecast 10,000 by end of December, now expects over a thousand deployed this year and perhaps 10,000 in Q1.</li><li><span class="dot" style="background:#8a6918;"></span>Registrations on screen: 1,224 Cybercabs and 2,300 Robotaxis.</li><li><span class="dot" style="background:#8a6918;"></span>His math: 100,000 Cybercabs or Robotaxis would double Tesla's net earnings, so 10,000 adds about <b>10%</b>; the slope toward 50,000 is what would move the stock.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Tesla is in good shape, SpaceX is in very good shape.&#8221;<cite>— Jo Bhakdi</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Tesla (TSLA)<span class="stance" style="background:#3f6b2e;">OWNS · High · days to 2027</span></b><span>Very long; expects a quick recovery to ~$390, then a Cybercab-driven grind higher</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He calls translating robotaxi counts into a stock price hard while market P/E ratios behave this way.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="spacex-unlock">
+<section class="theme fold" id="spacex-unlock">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">800M-SHARE UNLOCK DUE THE NEXT DAY</span><span class="ttag">space</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">He rates SpaceX the more undervalued of the two and expects a run from Wednesday.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The unlock adds 800M shares, <b>18%</b> of float; the October 22-24 one was far larger at 53%.</li><li><span class="dot" style="background:#3f6b2e;"></span>He thinks unlock selling gets priced in days ahead, so does not expect a further drop on the day itself.</li><li><span class="dot" style="background:#3f6b2e;"></span>Catalysts: gigawatt expansion and a Q4 earnings call he expects to be enormous; he thinks the stock goes to <b>$200 </b>quickly.</li><li><span class="dot" style="background:#3f6b2e;"></span>He projects a <b>$300B</b> earnings run rate by the end of next year.</li><li><span class="dot" style="background:#3f6b2e;"></span>With the merger gone, LEAPs make sense again: SpaceX premiums favour long calls, Tesla's favour short puts.</li><li><span class="dot" style="background:#3f6b2e;"></span>He calls the stock's underperformance very unexpected: after the last earnings call he thought it should be at <b>$200, </b>not $130.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The unlock adds 800M shares, <b>18%</b> of float; the October 22-24 one was far larger at 53%.</li><li><span class="dot" style="background:#3f6b2e;"></span>He thinks unlock selling gets priced in days ahead, so does not expect a further drop on the day itself.</li><li><span class="dot" style="background:#3f6b2e;"></span>Catalysts: gigawatt expansion and a Q4 earnings call he expects to be enormous; he thinks the stock goes to <b>$200 </b>quickly.</li><li><span class="dot" style="background:#3f6b2e;"></span>He projects a <b>$300B</b> earnings run rate by the end of next year.</li><li><span class="dot" style="background:#3f6b2e;"></span>With the merger gone, LEAPs make sense again: SpaceX premiums favour long calls, Tesla's favour short puts.</li><li><span class="dot" style="background:#3f6b2e;"></span>He calls the stock's underperformance very unexpected: after the last earnings call he thought it should be at <b>$200, </b>not $130.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;SpaceX is completely failing as a stock compared to its business performance.&#8221;<cite>— Jo Bhakdi</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>SpaceX (SPCX)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High · short term and 2027</span></b><span>Shifting more money in; plans to load up Wednesday</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He holds SpaceX and is adding.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="two-profiles">
+<section class="theme fold" id="two-profiles">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">TWO DIFFERENT BETS</span><span class="ttag">ai-infra</span><span class="ttag">robotics</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Wall Street accepts Tesla's growth stories more readily than SpaceX's compute earnings.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>The market assumes the compute boom ends, so it discounts SpaceX, Micron and Nvidia regardless of earnings; he cites Micron at a forward P/E of about five.</li><li><span class="dot" style="background:#8a6918;"></span>Tesla's Cybercab and Optimus have large addressable markets that investors already accept, so each earnings step earns a richer multiple.</li><li><span class="dot" style="background:#8a6918;"></span>SpaceX is a single-risk bet on compute; he calls launch and Starlink marginal by comparison.</li><li><span class="dot" style="background:#8a6918;"></span>Tesla spreads across cars, FSD, energy, Cybercab and Optimus; he expects rival carmakers, including German and Chinese ones, to struggle over two years.</li><li><span class="dot" style="background:#8a6918;"></span>He thinks Cybercab can drive Tesla up another <b>100%</b> or so as a grind, while a real breakout needs Optimus.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>The market assumes the compute boom ends, so it discounts SpaceX, Micron and Nvidia regardless of earnings; he cites Micron at a forward P/E of about five.</li><li><span class="dot" style="background:#8a6918;"></span>Tesla's Cybercab and Optimus have large addressable markets that investors already accept, so each earnings step earns a richer multiple.</li><li><span class="dot" style="background:#8a6918;"></span>SpaceX is a single-risk bet on compute; he calls launch and Starlink marginal by comparison.</li><li><span class="dot" style="background:#8a6918;"></span>Tesla spreads across cars, FSD, energy, Cybercab and Optimus; he expects rival carmakers, including German and Chinese ones, to struggle over two years.</li><li><span class="dot" style="background:#8a6918;"></span>He thinks Cybercab can drive Tesla up another <b>100%</b> or so as a grind, while a real breakout needs Optimus.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;SpaceX is a singular kind of a one trick pony singular risk bet on compute.&#8221;<cite>— Jo Bhakdi</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Micron (MU)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Example of the market refusing to price AI-driven growth</span></div></div>
       
@@ -259,6 +296,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -268,12 +306,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">₿</div><div><div class="title">Bitcoin is up roughly <b>10%</b> in 24-48 hours; Bhakdi links it partly to Elon Musk telling Tim Pool it will be fine despite the encryption panic <span class="tag">Crypto</span></div></div></div><div class="irow"><div class="ic">🏛</div><div><div class="title">He sees political risk through the roof, citing what happened to Nvidia and Jensen Huang, and calls 2028 a massive risk; two separate companies may be the more anti-fragile setup <span class="tag">Policy</span></div></div></div><div class="irow"><div class="ic">📋</div><div><div class="title">His self-review: bearish on Tesla in Q1 and right, bullish in Q2 and right, bullish in Q3 and very wrong; he endorses Chris Camillo's view to stay in the market without taking risk <span class="tag">Markets</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Share unlock</b> &mdash; The end of a post-listing restriction that lets more shares trade.</div><div><b>LEAPs</b> &mdash; Options with expiries more than a year out.</div><div><b>Short put</b> &mdash; Selling the right to sell, which collects premium and loses if the stock falls sharply.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Share unlock</b> &mdash; The end of a post-listing restriction that lets more shares trade.</div><div><b>LEAPs</b> &mdash; Options with expiries more than a year out.</div><div><b>Short put</b> &mdash; Selling the right to sell, which collects premium and loses if the stock falls sharply.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

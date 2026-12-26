@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy</h1>
     <div class="byline">
       Channel: <b>The Diary Of A CEO</b> &middot; Speaker: <b>Dr. Becky Kennedy (guest), Steven Bartlett (host)</b> &middot; <b>2026-12-24</b>
-      <div class="stats-line">8 threads · happiness vs resilience · feelings outrun skills · a parent's two jobs · teach after the fire · triggers and repair · attachment and adult love · AI as a shortcut · early years and ADHD &middot; <a href="https://www.youtube.com/watch?v=cZsGxbTu6cg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">8 threads · happiness vs resilience · feelings outrun skills · a parent's two jobs · teach after the fire · triggers and repair · attachment and adult love · AI as a shortcut · early years and ADHD &middot; </span><a href="https://www.youtube.com/watch?v=cZsGxbTu6cg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="happiness-vs-resilience">
+<section class="theme fold" id="happiness-vs-resilience">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Counterintuitive take</span>
     <span class="theme-status">HAPPINESS VS RESILIENCE</span><span class="ttag">parenting</span><span class="ttag">mindset</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Resilience is being able to stay with disappointment, jealousy or rejection and still feel okay about yourself.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>The garden:</b> life's experiences are benches, such as not being invited to the birthday party or being the only one in class who can't read chapter books. The adult version is being the one who didn't get promoted.</li><li><span class="dot" style="background:#3f6b2e;"></span>A child rushed to the happy bench every time ends up unable to live in about <b>90%</b> of the garden. She sees anxiety as running away from a feeling. Toxic experiences, such as being hit, are not benches a child should have to handle.</li><li><span class="dot" style="background:#3f6b2e;"></span>Telling a child who can't read yet that they're the best soccer player wires feeling behind to <b>needing to be the best</b> at something else.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The road of confidence:</b> confidence is self-trust, measured by how far you dip after a rejection. Big dreams need it, as with a book idea that four publishers turn down.</li><li><span class="dot" style="background:#3f6b2e;"></span>A parent who calls the coach and threatens him to get a child on the team paves a <b>straight, narrow road</b>, and the child can't cope on any other. She prefers struggle to failure, and adds the word yet.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bartlett's friend Richard was told by his dad to <b>always be happy</b>; Bartlett watched him suppress hard things and saw addictive behaviors follow.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>The garden:</b> life's experiences are benches, such as not being invited to the birthday party or being the only one in class who can't read chapter books. The adult version is being the one who didn't get promoted.</li><li><span class="dot" style="background:#3f6b2e;"></span>A child rushed to the happy bench every time ends up unable to live in about <b>90%</b> of the garden. She sees anxiety as running away from a feeling. Toxic experiences, such as being hit, are not benches a child should have to handle.</li><li><span class="dot" style="background:#3f6b2e;"></span>Telling a child who can't read yet that they're the best soccer player wires feeling behind to <b>needing to be the best</b> at something else.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The road of confidence:</b> confidence is self-trust, measured by how far you dip after a rejection. Big dreams need it, as with a book idea that four publishers turn down.</li><li><span class="dot" style="background:#3f6b2e;"></span>A parent who calls the coach and threatens him to get a child on the team paves a <b>straight, narrow road</b>, and the child can't cope on any other. She prefers struggle to failure, and adds the word yet.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bartlett's friend Richard was told by his dad to <b>always be happy</b>; Bartlett watched him suppress hard things and saw addictive behaviors follow.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Optimizing for happiness in childhood tends to lead to a lot of anxiety and fragility in adulthood.&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="feelings-outrun-skills">
+<section class="theme fold" id="feelings-outrun-skills">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">WHY KIDS ACT OUT</span><span class="ttag">parenting</span><span class="ttag">family</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Children are born good inside, with all the feelings and none of the skills to manage them.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>She trained in the behavioral model of timeouts, praise and stickers, and began to doubt it after having her own kids. Punishing the behavior raises <b>feelings and shame</b>, which makes the gap wider.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Swimming:</b> nobody quits lessons because the child is only blowing bubbles in a training pool. Sending a child to their room teaches jealousy management about as well as it teaches swimming.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The red truck:</b> a four-year-old hits his sister over a toy. If a parent screams, the child's overwhelm gets paired with the parent's, and the next surge is bigger; a calm parent's regulation gets absorbed over time.</li><li><span class="dot" style="background:#3f6b2e;"></span>A consequence arrives <b>after the hit</b>, so it can't change what happened 30 seconds before it. Bartlett compares it to coming home and scolding a dog for a mess it already made.</li><li><span class="dot" style="background:#3f6b2e;"></span>Being curious about a behavior isn't condoning it: someone who keeps <b>spilling water</b> has to ask why before they can stop. The same goes for a 9-year-old who runs exclusive clubs; better to explore power at age 8 than at age 28.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Fear expires.</b> By about 15 a teenager is bigger than you and threats mean nothing, so connection is the only influence left. Bartlett adds a CIA spy's rubric (reward, ideology, coercion, ego), in which coercion works only once.</li><li><span class="dot" style="background:#3f6b2e;"></span>Adults have the same gap: road rage in <b>traffic</b>, or trash-talking a partner to a friend instead of dealing with the hurt.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>She trained in the behavioral model of timeouts, praise and stickers, and began to doubt it after having her own kids. Punishing the behavior raises <b>feelings and shame</b>, which makes the gap wider.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Swimming:</b> nobody quits lessons because the child is only blowing bubbles in a training pool. Sending a child to their room teaches jealousy management about as well as it teaches swimming.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The red truck:</b> a four-year-old hits his sister over a toy. If a parent screams, the child's overwhelm gets paired with the parent's, and the next surge is bigger; a calm parent's regulation gets absorbed over time.</li><li><span class="dot" style="background:#3f6b2e;"></span>A consequence arrives <b>after the hit</b>, so it can't change what happened 30 seconds before it. Bartlett compares it to coming home and scolding a dog for a mess it already made.</li><li><span class="dot" style="background:#3f6b2e;"></span>Being curious about a behavior isn't condoning it: someone who keeps <b>spilling water</b> has to ask why before they can stop. The same goes for a 9-year-old who runs exclusive clubs; better to explore power at age 8 than at age 28.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Fear expires.</b> By about 15 a teenager is bigger than you and threats mean nothing, so connection is the only influence left. Bartlett adds a CIA spy's rubric (reward, ideology, coercion, ego), in which coercion works only once.</li><li><span class="dot" style="background:#3f6b2e;"></span>Adults have the same gap: road rage in <b>traffic</b>, or trash-talking a partner to a friend instead of dealing with the hurt.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;feelings that overpower skills that gap is what manifests in bad behavior.&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="two-jobs">
+<section class="theme fold" id="two-jobs">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">THE JOB DESCRIPTION</span><span class="ttag">parenting</span><span class="ttag">family</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">If your win is a three-year-old calming down, you have handed your job to the three-year-old.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>A boundary is what you will do</b>, and it requires the child to do nothing. Stop jumping on the couch is a request; if you're not off by the time I get there, I'll pick you up and put you on the floor is a boundary.</li><li><span class="dot" style="background:#3f6b2e;"></span>Boundaries can be physical, as when you grab a child running into a New York City street. A <b>threat</b> is done to a child, often out of desperation; a boundary is done for them.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Ending screen time:</b> sit down, put a hand on the child's back and join what they're watching for 5 to 10 seconds before taking the iPad. They will still be upset, and that is fine.</li><li><span class="dot" style="background:#3f6b2e;"></span>Validate in a <b>few words</b>, then stop talking. After about the first five, more words are just more stimulation. Staying quiet looks like doing nothing, but you are regulating yourself.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Three pilots in turbulence:</b> the authoritarian one yells and takes away the snacks, the permissive one opens the cockpit, and the sturdy one says I hear you, I know what I'm doing, and goes back to flying.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Good cop, bad cop</b> splits the two jobs, and the child ends up talking only to the good cop. Done together, they teach a child to have limits and still care about others.</li><li><span class="dot" style="background:#3f6b2e;"></span>Constant exits from discomfort, such as a lollipop or another show, make the <b>plane tantrum</b> worse, because there the exit doesn't exist. Parenting is inconvenient; a screaming child on a flight isn't proof you failed.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>A boundary is what you will do</b>, and it requires the child to do nothing. Stop jumping on the couch is a request; if you're not off by the time I get there, I'll pick you up and put you on the floor is a boundary.</li><li><span class="dot" style="background:#3f6b2e;"></span>Boundaries can be physical, as when you grab a child running into a New York City street. A <b>threat</b> is done to a child, often out of desperation; a boundary is done for them.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Ending screen time:</b> sit down, put a hand on the child's back and join what they're watching for 5 to 10 seconds before taking the iPad. They will still be upset, and that is fine.</li><li><span class="dot" style="background:#3f6b2e;"></span>Validate in a <b>few words</b>, then stop talking. After about the first five, more words are just more stimulation. Staying quiet looks like doing nothing, but you are regulating yourself.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Three pilots in turbulence:</b> the authoritarian one yells and takes away the snacks, the permissive one opens the cockpit, and the sturdy one says I hear you, I know what I'm doing, and goes back to flying.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Good cop, bad cop</b> splits the two jobs, and the child ends up talking only to the good cop. Done together, they teach a child to have limits and still care about others.</li><li><span class="dot" style="background:#3f6b2e;"></span>Constant exits from discomfort, such as a lollipop or another show, make the <b>plane tantrum</b> worse, because there the exit doesn't exist. Parenting is inconvenient; a screaming child on a flight isn't proof you failed.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;boundaries are what you tell your kid you will do and they require a kid to do nothing.&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="teach-after-the-fire">
+<section class="theme fold" id="teach-after-the-fire">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">WHAT TO DO IN THE MOMENT</span><span class="ttag">parenting</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">An upset child can't take in a lesson, because the part of the brain that handles logic is offline.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>A parent's own loss of control is <b>fuel</b>. You can't put the child's fire out, so not adding to it counts as a win.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The 45-second rule, role-played:</b> Bartlett plays a boy cut from the football team. She listens, shares her own soccer rejection, gives him 45 more seconds of complaints, then moves them on to pizza.</li><li><span class="dot" style="background:#3f6b2e;"></span>In the same scene she allows every feeling and <b>blocks the bad ideas</b>: popping the school's footballs, jumping near the glass table, spreading a rumor about the coach's affair. The reason she gives him is that he's a good kid.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Rehearse the replacement:</b> act out the red truck scene, with the child walking up, pulling their hands back and moving away. Swap roles and make it silly; it takes about 30 seconds.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Tell a story</b> about yourself, such as wanting to blame someone when embarrassed, then stop talking and expect nothing profound.</li><li><span class="dot" style="background:#3f6b2e;"></span>Parenting a 12-year-old is also parenting the <b>28-year-old</b> they will become. She calls this being long-term greedy: hard moments are cheaper to deal with now.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>A parent's own loss of control is <b>fuel</b>. You can't put the child's fire out, so not adding to it counts as a win.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>The 45-second rule, role-played:</b> Bartlett plays a boy cut from the football team. She listens, shares her own soccer rejection, gives him 45 more seconds of complaints, then moves them on to pizza.</li><li><span class="dot" style="background:#3f6b2e;"></span>In the same scene she allows every feeling and <b>blocks the bad ideas</b>: popping the school's footballs, jumping near the glass table, spreading a rumor about the coach's affair. The reason she gives him is that he's a good kid.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Rehearse the replacement:</b> act out the red truck scene, with the child walking up, pulling their hands back and moving away. Swap roles and make it silly; it takes about 30 seconds.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Tell a story</b> about yourself, such as wanting to blame someone when embarrassed, then stop talking and expect nothing profound.</li><li><span class="dot" style="background:#3f6b2e;"></span>Parenting a 12-year-old is also parenting the <b>28-year-old</b> they will become. She calls this being long-term greedy: hard moments are cheaper to deal with now.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I'm not going to let you hit your sister because you're a good kid and I won't let you experience yourself that way.&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="triggers-and-repair">
+<section class="theme fold" id="triggers-and-repair">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">THE PARENT'S OWN PAST</span><span class="ttag">mindset</span><span class="ttag">parenting</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">We react to the story we tell ourselves about a behavior, and that story is usually old.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>Whining:</b> nobody likes it, but being triggered by it often points to a pull-up-your-bootstraps family where helplessness was unsafe. She credits Al-Anon, tentatively, with the line that if it's hysterical, it's historical.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shame is <b>identity collapsing into behavior</b>, an idea she links to Brené Brown. People who can't apologize often can't look at what they did without concluding they are bad.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Repair with a 10-year-old:</b> say that some things you did may not have felt good, that they were probably right to feel that way, and that you're changing. You have far more years ahead with them than behind you.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Internal Family Systems</b> (Dick Schwartz): old coping parts don't need to be given up. Thank them for their service and ask them to take the back seat. Hers is an urge to act, with anxiety underneath.</li><li><span class="dot" style="background:#3f6b2e;"></span>New patterns feel wrong because they're new, like pointing your skis off a path you've gone down <b>two million times</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Your child is a stranger:</b> she reads parents the opening of Andrew Solomon's Far From the Tree, which says there is no such thing as reproduction, and reminds herself that he is not me.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Empathy needs a boundary.</b> If I feel your feelings for you, I'm dealing with my own; you stay the owner, like a football I can look at without taking or throwing away.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>Whining:</b> nobody likes it, but being triggered by it often points to a pull-up-your-bootstraps family where helplessness was unsafe. She credits Al-Anon, tentatively, with the line that if it's hysterical, it's historical.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shame is <b>identity collapsing into behavior</b>, an idea she links to Brené Brown. People who can't apologize often can't look at what they did without concluding they are bad.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Repair with a 10-year-old:</b> say that some things you did may not have felt good, that they were probably right to feel that way, and that you're changing. You have far more years ahead with them than behind you.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Internal Family Systems</b> (Dick Schwartz): old coping parts don't need to be given up. Thank them for their service and ask them to take the back seat. Hers is an urge to act, with anxiety underneath.</li><li><span class="dot" style="background:#3f6b2e;"></span>New patterns feel wrong because they're new, like pointing your skis off a path you've gone down <b>two million times</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Your child is a stranger:</b> she reads parents the opening of Andrew Solomon's Far From the Tree, which says there is no such thing as reproduction, and reminds herself that he is not me.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Empathy needs a boundary.</b> If I feel your feelings for you, I'm dealing with my own; you stay the owner, like a football I can look at without taking or throwing away.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;my loudest voice isn't my truest voice. It's just my most practiced voice.&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="attachment-and-love">
+<section class="theme fold" id="attachment-and-love">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Framework</span>
     <span class="theme-status">ATTACHMENT IN ADULT LOVE</span><span class="ttag">relationships</span><span class="ttag">mindset</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">We perfect a role in childhood to stay close to our parents, then feel drawn to people who need that same role.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>A client from a home she called toxic learned to read instant first-date attraction as her <b>red flag</b>: her body recognized a narcissist before she did. The nice man with no spark may deserve a fifth and sixth date.</li><li><span class="dot" style="background:#8a6918;"></span><b>The Strange Situation</b> (Mary Ainsworth) watched babies when their mother left and came back. Avoidant babies looked indifferent, yet their cortisol was as high as that of the babies who cried.</li><li><span class="dot" style="background:#8a6918;"></span><b>Four styles:</b> secure, insecure-avoidant, insecure-anxious, and disorganized, where the parent is both the safety and the harm. They have a profound impact, but they are not destiny.</li><li><span class="dot" style="background:#8a6918;"></span>Anxious and avoidant partners pair up disturbingly well: one pursues, the other withdraws. Bartlett says that is <b>him and his fiancée</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Every couple has one bad dance, and every fight repeats it. Her favorite couples work, <b>EFT</b>, maps that loop; she'd tell her own kids that not knowing theirs means they aren't ready to marry.</li><li><span class="dot" style="background:#8a6918;"></span><b>Bartlett's own case:</b> he pursued a girl called Jasmine from 14 and panicked when she finally wanted him. He still calls his parents by their first names. Kennedy sees an old adaptation he can unlearn, not a defect.</li><li><span class="dot" style="background:#8a6918;"></span>Secure kids come from boundaries plus connection, but parents <b>at war with each other</b> cancel out any tantrum strategy.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>A client from a home she called toxic learned to read instant first-date attraction as her <b>red flag</b>: her body recognized a narcissist before she did. The nice man with no spark may deserve a fifth and sixth date.</li><li><span class="dot" style="background:#8a6918;"></span><b>The Strange Situation</b> (Mary Ainsworth) watched babies when their mother left and came back. Avoidant babies looked indifferent, yet their cortisol was as high as that of the babies who cried.</li><li><span class="dot" style="background:#8a6918;"></span><b>Four styles:</b> secure, insecure-avoidant, insecure-anxious, and disorganized, where the parent is both the safety and the harm. They have a profound impact, but they are not destiny.</li><li><span class="dot" style="background:#8a6918;"></span>Anxious and avoidant partners pair up disturbingly well: one pursues, the other withdraws. Bartlett says that is <b>him and his fiancée</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Every couple has one bad dance, and every fight repeats it. Her favorite couples work, <b>EFT</b>, maps that loop; she'd tell her own kids that not knowing theirs means they aren't ready to marry.</li><li><span class="dot" style="background:#8a6918;"></span><b>Bartlett's own case:</b> he pursued a girl called Jasmine from 14 and panicked when she finally wanted him. He still calls his parents by their first names. Kennedy sees an old adaptation he can unlearn, not a defect.</li><li><span class="dot" style="background:#8a6918;"></span>Secure kids come from boundaries plus connection, but parents <b>at war with each other</b> cancel out any tantrum strategy.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;what if attraction is just what feels like home?&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kennedy says she has no proof for the attraction idea; it comes from what she saw in her private practice.</div></div>
@@ -274,7 +313,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-shortcut">
+<section class="theme fold" id="ai-shortcut">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Cautionary tale</span>
     <span class="theme-status">KIDS AND AI</span><span class="ttag">parenting</span><span class="ttag">policy</span>
@@ -283,9 +322,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">She fears a generation that finds thinking hard and ordinary disagreement unbearable.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>She asked her <b>14-year-old</b> whether he'd take a shortcut to town. He said yes, and she said she would too; now that shortcut exists for every academic and emotional thing kids go through.</li><li><span class="dot" style="background:#a23f22;"></span><b>Sam Altman's reply</b>, played in the episode: he shares the worry but expects competition to push kids, since everyone in 2030 will have the same tools and expectations will rise even more.</li><li><span class="dot" style="background:#a23f22;"></span><b>Her answer:</b> bodies choose comfort and convenience, so almost nobody of any age skips AI to build thinking skills. What scares her is technology built by people who don't understand human development.</li><li><span class="dot" style="background:#a23f22;"></span>A child's first model of a relationship becomes what they expect. After an always-available, agreeable AI, someone saying I don't see it that way could feel like an <b>assault</b>, and be met with aggression.</li><li><span class="dot" style="background:#a23f22;"></span>At some point a child needs someone to say <b>that's a bad idea</b>, which a product built for continued engagement often won't do.</li><li><span class="dot" style="background:#a23f22;"></span>Bartlett's version: grow up in a room full of <b>cinnamon rolls</b> with some broccoli in it and you'll get fat. She agrees it isn't a willpower issue, sees amazing uses for AI, and worries about the lack of regulation.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>She asked her <b>14-year-old</b> whether he'd take a shortcut to town. He said yes, and she said she would too; now that shortcut exists for every academic and emotional thing kids go through.</li><li><span class="dot" style="background:#a23f22;"></span><b>Sam Altman's reply</b>, played in the episode: he shares the worry but expects competition to push kids, since everyone in 2030 will have the same tools and expectations will rise even more.</li><li><span class="dot" style="background:#a23f22;"></span><b>Her answer:</b> bodies choose comfort and convenience, so almost nobody of any age skips AI to build thinking skills. What scares her is technology built by people who don't understand human development.</li><li><span class="dot" style="background:#a23f22;"></span>A child's first model of a relationship becomes what they expect. After an always-available, agreeable AI, someone saying I don't see it that way could feel like an <b>assault</b>, and be met with aggression.</li><li><span class="dot" style="background:#a23f22;"></span>At some point a child needs someone to say <b>that's a bad idea</b>, which a product built for continued engagement often won't do.</li><li><span class="dot" style="background:#a23f22;"></span>Bartlett's version: grow up in a room full of <b>cinnamon rolls</b> with some broccoli in it and you'll get fat. She agrees it isn't a willpower issue, sees amazing uses for AI, and worries about the lack of regulation.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;the people who are shaping technology have no understanding of how our body and human development work.&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Altman and Kennedy disagree on whether competition will offset the shortcut; he answers from a recorded clip, not in the room.</div></div>
@@ -293,7 +333,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="early-years-adhd">
+<section class="theme fold" id="early-years-adhd">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Principle</span>
     <span class="theme-status">EARLY YEARS AND ADHD</span><span class="ttag">health</span><span class="ttag">parenting</span>
@@ -302,9 +342,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The years a child can't recall in words are the ones the body remembers best.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>She puts the circuitry for how the world works at about 75% in place by <b>age three</b> and 90% by age five. A colleague calls these the factory settings.</li><li><span class="dot" style="background:#8a6918;"></span>Boundaries that seem not to work on a toddler are still forming something; the change just <b>hasn't surfaced yet</b>. She holds that it's never too early and never too late.</li><li><span class="dot" style="background:#8a6918;"></span>Bartlett has read that neural connections peak at <b>age two</b> and are then pruned, which may help explain the terrible twos: sensory overload without the language or skills to process it.</li><li><span class="dot" style="background:#8a6918;"></span>Bartlett cites about 14% of US kids aged 5 to 17 diagnosed with <b>ADHD</b>, up significantly since 2019, and says heavy screen time can look like ADHD or make attention problems worse.</li><li><span class="dot" style="background:#8a6918;"></span>Kennedy names several causes: more awareness and acceptance, which she welcomes, plus overstimulation, busier lives, less boredom, and <b>too few limits</b> at home.</li><li><span class="dot" style="background:#8a6918;"></span>The choice underneath: make <b>this moment</b> easier, or make life and parenting easier later.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>She puts the circuitry for how the world works at about 75% in place by <b>age three</b> and 90% by age five. A colleague calls these the factory settings.</li><li><span class="dot" style="background:#8a6918;"></span>Boundaries that seem not to work on a toddler are still forming something; the change just <b>hasn't surfaced yet</b>. She holds that it's never too early and never too late.</li><li><span class="dot" style="background:#8a6918;"></span>Bartlett has read that neural connections peak at <b>age two</b> and are then pruned, which may help explain the terrible twos: sensory overload without the language or skills to process it.</li><li><span class="dot" style="background:#8a6918;"></span>Bartlett cites about 14% of US kids aged 5 to 17 diagnosed with <b>ADHD</b>, up significantly since 2019, and says heavy screen time can look like ADHD or make attention problems worse.</li><li><span class="dot" style="background:#8a6918;"></span>Kennedy names several causes: more awareness and acceptance, which she welcomes, plus overstimulation, busier lives, less boredom, and <b>too few limits</b> at home.</li><li><span class="dot" style="background:#8a6918;"></span>The choice underneath: make <b>this moment</b> easier, or make life and parenting easier later.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;if kids always have frustration taken away from them, they're going to have a whole lot of regulation struggles&#8221;<cite>— Dr. Becky Kennedy</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">She calls ADHD a multifaceted problem and ties only some of the rise to the parenting overcorrection.</div></div>
@@ -335,6 +376,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -344,12 +386,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🧒</div><div><div class="title">Kennedy's own childhood: she grew up in safe Westchester County, yet at 7 was too scared of a break-in to sleep and went to therapy. At two or three she ran away crying when people laughed at something cute she did. She now sees herself as a deeply feeling kid, a type she has built much of her work around. <span class="tag">Personal story</span></div></div></div><div class="irow"><div class="ic">💊</div><div><div class="title">A friend knew she'd need Xanax to get down the aisle, not because he was the wrong man but because she knew her history with commitment. Kennedy calls it beautiful awareness of an old circuit. <span class="tag">Relationships</span></div></div></div><div class="irow"><div class="ic">✈️</div><div><div class="title">Bartlett recalls a pilot telling passengers during a US outage that he'd seen nothing like it since 9/11, next to pilots who stay calm while the plane is rocking. <span class="tag">Leadership</span></div></div></div><div class="irow"><div class="ic">🤝</div><div><div class="title">Her closing message: parenting feels hard because it is hard, not because you're doing it wrong. The best CEOs have executive coaches, and parents should get support too. She runs Good Inside, which offers a book, an app and a podcast. <span class="tag">Support</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Dysregulation</b> &mdash; Being overwhelmed by feelings beyond your ability to manage them.</div><div><b>Connection capital</b> &mdash; The relationship built up with a child over the years, which becomes a parent's only influence by the teens.</div><div><b>Sturdy leadership</b> &mdash; Kennedy's middle path between authoritarian and permissive: hold the boundary and validate the feeling.</div><div><b>Deeply feeling kid</b> &mdash; Her term for a child who is very perceptive and porous to the world around them.</div><div><b>Externalizing / internalizing</b> &mdash; Letting overwhelming feelings explode outward versus pushing them down.</div><div><b>Internal Family Systems (IFS)</b> &mdash; Dick Schwartz's model of the mind as many parts, some well practiced because they once protected us.</div><div><b>EFT</b> &mdash; A form of couples therapy that works on a pair's attachment patterns and the loop they create.</div><div><b>Misattunement</b> &mdash; The ordinary moments when another person doesn't quite get you or see it your way.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Dysregulation</b> &mdash; Being overwhelmed by feelings beyond your ability to manage them.</div><div><b>Connection capital</b> &mdash; The relationship built up with a child over the years, which becomes a parent's only influence by the teens.</div><div><b>Sturdy leadership</b> &mdash; Kennedy's middle path between authoritarian and permissive: hold the boundary and validate the feeling.</div><div><b>Deeply feeling kid</b> &mdash; Her term for a child who is very perceptive and porous to the world around them.</div><div><b>Externalizing / internalizing</b> &mdash; Letting overwhelming feelings explode outward versus pushing them down.</div><div><b>Internal Family Systems (IFS)</b> &mdash; Dick Schwartz's model of the mind as many parts, some well practiced because they once protected us.</div><div><b>EFT</b> &mdash; A form of couples therapy that works on a pair's attachment patterns and the loop they create.</div><div><b>Misattunement</b> &mdash; The ordinary moments when another person doesn't quite get you or see it your way.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

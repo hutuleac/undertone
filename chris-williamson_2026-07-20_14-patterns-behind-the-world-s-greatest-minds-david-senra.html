@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>14 Patterns Behind the World's Greatest Minds - David Senra</h1>
     <div class="byline">
       Channel: <b>Chris Williamson</b> &middot; Speaker: <b>David Senra (guest, host of the Founders podcast), interviewed by Chris Williamson (host, Modern Wisdom)</b> &middot; <b>2026-07-20</b>
-      <div class="stats-line">6 threads · turning outsider status into drive ('chips on shoulders'), creating for your own taste instead of an audience, finding one simple idea and taking it seriously, why the best listen instead of surrounding themselves with yes-men, treating wisdom as prevention rather than problem-solving, and the four specific ways success destroys people. &middot; <a href="https://www.youtube.com/watch?v=0AfsC-9pIo4" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · turning outsider status into drive ('chips on shoulders'), creating for your own taste instead of an audience, finding one simple idea and taking it seriously, why the best listen instead of surrounding themselves with yes-men, treating wisdom as prevention rather than problem-solving, and the four specific ways success destroys people. &middot; </span><a href="https://www.youtube.com/watch?v=0AfsC-9pIo4" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="chips-on-shoulders">
+<section class="theme fold" id="chips-on-shoulders">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">Pattern observed across founders and entertainers</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Senra's most-repeated maxim (credited to venture capitalist Josh Wolf):</b> a feeling of not belonging, of being 'born into the wrong spot,' recurs as fuel across the founders he's studied and interviewed.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>AppLovin founder Adam is described as deliberately hiring 'dysfunctional people with something to prove' over conventionally credentialed hires — his second-in-command, Raph, was a high-school dropout who lived in the office as a teenager and is now a multi-billion-dollar shareholder.</li><li><span class="dot" style="background:#3f6b2e;"></span>Adam's own origin story: every top VC turned down his ask to sell <b>25%</b> of his company for $1M (implying a $4M valuation) and funded his competitors instead — he says that rejection became the company's explicit motivation to outcompete those same investors.</li><li><span class="dot" style="background:#3f6b2e;"></span>Senra ties his own drive to his family history: his Cuban immigrant grandfather fled Castro's Cuba with no English, no money, and no education, and that single decision — which Senra had no say in — he credits with fundamentally changing the trajectory of his life.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites Kanye West's early pre-fame 'spazzing out' clip (refusing to be compared to other producers, teaching himself to rap) and a Shia LaBeouf clip about deliberately cutting out anyone who gave him discouraging feedback as the same pattern playing out in entertainment, not just business.</li><li><span class="dot" style="background:#3f6b2e;"></span>Frames this as a double-edged trait: it can also curdle into what Jimmy Iovine later calls megalomania once external validation replaces the original chip — a warning flagged explicitly in a later theme.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>AppLovin founder Adam is described as deliberately hiring 'dysfunctional people with something to prove' over conventionally credentialed hires — his second-in-command, Raph, was a high-school dropout who lived in the office as a teenager and is now a multi-billion-dollar shareholder.</li><li><span class="dot" style="background:#3f6b2e;"></span>Adam's own origin story: every top VC turned down his ask to sell <b>25%</b> of his company for $1M (implying a $4M valuation) and funded his competitors instead — he says that rejection became the company's explicit motivation to outcompete those same investors.</li><li><span class="dot" style="background:#3f6b2e;"></span>Senra ties his own drive to his family history: his Cuban immigrant grandfather fled Castro's Cuba with no English, no money, and no education, and that single decision — which Senra had no say in — he credits with fundamentally changing the trajectory of his life.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites Kanye West's early pre-fame 'spazzing out' clip (refusing to be compared to other producers, teaching himself to rap) and a Shia LaBeouf clip about deliberately cutting out anyone who gave him discouraging feedback as the same pattern playing out in entertainment, not just business.</li><li><span class="dot" style="background:#3f6b2e;"></span>Frames this as a double-edged trait: it can also curdle into what Jimmy Iovine later calls megalomania once external validation replaces the original chip — a warning flagged explicitly in a later theme.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Chips on shoulders put chips in pockets.&#8221;<cite>— David Senra, citing VC Josh Wolf</cite></div>
       
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="house-on-the-mountain">
+<section class="theme fold" id="house-on-the-mountain">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">Contested by the 'empty church' counterpoint later in the conversation</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Rick Rubin's central creative principle, as relayed by Senra:</b> imagine you built a house so remote no one will ever visit it — would you still put in your best effort decorating it? That answer is your actual, revealed preference.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Rubin's own practice: he says he makes the music he personally wants to listen to, not what he predicts an audience wants, reasoning that his own taste is rarely as unique as people assume — if he likes something, a large audience likely will too.</li><li><span class="dot" style="background:#3f6b2e;"></span>Senra and Chris Williamson both apply this directly to podcasting: they describe making the show they'd want to listen to themselves, listening to episodes before release, and using a personal rule of thumb — 'would you consume your own content? If not, don't post it.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Extends the test beyond creative work to daily life: the parts of your life nobody else ever sees should get the same care and intentionality as the parts you perform publicly.</li><li><span class="dot" style="background:#3f6b2e;"></span>The conversation explicitly complicates this later with David Ogilvy's counterpoint ('you can't save souls in an empty church') — taste and personal conviction get you the work, but Senra argues there's a moral obligation to actually get good work in front of as many people as possible once it exists.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Rubin's own practice: he says he makes the music he personally wants to listen to, not what he predicts an audience wants, reasoning that his own taste is rarely as unique as people assume — if he likes something, a large audience likely will too.</li><li><span class="dot" style="background:#3f6b2e;"></span>Senra and Chris Williamson both apply this directly to podcasting: they describe making the show they'd want to listen to themselves, listening to episodes before release, and using a personal rule of thumb — 'would you consume your own content? If not, don't post it.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Extends the test beyond creative work to daily life: the parts of your life nobody else ever sees should get the same care and intentionality as the parts you perform publicly.</li><li><span class="dot" style="background:#3f6b2e;"></span>The conversation explicitly complicates this later with David Ogilvy's counterpoint ('you can't save souls in an empty church') — taste and personal conviction get you the work, but Senra argues there's a moral obligation to actually get good work in front of as many people as possible once it exists.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Create according to your own taste, not for applause, critics, algorithms, or market demand.&#8221;<cite>— Rick Rubin</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Senra pairs this directly with its own counterargument (Ogilvy's empty-church line) rather than presenting it as an unqualified rule — pure taste-driven creation still has to reach an audience to matter.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="simple-idea-taken-seriously">
+<section class="theme fold" id="simple-idea-taken-seriously">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">Pattern observed across multiple founders</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>A Charlie Munger maxim Senra says explains 'extreme business success':</b> winning systems usually come from ridiculously maximizing or minimizing just one or two variables, not juggling many — even when the underlying execution is genuinely complex.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Todd Graves (Raising Cane's) built a single-item menu — chicken fingers, in three or four portion sizes, essentially unchanged in 30 years — modeled explicitly on In-N-Out's single-minded focus; the company has grown to over 900 company-owned stores (no franchising) and Graves has rejected multiple multi-billion-dollar acquisition offers, still owning over <b>90%</b> of it himself.</li><li><span class="dot" style="background:#3f6b2e;"></span>James Dyson produced 5,127 failed vacuum-cleaner prototypes over roughly 15 years — while going broke, crying himself to sleep, and watching his kids grow up during the failure years — before the one that worked; Senra calls Dyson's autobiography 'Against the Odds' the single most important book he's read for his own career.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dyson's stated organizing principle in old age: he still compulsively picks up any object, asks 'how can I make this better,' makes a small improvement, and puts it down — described as a lifelong habit rather than a project with an end date.</li><li><span class="dot" style="background:#3f6b2e;"></span>Senra explicitly credits rereading Dyson's book during his own unprofitable early years of podcasting (which took five and a half years to become financially sustainable) as the reason he didn't quit — reasoning that if Dyson could persist for over a decade, he could persist for one year.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes the through-line to Elon Musk (frequently mentioned by Toby Lütke, Shopify's founder, in conversation with Senra): rockets are enormously complex, but Musk's own stated approach is relentless simplification — deleting steps and reducing complexity rather than adding process.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Todd Graves (Raising Cane's) built a single-item menu — chicken fingers, in three or four portion sizes, essentially unchanged in 30 years — modeled explicitly on In-N-Out's single-minded focus; the company has grown to over 900 company-owned stores (no franchising) and Graves has rejected multiple multi-billion-dollar acquisition offers, still owning over <b>90%</b> of it himself.</li><li><span class="dot" style="background:#3f6b2e;"></span>James Dyson produced 5,127 failed vacuum-cleaner prototypes over roughly 15 years — while going broke, crying himself to sleep, and watching his kids grow up during the failure years — before the one that worked; Senra calls Dyson's autobiography 'Against the Odds' the single most important book he's read for his own career.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dyson's stated organizing principle in old age: he still compulsively picks up any object, asks 'how can I make this better,' makes a small improvement, and puts it down — described as a lifelong habit rather than a project with an end date.</li><li><span class="dot" style="background:#3f6b2e;"></span>Senra explicitly credits rereading Dyson's book during his own unprofitable early years of podcasting (which took five and a half years to become financially sustainable) as the reason he didn't quit — reasoning that if Dyson could persist for over a decade, he could persist for one year.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes the through-line to Elon Musk (frequently mentioned by Toby Lütke, Shopify's founder, in conversation with Senra): rockets are enormously complex, but Musk's own stated approach is relentless simplification — deleting steps and reducing complexity rather than adding process.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Find a simple idea and take it seriously.&#8221;<cite>— Charlie Munger, cited by David Senra</cite></div>
       
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="successful-people-listen">
+<section class="theme fold" id="successful-people-listen">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Principle</span>
     <span class="theme-status">Pattern observed across founders and athletes</span><span class="ttag">relationships</span><span class="ttag">mindset</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Senra's reframe of a widely-misread Michael Jordan quote:</b> the popular image of Jordan (and similar high performers) as tyrannical is backwards — the actual pattern is voracious, ego-free information-seeking.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Michael Jordan is described (via a 700-page biography by Roland Lazenby) as 'a sponge' who wants only useful information relevant to his goals, not deference — the opposite of the 'dictator' image from public commentary.</li><li><span class="dot" style="background:#3f6b2e;"></span>Steve Jobs, per Pixar co-founder Ed Catmull (who worked with Jobs for 24 years), fired two Pixar board members during its 10 years as a public company specifically because they never disagreed with him — reasoning that agreement without friction adds no value to decision-making.</li><li><span class="dot" style="background:#3f6b2e;"></span>Charlie Munger reportedly had a habit, when trying to persuade someone, of first stating the strongest version of the opposing argument himself before making his own case — Senra frames this as evidence Munger had thought a position through so thoroughly he could pre-empt every objection.</li><li><span class="dot" style="background:#3f6b2e;"></span>Contrasts this with a common failure mode: people who mistake ignoring all feedback for 'self-belief' and end up stuck in a local maximum — Senra explicitly favors 'strong opinions, loosely held' over people who never truly examined their own worldview and just drifted into it.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Michael Jordan is described (via a 700-page biography by Roland Lazenby) as 'a sponge' who wants only useful information relevant to his goals, not deference — the opposite of the 'dictator' image from public commentary.</li><li><span class="dot" style="background:#3f6b2e;"></span>Steve Jobs, per Pixar co-founder Ed Catmull (who worked with Jobs for 24 years), fired two Pixar board members during its 10 years as a public company specifically because they never disagreed with him — reasoning that agreement without friction adds no value to decision-making.</li><li><span class="dot" style="background:#3f6b2e;"></span>Charlie Munger reportedly had a habit, when trying to persuade someone, of first stating the strongest version of the opposing argument himself before making his own case — Senra frames this as evidence Munger had thought a position through so thoroughly he could pre-empt every objection.</li><li><span class="dot" style="background:#3f6b2e;"></span>Contrasts this with a common failure mode: people who mistake ignoring all feedback for 'self-belief' and end up stuck in a local maximum — Senra explicitly favors 'strong opinions, loosely held' over people who never truly examined their own worldview and just drifted into it.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Successful people listen. Those that don't listen don't last long.&#8221;<cite>— Michael Jordan</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="wisdom-is-prevention">
+<section class="theme fold" id="wisdom-is-prevention">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Counterintuitive take</span>
     <span class="theme-status">Ongoing personal practice for Senra</span><span class="ttag">mindset</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Charlie Munger's framing, relayed from a personal dinner Senra had with him:</b> the smart move isn't solving problems well, it's structuring your life (and especially your relationships) so most problems never happen in the first place.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Munger's own life included his young son's death from then-incurable leukemia during a divorce — Senra frames Munger's later composure ('nothing can faze him') as earned through genuine catastrophe, not theoretical detachment.</li><li><span class="dot" style="background:#8a6918;"></span>Munger's stated formula: keep a small number (four or five) of genuinely high-quality, loved people around you for life, find great work and stay in it, and most controllable sources of life's problems disappear — uncontrollable problems (illness, external shocks) still happen regardless.</li><li><span class="dot" style="background:#8a6918;"></span>Spotify founder Daniel Ek — described by Senra as his personal 'one-person board of directors' — repeatedly gives the same advice: 'stay away from the circus,' meaning skip conferences, extra dinners, and networking events that don't serve the actual work.</li><li><span class="dot" style="background:#8a6918;"></span>Senra frames curating access as especially urgent for anyone with a public platform, since people with something to gain will act differently around you than their real selves — his practical fix is to trust close, existing friends' read of a new person over his own first impression.</li><li><span class="dot" style="background:#8a6918;"></span>The 'frustration budget' concept: a single draining relationship or bad night's sleep caused by someone else's choices reduces the emotional capacity available for unrelated, genuinely important problems the next day.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Munger's own life included his young son's death from then-incurable leukemia during a divorce — Senra frames Munger's later composure ('nothing can faze him') as earned through genuine catastrophe, not theoretical detachment.</li><li><span class="dot" style="background:#8a6918;"></span>Munger's stated formula: keep a small number (four or five) of genuinely high-quality, loved people around you for life, find great work and stay in it, and most controllable sources of life's problems disappear — uncontrollable problems (illness, external shocks) still happen regardless.</li><li><span class="dot" style="background:#8a6918;"></span>Spotify founder Daniel Ek — described by Senra as his personal 'one-person board of directors' — repeatedly gives the same advice: 'stay away from the circus,' meaning skip conferences, extra dinners, and networking events that don't serve the actual work.</li><li><span class="dot" style="background:#8a6918;"></span>Senra frames curating access as especially urgent for anyone with a public platform, since people with something to gain will act differently around you than their real selves — his practical fix is to trust close, existing friends' read of a new person over his own first impression.</li><li><span class="dot" style="background:#8a6918;"></span>The 'frustration budget' concept: a single draining relationship or bad night's sleep caused by someone else's choices reduces the emotional capacity available for unrelated, genuinely important problems the next day.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Wise people don't solve problems, they avoid them. Wisdom is prevention.&#8221;<cite>— Charlie Munger, cited by David Senra</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="four-ways-success-destroys-you">
+<section class="theme fold" id="four-ways-success-destroys-you">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Cautionary tale</span>
     <span class="theme-status">Flagged risk, not a resolved framework</span><span class="ttag">mindset</span><span class="ttag">relationships</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Music executive Jimmy Iovine's framework, from decades working with major recording artists:</b> he's watched successful people fail in only four recurring ways — drugs, alcohol, megalomania, and destructive relationships — not from external competition.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>Iovine's megalomania mechanism: an artist is told nightly by thousands of fans how great they are, starts believing the validation reflects who they are rather than the work they put in, stops doing the work, and enters a decline — Senra ties this directly back to Kanye West's public trajectory.</li><li><span class="dot" style="background:#a23f22;"></span>Conor McGregor's own quote ('if you go to sleep on a win, you'll wake up with a loss') is presented as advice its own source failed to follow — Senra notes the irony that McGregor, like several other examples, 'entertained the circus' once success arrived.</li><li><span class="dot" style="background:#a23f22;"></span>James Dyson is offered as the counter-example: even after decades of success he says he 'never slept on a win,' continuing to compulsively improve everyday objects purely because he loves the activity itself, not the status it produces.</li><li><span class="dot" style="background:#a23f22;"></span>Season 8 'Biggest Loser' winner Danny is cited for a related but distinct point: there's a specific extra shame in failing after having already tasted success, versus never having made it at all — which Senra says he'd personally prefer (never making it) over making it and then losing it, a fear-of-failure framing he says several ultra-wealthy people he's interviewed share.</li><li><span class="dot" style="background:#a23f22;"></span>Closing framework for judging his own work: an 'internal scorecard' (a line Senra attributes to Steve Jobs — 'did I make something I'm proud of') rather than an external one based on downloads, revenue, or others' opinions, while still holding that good work carries a moral obligation to reach people.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Iovine's megalomania mechanism: an artist is told nightly by thousands of fans how great they are, starts believing the validation reflects who they are rather than the work they put in, stops doing the work, and enters a decline — Senra ties this directly back to Kanye West's public trajectory.</li><li><span class="dot" style="background:#a23f22;"></span>Conor McGregor's own quote ('if you go to sleep on a win, you'll wake up with a loss') is presented as advice its own source failed to follow — Senra notes the irony that McGregor, like several other examples, 'entertained the circus' once success arrived.</li><li><span class="dot" style="background:#a23f22;"></span>James Dyson is offered as the counter-example: even after decades of success he says he 'never slept on a win,' continuing to compulsively improve everyday objects purely because he loves the activity itself, not the status it produces.</li><li><span class="dot" style="background:#a23f22;"></span>Season 8 'Biggest Loser' winner Danny is cited for a related but distinct point: there's a specific extra shame in failing after having already tasted success, versus never having made it at all — which Senra says he'd personally prefer (never making it) over making it and then losing it, a fear-of-failure framing he says several ultra-wealthy people he's interviewed share.</li><li><span class="dot" style="background:#a23f22;"></span>Closing framework for judging his own work: an 'internal scorecard' (a line Senra attributes to Steve Jobs — 'did I make something I'm proud of') rather than an external one based on downloads, revenue, or others' opinions, while still holding that good work carries a moral obligation to reach people.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;I would rather never make it than make it, and then lose it.&#8221;<cite>— David Senra</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Senra frames this fear-of-failure orientation as a personal preference he shares with several successful people he's interviewed (Michael Dell, Daniel Ek, Todd Graves), not as universal advice for everyone.</div></div>
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">No dated or numeric calls made in this video.</p></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Disney (DIS)</b> <span class="rel">acquires</span> <b>Pixar</b> &mdash; $7.6 billion acquisition after Pixar's 10 years as a public company, per Ed Catmull</div><div class="ritem"><b>Apple (AAPL)</b> <span class="rel">acquires</span> <b>Interscope/Beats</b> &mdash; Jimmy Iovine's music/audio business sold to Apple for roughly $3 billion</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>2 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Disney (DIS)</b> <span class="rel">acquires</span> <b>Pixar</b> &mdash; $7.6 billion acquisition after Pixar's 10 years as a public company, per Ed Catmull</div><div class="ritem"><b>Apple (AAPL)</b> <span class="rel">acquires</span> <b>Interscope/Beats</b> &mdash; Jimmy Iovine's music/audio business sold to Apple for roughly $3 billion</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎙</div><div><div class="title">Sources and guests referenced throughout: Rick Rubin's book Creative Act; James Dyson's autobiography Against the Odds; a 700-page Michael Jordan biography by Roland Lazenby; a Joseph Pulitzer biography; interviews Senra has conducted for his new show with Toby Lutke (Shopify), Daniel Ek (Spotify), Dana White <b>(UFC)</b>, John Mackey (Whole Foods), Todd Graves (Raising Cane's), James Dyson, and Jimmy Iovine; and Tim Urban's essay on Elon Musk introducing the 'Grand Theft Life' framing. <span class="tag">Sources cited</span></div></div></div><div class="irow"><div class="ic">🎬</div><div><div class="title">Senra mentions having just recorded an unreleased episode with Mr. Beast, whom he describes as a longtime fan of his original Founders podcast. <span class="tag">Upcoming</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>House on the mountain test</b> &mdash; Rick Rubin's gut-check for genuine creative taste: if you built a house so remote no one would ever see it, would you still put in your best effort decorating it? Your answer reveals what you actually want to make, independent of any audience.</div><div><b>Grand Theft Life</b> &mdash; A framework (from writer Tim Urban's essay on Elon Musk) for stepping outside your own first-person experience and viewing your life the way you'd direct a video-game character — surfacing blind spots you can't see from inside your own perspective.</div><div><b>Internal scorecard</b> &mdash; Judging your own success by a private, self-defined standard (e.g. 'did I make something I'm proud of') rather than by external metrics like downloads, revenue, or other people's opinions.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>House on the mountain test</b> &mdash; Rick Rubin's gut-check for genuine creative taste: if you built a house so remote no one would ever see it, would you still put in your best effort decorating it? Your answer reveals what you actually want to make, independent of any audience.</div><div><b>Grand Theft Life</b> &mdash; A framework (from writer Tim Urban's essay on Elon Musk) for stepping outside your own first-person experience and viewing your life the way you'd direct a video-game character — surfacing blind spots you can't see from inside your own perspective.</div><div><b>Internal scorecard</b> &mdash; Judging your own success by a private, self-defined standard (e.g. 'did I make something I'm proud of') rather than by external metrics like downloads, revenue, or other people's opinions.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

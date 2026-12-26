@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>He makes 3 decisions a year (and beat the S&amp;P 500 for 11 years)</h1>
     <div class="byline">
       Channel: <b>My First Million</b> &middot; Speaker: <b>Sam Parr, Shaan Puri</b> &middot; <b>2026-10-19</b>
-      <div class="stats-line">5 threads · the 2.9-decisions investor · how great deciders decide · Zuck, Alex Wang and right-sized bets · what game are you playing · rehearsing fear (DARE, GSP, skydiving) &middot; <a href="https://www.youtube.com/watch?v=c7HzTX9CZic" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · the 2.9-decisions investor · how great deciders decide · Zuck, Alex Wang and right-sized bets · what game are you playing · rehearsing fear (DARE, GSP, skydiving) &middot; </span><a href="https://www.youtube.com/watch?v=c7HzTX9CZic" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="three-decisions">
+<section class="theme fold" id="three-decisions">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Personal story</span>
     <span class="theme-status">ANONYMOUS RETAIL INVESTOR · ~12-YEAR RECORD</span><span class="ttag">finance</span><span class="ttag">mindset</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A near-22% annual return came from almost never trading — deep study, written notes, and buying only when price finally cooperated.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Met by Sam Parr in the Hamptons; sold his company for <b>eight figures</b>, now invests in public stocks full-time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam exported the brokerage account into <b>Claude</b> to count decisions (any buy or sell): 2.9 a year, max 6, zero in 3 of the last 10 years.</li><li><span class="dot" style="background:#3f6b2e;"></span>Annual return 21.8% vs 13.5% for the S&amp;P 500 since 2014; beat the market 11 of 12 years, lagging only in <b>2022</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Longest idle stretch: 2022 to 2025. A <b>$10M</b> start would be roughly $60M now, depending on entry month.</li><li><span class="dot" style="background:#3f6b2e;"></span>~15 stocks over a decade, give or take five — not obscure names: a large travel stock and a popular clothing brand 'like a Lululemon' (he wasn't one).</li><li><span class="dot" style="background:#3f6b2e;"></span>His process: study a few understandable companies very deeply, keep detailed notes, read annual reports, wait. One he researched for <b>six months before COVID</b>, judged too expensive, and bought the day it got cheap.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Met by Sam Parr in the Hamptons; sold his company for <b>eight figures</b>, now invests in public stocks full-time.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam exported the brokerage account into <b>Claude</b> to count decisions (any buy or sell): 2.9 a year, max 6, zero in 3 of the last 10 years.</li><li><span class="dot" style="background:#3f6b2e;"></span>Annual return 21.8% vs 13.5% for the S&amp;P 500 since 2014; beat the market 11 of 12 years, lagging only in <b>2022</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Longest idle stretch: 2022 to 2025. A <b>$10M</b> start would be roughly $60M now, depending on entry month.</li><li><span class="dot" style="background:#3f6b2e;"></span>~15 stocks over a decade, give or take five — not obscure names: a large travel stock and a popular clothing brand 'like a Lululemon' (he wasn't one).</li><li><span class="dot" style="background:#3f6b2e;"></span>His process: study a few understandable companies very deeply, keep detailed notes, read annual reports, wait. One he researched for <b>six months before COVID</b>, judged too expensive, and bought the day it got cheap.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I study a few things that I can understand and I study them very deeply. I keep very detailed notes and then I just wait for an opportunity.&#8221;<cite>— the investor, via Sam Parr</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">One anonymous account, shared with permission; holdings were deliberately left vague, and the record is as read off his screen.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="how-great-deciders-decide">
+<section class="theme fold" id="how-great-deciders-decide">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">FOUR PATTERNS FROM SAM'S GUEST LIST</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Sam's read on the people he admires: they decide rarely, triage ruthlessly, say no outside their competence, and write the failure down in advance.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>Few decisions:</b> Buffett calls his strategy 'lethargy bordering on sloth'; Kevin Ryan, whose startup lab launched multi-billion-dollar companies, says he gets one good idea a year.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Reversible vs not:</b> don't agonize over reversible calls. Shaan's default is 'I don't care' — everything is ruled out until it earns attention; Sam's neurotic default is the opposite ('the way you do one thing is the way you do everything').</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Circle of competence:</b> a friend passed on Sam's pitch not because it was bad but because 'I don't know anything about that industry.'</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Write it down:</b> premortems, journals, arguments for and against — and avoid <i>resulting</i>: judge the decision by its inputs, not its outcome.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jack Dorsey wrote '<b>140 reasons why Square will fail</b>' before starting it — Shaan's example of humbling yourself after Twitter (Munger: 'tell me where I'm going to die so I don't go there').</li><li><span class="dot" style="background:#3f6b2e;"></span>Two leadership styles: Cornelius Vanderbilt, 'the Elon Musk of the 1800s', decided in secrecy and was proven right months later; many top leaders instead gather opinions — Sam finds people 100x more successful asking for his.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dunning-Kruger: blue belts in jiu-jitsu feel like black belts and 20-year black belts call themselves beginners; the smartest admit what they don't know and how much luck mattered.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>Few decisions:</b> Buffett calls his strategy 'lethargy bordering on sloth'; Kevin Ryan, whose startup lab launched multi-billion-dollar companies, says he gets one good idea a year.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Reversible vs not:</b> don't agonize over reversible calls. Shaan's default is 'I don't care' — everything is ruled out until it earns attention; Sam's neurotic default is the opposite ('the way you do one thing is the way you do everything').</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Circle of competence:</b> a friend passed on Sam's pitch not because it was bad but because 'I don't know anything about that industry.'</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Write it down:</b> premortems, journals, arguments for and against — and avoid <i>resulting</i>: judge the decision by its inputs, not its outcome.</li><li><span class="dot" style="background:#3f6b2e;"></span>Jack Dorsey wrote '<b>140 reasons why Square will fail</b>' before starting it — Shaan's example of humbling yourself after Twitter (Munger: 'tell me where I'm going to die so I don't go there').</li><li><span class="dot" style="background:#3f6b2e;"></span>Two leadership styles: Cornelius Vanderbilt, 'the Elon Musk of the 1800s', decided in secrecy and was proven right months later; many top leaders instead gather opinions — Sam finds people 100x more successful asking for his.</li><li><span class="dot" style="background:#3f6b2e;"></span>Dunning-Kruger: blue belts in jiu-jitsu feel like black belts and 20-year black belts call themselves beginners; the smartest admit what they don't know and how much luck mattered.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="zuck-right-sized-bets">
+<section class="theme fold" id="zuck-right-sized-bets">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Counterintuitive take</span>
     <span class="theme-status">META'S AI PIVOT · ALEX WANG</span><span class="ttag">mindset</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Investing punishes mistakes; entrepreneurship forgives them if your one correct swing is big enough to wipe out the losses.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Shaan: the metaverse bet (~<b>$60 billion</b>, by his recollection 10x what was spent developing the iPhone) produced nothing iPhone-like; Zuckerberg then correctly pivoted to AI.</li><li><span class="dot" style="background:#8a6918;"></span>Zuckerberg's line, per Shaan: you don't get judged by your mistakes, only by the things you got right and how right. Contrast: Buffett's 'rule number one, don't lose money.'</li><li><span class="dot" style="background:#8a6918;"></span>Bezos' baseball analogy: the best hit yields four runs; in business one correct swing can yield <b>a thousand runs</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Zuckerberg is on a victory lap as Meta's <b>Muse</b> model does well — Shaan calls it premature since the AI leader changes every ~6 months, though 'the stock agrees' so far.</li><li><span class="dot" style="background:#8a6918;"></span>Alex Wang: math-olympiad kid, founded <b>Scale AI</b> (data for AI labs), described as the youngest billionaire; Meta paid roughly $14-15B for a big stake largely to get him.</li><li><span class="dot" style="background:#8a6918;"></span>Why Wang, per Zuckerberg: strategic mind, clear communication, and conviction on <b>talent density</b> — 20, at most 200, extremely smart people in a flat team, not 2,000 pretty smart ones.</li><li><span class="dot" style="background:#8a6918;"></span>Wang on Zuckerberg: replies to a WhatsApp question with blog-post-length clarity, and texts ~20 smart people outside his board asking 'what are we getting wrong?' — partly to test who gives high signal.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Shaan: the metaverse bet (~<b>$60 billion</b>, by his recollection 10x what was spent developing the iPhone) produced nothing iPhone-like; Zuckerberg then correctly pivoted to AI.</li><li><span class="dot" style="background:#8a6918;"></span>Zuckerberg's line, per Shaan: you don't get judged by your mistakes, only by the things you got right and how right. Contrast: Buffett's 'rule number one, don't lose money.'</li><li><span class="dot" style="background:#8a6918;"></span>Bezos' baseball analogy: the best hit yields four runs; in business one correct swing can yield <b>a thousand runs</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Zuckerberg is on a victory lap as Meta's <b>Muse</b> model does well — Shaan calls it premature since the AI leader changes every ~6 months, though 'the stock agrees' so far.</li><li><span class="dot" style="background:#8a6918;"></span>Alex Wang: math-olympiad kid, founded <b>Scale AI</b> (data for AI labs), described as the youngest billionaire; Meta paid roughly $14-15B for a big stake largely to get him.</li><li><span class="dot" style="background:#8a6918;"></span>Why Wang, per Zuckerberg: strategic mind, clear communication, and conviction on <b>talent density</b> — 20, at most 200, extremely smart people in a flat team, not 2,000 pretty smart ones.</li><li><span class="dot" style="background:#8a6918;"></span>Wang on Zuckerberg: replies to a WhatsApp question with blog-post-length clarity, and texts ~20 smart people outside his board asking 'what are we getting wrong?' — partly to test who gives high signal.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;You can make tons of mistakes as long as when you do get something right, you have enough chips on the table and you actually get them right in a big enough way.&#8221;<cite>— Shaan Puri</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Meta (META)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Metaverse miss, AI pivot; Muse model doing well and 'the stock agrees' so far</span></div><div class="namechip"><b>Scale AI<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Alex Wang's AI-training-data company; Meta bought a large chunk</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Wang's remarks are relayed from memory, attributed to both Cheeky Pint and David Senra's podcast; deal size given as both $14B and $15B. Shaan himself calls the victory lap premature.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="what-game">
+<section class="theme fold" id="what-game">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Framework</span>
     <span class="theme-status">SHAAN PURI · BOOK: THE SCORE</span><span class="ttag">mindset</span><span class="ttag">career</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Pick the game consciously, because the game decides what you want and who you have to become to win it.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Sam's executive coach called him harshly self-critical; Sam blames hanging out with 'literally the 30th richest person on earth'. Shaan's cure for comparison: get comfortable in your own game.</li><li><span class="dot" style="background:#65695f;"></span>Sam asks advice-seekers 'where are you trying to be in <b>5 years</b>?' — even driven people usually haven't thought about it.</li><li><span class="dot" style="background:#65695f;"></span>Examples: LeBron James at 42, joining Philly to defy aging and catch Michael Jordan; Jaylen Brown, traded from the Celtics, playing a 'prove myself' game; most players just want fun and a good living.</li><li><span class="dot" style="background:#65695f;"></span>Aaron Sorkin's story frame: intention and obstacle. Sam and Shaan's 20s game was 'make it' (become multi-millionaires); their 30s game became family plus success without the grind.</li><li><span class="dot" style="background:#65695f;"></span>Successful people who keep climbing usually feel they won one game and need another 'to feel whole' — and would feel silly saying it out loud.</li><li><span class="dot" style="background:#65695f;"></span><i>The Score</i>: charades makes you expressive and collaborative, Mafia makes you a 'lying cheating bastard', Twister rewards flexibility, bodybuilding strength. Sam added it to Goodreads.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Sam's executive coach called him harshly self-critical; Sam blames hanging out with 'literally the 30th richest person on earth'. Shaan's cure for comparison: get comfortable in your own game.</li><li><span class="dot" style="background:#65695f;"></span>Sam asks advice-seekers 'where are you trying to be in <b>5 years</b>?' — even driven people usually haven't thought about it.</li><li><span class="dot" style="background:#65695f;"></span>Examples: LeBron James at 42, joining Philly to defy aging and catch Michael Jordan; Jaylen Brown, traded from the Celtics, playing a 'prove myself' game; most players just want fun and a good living.</li><li><span class="dot" style="background:#65695f;"></span>Aaron Sorkin's story frame: intention and obstacle. Sam and Shaan's 20s game was 'make it' (become multi-millionaires); their 30s game became family plus success without the grind.</li><li><span class="dot" style="background:#65695f;"></span>Successful people who keep climbing usually feel they won one game and need another 'to feel whole' — and would feel silly saying it out loud.</li><li><span class="dot" style="background:#65695f;"></span><i>The Score</i>: charades makes you expressive and collaborative, Mafia makes you a 'lying cheating bastard', Twister rewards flexibility, bodybuilding strength. Sam added it to Goodreads.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;If you decide to play a game the game decides what you want and who you need to be to get it.&#8221;<cite>— Shaan Puri, paraphrasing The Score</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="motion-over-direction">
+<section class="theme fold" id="motion-over-direction">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Principle</span>
     <span class="theme-status">MOTIVATION CORNER</span><span class="ttag">mindset</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Action creates the plan; small wins reverse a downward spiral faster than strategy does.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Elon story (Shaan admits it may be myth): asked in 2008-09 what he'd do if Tesla and SpaceX both failed, he'd rent the cheapest apartment, buy a computer and start building <b>within 24 hours</b> — one night of devastation, no more.</li><li><span class="dot" style="background:#65695f;"></span>Shaan's dad: it's about motion, not direction — changing direction once moving is easy, starting from a standstill is hard.</li><li><span class="dot" style="background:#65695f;"></span>Napoleon, asked for his next plan: 'I act and the plan emerges from my action.'</li><li><span class="dot" style="background:#65695f;"></span>Scott Galloway on the pod: keep your sails up when things are bad, so you're ready when the wind comes.</li><li><span class="dot" style="background:#65695f;"></span>Their failing first company in Boulder: air mattresses, a garbage bag nailed to the wall instead of a trash can — a 'last play' instead of a <b>next play mentality</b>. A Flatirons hike and basic routine (trash can, clean room, good outfit) restored the ideas.</li><li><span class="dot" style="background:#65695f;"></span>Motivation helps before success and after it, much less in the thick of it.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Elon story (Shaan admits it may be myth): asked in 2008-09 what he'd do if Tesla and SpaceX both failed, he'd rent the cheapest apartment, buy a computer and start building <b>within 24 hours</b> — one night of devastation, no more.</li><li><span class="dot" style="background:#65695f;"></span>Shaan's dad: it's about motion, not direction — changing direction once moving is easy, starting from a standstill is hard.</li><li><span class="dot" style="background:#65695f;"></span>Napoleon, asked for his next plan: 'I act and the plan emerges from my action.'</li><li><span class="dot" style="background:#65695f;"></span>Scott Galloway on the pod: keep your sails up when things are bad, so you're ready when the wind comes.</li><li><span class="dot" style="background:#65695f;"></span>Their failing first company in Boulder: air mattresses, a garbage bag nailed to the wall instead of a trash can — a 'last play' instead of a <b>next play mentality</b>. A Flatirons hike and basic routine (trash can, clean room, good outfit) restored the ideas.</li><li><span class="dot" style="background:#65695f;"></span>Motivation helps before success and after it, much less in the thick of it.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;The thing finds you. You just have to be building when it arrives.&#8221;<cite>— Elon Musk, as retold by Shaan Puri</cite></div>
       
       
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="rehearse-the-fear">
+<section class="theme fold" id="rehearse-the-fear">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">SAM PARR · BOOK: DARE</span><span class="ttag">health</span><span class="ttag">mindset</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Panic loses its grip when you invite it, rehearse the real setting in advance, and accept that the thing is going to happen.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Book <b>DARE</b> (on panic attacks): Dismiss ('so what'), Allow ('I'm open to it'), Run towards ('I want it to come faster'), Engage (move to a new activity once it peaks).</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam had flown on <b>Xanax</b> for 15 years; read half the book, flew to Jackson Hole drug-free — and the plane's brakes failed on landing, forcing a go-around and a 45-minute diversion to Salt Lake City. He still stayed off it.</li><li><span class="dot" style="background:#3f6b2e;"></span>His claustrophobia work: exposure therapy, using <b>Claude</b> to find the shortest New York subway ride to start with; cruise ships remain his worst fear.</li><li><span class="dot" style="background:#3f6b2e;"></span>George St. Pierre, a fearful fighter who loved training, rehearsed fight day for months: same pre-fight meal, real UFC gloves, his outfit, the opponent's walkout music, octagon lights for heat.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam's application: rehearse a firing, negotiation or hard conversation in the actual room the day before; he now packs his suitcase as fear practice.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan: the peak of enjoyment is the <b>anticipation</b>, not the event — so spending dread in advance blunts the real thing. On his skydive at 10,000 ft, acceptance ('I'm hooked to him, it's happening') neutralized ~50% of the fear.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Book <b>DARE</b> (on panic attacks): Dismiss ('so what'), Allow ('I'm open to it'), Run towards ('I want it to come faster'), Engage (move to a new activity once it peaks).</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam had flown on <b>Xanax</b> for 15 years; read half the book, flew to Jackson Hole drug-free — and the plane's brakes failed on landing, forcing a go-around and a 45-minute diversion to Salt Lake City. He still stayed off it.</li><li><span class="dot" style="background:#3f6b2e;"></span>His claustrophobia work: exposure therapy, using <b>Claude</b> to find the shortest New York subway ride to start with; cruise ships remain his worst fear.</li><li><span class="dot" style="background:#3f6b2e;"></span>George St. Pierre, a fearful fighter who loved training, rehearsed fight day for months: same pre-fight meal, real UFC gloves, his outfit, the opponent's walkout music, octagon lights for heat.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sam's application: rehearse a firing, negotiation or hard conversation in the actual room the day before; he now packs his suitcase as fear practice.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shaan: the peak of enjoyment is the <b>anticipation</b>, not the event — so spending dread in advance blunts the real thing. On his skydive at 10,000 ft, acceptance ('I'm hooked to him, it's happening') neutralized ~50% of the fear.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Instead of like being like I'm trapped in here with you, it was like you're trapped in here with me now.&#8221;<cite>— Sam Parr</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Sam calls DARE 'a woo woo mind thing' that worked for him; a personal result, not a clinical one.</div></div>
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">No dated or numeric calls made in this video.</p></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Meta (META)</b> <span class="rel">acquires</span> <b>Scale AI</b> &mdash; large stake, roughly $14-15B, largely to bring in Alex Wang</div><div class="ritem"><b>Meta (META)</b> <span class="rel">customer of</span> <b>Scale AI</b> &mdash; one of Scale's big customers before the deal</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>2 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Meta (META)</b> <span class="rel">acquires</span> <b>Scale AI</b> &mdash; large stake, roughly $14-15B, largely to bring in Alex Wang</div><div class="ritem"><b>Meta (META)</b> <span class="rel">customer of</span> <b>Scale AI</b> &mdash; one of Scale's big customers before the deal</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🍺</div><div><div class="title">Zuckerberg's PR run: an F-bomb about smoking meat on a FaceTime, and a meme of his grimace sipping Guinness on Cheeky Pint — Shaan calls it his most relatable moment. <span class="tag">Culture</span></div></div></div><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: Buffett, Munger, Bezos, Napoleon, Kevin Ryan, Scott Galloway, Aaron Sorkin, David Senra's podcast, Cheeky Pint, and the books <i>The Score</i> and <i>DARE</i>. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Premortem</b> &mdash; Writing down every way a decision or company could fail before committing to it.</div><div><b>Resulting</b> &mdash; Judging a decision by its outcome instead of the quality of its inputs and framework.</div><div><b>Circle of competence</b> &mdash; The set of industries or topics you understand well enough to judge; good investors decline everything outside it.</div><div><b>Talent density</b> &mdash; The ratio of exceptional people on a team; Wang's case for a few hundred at most on frontier AI.</div><div><b>DARE</b> &mdash; Panic-attack method: Dismiss, Allow, Run towards, Engage.</div><div><b>Next play mentality</b> &mdash; Sports idea of letting the last bad play not affect the next one.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Premortem</b> &mdash; Writing down every way a decision or company could fail before committing to it.</div><div><b>Resulting</b> &mdash; Judging a decision by its outcome instead of the quality of its inputs and framework.</div><div><b>Circle of competence</b> &mdash; The set of industries or topics you understand well enough to judge; good investors decline everything outside it.</div><div><b>Talent density</b> &mdash; The ratio of exceptional people on a team; Wang's case for a few hundred at most on frontier AI.</div><div><b>DARE</b> &mdash; Panic-attack method: Dismiss, Allow, Run towards, Engage.</div><div><b>Next play mentality</b> &mdash; Sports idea of letting the last bad play not affect the next one.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

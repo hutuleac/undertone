@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>$100 Million To Zero Overnight: The Craziest Comeback In Tech</h1>
     <div class="byline">
       Channel: <b>Anthony Pompliano</b> &middot; Speaker: <b>Ariel Cohen (Navan co-founder and CEO), Anthony Pompliano (host)</b> &middot; <b>2026-12-23</b>
-      <div class="stats-line">5 threads · the stock's round trip, Navan's own AI model, moats and the Covid bet, going down market with Edge and payments, what has to go right next &middot; <a href="https://www.youtube.com/watch?v=O8sBL_Gp3qY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · the stock's round trip, Navan's own AI model, moats and the Covid bet, going down market with Edge and payments, what has to go right next &middot; </span><a href="https://www.youtube.com/watch?v=O8sBL_Gp3qY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="stock-round-trip">
+<section class="theme fold" id="stock-round-trip">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">IPO $25 · LOW $8 · NOW ABOUT $32</span><span class="ttag">software</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Cohen's case is that investors had the business model wrong: Navan earns money when it does a job, not by selling seats.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The shares fell from the <b>$25 </b>IPO price to $8 by the end of March, as software stocks slid. They now trade around $32, a year after listing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan is paid by travelers, airlines and hotels for each task done. Explaining that it was <b>not SaaS</b> took repeated effort, though the market came around faster than Cohen expected.</li><li><span class="dot" style="background:#3f6b2e;"></span>The latest quarter showed <b>40%</b> revenue growth and 46% growth in gross booking volume, with profit and positive cash flow. Pompliano puts revenue at about $1 billion.</li><li><span class="dot" style="background:#3f6b2e;"></span>Gross margin is <b>78%</b> and rising, against 50-60% at a typical travel agency. Cohen offers this as the proof that AI helps.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cohen told staff in all-hands meetings that the market would <b>eventually get it</b>, and says most people stayed.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The shares fell from the <b>$25 </b>IPO price to $8 by the end of March, as software stocks slid. They now trade around $32, a year after listing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan is paid by travelers, airlines and hotels for each task done. Explaining that it was <b>not SaaS</b> took repeated effort, though the market came around faster than Cohen expected.</li><li><span class="dot" style="background:#3f6b2e;"></span>The latest quarter showed <b>40%</b> revenue growth and 46% growth in gross booking volume, with profit and positive cash flow. Pompliano puts revenue at about $1 billion.</li><li><span class="dot" style="background:#3f6b2e;"></span>Gross margin is <b>78%</b> and rising, against 50-60% at a typical travel agency. Cohen offers this as the proof that AI helps.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cohen told staff in all-hands meetings that the market would <b>eventually get it</b>, and says most people stayed.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Look at our gross margins. Usually a travel agency will have 50 to 60% gross margins. Our is at 78 and keep going up.&#8221;<cite>— Ariel Cohen</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Navan (NAVN)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Business travel and expense platform; Cohen argues usage pricing and AI service make it a winner from AI.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Cohen is the CEO and co-founder, so this is the company's own account of its stock.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="own-model">
+<section class="theme fold" id="own-model">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Reported results</span>
     <span class="theme-status">OWN MODEL IN MORE THAN 80% OF CASES</span><span class="ttag">software</span><span class="ttag">ai-infra</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A narrow model trained on a decade of travel data resolved more calls without a human, and customers liked it better.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The switch from <b>frontier labs</b> took about nine months. Quality came first, then control of its own destiny, then cost. Some frontier use is kept as backup.</li><li><span class="dot" style="background:#3f6b2e;"></span>The chatbot Ava, started four years ago, handles <b>64%</b> of conversations. It matters because 30% of business bookings get changed.</li><li><span class="dot" style="background:#3f6b2e;"></span>Satisfaction is higher with AI: an NPS of <b>78 with it, 45 without</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan's agent platform coordinates <b>AI and human agents</b>. A stranded traveler wants a person, and getting the last seat on a flight can mean a phone call to United or Marriott.</li><li><span class="dot" style="background:#3f6b2e;"></span>Data is the raw material: ten years of <b>airline agreements by country</b>, licenses and tax rules (German VAT differs inside and outside a restaurant), plus a memory of each traveler's loyalty status and tastes.</li><li><span class="dot" style="background:#3f6b2e;"></span>The product goal has moved from flights, hotels and cars to the <b>whole trip</b>: the best ride from the airport, breakfast nearby, an NBA ticket on a free evening.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The switch from <b>frontier labs</b> took about nine months. Quality came first, then control of its own destiny, then cost. Some frontier use is kept as backup.</li><li><span class="dot" style="background:#3f6b2e;"></span>The chatbot Ava, started four years ago, handles <b>64%</b> of conversations. It matters because 30% of business bookings get changed.</li><li><span class="dot" style="background:#3f6b2e;"></span>Satisfaction is higher with AI: an NPS of <b>78 with it, 45 without</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan's agent platform coordinates <b>AI and human agents</b>. A stranded traveler wants a person, and getting the last seat on a flight can mean a phone call to United or Marriott.</li><li><span class="dot" style="background:#3f6b2e;"></span>Data is the raw material: ten years of <b>airline agreements by country</b>, licenses and tax rules (German VAT differs inside and outside a restaurant), plus a memory of each traveler's loyalty status and tastes.</li><li><span class="dot" style="background:#3f6b2e;"></span>The product goal has moved from flights, hotels and cars to the <b>whole trip</b>: the best ride from the airport, breakfast nearby, an NBA ticket on a free evening.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;when we moved from frontier models to our own model, we saw a spike in the deflection calls that are done by the AI agents, but also the quality, the satisfaction from that agent&#8221;<cite>— Ariel Cohen</cite></div>
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="moats-covid">
+<section class="theme fold" id="moats-covid">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">CONNECTIONS · ENTERPRISE SALES · CULTURE</span><span class="ttag">software</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Cohen says software can be copied, but airline relationships and a decade of licensing cannot be vibe coded.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Navan connects to everything, from low-cost carriers to <b>Indian bus systems</b>. Cohen estimates it would cost more than $1 billion to rebuild. Early country launches copied Uber's playbook, using former Uber staff, and Navan has bought several local imitators.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Airlines will block you</b> if you flatten their brands: United wants Polaris, Delta wants Delta One, not just business class. Navan learned this the hard way, and Cohen says Muse and Instinct are now facing it.</li><li><span class="dot" style="background:#3f6b2e;"></span>Enterprise sales added more than <b>$4 billion</b> of net new business in 12 months, about a third of what Navan built in 12 years. Customers include Netflix, Adobe, Unilever and Heineken.</li><li><span class="dot" style="background:#3f6b2e;"></span>In 2019 revenue grew from $20 million to $100 million and staff from 200 to 1,200. Then Covid made revenue <b>negative overnight</b>, forcing layoffs and a raise on very bad terms.</li><li><span class="dot" style="background:#3f6b2e;"></span>In April 2020 Navan pitched Netflix's travel manager: nobody is traveling, so migrate now <b>with no risk</b>. It paid commissions on deals with no revenue and came out of Covid three times bigger.</li><li><span class="dot" style="background:#3f6b2e;"></span>Goldman Sachs ran the raise and every investor but one declined. <b>Neil Mehta's Greenoaks</b> said yes with a structured round. Later, around the Delta variant, Elad Gil joined a conventional round at a $7 billion valuation, still with no revenue.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Navan connects to everything, from low-cost carriers to <b>Indian bus systems</b>. Cohen estimates it would cost more than $1 billion to rebuild. Early country launches copied Uber's playbook, using former Uber staff, and Navan has bought several local imitators.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Airlines will block you</b> if you flatten their brands: United wants Polaris, Delta wants Delta One, not just business class. Navan learned this the hard way, and Cohen says Muse and Instinct are now facing it.</li><li><span class="dot" style="background:#3f6b2e;"></span>Enterprise sales added more than <b>$4 billion</b> of net new business in 12 months, about a third of what Navan built in 12 years. Customers include Netflix, Adobe, Unilever and Heineken.</li><li><span class="dot" style="background:#3f6b2e;"></span>In 2019 revenue grew from $20 million to $100 million and staff from 200 to 1,200. Then Covid made revenue <b>negative overnight</b>, forcing layoffs and a raise on very bad terms.</li><li><span class="dot" style="background:#3f6b2e;"></span>In April 2020 Navan pitched Netflix's travel manager: nobody is traveling, so migrate now <b>with no risk</b>. It paid commissions on deals with no revenue and came out of Covid three times bigger.</li><li><span class="dot" style="background:#3f6b2e;"></span>Goldman Sachs ran the raise and every investor but one declined. <b>Neil Mehta's Greenoaks</b> said yes with a structured round. Later, around the Delta variant, Elad Gil joined a conventional round at a $7 billion valuation, still with no revenue.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;to get to the airplane, which is a physical thing, there is no way to vibe coding it&#8221;<cite>— Ariel Cohen</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Greenoaks<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>The only investor to back Navan at the bottom of Covid; Cohen says it made a lot of money on the bet.</span></div></div>
       
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="edge-payments">
+<section class="theme fold" id="edge-payments">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Early growth</span>
     <span class="theme-status">FROM ENTERPRISES TO INDIVIDUALS</span><span class="ttag">software</span><span class="ttag">consumer</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The same AI that serves Netflix now serves a ten-person company or a single road warrior.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Small-business sales did not exist three years ago. They reached <b>$22 million</b> in the last reported quarter, doubling each year and accelerating.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Navan Edge</b>, launched several months ago, connects to your email and calendar, learns your loyalty programs and books a trip from one request. It is Navan's fastest-growing product ever, but it is not aimed at vacations.</li><li><span class="dot" style="background:#3f6b2e;"></span>Its agents keep working: they hunt for the aisle seat, watch for a table through a direct <b>OpenTable</b> link, and warn you about traffic. They support trips booked elsewhere too.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan entered payments because hotels were <b>canceling pay-later rooms</b> around 11 p.m. A voice bot now calls to say the guest is still in the air, and pays with a virtual card.</li><li><span class="dot" style="background:#3f6b2e;"></span>Owning the payment also ends expense <b>reconciliation</b>, which Cohen calls a jigsaw that some enterprises still staff with around 50 people. Travel is harder than procurement because every employee spends.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan does not use <b>stablecoins or crypto</b>. It runs its own card and payments infrastructure alongside Stripe, Adyen and Airwallex.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Small-business sales did not exist three years ago. They reached <b>$22 million</b> in the last reported quarter, doubling each year and accelerating.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Navan Edge</b>, launched several months ago, connects to your email and calendar, learns your loyalty programs and books a trip from one request. It is Navan's fastest-growing product ever, but it is not aimed at vacations.</li><li><span class="dot" style="background:#3f6b2e;"></span>Its agents keep working: they hunt for the aisle seat, watch for a table through a direct <b>OpenTable</b> link, and warn you about traffic. They support trips booked elsewhere too.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan entered payments because hotels were <b>canceling pay-later rooms</b> around 11 p.m. A voice bot now calls to say the guest is still in the air, and pays with a virtual card.</li><li><span class="dot" style="background:#3f6b2e;"></span>Owning the payment also ends expense <b>reconciliation</b>, which Cohen calls a jigsaw that some enterprises still staff with around 50 people. Travel is harder than procurement because every employee spends.</li><li><span class="dot" style="background:#3f6b2e;"></span>Navan does not use <b>stablecoins or crypto</b>. It runs its own card and payments infrastructure alongside Stripe, Adyen and Airwallex.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Ramp, Brex<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Named as procurement and bill-pay players, where only a few employees do the buying.</span></div></div>
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="what-next">
+<section class="theme fold" id="what-next">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Execution risk</span>
     <span class="theme-status">THREE PRIORITIES FOR A HIGHER SHARE PRICE</span><span class="ttag">software</span><span class="ttag">career</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Cohen wants to run the biggest and best travel agency in the world, and says culture is what could sink it.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span><b>Priority one is execution</b>: win customers from rivals and bring in companies that do not manage travel at all. The guide is 35% growth next year.</li><li><span class="dot" style="background:#8a6918;"></span><b>Priority two is the best AI travel products</b>. Today's biggest rivals are Concur and American Express. Muse, Instinct and similar assistants are possible competitors, but also teach the market to book this way.</li><li><span class="dot" style="background:#8a6918;"></span><b>Priority three is an agentic Navan</b>. It has 4,000 employees; Cohen sets that against about 5,000 at Anthropic and says no company will be built this way in five years.</li><li><span class="dot" style="background:#8a6918;"></span>Cohen says any company more than a year or two old must make that change <b>or die</b>.</li><li><span class="dot" style="background:#8a6918;"></span>The main way to fail is <b>losing the culture</b>: staff could read the agentic shift as layoffs, or grow sloppy about users when flights are canceled.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Priority one is execution</b>: win customers from rivals and bring in companies that do not manage travel at all. The guide is 35% growth next year.</li><li><span class="dot" style="background:#8a6918;"></span><b>Priority two is the best AI travel products</b>. Today's biggest rivals are Concur and American Express. Muse, Instinct and similar assistants are possible competitors, but also teach the market to book this way.</li><li><span class="dot" style="background:#8a6918;"></span><b>Priority three is an agentic Navan</b>. It has 4,000 employees; Cohen sets that against about 5,000 at Anthropic and says no company will be built this way in five years.</li><li><span class="dot" style="background:#8a6918;"></span>Cohen says any company more than a year or two old must make that change <b>or die</b>.</li><li><span class="dot" style="background:#8a6918;"></span>The main way to fail is <b>losing the culture</b>: staff could read the agentic shift as layoffs, or grow sloppy about users when flights are canceled.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;If you build a company like this and you will keep it like that, you will not be able to compete, right?&#8221;<cite>— Ariel Cohen</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>American Express (AXP)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>One of Navan's two biggest existing competitors, per Cohen.</span></div><div class="namechip"><b>Concur<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>SAP's travel and expense product, the other main incumbent rival.</span></div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Used as the yardstick for how few people a modern company needs: about 5,000 employees.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The price call comes from the company's own CEO.</div></div>
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Ariel Cohen:</b> Navan's share price will be much higher than analysts' targets of about $40 <span class="cmeta">Navan share price · above $40</span> <i>if Execution, leading AI products and an agentic Navan</i> <span class="tag">Navan (NAVN)</span></div><div class="ritem"><b>Ariel Cohen:</b> Navan will grow 35% year over year next year <span class="cmeta">Navan year-over-year growth · 35% · 2027</span> <span class="tag">Navan (NAVN)</span></div><div class="ritem"><b>Ariel Cohen:</b> In five years, companies will not be built with a workforce structured like Navan's today <span class="cmeta">company structure · agentic · 2031</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Greenoaks</b> <span class="rel">invests in</span> <b>Navan (NAVN)</b> &mdash; Structured round during Covid</div><div class="ritem"><b>Andreessen Horowitz</b> <span class="rel">invests in</span> <b>Navan (NAVN)</b> &mdash; Ben Horowitz on the board</div><div class="ritem"><b>Navan (NAVN)</b> <span class="rel">competes with</span> <b>American Express (AXP)</b> &mdash; Business travel</div><div class="ritem"><b>Navan (NAVN)</b> <span class="rel">competes with</span> <b>Concur</b> &mdash; Travel and expense</div><div class="ritem"><b>Netflix (NFLX)</b> <span class="rel">customer of</span> <b>Navan (NAVN)</b> &mdash; Enterprise travel customer</div><div class="ritem"><b>Navan (NAVN)</b> <span class="rel">partners with</span> <b>Stripe</b> &mdash; Payments</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Greenoaks</b> <span class="rel">invests in</span> <b>Navan (NAVN)</b> &mdash; Structured round during Covid</div><div class="ritem"><b>Andreessen Horowitz</b> <span class="rel">invests in</span> <b>Navan (NAVN)</b> &mdash; Ben Horowitz on the board</div><div class="ritem"><b>Navan (NAVN)</b> <span class="rel">competes with</span> <b>American Express (AXP)</b> &mdash; Business travel</div><div class="ritem"><b>Navan (NAVN)</b> <span class="rel">competes with</span> <b>Concur</b> &mdash; Travel and expense</div><div class="ritem"><b>Netflix (NFLX)</b> <span class="rel">customer of</span> <b>Navan (NAVN)</b> &mdash; Enterprise travel customer</div><div class="ritem"><b>Navan (NAVN)</b> <span class="rel">partners with</span> <b>Stripe</b> &mdash; Payments</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Gross booking volume (GBV)</b> &mdash; The total value of travel booked through the platform.</div><div><b>NPS</b> &mdash; Net promoter score, a measure of how likely customers are to recommend a product.</div><div><b>Deflection</b> &mdash; A support request resolved by AI without reaching a human agent.</div><div><b>Structured round</b> &mdash; A funding round with extra protections or returns for the investor, usually raised under pressure.</div><div><b>Managed travel</b> &mdash; Business travel a company books and controls centrally, rather than leaving to each employee.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Gross booking volume (GBV)</b> &mdash; The total value of travel booked through the platform.</div><div><b>NPS</b> &mdash; Net promoter score, a measure of how likely customers are to recommend a product.</div><div><b>Deflection</b> &mdash; A support request resolved by AI without reaching a human agent.</div><div><b>Structured round</b> &mdash; A funding round with extra protections or returns for the investor, usually raised under pressure.</div><div><b>Managed travel</b> &mdash; Business travel a company books and controls centrally, rather than leaving to each employee.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

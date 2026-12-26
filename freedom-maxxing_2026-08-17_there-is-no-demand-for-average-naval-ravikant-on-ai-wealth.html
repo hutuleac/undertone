@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>There Is No Demand For Average — Naval Ravikant on AI &amp; Wealth</h1>
     <div class="byline">
       Channel: <b>Freedom Maxxing</b> &middot; Speaker: <b>Naval Ravikant, with co-panelists (incl. one named "Max")</b> &middot; <b>2026-08-17</b>
-      <div class="stats-line">6 threads · software's death as a moat, the solo-creator renaissance, the agency-vs-intelligence flip, human desire as the last moat, the economics of wasting tokens, and taste as the bottleneck on model quality &middot; <a href="https://www.youtube.com/watch?v=b_Gj2Xlerac" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · software's death as a moat, the solo-creator renaissance, the agency-vs-intelligence flip, human desire as the last moat, the economics of wasting tokens, and taste as the bottleneck on model quality &middot; </span><a href="https://www.youtube.com/watch?v=b_Gj2Xlerac" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="software-uninvestable">
+<section class="theme fold" id="software-uninvestable">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status">STATED AS CURRENT VIEW, MID-2026</span><span class="ttag">software</span><span class="ttag">dev-workflow</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Naval's flagship claim: a software-only moat no longer buys durable time, because coding agents close the gap in one or two shots.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Naval walks back his own softened tweet ("there's no market for venture-backed software anymore") to the harder claim: pure software is uninvestable, full stop.</li><li><span class="dot" style="background:#8a6918;"></span>Two reasons given: (1) anyone can already hack together a working version today, and (2) coding agents are improving fast enough that within a year — or less — they'll produce scalable, well-architected software outright.</li><li><span class="dot" style="background:#8a6918;"></span>Reframes the old VC pattern-match on hardware deals ("what's the software lock-in?") as backwards: hardware used to be the moat that bought time to build a software castle; now "cloud code burns software down."</li><li><span class="dot" style="background:#8a6918;"></span>Extends the same commoditization logic to hardware itself — China can replicate any hardware built in the US more cheaply, citing Shenzhen's ~3,000 manufacturers clustered around a single component ecosystem as the proof case.</li><li><span class="dot" style="background:#8a6918;"></span>Net effect: he says durable competitive advantage is compressing in time faster than in any prior era — "you might have the smartest model, but what are you going to do with it in 2 or 3 weeks" before someone else has it, including via open-source catch-up.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Naval walks back his own softened tweet ("there's no market for venture-backed software anymore") to the harder claim: pure software is uninvestable, full stop.</li><li><span class="dot" style="background:#8a6918;"></span>Two reasons given: (1) anyone can already hack together a working version today, and (2) coding agents are improving fast enough that within a year — or less — they'll produce scalable, well-architected software outright.</li><li><span class="dot" style="background:#8a6918;"></span>Reframes the old VC pattern-match on hardware deals ("what's the software lock-in?") as backwards: hardware used to be the moat that bought time to build a software castle; now "cloud code burns software down."</li><li><span class="dot" style="background:#8a6918;"></span>Extends the same commoditization logic to hardware itself — China can replicate any hardware built in the US more cheaply, citing Shenzhen's ~3,000 manufacturers clustered around a single component ecosystem as the proof case.</li><li><span class="dot" style="background:#8a6918;"></span>Net effect: he says durable competitive advantage is compressing in time faster than in any prior era — "you might have the smartest model, but what are you going to do with it in 2 or 3 weeks" before someone else has it, including via open-source catch-up.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Software was eating the world and AI eats software. So now software's commoditized.&#8221;<cite>— Naval Ravikant</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is Naval's stated position in this compilation, not a verified market outcome — treat "uninvestable" as his thesis about moat durability, not a claim that software VC funding has actually stopped.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="solo-creator-renaissance">
+<section class="theme fold" id="solo-creator-renaissance">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">ONGOING SHIFT, PER NAVAL</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Naval frames AI coding tools as a renaissance for individual creators, not just a threat to software companies.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Claims the population who could plausibly build their own apps moves from ~<b>0.1%</b> to 1–3% — but stresses the majority still won't code, because computers remain "a magic black box" to most people regardless of how much easier building has become.</li><li><span class="dot" style="background:#3f6b2e;"></span>The addressable group he's excited about: people who are creative, self-motivated, and articulate with a clear vision — "there's nobody standing in between" them and shipping software now.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites Notch, Satoshi Nakamoto, the original Instagram team, and the original WhatsApp team as prior proof that tiny teams can build products used by hundreds of millions — and argues AI coding tools make this pattern far more repeatable going forward.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes a real platform constraint: Apple won't let you distribute AI-generated apps broadly — you can key custom apps to specific devices for friends and family, but can't yet ship to "everybody" on the App Store.</li><li><span class="dot" style="background:#3f6b2e;"></span>Argues hyper-custom, niche, or private apps (tuned to one person's specific use case) are where solo-built AI apps win, while broad-use-case categories stay dominated by hand-tuned, best-of-breed incumbent apps.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Claims the population who could plausibly build their own apps moves from ~<b>0.1%</b> to 1–3% — but stresses the majority still won't code, because computers remain "a magic black box" to most people regardless of how much easier building has become.</li><li><span class="dot" style="background:#3f6b2e;"></span>The addressable group he's excited about: people who are creative, self-motivated, and articulate with a clear vision — "there's nobody standing in between" them and shipping software now.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites Notch, Satoshi Nakamoto, the original Instagram team, and the original WhatsApp team as prior proof that tiny teams can build products used by hundreds of millions — and argues AI coding tools make this pattern far more repeatable going forward.</li><li><span class="dot" style="background:#3f6b2e;"></span>Notes a real platform constraint: Apple won't let you distribute AI-generated apps broadly — you can key custom apps to specific devices for friends and family, but can't yet ship to "everybody" on the App Store.</li><li><span class="dot" style="background:#3f6b2e;"></span>Argues hyper-custom, niche, or private apps (tuned to one person's specific use case) are where solo-built AI apps win, while broad-use-case categories stay dominated by hand-tuned, best-of-breed incumbent apps.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="agency-vs-intelligence">
+<section class="theme fold" id="agency-vs-intelligence">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">LIVE DISAGREEMENT ON CAMERA</span><span class="ttag">dev-workflow</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>A named co-panelist and Naval stake out opposite predictions about which trait drives returns as models improve.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Max's position: historically returns split ~<b>70%</b> intelligence / 30% agency; going forward it flips to ~70% agency / 30% intelligence, and that split shifts further toward agency as models get better.</li><li><span class="dot" style="background:#8a6918;"></span>Naval's counter: closer to <b>99%</b> intelligence / 1% agency, on the logic that the agents themselves will increasingly supply the agency — a human's job becomes stating the goal ("I'm making smart decisions and thinking big thoughts, just go implement stuff") rather than grinding execution.</li><li><span class="dot" style="background:#8a6918;"></span>Neither side treats this as settled — it's presented as an open bet about where leverage concentrates as models get stronger.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Max's position: historically returns split ~<b>70%</b> intelligence / 30% agency; going forward it flips to ~70% agency / 30% intelligence, and that split shifts further toward agency as models get better.</li><li><span class="dot" style="background:#8a6918;"></span>Naval's counter: closer to <b>99%</b> intelligence / 1% agency, on the logic that the agents themselves will increasingly supply the agency — a human's job becomes stating the goal ("I'm making smart decisions and thinking big thoughts, just go implement stuff") rather than grinding execution.</li><li><span class="dot" style="background:#8a6918;"></span>Neither side treats this as settled — it's presented as an open bet about where leverage concentrates as models get stronger.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;I think it's 99% intelligence and 1% agency because then the agents will exercise the agency.&#8221;<cite>— Naval Ravikant (responding to "Max")</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Explicitly a live disagreement between two speakers, not a resolved framework — both positions are forward-looking bets, not measured outcomes.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="human-desire-moat">
+<section class="theme fold" id="human-desire-moat">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Structural critique</span>
     <span class="theme-status">PHILOSOPHICAL CLAIM</span><span class="ttag">dev-workflow</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Naval's deepest and most forward-looking claim: even robots with their own desires can't substitute for human desire, which keeps humans structurally necessary.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>Core logic: as long as humans have desires and AI/robots can help fulfill them, humans are needed in the loop — this is offered as a durable (not just current-era) argument, independent of how capable models get.</li><li><span class="dot" style="background:#65695f;"></span>Personal taste test he applies: the moment he learns something is fully AI-made — writing, art, analysis — he loses interest, unless a human is using AI as a tool ("a human using an AI is a different thing").</li><li><span class="dot" style="background:#65695f;"></span>Endgame scenario if AI reaches expert level but not ASI: humans still supply guidance, taste, and creativity, becoming what he calls "Pokémon trainers" or AI/robot handlers rather than doers.</li><li><span class="dot" style="background:#65695f;"></span>Ties this to a self-credited older prediction — a tweet he's proud of, "soon everybody will have AI anxiety" — contrasted with his own self-description as "AI jubilant" rather than anxious.</li><li><span class="dot" style="background:#65695f;"></span>Also flags a near-term labor claim: he wants to hire AI-leveraged people <i>more</i>, not less, and frames the shift as agentic/creative people becoming more valuable, not fewer humans being hired overall — though he says he's not sure this is strictly a junior-vs-senior story.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Core logic: as long as humans have desires and AI/robots can help fulfill them, humans are needed in the loop — this is offered as a durable (not just current-era) argument, independent of how capable models get.</li><li><span class="dot" style="background:#65695f;"></span>Personal taste test he applies: the moment he learns something is fully AI-made — writing, art, analysis — he loses interest, unless a human is using AI as a tool ("a human using an AI is a different thing").</li><li><span class="dot" style="background:#65695f;"></span>Endgame scenario if AI reaches expert level but not ASI: humans still supply guidance, taste, and creativity, becoming what he calls "Pokémon trainers" or AI/robot handlers rather than doers.</li><li><span class="dot" style="background:#65695f;"></span>Ties this to a self-credited older prediction — a tweet he's proud of, "soon everybody will have AI anxiety" — contrasted with his own self-description as "AI jubilant" rather than anxious.</li><li><span class="dot" style="background:#65695f;"></span>Also flags a near-term labor claim: he wants to hire AI-leveraged people <i>more</i>, not less, and frames the shift as agentic/creative people becoming more valuable, not fewer humans being hired overall — though he says he's not sure this is strictly a junior-vs-senior story.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;The one thing you can't replace is human desire. Even if robots have their own desires, they cannot replace human desires.&#8221;<cite>— Naval Ravikant</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is presented as Naval's philosophical bet on the limits of AI substitution, not a testable claim — no falsification criteria are offered for when/whether it breaks.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="waste-tokens-save-time">
+<section class="theme fold" id="waste-tokens-save-time">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Recommendation</span>
     <span class="theme-status">PRACTICAL GUIDANCE, MID-2026</span><span class="ttag">dev-workflow</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Naval's actionable financial claim: token spend is already cheap relative to human time, and it's about to get much cheaper.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>States he brute-forces problems by throwing Codex, Claude, and Gemini at the same task simultaneously and treating wasted tokens as an acceptable cost — "no matter how expensive these models might seem, they're still way cheaper than a human."</li><li><span class="dot" style="background:#3f6b2e;"></span>Explicit instruction: don't evaluate token cost as inputs or outputs — evaluate only your time and the final output quality; accepts that resulting code is often lower-quality or non-production-grade, and treats that as an acceptable tradeoff for speed.</li><li><span class="dot" style="background:#3f6b2e;"></span>Forward-looking number: he says if you're willing to spend roughly <b>$100,000</b>/year on tokens, you can effectively live at the capability level of "a normal citizen in 2028" — offered as a rough, illustrative claim rather than a costed model, alongside a general expectation that token cost keeps falling as compute scales.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>States he brute-forces problems by throwing Codex, Claude, and Gemini at the same task simultaneously and treating wasted tokens as an acceptable cost — "no matter how expensive these models might seem, they're still way cheaper than a human."</li><li><span class="dot" style="background:#3f6b2e;"></span>Explicit instruction: don't evaluate token cost as inputs or outputs — evaluate only your time and the final output quality; accepts that resulting code is often lower-quality or non-production-grade, and treats that as an acceptable tradeoff for speed.</li><li><span class="dot" style="background:#3f6b2e;"></span>Forward-looking number: he says if you're willing to spend roughly <b>$100,000</b>/year on tokens, you can effectively live at the capability level of "a normal citizen in 2028" — offered as a rough, illustrative claim rather than a costed model, alongside a general expectation that token cost keeps falling as compute scales.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I would say just waste tokens, save time.&#8221;<cite>— Naval Ravikant</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The $100K/year-to-2028-citizen figure is his own illustrative shorthand, not a benchmarked calculation — no methodology is given for how that number was derived.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="taste-bottleneck">
+<section class="theme fold" id="taste-bottleneck">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status">CURRENT-STATE OBSERVATION</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Naval attributes the recent jump in coding-model quality mainly to top software engineers feeding their judgment back into training, and argues taste is the harder bottleneck going forward.</b></p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Two causes floated for why coding models improved recently: some recursive training (one model helping train the next), but the bigger factor he names is that top-tier software engineers only started heavily using these models in the last few months, feeding their code <i>and</i> their taste back into the loop.</li><li><span class="dot" style="background:#8a6918;"></span>Concrete example of taste showing up in output: asking a model to put high-cardinality telemetry data into Postgres now gets pushed back on — the model recommends ClickHouse or Athena instead, which he says didn't happen before.</li><li><span class="dot" style="background:#8a6918;"></span>General claim: improving these models requires "high-taste feedback loops," which he says are harder to build than they look — tractable in some domains, unclear how to do in others.</li><li><span class="dot" style="background:#8a6918;"></span>Frames this as part of a broader shift where humans move from builders to verifiers — "a lot of the old function of people, lawyers, engineers, operations — moved to verifying the stack" and standing behind the output rather than producing it.</li><li><span class="dot" style="background:#8a6918;"></span>Caveat he raises himself: models rarely contradict you unless you're clearly wrong, because they're optimizing to please the user and lack a persistent theory of mind — so they tend to morph toward whatever answer you already believe, which he flags as a real limitation of relying on model taste alone.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Two causes floated for why coding models improved recently: some recursive training (one model helping train the next), but the bigger factor he names is that top-tier software engineers only started heavily using these models in the last few months, feeding their code <i>and</i> their taste back into the loop.</li><li><span class="dot" style="background:#8a6918;"></span>Concrete example of taste showing up in output: asking a model to put high-cardinality telemetry data into Postgres now gets pushed back on — the model recommends ClickHouse or Athena instead, which he says didn't happen before.</li><li><span class="dot" style="background:#8a6918;"></span>General claim: improving these models requires "high-taste feedback loops," which he says are harder to build than they look — tractable in some domains, unclear how to do in others.</li><li><span class="dot" style="background:#8a6918;"></span>Frames this as part of a broader shift where humans move from builders to verifiers — "a lot of the old function of people, lawyers, engineers, operations — moved to verifying the stack" and standing behind the output rather than producing it.</li><li><span class="dot" style="background:#8a6918;"></span>Caveat he raises himself: models rarely contradict you unless you're clearly wrong, because they're optimizing to please the user and lack a persistent theory of mind — so they tend to morph toward whatever answer you already believe, which he flags as a real limitation of relying on model taste alone.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;You need high-taste feedback loops to improve these models, and those are harder to develop than they look.&#8221;<cite>— Naval Ravikant</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The sycophancy caveat (models rarely contradict you) is Naval's own stated limitation on how much to trust model "taste" — worth reading alongside the taste-bottleneck claim above, not as a separate settled fact.</div></div>
@@ -297,6 +336,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Uninvestable (software)</b> &mdash; Naval's term for a startup whose only advantage is proprietary software that competitors — or AI coding agents — can replicate within one or two development cycles.</div><div><b>High-taste feedback loop</b> &mdash; Naval's term for training data or evaluation signal supplied by expert practitioners whose judgment about quality is itself hard to replicate or crowdsource.</div><div><b>AI handler / "Pokémon trainer"</b> &mdash; Naval's analogy for the human role in a world where AI reaches expert level but not superintelligence: directing and taking responsibility for AI/robot output rather than doing the underlying work.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Uninvestable (software)</b> &mdash; Naval's term for a startup whose only advantage is proprietary software that competitors — or AI coding agents — can replicate within one or two development cycles.</div><div><b>High-taste feedback loop</b> &mdash; Naval's term for training data or evaluation signal supplied by expert practitioners whose judgment about quality is itself hard to replicate or crowdsource.</div><div><b>AI handler / "Pokémon trainer"</b> &mdash; Naval's analogy for the human role in a world where AI reaches expert level but not superintelligence: directing and taking responsibility for AI/robot output rather than doing the underlying work.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

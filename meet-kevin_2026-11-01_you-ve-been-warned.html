@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>You've been WARNED.</h1>
     <div class="byline">
       Channel: <b>Meet Kevin</b> &middot; Speaker: <b>Kevin Paffrath</b> &middot; <b>2026-11-01</b>
-      <div class="stats-line">3 threads · sell-off as a momentum and leverage flush · JPMorgan's earnings and macro case · Iran talks, oil and midterm odds &middot; <a href="https://www.youtube.com/watch?v=5PPwXRkbNxM" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">3 threads · sell-off as a momentum and leverage flush · JPMorgan's earnings and macro case · Iran talks, oil and midterm odds &middot; </span><a href="https://www.youtube.com/watch?v=5PPwXRkbNxM" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="momentum-flush">
+<section class="theme fold" id="momentum-flush">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">MOMENTUM BASKET -30% · RSP NEAR HIGHS</span><span class="ttag">finance</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Leveraged AI-trade funds got liquidated while the broad market kept making highs.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The <b>momentum basket is down ~30%</b>, while the S&amp;P 500 equal-weight index (RSP) is next to all-time highs, even through two weeks of tech fear; rumors of liquidations of highly leveraged positions persist.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin's framing: leveraged funds in the AI trade get liquidated, giving a cheaper entry, while the broad market quietly makes new highs that no earnings headline covers.</li><li><span class="dot" style="background:#3f6b2e;"></span>The VIX is at its highest level since the Iranian tensions began, and skew has risen in the sell-off, which Kevin reads as hedges bought in a panic; he says hedge funds were buying roughly five shorts per long, in his own oversimplified read.</li><li><span class="dot" style="background:#3f6b2e;"></span>Nasdaq 100 short interest is the highest since 2023, and retail put record money into leveraged ETFs, which is bullish sentiment but a risk if they paper-hand.</li><li><span class="dot" style="background:#3f6b2e;"></span>Google is hit by falling search, and Intel by consumer PC sales falling on high memory prices after the AI boom lifted memory costs; Kevin says that is not a sign the AI boom is over.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The <b>momentum basket is down ~30%</b>, while the S&amp;P 500 equal-weight index (RSP) is next to all-time highs, even through two weeks of tech fear; rumors of liquidations of highly leveraged positions persist.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin's framing: leveraged funds in the AI trade get liquidated, giving a cheaper entry, while the broad market quietly makes new highs that no earnings headline covers.</li><li><span class="dot" style="background:#3f6b2e;"></span>The VIX is at its highest level since the Iranian tensions began, and skew has risen in the sell-off, which Kevin reads as hedges bought in a panic; he says hedge funds were buying roughly five shorts per long, in his own oversimplified read.</li><li><span class="dot" style="background:#3f6b2e;"></span>Nasdaq 100 short interest is the highest since 2023, and retail put record money into leveraged ETFs, which is bullish sentiment but a risk if they paper-hand.</li><li><span class="dot" style="background:#3f6b2e;"></span>Google is hit by falling search, and Intel by consumer PC sales falling on high memory prices after the AI boom lifted memory costs; Kevin says that is not a sign the AI boom is over.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;this is not a stock market that's falling apart.&#8221;<cite>— Kevin Paffrath</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>RSP<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>S&amp;P 500 equal-weight ETF sitting near all-time highs during the sell-off.</span></div><div class="namechip"><b>Intel (INTC)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Missed on PC sales as memory prices rose; Kevin calls it unrelated to the AI boom.</span></div><div class="namechip"><b>Alphabet (GOOGL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Sell-off blamed on weak search, treated as an idiosyncratic issue.</span></div><div class="namechip"><b>SK Hynix<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Kevin points anxious holders to its earnings call and an earlier brief.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kevin says he has been over-exposed to margin in his own career and now carries no debt, so he treats drops as short-term volatility. The hedge-fund short ratio is his rough read, not a cited figure.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="jpm-bull-case">
+<section class="theme fold" id="jpm-bull-case">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">JPMORGAN TACTICALLY BULLISH · KEVIN 9/10</span><span class="ttag">finance</span><span class="ttag">macro-rates</span><span class="ttag">biotech</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">With fear at extreme levels, JPMorgan says the economy and earnings are holding and this is the best buying window.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Macro: Q3 GDP at <b>3.4%</b> and flash PMIs at 5% real growth for the second straight month; Kevin says this is why he calls the sell-off not an economy thing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Earnings forecast: revenue +<b>13%</b>, earnings per share +30%, margins near 15%, framed as trend growth plus rising earnings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Breadth: eight of 11 sectors are up over the month, led by energy, staples, utilities, healthcare and financials.</li><li><span class="dot" style="background:#3f6b2e;"></span>Positioning: JPMorgan thinks forced sellers have mostly sold and breadth is holding, and calls this the best seasonal window before midterms and the worst month for tech.</li><li><span class="dot" style="background:#3f6b2e;"></span>Healthcare is the second-best sector of the year after pharma forward P/E caught up to S&amp;P 500 levels; Kevin has been buying Eli Lilly and Moderna for three or four months and offsets hardware losses with the balance.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin rates fundamentals 10 out of 10 and his bear-bull scale 9 out of 10, and says AI will cut human pricing power, so studying AI daily is his homework.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Macro: Q3 GDP at <b>3.4%</b> and flash PMIs at 5% real growth for the second straight month; Kevin says this is why he calls the sell-off not an economy thing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Earnings forecast: revenue +<b>13%</b>, earnings per share +30%, margins near 15%, framed as trend growth plus rising earnings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Breadth: eight of 11 sectors are up over the month, led by energy, staples, utilities, healthcare and financials.</li><li><span class="dot" style="background:#3f6b2e;"></span>Positioning: JPMorgan thinks forced sellers have mostly sold and breadth is holding, and calls this the best seasonal window before midterms and the worst month for tech.</li><li><span class="dot" style="background:#3f6b2e;"></span>Healthcare is the second-best sector of the year after pharma forward P/E caught up to S&amp;P 500 levels; Kevin has been buying Eli Lilly and Moderna for three or four months and offsets hardware losses with the balance.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin rates fundamentals 10 out of 10 and his bear-bull scale 9 out of 10, and says AI will cut human pricing power, so studying AI daily is his homework.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>JPMorgan (JPM)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Source of the tactically bullish call, GDP and earnings forecasts.</span></div><div class="namechip"><b>Eli Lilly (LLY)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · Medium · 3-4 months so far</span></b><span>Bought over the past three or four months as pharma re-rates.</span></div><div class="namechip"><b>Moderna (MRNA)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · Medium · 3-4 months so far</span></b><span>Bought alongside Lilly; Kevin is a big fan.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kevin says he dislikes JPMorgan as a bank but agrees with its call; the forecasts are JPMorgan's, relayed by him.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="iran-oil-midterms">
+<section class="theme fold" id="iran-oil-midterms">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">IRAN TALKS IN DOHA · MIDTERMS</span><span class="ttag">geopolitics</span><span class="ttag">energy</span><span class="ttag">policy</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Hope of a deal sends stocks higher, strikes send oil up, and the political incentive may be pushing a deal.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Al Jazeera: Iran's foreign minister says Tehran is studying a letter from JD Vance, with talks continuing in Doha through mediators including Qatar; Iranians and mediators say US officials have changed tone from stonewalling and demanding a <b>50%</b> cut to asking about a deal.</li><li><span class="dot" style="background:#8a6918;"></span>JPMorgan calls Iran the swing factor: strikes lift oil sharply, while talks that lead anywhere take stocks "straight up".</li><li><span class="dot" style="background:#8a6918;"></span>TS Lombard says a war restart after midterms is mostly priced in, but a 1970s-style tail risk with oil above <b>$140</b> a barrel is not.</li><li><span class="dot" style="background:#8a6918;"></span>Goldman Sachs cites Kalshi odds of about <b>65%</b> for a Democratic sweep; Kevin reads Senate control at 92% and House at 94% in that market.</li><li><span class="dot" style="background:#8a6918;"></span>Kevin's speculation: with Republicans facing a rout, the pivot to an Iran deal and credit to JD Vance could be strategic positioning for 2028.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Al Jazeera: Iran's foreign minister says Tehran is studying a letter from JD Vance, with talks continuing in Doha through mediators including Qatar; Iranians and mediators say US officials have changed tone from stonewalling and demanding a <b>50%</b> cut to asking about a deal.</li><li><span class="dot" style="background:#8a6918;"></span>JPMorgan calls Iran the swing factor: strikes lift oil sharply, while talks that lead anywhere take stocks "straight up".</li><li><span class="dot" style="background:#8a6918;"></span>TS Lombard says a war restart after midterms is mostly priced in, but a 1970s-style tail risk with oil above <b>$140</b> a barrel is not.</li><li><span class="dot" style="background:#8a6918;"></span>Goldman Sachs cites Kalshi odds of about <b>65%</b> for a Democratic sweep; Kevin reads Senate control at 92% and House at 94% in that market.</li><li><span class="dot" style="background:#8a6918;"></span>Kevin's speculation: with Republicans facing a rout, the pivot to an Iran deal and credit to JD Vance could be strategic positioning for 2028.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kevin says the Al Jazeera report could be fake news or branding; the odds and oil scenarios are third-party figures.</div></div>
@@ -240,6 +276,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -249,12 +286,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🔐</div><div><div class="title">Security tip: keep the account that approves large wires on a hardware key that is offline when not in use; daily-driver accounts can use synced passkeys. <span class="tag">Security</span></div></div></div><div class="irow"><div class="ic">📌</div><div><div class="title">Sources referenced: Al Jazeera, JPMorgan, TS Lombard, Goldman Sachs and Kalshi odds. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Skew</b> &mdash; The extra price of downside protection in options; rising skew in a sell-off means hedges are being bought.</div><div><b>Momentum basket</b> &mdash; A group of recent top-performing stocks, which tends to fall hardest when leveraged funds unwind.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>2 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Skew</b> &mdash; The extra price of downside protection in options; rising skew in a sell-off means hedges are being bought.</div><div><b>Momentum basket</b> &mdash; A group of recent top-performing stocks, which tends to fall hardest when leveraged funds unwind.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

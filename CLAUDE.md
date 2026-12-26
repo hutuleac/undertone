@@ -59,6 +59,9 @@ Key things baked into the current skill that aren't obvious from a first read:
   `search-hits.json` and fetched after first paint — commit it with `index.html` (`finish.py` does).
   Design changes go in `generate.py`/`signals.py`, never in the generated HTML. Critique snapshots:
   `.impeccable/critique/`.
+- **Phone layout (Dec 2026):** up to 640px a brief shows each theme as title + lead, with details, relationships and
+  glossary behind a tap (`fold_btn`, `FOLD_JS`, one media block in `CSS`). Everything stays in the HTML and is open on
+  desktop, in print and without JS. Test: `test_brief.py`. Not built: a sticky theme bar with reading progress.
 - **Channel names feed brief slugs.** Never rename `channel` in a data file to merge channels — it
   creates duplicate briefs. Merge display names via `CHANNEL_ALIASES` in `generate.py` and add the
   speaker string as an alias in `kb/entities.json`.

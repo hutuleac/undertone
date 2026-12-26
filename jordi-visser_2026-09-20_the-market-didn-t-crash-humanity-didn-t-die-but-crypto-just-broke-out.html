@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>The Market Didn't Crash, Humanity Didn't Die — But Crypto Just Broke Out</h1>
     <div class="byline">
       Channel: <b>Jordi Visser</b> &middot; Speaker: <b>Jordi Visser</b> &middot; <b>2026-09-20</b>
-      <div class="stats-line">5 threads · crypto-as-the-AI-trade thesis, AI-doom bear porn dismissed as noise, why rate hikes and $105 oil no longer move the AI trade, Mag7/portfolio positioning, and the agentic-AI infrastructure build-out into biotech and consumer agents &middot; <a href="https://www.youtube.com/watch?v=BkNzS8Ia-7k" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · crypto-as-the-AI-trade thesis, AI-doom bear porn dismissed as noise, why rate hikes and $105 oil no longer move the AI trade, Mag7/portfolio positioning, and the agentic-AI infrastructure build-out into biotech and consumer agents &middot; </span><a href="https://www.youtube.com/watch?v=BkNzS8Ia-7k" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="crypto-ai-trade">
+<section class="theme fold" id="crypto-ai-trade">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">BUYING — largest portfolio weight, rotated out of AI infrastructure names</span><span class="ttag">crypto</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Crypto isn't a side bet on AI — Visser argues it's the actual AI trade, and this week it broke out.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>His 46-name crypto index (6 public stocks — Coinbase, Robinhood, Circle — plus tokens) made new highs for the year: <b>+8.4%</b> on the day, +14% month-to-date, +32% year-to-date; 43 of 46 names above their 50-day moving average.</li><li><span class="dot" style="background:#3f6b2e;"></span>Quarter-to-date: <b>Ethereum +66%</b>, <b>Bitcoin +53%</b>, <b>Solana +38%</b> — the three layer-ones he says to focus on.</li><li><span class="dot" style="background:#3f6b2e;"></span>Thesis: crypto "was built for AI" — wealthy institutions holding the <b>$900 trillion</b> fiat system never needed it, but AI agents transacting digitally do, and that demand is only now arriving.</li><li><span class="dot" style="background:#3f6b2e;"></span>Ghost-city analogy: like Chinese infrastructure built 2003–2013 ahead of demand, or dot-com buildout before the 2007 iPhone, crypto's 16-year infrastructure phase is ending as agent-driven usage (tokenization, stablecoins, on-chain velocity) shows up.</li><li><span class="dot" style="background:#3f6b2e;"></span>Portfolio rotation: roughly <b>80% AI / 20% crypto</b> earlier this year is now <b>~20% AI</b>, with crypto and silver making up most of the book; still adding to crypto, not adding to AI infrastructure names at current levels.</li><li><span class="dot" style="background:#3f6b2e;"></span>Upcoming regulatory tailwinds: US markets expand to <b>23-hour weekday trading on December 6</b>, and the SEC rolled out a <b>5-year exemption for tokenized stocks</b> — though the Clarity Act itself did not pass this week.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 5 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>His 46-name crypto index (6 public stocks — Coinbase, Robinhood, Circle — plus tokens) made new highs for the year: <b>+8.4%</b> on the day, +14% month-to-date, +32% year-to-date; 43 of 46 names above their 50-day moving average.</li><li><span class="dot" style="background:#3f6b2e;"></span>Quarter-to-date: <b>Ethereum +66%</b>, <b>Bitcoin +53%</b>, <b>Solana +38%</b> — the three layer-ones he says to focus on.</li><li><span class="dot" style="background:#3f6b2e;"></span>Thesis: crypto "was built for AI" — wealthy institutions holding the <b>$900 trillion</b> fiat system never needed it, but AI agents transacting digitally do, and that demand is only now arriving.</li><li><span class="dot" style="background:#3f6b2e;"></span>Ghost-city analogy: like Chinese infrastructure built 2003–2013 ahead of demand, or dot-com buildout before the 2007 iPhone, crypto's 16-year infrastructure phase is ending as agent-driven usage (tokenization, stablecoins, on-chain velocity) shows up.</li><li><span class="dot" style="background:#3f6b2e;"></span>Portfolio rotation: roughly <b>80% AI / 20% crypto</b> earlier this year is now <b>~20% AI</b>, with crypto and silver making up most of the book; still adding to crypto, not adding to AI infrastructure names at current levels.</li><li><span class="dot" style="background:#3f6b2e;"></span>Upcoming regulatory tailwinds: US markets expand to <b>23-hour weekday trading on December 6</b>, and the SEC rolled out a <b>5-year exemption for tokenized stocks</b> — though the Clarity Act itself did not pass this week.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;10% chance AI kills humanity. 100% chance crypto was built for AI.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High · 12+ months</span></b><span>Up 53% quarter-to-date; Visser sees another ~15% upside from the current breakout level.</span></div><div class="namechip"><b>Ethereum (ETH)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High · 12+ months</span></b><span>Up 66% quarter-to-date; one of the three layer-ones he's focused on.</span></div><div class="namechip"><b>Solana (SOL)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · Medium · 12+ months</span></b><span>Up 38% quarter-to-date.</span></div><div class="namechip"><b>Coinbase, Robinhood, Circle<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>The public-stock names inside his 46-name crypto index.</span></div><div class="namechip"><b>Silver<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · Medium</span></b><span>Now makes up most of his portfolio alongside crypto, following the rotation out of AI names.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is Visser's own concentrated, actively-traded position (he names it explicitly) — not a neutral index; he's been telegraphing this specific pivot since May/June.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-doom-noise">
+<section class="theme fold" id="ai-doom-noise">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">DISMISSED — treated as noise, not a tradeable signal</span><span class="ttag">ai-infra</span><span class="ttag">geopolitics</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">A week stacked with doom headlines moved hedge fund inboxes but not the market — Visser says that's the tell.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>An Anthropic researcher's <b>10% AI-extinction estimate</b> and Dario Amodei's public call to "slow down" drove a rotation (software up, semis down ~10% relative underperformance) but no lasting damage.</li><li><span class="dot" style="background:#8a6918;"></span>Elon Musk, in a Ted Cruz interview, put the odds at <b>10-20% chance of AI-driven human extinction within 10 years</b>, but an <b>80-90% chance of extreme prosperity</b> — Visser calls the expected value "basically all upside."</li><li><span class="dot" style="background:#8a6918;"></span>Other viral doom content cited: a claim of no jobs by 2028 (87M views), an "Anthropic co-founder warns AI agent swarms could seize the internet within a year" story, and a Hugging Face incident he says triggered real (but overstated) fear.</li><li><span class="dot" style="background:#8a6918;"></span>Visser's read: this content pattern is not new — a "why AI will save the world" piece from June 2023 (three months after ChatGPT) shows the doom cycle has repeated for years, and it's timed ahead of the US midterms.</li><li><span class="dot" style="background:#8a6918;"></span><i>Geopolitical angle</i>: he argues adversarial states (Russia, China, Iran) benefit from Americans doubting AI/data-center buildout, so skepticism of the narrative's timing and virality (172M views on one clip) is warranted.</li><li><span class="dot" style="background:#8a6918;"></span>Names the recurring bear voices he dismisses as "bear porn": Michael Burry, Jim Chanos on an AI bubble, Jeffrey Hinton's long-running AI-danger warnings, and Ray Dalio's US debt-crisis thesis — versus a largely unreported cancer-vaccine breakthrough (11M views) he says gets buried by doom content.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>An Anthropic researcher's <b>10% AI-extinction estimate</b> and Dario Amodei's public call to "slow down" drove a rotation (software up, semis down ~10% relative underperformance) but no lasting damage.</li><li><span class="dot" style="background:#8a6918;"></span>Elon Musk, in a Ted Cruz interview, put the odds at <b>10-20% chance of AI-driven human extinction within 10 years</b>, but an <b>80-90% chance of extreme prosperity</b> — Visser calls the expected value "basically all upside."</li><li><span class="dot" style="background:#8a6918;"></span>Other viral doom content cited: a claim of no jobs by 2028 (87M views), an "Anthropic co-founder warns AI agent swarms could seize the internet within a year" story, and a Hugging Face incident he says triggered real (but overstated) fear.</li><li><span class="dot" style="background:#8a6918;"></span>Visser's read: this content pattern is not new — a "why AI will save the world" piece from June 2023 (three months after ChatGPT) shows the doom cycle has repeated for years, and it's timed ahead of the US midterms.</li><li><span class="dot" style="background:#8a6918;"></span><i>Geopolitical angle</i>: he argues adversarial states (Russia, China, Iran) benefit from Americans doubting AI/data-center buildout, so skepticism of the narrative's timing and virality (172M views on one clip) is warranted.</li><li><span class="dot" style="background:#8a6918;"></span>Names the recurring bear voices he dismisses as "bear porn": Michael Burry, Jim Chanos on an AI bubble, Jeffrey Hinton's long-running AI-danger warnings, and Ray Dalio's US debt-crisis thesis — versus a largely unreported cancer-vaccine breakthrough (11M views) he says gets buried by doom content.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Everything I read on AI is just a complete gobbledegook of garbage.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Anthropic<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Researcher's 10% extinction estimate and Dario Amodei's "slow down" comment drove this week's bear narrative; Visser still credits them (with OpenAI) as ahead on frontier capability.</span></div><div class="namechip"><b>OpenAI<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Named alongside Anthropic as the two labs "solving the math prizes," i.e. with a durable capability lead over open source.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">This is Visser's own dismissal, not a resolved debate — the underlying safety concerns (Anthropic's, Hinton's) are from credentialed researchers inside the labs, not fringe accounts.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="no-rate-sensitivity">
+<section class="theme fold" id="no-rate-sensitivity">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">CONFIRMED EVENT — 25bp hawkish hike, 10yr at 2007 levels, oil above $105</span><span class="ttag">macro-rates</span><span class="ttag">energy</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The macro backdrop looked like a sell signal on paper; Visser says the AI trade has stopped being rate-sensitive.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Fed delivered a hawkish 25bp hike; 10-year rates hit their highest level since 2007, oil rose to <b>$105</b> (Brent briefly $110), yet the S&amp;P finished the week down only ~30bp.</li><li><span class="dot" style="background:#3f6b2e;"></span>Nvidia's <b>$5.25 trillion</b> market cap alone now exceeds the entire consumer discretionary household-durables/retail/restaurant sector (~$1.5 trillion, ex-Amazon) — his argument for why Mag7 has no meaningful rate sensitivity.</li><li><span class="dot" style="background:#3f6b2e;"></span>Unlike 2008, households have record home equity and locked-in low mortgage rates, so rate-sensitive balance-sheet stress isn't present; gas as a share of disposable income is near historic lows despite the oil spike.</li><li><span class="dot" style="background:#3f6b2e;"></span>Credit signals confirm calm: HYG relative to his high-yield proxy made new highs, and bond volatility barely moved despite Iran-related oil risk.</li><li><span class="dot" style="background:#3f6b2e;"></span>The AAII bear reading hit 53 combined with VIX below 20 and S&amp;P above its 50-week average — a combination Visser says has only occurred 9 times in 35 years, with historically strong forward returns (~<b>89%</b> positive, cites a ~50.5% average gain).</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites economist Mark Zandi's read as accurate point-by-point: economy near full potential, full employment, inflation above <b>3%</b> driven mainly by energy/tariffs, and AI infrastructure investment now propping up a non-AI economy that's otherwise struggling.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Fed delivered a hawkish 25bp hike; 10-year rates hit their highest level since 2007, oil rose to <b>$105</b> (Brent briefly $110), yet the S&amp;P finished the week down only ~30bp.</li><li><span class="dot" style="background:#3f6b2e;"></span>Nvidia's <b>$5.25 trillion</b> market cap alone now exceeds the entire consumer discretionary household-durables/retail/restaurant sector (~$1.5 trillion, ex-Amazon) — his argument for why Mag7 has no meaningful rate sensitivity.</li><li><span class="dot" style="background:#3f6b2e;"></span>Unlike 2008, households have record home equity and locked-in low mortgage rates, so rate-sensitive balance-sheet stress isn't present; gas as a share of disposable income is near historic lows despite the oil spike.</li><li><span class="dot" style="background:#3f6b2e;"></span>Credit signals confirm calm: HYG relative to his high-yield proxy made new highs, and bond volatility barely moved despite Iran-related oil risk.</li><li><span class="dot" style="background:#3f6b2e;"></span>The AAII bear reading hit 53 combined with VIX below 20 and S&amp;P above its 50-week average — a combination Visser says has only occurred 9 times in 35 years, with historically strong forward returns (~<b>89%</b> positive, cites a ~50.5% average gain).</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites economist Mark Zandi's read as accurate point-by-point: economy near full potential, full employment, inflation above <b>3%</b> driven mainly by energy/tariffs, and AI infrastructure investment now propping up a non-AI economy that's otherwise struggling.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>At $5.25T market cap, cited as evidence the AI trade has decoupled from rate sensitivity; still one of his two largest holdings.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The AAII/VIX statistical setup is base-rate reasoning over a small sample (9 occurrences) — real, but not a guarantee.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="mag7-portfolio">
+<section class="theme fold" id="mag7-portfolio">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">HOLDING — reduced AI weight from ~80% to ~20% of portfolio</span><span class="ttag">ai-infra</span><span class="ttag">semis</span><span class="ttag">finance</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">All seven Mag7 names have been above their 50-day moving average together on only 8 days all year — and it's happening again now.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>That all-seven-above-50-day condition occurred just 8 days in 2026 (about <b>4.5%</b> of trading days); the last prior instance was June 4.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser traces much of this year's AI-bubble bearishness to Oracle's CDS blowing out in October of last year, arguing that set the tone even as the group has since rallied.</li><li><span class="dot" style="background:#3f6b2e;"></span>His own holdings: still owns <b>Nvidia</b> and <b>Marvell</b> as his two biggest AI-adjacent positions, plus <b>Eli Lilly</b> as a large position he considers an AI/biotech name; still holds <b>Fluence</b> despite it being down ~80%.</li><li><span class="dot" style="background:#3f6b2e;"></span>He does not think stocks repeat the Q1 2026 magnitude of AI-driven rally, and isn't adding to AI names at current levels — the incremental capital is going to crypto instead.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robotics/physical systems named as the next vertical to watch, with <b>Tesla</b> flagged as a likely beneficiary.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 5 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>That all-seven-above-50-day condition occurred just 8 days in 2026 (about <b>4.5%</b> of trading days); the last prior instance was June 4.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser traces much of this year's AI-bubble bearishness to Oracle's CDS blowing out in October of last year, arguing that set the tone even as the group has since rallied.</li><li><span class="dot" style="background:#3f6b2e;"></span>His own holdings: still owns <b>Nvidia</b> and <b>Marvell</b> as his two biggest AI-adjacent positions, plus <b>Eli Lilly</b> as a large position he considers an AI/biotech name; still holds <b>Fluence</b> despite it being down ~80%.</li><li><span class="dot" style="background:#3f6b2e;"></span>He does not think stocks repeat the Q1 2026 magnitude of AI-driven rally, and isn't adding to AI names at current levels — the incremental capital is going to crypto instead.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robotics/physical systems named as the next vertical to watch, with <b>Tesla</b> flagged as a likely beneficiary.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I don't think we will ever have another big bull market in stocks like the one we saw in the first quarter of this year for AI.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Marvell (MRVL)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>One of his two largest AI-adjacent holdings alongside Nvidia.</span></div><div class="namechip"><b>Eli Lilly (LLY)<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Large position he considers part of his AI/consumer-agent thesis via IP and biotech collaboration value.</span></div><div class="namechip"><b>Fluence<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>Still held despite being down roughly 80%.</span></div><div class="namechip"><b>Oracle (ORCL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Its October CDS blowout is, in Visser's view, the origin point of this year's AI-bubble bearishness.</span></div><div class="namechip"><b>Tesla (TSLA)<span class="stance" style="background:#8a6918;">WATCHING · Medium</span></b><span>Flagged as a name to watch as robotics/physical-systems agents become the next vertical.</span></div></div>
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="agentic-buildout">
+<section class="theme fold" id="agentic-buildout">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">EARLY STAGE — Visser says this was expected for 2027, arriving now</span><span class="ttag">ai-infra</span><span class="ttag">biotech</span><span class="ttag">robotics</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Leopold Aschenbrenner's 2024 roadmap put this milestone in 2027; Visser says the Navier-Stokes and consumer-agent launches this week show it's arriving now.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Citing hedge fund manager Leopold Aschenbrenner's 2024 "Situational Awareness" paper, Visser frames the current moment as the <b>automated AI researcher</b> inflection point — the trigger for a broader economic step-change (GDP, cognitive labor, robotics).</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites a swarm of <b>10,000 AI agents solving the Navier-Stokes problem in 88 hours</b> as evidence — comparing the organizational model to the Manhattan Project's ~600 scientists working in parallel under Groves.</li><li><span class="dot" style="background:#3f6b2e;"></span>Consumer-agent launches this week: Meta's <b>Muse</b> agent and startup <b>Instinct</b> (fundraising at a $2.5B valuation), following Mark Zuckerberg's June comment that Meta was "way behind on the AI side."</li><li><span class="dot" style="background:#3f6b2e;"></span>Biotech/IP thesis: agent-driven collaboration revalues intellectual property — Eli Lilly's continuous IP acquisition and its "Tune Lab" biotech collaboration model are his example; he expects breakout, Moderna-style non-fundamental repricing rather than steady appreciation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Broken macro chain: earnings growing near <b>30%</b> with essentially zero net hiring outside healthcare — Visser argues the traditional liquidity → GDP → hiring chain no longer applies because agent labor is substituting for headcount.</li><li><span class="dot" style="background:#3f6b2e;"></span>US corporate earnings and software revenue-per-employee are both breaking out of multi-decade channels, which he reads as the productivity signature of agent adoption rather than a bubble.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Citing hedge fund manager Leopold Aschenbrenner's 2024 "Situational Awareness" paper, Visser frames the current moment as the <b>automated AI researcher</b> inflection point — the trigger for a broader economic step-change (GDP, cognitive labor, robotics).</li><li><span class="dot" style="background:#3f6b2e;"></span>Cites a swarm of <b>10,000 AI agents solving the Navier-Stokes problem in 88 hours</b> as evidence — comparing the organizational model to the Manhattan Project's ~600 scientists working in parallel under Groves.</li><li><span class="dot" style="background:#3f6b2e;"></span>Consumer-agent launches this week: Meta's <b>Muse</b> agent and startup <b>Instinct</b> (fundraising at a $2.5B valuation), following Mark Zuckerberg's June comment that Meta was "way behind on the AI side."</li><li><span class="dot" style="background:#3f6b2e;"></span>Biotech/IP thesis: agent-driven collaboration revalues intellectual property — Eli Lilly's continuous IP acquisition and its "Tune Lab" biotech collaboration model are his example; he expects breakout, Moderna-style non-fundamental repricing rather than steady appreciation.</li><li><span class="dot" style="background:#3f6b2e;"></span>Broken macro chain: earnings growing near <b>30%</b> with essentially zero net hiring outside healthcare — Visser argues the traditional liquidity → GDP → hiring chain no longer applies because agent labor is substituting for headcount.</li><li><span class="dot" style="background:#3f6b2e;"></span>US corporate earnings and software revenue-per-employee are both breaking out of multi-decade channels, which he reads as the productivity signature of agent adoption rather than a bubble.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;We're past humans adopting it. That's why this is working.&#8221;<cite>— Jordi Visser</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Meta (META)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Launched its Muse personal AI agent last week, following Zuckerberg's June admission Meta was behind on AI agents.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The Navier-Stokes and "automated AI researcher" framing rests entirely on Aschenbrenner's roadmap and unverified claims about the agent swarm result — Visser presents it as fact without independent sourcing.</div></div>
@@ -278,6 +316,7 @@ html.dark .namechip .stance{color:#fff;}
     <section class="sec">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
+      
       <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
     </section>
 
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎙</div><div><div class="title">Jensen Huang spoke at the All-In Summit this week (Trump called in during the appearance); Visser points listeners to that interview and Brad Gerstner's, which he called "very balanced," over the doom headlines. <span class="tag">AI</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Ghost city</b> &mdash; Visser's recurring analogy (from Chinese infrastructure built 2003-2013 ahead of demand) for crypto today: the infrastructure is built, but usage — now expected to come from AI agents — hasn't filled it in yet.</div><div><b>Automated AI researcher</b> &mdash; A milestone from Leopold Aschenbrenner's 2024 "Situational Awareness" paper describing AI systems capable of autonomous research; Visser argues this year's model releases show it arriving earlier than the paper's 2027 estimate.</div><div><b>Recursive self-improvement (RSI)</b> &mdash; AI systems accelerating their own capability gains, which Visser cites as the reason frontier labs are releasing models faster than expected and why safety concerns have intensified.</div><div><b>AAII bear reading</b> &mdash; A weekly retail-investor sentiment survey; a high bear reading combined with low VIX and a structural bull market (S&amp;P above its 50-week average) is a historically rare, bullish-skewed setup Visser cites this week.</div><div><b>HYG relative to EF</b> &mdash; Visser's proxy for high-yield credit spreads (HYG ETF vs. his equity-yield benchmark), used to gauge whether credit markets are signaling stress independent of rates.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Ghost city</b> &mdash; Visser's recurring analogy (from Chinese infrastructure built 2003-2013 ahead of demand) for crypto today: the infrastructure is built, but usage — now expected to come from AI agents — hasn't filled it in yet.</div><div><b>Automated AI researcher</b> &mdash; A milestone from Leopold Aschenbrenner's 2024 "Situational Awareness" paper describing AI systems capable of autonomous research; Visser argues this year's model releases show it arriving earlier than the paper's 2027 estimate.</div><div><b>Recursive self-improvement (RSI)</b> &mdash; AI systems accelerating their own capability gains, which Visser cites as the reason frontier labs are releasing models faster than expected and why safety concerns have intensified.</div><div><b>AAII bear reading</b> &mdash; A weekly retail-investor sentiment survey; a high bear reading combined with low VIX and a structural bull market (S&amp;P above its 50-week average) is a historically rare, bullish-skewed setup Visser cites this week.</div><div><b>HYG relative to EF</b> &mdash; Visser's proxy for high-yield credit spreads (HYG ETF vs. his equity-yield benchmark), used to gauge whether credit markets are signaling stress independent of rates.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

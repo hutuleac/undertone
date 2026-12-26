@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>COMPANIILE TRANSMIT UN AVERTISMENT?</h1>
     <div class="byline">
       Channel: <b>Grow your WEALTH - Valentin Dragu si Alex Marian</b> &middot; Speaker: <b>Valentin Dragu and Alex Marian (co-hosts)</b> &middot; <b>2026-07-26</b>
-      <div class="stats-line">5 threads · ECB rate hold amid Hormuz/Red Sea shipping risk and Trump's tariff strategy, a mixed Magnificent 7 earnings check (bullish Google under $300, cautious Tesla), IBM and Oracle's diverging bad-earnings reactions, Chinese AI models pressuring US compute costs, and warning signs building in Romania's real estate market. &middot; <a href="https://www.youtube.com/watch?v=6Xu_jAISMCc" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · ECB rate hold amid Hormuz/Red Sea shipping risk and Trump's tariff strategy, a mixed Magnificent 7 earnings check (bullish Google under $300, cautious Tesla), IBM and Oracle's diverging bad-earnings reactions, Chinese AI models pressuring US compute costs, and warning signs building in Romania's real estate market. &middot; </span><a href="https://www.youtube.com/watch?v=6Xu_jAISMCc" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="ecb-hormuz-tariffs">
+<section class="theme fold" id="ecb-hormuz-tariffs">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">WATCHING — Hormuz/Red Sea calm not expected to hold</span><span class="ttag">macro-rates</span><span class="ttag">geopolitics</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>The ECB's pause after a prior hike is read as a deliberate wait-and-see move</b>, while renewed America-Iran tension and Houthi threats to a second key strait raise real shipping-cost risk the hosts don't expect to resolve quickly.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>ECB held rates after a prior increase; hosts read this as testing how consumer spending behaves once people return from summer vacations, not evidence Europe is at inflation risk — European consumption is structurally lower than US consumption in their view.</li><li><span class="dot" style="background:#8a6918;"></span>Beyond the well-known Strait of Hormuz blockade risk, Houthi forces (backed by Iran) are separately threatening the Bab-el-Mandeb strait and Red Sea shipping — a blockage there would force Asia-Europe trade around Africa and back through Gibraltar, extending transit time and raising shipping insurance costs.</li><li><span class="dot" style="background:#8a6918;"></span>Hosts are skeptical the prior America-Iran treaty signing (announced on Trump's birthday) reflects a real de-escalation, and note that America itself is a net oil exporter, so a Hormuz blockage would hurt other states more than the US directly.</li><li><span class="dot" style="background:#8a6918;"></span>Frame Ukraine's drone strikes on Russian oil refineries as complementary to this same US strategy — removing alternative trade/energy routes at the same time only the US-controlled route stays viable.</li><li><span class="dot" style="background:#8a6918;"></span>Trump's renewed tariff push is read as a forcing mechanism, not just a rhetorical threat: pressuring companies/states that agreed to invest in US production (from the original April 2025 round) to actually follow through and accelerate those facilities before his term ends.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>ECB held rates after a prior increase; hosts read this as testing how consumer spending behaves once people return from summer vacations, not evidence Europe is at inflation risk — European consumption is structurally lower than US consumption in their view.</li><li><span class="dot" style="background:#8a6918;"></span>Beyond the well-known Strait of Hormuz blockade risk, Houthi forces (backed by Iran) are separately threatening the Bab-el-Mandeb strait and Red Sea shipping — a blockage there would force Asia-Europe trade around Africa and back through Gibraltar, extending transit time and raising shipping insurance costs.</li><li><span class="dot" style="background:#8a6918;"></span>Hosts are skeptical the prior America-Iran treaty signing (announced on Trump's birthday) reflects a real de-escalation, and note that America itself is a net oil exporter, so a Hormuz blockage would hurt other states more than the US directly.</li><li><span class="dot" style="background:#8a6918;"></span>Frame Ukraine's drone strikes on Russian oil refineries as complementary to this same US strategy — removing alternative trade/energy routes at the same time only the US-controlled route stays viable.</li><li><span class="dot" style="background:#8a6918;"></span>Trump's renewed tariff push is read as a forcing mechanism, not just a rhetorical threat: pressuring companies/states that agreed to invest in US production (from the original April 2025 round) to actually follow through and accelerate those facilities before his term ends.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;What is happening in the Persian Gulf will not last... as long as the state of Israel and Muslim countries exist, it will not be peaceful.&#8221;<cite>— Valentin Dragu</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Hosts explicitly say they don't know whether the Ukraine conflict or Iran tension resolves before the US midterms — this is a stated hope, not a confident forecast.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="mag7-earnings-check">
+<section class="theme fold" id="mag7-earnings-check">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">WATCHING — buy zones identified, correction still expected first</span><span class="ttag">ai-infra</span><span class="ttag">finance</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>A deliberately contrarian read on two reports the market didn't love:</b> Google's first negative free cash flow in over a decade and Intel's muted reaction to a genuinely good quarter, both explained by AI/semiconductor capex rather than business weakness.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Google posted its first negative free cash flow in roughly 10-15 years, driven by heavy AI/cloud capex plus dilution from a recent share and convertible-bond issuance — the hosts call themselves contrarian versus the market's negative reaction, citing DeepMind's efficiency as a reason to expect the investment to pay off.</li><li><span class="dot" style="background:#3f6b2e;"></span>Stated plan: once their community reopens to new members, those with a moderate-dynamic risk profile will be directed to buy Google aggressively below <b>$300, </b>expecting substantial share-price growth over the next 2-3+ years even accounting for a broader market crash expected in 4-6 years.</li><li><span class="dot" style="background:#3f6b2e;"></span>Intel's report is called genuinely strong (~<b>4%</b> relevant growth metric) but landed in a negative market context (filmed the same week as anticipated US/Israel strikes on Iran) — Intel is also flagged as benefiting from a US government investment and a wave of options activity that had already pushed the stock up aggressively beforehand.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tesla's weaker report is attributed to heavy ongoing capex (new Terafab chip facility, Optimus robot production, energy megapacks) pressuring cash and the balance sheet, not core business failure — hosts expect near-term pressure on the share price from analyst downgrades before 'explosive growth again' post-correction.</li><li><span class="dot" style="background:#3f6b2e;"></span>Explicit volatility warning on Tesla: every year has seen a <b>50%</b>+ peak-to-trough drawdown, and the hosts say a drop toward $250 (from a $480-490 peak) during the expected August-September market correction is realistic — framed as 'pain' existing holders must accept, and a fresh entry opportunity for those without a position.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Google posted its first negative free cash flow in roughly 10-15 years, driven by heavy AI/cloud capex plus dilution from a recent share and convertible-bond issuance — the hosts call themselves contrarian versus the market's negative reaction, citing DeepMind's efficiency as a reason to expect the investment to pay off.</li><li><span class="dot" style="background:#3f6b2e;"></span>Stated plan: once their community reopens to new members, those with a moderate-dynamic risk profile will be directed to buy Google aggressively below <b>$300, </b>expecting substantial share-price growth over the next 2-3+ years even accounting for a broader market crash expected in 4-6 years.</li><li><span class="dot" style="background:#3f6b2e;"></span>Intel's report is called genuinely strong (~<b>4%</b> relevant growth metric) but landed in a negative market context (filmed the same week as anticipated US/Israel strikes on Iran) — Intel is also flagged as benefiting from a US government investment and a wave of options activity that had already pushed the stock up aggressively beforehand.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tesla's weaker report is attributed to heavy ongoing capex (new Terafab chip facility, Optimus robot production, energy megapacks) pressuring cash and the balance sheet, not core business failure — hosts expect near-term pressure on the share price from analyst downgrades before 'explosive growth again' post-correction.</li><li><span class="dot" style="background:#3f6b2e;"></span>Explicit volatility warning on Tesla: every year has seen a <b>50%</b>+ peak-to-trough drawdown, and the hosts say a drop toward $250 (from a $480-490 peak) during the expected August-September market correction is realistic — framed as 'pain' existing holders must accept, and a fresh entry opportunity for those without a position.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Google at under $300 is a very big opportunity for the future because it will remain one of the largest companies.&#8221;<cite>— Alex Marian</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Alphabet (GOOGL)<span class="stance" style="background:#3f6b2e;">BUYING-ADDING · High · 2-3+ years</span></b><span>First negative free cash flow in 10-15 years on heavy AI/cloud capex; hosts call a sub-$300 price 'a very big opportunity' and plan to buy aggressively there.</span></div><div class="namechip"><b>Intel (INTC)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Genuinely good quarter, muted market reaction given negative macro backdrop; benefiting from US government investment.</span></div><div class="namechip"><b>Tesla (TSLA)<span class="stance" style="background:#3f6b2e;">OWNS · Medium · 2-3 years</span></b><span>Weaker report attributed to heavy AI/robotics/energy capex; hosts hold the position and expect a drop toward $250 before 'explosive growth again.'</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The Google buy-below-$300 plan is explicitly tied to their community reopening and to a specific (moderate-dynamic) risk profile — not a blanket recommendation for all investors.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ibm-oracle-diverge">
+<section class="theme fold" id="ibm-oracle-diverge">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Contested</span>
     <span class="theme-status">AVOIDING both, for different reasons</span><span class="ttag">ai-infra</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Two bad reports, two very different verdicts:</b> IBM's weak quarter exposes a stock the hosts think ran up purely on quantum-computing government-funding hype, while Oracle's collapse is treated as a real solvency-adjacent risk, not a buyable dip.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>IBM had pre-warned of a weaker quarter, but the actual results still disappointed relative to inflated expectations — the hosts argue IBM's share price ran up faster than the underlying business justified, fueled by US government quantum-computing investment rather than IBM's own growth quality.</li><li><span class="dot" style="background:#a23f22;"></span>Explicit stance: 'I wouldn't buy IBM no matter how much it drops' — grouped with Adobe, Intuit, and Salesforce as companies they'd avoid at any price, versus other beaten-down names they consider genuinely interesting.</li><li><span class="dot" style="background:#a23f22;"></span>Oracle is down roughly <b>64%</b> and called a real 'meltdown' (versus a normal correction) — driven by over $150 billion in debt and multiple quarters of negative free cash flow, despite a new $7 billion Pentagon contract (recognized incrementally over the contract's life, not booked all at once).</li><li><span class="dot" style="background:#a23f22;"></span>Cites Michael Burry's public short position on Oracle as validating their own prior bearish read, and flags that Oracle amortizes GPU/chip investments (Nvidia, AMD) over 5-6 years on the balance sheet despite those chips potentially having a much shorter useful life given the pace of hardware improvement.</li><li><span class="dot" style="background:#a23f22;"></span>Distinguishes Oracle's situation from Meta's earlier metaverse retreat: once a company is this committed to AI infrastructure investment (debt taken on, capacity built), walking it back isn't realistic the way abandoning a discretionary bet like the metaverse was — the investment either pays off or the company is stuck with it.</li><li><span class="dot" style="background:#a23f22;"></span>Hosts disclose they already exited their own Oracle position near its highs (~<b>$300</b>) rather than holding through the collapse, framing this explicitly as capital discipline over attachment to Larry Ellison's leadership.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>IBM had pre-warned of a weaker quarter, but the actual results still disappointed relative to inflated expectations — the hosts argue IBM's share price ran up faster than the underlying business justified, fueled by US government quantum-computing investment rather than IBM's own growth quality.</li><li><span class="dot" style="background:#a23f22;"></span>Explicit stance: 'I wouldn't buy IBM no matter how much it drops' — grouped with Adobe, Intuit, and Salesforce as companies they'd avoid at any price, versus other beaten-down names they consider genuinely interesting.</li><li><span class="dot" style="background:#a23f22;"></span>Oracle is down roughly <b>64%</b> and called a real 'meltdown' (versus a normal correction) — driven by over $150 billion in debt and multiple quarters of negative free cash flow, despite a new $7 billion Pentagon contract (recognized incrementally over the contract's life, not booked all at once).</li><li><span class="dot" style="background:#a23f22;"></span>Cites Michael Burry's public short position on Oracle as validating their own prior bearish read, and flags that Oracle amortizes GPU/chip investments (Nvidia, AMD) over 5-6 years on the balance sheet despite those chips potentially having a much shorter useful life given the pace of hardware improvement.</li><li><span class="dot" style="background:#a23f22;"></span>Distinguishes Oracle's situation from Meta's earlier metaverse retreat: once a company is this committed to AI infrastructure investment (debt taken on, capacity built), walking it back isn't realistic the way abandoning a discretionary bet like the metaverse was — the investment either pays off or the company is stuck with it.</li><li><span class="dot" style="background:#a23f22;"></span>Hosts disclose they already exited their own Oracle position near its highs (~<b>$300</b>) rather than holding through the collapse, framing this explicitly as capital discipline over attachment to Larry Ellison's leadership.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;We are not in the capital market to fall in love with a company or a CEO.&#8221;<cite>— Valentin Dragu</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>IBM (IBM)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · High</span></b><span>Weak quarter versus inflated expectations; hosts call the rally overextended quantum-computing hype and would avoid it at any price.</span></div><div class="namechip"><b>Oracle (ORCL)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · High</span></b><span>Down ~64% on $150B+ debt and negative free cash flow; hosts call it a genuine meltdown, already exited their own position near the highs, and see further downside risk toward $70-80.</span></div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#8a6918;">WATCHING · Medium</span></b><span>Flagged as a much better-positioned alternative to Oracle if it corrects below $170.</span></div><div class="namechip"><b>AMD<span class="stance" style="background:#8a6918;">WATCHING · Medium</span></b><span>Flagged as a better-positioned alternative to Oracle if it corrects toward $450 or lower.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Hosts say Oracle's real danger isn't just further downside (they cite $70-80 as plausible) but the risk of the stock staying depressed for a long time — a scenario that wears down holders into selling at a loss.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="chinese-ai-cost-pressure">
+<section class="theme fold" id="chinese-ai-cost-pressure">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">WATCHING — possible semiconductor-sector correction ahead</span><span class="ttag">ai-infra</span><span class="ttag">geopolitics</span><span class="ttag">semis</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Kimi K3 is framed as the first genuinely competitive Chinese model since DeepSeek</b>, arriving with a fraction of US AI capex — which the hosts read as good for competitive pressure on US labs, even while it raises questions about semiconductor investment cycles.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>US AI capex runs into the hundreds of billions versus tens of billions reported by Chinese labs for comparable models — hosts explicitly flag the Chinese figures as unverifiable self-reported data given the state-influenced system behind them.</li><li><span class="dot" style="background:#8a6918;"></span>Cites investor Chamath Palihapitiya's public cost comparison ('barrel of intelligence' analogy): Anthropic priced around <b>$26, </b>OpenAI around $21, Google around $1.50, Meta around $1, with Chinese models around $0.50 for comparable compute — a roughly 40-50x cost gap in the cited figures.</li><li><span class="dot" style="background:#8a6918;"></span>Risk flagged for current chip-heavy infrastructure bets: today's Nvidia-based buildouts could become technologically outdated once more efficient chips (cites Elon Musk's new Terafab facility as one such bet) arrive, raising the question of how costly it would be to retrofit entirely different hardware and networking.</li><li><span class="dot" style="background:#8a6918;"></span>Expects a semiconductor-sector correction and consolidation phase (roughly 6-12 months) before a renewed growth cycle on Nvidia, Broadcom, AMD and peers — framed as a normal cycle pause, not a broken thesis.</li><li><span class="dot" style="background:#8a6918;"></span>Net framing is explicitly positive for US investors: Chinese competition forces American labs to become more efficient and cost-competitive rather than resting on an unchallenged lead, and hosts expect an intensifying US-China race across both AI and space.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>US AI capex runs into the hundreds of billions versus tens of billions reported by Chinese labs for comparable models — hosts explicitly flag the Chinese figures as unverifiable self-reported data given the state-influenced system behind them.</li><li><span class="dot" style="background:#8a6918;"></span>Cites investor Chamath Palihapitiya's public cost comparison ('barrel of intelligence' analogy): Anthropic priced around <b>$26, </b>OpenAI around $21, Google around $1.50, Meta around $1, with Chinese models around $0.50 for comparable compute — a roughly 40-50x cost gap in the cited figures.</li><li><span class="dot" style="background:#8a6918;"></span>Risk flagged for current chip-heavy infrastructure bets: today's Nvidia-based buildouts could become technologically outdated once more efficient chips (cites Elon Musk's new Terafab facility as one such bet) arrive, raising the question of how costly it would be to retrofit entirely different hardware and networking.</li><li><span class="dot" style="background:#8a6918;"></span>Expects a semiconductor-sector correction and consolidation phase (roughly 6-12 months) before a renewed growth cycle on Nvidia, Broadcom, AMD and peers — framed as a normal cycle pause, not a broken thesis.</li><li><span class="dot" style="background:#8a6918;"></span>Net framing is explicitly positive for US investors: Chinese competition forces American labs to become more efficient and cost-competitive rather than resting on an unchallenged lead, and hosts expect an intensifying US-China race across both AI and space.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;What China is doing is good for America and for us [as investors], because it forces Americans to be increasingly efficient and productive.&#8221;<cite>— Valentin Dragu</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Chinese labs' reported capex figures are explicitly flagged by the hosts as unverified, self-reported numbers from a state-influenced system — not independently audited data.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="romania-real-estate-warning">
+<section class="theme fold" id="romania-real-estate-warning">
   <div class="theme-badgerow">
     <span class="badge" style="background:#a23f22;">Flagged risk</span>
     <span class="theme-status">WATCHING — technical recession, real-estate demand cooling</span><span class="ttag">finance</span><span class="ttag">policy</span><span class="ttag">romania</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead"><b>Closing segment on Romania:</b> the hosts push back directly on real-estate industry voices claiming the market is fine, citing on-the-ground signals (notaries, construction permits, financing behavior) pointing the other way.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#a23f22;"></span>Construction permits are increasingly concentrated with large developers, squeezing out smaller developers who built one or two blocks during the recent boom — hosts expect this consolidation to continue and see it as evidence permit issuance itself is being gatekept toward bigger players.</li><li><span class="dot" style="background:#a23f22;"></span>Real-estate industry voices claiming 'demand just dropped' are read skeptically as self-interested — hosts cite notaries reporting fewer signings and a broader slowdown in actual closed transactions, not just softer marketing.</li><li><span class="dot" style="background:#a23f22;"></span>A shift away from cash-based real-estate transactions (previously common in areas like Mamaia Nord and Bucharest) toward full bank-transfer requirements is cited as removing a financing shortcut many buyers relied on and don't have a replacement for.</li><li><span class="dot" style="background:#a23f22;"></span>'Flip' buyers (purchasing pre-construction to resell at a later phase for profit) are reported to be exiting the market as the profit margin that made flipping worthwhile has largely disappeared.</li><li><span class="dot" style="background:#a23f22;"></span>Layers this onto broader concerns: technical recession, a new bank tax, political uncertainty, the central bank (under Governor Isarescu) working hard to hold the RON/EUR peg, and IT-sector layoffs specifically flagged as a source of future loan defaults if laid-off workers can't find new jobs within 3-6 months.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Construction permits are increasingly concentrated with large developers, squeezing out smaller developers who built one or two blocks during the recent boom — hosts expect this consolidation to continue and see it as evidence permit issuance itself is being gatekept toward bigger players.</li><li><span class="dot" style="background:#a23f22;"></span>Real-estate industry voices claiming 'demand just dropped' are read skeptically as self-interested — hosts cite notaries reporting fewer signings and a broader slowdown in actual closed transactions, not just softer marketing.</li><li><span class="dot" style="background:#a23f22;"></span>A shift away from cash-based real-estate transactions (previously common in areas like Mamaia Nord and Bucharest) toward full bank-transfer requirements is cited as removing a financing shortcut many buyers relied on and don't have a replacement for.</li><li><span class="dot" style="background:#a23f22;"></span>'Flip' buyers (purchasing pre-construction to resell at a later phase for profit) are reported to be exiting the market as the profit margin that made flipping worthwhile has largely disappeared.</li><li><span class="dot" style="background:#a23f22;"></span>Layers this onto broader concerns: technical recession, a new bank tax, political uncertainty, the central bank (under Governor Isarescu) working hard to hold the RON/EUR peg, and IT-sector layoffs specifically flagged as a source of future loan defaults if laid-off workers can't find new jobs within 3-6 months.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;It seemed to me that 2025 in Romania was a similar situation [to Greece circa 2012-2014] and it seemed to me that the world wasn't paying attention to it — that's why we were debating it so much here.&#8221;<cite>— Alex Marian</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Hosts explicitly note their earlier Romania-recession warnings didn't play out on the timeline they expected ('it was nowhere to be seen... total joy in the market') — they're repeating the warning while acknowledging their prior timing was off.</div></div>
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Alex Marian:</b> Google share-price opportunity threshold for aggressive community buying <span class="cmeta">entry price · below $300</span> <i>if for members with a moderate-dynamic risk profile</i> <span class="tag">Alphabet (GOOGL)</span></div><div class="ritem"><b>Valentin Dragu and Alex Marian:</b> Tesla could fall toward its correction low during the expected broader market pullback <span class="cmeta">price target · ~$250 · August-September 2026</span> <i>if if the broader expected market correction plays out</i> <span class="tag">Tesla (TSLA)</span></div><div class="ritem"><b>Valentin Dragu:</b> Oracle could fall further given its debt and cash-flow risk <span class="cmeta">price target · $70-80</span> <i>if as long as the debt/negative-free-cash-flow risk persists</i> <span class="tag">Oracle (ORCL)</span></div><div class="ritem"><b>Valentin Dragu and Alex Marian:</b> semiconductor sector correction and consolidation before the next growth cycle <span class="cmeta">cycle timing · roughly 6-12 months of consolidation</span></div><div class="ritem"><b>Chamath Palihapitiya (cited by the hosts):</b> comparative AI inference cost across major labs ('barrel of intelligence') <span class="cmeta">cost per unit of compute · Anthropic ~$26, OpenAI ~$21, Google ~$1.50, Meta ~$1, Chinese models ~$0.50</span> <i>if his own cited estimate, secondhand and approximate per the hosts</i></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Michael Burry</b> <span class="rel">criticizes</span> <b>Oracle (ORCL)</b> &mdash; Publicly shorting Oracle; cited by the hosts as validation of their own prior bearish view</div><div class="ritem"><b>US government</b> <span class="rel">invests in</span> <b>Intel (INTC)</b> &mdash; Government investment tied to semiconductor/quantum strategy, cited as boosting Intel's stock</div><div class="ritem"><b>Pentagon</b> <span class="rel">customer of</span> <b>Oracle (ORCL)</b> &mdash; $7 billion contract, recognized incrementally over the contract term rather than booked all at once</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Michael Burry</b> <span class="rel">criticizes</span> <b>Oracle (ORCL)</b> &mdash; Publicly shorting Oracle; cited by the hosts as validation of their own prior bearish view</div><div class="ritem"><b>US government</b> <span class="rel">invests in</span> <b>Intel (INTC)</b> &mdash; Government investment tied to semiconductor/quantum strategy, cited as boosting Intel's stock</div><div class="ritem"><b>Pentagon</b> <span class="rel">customer of</span> <b>Oracle (ORCL)</b> &mdash; $7 billion contract, recognized incrementally over the contract term rather than booked all at once</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Free cash flow (FCF)</b> &mdash; Cash a company generates from operations after capital expenditures; a negative reading (as in Google's latest report) means the company is spending more on investment than it's currently generating in operating cash.</div><div><b>Convertible bonds</b> &mdash; Debt that can be converted into a fixed number of shares later — raises capital without immediate dilution, but creates future dilution risk if bondholders convert.</div><div><b>Barrel of intelligence</b> &mdash; Chamath Palihapitiya's cost-comparison framing for AI inference pricing across labs, treating a unit of AI compute like a barrel of oil to compare cost efficiency between US and Chinese model providers.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Free cash flow (FCF)</b> &mdash; Cash a company generates from operations after capital expenditures; a negative reading (as in Google's latest report) means the company is spending more on investment than it's currently generating in operating cash.</div><div><b>Convertible bonds</b> &mdash; Debt that can be converted into a fixed number of shares later — raises capital without immediate dilution, but creates future dilution risk if bondholders convert.</div><div><b>Barrel of intelligence</b> &mdash; Chamath Palihapitiya's cost-comparison framing for AI inference pricing across labs, treating a unit of AI compute like a barrel of oil to compare cost efficiency between US and Chinese model providers.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

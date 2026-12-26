@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>xAI Just Built What Jensen Didn't Think Was Possible</h1>
     <div class="byline">
       Channel: <b>FutureAzA</b> &middot; Speaker: <b>Brian (FutureAzA) with Jordan Giesige (The Limiting Factor)</b> &middot; <b>2026-08-23</b>
-      <div class="stats-line">6 threads · Colossus 2 buildout · compute payback math · Memphis power · demand durability · space-based compute · AI UX and robots &middot; <a href="https://www.youtube.com/watch?v=lrFdZuv6Nco" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">6 threads · Colossus 2 buildout · compute payback math · Memphis power · demand durability · space-based compute · AI UX and robots &middot; </span><a href="https://www.youtube.com/watch?v=lrFdZuv6Nco" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="colossus-2">
+<section class="theme fold" id="colossus-2">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Confirmed build, revised layout</span>
     <span class="theme-status">COLOSSUS 2 — TWO BUILDINGS UP, THIRD COMING</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Giesige's year-old site prediction was directionally right on three buildings and wrong on where they'd go, because xAI kept buying land after he drew the map.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Land acquired across the street changed the layout; the plot he'd penciled in for a building is now cooling, energy and battery equipment plus heat exchangers.</li><li><span class="dot" style="background:#3f6b2e;"></span>A third building is going in further left — he's unsure it gets to the full million GPUs Elon originally quoted for Colossus 2.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>$329 million</b> spent on Megapacks this year alone at the SpaceX/xAI site.</li><li><span class="dot" style="background:#3f6b2e;"></span>The third building may simply be taller: Elon's companies use vertical space when land runs out, and he 'always seems to be running out of land.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Only two locations exist — Colossus 1 (one building) and Colossus 2 (two, soon three). No third site is known.</li><li><span class="dot" style="background:#3f6b2e;"></span>Analysis Giesige read the morning of taping: to add next year's planned compute, xAI has to announce at least one more major site, because Colossus 2 is getting tight.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Land acquired across the street changed the layout; the plot he'd penciled in for a building is now cooling, energy and battery equipment plus heat exchangers.</li><li><span class="dot" style="background:#3f6b2e;"></span>A third building is going in further left — he's unsure it gets to the full million GPUs Elon originally quoted for Colossus 2.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>$329 million</b> spent on Megapacks this year alone at the SpaceX/xAI site.</li><li><span class="dot" style="background:#3f6b2e;"></span>The third building may simply be taller: Elon's companies use vertical space when land runs out, and he 'always seems to be running out of land.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Only two locations exist — Colossus 1 (one building) and Colossus 2 (two, soon three). No third site is known.</li><li><span class="dot" style="background:#3f6b2e;"></span>Analysis Giesige read the morning of taping: to add next year's planned compute, xAI has to announce at least one more major site, because Colossus 2 is getting tight.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;No matter how much of it his companies acquire, he seems to always be running out of land.&#8221;<cite>— Jordan Giesige</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>xAI<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Colossus 1 + 2 deploying faster than any competitor, three buildings and counting.</span></div><div class="namechip"><b>SpaceX<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High</span></b><span>Merged entity funding and building the compute; strong cash reserve to draw down during the ramp.</span></div><div class="namechip"><b>Tesla<span class="stance" style="background:#8a6918;">CASUAL MENTION · Medium</span></b><span>$329M of Megapacks bought this year for the Colossus site.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Giesige's own video on this is three weeks old and he says it has already significantly changed — the site is moving faster than the analysis of it.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="payback-math">
+<section class="theme fold" id="payback-math">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Working model, aggressive assumptions</span>
     <span class="theme-status">~1-YEAR PAYBACK ON BUILT COMPUTE</span><span class="ttag">ai-infra</span><span class="ttag">finance</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The whole thesis rests on one number Giesige calls shocking: whatever compute you build, you can pay it off in about a year.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Gavin Baker's estimate is ~<b>$120B</b> for 2 GW ($60B/GW); Giesige deliberately models $50B/GW to match the bulls and assume Elon deploys more efficiently than anyone.</li><li><span class="dot" style="background:#8a6918;"></span>Revenue side: ~<b>$50B</b> per GW per year. Separately, ~440,000 GPUs implies ~$72B/year potentially.</li><li><span class="dot" style="background:#8a6918;"></span>xAI overbuilt on purpose — it runs its own needs off the cluster and leases the surplus, which nobody else has the spare capacity to do.</li><li><span class="dot" style="background:#8a6918;"></span>Even Google rents from them. Giesige's framing: fierce competition on products, cooperation on capacity, because nobody is getting enough.</li><li><span class="dot" style="background:#8a6918;"></span>Brian's buyer logic: if it costs <b>$1 </b>and earns you $2, you'll pay $1.50 — falling behind can be fatal, so overpaying today beats building cheaper next year.</li><li><span class="dot" style="background:#8a6918;"></span>He frames renting as drop-shipping: at <b>$1.50 </b>with none of the work, you still clear 50 cents — and you might not exist by the time your own build comes online.</li><li><span class="dot" style="background:#8a6918;"></span>Not self-funding: a 3–6 month lag between spend and booked revenue at 2 GW/quarter (8 GW/year) is a <b>$100</b>–200B financing gap, likely filled by Nvidia or similar.</li><li><span class="dot" style="background:#8a6918;"></span>SpaceX and analysts close to it expect cash-flow negative through 2030–2035; Giesige had only assumed a year or two.</li><li><span class="dot" style="background:#8a6918;"></span>Mitigation if capital tightens: slow the pace — which Giesige expects only if customers aren't lined up. Brian's analogy: he can't fund 2 million cars up front either, but Q1 sales fund Q2.</li><li><span class="dot" style="background:#8a6918;"></span>Revenue upside isn't only rented compute — Starlink and other SpaceX products are scaling alongside it.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>10 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Gavin Baker's estimate is ~<b>$120B</b> for 2 GW ($60B/GW); Giesige deliberately models $50B/GW to match the bulls and assume Elon deploys more efficiently than anyone.</li><li><span class="dot" style="background:#8a6918;"></span>Revenue side: ~<b>$50B</b> per GW per year. Separately, ~440,000 GPUs implies ~$72B/year potentially.</li><li><span class="dot" style="background:#8a6918;"></span>xAI overbuilt on purpose — it runs its own needs off the cluster and leases the surplus, which nobody else has the spare capacity to do.</li><li><span class="dot" style="background:#8a6918;"></span>Even Google rents from them. Giesige's framing: fierce competition on products, cooperation on capacity, because nobody is getting enough.</li><li><span class="dot" style="background:#8a6918;"></span>Brian's buyer logic: if it costs <b>$1 </b>and earns you $2, you'll pay $1.50 — falling behind can be fatal, so overpaying today beats building cheaper next year.</li><li><span class="dot" style="background:#8a6918;"></span>He frames renting as drop-shipping: at <b>$1.50 </b>with none of the work, you still clear 50 cents — and you might not exist by the time your own build comes online.</li><li><span class="dot" style="background:#8a6918;"></span>Not self-funding: a 3–6 month lag between spend and booked revenue at 2 GW/quarter (8 GW/year) is a <b>$100</b>–200B financing gap, likely filled by Nvidia or similar.</li><li><span class="dot" style="background:#8a6918;"></span>SpaceX and analysts close to it expect cash-flow negative through 2030–2035; Giesige had only assumed a year or two.</li><li><span class="dot" style="background:#8a6918;"></span>Mitigation if capital tightens: slow the pace — which Giesige expects only if customers aren't lined up. Brian's analogy: he can't fund 2 million cars up front either, but Q1 sales fund Q2.</li><li><span class="dot" style="background:#8a6918;"></span>Revenue upside isn't only rented compute — Starlink and other SpaceX products are scaling alongside it.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;If something costs a dollar and you make $2 off of it, are you still going to pay a $1.50 for it? Probably.&#8221;<cite>— Jordan Giesige</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nvidia<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Didn't believe a coherent 100,000+ GPU cluster was possible; now the likely capital source above self-funding, and wants chips deployed and used.</span></div><div class="namechip"><b>Google<span class="stance" style="background:#8a6918;">CASUAL MENTION · Medium</span></b><span>Named as one of the large companies renting Colossus compute rather than building it themselves.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Upside case is Vera Rubin GPUs renting for materially more; downside is unexpected deployment costs. Giesige says he tried to sit mid-range rather than go double like some do.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="memphis-power">
+<section class="theme fold" id="memphis-power">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Guided range, contested scale</span>
     <span class="theme-status">MEMPHIS — 1.5–2 GW TODAY, 5–10 GW GUIDED</span><span class="ttag">energy</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Memphis is being scaled past the point where municipal comparisons help — the top of the guided range is New York City territory, met with gas.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>~1.5–2 GW of compute exists in Memphis today; SemiAnalysis had another ~2 GW of generation lined up beyond that when Giesige published three weeks ago.</li><li><span class="dot" style="background:#8a6918;"></span>The earnings call moved the target to 5–10 GW total — far more ambitious than the ~4 GW his video assumed.</li><li><span class="dot" style="background:#8a6918;"></span>Scale check: a medium city of half a million people peaks at 500 MW–1.5 GW. Memphis's record maximum hourly demand is 3.5 GW.</li><li><span class="dot" style="background:#8a6918;"></span>6–10 GW is 6–10 full-size nuclear reactors' worth of power — delivered instead by dozens to hundreds of gas generators.</li><li><span class="dot" style="background:#8a6918;"></span>Heat, emissions and noise are real: Giesige frames it as 'relationship management,' while noting natural gas beats the coal generation of 20–30 years ago.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>~1.5–2 GW of compute exists in Memphis today; SemiAnalysis had another ~2 GW of generation lined up beyond that when Giesige published three weeks ago.</li><li><span class="dot" style="background:#8a6918;"></span>The earnings call moved the target to 5–10 GW total — far more ambitious than the ~4 GW his video assumed.</li><li><span class="dot" style="background:#8a6918;"></span>Scale check: a medium city of half a million people peaks at 500 MW–1.5 GW. Memphis's record maximum hourly demand is 3.5 GW.</li><li><span class="dot" style="background:#8a6918;"></span>6–10 GW is 6–10 full-size nuclear reactors' worth of power — delivered instead by dozens to hundreds of gas generators.</li><li><span class="dot" style="background:#8a6918;"></span>Heat, emissions and noise are real: Giesige frames it as 'relationship management,' while noting natural gas beats the coal generation of 20–30 years ago.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;This data center will pull more power than the city it is next to.&#8221;<cite>— Brian, FutureAzA</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The 5–10 GW figure is guidance from an earnings call, not built capacity; Giesige's own baseline was overtaken within three weeks of publishing.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="demand-durability">
+<section class="theme fold" id="demand-durability">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">BOTH SPEAKERS BULLISH ON DEMAND</span><span class="ttag">ai-infra</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Giesige sees effectively infinite compute demand; Brian raises two separate doubts — that the field of players contracts, and that today's token prices aren't what the compute actually costs.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Demand argument: the more AI you use, the more AI you use — agents now have their own agents, and only a small share of the population touches this compute at all.</li><li><span class="dot" style="background:#3f6b2e;"></span>90–<b>95%</b> of businesses still haven't worked out how to get the juice out of the lemon; TAM expansion, not model improvement, is where the growth is.</li><li><span class="dot" style="background:#3f6b2e;"></span>Giesige sees decreasing return on investment from frontier model gains — they're already very good at coding, and he doesn't know how much better they get.</li><li><span class="dot" style="background:#3f6b2e;"></span>Real-world intelligence (visual + audio, not just text) needs orders of magnitude more compute than text models; each new model generation also expands memory requirements as parameter counts grow.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brian's bear case isn't people abandoning AI — it's the number of players contracting, faster processors reducing the need to expand at insane paces, and rents or power costs falling until leasing stops making sense.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brian's counter: many companies sell tokens below cost or give them away; ChatGPT's user count is inflated by people opening second accounts when they run out.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cost shock is real — companies have accidentally burned hundreds of thousands to millions on tokens; one user spent ~<b>$300 </b>on a single PDF summary on max settings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Surplus-compute risk is softened by physics: chips degrade by cycle, not by age, like solar panels or wind turbines idled for a day.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Demand argument: the more AI you use, the more AI you use — agents now have their own agents, and only a small share of the population touches this compute at all.</li><li><span class="dot" style="background:#3f6b2e;"></span>90–<b>95%</b> of businesses still haven't worked out how to get the juice out of the lemon; TAM expansion, not model improvement, is where the growth is.</li><li><span class="dot" style="background:#3f6b2e;"></span>Giesige sees decreasing return on investment from frontier model gains — they're already very good at coding, and he doesn't know how much better they get.</li><li><span class="dot" style="background:#3f6b2e;"></span>Real-world intelligence (visual + audio, not just text) needs orders of magnitude more compute than text models; each new model generation also expands memory requirements as parameter counts grow.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brian's bear case isn't people abandoning AI — it's the number of players contracting, faster processors reducing the need to expand at insane paces, and rents or power costs falling until leasing stops making sense.</li><li><span class="dot" style="background:#3f6b2e;"></span>Brian's counter: many companies sell tokens below cost or give them away; ChatGPT's user count is inflated by people opening second accounts when they run out.</li><li><span class="dot" style="background:#3f6b2e;"></span>Cost shock is real — companies have accidentally burned hundreds of thousands to millions on tokens; one user spent ~<b>$300 </b>on a single PDF summary on max settings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Surplus-compute risk is softened by physics: chips degrade by cycle, not by age, like solar panels or wind turbines idled for a day.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;There's leading edge companies right now that they're getting the most benefit… 90 to 95% of the businesses out there still haven't worked out how to get that juice out of the lemon.&#8221;<cite>— Jordan Giesige</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Giesige concedes surplus compute is always a risk and unavoidable, even though he doesn't expect it. Brian can't size how fast price-per-output has to fall for broad business adoption.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="space-compute">
+<section class="theme fold" id="space-compute">
   <div class="theme-badgerow">
     <span class="badge" style="background:#65695f;">Speculative</span>
     <span class="theme-status">ORBITAL COMPUTE — DESIGN LOGIC ONLY</span><span class="ttag">space</span><span class="ttag">ai-infra</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Brian's burning question: does a big orbital compute platform need a big battery? Giesige's answer is no — and the reason inverts the terrestrial logic.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#65695f;"></span>In sun-synchronous orbit you face constant sun, so there is no night-time gap to cover.</li><li><span class="dot" style="background:#65695f;"></span>Terrestrial data centers need batteries for two jobs: covering night-time generation and covering peak power draw.</li><li><span class="dot" style="background:#65695f;"></span>In orbit only the second job remains — short bursts when the compute needs extra juice.</li><li><span class="dot" style="background:#65695f;"></span>That flips the usual assumption that orbital compute would be battery-heavy.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>In sun-synchronous orbit you face constant sun, so there is no night-time gap to cover.</li><li><span class="dot" style="background:#65695f;"></span>Terrestrial data centers need batteries for two jobs: covering night-time generation and covering peak power draw.</li><li><span class="dot" style="background:#65695f;"></span>In orbit only the second job remains — short bursts when the compute needs extra juice.</li><li><span class="dot" style="background:#65695f;"></span>That flips the usual assumption that orbital compute would be battery-heavy.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Purely a design argument — no orbital compute program, cost, or timeline was discussed.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-ux-robots">
+<section class="theme fold" id="ai-ux-robots">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Structural critique</span>
     <span class="theme-status">USER-SIDE VIEW FROM BOTH SPEAKERS</span><span class="ttag">software</span><span class="ttag">robotics</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Both speakers use AI daily and land on the same gap: models answer instead of interrogating, and that same gap is what blocks useful humanoids.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Giesige's complaint: it jumps to wrong conclusions, never asks probing questions, and burns a million tokens answering something you didn't ask.</li><li><span class="dot" style="background:#8a6918;"></span>Human conversations work by feeling out the context of each other's minds; AI skips that mind-meld and just emits.</li><li><span class="dot" style="background:#8a6918;"></span>Brian uses Grok instead of Google search for research — asking for citations he can go read himself — and says Google's products get worse as the goal shifted from best product to most profitable.</li><li><span class="dot" style="background:#8a6918;"></span>He ran Grok as a live tour guide with FSD driving around his own town: not <b>100%</b> accurate, but more accurate than any human tour guide he's had.</li><li><span class="dot" style="background:#8a6918;"></span>Being interruptible matters — Brian corrects Grok mid-answer; Giesige repeatedly tells it to 'shut up' after the correct first sentence.</li><li><span class="dot" style="background:#8a6918;"></span>Robot timeline: genuinely useful for the average person is 3–4 years away; factories and operators who know how to talk to the machine get value in 1–3 years, mirroring how programming went conversational.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Giesige's complaint: it jumps to wrong conclusions, never asks probing questions, and burns a million tokens answering something you didn't ask.</li><li><span class="dot" style="background:#8a6918;"></span>Human conversations work by feeling out the context of each other's minds; AI skips that mind-meld and just emits.</li><li><span class="dot" style="background:#8a6918;"></span>Brian uses Grok instead of Google search for research — asking for citations he can go read himself — and says Google's products get worse as the goal shifted from best product to most profitable.</li><li><span class="dot" style="background:#8a6918;"></span>He ran Grok as a live tour guide with FSD driving around his own town: not <b>100%</b> accurate, but more accurate than any human tour guide he's had.</li><li><span class="dot" style="background:#8a6918;"></span>Being interruptible matters — Brian corrects Grok mid-answer; Giesige repeatedly tells it to 'shut up' after the correct first sentence.</li><li><span class="dot" style="background:#8a6918;"></span>Robot timeline: genuinely useful for the average person is 3–4 years away; factories and operators who know how to talk to the machine get value in 1–3 years, mirroring how programming went conversational.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;It's so good already, but compared to what it's going to be, I still see it as really stupid.&#8221;<cite>— Jordan Giesige</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Unitree<span class="stance" style="background:#8a6918;">CASUAL MENTION · Low</span></b><span>Cited by Brian as a counterexample to the 3–4 year useful-humanoid timeline because it's about to go public.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Brian pushes back on the 3–4 year humanoid timeline given Unitree is about to go public; Giesige narrows his claim to usefulness for an average consumer, not industry.</div></div>
@@ -294,10 +333,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Jordan Giesige:</b> Built compute pays for itself <span class="cmeta">payback period · roughly one year</span> <span class="tag">xAI</span></div><div class="ritem"><b>xAI earnings call:</b> Memphis compute buildout target <span class="cmeta">gigawatts · 5-10 GW total</span> <span class="tag">xAI</span></div><div class="ritem"><b>Jordan Giesige:</b> A financing gap opens between compute spend and booked revenue <span class="cmeta">financing gap · $100-200B</span> <i>if at an 8 GW/year build pace with a 3-6 month revenue lag</i> <span class="tag">SpaceX</span></div><div class="ritem"><b>SpaceX (per analysts):</b> SpaceX stays cash-flow negative <span class="cmeta">cash flow · negative · 2030-2035</span> <span class="tag">SpaceX</span></div><div class="ritem"><b>Jordan Giesige:</b> A genuinely useful consumer humanoid robot arrives <span class="cmeta">timeline · 3-4 years out</span> <i>if usefulness for an average person, not industry</i></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>SpaceX</b> <span class="rel">partners with</span> <b>xAI</b> &mdash; merged entity funding and building the Colossus compute buildout</div><div class="ritem"><b>xAI</b> <span class="rel">customer of</span> <b>Tesla</b> &mdash; $329M spent on Megapacks this year for the Colossus site</div><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">customer of</span> <b>xAI</b> &mdash; Google rents Colossus compute rather than building it themselves</div><div class="ritem"><b>xAI</b> <span class="rel">customer of</span> <b>Nvidia</b> &mdash; likely capital source above self-funding; Nvidia wants chips deployed and used</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>SpaceX</b> <span class="rel">partners with</span> <b>xAI</b> &mdash; merged entity funding and building the Colossus compute buildout</div><div class="ritem"><b>xAI</b> <span class="rel">customer of</span> <b>Tesla</b> &mdash; $329M spent on Megapacks this year for the Colossus site</div><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">customer of</span> <b>xAI</b> &mdash; Google rents Colossus compute rather than building it themselves</div><div class="ritem"><b>xAI</b> <span class="rel">customer of</span> <b>Nvidia</b> &mdash; likely capital source above self-funding; Nvidia wants chips deployed and used</div></div></div>
     </section>
 
     <section class="sec">
@@ -306,12 +346,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced this episode: Gavin Baker (per-GW cost estimates), SemiAnalysis (Memphis power generation lined up), an xAI/SpaceX earnings call (5–10 GW figure), and The Limiting Factor's own terrestrial-compute video <span class="tag">Named sources</span></div></div></div><div class="irow"><div class="ic">🛠</div><div><div class="title">Giesige notes xAI/SpaceX deploys not just the data centers but all supporting infrastructure faster than anyone, 'stepping on some toes' and asking forgiveness afterwards <span class="tag">Execution style</span></div></div></div><div class="irow"><div class="ic">🖥</div><div><div class="title">Analogy for AI's adoption curve: 1980s PCs needed heavy technical knowledge to build and run; plug-and-play is what expanded the market, and AI's 'harness' is at the pre-plug-and-play stage <span class="tag">Analogy</span></div></div></div><div class="irow"><div class="ic">🎬</div><div><div class="title">A follow-up episode on whether Tesla's 4680 cell is obsolete was announced; Brian is travelling in Nepal at publication <span class="tag">Upcoming</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Colossus 1 / Colossus 2</b> &mdash; xAI's two data center locations — Colossus 1 is a single building, Colossus 2 is two buildings with a third under way.</div><div><b>Megapack</b> &mdash; Tesla's utility-scale battery unit, used at Colossus for both overnight coverage and peak-power bursts.</div><div><b>Sun-synchronous orbit</b> &mdash; An orbit that keeps a satellite constantly facing the sun, removing the night-time gap that forces terrestrial solar setups to carry batteries.</div><div><b>Vera Rubin</b> &mdash; Nvidia's next GPU generation, cited as the upside case for compute rental rates rising.</div><div><b>Coherent cluster</b> &mdash; A GPU cluster operating as one unified machine; Nvidia did not believe this was achievable past 100,000 GPUs before xAI did it.</div><div><b>Total addressable market (TAM)</b> &mdash; The full set of potential users — Giesige's argument is that AI growth comes from expanding it rather than from better models.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Colossus 1 / Colossus 2</b> &mdash; xAI's two data center locations — Colossus 1 is a single building, Colossus 2 is two buildings with a third under way.</div><div><b>Megapack</b> &mdash; Tesla's utility-scale battery unit, used at Colossus for both overnight coverage and peak-power bursts.</div><div><b>Sun-synchronous orbit</b> &mdash; An orbit that keeps a satellite constantly facing the sun, removing the night-time gap that forces terrestrial solar setups to carry batteries.</div><div><b>Vera Rubin</b> &mdash; Nvidia's next GPU generation, cited as the upside case for compute rental rates rising.</div><div><b>Coherent cluster</b> &mdash; A GPU cluster operating as one unified machine; Nvidia did not believe this was achievable past 100,000 GPUs before xAI did it.</div><div><b>Total addressable market (TAM)</b> &mdash; The full set of potential users — Giesige's argument is that AI growth comes from expanding it rather than from better models.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

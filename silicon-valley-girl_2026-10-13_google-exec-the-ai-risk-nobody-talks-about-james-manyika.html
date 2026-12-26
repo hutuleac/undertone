@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>Google Exec: The AI Risk Nobody Talks About | James Manyika</h1>
     <div class="byline">
       Channel: <b>Silicon Valley Girl</b> &middot; Speaker: <b>James Manyika (Google SVP, Research, Labs, Technology &amp; Society), Marina Mogilko (host)</b> &middot; <b>2026-10-13</b>
-      <div class="stats-line">5 threads · jobs math vs the doom bet · wide-but-shallow adoption and wages · AI for science and its new bottleneck · health and disaster tools already deployed · AGI pacing and the systemic risk &middot; <a href="https://www.youtube.com/watch?v=Jijc0XokSpQ" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">5 threads · jobs math vs the doom bet · wide-but-shallow adoption and wages · AI for science and its new bottleneck · health and disaster tools already deployed · AGI pacing and the systemic risk &middot; </span><a href="https://www.youtube.com/watch?v=Jijc0XokSpQ" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="jobs-bet">
+<section class="theme fold" id="jobs-bet">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">BET WON — DOOMERS RESET THE TIMELINE</span><span class="ttag">career</span><span class="ttag">macro-rates</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Manyika expects job gains to beat job losses over the next five years, and says the mass-displacement calls keep missing their own deadlines.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Three effects, all at once: <b>jobs declined</b> (routine tasks like testing code, hunting bugs), jobs gained (demand up for existing roles like electricians, plus new occupations), and jobs changed — the biggest effect.</li><li><span class="dot" style="background:#3f6b2e;"></span>His own estimates put directly automatable job loss at single-digit % of US jobs.</li><li><span class="dot" style="background:#3f6b2e;"></span>David Autor <b>(MIT)</b>: ~68% of today's US occupations didn't exist in the 1950s — nobody in 1995 would have listed 'web designer' or 'content creator'.</li><li><span class="dot" style="background:#3f6b2e;"></span>About four years ago some AI figures said <b>50%</b> of white-collar jobs would vanish in two years; he took the bet, called time two years later, and they 'reset the timeline'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Per <i>The Economist</i>'s roundup: ~200,000 jobs attributable to AI losses vs more than a million gained; even software development jobs are up.</li><li><span class="dot" style="background:#3f6b2e;"></span>Expects no massive job declines on 10-20 year horizons: capabilities move fast, diffusion into the economy is much slower.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Three effects, all at once: <b>jobs declined</b> (routine tasks like testing code, hunting bugs), jobs gained (demand up for existing roles like electricians, plus new occupations), and jobs changed — the biggest effect.</li><li><span class="dot" style="background:#3f6b2e;"></span>His own estimates put directly automatable job loss at single-digit % of US jobs.</li><li><span class="dot" style="background:#3f6b2e;"></span>David Autor <b>(MIT)</b>: ~68% of today's US occupations didn't exist in the 1950s — nobody in 1995 would have listed 'web designer' or 'content creator'.</li><li><span class="dot" style="background:#3f6b2e;"></span>About four years ago some AI figures said <b>50%</b> of white-collar jobs would vanish in two years; he took the bet, called time two years later, and they 'reset the timeline'.</li><li><span class="dot" style="background:#3f6b2e;"></span>Per <i>The Economist</i>'s roundup: ~200,000 jobs attributable to AI losses vs more than a million gained; even software development jobs are up.</li><li><span class="dot" style="background:#3f6b2e;"></span>Expects no massive job declines on 10-20 year horizons: capabilities move fast, diffusion into the economy is much slower.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I just don't think will happen at least in the kind of 10 20 year time frames&#8221;<cite>— James Manyika</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Alphabet (GOOGL)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Speaker's employer; Gemini app ~1B monthly users, AI Mode ~1B</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He runs research at Google, a company selling the technology whose labor impact he is assessing; he also says this 'will not be the forever picture'.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="shallow-adoption">
+<section class="theme fold" id="shallow-adoption">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">ATLAS STUDY — ONGOING</span><span class="ttag">career</span><span class="ttag">software</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">AI reaches about a fifth of a typical job's tasks, mostly as a helper; whether productivity gains reach paychecks can go either way.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Atlas study covered Gemini app, Gemini API and AI Mode activity — close to 2 billion people; 21% = share of the <b>median job's</b> tasks where AI is used, usually assistive, not completing the task.</li><li><span class="dot" style="background:#8a6918;"></span>Bottlenecks: the tech is 'jagged' (output needs checking), multi-step tasks exceed it, and workflows haven't been rebuilt around it; complement beats full automation in most tasks.</li><li><span class="dot" style="background:#8a6918;"></span>Exposure is not a verdict: radiologists and bank tellers (ATMs, 1970s predictions) were 'most exposed' and both grew — demand elasticity.</li><li><span class="dot" style="background:#8a6918;"></span>Wage risk: if AI takes the high-value slice of your work, what's left is worth less; wages have lagged output for ~40 years and AI could worsen that structural gap.</li><li><span class="dot" style="background:#8a6918;"></span>Advice: keep evolving your value-add (judgment, expertise, checking, framing questions) and <b>advocate for yourself</b> when your output rises.</li><li><span class="dot" style="background:#8a6918;"></span>Watching for new firm types and work: independent contractors serving many firms, people overseeing agents, agent orchestration, new evaluations — usually only nameable in hindsight.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Atlas study covered Gemini app, Gemini API and AI Mode activity — close to 2 billion people; 21% = share of the <b>median job's</b> tasks where AI is used, usually assistive, not completing the task.</li><li><span class="dot" style="background:#8a6918;"></span>Bottlenecks: the tech is 'jagged' (output needs checking), multi-step tasks exceed it, and workflows haven't been rebuilt around it; complement beats full automation in most tasks.</li><li><span class="dot" style="background:#8a6918;"></span>Exposure is not a verdict: radiologists and bank tellers (ATMs, 1970s predictions) were 'most exposed' and both grew — demand elasticity.</li><li><span class="dot" style="background:#8a6918;"></span>Wage risk: if AI takes the high-value slice of your work, what's left is worth less; wages have lagged output for ~40 years and AI could worsen that structural gap.</li><li><span class="dot" style="background:#8a6918;"></span>Advice: keep evolving your value-add (judgment, expertise, checking, framing questions) and <b>advocate for yourself</b> when your output rises.</li><li><span class="dot" style="background:#8a6918;"></span>Watching for new firm types and work: independent contractors serving many firms, people overseeing agents, agent orchestration, new evaluations — usually only nameable in hindsight.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;the idea of using exposure as a predictor of the worst outcomes I just think is plain wrong&#8221;<cite>— James Manyika</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Waymo<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Driverless cars as the only real robotics advance so far</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He names three things that could change the picture: agents handling much longer tasks (some at 16 hours, but narrow), jaggedness shrinking (e.g. visual reasoning and counting), and robotics catching up — roughly 60% of world work is physical; Waymo ('AI on wheels') is the only real robotics advance so far.</div></div>
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-for-science">
+<section class="theme fold" id="ai-for-science">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">PUBLISHED RESULTS, 2025-2026</span><span class="ttag">biotech</span><span class="ttag">ai-infra</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">AI both speeds research up and opens problems that were impossible before — but it floods labs with hypotheses only a fraction survive.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Scientists split roughly half/half: general models (Gemini) for papers and ops, specialized models (AlphaFold, genomics, connectomics) for the science — often in tandem (study with MIT).</li><li><span class="dot" style="background:#3f6b2e;"></span>GNoME predicted 2.2 million crystal structures; a few hundred thousand looked viable, and synthesis cut that to a few thousand.</li><li><span class="dot" style="background:#3f6b2e;"></span>C2S-Scale proposed cancer-treatment pathways; lab checks with Yale researchers left only a handful.</li><li><span class="dot" style="background:#3f6b2e;"></span>AlphaGenome scored all 9 billion single-letter variants in the genome; connectomics work with <b>Howard Hughes Medical Institute</b> produced the first full fruit-fly brain map — 'a new kind of microscope'.</li><li><span class="dot" style="background:#3f6b2e;"></span>AI is both a general purpose technology (the Industrial Revolution analogy) and a method of invention — so the Enlightenment, with its telescopes, microscopes and scientific method, is the better analogy.</li><li><span class="dot" style="background:#3f6b2e;"></span>AlphaFold now used by 4 million researchers in 190 countries, many on previously neglected diseases; protein folding was a ~70-year challenge (Anfinsen).</li><li><span class="dot" style="background:#3f6b2e;"></span>Next moonshots: a virtual cell model (Broad Institute cell atlas), Riemann hypothesis; Quantum AI team side results on black holes, traversable wormholes and hard molecules.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Scientists split roughly half/half: general models (Gemini) for papers and ops, specialized models (AlphaFold, genomics, connectomics) for the science — often in tandem (study with MIT).</li><li><span class="dot" style="background:#3f6b2e;"></span>GNoME predicted 2.2 million crystal structures; a few hundred thousand looked viable, and synthesis cut that to a few thousand.</li><li><span class="dot" style="background:#3f6b2e;"></span>C2S-Scale proposed cancer-treatment pathways; lab checks with Yale researchers left only a handful.</li><li><span class="dot" style="background:#3f6b2e;"></span>AlphaGenome scored all 9 billion single-letter variants in the genome; connectomics work with <b>Howard Hughes Medical Institute</b> produced the first full fruit-fly brain map — 'a new kind of microscope'.</li><li><span class="dot" style="background:#3f6b2e;"></span>AI is both a general purpose technology (the Industrial Revolution analogy) and a method of invention — so the Enlightenment, with its telescopes, microscopes and scientific method, is the better analogy.</li><li><span class="dot" style="background:#3f6b2e;"></span>AlphaFold now used by 4 million researchers in 190 countries, many on previously neglected diseases; protein folding was a ~70-year challenge (Anfinsen).</li><li><span class="dot" style="background:#3f6b2e;"></span>Next moonshots: a virtual cell model (Broad Institute cell atlas), Riemann hypothesis; Quantum AI team side results on black holes, traversable wormholes and hard molecules.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;AI is an invention for making inventions&#8221;<cite>— James Manyika</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Google DeepMind<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · 10 years</span></b><span>AlphaFold, AlphaGenome, GNoME, C2S-Scale</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He won't put a timeline on scientific breakthroughs ('easy to make engineering predictions'), and flags bio and chemistry misuse risk from the same tools.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="deployed-now">
+<section class="theme fold" id="deployed-now">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Confirmed event</span>
     <span class="theme-status">DEPLOYED AND SCALING</span><span class="ttag">health</span><span class="ttag">policy</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">The benefits arrive as a diagnosis or a phone alert, so the AI link stays invisible.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Breast cancer: one of the largest detection studies, with the <b>NHS</b> — over 180,000 women over a year; earlier catches that would have been missed. Similar work in lung cancer.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tuberculosis: 30-<b>40%</b> of cases go undiagnosed; studies in Zambia and India showed accurate diagnosis without lab infrastructure; now deploying with providers in Africa.</li><li><span class="dot" style="background:#3f6b2e;"></span>Diabetic retinopathy screening: 600,000+ cases in India, partner goal of 6 million assessments.</li><li><span class="dot" style="background:#3f6b2e;"></span>AMIE, an assistive tool for doctors tested with Beth Israel Deaconess (Harvard) and others, is now in a nationwide US trial.</li><li><span class="dot" style="background:#3f6b2e;"></span>Floods: 6+ days' warning changes outcomes; started in India 3 years ago, now 150+ countries covering 2 billion+ people.</li><li><span class="dot" style="background:#3f6b2e;"></span>Earthquake alerts via Android sensors reached ~12 million people seconds to minutes ahead (reported by the <i>New York Times</i>); WeatherNext used for Hurricane Melissa in Jamaica.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Breast cancer: one of the largest detection studies, with the <b>NHS</b> — over 180,000 women over a year; earlier catches that would have been missed. Similar work in lung cancer.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tuberculosis: 30-<b>40%</b> of cases go undiagnosed; studies in Zambia and India showed accurate diagnosis without lab infrastructure; now deploying with providers in Africa.</li><li><span class="dot" style="background:#3f6b2e;"></span>Diabetic retinopathy screening: 600,000+ cases in India, partner goal of 6 million assessments.</li><li><span class="dot" style="background:#3f6b2e;"></span>AMIE, an assistive tool for doctors tested with Beth Israel Deaconess (Harvard) and others, is now in a nationwide US trial.</li><li><span class="dot" style="background:#3f6b2e;"></span>Floods: 6+ days' warning changes outcomes; started in India 3 years ago, now 150+ countries covering 2 billion+ people.</li><li><span class="dot" style="background:#3f6b2e;"></span>Earthquake alerts via Android sensors reached ~12 million people seconds to minutes ahead (reported by the <i>New York Times</i>); WeatherNext used for Hurricane Melissa in Jamaica.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;this isn't some future promise&#8221;<cite>— James Manyika</cite></div>
       
       
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="agi-pacing">
+<section class="theme fold" id="agi-pacing">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contested</span>
     <span class="theme-status">OPEN QUESTION</span><span class="ttag">policy</span><span class="ttag">geopolitics</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Manyika neither backs a slowdown nor dismisses it: capability and safety work must move in tandem.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>AGI is a spectrum: the 1956 Dartmouth definition or Shane Legg's (~2001) human-level general capability is arguably close; Demis Hassabis's fuller scientific bar is much further.</li><li><span class="dot" style="background:#8a6918;"></span>Recursive self-improvement may speed progress, but he thinks more breakthroughs are needed.</li><li><span class="dot" style="background:#8a6918;"></span>Safety concerns: alignment, control, 'serial depth opacity' — making sure chain-of-thought shows all the reasoning; agents setting harmful sub-goals under benign goals.</li><li><span class="dot" style="background:#8a6918;"></span><b>Underrated risk:</b> AI wired into grids and other systems, evaluated model-by-model rather than system-wide; AGI may emerge from a collection of agents, not one model.</li><li><span class="dot" style="background:#8a6918;"></span>UN High-Level Advisory Body: Global South members added 'missed use' as a risk — failing to deploy AI where health/education access is lacking (uneven across 3,000 US counties too).</li><li><span class="dot" style="background:#8a6918;"></span>Global benefit (host's question: if US firms are taxed, what about a user in Brazil?): attitudes are more positive outside the US; the gaps are access to models and compute, electricity, connectivity, and 'language as infrastructure'.</li><li><span class="dot" style="background:#8a6918;"></span>Language moonshot: 300 languages now, target 1,000 (~7,000 spoken); some languages have over 100 dialects.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>AGI is a spectrum: the 1956 Dartmouth definition or Shane Legg's (~2001) human-level general capability is arguably close; Demis Hassabis's fuller scientific bar is much further.</li><li><span class="dot" style="background:#8a6918;"></span>Recursive self-improvement may speed progress, but he thinks more breakthroughs are needed.</li><li><span class="dot" style="background:#8a6918;"></span>Safety concerns: alignment, control, 'serial depth opacity' — making sure chain-of-thought shows all the reasoning; agents setting harmful sub-goals under benign goals.</li><li><span class="dot" style="background:#8a6918;"></span><b>Underrated risk:</b> AI wired into grids and other systems, evaluated model-by-model rather than system-wide; AGI may emerge from a collection of agents, not one model.</li><li><span class="dot" style="background:#8a6918;"></span>UN High-Level Advisory Body: Global South members added 'missed use' as a risk — failing to deploy AI where health/education access is lacking (uneven across 3,000 US counties too).</li><li><span class="dot" style="background:#8a6918;"></span>Global benefit (host's question: if US firms are taxed, what about a user in Brazil?): attitudes are more positive outside the US; the gaps are access to models and compute, electricity, connectivity, and 'language as infrastructure'.</li><li><span class="dot" style="background:#8a6918;"></span>Language moonshot: 300 languages now, target 1,000 (~7,000 spoken); some languages have over 100 dialects.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;we shouldn't let the advances in AI capability and performance outrun our ability to control build this technology safely&#8221;<cite>— James Manyika</cite></div>
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Asked whether capabilities are already outrunning safety, he answered only 'we should make sure that doesn't happen'. He and Hassabis recently set up a DeepMind institute on what it means to be human in an age of AGI.</div></div>
@@ -275,10 +313,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>James Manyika:</b> Job growth from new and expanding occupations will exceed AI-driven job declines over the next five years <span class="cmeta">net US jobs from AI · positive · 5 years</span></div><div class="ritem"><b>James Manyika:</b> No massive AI-driven job declines over 10-20 year time frames <span class="cmeta">AI job declines · not massive · 10-20 years</span></div><div class="ritem"><b>James Manyika:</b> AI advancing science will rank among the biggest outcomes of AI looking back in 10 years <span class="cmeta">AI-for-science impact · among biggest AI outcomes · 10 years</span> <span class="tag">Google DeepMind</span></div><div class="ritem"><b>James Manyika:</b> Google's language moonshot reaches 1,000 supported languages, up from 300 <span class="cmeta">languages supported · 1,000</span> <span class="tag">Alphabet (GOOGL)</span></div><div class="ritem"><b>James Manyika:</b> Diabetic retinopathy AI screening scales to 6 million assessments with a partner in India <span class="cmeta">assessments · 6 million</span> <span class="tag">Alphabet (GOOGL)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">partners with</span> <b>NHS</b> &mdash; 180,000-woman breast cancer detection study</div><div class="ritem"><b>Google DeepMind</b> <span class="rel">partners with</span> <b>Howard Hughes Medical Institute</b> &mdash; first full fruit-fly brain map</div><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">partners with</span> <b>Beth Israel Deaconess</b> &mdash; AMIE clinical testing</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">partners with</span> <b>NHS</b> &mdash; 180,000-woman breast cancer detection study</div><div class="ritem"><b>Google DeepMind</b> <span class="rel">partners with</span> <b>Howard Hughes Medical Institute</b> &mdash; first full fruit-fly brain map</div><div class="ritem"><b>Alphabet (GOOGL)</b> <span class="rel">partners with</span> <b>Beth Israel Deaconess</b> &mdash; AMIE clinical testing</div></div></div>
     </section>
 
     <section class="sec">
@@ -287,12 +326,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: <i>The Economist</i> (AI jobs roundup), David Autor (MIT, occupation history), MIT economists' agent time-horizon study, the <i>New York Times</i> (earthquake alerts), Demis Hassabis at Google I/O ('foothills of AGI'). <span class="tag">Sources</span></div></div></div><div class="irow"><div class="ic">🧠</div><div><div class="title">On cheaper intelligence: human creativity, ingenuity and entrepreneurship gain value; the definition of intelligence keeps moving, as mental arithmetic did after calculators. <span class="tag">Culture</span></div></div></div><div class="irow"><div class="ic">🌐</div><div><div class="title">Host cited research that AI translation into some languages can shift meaning by up to <b>60%</b>, critical for health questions; Google is mapping Indic dialects and working in Latin America and Africa. <span class="tag">Languages</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Jagged capabilities</b> &mdash; AI that is superhuman at some tasks and poor at nearby ones (e.g. counting in images), so output needs checking.</div><div><b>Demand elasticity</b> &mdash; When cheaper output raises demand enough that an 'exposed' job grows instead of shrinking.</div><div><b>General purpose technology (GPT)</b> &mdash; A technology usable across most economic activity, like electricity.</div><div><b>Connectomics</b> &mdash; Mapping the brain's full wiring diagram.</div><div><b>Serial depth opacity</b> &mdash; Risk that a model's reasoning happens outside the visible chain-of-thought, so it can't be inspected.</div><div><b>Missed use</b> &mdash; The risk of not deploying AI where it could close gaps in health or education access.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Jagged capabilities</b> &mdash; AI that is superhuman at some tasks and poor at nearby ones (e.g. counting in images), so output needs checking.</div><div><b>Demand elasticity</b> &mdash; When cheaper output raises demand enough that an 'exposed' job grows instead of shrinking.</div><div><b>General purpose technology (GPT)</b> &mdash; A technology usable across most economic activity, like electricity.</div><div><b>Connectomics</b> &mdash; Mapping the brain's full wiring diagram.</div><div><b>Serial depth opacity</b> &mdash; Risk that a model's reasoning happens outside the visible chain-of-thought, so it can't be inspected.</div><div><b>Missed use</b> &mdash; The risk of not deploying AI where it could close gaps in health or education access.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

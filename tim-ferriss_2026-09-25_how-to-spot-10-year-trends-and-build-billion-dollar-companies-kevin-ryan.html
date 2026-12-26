@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>How to Spot 10-Year Trends and Build Billion-Dollar Companies — Kevin Ryan</h1>
     <div class="byline">
       Channel: <b>Tim Ferriss</b> &middot; Speaker: <b>Kevin Ryan (guest), Tim Ferriss (host)</b> &middot; <b>2026-09-25</b>
-      <div class="stats-line">7 threads · 10-year trends and second-order bets · the company-building playbook · exits and fund math · deep tech, robots and Valar Atomics · methylone and Transcend · pacing, events and ping pong · inequality, immigration and New York &middot; <a href="https://www.youtube.com/watch?v=j774AFDJqFg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">7 threads · 10-year trends and second-order bets · the company-building playbook · exits and fund math · deep tech, robots and Valar Atomics · methylone and Transcend · pacing, events and ping pong · inequality, immigration and New York &middot; </span><a href="https://www.youtube.com/watch?v=j774AFDJqFg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="ten-year-trends">
+<section class="theme fold" id="ten-year-trends">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Framework</span>
     <span class="theme-status">HIS CORE IDEA-SOURCING METHOD</span><span class="ttag">mindset</span><span class="ttag">finance</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Building an important company takes ten years, so a two-year hype cycle or a trend that started five years ago is already too late.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Whiteboard exercise: list 20 trends you believe will run 10 years, then ask what will exist that doesn't today. Tim admits he skips the second step.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bets that paid: internet advertising (DoubleClick), unstructured databases (MongoDB, a 20-year trend), nuclear (2.5 years ago), the creator economy, value-based care. <b>Psychedelics</b> is five years into a 10-year trend.</li><li><span class="dot" style="background:#3f6b2e;"></span>Second-order test: if Shopify wins, who supplies it? The picks-and-shovels sellers to data centers are doing very well.</li><li><span class="dot" style="background:#3f6b2e;"></span>Miss: in 2003 video cost ~<b>$10 </b>per thousand views to serve against ~$1 in ads. He saw the lines crossing by 2005-06 but didn't start YouTube, now worth ~$300B.</li><li><span class="dot" style="background:#3f6b2e;"></span>Longevity is a trend he believes in but has no product idea for. Same with e-commerce: 'it's solved' — delivery in 27 seconds, so there's nothing left to fix.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Business crush:</b> if an idea still obsesses him after two weeks, he does it — no business model, because nobody knows the numbers yet.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tim's version: he became Shopify's first adviser in 2008-09 at ~10 employees, betting only that e-commerce, mobile and broadband would keep growing.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Whiteboard exercise: list 20 trends you believe will run 10 years, then ask what will exist that doesn't today. Tim admits he skips the second step.</li><li><span class="dot" style="background:#3f6b2e;"></span>Bets that paid: internet advertising (DoubleClick), unstructured databases (MongoDB, a 20-year trend), nuclear (2.5 years ago), the creator economy, value-based care. <b>Psychedelics</b> is five years into a 10-year trend.</li><li><span class="dot" style="background:#3f6b2e;"></span>Second-order test: if Shopify wins, who supplies it? The picks-and-shovels sellers to data centers are doing very well.</li><li><span class="dot" style="background:#3f6b2e;"></span>Miss: in 2003 video cost ~<b>$10 </b>per thousand views to serve against ~$1 in ads. He saw the lines crossing by 2005-06 but didn't start YouTube, now worth ~$300B.</li><li><span class="dot" style="background:#3f6b2e;"></span>Longevity is a trend he believes in but has no product idea for. Same with e-commerce: 'it's solved' — delivery in 27 seconds, so there's nothing left to fix.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Business crush:</b> if an idea still obsesses him after two weeks, he does it — no business model, because nobody knows the numbers yet.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tim's version: he became Shopify's first adviser in 2008-09 at ~10 employees, betting only that e-commerce, mobile and broadband would keep growing.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;if it's something that is hypy today and is going to be done in 2 years or started 5 years ago, you're too late&#8221;<cite>— Kevin Ryan</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Shopify (SHOP)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Tim's early advisory bet; Kevin's example for second-order supplier thinking.</span></div></div>
       
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="build-playbook">
+<section class="theme fold" id="build-playbook">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Playbook</span>
     <span class="theme-status">DOUBLECLICK, BUSINESS INSIDER, GILT, MONGODB</span><span class="ttag">career</span><span class="ttag">software</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Every success started with one thing done well and expanded vertical by vertical; speed and product beat finance, marketing and exit planning.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>DoubleClick: he joined as the 10th-12th employee and opened 25 countries in three years vs competitors' six, 20 of them before the first was profitable. Microsoft and Procter &amp; Gamble followed, then the smaller players. IPO came 24 months in; independent today he says it would be worth ~<b>$100B</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Business Insider began with three people covering only New York tech and grew to 600 journalists, six of them on defense. It tested four headlines for five minutes each and never ran an ad.</li><li><span class="dot" style="background:#3f6b2e;"></span>Gilt started with one women's-clothing sale a week, then added men's, kids, travel and home. Revenue hit <b>$175M</b> in year two and $500M in year four.</li><li><span class="dot" style="background:#3f6b2e;"></span>Early AlleyCorp model: he and Dwight Merriman put ~$500k each into six companies, built and launched each for ~a year, then raised from 20-25 VCs. Three became huge.</li><li><span class="dot" style="background:#3f6b2e;"></span>MongoDB had <b>no revenue</b> for 3.5 years — 'don't do that'. A database is like a pacemaker: nobody wants to go first. It did $40M after 8 years and is now worth ~$30B.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uphill failure: a 'Shopify for healthcare' (HIPAA-compliant scheduling) took <b>$6M</b> and was shut down. He still doesn't know if it was execution or timing.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>DoubleClick: he joined as the 10th-12th employee and opened 25 countries in three years vs competitors' six, 20 of them before the first was profitable. Microsoft and Procter &amp; Gamble followed, then the smaller players. IPO came 24 months in; independent today he says it would be worth ~<b>$100B</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>Business Insider began with three people covering only New York tech and grew to 600 journalists, six of them on defense. It tested four headlines for five minutes each and never ran an ad.</li><li><span class="dot" style="background:#3f6b2e;"></span>Gilt started with one women's-clothing sale a week, then added men's, kids, travel and home. Revenue hit <b>$175M</b> in year two and $500M in year four.</li><li><span class="dot" style="background:#3f6b2e;"></span>Early AlleyCorp model: he and Dwight Merriman put ~$500k each into six companies, built and launched each for ~a year, then raised from 20-25 VCs. Three became huge.</li><li><span class="dot" style="background:#3f6b2e;"></span>MongoDB had <b>no revenue</b> for 3.5 years — 'don't do that'. A database is like a pacemaker: nobody wants to go first. It did $40M after 8 years and is now worth ~$30B.</li><li><span class="dot" style="background:#3f6b2e;"></span>Uphill failure: a 'Shopify for healthcare' (HIPAA-compliant scheduling) took <b>$6M</b> and was shut down. He still doesn't know if it was execution or timing.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Getting the 100 million uniques is 90% 95% of the job.&#8221;<cite>— Kevin Ryan</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>MongoDB (MDB)<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>Co-founded; 10 years to IPO; still holds shares after selling a big percentage over time.</span></div><div class="namechip"><b>Microsoft (MSFT)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Early DoubleClick global client.</span></div><div class="namechip"><b>Procter &amp; Gamble (PG)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Early DoubleClick global client.</span></div></div>
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="exits-and-fund-math">
+<section class="theme fold" id="exits-and-fund-math">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">FUND I ~60% IRR · FUND II $335M</span><span class="ttag">finance</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Kevin sells when the market turns against a company, takes partial liquidity in big rounds, and keeps funds small enough to build companies rather than gather assets.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Gilt got commoditized once brands like Marc Jacobs built their own sites, Macy's fixed its site and Farfetch arrived. Theory had 20,000 items to clear; Gilt could buy 1,000.</li><li><span class="dot" style="background:#3f6b2e;"></span>Valued at $1B and hoping for $400M, he called it a <b>falling knife</b> and sold to Saks for $250M. Three years later they offered it back for $5M. He hasn't touched e-commerce since.</li><li><span class="dot" style="background:#3f6b2e;"></span>New rule: a small fund should sell about a third of a position in rounds four or five years in. Over the next year AlleyCorp will do that.</li><li><span class="dot" style="background:#3f6b2e;"></span>Personally he took money off the table via the QSBS small-business exemption: <b>$10M</b> tax-free.</li><li><span class="dot" style="background:#3f6b2e;"></span>Fund I will be at ~<b>60%</b> IRR at quarter-end, his family office too; none of their three funds is below 50%. There are 40-50 LPs (he's the largest) and 23-24 staff.</li><li><span class="dot" style="background:#3f6b2e;"></span>He won't raise a mega-fund: under 2-and-20, big funds focus on the <b>2%</b> fee and AlleyCorp focuses on the 20% carry. It will grow only by adding verticals or geographies.</li><li><span class="dot" style="background:#3f6b2e;"></span>Public holdings: no fixed policy. He didn't sell MongoDB for the first year or two, then sold slowly as it rose.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Gilt got commoditized once brands like Marc Jacobs built their own sites, Macy's fixed its site and Farfetch arrived. Theory had 20,000 items to clear; Gilt could buy 1,000.</li><li><span class="dot" style="background:#3f6b2e;"></span>Valued at $1B and hoping for $400M, he called it a <b>falling knife</b> and sold to Saks for $250M. Three years later they offered it back for $5M. He hasn't touched e-commerce since.</li><li><span class="dot" style="background:#3f6b2e;"></span>New rule: a small fund should sell about a third of a position in rounds four or five years in. Over the next year AlleyCorp will do that.</li><li><span class="dot" style="background:#3f6b2e;"></span>Personally he took money off the table via the QSBS small-business exemption: <b>$10M</b> tax-free.</li><li><span class="dot" style="background:#3f6b2e;"></span>Fund I will be at ~<b>60%</b> IRR at quarter-end, his family office too; none of their three funds is below 50%. There are 40-50 LPs (he's the largest) and 23-24 staff.</li><li><span class="dot" style="background:#3f6b2e;"></span>He won't raise a mega-fund: under 2-and-20, big funds focus on the <b>2%</b> fee and AlleyCorp focuses on the 20% carry. It will grow only by adding verticals or geographies.</li><li><span class="dot" style="background:#3f6b2e;"></span>Public holdings: no fixed policy. He didn't sell MongoDB for the first year or two, then sold slowly as it rose.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Big funds focus on the 2%. We focus on the 20%.&#8221;<cite>— Kevin Ryan</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>AlleyCorp<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>His fund: Fund I ~60% IRR, $335M Fund II (July 2026), will sell ~1/3 of mature positions over the next year.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The IRR figures are Kevin's own; he credits luck and 'some great companies'.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="deep-tech-robots">
+<section class="theme fold" id="deep-tech-robots">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">VALAR ATOMICS: $20M → $6B</span><span class="ttag">energy</span><span class="ttag">robotics</span><span class="ttag">space</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Deep tech has grown most at AlleyCorp because real 10-100x improvements in energy and robotics mean billions in contracts, while consumer apps are easy to clone.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span><b>Valar Atomics</b> (small modular reactors), sourced by his deep-tech team, was backed at a $20M valuation under three years ago. It just raised from Sequoia at $6B.</li><li><span class="dot" style="background:#3f6b2e;"></span>Nuclear 'wasn't hot' then; fusion was. Not always a Trump fan, he says the administration is right on nuclear and psychedelics. France has run ~<b>70%</b> on nuclear for 50 years.</li><li><span class="dot" style="background:#3f6b2e;"></span>He met New York's governor three weeks ago about bringing nuclear to the state to cut energy costs and power data centers.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tim's VC friend says early-stage venture is dead — he cloned Twitter in 12 hours by vibe coding. Kevin: with 164 soft drinks, the odds of a new one standing out are slim.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robots: 100 to 10,000x more in 10 years. Winners are single-use and vertical (textile and car factories); restaurants are harder, which Travis Kalanick is industrializing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robot massage (an AlleyCorp investment) is '<b>70%</b> of the way': 17,000 unfilled massage jobs, and 25% of people prefer a robot. Portal moves satellites, a second-order bet on 10x more satellites.</li><li><span class="dot" style="background:#3f6b2e;"></span>An AI support agent noticed after 15 seconds that a caller struggled with English, switched to Spanish and solved her medical issue. 'It's coming so fast.'</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>Valar Atomics</b> (small modular reactors), sourced by his deep-tech team, was backed at a $20M valuation under three years ago. It just raised from Sequoia at $6B.</li><li><span class="dot" style="background:#3f6b2e;"></span>Nuclear 'wasn't hot' then; fusion was. Not always a Trump fan, he says the administration is right on nuclear and psychedelics. France has run ~<b>70%</b> on nuclear for 50 years.</li><li><span class="dot" style="background:#3f6b2e;"></span>He met New York's governor three weeks ago about bringing nuclear to the state to cut energy costs and power data centers.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tim's VC friend says early-stage venture is dead — he cloned Twitter in 12 hours by vibe coding. Kevin: with 164 soft drinks, the odds of a new one standing out are slim.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robots: 100 to 10,000x more in 10 years. Winners are single-use and vertical (textile and car factories); restaurants are harder, which Travis Kalanick is industrializing.</li><li><span class="dot" style="background:#3f6b2e;"></span>Robot massage (an AlleyCorp investment) is '<b>70%</b> of the way': 17,000 unfilled massage jobs, and 25% of people prefer a robot. Portal moves satellites, a second-order bet on 10x more satellites.</li><li><span class="dot" style="background:#3f6b2e;"></span>An AI support agent noticed after 15 seconds that a caller struggled with English, switched to Spanish and solved her medical issue. 'It's coming so fast.'</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;this is one where it's literally going to be somewhere between 100 and a thousand or 10,000 times more&#8221;<cite>— Kevin Ryan, on robots</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Valar Atomics<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Next-gen small modular reactor; AlleyCorp in at $20M, Sequoia round at $6B.</span></div><div class="namechip"><b>Sequoia<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Led Valar Atomics' $6B round.</span></div><div class="namechip"><b>Portal<span class="stance" style="background:#3f6b2e;">OWNS · Medium</span></b><span>AlleyCorp space investment moving satellites between orbits.</span></div><div class="namechip"><b>Commonwealth Fusion Systems<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Example of fusion being the hot energy bet when Valar was funded.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">AlleyCorp owns Valar, Portal and the robot-massage company; the Valar markup is a private round, not a sale.</div></div>
@@ -236,7 +273,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="methylone-transcend">
+<section class="theme fold" id="methylone-transcend">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Confirmed event</span>
     <span class="theme-status">OTSUKA DEAL CLOSED JUNE 2026</span><span class="ttag">biotech</span><span class="ttag">health</span>
@@ -245,9 +282,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Pollan's book flipped Kevin at 54; the for-profit Transcend got methylone through trials and sold to Otsuka, and its public-benefit pledge now funds the field.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Michael Pollan's <i>How to Change Your Mind</i> (an NYT top-10 book of 2017) changed his mind. He became one of the biggest donors to the Yale Center for Psychedelic Research (John Krystal, Ben Kelmendi).</li><li><span class="dot" style="background:#3f6b2e;"></span>Each compound costs ~<b>$200</b>-250M to get through the FDA, too much for nonprofits. So in 2021 Kevin, Ben Kelmendi and Blake Mandel started Transcend. It holds a 20-year patent for PTSD, depression and anxiety but started with PTSD only.</li><li><span class="dot" style="background:#3f6b2e;"></span>Versus MDMA: dosable weekly (MDMA depletes serotonin; Shulgin said more than four times a year 'loses its magic'), less comedown, and a session length that fits healthcare.</li><li><span class="dot" style="background:#3f6b2e;"></span>Raised during the psychedelics 'desert period' two years ago. Industry mistakes they avoided: underestimating the cost of 4-6-hour supervised sessions, and bundling psychotherapy the FDA couldn't evaluate. 'The second mouse gets the cheese.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Trials were <b>60% women</b>: the top cause of PTSD is sexual assault, though the industry focused on veterans for political reasons.</li><li><span class="dot" style="background:#3f6b2e;"></span>As a public benefit corp, the original shareholders give <b>10%</b> of gains. Expect $20M in the next 9 months as ~20 real grants (not 500), likely making them the field's largest donor for a year. Run by Nicholas, informed by PSFC.</li><li><span class="dot" style="background:#3f6b2e;"></span>Not even <b>0.5%</b> of people with depression or PTSD have access, so cost is the bottleneck. He bets group therapy works as well or better, as AA shows.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Michael Pollan's <i>How to Change Your Mind</i> (an NYT top-10 book of 2017) changed his mind. He became one of the biggest donors to the Yale Center for Psychedelic Research (John Krystal, Ben Kelmendi).</li><li><span class="dot" style="background:#3f6b2e;"></span>Each compound costs ~<b>$200</b>-250M to get through the FDA, too much for nonprofits. So in 2021 Kevin, Ben Kelmendi and Blake Mandel started Transcend. It holds a 20-year patent for PTSD, depression and anxiety but started with PTSD only.</li><li><span class="dot" style="background:#3f6b2e;"></span>Versus MDMA: dosable weekly (MDMA depletes serotonin; Shulgin said more than four times a year 'loses its magic'), less comedown, and a session length that fits healthcare.</li><li><span class="dot" style="background:#3f6b2e;"></span>Raised during the psychedelics 'desert period' two years ago. Industry mistakes they avoided: underestimating the cost of 4-6-hour supervised sessions, and bundling psychotherapy the FDA couldn't evaluate. 'The second mouse gets the cheese.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Trials were <b>60% women</b>: the top cause of PTSD is sexual assault, though the industry focused on veterans for political reasons.</li><li><span class="dot" style="background:#3f6b2e;"></span>As a public benefit corp, the original shareholders give <b>10%</b> of gains. Expect $20M in the next 9 months as ~20 real grants (not 500), likely making them the field's largest donor for a year. Run by Nicholas, informed by PSFC.</li><li><span class="dot" style="background:#3f6b2e;"></span>Not even <b>0.5%</b> of people with depression or PTSD have access, so cost is the bottleneck. He bets group therapy works as well or better, as AA shows.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;early worm gets the bird, but the second mouse gets the cheese&#8221;<cite>— Kevin Ryan</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Transcend Therapeutics<span class="stance" style="background:#3f6b2e;">OWNS · High</span></b><span>Methylone for PTSD; acquired by Otsuka for $700M upfront plus up to $525M contingent.</span></div><div class="namechip"><b>Otsuka<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Acquirer of Transcend (June 2026).</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kevin chaired and profited from Transcend; Tim says he once put ~20% of his net worth into psychedelics and is publicly frustrated that wealthy beneficiaries don't fund the science.</div></div>
@@ -255,7 +293,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="pacing-and-people">
+<section class="theme fold" id="pacing-and-people">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Practice</span>
     <span class="theme-status">8-10 WEEKS OFF A YEAR, NEVER BURNED OUT</span><span class="ttag">mindset</span><span class="ttag">family</span>
@@ -264,9 +302,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Kevin protects work, family and fitness, cuts everything else, and builds trips and events that force good conversations.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Building DoubleClick, he kept only work, family (school runs) and fitness and cut the rest by ~<b>80%</b>: friends, culture, Sunday sports.</li><li><span class="dot" style="background:#3f6b2e;"></span>He tells CEOs to take 4-5 weeks of vacation and takes 8-10 weeks himself. He still works 2-3 hours a day, e.g. ski or bike in France, then 3pm-8:30pm New York meetings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Four events: Deep Tech New York (450 people), Digital Health New York, DOC (longevity, Napa) and Odyssey (100 people, ideas only). He's taking 20 people to China to ask 'what does China do better?'</li><li><span class="dot" style="background:#3f6b2e;"></span>Trip design: 30-person Switzerland hike, 4-hour morning hikes, ~10 afternoon talks, assigned seating the first two nights only. His 8-person bike trip (Douro Valley) has each rider lead a 20-minute meal topic.</li><li><span class="dot" style="background:#3f6b2e;"></span>Ping pong: beat his school and region, lost at state level, then trained with Musa (14th at the 1992 Olympics). He still plays Yale varsity and his 28-year-old son.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Building DoubleClick, he kept only work, family (school runs) and fitness and cut the rest by ~<b>80%</b>: friends, culture, Sunday sports.</li><li><span class="dot" style="background:#3f6b2e;"></span>He tells CEOs to take 4-5 weeks of vacation and takes 8-10 weeks himself. He still works 2-3 hours a day, e.g. ski or bike in France, then 3pm-8:30pm New York meetings.</li><li><span class="dot" style="background:#3f6b2e;"></span>Four events: Deep Tech New York (450 people), Digital Health New York, DOC (longevity, Napa) and Odyssey (100 people, ideas only). He's taking 20 people to China to ask 'what does China do better?'</li><li><span class="dot" style="background:#3f6b2e;"></span>Trip design: 30-person Switzerland hike, 4-hour morning hikes, ~10 afternoon talks, assigned seating the first two nights only. His 8-person bike trip (Douro Valley) has each rider lead a 20-minute meal topic.</li><li><span class="dot" style="background:#3f6b2e;"></span>Ping pong: beat his school and region, lost at state level, then trained with Musa (14th at the 1992 Olympics). He still plays Yale varsity and his 28-year-old son.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I've never burned out at all because I paced myself&#8221;<cite>— Kevin Ryan</cite></div>
       
       
@@ -274,7 +313,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="inequality-immigration">
+<section class="theme fold" id="inequality-immigration">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Contrarian view</span>
     <span class="theme-status">HIS BILLBOARD MESSAGE</span><span class="ttag">policy</span><span class="ttag">macro-rates</span>
@@ -283,9 +322,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Kevin worries less about tech than about mobility: tax the wealthy at 30%, shrink the deficit, retrain workers, and admit a million or two skilled immigrants.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>Upward mobility has statistically diminished. With AI job losses coming, families who think their kids won't do better drift to the far right or far left.</li><li><span class="dot" style="background:#8a6918;"></span>Levers: wealthy paying <b>30% taxes</b>, a smaller budget deficit to lower interest rates for everyone, and professional training and retraining.</li><li><span class="dot" style="background:#8a6918;"></span>Immigration: 'a million, 2 million' a year, not 100 million. AI PhDs earning $500k start companies that employ 5,000. Immigrants from Haiti, Nigeria and Kosovo 'do great'.</li><li><span class="dot" style="background:#8a6918;"></span>Yale is losing academics to Oxford, Cambridge and Canada. The Premier League is the best league because it recruits Norwegians, Egyptians and Ghanaians.</li><li><span class="dot" style="background:#8a6918;"></span>New York is booming — Europeans moving in, the Knicks, World Cup and US Open summer. Its two most valuable tech companies had immigrant founders, including Datadog (French).</li><li><span class="dot" style="background:#8a6918;"></span>He spends a lot of time abroad: the US is 'crushing it' in future industries, but China is doing a lot of great things.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Upward mobility has statistically diminished. With AI job losses coming, families who think their kids won't do better drift to the far right or far left.</li><li><span class="dot" style="background:#8a6918;"></span>Levers: wealthy paying <b>30% taxes</b>, a smaller budget deficit to lower interest rates for everyone, and professional training and retraining.</li><li><span class="dot" style="background:#8a6918;"></span>Immigration: 'a million, 2 million' a year, not 100 million. AI PhDs earning $500k start companies that employ 5,000. Immigrants from Haiti, Nigeria and Kosovo 'do great'.</li><li><span class="dot" style="background:#8a6918;"></span>Yale is losing academics to Oxford, Cambridge and Canada. The Premier League is the best league because it recruits Norwegians, Egyptians and Ghanaians.</li><li><span class="dot" style="background:#8a6918;"></span>New York is booming — Europeans moving in, the Knicks, World Cup and US Open summer. Its two most valuable tech companies had immigrant founders, including Datadog (French).</li><li><span class="dot" style="background:#8a6918;"></span>He spends a lot of time abroad: the US is 'crushing it' in future industries, but China is doing a lot of great things.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;everyone in Silicon Valley that has been supporting this has made their money backing immigrants&#8221;<cite>— Kevin Ryan</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Datadog (DDOG)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Founded by French entrepreneurs; one of NYC's two most valuable tech companies.</span></div></div>
       
@@ -313,10 +353,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Kevin Ryan:</b> Methylone will have helped 100,000 people with PTSD within 10 years. <span class="cmeta">PTSD patients helped · 100,000 · ~2036</span> <span class="tag">Transcend Therapeutics</span></div><div class="ritem"><b>Kevin Ryan:</b> Transcend's founder pledge will give $20M to psychedelic causes within nine months. <span class="cmeta">grants given · $20M · 2027-06</span> <span class="tag">Transcend Therapeutics</span></div><div class="ritem"><b>Kevin Ryan:</b> There will be 100 to 10,000 times more robots in 10 years. <span class="cmeta">robot count · 100-10,000x · ~2036</span></div><div class="ritem"><b>Kevin Ryan:</b> There will be 10 times more satellites. <span class="cmeta">satellites in orbit · 10x</span></div><div class="ritem"><b>Kevin Ryan:</b> AlleyCorp will sell about a third of its position in mature portfolio companies over the next year. <span class="cmeta">position sold · ~1/3 · 2027-09</span> <span class="tag">AlleyCorp</span></div><div class="ritem"><b>Kevin Ryan:</b> AlleyCorp's foundation arm is likely the largest donor to the psychedelic field over the next 12 months. <span class="cmeta">largest psychedelic donor · yes · 2027-09</span> <span class="tag">AlleyCorp</span></div><div class="ritem"><b>Kevin Ryan:</b> Robot massage will work; the problem is about 70% solved. <span class="cmeta">robot massage viability · works</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Otsuka</b> <span class="rel">acquires</span> <b>Transcend Therapeutics</b> &mdash; $700M upfront plus up to $525M on future sales</div><div class="ritem"><b>Sequoia</b> <span class="rel">invests in</span> <b>Valar Atomics</b> &mdash; round at $6B valuation</div><div class="ritem"><b>AlleyCorp</b> <span class="rel">invests in</span> <b>Valar Atomics</b> &mdash; in at a $20M valuation</div><div class="ritem"><b>AlleyCorp</b> <span class="rel">invests in</span> <b>Portal</b> &mdash; satellite mobility</div><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">customer of</span> <b>DoubleClick</b> &mdash; early global client</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Otsuka</b> <span class="rel">acquires</span> <b>Transcend Therapeutics</b> &mdash; $700M upfront plus up to $525M on future sales</div><div class="ritem"><b>Sequoia</b> <span class="rel">invests in</span> <b>Valar Atomics</b> &mdash; round at $6B valuation</div><div class="ritem"><b>AlleyCorp</b> <span class="rel">invests in</span> <b>Valar Atomics</b> &mdash; in at a $20M valuation</div><div class="ritem"><b>AlleyCorp</b> <span class="rel">invests in</span> <b>Portal</b> &mdash; satellite mobility</div><div class="ritem"><b>Microsoft (MSFT)</b> <span class="rel">customer of</span> <b>DoubleClick</b> &mdash; early global client</div></div></div>
     </section>
 
     <section class="sec">
@@ -325,12 +366,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">💼</div><div><div class="title">Career path: Yale economics (1985), Credential investment banking, INSEAD MBA (1990), launching Euro Disney's 15,000 hotel rooms, then CFO/COO of a 180-person United Media division. <span class="tag">Bio</span></div></div></div><div class="irow"><div class="ic">📰</div><div><div class="title">He launched the <b>Dilbert</b> website in 1995 (IBM was the first advertiser at a price he made up). His boss passed on an internet division to 'wait for the next internet'. <span class="tag">Media</span></div></div></div><div class="irow"><div class="ic">💍</div><div><div class="title">Zola, his wedding registry idea from 12 years ago, will serve 150,000-200,000 couples this year. He also skied 101 km to the South Pole in 2023. <span class="tag">Ventures</span></div></div></div><div class="irow"><div class="ic">🌿</div><div><div class="title">Tim tried methylone in 2015 and did an ibogaine podcast in 2015 that later echoed in an Oval Office executive order. <span class="tag">Psychedelics</span></div></div></div><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: foundersjourney.org, Michael Pollan's <i>How to Change Your Mind</i>, a Business Week article on the internet, Sasha Shulgin, the PSFC (Psychedelic Science Funders Collaborative), Henry Blodget and Peter Kafka at Business Insider. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>Second-order effect</b> &mdash; The supplier, complement or behavior change a trend creates, beyond the trend's obvious winner.</div><div><b>Value-based care</b> &mdash; A payment model where providers share in the savings when they cut cost while keeping outcomes.</div><div><b>QSBS</b> &mdash; US qualified small business stock exemption: up to $10M of gains on qualifying startup shares tax-free.</div><div><b>2-and-20</b> &mdash; The standard VC fee: 2% of assets a year plus 20% of profits (carry).</div><div><b>Public benefit corporation</b> &mdash; A for-profit company with a stated public mission written into its charter.</div><div><b>Methylone</b> &mdash; An MDMA-related compound with shorter, gentler effects, developed by Transcend for PTSD.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Second-order effect</b> &mdash; The supplier, complement or behavior change a trend creates, beyond the trend's obvious winner.</div><div><b>Value-based care</b> &mdash; A payment model where providers share in the savings when they cut cost while keeping outcomes.</div><div><b>QSBS</b> &mdash; US qualified small business stock exemption: up to $10M of gains on qualifying startup shares tax-free.</div><div><b>2-and-20</b> &mdash; The standard VC fee: 2% of assets a year plus 20% of profits (carry).</div><div><b>Public benefit corporation</b> &mdash; A for-profit company with a stated public mission written into its charter.</div><div><b>Methylone</b> &mdash; An MDMA-related compound with shorter, gentler effects, developed by Transcend for PTSD.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>

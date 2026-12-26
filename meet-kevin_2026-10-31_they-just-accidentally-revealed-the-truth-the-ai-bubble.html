@@ -137,10 +137,42 @@ html.dark .irow .ic{background:#342c22;}
 html.dark .riskbox .cmeta{color:#74c79b;}
 html.dark .riskbox .rel{color:#93b4e6;}
 html.dark .namechip .stance{color:#fff;}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="page">
+<div class="page brief">
   <header class="hero">
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
@@ -148,7 +180,7 @@ html.dark .namechip .stance{color:#fff;}
     <h1>They JUST Accidentally Revealed the Truth: The AI Bubble</h1>
     <div class="byline">
       Channel: <b>Meet Kevin</b> &middot; Speaker: <b>Kevin Paffrath</b> &middot; <b>2026-10-31</b>
-      <div class="stats-line">4 threads · SK Hynix tries to kill the memory cycle · AI demand read-through · NAND and agents · a 0.3 PEG &middot; <a href="https://www.youtube.com/watch?v=R6CTLeHIJBY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+      <div class="stats-line"><span class="threads">4 threads · SK Hynix tries to kill the memory cycle · AI demand read-through · NAND and agents · a 0.3 PEG &middot; </span><a href="https://www.youtube.com/watch?v=R6CTLeHIJBY" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
     </div>
   </header>
   <div class="inner">
@@ -159,8 +191,9 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
     
-<section class="theme" id="hynix-kill-cycle">
+<section class="theme fold" id="hynix-kill-cycle">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Confirmed event</span>
     <span class="theme-status">SK HYNIX EARNINGS CALL</span><span class="ttag">semis</span><span class="ttag">ai-infra</span>
@@ -169,9 +202,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Long-term agreements plus custom chips turn a cyclical commodity into contracted, sticky supply.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>The fear: memory has a classic glut cycle (2014, 2023, the dot-com bust). Shortage, everyone builds, demand slows, prices fall off a cliff.</li><li><span class="dot" style="background:#3f6b2e;"></span>Over 50% of Hynix's 2027-2028 production is under long-term agreements with <b>14 customers</b>, including nearly all major cloud providers, and it is in talks to extend terms.</li><li><span class="dot" style="background:#3f6b2e;"></span>Custom HBM is the lock-in: like the ASICs Marvell and Broadcom build for Anthropic and OpenAI, Hynix will tailor memory per customer as Nvidia and others weigh 'de-speccing' to avoid stranded memory when bandwidth is the bottleneck.</li><li><span class="dot" style="background:#3f6b2e;"></span>Capex rises significantly in 2027 vs 2026, including a ramp of the first fab in Yongin, but free cash flow is still exploding after capex.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shareholder returns: ~45 billion expected to be returned soon and <b>50%</b> of free cash flow going back to shareholders.</li><li><span class="dot" style="background:#3f6b2e;"></span>Oversupply answer: more fabs don't mean more bits, since HBM uses about 2-5x the wafers of DRAM. Hynix also stays on its 6F process rather than risk yield and cost problems at 4F.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The fear: memory has a classic glut cycle (2014, 2023, the dot-com bust). Shortage, everyone builds, demand slows, prices fall off a cliff.</li><li><span class="dot" style="background:#3f6b2e;"></span>Over 50% of Hynix's 2027-2028 production is under long-term agreements with <b>14 customers</b>, including nearly all major cloud providers, and it is in talks to extend terms.</li><li><span class="dot" style="background:#3f6b2e;"></span>Custom HBM is the lock-in: like the ASICs Marvell and Broadcom build for Anthropic and OpenAI, Hynix will tailor memory per customer as Nvidia and others weigh 'de-speccing' to avoid stranded memory when bandwidth is the bottleneck.</li><li><span class="dot" style="background:#3f6b2e;"></span>Capex rises significantly in 2027 vs 2026, including a ramp of the first fab in Yongin, but free cash flow is still exploding after capex.</li><li><span class="dot" style="background:#3f6b2e;"></span>Shareholder returns: ~45 billion expected to be returned soon and <b>50%</b> of free cash flow going back to shareholders.</li><li><span class="dot" style="background:#3f6b2e;"></span>Oversupply answer: more fabs don't mean more bits, since HBM uses about 2-5x the wafers of DRAM. Hynix also stays on its 6F process rather than risk yield and cost problems at 4F.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;these companies are trying to kill the boom and bust cycle for memory&#8221;<cite>— Kevin Paffrath</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>SK Hynix (000660.KS)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium · through 2029</span></b><span>LTAs on &gt;50% of 2027-28 capacity; sold out through 2029; ~6 P/E.</span></div><div class="namechip"><b>Marvell (MRVL), Broadcom (AVGO)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Custom ASIC makers for Anthropic and OpenAI, the template for custom HBM.</span></div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Spec changes on how much memory to put on chips; GPUs command a premium over ASICs for flexibility.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kevin flags that an earnings call is a sales pitch for the stock: 'more fabs ≠ more supply' is management's bullish case, and if the AI trade slows it all unwinds, probably into a recession.</div></div>
@@ -179,7 +213,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="ai-demand-readthrough">
+<section class="theme fold" id="ai-demand-readthrough">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">High conviction</span>
     <span class="theme-status">SOLD OUT THROUGH 2029</span><span class="ttag">ai-infra</span><span class="ttag">macro-rates</span>
@@ -188,9 +222,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Hynix sees demand at more than double its supply, and spending spread across so many buyers that no single pullback breaks it.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Major hyperscale customers report 30-<b>80%</b> year-on-year cloud revenue growth; other cloud order backlogs grew 2-5x.</li><li><span class="dot" style="background:#3f6b2e;"></span>DRAM and HBM volume effectively sold out through 2029; HBM4 prices expected to rise; customer volume requests are more than double current supply.</li><li><span class="dot" style="background:#3f6b2e;"></span>Broadening: sovereign AI, on-prem and non-tech companies now buy, so one company cutting back no longer swings total demand. More multi-site, mid-size data centers will bring power online faster.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin's ADU analogy: Reinvest files six applications hoping to get three. Spread sites the same way so a couple of permit denials don't matter.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin changed his second canary: Anthropic and OpenAI matter less with Microsoft, Gemini, Amazon, SpaceX and Grok competing. 'It's not just Oracle, it's everyone.' The labor market stays canary one.</li><li><span class="dot" style="background:#3f6b2e;"></span>Google Workspace upsell as a live check: 'AI expanded access' at <b>$24</b>/month per seat unlocks up to 200 Argon (Gemini 4) responses. Per-seat AI add-ons are where Google prints money.</li><li><span class="dot" style="background:#3f6b2e;"></span>GDP backdrop: Atlanta Fed Q3 real GDP estimate at <b>3.3%</b>, down from as high as 6% earlier in the quarter.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 3 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Major hyperscale customers report 30-<b>80%</b> year-on-year cloud revenue growth; other cloud order backlogs grew 2-5x.</li><li><span class="dot" style="background:#3f6b2e;"></span>DRAM and HBM volume effectively sold out through 2029; HBM4 prices expected to rise; customer volume requests are more than double current supply.</li><li><span class="dot" style="background:#3f6b2e;"></span>Broadening: sovereign AI, on-prem and non-tech companies now buy, so one company cutting back no longer swings total demand. More multi-site, mid-size data centers will bring power online faster.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin's ADU analogy: Reinvest files six applications hoping to get three. Spread sites the same way so a couple of permit denials don't matter.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin changed his second canary: Anthropic and OpenAI matter less with Microsoft, Gemini, Amazon, SpaceX and Grok competing. 'It's not just Oracle, it's everyone.' The labor market stays canary one.</li><li><span class="dot" style="background:#3f6b2e;"></span>Google Workspace upsell as a live check: 'AI expanded access' at <b>$24</b>/month per seat unlocks up to 200 Argon (Gemini 4) responses. Per-seat AI add-ons are where Google prints money.</li><li><span class="dot" style="background:#3f6b2e;"></span>GDP backdrop: Atlanta Fed Q3 real GDP estimate at <b>3.3%</b>, down from as high as 6% earlier in the quarter.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I almost want to be bearish because of how bullish it is.&#8221;<cite>— Kevin Paffrath</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Alphabet (GOOGL)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Per-seat AI add-ons in Workspace; Kevin says Google 'prints money' this way.</span></div><div class="namechip"><b>Anthropic (ANT), OpenAI<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Dropped as Kevin's AI-boom canary as competition broadens.</span></div><div class="namechip"><b>Oracle (ORCL)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>No longer the single name that moves the AI market.</span></div></div>
       
@@ -198,7 +233,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="nand-agents">
+<section class="theme fold" id="nand-agents">
   <div class="theme-badgerow">
     <span class="badge" style="background:#3f6b2e;">Contested</span>
     <span class="theme-status">BULLISH NAND · DRAM SUPPLY THESIS INTACT</span><span class="ttag">semis</span><span class="ttag">dev-workflow</span>
@@ -207,9 +242,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Inference is saturating RAM, so cache spills to storage, and Hynix earns 21% of its income from NAND.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#3f6b2e;"></span>Kevin: machines running agents without a good SSD bog down or crash, because agents offload memory to the SSD in the background; his M4 Max handles it, cheap laptops (Apple Neos) won't.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hynix says NAND demand rises as inference grows, since cache gets stored off memory instead of leaving systems memory-locked.</li><li><span class="dot" style="background:#3f6b2e;"></span>Primer: DRAM, DDR5 and HBM are memory; NAND is the storage cell, the SSD is the product, NVMe is the interface.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin still holds his thesis that DRAM supply will explode; Hynix counters that bigger HBM stacks absorb DRAM bits.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Kevin: machines running agents without a good SSD bog down or crash, because agents offload memory to the SSD in the background; his M4 Max handles it, cheap laptops (Apple Neos) won't.</li><li><span class="dot" style="background:#3f6b2e;"></span>Hynix says NAND demand rises as inference grows, since cache gets stored off memory instead of leaving systems memory-locked.</li><li><span class="dot" style="background:#3f6b2e;"></span>Primer: DRAM, DDR5 and HBM are memory; NAND is the storage cell, the SSD is the product, NVMe is the interface.</li><li><span class="dot" style="background:#3f6b2e;"></span>Kevin still holds his thesis that DRAM supply will explode; Hynix counters that bigger HBM stacks absorb DRAM bits.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       
       
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Kevin's DRAM-supply-glut thesis and Hynix's 'net fewer bits' counter are unresolved.</div></div>
@@ -217,7 +253,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-<section class="theme" id="hynix-valuation">
+<section class="theme fold" id="hynix-valuation">
   <div class="theme-badgerow">
     <span class="badge" style="background:#8a6918;">Speculative</span>
     <span class="theme-status">DOES NOT OWN · 'SALIVATING'</span><span class="ttag">semis</span>
@@ -226,9 +262,10 @@ html.dark .namechip .stance{color:#fff;}
   <div class="theme-body">
     <div class="theme-main">
       <p class="lead">Analysts bake in a down year in 2029, which Kevin calls 'loony tunes' against a sold-out order book.</p>
-      <ul class="bullets"><li><span class="dot" style="background:#8a6918;"></span>ADR math (10:1 ratio, Kevin says to fact-check him): <b>$162.73 </b>divided by ~27.1 of EPS ≈ a 6 P/E.</li><li><span class="dot" style="background:#8a6918;"></span>Consensus EPS growth: +<b>35%</b>, +22%, -18% (2029), +38% (2030), about 19% a year on average; Kevin expects better.</li><li><span class="dot" style="background:#8a6918;"></span>6 P/E / 19% growth ≈ a <b>0.3 PEG</b>, 'so discounted for cyclicality it's insane'.</li><li><span class="dot" style="background:#8a6918;"></span>Context: Kevin was a memory bear since summer and called the run a meme move (like GameStop at <b>$400</b>), urging trailing stops. He owns no memory or storage stocks.</li></ul>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>ADR math (10:1 ratio, Kevin says to fact-check him): <b>$162.73 </b>divided by ~27.1 of EPS ≈ a 6 P/E.</li><li><span class="dot" style="background:#8a6918;"></span>Consensus EPS growth: +<b>35%</b>, +22%, -18% (2029), +38% (2030), about 19% a year on average; Kevin expects better.</li><li><span class="dot" style="background:#8a6918;"></span>6 P/E / 19% growth ≈ a <b>0.3 PEG</b>, 'so discounted for cyclicality it's insane'.</li><li><span class="dot" style="background:#8a6918;"></span>Context: Kevin was a memory bear since summer and called the run a meme move (like GameStop at <b>$400</b>), urging trailing stops. He owns no memory or storage stocks.</li></ul>
     </div>
-    <div class="theme-side">
+    <div class="theme-side fold-body">
       <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;I want to be clear, I don't own any memory or storage plays, but I have to say your boy is salivating.&#8221;<cite>— Kevin Paffrath</cite></div>
       <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>SK Hynix (000660.KS)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027-2030</span></b><span>~0.3 PEG; analysts forecast a negative 2029.</span></div></div>
       <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">His ADR conversion is back-of-envelope and he says so; he holds no position.</div></div>
@@ -256,10 +293,11 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>SK Hynix (cited by Kevin Paffrath):</b> DRAM and HBM volume is effectively sold out through 2029. <span class="cmeta">DRAM/HBM volume · sold out · 2029</span> <span class="tag">SK Hynix (000660.KS)</span></div><div class="ritem"><b>SK Hynix (cited by Kevin Paffrath):</b> Over 50% of 2027-2028 capacity is committed under long-term agreements. <span class="cmeta">capacity under LTAs · &gt;50% · 2028</span> <span class="tag">SK Hynix (000660.KS)</span></div><div class="ritem"><b>SK Hynix (cited by Kevin Paffrath):</b> Capex increases significantly in 2027 versus 2026, ramping the first Yongin fab. <span class="cmeta">capex · significant increase · 2027</span> <span class="tag">SK Hynix (000660.KS)</span></div><div class="ritem"><b>SK Hynix (cited by Kevin Paffrath):</b> HBM4 prices are expected to increase. <span class="cmeta">HBM4 price · higher</span> <span class="tag">SK Hynix (000660.KS)</span></div><div class="ritem"><b>Analyst consensus (cited by Kevin Paffrath):</b> SK Hynix EPS grows 35%, 22%, then falls 18% in 2029 before growing 38% in 2030. <span class="cmeta">EPS growth · +35/+22/-18/+38% · 2030</span> <span class="tag">SK Hynix (000660.KS)</span></div><div class="ritem"><b>Kevin Paffrath:</b> SK Hynix will beat the ~19% average EPS growth analysts expect. <span class="cmeta">average EPS growth · &gt;19% · 2030</span> <span class="tag">SK Hynix (000660.KS)</span></div></div></div>
     </section>
 
-    <section class="sec">
+    <section class="sec fold">
       <div class="sec-eye">Who is tied to whom</div>
       <h2>Relationships</h2>
-      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Marvell (MRVL)</b> <span class="rel">supplies</span> <b>Anthropic (ANT)</b> &mdash; custom ASICs</div><div class="ritem"><b>Broadcom (AVGO)</b> <span class="rel">supplies</span> <b>OpenAI</b> &mdash; custom ASICs</div><div class="ritem"><b>SK Hynix (000660.KS)</b> <span class="rel">supplies</span> <b>Nvidia (NVDA)</b> &mdash; HBM; spec changes on memory per chip</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Marvell (MRVL)</b> <span class="rel">supplies</span> <b>Anthropic (ANT)</b> &mdash; custom ASICs</div><div class="ritem"><b>Broadcom (AVGO)</b> <span class="rel">supplies</span> <b>OpenAI</b> &mdash; custom ASICs</div><div class="ritem"><b>SK Hynix (000660.KS)</b> <span class="rel">supplies</span> <b>Nvidia (NVDA)</b> &mdash; HBM; spec changes on memory per chip</div></div></div>
     </section>
 
     <section class="sec">
@@ -268,12 +306,27 @@ html.dark .namechip .stance{color:#fff;}
       <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📚</div><div><div class="title">Sources referenced: the SK Hynix earnings call transcript, a Bloomberg Tech clip, the Atlanta Fed GDP estimate, and Google Admin's Workspace pricing. <span class="tag">Sources</span></div></div></div></div></div>
     </section>
 
-    <section class="sec" style="border-bottom:none;">
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
       <h2>Glossary &amp; Entities</h2>
-      <div style="margin-top:16px;"><div class="gloss"><div><b>LTA</b> &mdash; Long-term agreement: a multi-year supply contract that locks in volume with a customer.</div><div><b>HBM</b> &mdash; High bandwidth memory: stacked DRAM packaged next to AI accelerators, using ~2-5x the wafers of standard DRAM.</div><div><b>ASIC</b> &mdash; Application-specific chip that does one job very well but loses value if needs change.</div><div><b>6F / 4F</b> &mdash; DRAM cell-layout geometries; 4F packs more cells but carries yield and cost risk.</div><div><b>NAND / SSD / NVMe</b> &mdash; Storage cell technology, the finished drive, and the PCIe interface it connects through.</div><div><b>PEG</b> &mdash; P/E divided by expected EPS growth rate; under 1 suggests growth is cheap.</div></div></div>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>LTA</b> &mdash; Long-term agreement: a multi-year supply contract that locks in volume with a customer.</div><div><b>HBM</b> &mdash; High bandwidth memory: stacked DRAM packaged next to AI accelerators, using ~2-5x the wafers of standard DRAM.</div><div><b>ASIC</b> &mdash; Application-specific chip that does one job very well but loses value if needs change.</div><div><b>6F / 4F</b> &mdash; DRAM cell-layout geometries; 4F packs more cells but carries yield and cost risk.</div><div><b>NAND / SSD / NVMe</b> &mdash; Storage cell technology, the finished drive, and the PCIe interface it connects through.</div><div><b>PEG</b> &mdash; P/E divided by expected EPS growth rate; under 1 suggests growth is cheap.</div></div></div>
     </section>
   </div>
 </div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();e.scrollIntoView()}}
+addEventListener('hashchange',hash);hash();
+})();</script>
 </body>
 </html>
