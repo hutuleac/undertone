@@ -8,7 +8,7 @@ description: |
 
 # Ask the brain
 
-1. Work in `~/Projects/YT-Stocks-Brain`. If `kb/brain.db` is missing or older than the newest
+1. Work in `~/Projects/undertone`. If `kb/brain.db` is missing or older than the newest
    `research-data/*/*.json`, run `python3 skill/yt-stocks-brain/scripts/generate.py --reindex`.
 2. Turn the question into filters and run (several calls in parallel for a comparison):
    ```bash
