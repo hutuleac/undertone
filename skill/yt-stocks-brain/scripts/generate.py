@@ -1135,7 +1135,8 @@ def _render_dossier_links(cat, group):
 
 def _render_question_links(pages):
     """Question pages listed above the topics; dos-lead lines stay visible during a search."""
-    return "".join(f'<p class="dos-lead"><a href="{esc(p)}">{esc(t)}</a> One question, answered across the Life and Dev briefs.</p>' for t, p in pages)
+    links = "".join(f'<p class="dos-lead"><a href="{esc(p)}">{esc(t)}</a></p>' for t, p in pages)
+    return links and f'<p class="dos-lead">Questions answered across the Life and Dev briefs:</p>{links}'
 
 
 LEADS_LINK = ('<p class="dos-lead"><a href="dossiers/leads.html">Stakes and unnamed companies</a> '

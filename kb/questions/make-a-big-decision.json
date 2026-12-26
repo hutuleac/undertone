@@ -1,0 +1,242 @@
+{
+ "title": "How do you make a big decision?",
+ "answer_h": "Can you undo it?",
+ "answer": [
+  "First ask whether you can undo it. If you can, decide quickly and learn from it. If you can't, slow down: find at least three options, imagine it going wrong, and write down your own view before you ask anyone.",
+  "If you're still stuck, more facts probably won't help. You usually know, and you're afraid of what comes with it."
+ ],
+ "agree": [
+  {
+   "h": "Match the speed to the risk",
+   "text": "Most decisions can be reversed, so they deserve speed. Save the slow thinking for the few that can't.",
+   "who": {
+    "Tony Robbins": "SycmADdXbt4#decide-commit-resolve",
+    "Joe Hudson": "xNwYaTf7Zn8#fear-tricks",
+    "Sam Parr": "c7HzTX9CZic#how-great-deciders-decide",
+    "Codie Sanchez": "MkP37sMi4KY#speed-and-a-players"
+   },
+   "quote": {
+    "q": "the fast one teaches you something today, and the slow one teaches you nothing at all",
+    "who": "Codie Sanchez",
+    "ref": "MkP37sMi4KY#speed-and-a-players"
+   }
+  },
+  {
+   "h": "Being stuck is usually fear",
+   "text": "Fear of being rejected, wrong or judged looks like needing more information.",
+   "who": {
+    "Joe Hudson": "xNwYaTf7Zn8#fear-tricks",
+    "Shaan Puri": "XnQ2Da7HcRk#permission-courage",
+    "Tony Robbins": "SycmADdXbt4#decide-commit-resolve",
+    "Tina Seelig": "9UfsMYCzwuQ#risk-failure"
+   },
+   "quote": {
+    "q": "if you're having a hard time making a decision, it's not because you don't know what to do",
+    "who": "Joe Hudson",
+    "ref": "xNwYaTf7Zn8#fear-tricks"
+   }
+  },
+  {
+   "h": "Imagine it failing first",
+   "text": "Ask what could go wrong while you can still change the plan.",
+   "who": {
+    "Sam Parr": "c7HzTX9CZic#how-great-deciders-decide",
+    "Tim Ferriss": "oWYj4wkVgwE#advice",
+    "Cathy Lanier": "ItmGtrEhuek#nfl-pressure",
+    "Tony Robbins": "SycmADdXbt4#six-step-process"
+   },
+   "quote": {
+    "q": "if you guys fail or have a huge breakup in 3 years, what are the most likely reasons?",
+    "who": "Tim Ferriss",
+    "ref": "SH5b_drlotY#decision-tools-10x-bets"
+   }
+  },
+  {
+   "h": "Look for a third option",
+   "text": "\"Should I or shouldn't I\" is a sign you haven't looked far enough.",
+   "who": {
+    "Tony Robbins": "SycmADdXbt4#six-step-process",
+    "Joe Hudson": "xNwYaTf7Zn8#fear-tricks",
+    "Tim Ferriss": "NRjgAC-EcsY#reinvention"
+   },
+   "quote": {
+    "q": "one option is no option. Two options is dilemma.",
+    "who": "Tony Robbins",
+    "ref": "SycmADdXbt4#six-step-process"
+   }
+  },
+  {
+   "h": "Ignore what you've already spent",
+   "text": "The years and the money are gone either way. Only what comes next counts.",
+   "who": {
+    "Brian Tracy": "xw9X0fQzd80#slow-thinking",
+    "Amy Chan": "oP-pm2zv1ms#letting-go"
+   },
+   "quote": {
+    "q": "is there anything that I am doing today that knowing what I now know, I would not start up again today?",
+    "who": "Brian Tracy",
+    "ref": "wRtc8L4szek#zero"
+   }
+  }
+ ],
+ "catch": {
+  "eye": "Same people, same jar",
+  "title": "The catch: asking others first changes your answer",
+  "now_h": "Everyone writes a guess alone",
+  "later_h": "Everyone says it out loud",
+  "now": [
+   {
+    "text": "About 100 people guessed how many beans were in a jar. Their average was 1,771. The real number was 1,776.",
+    "src": "A My First Million host, retelling Joel Greenblatt",
+    "ref": "ymXF_yT1unQ#jelly-bean-investing"
+   }
+  ],
+  "later": [
+   {
+    "text": "The first person said 850, and the rest moved towards it. The average fell to about 900.",
+    "src": "A My First Million host, retelling Joel Greenblatt",
+    "ref": "ymXF_yT1unQ#jelly-bean-investing"
+   }
+  ],
+  "reading": "Advice is useful, but the order matters. Write your own answer and your reasons first, then ask."
+ },
+ "splits": [
+  {
+   "q": "Fast or slow?",
+   "a": {
+    "h": "Fast",
+    "text": "Sanchez says a wrong answer today beats a right one later. Robbins calls not deciding the worst decision, and wants a first action within minutes.",
+    "who": {
+     "Codie Sanchez": "MkP37sMi4KY#speed-and-a-players",
+     "Tony Robbins": "SycmADdXbt4#decide-commit-resolve"
+    }
+   },
+   "b": {
+    "h": "Slow",
+    "text": "Tracy says to put off what matters for a day, a week or a month if you can, and let it steep.",
+    "who": {
+     "Brian Tracy": "xw9X0fQzd80#slow-thinking"
+    }
+   },
+   "reading": "They're talking about different decisions. Even Sanchez slows down for marriage and hiring."
+  },
+  {
+   "q": "Reason or feeling?",
+   "a": {
+    "h": "Work it out on paper",
+    "text": "Robbins lists outcomes, options, consequences and how likely each one is, then reduces the risk before choosing.",
+    "who": {
+     "Tony Robbins": "SycmADdXbt4#six-step-process"
+    }
+   },
+   "b": {
+    "h": "It was always a feeling",
+    "text": "Hudson calls the logical decision absolute crap: we choose how we want to feel, and logic only predicts it.",
+    "who": {
+     "Joe Hudson": "xNwYaTf7Zn8#emotional-decisions"
+    }
+   },
+   "reading": "Use paper to see the options and feeling to see what's blocking you. If the list is finished and you still can't choose, it isn't a list problem."
+  },
+  {
+   "q": "Plan far ahead, or decide later?",
+   "a": {
+    "h": "Hold a long plan",
+    "text": "Evans says Bezos saw a five-year project as 20 quarters, and none of them could be wasted.",
+    "who": {
+     "Ethan Evans": "0_hpTKQqKOQ#amazon-culture"
+    }
+   },
+   "b": {
+    "h": "Decide when you get there",
+    "text": "Fried dislikes planning, because you will know more later. Their company works in cycles of about six weeks, with a direction and no long-term goals.",
+    "who": {
+     "Jason Fried": "oWYj4wkVgwE#no-planning"
+    }
+   },
+   "reading": "Both keep the direction fixed and the steps short. The real difference is how much you promise in advance."
+  }
+ ],
+ "outlier": {
+  "h": "Make fewer of them",
+  "text": "Sam Parr says the best decision-makers make very few big decisions and ignore the rest. Jim Collins budgets them: every yes uses up a punch on a card, and the only question is whether any are left.",
+  "quote": {
+   "q": "any use of you is an investment. It's a punch and you can't get it back.",
+   "who": "Jim Collins",
+   "ref": "4eOFHZ7JaJQ#seats-punch-card"
+  }
+ },
+ "methods": [
+  {
+   "name": "Six steps on paper",
+   "when": "A big call with several options",
+   "steps": [
+    "Write what you want and why, before what you fear.",
+    "List at least three options.",
+    "Write the good and bad result of each.",
+    "Estimate how likely each one is.",
+    "Change the options to cut the risk.",
+    "Choose, and act on it straight away."
+   ],
+   "who": {
+    "Tony Robbins": "SycmADdXbt4#six-step-process"
+   }
+  },
+  {
+   "name": "Pre-mortem",
+   "when": "Before you commit",
+   "steps": [
+    "Imagine it is three years later and it failed.",
+    "Write down the most likely reasons.",
+    "Ask honest friends to do the same.",
+    "Fix what you can now."
+   ],
+   "who": {
+    "Tim Ferriss": "oWYj4wkVgwE#advice",
+    "Sam Parr": "c7HzTX9CZic#how-great-deciders-decide"
+   }
+  },
+  {
+   "name": "Would I start this today?",
+   "when": "Something you're already in",
+   "steps": [
+    "Take one project, product or commitment.",
+    "Ask: knowing what I know now, would I start it again?",
+    "If not, plan how to get out, soon and with respect."
+   ],
+   "who": {
+    "Brian Tracy": "wRtc8L4szek#zero"
+   }
+  },
+  {
+   "name": "Feel the loss first",
+   "when": "You know the answer but can't act",
+   "steps": [
+    "Name the thing you're afraid of losing.",
+    "Sit down, slowly picture it gone, and let yourself feel it.",
+    "Look at the options again."
+   ],
+   "who": {
+    "Joe Hudson": "xNwYaTf7Zn8#fear-tricks"
+   }
+  },
+  {
+   "name": "The cheapest test",
+   "when": "Thinking of leaving or starting over",
+   "steps": [
+    "Take a real holiday first.",
+    "If that doesn't fix it, try 3 to 4 weeks away.",
+    "Look for options beyond stay or quit.",
+    "Only then decide."
+   ],
+   "who": {
+    "Tim Ferriss": "NRjgAC-EcsY#reinvention"
+   }
+  }
+ ],
+ "limits": [
+  "Most of these are people whose big bets worked. Those who decided the same way and lost aren't on the show.",
+  "Hudson sells a course on decisions, and Robbins and Tracy sell coaching.",
+  "The bean-jar story is retold from memory."
+ ]
+}

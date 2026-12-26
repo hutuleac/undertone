@@ -119,14 +119,14 @@ def render(db, slug, q, times):
     for b in known.values():
         chan[b["channel"]] = chan.get(b["channel"], 0) + 1
     top = max(chan, key=chan.get)
-    limits = q["limits"] + [f"{chan[top]} of the {len(known)} videos come from one show, {top}, so many of these people were asked similar questions."]
+    limits = q["limits"] + ([f"{chan[top]} of the {len(known)} videos come from one show, {top}."] if chan[top] > 2 and chan[top] * 3 >= len(known) else [])
     html = memo._page("Question", q["title"], f'{len(ppl)} people in {len(known)} briefs, through {max(b["date"] for b in known.values())}', [
-        ("The short answer", "What holds its value", "".join(f'<p class="q-ans">{esc(p)}</p>' for p in q["answer"])),
+        ("The short answer", esc(q["answer_h"]), "".join(f'<p class="q-ans">{esc(p)}</p>' for p in q["answer"])),
         ("Most named first", "What they agree on", f'<div class="q-grid">{agree}</div>'),
-        ("What the studies say", "The catch: better results, weaker skills",
-         f'<div class="q-two">{facts("With AI, today", c["now"])}{facts("Your skill, later", c["later"])}</div>{reading(c["reading"])}'),
+        (esc(c["eye"]), esc(c["title"]),
+         f'<div class="q-two">{facts(esc(c["now_h"]), c["now"])}{facts(esc(c["later_h"]), c["later"])}</div>{reading(c["reading"])}'),
         ("Both sides, side by side", "Where they split", splits),
-        ("The one who disagrees with the question", esc(o["h"]), f'<div class="q-it" style="border:0"><p>{esc(o["text"])}</p>{quote(o["quote"])}</div>'),
+        ("The outlier", esc(o["h"]), f'<div class="q-it" style="border:0"><p>{esc(o["text"])}</p>{quote(o["quote"])}</div>'),
         ("Steps taken from the videos", "What to try", f'<div class="q-grid">{methods}</div>'),
         ("Worth keeping in mind", "Who is speaking", '<ul class="memo-list">' + "".join(f"<li>{esc(x)}</li>" for x in limits) + "</ul>"),
     ])

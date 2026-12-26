@@ -1,0 +1,235 @@
+{
+ "title": "How do you learn something so it sticks?",
+ "answer_h": "Effort first, help second",
+ "answer": [
+  "Try it yourself before you get help, then use it: test yourself, build something, change what you do. If it feels effortless, you probably won't keep it.",
+  "AI makes this choice sharper. The same tool can quiz you like a good tutor or do the learning for you, and in the moment both feel like progress."
+ ],
+ "agree": [
+  {
+   "h": "The struggle is the learning",
+   "text": "Skip the effort and you skip the part that stays. This is the point most of them make on their own, from the classroom, brain research and programming.",
+   "who": {
+    "Ethan Mollick": "sHHYVvG_C4Q#broken-apprenticeship",
+    "Andrew Ng": "o-wv_szZ0V0#ai-bad-for-learning-learnvector",
+    "Steven Kotler": "WY9TXuYhJmQ#think-first",
+    "CodeHead": "8hLMqx-KS8w#ai-dependency-atrophy",
+    "Becky Kennedy": "cZsGxbTu6cg#ai-shortcut"
+   },
+   "quote": {
+    "q": "you can't outsource struggle without also outsourcing the growth attached to it",
+    "who": "CodeHead",
+    "ref": "8hLMqx-KS8w#ai-dependency-atrophy"
+   }
+  },
+  {
+   "h": "Do it by hand before you hand it over",
+   "text": "Learn the basics yourself first. You need them to judge what a tool gives you.",
+   "who": {
+    "Karim Lakhani": "vFOnDsy58NU#learning-ladder",
+    "Robert C. Martin": "zcLPGC-tvgk#learning-strategic-programming",
+    "Daron Acemoglu": "0lsasYuzhL4#education-skills",
+    "Jonathan Chen": "oOpF0ZXSXuk#deskilling-future"
+   },
+   "quote": {
+    "q": "You cannot lose the code entirely.",
+    "who": "Robert C. Martin",
+    "ref": "zcLPGC-tvgk#learning-strategic-programming"
+   }
+  },
+  {
+   "h": "Make something with it",
+   "text": "Watching and reading are the weak forms. Quizzing yourself, building and practising are the strong ones.",
+   "who": {
+    "Jim Kwik": "h_aUv1Hl-60#learn-faster",
+    "Karim Lakhani": "vFOnDsy58NU#learning-ladder",
+    "Ethan Mollick": "sHHYVvG_C4Q#broken-apprenticeship"
+   },
+   "quote": {
+    "q": "the human brain does not learn through consumption as well as it does through creation",
+    "who": "Jim Kwik",
+    "ref": "h_aUv1Hl-60#learn-faster"
+   }
+  },
+  {
+   "h": "It counts when you act differently",
+   "text": "Knowing it isn't the finish line. Learn from people doing it now, and look for the change in what you do.",
+   "who": {
+    "David Senra": "tsoNMy6cGZc#pain-revenge-inner-critic",
+    "Jason Fried": "oWYj4wkVgwE#advice"
+   },
+   "quote": {
+    "q": "learning is not memorizing information. Learning is changing your behavior.",
+    "who": "David Senra",
+    "ref": "tsoNMy6cGZc#pain-revenge-inner-critic"
+   }
+  }
+ ],
+ "catch": {
+  "eye": "Easy now, gone later",
+  "title": "The catch: a better score isn't better learning",
+  "now_h": "With AI doing it",
+  "later_h": "What stayed",
+  "now": [
+   {
+    "text": "Students who use AI score higher on homework.",
+    "src": "Andrew Ng, on unnamed research",
+    "ref": "o-wv_szZ0V0#ai-bad-for-learning-learnvector"
+   },
+   {
+    "text": "Doctors spot more polyps with AI watching the screen.",
+    "src": "Jonathan Chen, on another team's study",
+    "ref": "oOpF0ZXSXuk#deskilling-future"
+   },
+   {
+    "text": "Executives let AI write their emails for a month.",
+    "src": "Steven Kotler, on a friend's experiment",
+    "ref": "WY9TXuYhJmQ#think-first"
+   }
+  ],
+  "later": [
+   {
+    "text": "The same students remember much less in the long run.",
+    "src": "Andrew Ng, on unnamed research",
+    "ref": "o-wv_szZ0V0#ai-bad-for-learning-learnvector"
+   },
+   {
+    "text": "With the AI switched off, they did worse than before they had it.",
+    "src": "Jonathan Chen, on another team's study",
+    "ref": "oOpF0ZXSXuk#deskilling-future"
+   },
+   {
+    "text": "Their own spelling, grammar and sentence structure fell apart.",
+    "src": "Steven Kotler, on a friend's experiment",
+    "ref": "WY9TXuYhJmQ#think-first"
+   }
+  ],
+  "reading": "Good results while the tool is on tell you nothing about what you learned. Close it and try again from memory. That is the real score."
+ },
+ "splits": [
+  {
+   "q": "Is AI bad for learning?",
+   "a": {
+    "h": "Yes, the way most people use it",
+    "text": "Ng says AI does the work, so nothing stays. Acemoglu calls its use in schools close to a disaster and wants it to correct your work, not do it.",
+    "who": {
+     "Andrew Ng": "o-wv_szZ0V0#ai-bad-for-learning-learnvector",
+     "Daron Acemoglu": "0lsasYuzhL4#education-skills"
+    }
+   },
+   "b": {
+    "h": "It can be the best tutor you've had",
+    "text": "Mollick calls it an incredibly good tutor when used as one. Lakhani says learning how to learn is now easy, because it explains and quizzes in many ways.",
+    "who": {
+     "Ethan Mollick": "sHHYVvG_C4Q#broken-apprenticeship",
+     "Karim Lakhani": "vFOnDsy58NU#learning-ladder"
+    }
+   },
+   "reading": "They mostly agree. Let AI ask you questions and correct you. Don't let it answer first."
+  },
+  {
+   "q": "Basics first, or straight to the real thing?",
+   "a": {
+    "h": "Basics first",
+    "text": "Martin wants about a year of writing code by hand before directing agents. Lakhani tells the story of doing integrals by hand first, then letting the machine run many.",
+    "who": {
+     "Robert C. Martin": "zcLPGC-tvgk#learning-strategic-programming",
+     "Karim Lakhani": "vFOnDsy58NU#learning-ladder"
+    }
+   },
+   "b": {
+    "h": "Start with something you want",
+    "text": "Ferriss learns a language with a phrasebook and films they already know. Hoven lowers the effort until a small child wants to come back every day.",
+    "who": {
+     "Tim Ferriss": "NRjgAC-EcsY#language-learning",
+     "Niels Hoven": "JW3Q8Qd4Xxc#why-it-works"
+    }
+   },
+   "reading": "It depends on what usually stops you. If you quit early, start with the fun part. If you will have to check other people's work, don't skip the basics."
+  },
+  {
+   "q": "Will people choose the hard way?",
+   "a": {
+    "h": "Yes, competition will push them",
+    "text": "Altman shares the worry, but says a child in 2030 competes with others who have the same tools, so just taking the shortcut won't be enough.",
+    "who": {
+     "Sam Altman": "cZsGxbTu6cg#ai-shortcut"
+    }
+   },
+   "b": {
+    "h": "No, almost everyone takes the shortcut",
+    "text": "Kennedy says bodies choose comfort at any age, and now there is a shortcut for every school task and every feeling.",
+    "who": {
+     "Becky Kennedy": "cZsGxbTu6cg#ai-shortcut"
+    }
+   },
+   "reading": "Don't count on willpower. Decide in advance which tasks you do without help."
+  }
+ ],
+ "outlier": {
+  "h": "Learn it even if AI makes it useless",
+  "text": "Tim Ferriss still learns languages although AI can translate. The point isn't the skill: every new word lets you notice something you couldn't see before. Ferriss was an early investor in Duolingo.",
+  "quote": {
+   "q": "the limits of our language are the limits of our world",
+   "who": "Tim Ferriss",
+   "ref": "NRjgAC-EcsY#language-learning"
+  }
+ },
+ "methods": [
+  {
+   "name": "Think first, then ask",
+   "when": "Any problem you want to get better at",
+   "steps": [
+    "Write down your own ideas or answer first.",
+    "Then ask AI for feedback on it.",
+    "Fix it yourself."
+   ],
+   "who": {
+    "Steven Kotler": "WY9TXuYhJmQ#think-first"
+   }
+  },
+  {
+   "name": "Quiz, don't reread",
+   "when": "After you read or watch something",
+   "steps": [
+    "Close it and write what you remember.",
+    "Check what you missed.",
+    "Put a second review in your calendar.",
+    "Explain it to someone."
+   ],
+   "who": {
+    "Jim Kwik": "h_aUv1Hl-60#learn-faster"
+   }
+  },
+  {
+   "name": "Memory palace",
+   "when": "A list or a talk you must know by heart",
+   "steps": [
+    "Picture a room you know well.",
+    "Turn each point into a strange, vivid image.",
+    "Place the images around the room, in order.",
+    "Walk through it in your mind to recall them."
+   ],
+   "who": {
+    "Jonathan Levi": "h_aUv1Hl-60#learn-faster"
+   }
+  },
+  {
+   "name": "Language sprint",
+   "when": "Getting to basic conversation",
+   "steps": [
+    "Spend about 72 hours with a phrasebook.",
+    "Use printed flashcards, away from your phone.",
+    "Rewatch films you know, with subtitles in the new language."
+   ],
+   "who": {
+    "Tim Ferriss": "NRjgAC-EcsY#language-learning"
+   }
+  }
+ ],
+ "limits": [
+  "Several of them teach for a living: Kwik and Levi sell courses, Hoven sells a reading app and Ng is building a tutoring company.",
+  "Ng names no study, and Kotler's email experiment was run by a friend, with no numbers given.",
+  "Altman appears in a recorded clip, so Kennedy's answer was not a live debate."
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "title": "How do you make a change last?",
+ "answer_h": "Small, easy, and back fast",
+ "answer": [
+  "Make it small enough to do on your worst day, set up the place so it's easy, and get back to it fast when you miss. Each small win is proof that you are someone who does this.",
+  "Pressure works too, but mostly as a starter. Shame, deadlines and big goals get you moving, and most people stop when they fade."
+ ],
+ "agree": [
+  {
+   "h": "Start smaller than feels useful",
+   "text": "One page, two push-ups, five minutes. The aim at first is to show up, not to get results.",
+   "who": {
+    "James Clear": "U-i7CHPPz1M#start-small",
+    "BJ Fogg": "X3KS7XFHoAU#start-tiny",
+    "Tim Ferriss": "SH5b_drlotY#rebuild-agency",
+    "Joe Hudson": "mdYvVIWqg_8#experiment-method"
+   },
+   "quote": {
+    "q": "You start small, you set the bar low, and you keep it low.",
+    "who": "BJ Fogg",
+    "ref": "X3KS7XFHoAU#start-tiny"
+   }
+  },
+  {
+   "h": "Let small actions prove who you are",
+   "text": "Don't wait to believe it. Do it, and let the evidence change how you see yourself.",
+   "who": {
+    "James Clear": "U-i7CHPPz1M#identity-votes",
+    "BJ Fogg": "X3KS7XFHoAU#identity",
+    "Tim Ferriss": "SH5b_drlotY#rebuild-agency"
+   },
+   "quote": {
+    "q": "every action you take is like a vote for the type of person you wish to become",
+    "who": "James Clear",
+    "ref": "U-i7CHPPz1M#identity-votes"
+   }
+  },
+  {
+   "h": "Change the room, not your willpower",
+   "text": "People who look disciplined mostly face fewer temptations. Move the phone, empty the fridge, turn off the internet.",
+   "who": {
+    "James Clear": "U-i7CHPPz1M#environment-tribe",
+    "BJ Fogg": "X3KS7XFHoAU#design-for-ease",
+    "Eelco de Boer": "h_aUv1Hl-60#go-offline"
+   },
+   "quote": {
+    "q": "Fewer temptations is the single biggest driver of exhibiting high self-control.",
+    "who": "James Clear",
+    "ref": "U-i7CHPPz1M#environment-tribe"
+   }
+  },
+  {
+   "h": "A miss is information, not failure",
+   "text": "Everyone slips. What matters is doing something small the next day instead of starting over next month.",
+   "who": {
+    "James Clear": "U-i7CHPPz1M#never-miss-twice",
+    "Joe Hudson": "mdYvVIWqg_8#why-resolutions-fail",
+    "Tim Ferriss": "NRjgAC-EcsY#training-walking-sleep"
+   },
+   "quote": {
+    "q": "reduce the scope but stick to the schedule",
+    "who": "James Clear",
+    "ref": "U-i7CHPPz1M#never-miss-twice"
+   }
+  },
+  {
+   "h": "Find a version you enjoy",
+   "text": "If you dread it, try another form of it before you blame yourself.",
+   "who": {
+    "James Clear": "U-i7CHPPz1M#fun-seasons-time",
+    "Joe Hudson": "mdYvVIWqg_8#experiment-method",
+    "BJ Fogg": "X3KS7XFHoAU#identity"
+   },
+   "quote": {
+    "q": "What would this look like if it was fun?",
+    "who": "James Clear",
+    "ref": "U-i7CHPPz1M#fun-seasons-time"
+   }
+  }
+ ],
+ "catch": {
+  "eye": "Two different jobs",
+  "title": "The catch: what starts a change rarely keeps it going",
+  "now_h": "Pressure gets you started",
+  "later_h": "Design keeps it going",
+  "now": [
+   {
+    "text": "A free 10-day challenge drew over 1,500 people and 115 finished. When people paid and were removed for missing a day, about 89% finished.",
+    "src": "Alex Huditan, on their own challenge",
+    "ref": "7l4e24aFYmE#24h-rule"
+   },
+   {
+    "text": "Only about 15% of Americans who make a New Year's resolution are likely to keep it.",
+    "src": "Steven Bartlett citing it, Joe Hudson agreeing",
+    "ref": "mdYvVIWqg_8#why-resolutions-fail"
+   }
+  ],
+  "later": [
+   {
+    "text": "A man who lost over 100 lb began with a rule never to stay at the gym longer than five minutes. More than ten years later, it's still off.",
+    "src": "James Clear, on a reader",
+    "ref": "U-i7CHPPz1M#never-miss-twice"
+   },
+   {
+    "text": "Fogg had to remember a nightly pill even after thousands of times, until they tied it to stepping out of the evening shower.",
+    "src": "BJ Fogg, from personal experience",
+    "ref": "X3KS7XFHoAU#emotion-vs-repetition"
+   }
+  ],
+  "reading": "Use pressure for something with an end date. For something you want to do for life, spend that energy on making it easy instead."
+ },
+ "splits": [
+  {
+   "q": "Discipline or design?",
+   "a": {
+    "h": "Discipline",
+    "text": "Cunningham says habits keep you where you are and discipline moves you forward. Tracy puts self-discipline first among all success principles.",
+    "who": {
+     "Keith Cunningham": "X3KS7XFHoAU#discipline-vs-design",
+     "Brian Tracy": "X3KS7XFHoAU#discipline-vs-design"
+    }
+   },
+   "b": {
+    "h": "Design",
+    "text": "Fogg says to stop pushing yourself and ask how to make it easier. Clear says self-control is mostly about being tempted less often.",
+    "who": {
+     "BJ Fogg": "X3KS7XFHoAU#design-for-ease",
+     "James Clear": "U-i7CHPPz1M#environment-tribe"
+    }
+   },
+   "reading": "Design holds the floor and discipline raises the ceiling. If you keep starting over, work on the floor first."
+  },
+  {
+   "q": "Does repeating it make it a habit?",
+   "a": {
+    "h": "Yes, plan for about 30 days",
+    "text": "Elrod sees three stretches of ten days: unbearable, uncomfortable, unstoppable. Knowing the first one is the worst helps you get through it.",
+    "who": {
+     "Hal Elrod": "X3KS7XFHoAU#emotion-vs-repetition"
+    }
+   },
+   "b": {
+    "h": "No, the good feeling does it",
+    "text": "Fogg says repetition comes along with a habit but doesn't cause it. Feeling successful right after is what makes it stick.",
+    "who": {
+     "BJ Fogg": "X3KS7XFHoAU#emotion-vs-repetition"
+    }
+   },
+   "reading": "Both can be used together: expect a rough start, and end each time with a small moment of success."
+  },
+  {
+   "q": "Do big goals help?",
+   "a": {
+    "h": "Yes, write them down every day",
+    "text": "Tracy rewrites ten goals from memory every morning, and calls discovering written goals a turning point.",
+    "who": {
+     "Brian Tracy": "X3KS7XFHoAU#discipline-vs-design"
+    }
+   },
+   "b": {
+    "h": "The system matters more",
+    "text": "Clear says winners and losers want the same thing, so the goal can't explain who wins. Fogg says a specific goal just tells some people they're failing.",
+    "who": {
+     "James Clear": "U-i7CHPPz1M#systems-over-goals",
+     "BJ Fogg": "X3KS7XFHoAU#discipline-vs-design"
+    }
+   },
+   "reading": "Use a goal to choose the direction once. After that, measure whether you showed up."
+  }
+ ],
+ "outlier": {
+  "h": "Stop trying to improve yourself",
+  "text": "Joe Hudson says most resolutions start from shame, a \"should\", and that this is why they break. Run small experiments to find out what you want, and the change follows. Hudson teaches this method for a living.",
+  "quote": {
+   "q": "self-improvement does not work as well as self-awareness",
+   "who": "Joe Hudson",
+   "ref": "mdYvVIWqg_8#why-resolutions-fail"
+  }
+ },
+ "methods": [
+  {
+   "name": "The tiny habit recipe",
+   "when": "Starting something new",
+   "steps": [
+    "Pick something you already do every day.",
+    "Right after it, do a tiny version of the new habit.",
+    "Feel good about it on purpose, straight away.",
+    "Never raise the minimum. Doing more is optional."
+   ],
+   "who": {
+    "BJ Fogg": "X3KS7XFHoAU#start-tiny"
+   }
+  },
+  {
+   "name": "Never miss twice",
+   "when": "A habit that keeps breaking",
+   "steps": [
+    "Decide now what the bad-day version is.",
+    "On a bad day, do that at the usual time.",
+    "If you miss once, make the next one certain."
+   ],
+   "who": {
+    "James Clear": "U-i7CHPPz1M#never-miss-twice"
+   }
+  },
+  {
+   "name": "Run experiments, not resolutions",
+   "when": "You've tried and quit before",
+   "steps": [
+    "List about 15 ways to do it.",
+    "Try one, simple and low-stakes, for two weeks.",
+    "Ask what you enjoyed and what you learned.",
+    "Keep the parts you like and try the next one."
+   ],
+   "who": {
+    "Joe Hudson": "mdYvVIWqg_8#experiment-method"
+   }
+  },
+  {
+   "name": "Untangle a bad habit",
+   "when": "Stopping something",
+   "steps": [
+    "Start with the easiest part, not the worst.",
+    "Make it harder to do, or remove what sets it off.",
+    "Then move on to the next strand."
+   ],
+   "who": {
+    "BJ Fogg": "X3KS7XFHoAU#untangling"
+   }
+  },
+  {
+   "name": "Write the cost of doing nothing",
+   "when": "You know what to change and don't",
+   "steps": [
+    "Draw three columns: 1, 3 and 10 years.",
+    "In each, write what staying the same will cost you.",
+    "Take the smallest next step today."
+   ],
+   "who": {
+    "Tim Ferriss": "f4r3aUiWpQY#getting-unstuck"
+   }
+  }
+ ],
+ "limits": [
+  "Clear, Fogg, Hudson and Tracy sell books, courses or coaching on this subject.",
+  "Fogg makes no claim that this method works for addiction. Neither does this page.",
+  "Huditan's finish rates come from their own workshop, and the people who paid may have been keener to begin with."
+ ]
+}
