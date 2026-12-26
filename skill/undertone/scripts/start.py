@@ -21,7 +21,7 @@ import sys
 from enrich import lead_spots
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))  # skill/yt-stocks-brain/scripts -> repo root
+REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))  # skill/undertone/scripts -> repo root
 
 
 def video_id(arg):

@@ -9,10 +9,10 @@ description: |
 # Ask the brain
 
 1. Work in `~/Projects/undertone`. If `kb/brain.db` is missing or older than the newest
-   `research-data/*/*.json`, run `python3 skill/yt-stocks-brain/scripts/generate.py --reindex`.
+   `research-data/*/*.json`, run `python3 skill/undertone/scripts/generate.py --reindex`.
 2. Turn the question into filters and run (several calls in parallel for a comparison):
    ```bash
-   python3 skill/yt-stocks-brain/scripts/ask.py --who "Jordi Visser" --who "Raoul Pal" --topic memory --since 2026-10-01
+   python3 skill/undertone/scripts/ask.py --who "Jordi Visser" --who "Raoul Pal" --topic memory --since 2026-10-01
    ```
    `--entity` takes a name or ticker, `--topic` a key from `--list topics` or any word, `--text` words
    that must all appear, `--side negative` only the bearish positions. An unknown name exits with suggestions.

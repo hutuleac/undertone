@@ -1,5 +1,5 @@
 ---
-name: yt-stocks-brain
+name: undertone
 version: 1.3.0
 metadata:
   author: Peter <peter@example.com>

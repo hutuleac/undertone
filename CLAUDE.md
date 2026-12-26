@@ -8,7 +8,7 @@ graph/brain over stocks, investing, and industry trends. Static HTML, no build s
 - **Remote:** https://github.com/hutuleac/undertone.git (`main` branch, no other branches used)
 - **Live site:** https://hutuleac.github.io/undertone/ — GitHub Pages serving `main` branch root
 - **Name:** underTone (repo `undertone`) since 2026-12-26, "for now"; formerly YT Stocks Brain. The local folder is
-  `~/Projects/undertone`; the skill keeps its old name, and claude-mem history before the rename is under project `YT-Stocks-Brain`. `hutuleac/YT-Stocks-Brain` is a small redirect repo for old links: never push briefs there.
+  `~/Projects/undertone`; the skill is `undertone` (was `yt-stocks-brain`), and claude-mem history before the rename is under project `YT-Stocks-Brain`. `hutuleac/YT-Stocks-Brain` is a small redirect repo for old links: never push briefs there.
 - Working directory root should only ever gain the finished `.html` brief + the refreshed
   `index.html`/`search-hits.json`/`library.json`. Everything else (transcripts, JSON, archived data files) lives in
   `research-data/<slug>/`.
@@ -18,8 +18,8 @@ graph/brain over stocks, investing, and industry trends. Static HTML, no build s
   stay archived in `research-data/<slug>/` as the citation/ground-truth layer only.
 
 ## Generating a brief
-Use the **yt-stocks-brain** skill (`skill/yt-stocks-brain/`, symlinked from
-`~/.claude/skills/yt-stocks-brain`) for every new video. Read `SKILL.md` fresh each time — it gets
+Use the **undertone** skill (`skill/undertone/`, symlinked from
+`~/.claude/skills/undertone`) for every new video. Read `SKILL.md` fresh each time — it gets
 tuned periodically and this doc is not a substitute for it. `generate.py` is never edited per video;
 each video gets a per-video Python data file.
 
