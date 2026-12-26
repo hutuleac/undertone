@@ -99,7 +99,9 @@ Key things baked into the current skill that aren't obvious from a first read:
   where they split, what to try. Content is hand-written in `kb/questions/<slug>.json` (sources are
   `<video id>#<theme id>`), rendered by `scripts/question.py` on every rebuild to `dossiers/question-<slug>.html`,
   linked above Topics. Check speakers in the transcript, not the brief: hosts often cite the study or say the line.
-  `question.py check` tests quotes and sources.
+  `question.py check` tests quotes and sources. Every rebuild prints `question match:` for new Life/Dev briefs that touch a
+  page, until `question.py reviewed <video id>` (`kb/question_reviews.json`, committed); workflow in `ref/question-pages.md`.
+  Page updates stay hand-written.
 - **Asking questions:** the `ask-brain` skill (`skill/ask-brain/`, symlinked from `~/.claude/skills`)
   runs `scripts/ask.py --who --entity --topic --text --since --side`.
 - **Coverage is checked mechanically, not from memory:**

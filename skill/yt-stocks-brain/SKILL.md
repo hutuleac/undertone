@@ -311,6 +311,10 @@ never list what was excluded or dropped (sponsors, cut names, removed entries). 
 only if the user must act on it. A duplicate (`EXISTS:` or a re-upload of an existing brief) gets
 one sentence naming the existing brief.
 
+## Question pages
+A `question match: <score> <page> <- <video id>#<theme id>` line means a new Life/Dev brief touches a question page.
+After the brief is committed, follow `ref/question-pages.md`. The line returns on every rebuild until that is done.
+
 ## Weekly memo
 When `generate.py` prints `memo due:` (weekly or monthly), write it after the brief is committed: `ref/weekly-memo.md`.
 `generate.py` itself is never edited per video; the page design lives in its HTML/CSS comment block.

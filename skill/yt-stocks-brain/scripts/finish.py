@@ -30,7 +30,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-SELFTESTS = [["memo.py", "selftest"], ["build_kb.py"], ["entities.py"], ["signals.py"], ["test_canonicalize.py"], ["test_enrich.py"], ["dossier.py", "selftest"], ["question.py", "check"]]
+SELFTESTS = [["memo.py", "selftest"], ["build_kb.py"], ["entities.py"], ["signals.py"], ["test_canonicalize.py"], ["test_enrich.py"], ["dossier.py", "selftest"], ["question.py", "check"], ["test_question.py"]]
 
 
 def sh(cmd, **kw):
@@ -103,7 +103,7 @@ def main():
     if g.returncode:
         sys.exit(f"generate.py failed:\n{g.stdout}{g.stderr}")
     for line in (g.stdout + g.stderr).splitlines():
-        if "warning" in line.lower():
+        if "warning" in line.lower() or line.startswith("question match:"):
             print(line)
     brief = json.load(open(os.path.join(d, slug + ".json"), encoding="utf-8"))
 

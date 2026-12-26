@@ -3,20 +3,26 @@
 
     python3 question.py            build dossiers/question-<slug>.html (repo root; reads kb/brain.db)
     python3 question.py check      every quote is in its transcript, every source link resolves
+    python3 question.py match      new Life/Dev briefs that touch a question and still need a look
+    python3 question.py reviewed <video id>...    looked at: stop listing them
 
 Content is written by hand in kb/questions/<slug>.json; generate.py renders it on every rebuild.
 A source is "<video id>#<theme id>". People and briefs are counted from the sources, never typed.
 """
 import glob
 import json
+import math
 import os
 import sys
+from collections import Counter
 
 import check_quotes
 import dossier
 import enrich
 
 SRC = os.path.join("kb", "questions")
+REVIEWED = os.path.join("kb", "question_reviews.json")   # video ids already weighed against every question
+MIN_MATCH = 0.18   # on the first seven pages: finds 68% of cited briefs when hidden, 0.4 extra hints per brief
 
 CSS = """
 .q-ans{font-family:var(--serif);font-size:clamp(19px,1.7vw,25px);line-height:1.45;margin:14px 0 0;max-width:62ch;text-wrap:pretty;}
@@ -158,8 +164,87 @@ def check(db):
     return bad
 
 
+# --- which new briefs touch a question ----------------------------------------------------------
+
+def _stem(w):
+    return next((w[:-len(s)] for s in ("ing", "ed", "es", "s", "ly") if w.endswith(s) and len(w) - len(s) >= 4), w)
+
+
+def _bag(text):
+    return Counter(_stem(w) for w in enrich.tokens(text) if w not in enrich._STOP and len(w) > 2)
+
+
+def _unit(v):
+    n = math.sqrt(sum(x * x for x in v.values())) or 1
+    return {w: x / n for w, x in v.items()}
+
+
+def _own_text(q):
+    """The page's own words, without names and sources."""
+    keep = ("title", "h", "text", "q", "name", "when", "reading")
+    return " ".join([*q.get("answer", []), *(d[k] for d in walk(q) for k in keep if isinstance(d.get(k), str)),
+                     *(s for m in q.get("methods", []) for s in m["steps"])])
+
+
+def match(themes, questions, new, min_score=MIN_MATCH):
+    """[(score, slug, ref)]: best theme per new brief and question. themes = {ref: text}, new = video ids.
+    A question is the average of the themes it cites plus its own words; a pair already cited is skipped."""
+    bags = {r: _bag(t) for r, t in themes.items()}
+    df = Counter(w for b in bags.values() for w in b)
+
+    def vec(b):
+        return _unit({w: (1 + math.log(c)) * math.log(1 + len(bags) / df[w]) for w, c in b.items() if df[w] > 1})
+
+    vecs, out = {r: vec(b) for r, b in bags.items()}, []
+    for slug, q in questions:
+        refs = sources(q)[0]
+        cited = [vecs[r] for r in refs if r in vecs]
+        mean = Counter()
+        for v in cited + [vec(_bag(_own_text(q)))] * max(1, len(cited) // 3):
+            mean.update(v)
+        mean, done, best = _unit(mean), {r.split("#")[0] for r in refs}, {}
+        for r, v in vecs.items():
+            vid = r.split("#")[0]
+            if vid in new and vid not in done:
+                best[vid] = max(best.get(vid, (0, "")), (sum(x * mean.get(w, 0) for w, x in v.items()), r))
+        out += [(s, slug, r) for s, r in best.values() if s >= min_score]
+    return sorted(out, reverse=True)
+
+
+def reviewed():
+    return set(json.load(open(REVIEWED, encoding="utf-8")))
+
+
+def candidates(db):
+    """One printable line per new brief and question that belong together."""
+    rows = {r["id"]: r for r in db.execute("SELECT * FROM briefs WHERE category IN ('life', 'dev')")}
+    new = set(rows) - reviewed()
+    if not new:
+        return []
+    themes = {}
+    for vid, b in rows.items():
+        d = json.load(open(os.path.join(folder(b), b["html"][:-5] + ".json"), encoding="utf-8"))
+        themes.update({f'{vid}#{t["id"]}': (t["title"], enrich.theme_text(t)) for t in d.get("themes") or []})
+    return [f"{s:.2f} {slug} <- {ref} | {themes[ref][0]}" for s, slug, ref in match({r: t for r, (_, t) in themes.items()}, load(), new)]
+
+
+def mark_reviewed(db, ids):
+    unknown = [i for i in ids if not db.execute("SELECT 1 FROM briefs WHERE id = ?", (i,)).fetchone()]
+    if unknown:
+        sys.exit(f"no such brief: {', '.join(unknown)}")
+    with open(REVIEWED, "w", encoding="utf-8") as f:
+        json.dump(sorted(reviewed() | set(ids)), f, indent=0)
+        f.write("\n")
+
+
 if __name__ == "__main__":
     con = dossier.connect()
+    if sys.argv[1:] == ["match"]:
+        print("\n".join(candidates(con)) or "no new brief touches a question")
+        sys.exit()
+    if sys.argv[1:2] == ["reviewed"]:
+        mark_reviewed(con, sys.argv[2:])
+        sys.exit()
     if sys.argv[1:] == ["check"]:
         problems = check(con)
         print("\n".join(problems) or "question check ok")

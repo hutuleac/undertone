@@ -1447,6 +1447,7 @@ def build_index():
     con = dossier.connect()
     cat = dossier.build_all(con)
     questions = question.build_all(con)
+    question_matches = question.candidates(con)
     con.close()
     memos = [(f'{m.get("week") or m["month"]} · {m.get("title") or "memo"}', p[:-5] + ".html")
              for m, p in ((json.load(open(p, encoding="utf-8")), p) for p in memo.month_paths() + memo.memo_paths())
@@ -1529,6 +1530,8 @@ def build_index():
 
     for w in reg.summary_warnings() + kb_warnings:
         print(f"warning: {w}")
+    for m in question_matches:
+        print(f"question match: {m}")
     if memo.is_due():
         print(f"memo due: weekly memo for {memo.week_key()} — see SKILL.md 'Weekly memo'")
     if memo.month_due():
