@@ -169,7 +169,7 @@ Key things baked into the current skill that aren't obvious from a first read:
   `research-data/<slug>/<slug>_data.py` in place and run `generate.py` against that path.
 
 ## Sibling repo
-**YT-Lessons** (`~/Projects/YT-Lessons`, remote `hutuleac/YT-Lessons`) turns short-form
+**yt-studio** (`~/Projects/yt-studio`, remote `hutuleac/yt-studio`) turns short-form
 video into teaching lessons via the **youtube-lessons** skill. Different artifact — a brief is for
 recall, a lesson is for comprehension. Short-form content goes there, not here; don't force a
 300-word short through this repo's theme structure.
