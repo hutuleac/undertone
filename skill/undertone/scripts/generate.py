@@ -180,6 +180,17 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
   border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
 .backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:14px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:16px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
 .hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
   letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
 .byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
@@ -568,11 +579,33 @@ function sync(){var on=folds.every(function(f){return f.classList.contains('open
   if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
 folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
 if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
-function hash(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
-  if(f){set(f,true);sync();e.scrollIntoView()}}
-addEventListener('hashchange',hash);hash();
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
 })();"""
 
+
+# The top bar slides away on the way down and returns on the way up. from = how far down it may first show/hide.
+SCROLL_JS = """function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}"""
+
+# Back returns to the exact place on the page the reader came from; the section link stays when that page wasn't the index.
+NAV_JS = SCROLL_JS + """
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'\u2190 Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to\u2026',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();"""
 
 THEME_BTN = '<button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>'
 DISCLAIMER = '<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>'
@@ -899,6 +932,7 @@ def build_html(data):
 {DISCLAIMER}
 </div>
 <script>{FOLD_JS}</script>
+<script>{NAV_JS}</script>
 </body>
 </html>"""
     return html
@@ -1299,7 +1333,7 @@ def _content_hits_payload(briefs):
     return json.dumps({"b": out_b, "x": out_x}, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/")
 
 
-INDEX_JS = """
+INDEX_JS = SCROLL_JS + """
 (function(){
   var q = document.getElementById('q');
   var tabs = document.querySelectorAll('.tab[data-view]');
@@ -1328,6 +1362,7 @@ INDEX_JS = """
     d.x.forEach(function(h){ h[5] = blob(h[2], h[3], h[4]); });
     data = d;
     apply();
+    if (pending){ place(pending); pending = null; }
   }).catch(function(){ failed = true; apply(); });
   function reEsc(s){ return s.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&'); }
   function highlight(html, toks){
@@ -1400,7 +1435,10 @@ INDEX_JS = """
       if (hit) n++;
       var cnt = rows.length && el.querySelector('.cnt');
       if (cnt){ cnt.dataset.all = cnt.dataset.all || cnt.textContent; cnt.textContent = shown < rows.length ? shown + ' of ' + cnt.dataset.all : cnt.dataset.all; }
-      if (el.tagName === 'DETAILS') el.open = hit && toks.length > 0 && n <= 5;
+      if (el.tagName === 'DETAILS'){  // a search opens and closes groups; without one, what the reader opened stays open
+        if (toks.length){ el.open = hit && n <= 5; el.dataset.auto = '1'; }
+        else if (el.dataset.auto){ el.open = false; delete el.dataset.auto; }
+      }
     });
     var empty = view.querySelector('.noresults');
     if (!empty){ empty = document.createElement('p'); empty.className = 'noresults'; empty.textContent = 'No matches here.'; view.prepend(empty); }
@@ -1462,9 +1500,42 @@ INDEX_JS = """
     if (cap) vis.slice(CAP).forEach(function(r){ r.hidden = true; });
     var sa = document.querySelector('.showall'); sa.hidden = !cap; t.hidden = !vis.length; sa.textContent = 'Show all ' + vis.length + ' briefs';
     document.getElementById('qstatus').textContent = on ? counts[active] + ' matches in ' + LABELS[active] : '';
-    var hash = active !== 'chrono' ? active : [cat === 'all' ? '' : cat, mode === 'channel' ? mode : ''].filter(Boolean).join('+') || 'chrono';
-    history.replaceState(null, '', location.pathname + (q.value.trim() ? '?q=' + encodeURIComponent(q.value.trim()) : '') + '#' + hash);
+    history.replaceState(history.state, '', url());
   }
+  function url(){
+    var hash = active !== 'chrono' ? active : [cat === 'all' ? '' : cat, mode === 'channel' ? mode : ''].filter(Boolean).join('+') || 'chrono';
+    return location.pathname + (q.value.trim() ? '?q=' + encodeURIComponent(q.value.trim()) : '') + '#' + hash;
+  }
+  // Back and Forward: every section, filter and new search is a history entry that remembers its scroll and open groups
+  var table = document.querySelector('table.idx'), groups = Array.prototype.slice.call(document.querySelectorAll('.view details')), pending = null, saver;
+  history.scrollRestoration = 'manual';
+  function keep(){
+    clearTimeout(saver);
+    if (pending) return;
+    history.replaceState({y: window.scrollY, all: table.dataset.all || '', open: groups.map(function(d, i){ return d.open ? i : -1; }).filter(function(i){ return i >= 0; })}, '');
+  }
+  function keepSoon(){ clearTimeout(saver); saver = setTimeout(keep, 200); }
+  function place(st){
+    groups.forEach(function(d, i){ d.open = st.open.indexOf(i) >= 0; });
+    window.scrollTo({top: st.y, behavior: 'instant'});
+  }
+  function read(){  // the address decides what is shown
+    var st = history.state;
+    cat = 'all'; mode = 'chrono'; active = 'chrono';
+    decodeURIComponent(location.hash.slice(1)).split('+').forEach(select);
+    select(active);
+    q.value = new URLSearchParams(location.search).get('q') || '';
+    if (st) table.dataset.all = st.all;
+    apply();
+    if (st){ place(st); pending = active === 'content' && !data && !failed ? st : null; }
+    else window.scrollTo({top: 0, behavior: 'instant'});
+  }
+  function push(){ if (url() !== location.pathname + location.search + location.hash) history.pushState(null, '', url()); }
+  window.addEventListener('popstate', read);
+  window.addEventListener('scroll', keepSoon, {passive: true});
+  document.addEventListener('toggle', keepSoon, true);
+  window.addEventListener('pagehide', keep);
+  ['wheel', 'touchmove'].forEach(function(e){ window.addEventListener(e, function(){ pending = null; }, {passive: true}); });
   function select(v){
     if (['dev','life','ro','market'].indexOf(v) >= 0) cat = v;
     if (v === 'channel') mode = 'channel';
@@ -1475,16 +1546,18 @@ INDEX_JS = """
     document.querySelectorAll('.view').forEach(function(el){ el.classList.toggle('active', el.id === 'view-' + shown()); });
     document.querySelector('.r2').hidden = v !== 'chrono';
   }
-  function go(v){ select(v); apply(); window.scrollTo({top: 0, behavior: 'instant'}); }
+  function go(v, c, m){ keep(); pending = null; cat = c || cat; mode = m || mode; select(v); push(); apply(); window.scrollTo({top: 0, behavior: 'instant'}); }
   tabs.forEach(function(t){ t.addEventListener('click', function(){ go(t.dataset.view); }); });
-  fbtns.forEach(function(b){ b.addEventListener('click', function(){ cat = b.dataset.catf; go('chrono'); }); });
-  mbtns.forEach(function(b){ b.addEventListener('click', function(){ mode = b.dataset.mode; go('chrono'); }); });
+  fbtns.forEach(function(b){ b.addEventListener('click', function(){ go('chrono', b.dataset.catf); }); });
+  mbtns.forEach(function(b){ b.addEventListener('click', function(){ go('chrono', null, b.dataset.mode); }); });
   document.querySelector('.showall').addEventListener('click', function(){ document.querySelector('table.idx').dataset.all = '1'; apply(); });
-  var timer; q.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(function(){ apply(); window.scrollTo({top: 0, behavior: 'instant'}); }, 90); });
+  var timer; q.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(function(){
+    if (q.value.trim() && !new URLSearchParams(location.search).get('q')){ keep(); push(); }  // Back leaves the search
+    pending = null; apply(); window.scrollTo({top: 0, behavior: 'instant'}); }, 90); });
   document.addEventListener('click', function(e){
     var j = e.target.closest('.jump'); if (!j) return;
     if (j.classList.contains('clearq')){ q.value = ''; apply(); q.focus(); }
-    else if (j.dataset.c){ cat = j.dataset.c; apply(); }
+    else if (j.dataset.c) go('chrono', j.dataset.c);
     else go(j.dataset.v);
   });
   document.addEventListener('keydown', function(e){
@@ -1501,10 +1574,8 @@ INDEX_JS = """
     });
   });
   // old links (#dev, #life, #ro, #channel, #dossiers) still land in the right place
-  location.hash.slice(1).split('+').forEach(select);
-  select(active);
-  q.value = new URLSearchParams(location.search).get('q') || '';
-  apply();
+  read();
+  awayOnScroll(document.querySelector('.bar'), 160, true);
 })();
 """
 

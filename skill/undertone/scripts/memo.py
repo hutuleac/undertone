@@ -311,6 +311,7 @@ def _page(kicker, title, byline, sections):
 ''' for i, (eye, h, body) in enumerate(sections))}  </div>
 {g.DISCLAIMER}
 </div>
+<script>{g.NAV_JS}</script>
 </body>
 </html>"""
 

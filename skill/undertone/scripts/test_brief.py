@@ -44,4 +44,5 @@ assert hidden("Chips slip", ("Arm (ARM)", "POSITIVE VIEW")) == [], "views are no
 assert g.topics("3 threads · rates · gold") == "rates · gold" and g.topics(None) == ""
 import dossier
 assert dossier.more_btn(0) == "" and "Show 5 more" in dossier.more_btn(5)
+assert h.count('class="backlink"') == 1 and "topnav" in h, "the back link works without JS, the bar comes on top"
 print("brief ok")

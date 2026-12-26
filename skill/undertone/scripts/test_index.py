@@ -28,4 +28,6 @@ views = set(re.findall(r'<div id="view-(\w+)"', src))
 assert views == {"chrono", "channel", "entity", "people", "topics", "signals", "content"}
 alias = dict(re.findall(r"(\w+): '(\w+)'", re.search(r"ALIAS = \{(.*?)\}", g.INDEX_JS)[1]))
 assert {"dossiers", "channel", "dev", "life", "ro"} <= set(alias) and set(alias.values()) <= views
+# sections, filters and searches are history entries; only apply() may rewrite the current one in place
+assert "history.pushState" in g.INDEX_JS and "addEventListener('popstate', read)" in g.INDEX_JS
 print("index ok")

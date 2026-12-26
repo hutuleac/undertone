@@ -65,7 +65,11 @@ Key things baked into the current skill that aren't obvious from a first read:
   glossary behind a tap (`fold_btn`, `FOLD_JS`, one media block in `CSS`). Everything stays in the HTML and is open on
   desktop, in print and without JS. Test: `test_brief.py`. So title + lead must stand alone: `check_quotes.py` prints
   `lead (info only)` when a held, bought or sold company is missing from title, lead and status. `thread_line` topics open the Google/share description (`describe`).
-  Dossier tracks on phones keep only the lanes in use and hide single dots (CSS in `dossier.py`). Not built: a sticky theme bar with reading progress.
+  Dossier tracks on phones keep only the lanes in use and hide single dots (CSS in `dossier.py`).
+- **Navigation (Dec 2026):** on the index every section, filter and new search is a history entry; `keep`/`read` in `INDEX_JS`
+  save and restore scroll, "Show all" and open groups, so never rewrite the address outside `apply`/`push`. Other pages get
+  `NAV_JS`: "← Back" when the reader came from the site, plus a slim bar (Back, Jump to) on scroll up, phones only. The index bar
+  hides on scroll down (`SCROLL_JS`). Memos W40 and W41 use an older page version and lack it.
 - **Channel names feed brief slugs.** Never rename `channel` in a data file to merge channels — it
   creates duplicate briefs. Merge display names via `CHANNEL_ALIASES` in `generate.py` and add the
   speaker string as an alias in `kb/entities.json`.
