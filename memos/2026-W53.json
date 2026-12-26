@@ -1,0 +1,685 @@
+{
+ "week": "2026-W53",
+ "date": "2026-12-26",
+ "since": "2026-12-22",
+ "title": "The rally fixed prices, not the financing",
+ "summary": "AI stocks bounced hard after the Lutnick hearing, but the people buying them now talk about when to leave. Demand is still not the dispute: debt, a 5% 10-year yield and one chip supply chain are. Read it as thin evidence, because only 15 of the 53 new briefs are about markets and one channel drives most of the AI infra jump.",
+ "insights": [
+  {
+   "title": "Lenders, not stock buyers, now set the pace of the buildout",
+   "bullets": [
+    "Ives counts 160 GW of demand against 40-50 GW of capacity, yet says fixed income investors now run the AI trade.",
+    "Alden says every hyperscaler except Microsoft is free-cash-flow negative. Evans puts three of the big four at about 50% capex to sales.",
+    "The risk is spreading to suppliers: Grow Your Wealth reports Broadcom guaranteeing up to $72B tied to Anthropic, and Oracle with $263B in extra lease commitments.",
+    "Rates don't help: the 10-year was at 5.02% on December 22, with a January hike still open.",
+    "Pal is the counterweight: a bust data center gets bought the next day. That protects the compute, not its first owner. His research clients include funders of the buildout."
+   ],
+   "evidence": [
+    "anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html",
+    "vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html",
+    "a16z_2026-12-11_the-two-things-that-changed-in-ai-this-year.html",
+    "growyourwealth_2026-12-23_pre-pce-morning-why-he-plans-to-leave-ai-chips-on-euphoria-the-331-0-export-vote-and-starship-s-double-catch.html",
+    "raoul-pal-the-journey-man_2026-12-24_raoul-pal-what-happens-when-ai-becomes-100x-smarter.html"
+   ]
+  },
+  {
+   "title": "The bulls are buying with an exit date",
+   "bullets": [
+    "Grow Your Wealth put $18,000 of new cash plus the last META shares into Nvidia on December 18. Five days later Nvidia was on the exit list with AMD, Broadcom, Nebius and IREN.",
+    "The plan is to sell into euphoria by the second half of 2027, with VIX under 14. AM also uses VIX 14 as the point to adjust portfolios.",
+    "Ives moved the capex peak up from 2028 to 2027. Alden expects chip earnings to rise in 2027, but with much lower percentage growth.",
+    "AI infra / neoclouds went from 10% to 30% of briefs, back to its earlier 31%. Five of those 9 briefs are Grow Your Wealth, who owns the names.",
+    "Pal disagrees outright: it is never going to be a demand problem."
+   ],
+   "evidence": [
+    "growyourwealth_2026-12-18_am-vandut-ultimele-meta-si-am-cumparat-nvidia.html",
+    "growyourwealth_2026-12-23_pre-pce-morning-why-he-plans-to-leave-ai-chips-on-euphoria-the-331-0-export-vote-and-starship-s-double-catch.html",
+    "growyourwealth_2026-12-24_semiconductorii-revin-iar-eu-imi-schimb-strategia-din-2027.html",
+    "anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html",
+    "am_2026-12-20_materialul-video-de-duminica-by-am-20-12-2026.html",
+    "vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html",
+    "raoul-pal-the-journey-man_2026-12-24_raoul-pal-what-happens-when-ai-becomes-100x-smarter.html"
+   ]
+  },
+  {
+   "title": "Software is recovering, but nobody agrees on the winners",
+   "bullets": [
+    "Software margins vs AI spend is the only emerging narrative: 3% to 10% of briefs, with sentiment from -0.33 to +0.43. That is still just 3 briefs.",
+    "Ives ranks cybersecurity first and a software comeback second, with cyber budgets doubling in three to four years.",
+    "Alden agrees the hacking threat is here but keeps security stocks in the \"too hard pile\". Burry, cited earlier in December, is short CrowdStrike and Palo Alto.",
+    "Navan went from $8 to about $32 after replacing most frontier-model use with its own small model. The account comes from its CEO.",
+    "That is also the threat to the labs: Ives calls open-weight models Anthropic's biggest headwind."
+   ],
+   "evidence": [
+    "anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html",
+    "vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html",
+    "anthony-pompliano_2026-12-23_100-million-to-zero-overnight-the-craziest-comeback-in-tech.html",
+    "george-buhnici_2026-12-26_ce-ne-asteapta-in-2027-ai-la-munca-taxiuri-autonome-si-pretul-energiei-curiosity-358.html",
+    "grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-13_singura-sansa-a-americii.html"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Nvidia between Washington, Beijing and Taiwan",
+   "why": "The chip-export bill awaits Trump's decision and Ives dates the US-China truce to about January 10. Grow Your Wealth calls Taiwan the shared weak point under every AI holding.",
+   "entities": [
+    "nvidia",
+    "tsmc",
+    "amd"
+   ]
+  },
+  {
+   "title": "Oracle and Nebius: contracts that must become cash",
+   "why": "AM owns Oracle as the way into an OpenAI listing, while Ives sees it constrained by the same OpenAI exposure and debt. Nebius has $38.7B in contracts, but Cantor doubts its 2027 revenue goal.",
+   "entities": [
+    "oracle",
+    "nebius",
+    "coreweave"
+   ]
+  },
+  {
+   "title": "Anthropic and OpenAI against cheaper models",
+   "why": "Ives sees a long runway for Anthropic but says one or two weak quarters would sink the stock. Buhnici says Chinese models carry over 60% of OpenRouter tokens, while almost three quarters of the money goes to American ones.",
+   "entities": [
+    "anthropic",
+    "openai"
+   ]
+  },
+  {
+   "title": "Navan as the test of owning your AI",
+   "why": "New name, 3 briefs, sentiment +0.83. Two of the three are from Pompliano and the bullish price call is the CEO's own, so look for an outside view.",
+   "entities": [
+    "navan"
+   ]
+  },
+  {
+   "title": "Vistra and the shift from chips to power",
+   "why": "AM says the bottleneck has moved to energy and holds Vistra. Grow Your Wealth links Vistra's Amazon contract to Centrus fuel orders. Both own what they describe.",
+   "entities": [
+    "vistra",
+    "constellation",
+    "centrus-energy"
+   ]
+  }
+ ],
+ "signals": {
+  "window": {
+   "latest": "2026-12-26",
+   "recent_from": "2026-12-13",
+   "recent_briefs": 30,
+   "prior_briefs": 90
+  },
+  "narratives": [
+   {
+    "members": [
+     "cloudflare",
+     "crowdstrike",
+     "palo-alto-networks",
+     "servicenow",
+     "snowflake",
+     "fortinet"
+    ],
+    "names": [
+     "Cloudflare",
+     "CrowdStrike",
+     "Palo Alto Networks",
+     "ServiceNow",
+     "Snowflake",
+     "Fortinet"
+    ],
+    "tickers": [
+     "NET",
+     "CRWD",
+     "PANW",
+     "NOW",
+     "SNOW",
+     "FTNT"
+    ],
+    "tag": "software",
+    "briefs_all": 10,
+    "briefs": 3,
+    "prior": 3,
+    "recent_pct": 10,
+    "prior_pct": 3,
+    "lift": 3.0,
+    "sent_recent": 0.43,
+    "sent_prior": -0.33,
+    "emerging": true,
+    "label": "software margins vs AI spend"
+   },
+   {
+    "members": [
+     "palantir",
+     "robinhood",
+     "amd",
+     "oracle",
+     "coreweave",
+     "broadcom",
+     "nebius",
+     "iren",
+     "rocket-lab",
+     "ast-spacemobile",
+     "sofi",
+     "ondas",
+     "centrus-energy",
+     "cleanspark"
+    ],
+    "names": [
+     "Palantir",
+     "Robinhood",
+     "AMD",
+     "Oracle",
+     "CoreWeave",
+     "Broadcom",
+     "Nebius",
+     "IREN",
+     "Rocket Lab",
+     "AST SpaceMobile",
+     "SoFi",
+     "Ondas",
+     "Centrus Energy",
+     "CleanSpark"
+    ],
+    "tickers": [
+     "PLTR",
+     "HOOD",
+     "AMD",
+     "ORCL",
+     "CRWV",
+     "AVGO",
+     "NBIS",
+     "IREN",
+     "RKLB",
+     "ASTS",
+     "SOFI",
+     "ONDS",
+     "LEU",
+     "CLSK"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 71,
+    "briefs": 9,
+    "prior": 28,
+    "recent_pct": 30,
+    "prior_pct": 31,
+    "lift": 1.0,
+    "sent_recent": 0.47,
+    "sent_prior": 0.5,
+    "emerging": false,
+    "label": "AI infra / neoclouds"
+   },
+   {
+    "members": [
+     "ethereum",
+     "coinbase",
+     "solana",
+     "hyperliquid",
+     "sui",
+     "franklin-templeton"
+    ],
+    "names": [
+     "Ethereum",
+     "Coinbase",
+     "Solana",
+     "Hyperliquid",
+     "Sui",
+     "Franklin Templeton"
+    ],
+    "tickers": [
+     "ETH",
+     "COIN",
+     "SOL",
+     "HYPE",
+     "SUI",
+     "BEN"
+    ],
+    "tag": "crypto",
+    "briefs_all": 31,
+    "briefs": 1,
+    "prior": 6,
+    "recent_pct": 3,
+    "prior_pct": 7,
+    "lift": 0.69,
+    "sent_recent": 0.67,
+    "sent_prior": 0.7,
+    "emerging": false,
+    "label": "crypto platforms"
+   },
+   {
+    "members": [
+     "ford",
+     "visa",
+     "mastercard",
+     "general-motors"
+    ],
+    "names": [
+     "Ford",
+     "Visa",
+     "Mastercard",
+     "General Motors"
+    ],
+    "tickers": [
+     "F",
+     "V",
+     "MA",
+     "GM"
+    ],
+    "tag": "finance",
+    "briefs_all": 10,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": -0.33,
+    "emerging": false
+   },
+   {
+    "members": [
+     "jpmorgan",
+     "citi",
+     "bank-of-america",
+     "fidelity"
+    ],
+    "names": [
+     "JPMorgan",
+     "Citi",
+     "Bank of America",
+     "Fidelity"
+    ],
+    "tickers": [
+     "JPM",
+     "C",
+     "BAC"
+    ],
+    "tag": "finance",
+    "briefs_all": 8,
+    "briefs": 0,
+    "prior": 2,
+    "recent_pct": 0,
+    "prior_pct": 2,
+    "lift": 0.6,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "cisco",
+     "lumentum",
+     "coherent",
+     "credo",
+     "astera-labs",
+     "ciena",
+     "lattice-semiconductor",
+     "nokia"
+    ],
+    "names": [
+     "Cisco",
+     "Lumentum",
+     "Coherent",
+     "Credo",
+     "Astera Labs",
+     "Ciena",
+     "Lattice Semiconductor",
+     "Nokia"
+    ],
+    "tickers": [
+     "CSCO",
+     "LITE",
+     "COHR",
+     "CRDO",
+     "ALAB",
+     "CIEN",
+     "LSCC",
+     "NOK"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 7,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": 0.67,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "at-t",
+     "verizon",
+     "t-mobile"
+    ],
+    "names": [
+     "AT&T",
+     "Verizon",
+     "T-Mobile"
+    ],
+    "tickers": [
+     "T",
+     "VZ",
+     "TMUS"
+    ],
+    "tag": "space",
+    "briefs_all": 7,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": -0.33,
+    "emerging": false
+   },
+   {
+    "members": [
+     "blackrock",
+     "apollo",
+     "kkr",
+     "blackstone",
+     "brookfield"
+    ],
+    "names": [
+     "BlackRock",
+     "Apollo",
+     "KKR",
+     "Blackstone",
+     "Brookfield"
+    ],
+    "tickers": [
+     "BLK",
+     "APO",
+     "KKR",
+     "BX",
+     "BN"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 6,
+    "briefs": 1,
+    "prior": 2,
+    "recent_pct": 3,
+    "prior_pct": 2,
+    "lift": 1.8,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false,
+    "label": "private credit / alt managers"
+   },
+   {
+    "members": [
+     "harvey",
+     "cursor",
+     "decagon"
+    ],
+    "names": [
+     "Harvey",
+     "Cursor",
+     "Decagon"
+    ],
+    "tickers": [],
+    "tag": "software",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "caterpillar",
+     "ge-vernova",
+     "hut-8"
+    ],
+    "names": [
+     "Caterpillar",
+     "GE Vernova",
+     "Hut 8"
+    ],
+    "tickers": [
+     "CAT",
+     "GEV",
+     "HUT"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false,
+    "label": "power + grid buildout"
+   },
+   {
+    "members": [
+     "walmart",
+     "costco",
+     "nike"
+    ],
+    "names": [
+     "Walmart",
+     "Costco",
+     "Nike"
+    ],
+    "tickers": [
+     "WMT",
+     "COST",
+     "NKE"
+    ],
+    "tag": "consumer",
+    "briefs_all": 4,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": 0.67,
+    "sent_prior": -0.11,
+    "emerging": false
+   },
+   {
+    "members": [
+     "vistra",
+     "vertiv",
+     "constellation"
+    ],
+    "names": [
+     "Vistra",
+     "Vertiv",
+     "Constellation"
+    ],
+    "tickers": [
+     "VST",
+     "VRT",
+     "CEG"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 4,
+    "briefs": 1,
+    "prior": 2,
+    "recent_pct": 3,
+    "prior_pct": 2,
+    "lift": 1.8,
+    "sent_recent": 0.67,
+    "sent_prior": 0.78,
+    "emerging": false,
+    "label": "power producers"
+   },
+   {
+    "members": [
+     "bytedance",
+     "crusoe",
+     "jane-street"
+    ],
+    "names": [
+     "ByteDance",
+     "Crusoe",
+     "Jane Street"
+    ],
+    "tickers": [],
+    "tag": "ai-infra",
+    "briefs_all": 4,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "bending-spoons",
+     "figma",
+     "micro1"
+    ],
+    "names": [
+     "Bending Spoons",
+     "Figma",
+     "Micro1"
+    ],
+    "tickers": [
+     "BSP",
+     "FIG"
+    ],
+    "tag": "finance",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "sandisk",
+     "cadence",
+     "synopsys"
+    ],
+    "names": [
+     "SanDisk",
+     "Cadence",
+     "Synopsys"
+    ],
+    "tickers": [
+     "SNDK",
+     "CDNS",
+     "SNPS"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": -0.67,
+    "emerging": false
+   },
+   {
+    "members": [
+     "bitwise",
+     "charles-schwab",
+     "okx"
+    ],
+    "names": [
+     "Bitwise",
+     "Charles Schwab",
+     "OKX"
+    ],
+    "tickers": [
+     "SCHW"
+    ],
+    "tag": "crypto",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   }
+  ],
+  "new_names": [
+   {
+    "key": "navan",
+    "name": "Navan",
+    "ticker": "NAVN",
+    "briefs": 3,
+    "first_seen": "2026-12-17",
+    "sent": 0.83
+   }
+  ]
+ },
+ "briefs": [
+  "beyond-coding_2026-01-21_google-aws-veteran-what-top-tier-software-architects-do-differently.html",
+  "my-first-million_2026-11-16_gimme-92-minutes-and-ill-make-you-disgustingly-fast-in-business.html",
+  "doctor-mihail_2026-11-25_ce-iti-fura-energia-bun-bine-cu-prof-univ-dr-mircea-miclea.html",
+  "old-school-motivation_2026-11-27_do-it-your-way-old-school-motivation-rick-rubin.html",
+  "my-first-million_2026-11-30_how-i-would-make-100m-when-ai-eats-jobs.html",
+  "codie-sanchez_2026-12-06_everything-i-learned-from-being-around-the-top-0-01.html",
+  "genius-network-highlights_2026-12-06_this-is-how-great-speakers-hold-a-room-you-don-t-need-to-be-a-natural-cialdini-voss-tracy.html",
+  "genius-network-highlights_2026-12-07_sales-genius-the-strategy-behind-closing-million-dollar-deals-voss-cialdini-fladlien.html",
+  "genius-network-highlights_2026-12-08_how-ai-will-change-the-world-ray-kurzweil-peter-diamandis-steven-kotler.html",
+  "genius-network-highlights_2026-12-09_if-you-only-watch-one-business-video-make-it-this-one-richard-branson-dan-sullivan-brian-tracy.html",
+  "genius-network-highlights_2026-12-10_longevity-how-to-live-longer-and-healthier-peter-diamandis-dr-mark-hyman-dave-asprey.html",
+  "a16z_2026-12-11_the-two-things-that-changed-in-ai-this-year.html",
+  "genius-network-highlights_2026-12-11_what-are-you-passionate-about-peter-diamandis-tony-robbins-dr-phil-mcgraw.html",
+  "the-shifted-archives_2026-12-11_why-you-need-to-let-go-of-your-old-life-naval-ravikant.html",
+  "genius-network-highlights_2026-12-12_these-small-habits-are-deciding-your-future-bj-fogg-tony-robbins-hal-elrod.html",
+  "genius-network-highlights_2026-12-12_this-is-how-welders-make-380k-a-year-no-college-degree-needed-rowe-diamandis-kennedy-jr.html",
+  "david-senra_2026-12-13_the-future-of-software-the-power-of-one-person-dhh-tobi-lutke.html",
+  "genius-network-highlights_2026-12-13_age-reversal-can-we-really-turn-back-the-clock-dan-sullivan-peter-diamandis-dave-asprey.html",
+  "genius-network-highlights_2026-12-13_trying-to-change-someone-with-an-addiction-is-irrational-dr-gabor-mate-cooper-mcgraw.html",
+  "genius-network-highlights_2026-12-14_every-insane-focus-and-learning-upgrade-explained-in-under-3-hours-kotler-kwik-hallowell.html",
+  "genius-network-highlights_2026-12-14_i-could-have-said-that-better-6-words-that-save-relationships-jefferson-fisher-voss-durvasula.html",
+  "genius-network-highlights_2026-12-15_spend-your-time-with-your-best-people-jordan-peterson-arianna-huffington-gino-wickman.html",
+  "jetbrains_2026-12-15_the-github-era-is-over-andreas-kling-on-building-a-browser-with-rust-ai-500k-a-year.html",
+  "valuetainment_2026-12-15_every-parent-needs-to-see-these-terrifying-ai-ads.html",
+  "garyvee_2026-12-17_how-to-grow-your-business-so-fast-it-feels-like-easy-mode.html",
+  "shift-archives_2026-12-17_why-willpower-fails-and-how-to-stay-consistent-james-clear-motivation.html",
+  "genius-network-highlights_2026-12-18_where-ai-takes-us-next-peter-diamandis-ray-kurzweil-dan-sullivan.html",
+  "growyourwealth_2026-12-18_am-vandut-ultimele-meta-si-am-cumparat-nvidia.html",
+  "all-in-podcast_2026-12-19_lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will.html",
+  "dark-chaos_2026-12-19_focus-on-yourself-and-stay-silent-in-2027-joe-dispenza-motivational-speech.html",
+  "aerondight_2026-12-20_i-wasted-32-years-stuck-in-my-own-head-before-james-clear-explained-this-in-32-minutes.html",
+  "am_2026-12-20_materialul-video-de-duminica-by-am-20-12-2026.html",
+  "lex-fridman_2026-12-20_anthropic-claude-claude-code-ai-agents-the-future-of-programming-lex-fridman-podcast-507.html",
+  "peter-yang_2026-12-20_i-lead-claude-duet-here-are-my-10-favorite-use-cases-karan-ahuja.html",
+  "a16z_2026-12-21_what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai.html",
+  "anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html",
+  "genius-network-highlights_2026-12-21_world-s-best-negotiation-experts-reveal-their-secret-strategies-voss-cialdini-fisher.html",
+  "ibm-technology_2026-12-21_ai-trends-2027-what-s-next-for-ai-agents-agentic-ai.html",
+  "aerondight_2026-12-22_the-only-31-minutes-you-need-to-take-back-control-of-your-life-rick-rubin-motivation.html",
+  "growyourwealth_2026-12-22_taurii-castiga-teren-dar-nu-toate-actiunile-urca-in-aceeasi-zi.html",
+  "it-school_2026-12-22_sfarsitul-programarii-clasice-ce-trebuie-sa-stii-acum-cristian-ionesi.html",
+  "silicon-valley-girl_2026-12-22_google-x-founder-the-3-biggest-business-opportunities-in-the-ai-era.html",
+  "ai-news-strategy-daily-nate-b-jones_2026-12-23_3-ai-skills-for-2027-that-can-give-you-an-edge-over-someone-using-the-same-model.html",
+  "anthony-pompliano_2026-12-23_100-million-to-zero-overnight-the-craziest-comeback-in-tech.html",
+  "genius-network-highlights_2026-12-23_every-white-collar-job-will-change-what-ai-means-for-your-job-diamandis-kurzweil-rowe.html",
+  "growyourwealth_2026-12-23_pre-pce-morning-why-he-plans-to-leave-ai-chips-on-euphoria-the-331-0-export-vote-and-starship-s-double-catch.html",
+  "my-first-million_2026-12-23_how-to-stay-dangerous-in-the-ai-era.html",
+  "vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html",
+  "garyvee_2026-12-24_i-m-begging-you-to-build-a-personal-brand.html",
+  "growyourwealth_2026-12-24_semiconductorii-revin-iar-eu-imi-schimb-strategia-din-2027.html",
+  "raoul-pal-the-journey-man_2026-12-24_raoul-pal-what-happens-when-ai-becomes-100x-smarter.html",
+  "the-diary-of-a-ceo_2026-12-24_child-psychologist-s-warning-we-re-raising-a-generation-that-s-too-soft-dr-becky-kennedy.html",
+  "george-buhnici_2026-12-26_ce-ne-asteapta-in-2027-ai-la-munca-taxiuri-autonome-si-pretul-energiei-curiosity-358.html"
+ ]
+}

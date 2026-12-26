@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Weekly memo · 2026-W53: The rally fixed prices, not the financing</title>
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+
+.memo-h{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}
+.memo-ev{font-size:13px;color:var(--muted);margin:10px 0 0;}
+.memo-list{margin:16px 0 0;padding-left:20px;line-height:1.6;}
+.memo-list li{margin-bottom:8px;}
+.traj{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">&#9680;</button>
+    <div class="backlink"><a href="../index.html#signals">&#8592; Signals</a></div>
+    <div class="kicker">Weekly memo · 2026-W53</div>
+    <h1>The rally fixed prices, not the financing</h1>
+    <div class="byline">53 new briefs &middot; since <b>2026-12-22</b> &middot; signals window 2026-12-13 to 2026-12-26 (30 briefs)</div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The answer</div>
+      <h2>In one read</h2>
+      <div class="card" style="margin-top:16px;"><p>AI stocks bounced hard after the Lutnick hearing, but the people buying them now talk about when to leave. Demand is still not the dispute: debt, a 5% 10-year yield and one chip supply chain are. Read it as thin evidence, because only 15 of the 53 new briefs are about markets and one channel drives most of the AI infra jump.</p></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Direction, not precision</div>
+      <h2>Insights</h2>
+      <div class="card" style="margin-top:16px;"><h3 class="memo-h">Lenders, not stock buyers, now set the pace of the buildout</h3><ol class="snap"><li>Ives counts 160 GW of demand against 40-50 GW of capacity, yet says fixed income investors now run the AI trade.</li><li>Alden says every hyperscaler except Microsoft is free-cash-flow negative. Evans puts three of the big four at about <b>50%</b> capex to sales.</li><li>The risk is spreading to suppliers: Grow Your Wealth reports Broadcom guaranteeing up to <b>$72B</b> tied to Anthropic, and Oracle with $263B in extra lease commitments.</li><li>Rates don't help: the 10-year was at <b>5.02%</b> on December 22, with a January hike still open.</li><li>Pal is the counterweight: a bust data center gets bought the next day. That protects the compute, not its first owner. His research clients include funders of the buildout.</li></ol><p class="memo-ev">Evidence: <a href="../anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html">Anthony Pompliano: Dan Ives Reveals His Top AI Stocks For 2027</a> · <a href="../vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html">VRIC Media: December 23: Lyn Alden Predicts What's Coming for the Fed, the Dollar and AI in 2027</a> · <a href="../a16z_2026-12-11_the-two-things-that-changed-in-ai-this-year.html">a16z: The Two Things That Changed in AI This Year</a> · <a href="../growyourwealth_2026-12-23_pre-pce-morning-why-he-plans-to-leave-ai-chips-on-euphoria-the-331-0-export-vote-and-starship-s-double-catch.html">Grow your WEALTH - Valentin Dragu si Alex Marian: Pre-PCE morning: why he plans to leave AI chips on euphoria, the 331-0 export vote and Starship's double catch</a> · <a href="../raoul-pal-the-journey-man_2026-12-24_raoul-pal-what-happens-when-ai-becomes-100x-smarter.html">Raoul Pal The Journey Man: Raoul Pal: What Happens When AI Becomes 100x Smarter?</a></p></div><div class="card" style="margin-top:16px;"><h3 class="memo-h">The bulls are buying with an exit date</h3><ol class="snap"><li>Grow Your Wealth put <b>$18,000 </b>of new cash plus the last META shares into Nvidia on December 18. Five days later Nvidia was on the exit list with AMD, Broadcom, Nebius and IREN.</li><li>The plan is to sell into euphoria by the second half of 2027, with VIX under 14. AM also uses VIX 14 as the point to adjust portfolios.</li><li>Ives moved the capex peak up from 2028 to 2027. Alden expects chip earnings to rise in 2027, but with much lower percentage growth.</li><li>AI infra / neoclouds went from <b>10%</b> to 30% of briefs, back to its earlier 31%. Five of those 9 briefs are Grow Your Wealth, who owns the names.</li><li>Pal disagrees outright: it is never going to be a demand problem.</li></ol><p class="memo-ev">Evidence: <a href="../growyourwealth_2026-12-18_am-vandut-ultimele-meta-si-am-cumparat-nvidia.html">Grow your WEALTH - Valentin Dragu si Alex Marian: Am vândut ultimele META și am cumpărat Nvidia</a> · <a href="../growyourwealth_2026-12-23_pre-pce-morning-why-he-plans-to-leave-ai-chips-on-euphoria-the-331-0-export-vote-and-starship-s-double-catch.html">Grow your WEALTH - Valentin Dragu si Alex Marian: Pre-PCE morning: why he plans to leave AI chips on euphoria, the 331-0 export vote and Starship's double catch</a> · <a href="../growyourwealth_2026-12-24_semiconductorii-revin-iar-eu-imi-schimb-strategia-din-2027.html">Grow your WEALTH - Valentin Dragu si Alex Marian: Semiconductorii revin, iar eu îmi schimb strategia din 2027</a> · <a href="../anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html">Anthony Pompliano: Dan Ives Reveals His Top AI Stocks For 2027</a> · <a href="../am_2026-12-20_materialul-video-de-duminica-by-am-20-12-2026.html">AM: Materialul Video de Duminica by AM (20.12.2026)</a> · <a href="../vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html">VRIC Media: December 23: Lyn Alden Predicts What's Coming for the Fed, the Dollar and AI in 2027</a> · <a href="../raoul-pal-the-journey-man_2026-12-24_raoul-pal-what-happens-when-ai-becomes-100x-smarter.html">Raoul Pal The Journey Man: Raoul Pal: What Happens When AI Becomes 100x Smarter?</a></p></div><div class="card" style="margin-top:16px;"><h3 class="memo-h">Software is recovering, but nobody agrees on the winners</h3><ol class="snap"><li>Software margins vs AI spend is the only emerging narrative: <b>3%</b> to 10% of briefs, with sentiment from -0.33 to +0.43. That is still just 3 briefs.</li><li>Ives ranks cybersecurity first and a software comeback second, with cyber budgets doubling in three to four years.</li><li>Alden agrees the hacking threat is here but keeps security stocks in the "too hard pile". Burry, cited earlier in December, is short CrowdStrike and Palo Alto.</li><li>Navan went from <b>$8 </b>to about $32 after replacing most frontier-model use with its own small model. The account comes from its CEO.</li><li>That is also the threat to the labs: Ives calls open-weight models Anthropic's biggest headwind.</li></ol><p class="memo-ev">Evidence: <a href="../anthony-pompliano_2026-12-21_dan-ives-reveals-his-top-ai-stocks-for-2027.html">Anthony Pompliano: Dan Ives Reveals His Top AI Stocks For 2027</a> · <a href="../vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html">VRIC Media: December 23: Lyn Alden Predicts What's Coming for the Fed, the Dollar and AI in 2027</a> · <a href="../anthony-pompliano_2026-12-23_100-million-to-zero-overnight-the-craziest-comeback-in-tech.html">Anthony Pompliano: $100 Million To Zero Overnight: The Craziest Comeback In Tech</a> · <a href="../george-buhnici_2026-12-26_ce-ne-asteapta-in-2027-ai-la-munca-taxiuri-autonome-si-pretul-energiei-curiosity-358.html">George Buhnici: Ce ne așteaptă în 2027? AI la muncă, taxiuri autonome și prețul energiei #CURIOSITY 358</a> · <a href="../grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-13_singura-sansa-a-americii.html">Grow your WEALTH - Valentin Dragu si Alex Marian: SINGURA SANSA A AMERICII!</a></p></div>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Where to look next</div>
+      <h2>Worth a closer look</h2>
+      <ol class="memo-list"><li><b>Nvidia between Washington, Beijing and Taiwan</b> The chip-export bill awaits Trump's decision and Ives dates the US-China truce to about January 10. Grow Your Wealth calls Taiwan the shared weak point under every AI holding.</li><li><b>Oracle and Nebius: contracts that must become cash</b> AM owns Oracle as the way into an OpenAI listing, while Ives sees it constrained by the same OpenAI exposure and debt. Nebius has $38.7B in contracts, but Cantor doubts its 2027 revenue goal.</li><li><b>Anthropic and OpenAI against cheaper models</b> Ives sees a long runway for Anthropic but says one or two weak quarters would sink the stock. Buhnici says Chinese models carry over 60% of OpenRouter tokens, while almost three quarters of the money goes to American ones.</li><li><b>Navan as the test of owning your AI</b> New name, 3 briefs, sentiment +0.83. Two of the three are from Pompliano and the bullish price call is the CEO's own, so look for an outside view.</li><li><b>Vistra and the shift from chips to power</b> AM says the bottleneck has moved to energy and holds Vistra. Grow Your Wealth links Vistra's Amazon contract to Centrus fuel orders. Both own what they describe.</li></ol>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Computed, not written</div>
+      <h2>Last memo's watch list, since then</h2>
+      <ul class="memo-list"><li>CoreWeave and the price of neocloud debt: 10 of 53 new briefs, sentiment bullish (+0.7)</li><li>Anthropic and OpenAI listings and revenue: 10 of 53 new briefs, sentiment bullish (+0.7)</li><li>Bitcoin: washout or lost decade: 3 of 53 new briefs, sentiment bullish (+1.0)</li><li>Amazon as the hedge on every AI outcome: 6 of 53 new briefs, sentiment bullish (+0.8)</li></ul>
+    </section>
+    <section class="sec">
+      <div class="sec-eye">Computed, not written</div>
+      <h2>Trajectory, last 4 memos</h2>
+      <ul class="memo-list"><li><b>software margins vs AI spend</b> · emerging <span class="traj">3% → 0% → 3% → 10%</span></li><li><b>AI infra / neoclouds</b> <span class="traj">40% → 10% → 10% → 30%</span></li><li><b>crypto platforms</b> <span class="traj">3% → 0% → 0% → 3%</span></li><li><b>Ford · Visa · Mastercard</b> <span class="traj">3% → 0% → 0% → 0%</span></li><li><b>JPMorgan · Citi · Bank of America</b> <span class="traj">0% → 3% → 3% → 0%</span></li><li><b>Cisco · Lumentum · Coherent</b> <span class="traj">3% → 0% → 0% → 3%</span></li><li><b>AT&amp;T · Verizon · T-Mobile</b> <span class="traj">0% → 0% → 0% → 3%</span></li><li><b>private credit / alt managers</b> <span class="traj">0% → 3% → 7% → 3%</span></li><li><b>Walmart · Costco · Nike</b> <span class="traj">3% → 3% → 3% → 3%</span></li><li><b>power producers</b> <span class="traj">– → – → – → 3%</span></li><li><b>ByteDance · Crusoe · Jane Street</b> <span class="traj">3% → 3% → 0% → 0%</span></li><li><b>SanDisk · Cadence · Synopsys</b> <span class="traj">– → 3% → 3% → 0%</span></li></ul>
+    </section>
+    <section class="sec" style="border-bottom:none;">
+      <div class="sec-eye">Computed, not written</div>
+      <h2>What moved since the last memo</h2>
+      <ul class="memo-list"><li><b>New names:</b> new: Navan; dropped off: KRE</li><li>software margins vs AI spend 3% → 10% (1 → 3 briefs)</li><li>AI infra / neoclouds 10% → 30% (3 → 9 briefs)</li><li>new: power producers (3%, 1 briefs)</li><li>faded: AI power names</li><li>faded: Instinct AI · Databricks · ElevenLabs</li></ul><p class="memo-ev">Signals measure what your sources talk about and how they lean, not prices. Market briefs only; windows are counted in briefs.</p>
+    </section>
+  </div>
+</div>
+</body>
+</html>
