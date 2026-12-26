@@ -69,7 +69,7 @@ Key things baked into the current skill that aren't obvious from a first read:
 - **Navigation (Dec 2026):** on the index every section, filter and new search is a history entry; `keep`/`read` in `INDEX_JS`
   save and restore scroll, "Show all" and open groups, so never rewrite the address outside `apply`/`push`. Other pages get
   `NAV_JS`: "← Back" when the reader came from the site, plus a slim bar (Back, Jump to) on scroll up, phones only. The index bar
-  hides on scroll down (`SCROLL_JS`). Memos W40 and W41 use an older page version and lack it.
+  hides on scroll down (`SCROLL_JS`). Memos W40 and W41 were patched by hand: re-rendering them changes their content.
 - **Channel names feed brief slugs.** Never rename `channel` in a data file to merge channels — it
   creates duplicate briefs. Merge display names via `CHANNEL_ALIASES` in `generate.py` and add the
   speaker string as an alias in `kb/entities.json`.
