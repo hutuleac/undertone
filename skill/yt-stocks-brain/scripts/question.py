@@ -232,8 +232,9 @@ def mark_reviewed(db, ids):
     unknown = [i for i in ids if not db.execute("SELECT 1 FROM briefs WHERE id = ?", (i,)).fetchone()]
     if unknown:
         sys.exit(f"no such brief: {', '.join(unknown)}")
+    done = sorted(reviewed() | set(ids))   # read before opening for writing, which empties the file
     with open(REVIEWED, "w", encoding="utf-8") as f:
-        json.dump(sorted(reviewed() | set(ids)), f, indent=0)
+        json.dump(done, f, indent=0)
         f.write("\n")
 
 

@@ -1,4 +1,9 @@
 """Run: python3 test_question.py"""
+import json
+import os
+import sqlite3
+import tempfile
+
 import question as q
 
 themes = {
@@ -17,4 +22,14 @@ assert [(s, r) for _, s, r in hits] == [("sleep-well", "new#rest")], "best theme
 assert q.match(themes, page, set()) == []
 assert q.match(themes, page, {"old"}) == [], "a brief the page already cites is not a candidate"
 assert q.match({"new#tax": themes["new#tax"], "old#sleep": themes["old#sleep"], "old#tax": themes["old#tax"]}, page, {"new"}) == []
+
+with tempfile.TemporaryDirectory() as tmp:
+    q.REVIEWED = os.path.join(tmp, "reviews.json")
+    with open(q.REVIEWED, "w") as f:
+        json.dump(["old"], f)
+    db = sqlite3.connect(":memory:")
+    db.execute("CREATE TABLE briefs (id)")
+    db.execute("INSERT INTO briefs VALUES ('new')")
+    q.mark_reviewed(db, ["new"])
+    assert q.reviewed() == {"old", "new"}, "marking a brief keeps the earlier ones"
 print("question match ok")
