@@ -104,7 +104,7 @@ THEMES = [
         "quote": {"text": "This is the biggest investment theme and the biggest opportunity ever.", "cite": "— Emad Mostaque"},
         "watch": None,
         "names": [
-            {"name": "Tesla (TSLA)", "blurb": "Optimus could out-earn cars; he is very bullish on Musk's robotics.", "stance": "POSITIVE VIEW", "conviction": "High", "horizon": "5 years"},
+            {"name": "Tesla (TSLA)", "blurb": "Optimus could out-earn cars, by his math.", "who": "Emad Mostaque", "stance": "POSITIVE VIEW", "conviction": "High", "horizon": "5 years"},
             {"name": "Unitree", "blurb": "Robots went from shuffling to kung fu.", "stance": "CASUAL MENTION", "conviction": "None", "horizon": None},
             {"name": "UBTech", "blurb": "Sold 21,000 humanlike robots in a day at up to $160,000, he says.", "stance": "CASUAL MENTION", "conviction": "None", "horizon": None},
         ],
@@ -129,7 +129,7 @@ THEMES = [
         "quote": {"text": "I am not smarter than any of the frontier AIs anymore.", "cite": "— Emad Mostaque"},
         "watch": "The physics results and the base-axiom argument are his own work, and he says the latter needs much more.",
         "names": [
-            {"name": "Google (GOOGL)", "blurb": "Gemini Neon swarms; he calls the Ultra subscription good value.", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
+            {"name": "Google (GOOGL)", "blurb": "Gemini Neon swarms; he calls the Ultra subscription good value.", "who": "Emad Mostaque", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
         ],
     },
     {
@@ -141,7 +141,7 @@ THEMES = [
         "title": "Long robots, longevity and build-out; wary of data centers, RAM and SaaS",
         "lead": "Anything organizing bits is toast; anything organizing atoms gets a big wave.",
         "bullets": [
-            "Themes: **infrastructure build-out** (cement, housing, roads), robotics and longevity; SpaceX also gets his bullish nod.",
+            "Themes: **infrastructure build-out** (cement, housing, roads), robotics and longevity; host Julian Issa is bullish on SpaceX, and Mostaque says Musk \"will do absolutely fine\".",
             "Models get etched onto silicon, so GPUs matter less; RAM, about 45% of next year's hardware spend, is a bubble that bursts, even as old H100s and A100s have risen in value.",
             "He says OpenAI's revenue is starting to peak and would not be long AI companies or their infrastructure into next year, yet calls AI the biggest bubble ever, just starting.",
             "Longevity is tractable now: an Insilico fibrosis compound reversed age markers four years, plus GLPs and peptides; he puts a year of life at $30 trillion across the US.",
@@ -151,11 +151,12 @@ THEMES = [
         "quote": {"text": "I would not be long the AI companies or the infrastructure around that into next year.", "cite": "— Emad Mostaque"},
         "watch": "He is building AI infrastructure himself, including a public-sector AI project he wants nations to adopt.",
         "names": [
-            {"name": "SpaceX (SPCX)", "blurb": "Bullish; Musk will do absolutely fine.", "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
-            {"name": "OpenAI", "blurb": "Revenue starting to peak, he says.", "stance": "NEGATIVE VIEW", "conviction": "Medium", "horizon": "into 2027"},
-            {"name": "Insilico Medicine", "blurb": "Compound that reversed age markers.", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
-            {"name": "Bitcoin (BTC)", "blurb": "Holders leaving ahead of a hard upgrade.", "stance": "UNCERTAIN", "conviction": "Low", "horizon": None},
-            {"name": "NEAR Protocol (NEAR)", "blurb": "Example of a post-quantum resistant chain.", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
+            {"name": "SpaceX (SPCX)", "blurb": "Says he is bullish on it.", "who": "Julian Issa", "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
+            {"name": "SpaceX (SPCX)", "blurb": "Musk will do absolutely fine.", "who": "Emad Mostaque", "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
+            {"name": "OpenAI", "blurb": "Revenue starting to peak, he says.", "who": "Emad Mostaque", "stance": "NEGATIVE VIEW", "conviction": "Medium", "horizon": "into 2027"},
+            {"name": "Insilico Medicine", "blurb": "Compound that reversed age markers.", "who": "Emad Mostaque", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
+            {"name": "Bitcoin (BTC)", "blurb": "Holders leaving ahead of a hard upgrade.", "who": "Emad Mostaque", "stance": "UNCERTAIN", "conviction": "Low", "horizon": None},
+            {"name": "NEAR Protocol (NEAR)", "blurb": "Example of a post-quantum resistant chain.", "who": "Emad Mostaque", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
         ],
     },
     {
@@ -177,8 +178,8 @@ THEMES = [
         "quote": {"text": "It's crazy that we have a few people that have so much power.", "cite": "— Emad Mostaque"},
         "watch": "The civic AI champion is his own proposal and project.",
         "names": [
-            {"name": "Meta (META)", "blurb": "Zuckerberg ranked second most dangerous; business is manipulation.", "stance": "NEGATIVE VIEW", "conviction": "Medium", "horizon": None},
-            {"name": "Nvidia (NVDA)", "blurb": "Breakup would hand China the race; GPU era nearing its end.", "stance": "UNCERTAIN", "conviction": "Low", "horizon": None},
+            {"name": "Meta (META)", "blurb": "Zuckerberg ranked second most dangerous; business is manipulation.", "who": "Emad Mostaque", "stance": "NEGATIVE VIEW", "conviction": "Medium", "horizon": None},
+            {"name": "Nvidia (NVDA)", "blurb": "Breakup would hand China the race; GPU era nearing its end.", "who": "Emad Mostaque", "stance": "UNCERTAIN", "conviction": "Low", "horizon": None},
             {"name": "Microsoft (MSFT)", "blurb": "Likely to avoid nationalization.", "stance": "CASUAL MENTION", "conviction": "None", "horizon": None},
         ],
     },

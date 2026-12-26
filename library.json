@@ -6178,6 +6178,15 @@
      "color": "green"
     },
     {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
      "key": "openai",
      "ticker": null,
      "display": "OpenAI",

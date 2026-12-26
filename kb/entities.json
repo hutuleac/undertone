@@ -652,6 +652,7 @@
   "jordi-visser": {"name": "Jordi Visser", "ticker": null, "kind": "person", "aliases": []},
   "josh-elman": {"name": "Josh Elman", "ticker": null, "kind": "person", "aliases": []},
   "jpmorgan": {"name": "JPMorgan", "ticker": "JPM", "kind": "company", "aliases": ["jpmorgan (jpm)"], "heard": ["gp morgan"]},
+  "julian-issa": {"name": "Julian Issa", "ticker": null, "kind": "person", "aliases": []},
   "kalshi": {"name": "Kalshi", "ticker": null, "kind": "company", "aliases": []},
   "kanu-gulati": {"name": "Kanu Gulati", "ticker": null, "kind": "person", "aliases": []},
   "kara-swisher": {"name": "Kara Swisher", "ticker": null, "kind": "person", "aliases": []},
