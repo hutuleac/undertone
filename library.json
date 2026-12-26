@@ -7768,6 +7768,33 @@
    "entities": []
   },
   {
+   "html": "peter-yang_2026-12-06_how-i-built-the-most-ai-pilled-company-in-the-world-jacob-sansbury.html",
+   "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
+   "channel": "Peter Yang",
+   "date": "2026-12-06",
+   "speakers": "Jacob Sansbury (guest, founder of Spawn), Peter Yang (host)",
+   "thread_line": "5 threads · Spawn's Claude agents in Slack · shipping to production without approval · $3 million a month in tokens · no wikis · games built from inside",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "consumer",
+    "dev-workflow",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "spawn",
+     "ticker": null,
+     "display": "Spawn",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "salim-ismail_2026-12-05_from-20-days-to-38-minutes-how-one-company-transformed-with-ai.html",
    "title": "From 20 Days to 38 Minutes: How One Company Transformed With AI",
    "channel": "Salim Ismail",
@@ -13349,6 +13376,22 @@
      "color": "amber"
     }
    ]
+  },
+  {
+   "html": "ai-insider_2026-11-03_spacexai-engineer-lauren-tan-part-3.html",
+   "title": "SpaceXAI engineer, Lauren Tan: Part 3",
+   "channel": "Ai insider",
+   "date": "2026-11-03",
+   "speakers": "Lauren Tan (engineer on Cursor and GrokBot), Colin (workshop host)",
+   "thread_line": "5 threads · Lauren Tan on trusting coding agents · verification skills in Cursor · Pstack and evals · strict rules in GrokBot · what it costs",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "software"
+   ],
+   "entities": []
   },
   {
    "html": "growyourwealth_2026-11-03_03-11-2026-cine-plateste-pentru-revolutia-ai.html",
@@ -21138,6 +21181,22 @@
     "finance",
     "mindset",
     "relationships"
+   ],
+   "entities": []
+  },
+  {
+   "html": "nate-herk-ai-automation_2026-10-16_matt-pocock-the-most-valuable-skill-to-learn-in-the-age-of-ai.html",
+   "title": "Matt Pocock: The Most Valuable Skill to Learn in the Age of AI",
+   "channel": "Nate Herk | AI Automation",
+   "date": "2026-10-16",
+   "speakers": "Matt Pocock (guest, developer and teacher), Nate Herk (host)",
+   "thread_line": "5 threads · Matt Pocock on telling agents what you care about · why spec-driven development failed · Opus 5.5 on medium effort · climbing the trust ladder · AI careers for non-coders",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "software"
    ],
    "entities": []
   },

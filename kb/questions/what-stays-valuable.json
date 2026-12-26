@@ -148,10 +148,11 @@
    "q": "Can your judgment be written down and handed over?",
    "a": {
     "h": "Yes, much of it",
-    "text": "Jones turns dozens of past decisions into a skill the agent improves by itself. Rieseberg distils years of feedback into rules. Cherny says code review and the decision to ship are already automated on their team.",
+    "text": "Jones turns dozens of past decisions into a skill the agent improves by itself. Rieseberg distils years of feedback into rules. Tan turns repeated review comments into checks that fail the build. Cherny says code review and the decision to ship are already automated on their team.",
     "who": {
      "Nate B Jones": "we5kyHc751I#hill-climbing",
      "Felix Rieseberg": "D-SVFneJ_Nk#process-over-output",
+     "Lauren Tan": "04FAVmmLSGc#hard-rules",
      "Boris Cherny": "Ghu6Od2nCuA#quality"
     }
    },
