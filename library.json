@@ -1641,6 +1641,83 @@
    ]
   },
   {
+   "html": "the-prof-g-pod-scott-galloway_2026-12-22_3-predictions-for-2027-cash-under-the-mattress-is-coming-back-jasmine-sun.html",
+   "title": "3 Predictions for 2027: Cash Under the Mattress Is Coming Back — Jasmine Sun",
+   "channel": "The Prof G Pod – Scott Galloway",
+   "date": "2026-12-22",
+   "speakers": "Jasmine Sun (guest, New York Times Opinion writer on AI and Silicon Valley), Scott Galloway (host)",
+   "thread_line": "7 threads · OpenAI's funding squeeze · Anthropic after the IPO · AI backlash and the 2028 election · what people would pay for AI · Nvidia without Jensen Huang · college and first jobs · 2027 predictions",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "finance",
+    "geopolitics",
+    "health",
+    "parenting",
+    "policy",
+    "semis"
+   ],
+   "entities": [
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "waymo",
+     "ticker": null,
+     "display": "Waymo",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "meta",
+     "ticker": "META",
+     "display": "Meta",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "a16z_2026-12-21_what-a-former-roblox-cpo-and-youtube-vp-sees-coming-in-ai.html",
    "title": "What a Former Roblox CPO and YouTube VP Sees Coming in AI",
    "channel": "a16z",

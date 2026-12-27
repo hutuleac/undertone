@@ -1,0 +1,3067 @@
+1
+00:00:00,000 --> 00:00:03,600
+We know that Silicon Valley, billionaires, AI, all very unpopular.
+
+2
+00:00:03,839 --> 00:00:08,439
+AI is the combination of a bunch of cultural trends that are already emerging in American politics.
+
+3
+00:00:08,580 --> 00:00:12,380
+Distrust of elites, distrust of billionaires, distrust of AI specifically and data centers,
+
+4
+00:00:12,540 --> 00:00:14,620
+distrust of Silicon Valley and tech bros.
+
+5
+00:00:14,720 --> 00:00:19,500
+My sense is that it's actually going to look like a pretty moderate position on that debate stage
+
+6
+00:00:19,500 --> 00:00:21,820
+to want to pause or slow down AI.
+
+7
+00:00:22,039 --> 00:00:25,800
+I think that where the Democratic Party's at, it's already moving in a more economically populous direction.
+
+8
+00:00:25,800 --> 00:00:30,039
+I'm not sure that standing up for the billionaires is going to get any votes.
+
+9
+00:00:30,179 --> 00:00:34,200
+I think I worry a little bit about throwing the baby out with the bathwater,
+
+10
+00:00:34,299 --> 00:00:39,039
+but at the same time, AI is currently less regulated than food service, than pharmaceuticals.
+
+11
+00:00:39,079 --> 00:00:41,020
+And so I think we do need more regulation.
+
+12
+00:00:46,480 --> 00:00:48,000
+Jasmine, where does this podcast find you?
+
+13
+00:00:48,600 --> 00:00:51,960
+I am in San Francisco in the lower height, if you know the city.
+
+14
+00:00:52,280 --> 00:00:52,900
+Are you based here?
+
+15
+00:00:53,480 --> 00:00:55,079
+No, I'm actually based in London.
+
+16
+00:00:55,640 --> 00:00:56,039
+Really?
+
+17
+00:00:56,359 --> 00:00:58,519
+I'm just finishing my day. You're just getting started.
+
+18
+00:00:59,159 --> 00:01:01,339
+Oh, I didn't realize you were based in London. Okay, very cool.
+
+19
+00:01:01,780 --> 00:01:05,079
+Yeah, it makes no sense at all. But anyways, let's bust right into it.
+
+20
+00:01:05,079 --> 00:01:11,120
+After working for several years at Substack, you left your role at the start of 2025 to cover the tech world firsthand.
+
+21
+00:01:11,579 --> 00:01:17,879
+And you've earned the title of Silicon Valley's Anthropologist, which, by the way, is a very cool title.
+
+22
+00:01:18,420 --> 00:01:22,759
+You've freelanced for The New York Times, Wall Street Journal, The Atlantic, and Business Insider.
+
+23
+00:01:22,760 --> 00:01:25,240
+and now you're full-time at the New York Times as an opinion writer.
+
+24
+00:01:25,800 --> 00:01:30,120
+AI has advanced rapidly, and big tech has transformed so much in just two years.
+
+25
+00:01:30,920 --> 00:01:35,859
+And how do you – well, this is a basic question, but how do you keep up?
+
+26
+00:01:35,920 --> 00:01:40,439
+What are your sources of information and your go-tos for trying to stay kind of on the leading edge of this stuff?
+
+27
+00:01:41,360 --> 00:01:42,380
+I mean, I won't lie.
+
+28
+00:01:42,460 --> 00:01:44,960
+I think living in San Francisco is honestly a big part of it.
+
+29
+00:01:45,780 --> 00:01:50,939
+AI is one of the topics where I think you do see the future first here,
+
+30
+00:01:50,939 --> 00:01:58,959
+And I think that's part of why I've been so interested in covering the culture and sort of leading edge of the sometimes odd subcultures of Silicon Valley.
+
+31
+00:01:59,700 --> 00:02:12,360
+But a lot of the thing that I've noticed and part of why I decided to go into journalism after working in the tech industry is that a lot of tech media is sort of made by and for itself these days.
+
+32
+00:02:12,360 --> 00:02:17,680
+Like you have a lot of these podcasts that are just listened to by other people who are also in Silicon Valley.
+
+33
+00:02:17,680 --> 00:02:24,420
+You have crazy daily news, every hourly news, honestly, on AI Twitter, AIX.
+
+34
+00:02:24,879 --> 00:02:26,920
+And that's kind of where the conversations are happening.
+
+35
+00:02:27,080 --> 00:02:30,000
+But I don't think it's very legible to the mass public.
+
+36
+00:02:30,120 --> 00:02:36,960
+And so I feel like one thing that I try to do is read the, you know, the less strong forums and the niche sub stacks and refresh Twitter all day.
+
+37
+00:02:36,960 --> 00:02:43,800
+and then actually try to translate that into more clear and accessible explanations for the broader public
+
+38
+00:02:43,800 --> 00:02:49,500
+and also connect Silicon Valley's sort of sometimes insular concerns to the broader questions that people are wondering about.
+
+39
+00:02:50,319 --> 00:02:56,100
+What are the two or three biggest moments or events in the last few weeks or months that you think sort of epitomized
+
+40
+00:02:56,100 --> 00:03:00,159
+or, I don't know, marked the age, if you will?
+
+41
+00:03:00,319 --> 00:03:04,439
+Like what stood out to you as saying something about the current state of AI?
+
+42
+00:03:04,439 --> 00:03:12,639
+Oh, man. I mean, the last few months have been pretty nutty, right? We had the hugging face
+
+43
+00:03:12,639 --> 00:03:18,240
+incident with the open AI agents that had sort of packed hugging face to cheat on an internal
+
+44
+00:03:18,240 --> 00:03:24,659
+test in August. That sort of started ramping up the general doominess and fears around AI safety
+
+45
+00:03:24,659 --> 00:03:31,479
+among folks in the AI industry until I think the breakthrough into mass consciousness was
+
+46
+00:03:31,479 --> 00:03:36,379
+Jacob Coxon's tweets about, I just left Anthropic because I think that we might kill everyone,
+
+47
+00:03:36,899 --> 00:03:42,859
+which of course went viral and was covered all over the news. The Jensen-Huang hearings,
+
+48
+00:03:42,959 --> 00:03:46,780
+as I'm sure you've been following, have been fascinating, I think, especially for understanding
+
+49
+00:03:46,780 --> 00:03:55,280
+some of the cultural differences between Silicon Valley and Washington. And just seeing Silicon
+
+50
+00:03:55,280 --> 00:04:01,359
+Valley have such a different read of the same Senate hearings and the situation as bipartisan
+
+51
+00:04:01,360 --> 00:04:04,560
+and people in Washington who are, I think, pretty shocked about what's happened.
+
+52
+00:04:05,060 --> 00:04:05,800
+But I don't know.
+
+53
+00:04:05,860 --> 00:04:09,740
+I mean, I don't know what's called out to you, but everything seems pretty nutty these days.
+
+54
+00:04:10,400 --> 00:04:13,420
+Something that struck me, and I want to get your viewpoint,
+
+55
+00:04:14,660 --> 00:04:17,639
+I co-host a podcast called Profit and Markets with Ed Elson,
+
+56
+00:04:17,920 --> 00:04:22,439
+and Ed has described OpenAI as a financial train wreck.
+
+57
+00:04:22,860 --> 00:04:27,840
+And then I just saw that OpenAI posted flat month-on-month revenue growth.
+
+58
+00:04:28,659 --> 00:04:34,279
+Meanwhile, it has, I don't even know how to wrap my arms around the commitments they've made.
+
+59
+00:04:35,019 --> 00:04:41,679
+It does feel as if OpenAI is headed towards some type of reset or restructuring,
+
+60
+00:04:42,259 --> 00:04:47,399
+that there needs to be something along the lines of a reset or a restructuring.
+
+61
+00:04:47,479 --> 00:04:48,019
+Your thoughts?
+
+62
+00:04:48,579 --> 00:04:56,079
+You know, I'm not a financial reporter, and so I'm probably not nearly as much of an expert as Ed is here.
+
+63
+00:04:56,079 --> 00:05:06,319
+But one thing that I think some folks have been surprised by in my reporting on the industry is that these people working at the companies, you know, none of them think it's a bubble.
+
+64
+00:05:06,620 --> 00:05:12,180
+None of them have any worries whatsoever about the commitments they've made, the infrastructure build out.
+
+65
+00:05:12,479 --> 00:05:22,579
+And so they've actually been a bit confused, say, in the aftermath of the anthropic IPO, wondering why doesn't the public seem to value our companies as much as we do?
+
+66
+00:05:22,919 --> 00:05:25,539
+Why don't they see sort of the thing that's coming?
+
+67
+00:05:25,540 --> 00:05:41,660
+And so I think there's also a pretty big disconnect between SF and New York in that sense where, yeah, I think that, for example, one thing I heard a lot of confusion over is if AI can now solve the Riemann hypothesis, why didn't this make the markets update?
+
+68
+00:05:41,660 --> 00:05:45,680
+And my argument there is, you know, I think the market's already priced in solving math theorems.
+
+69
+00:05:45,740 --> 00:05:48,600
+It just turns out the economy is about a lot more than solving math theorems.
+
+70
+00:05:48,920 --> 00:05:56,440
+But that's kind of an example of something where I think people in the AI industry felt surprised that the markets don't value their companies as highly as they do.
+
+71
+00:05:57,240 --> 00:05:59,720
+So let's talk about Anthropic post-IPO.
+
+72
+00:05:59,780 --> 00:06:09,220
+You spent a year speaking with Anthropic employees and wrote your debut NYT piece about how they actually see themselves, their leadership, and Anthropic's role in the AI arms race.
+
+73
+00:06:09,220 --> 00:06:17,840
+As you put it, many of them do not view Anthropic as a normal for-profit company and describe the IPO with a shrug liking it to just another funding round.
+
+74
+00:06:18,920 --> 00:06:24,040
+So, I don't know, easy to say when they've created more centimillionaires than there are in Los Angeles.
+
+75
+00:06:24,240 --> 00:06:29,160
+Do you really feel the vibe there is that money is not what motivates the people in the building?
+
+76
+00:06:29,160 --> 00:06:48,020
+I think that relative to other Silicon Valley companies, of which I've spoken to a lot of people at a lot of companies and worked for some myself, money is definitely much less of a motivator than you would think, particularly for the co-founders and for the early employees who are the most likely to be making money.
+
+77
+00:06:48,019 --> 00:07:04,919
+So actually, one of the sort of sources of cultural fracture these days is that since Anthropic has become a juggernaut and been on track for this IPO for a long time, a lot of folks who have joined in the last year probably are a lot motivated by just wanting to join a rocket ship like people always have in Silicon Valley.
+
+78
+00:07:04,920 --> 00:07:14,819
+But I think one thing that's easy for observers to forget is that AI for a long time was not necessarily seen as the way to become a billionaire, right?
+
+79
+00:07:14,939 --> 00:07:21,939
+Like when people joined OpenAI, for example, in 2018 was when I first started to have friends joining OpenAI.
+
+80
+00:07:22,220 --> 00:07:30,800
+It was literally a research nonprofit where if you were working at some other tech company or a bank, you would have to take a huge pay cut to join this weird little research nonprofit with no product.
+
+81
+00:07:31,160 --> 00:07:32,540
+Obviously, that's changed completely.
+
+82
+00:07:33,040 --> 00:07:38,080
+With Anthropic too, they had no revenue plan, no product in 2022.
+
+83
+00:07:38,439 --> 00:07:42,500
+In 2021 and 22, they told their investors they might never commercialize.
+
+84
+00:07:42,920 --> 00:07:44,000
+They were the underdogs.
+
+85
+00:07:44,100 --> 00:07:47,140
+They really struggled to raise money until they got an introduction to Eric Schmidt.
+
+86
+00:07:47,680 --> 00:07:52,300
+And so a lot of people who joined the company quite early on genuinely, I think, did see
+
+87
+00:07:52,300 --> 00:07:58,060
+themselves as working for a nonprofit or public benefit-oriented AI safety lab.
+
+88
+00:07:58,800 --> 00:08:02,340
+And that culture, I think, is still a much bigger part of Anthropic.
+
+89
+00:08:02,540 --> 00:08:03,939
+than it is the other labs.
+
+90
+00:08:03,980 --> 00:08:05,520
+So I do think it is eroding
+
+91
+00:08:05,520 --> 00:08:07,240
+as they become a normal company
+
+92
+00:08:07,240 --> 00:08:09,319
+that has an IPO and a price to uphold
+
+93
+00:08:09,319 --> 00:08:11,100
+and shareholders to care about
+
+94
+00:08:11,100 --> 00:08:12,400
+and a lot more people
+
+95
+00:08:12,400 --> 00:08:13,420
+who are joining the company
+
+96
+00:08:13,420 --> 00:08:15,060
+because they want to see it succeed as a business
+
+97
+00:08:15,060 --> 00:08:17,520
+and they are doing exceptionally well as a business.
+
+98
+00:08:18,000 --> 00:08:19,580
+I've never seen, I describe it,
+
+99
+00:08:19,840 --> 00:08:22,460
+I've never seen Coke become Pepsi so fast.
+
+100
+00:08:22,540 --> 00:08:24,680
+I've never seen the number one become the number two.
+
+101
+00:08:24,740 --> 00:08:26,520
+And I describe open AI
+
+102
+00:08:26,520 --> 00:08:28,259
+as in danger of becoming Mr. Pibb.
+
+103
+00:08:29,139 --> 00:08:32,559
+I've never seen this momentum shift this fast.
+
+104
+00:08:32,720 --> 00:08:32,960
+Yeah.
+
+105
+00:08:35,340 --> 00:08:36,740
+What's it like within these companies?
+
+106
+00:08:38,059 --> 00:08:43,299
+Is OpenAI like, look, yeah, it's too bad we're no longer king, but we're still doing great.
+
+107
+00:08:43,620 --> 00:08:48,860
+Or is there a real cultural – is it a downer to be working at OpenAI right now?
+
+108
+00:08:49,960 --> 00:08:51,259
+Relatively speaking, yes.
+
+109
+00:08:51,419 --> 00:08:56,220
+I mean, I think that the – like these companies are all about talent, right?
+
+110
+00:08:56,220 --> 00:09:07,420
+Like the reason that a lot of these technical researchers are getting paid $10 million salaries or whatever it is, is that there aren't that many people who know how to make cutting edge frontier AI models.
+
+111
+00:09:07,620 --> 00:09:20,740
+And so the feelings of a small social scene and a bunch of like 20 somethings and 30 somethings really shape how people are feeling about their jobs because it's only, you know, a few hundred core technical researchers maybe at each company.
+
+112
+00:09:21,060 --> 00:09:24,460
+And open AI has been seen as lagging behind.
+
+113
+00:09:24,460 --> 00:09:32,139
+I think the fact that so many of the agent hacks and agent episodes came out of OpenAI didn't make people feel very good.
+
+114
+00:09:32,240 --> 00:09:39,280
+But the other thing is that OpenAI for years has been just a less organized workplace than Anthropic.
+
+115
+00:09:39,540 --> 00:09:42,460
+OpenAI has been described as battling fiefdoms.
+
+116
+00:09:43,160 --> 00:09:44,460
+It's extremely bottoms up.
+
+117
+00:09:44,540 --> 00:09:48,379
+You'll have three different teams that are working on the same product idea.
+
+118
+00:09:48,660 --> 00:09:52,400
+And they're all fighting for resources, fighting for compute with each other.
+
+119
+00:09:52,399 --> 00:10:01,720
+Part of the issue with Ilya's coup of Sam Altman was that Sam had offered the same title to him and one of his colleagues, Jakob, at the same time.
+
+120
+00:10:01,879 --> 00:10:04,000
+And they were distracted by SideQuest.
+
+121
+00:10:04,079 --> 00:10:06,159
+That's why they were less focused on coding agents.
+
+122
+00:10:06,279 --> 00:10:14,240
+I think SideQuest is a term that both Fiji and Sam used to talk about doing ads and AI video and all of these little consumer products.
+
+123
+00:10:14,360 --> 00:10:20,659
+And so I think OpenAI has always struggled with having less of a sense of an identity of what are we building towards?
+
+124
+00:10:20,779 --> 00:10:21,460
+Why do we exist?
+
+125
+00:10:21,460 --> 00:10:26,720
+which teams are the most important? Are we trying to, you know, achieve recursive self-improvement
+
+126
+00:10:26,720 --> 00:10:32,780
+by automating coding? Or are we trying to build a bunch of great consumer products that normal
+
+127
+00:10:32,780 --> 00:10:39,080
+people love? Whereas Anthropic, even when they were down in the dumps, even when, you know,
+
+128
+00:10:39,180 --> 00:10:45,480
+SBF went boom and one of their biggest investors had sort of been shipped off to jail, even when
+
+129
+00:10:45,480 --> 00:10:50,259
+Anthropic was seen as the underdog falling way behind at the consumer race, they at least had
+
+130
+00:10:50,259 --> 00:10:53,740
+a very sort of top-down core identity of here's why we exist.
+
+131
+00:10:53,860 --> 00:10:56,019
+It's to set the bar on safety.
+
+132
+00:10:56,179 --> 00:10:59,059
+It's to push, do this race to the top, push the industry forward.
+
+133
+00:10:59,480 --> 00:11:04,519
+And Dario keeps the firm extremely top-down organized around his vision.
+
+134
+00:11:04,519 --> 00:11:09,639
+And I think that creates a lot more cohesion and motivation in a way that open AI lacks.
+
+135
+00:11:09,819 --> 00:11:13,360
+And that attracts talent to people like working at a company that knows why it exists.
+
+136
+00:11:13,659 --> 00:11:20,000
+I can't tell if there's a there there or if it's just the financial press loves a catastrophe,
+
+137
+00:11:20,259 --> 00:11:26,000
+but the FT reported OpenAI had to lower its most recent fundraising target due to declining investor interest.
+
+138
+00:11:26,720 --> 00:11:30,340
+In September, the company aimed to raise $30 billion at a valuation of $1.4 trillion,
+
+139
+00:11:30,460 --> 00:11:36,279
+and as of December 1st, it was still struggling to close the reduced $20 billion round out of $1.25 trillion valuation.
+
+140
+00:11:37,559 --> 00:11:43,600
+Is there a sense that OpenAI is heading towards a bit of a wall here?
+
+141
+00:11:44,279 --> 00:11:48,879
+It felt as if last year people were fighting to get into these rounds.
+
+142
+00:11:48,879 --> 00:12:06,179
+Now it feels as if, and I want to ask you, how real is the fear that open AI is just out over its skis, that its commitments far exceed its ability to raise at a valuation that its previous investors would find acceptable?
+
+143
+00:12:07,000 --> 00:12:10,759
+I mean, its IPO is certainly in a much tougher place now.
+
+144
+00:12:10,860 --> 00:12:14,600
+I remember at the beginning of the year, they too were saying maybe they would IPO this year.
+
+145
+00:12:14,679 --> 00:12:15,980
+That's obviously not happening.
+
+146
+00:12:15,980 --> 00:12:22,240
+And I think as soon as it became clear that Anthropic was going to IPO, it already was becoming tough.
+
+147
+00:12:22,360 --> 00:12:26,740
+I mean, Anthropic has not nearly the infrastructure investments that OpenAI does.
+
+148
+00:12:27,100 --> 00:12:31,840
+And even for them, I think investors, now that they're public, have demonstrated worry about it.
+
+149
+00:12:32,379 --> 00:12:41,800
+For OpenAI, one thing I am hearing from some is like they are going to have to figure out a big new revenue stream at the level of coding agents.
+
+150
+00:12:41,800 --> 00:12:44,460
+Like what is going to be the next coding agent type thing?
+
+151
+00:12:44,460 --> 00:12:53,440
+I don't think that open AI has figured it out yet. Maybe it is the ad play finally, though people worry, will consumers just switch to an ad-free product?
+
+152
+00:12:54,879 --> 00:13:08,620
+Yeah, I mean, I think that there's energy around these math breakthroughs and incoming superintelligence and whatever, but that's not going to reassure the markets. That's not bringing revenue in. And yeah, I don't think people have the next big thing yet.
+
+153
+00:13:08,620 --> 00:13:35,100
+Let's talk a little bit about sort of how AI is shaping or its impact on society relative to social media. And I'll put forward a thesis. I'm curious to get your response. I think one of the most negative things about social is that it polarizes you. It says, all right, we sense you're left. We're going to show you stuff that AOC is a hero and Ted Cruz is awful. And you go further and further left and we create more and more division.
+
+154
+00:13:35,100 --> 00:13:38,740
+I find that AI is actually the opposite.
+
+155
+00:13:38,879 --> 00:13:44,100
+I find it's quite modulating that it says, have you considered this, Scott, or also keep
+
+156
+00:13:44,100 --> 00:13:45,940
+in mind or likely push back.
+
+157
+00:13:46,360 --> 00:13:51,620
+I find that one of the most positive things about AI is that I think it's to a certain
+
+158
+00:13:51,620 --> 00:13:55,440
+extent, I would describe its political viewpoint as centrist.
+
+159
+00:13:56,600 --> 00:14:01,540
+What are your thoughts on how each of these technologies might be influencing society?
+
+160
+00:14:02,200 --> 00:14:04,120
+I think that's a really interesting question.
+
+161
+00:14:04,120 --> 00:14:18,019
+I think Anthropic actually, one of their in-house political scientists, Andy Hall, did put out some research on during the midterm season about to what extent people were asking for its views and what kinds of responses it gave.
+
+162
+00:14:18,460 --> 00:14:23,279
+I mean, I totally agree with you that AI is pretty moderating.
+
+163
+00:14:23,419 --> 00:14:28,100
+It sort of has what I kind of describe as Madaglacia-style politics.
+
+164
+00:14:28,519 --> 00:14:32,519
+It's center-left, not super into identity politics, tends to be pro-market.
+
+165
+00:14:32,519 --> 00:14:42,000
+it. I do as a sort of pluralist, I worry a little bit about the effects of that, even if it is not
+
+166
+00:14:42,000 --> 00:14:48,220
+so far off from my views and I prefer it to extremism. I do worry about a world where if
+
+167
+00:14:48,220 --> 00:14:53,019
+lawmakers and voters are like are sort of turning to the same AIs for information on policy decisions
+
+168
+00:14:53,019 --> 00:14:58,840
+and like, does that preclude real debate? Does that override people's actual preferences?
+
+169
+00:14:59,420 --> 00:15:04,399
+And so I think there's a lot of value to continuing to study what these are.
+
+170
+00:15:04,399 --> 00:15:08,460
+I mean, I actually see this as one of the differences between OpenAI and Anthropic
+
+171
+00:15:08,460 --> 00:15:10,139
+and their approach to training these models.
+
+172
+00:15:10,379 --> 00:15:12,620
+As Anthropic, they have this constitution.
+
+173
+00:15:12,899 --> 00:15:13,879
+They have this in-house philosopher.
+
+174
+00:15:14,100 --> 00:15:18,860
+They have this, like, house view that there is an ideal set of morals and ethics for their
+
+175
+00:15:18,860 --> 00:15:19,540
+AI to have.
+
+176
+00:15:19,620 --> 00:15:24,800
+And sometimes Claude's judgment should even override its human users because it has a
+
+177
+00:15:24,800 --> 00:15:26,900
+better understanding of the good, right?
+
+178
+00:15:27,000 --> 00:15:28,720
+That's why they have this in-house philosopher.
+
+179
+00:15:28,840 --> 00:15:34,460
+because she has this very idealistic view, a very normative view of how morals and ethics should be.
+
+180
+00:15:34,800 --> 00:15:38,980
+Whereas I think at OpenAI, their model spec, their sort of training document,
+
+181
+00:15:39,560 --> 00:15:44,460
+says that ChatGPT should conform much more to the values of the user.
+
+182
+00:15:44,620 --> 00:15:48,460
+And so I wonder if in political questions, this is going to start showing up more as well,
+
+183
+00:15:48,519 --> 00:15:54,139
+where ChatGPT is more likely to sort of reinforce the priors that you come in with,
+
+184
+00:15:54,139 --> 00:16:01,159
+then Claude is more likely to sort of bend everybody towards what seems to be a fairly centrist view on politics.
+
+185
+00:16:07,960 --> 00:16:10,919
+This is advertiser content from Yahoo Scout.
+
+186
+00:16:11,240 --> 00:16:18,720
+So a lot of my students after graduating, for the first time, they have a budget and they're managing their own intake and outtake.
+
+187
+00:16:18,720 --> 00:16:22,100
+And I love the saying that action absorbs anxiety.
+
+188
+00:16:22,100 --> 00:16:29,100
+So let's go to Yahoo's AI-powered answer engine, Yahoo Scout, and see what it tells us about managing a budget.
+
+189
+00:16:29,240 --> 00:16:34,680
+I'm going to assume that we're making $60,000 a year and see what insight and tips it gives us.
+
+190
+00:16:35,159 --> 00:16:36,500
+One's called the envelope method.
+
+191
+00:16:36,700 --> 00:16:38,040
+One's the 50-30-20 rule.
+
+192
+00:16:38,200 --> 00:16:43,220
+Look, if you're spending more than 50% of your budget on rent, something's wrong.
+
+193
+00:16:43,279 --> 00:16:44,060
+That's too much.
+
+194
+00:16:44,480 --> 00:16:47,480
+I have links here to go to outside sources, third-party references.
+
+195
+00:16:48,040 --> 00:16:51,720
+What I love here is that it says you should take 10% or allocate 10%.
+
+196
+00:16:51,720 --> 00:16:54,600
+and more importantly, have it automatically deducted from your paycheck.
+
+197
+00:16:54,980 --> 00:16:59,300
+I'm a big believer that if money comes into your hands, it's very hard not to spend it.
+
+198
+00:16:59,340 --> 00:17:00,440
+I still have trouble at my age.
+
+199
+00:17:00,540 --> 00:17:03,139
+Let's try and figure out what the envelope method is.
+
+200
+00:17:03,200 --> 00:17:08,279
+Basically, the envelope method is a means of saying, okay, how do you turn your budget from defense to offense
+
+201
+00:17:08,279 --> 00:17:11,960
+and start figuring out where you're going to spend money and being proactive?
+
+202
+00:17:12,180 --> 00:17:13,900
+So what can you do here with Yahoo Scout?
+
+203
+00:17:13,900 --> 00:17:19,039
+You can get very simple common sense metrics for how you wrap your arms around a budget,
+
+204
+00:17:19,160 --> 00:17:20,860
+which can be intimidating for the first time.
+
+205
+00:17:20,859 --> 00:17:22,819
+and the ability to go deeper.
+
+206
+00:17:23,099 --> 00:17:24,059
+It's basic, it's easy,
+
+207
+00:17:24,199 --> 00:17:25,819
+it's very user-friendly and intuitive.
+
+208
+00:17:26,199 --> 00:17:28,339
+You can start exploring at scout.com.
+
+209
+00:17:31,919 --> 00:17:33,539
+Support for the show comes from Vanta.
+
+210
+00:17:33,819 --> 00:17:34,879
+As AI adoption grows,
+
+211
+00:17:34,979 --> 00:17:37,379
+so do your company's security risks and requirements.
+
+212
+00:17:37,679 --> 00:17:39,919
+New frameworks, audits, and vendors keep piling on
+
+213
+00:17:39,919 --> 00:17:41,699
+where your team isn't getting any bigger.
+
+214
+00:17:41,939 --> 00:17:43,779
+While most compliance tools promise automation,
+
+215
+00:17:44,000 --> 00:17:45,939
+you might end up stuck doing all the work by hand.
+
+216
+00:17:46,079 --> 00:17:47,419
+That is chasing screenshots,
+
+217
+00:17:47,740 --> 00:17:48,539
+validating controls,
+
+218
+00:17:48,539 --> 00:17:50,899
+and playing catch-up when audit season comes around again.
+
+219
+00:17:51,399 --> 00:17:52,480
+Vanta does things differently.
+
+220
+00:17:52,839 --> 00:17:55,259
+Their agentic trust platform is built to scale with you,
+
+221
+00:17:55,420 --> 00:17:56,259
+not slow you down.
+
+222
+00:17:56,500 --> 00:17:58,119
+With over 1,400 automated tests
+
+223
+00:17:58,119 --> 00:18:00,019
+across more than 400 integrations,
+
+224
+00:18:00,379 --> 00:18:01,299
+Vanta collects evidence
+
+225
+00:18:01,299 --> 00:18:03,000
+and monitors your controls year-round.
+
+226
+00:18:03,200 --> 00:18:05,559
+That can cut your auto prep by 82%.
+
+227
+00:18:05,559 --> 00:18:08,659
+Plus, you can access the Vanta agent everywhere you work,
+
+228
+00:18:08,740 --> 00:18:10,139
+whether your team is in Vanta every day
+
+229
+00:18:10,139 --> 00:18:12,379
+or living in tools like Claude or Cursor.
+
+230
+00:18:12,659 --> 00:18:15,139
+You can join the more than 16,000 fast-growing companies
+
+231
+00:18:15,139 --> 00:18:16,960
+like Ramp, Rider, and Harvey,
+
+232
+00:18:16,960 --> 00:18:19,980
+You all save time and resources while scaling quickly with Vanta.
+
+233
+00:18:20,279 --> 00:18:24,620
+Learn more at vanta.com slash prop G and get $1,000 off.
+
+234
+00:18:24,779 --> 00:18:29,840
+That's V-A-N-T-A dot com slash prop G for $1,000 off.
+
+235
+00:18:35,519 --> 00:18:39,299
+Do you think the catastrophizing around AI is overblown, underblown?
+
+236
+00:18:39,400 --> 00:18:42,539
+I mean, I go from one side to the other.
+
+237
+00:18:42,640 --> 00:18:44,940
+I think, wow, this could get so scary so fast.
+
+238
+00:18:44,940 --> 00:18:50,980
+And then I think, well, we have figured out fairly dangerous or how to manage fairly dangerous technologies in the past.
+
+239
+00:18:51,120 --> 00:18:53,200
+Where does Jasmine fall on this?
+
+240
+00:18:54,180 --> 00:18:57,820
+I think like a lot of people, it definitely swings by the day.
+
+241
+00:18:59,420 --> 00:19:00,940
+Yeah, where am I right now?
+
+242
+00:19:02,420 --> 00:19:04,320
+I've never liked the extinction talk.
+
+243
+00:19:04,420 --> 00:19:10,840
+I think that there's a way that people's brains kind of turn off when you start to talk about literal human extinction and everyone dying.
+
+244
+00:19:11,059 --> 00:19:14,360
+And I think it makes it harder to plan around.
+
+245
+00:19:14,359 --> 00:19:25,519
+And I think sometimes about like global warming debates where if you have like this intense apocalyptic doomerism, actually people find it harder to act or only turn towards very extreme actions.
+
+246
+00:19:26,000 --> 00:19:33,679
+But I do worry about AI catastrophes where, you know, millions or hundreds of thousands of people are hurt.
+
+247
+00:19:33,839 --> 00:19:37,899
+Like things like cyber attacks on city grids, I do think are like pretty worrying.
+
+248
+00:19:37,900 --> 00:19:47,200
+And yes, we've learned how to handle dangerous technologies before, but our regulatory system tends to wait for disasters before it decides how to regulate them.
+
+249
+00:19:47,360 --> 00:20:01,519
+You can argue that that's a good thing, but I think we will need to see more pain, more physical and material harm before we get any sort of policies in place around safety regulation.
+
+250
+00:20:01,519 --> 00:20:30,500
+I think that there's a lot of appetite right now, both at the state level and at the federal level, to move on AI regulation in a way that there certainly wasn't a year ago. And I'm happy to see that. And I think that, like, we should be taking cyber risk, bio risk, et cetera, very seriously. But yeah, I basically think that apocalypse is something I wish everyone would talk a little bit less about. But I do think these sort of catastrophes that would cause tons of harm are worth planning for as policy issues, just as we would plan around other novel weapons and dangerous technologies.
+
+251
+00:20:31,519 --> 00:20:48,859
+When you look at these technologies and you think, I mean, we talk about autonomous, we talk about pharmaceuticals, biotech, people use it for therapy, robots that make building houses, finally housing come down in expense.
+
+252
+00:20:48,859 --> 00:20:54,859
+is where, if you had to bet, where you think that AI is going to have the most positive impact
+
+253
+00:20:54,859 --> 00:21:00,179
+on society, like, can you think of one or two things where you think, you know, this should
+
+254
+00:21:00,179 --> 00:21:09,519
+work out really well for us? That's a good question. I think a few areas. I think a lot of
+
+255
+00:21:09,519 --> 00:21:17,899
+how well AI goes depends on how good people are at adopting AI. So if we look at cyber, for example,
+
+256
+00:21:18,300 --> 00:21:24,259
+One reason that the AI companies were slow to worry about cyber, like they weren't probably
+
+257
+00:21:24,259 --> 00:21:28,300
+as worried as they should have been, is that there's an assumption that cyber is defense
+
+258
+00:21:28,300 --> 00:21:33,640
+dominant, that actually a model should be able to secure all the code better than it
+
+259
+00:21:33,640 --> 00:21:35,519
+can cause cyber attacks.
+
+260
+00:21:35,960 --> 00:21:40,380
+And the problem with this model is that people and companies are very slow at using AI to
+
+261
+00:21:40,380 --> 00:21:43,420
+secure all their code and to like rebuild everything in an AI proof way.
+
+262
+00:21:43,640 --> 00:21:46,980
+But I think in the medium to long term, AI will be good for cybersecurity.
+
+263
+00:21:46,980 --> 00:22:00,140
+I do think that, you know, patching up our digital systems, which are full of bugs and always have been, and using these superhuman things to identify every possible lane of attack and close them will be ultimately a good thing.
+
+264
+00:22:00,200 --> 00:22:08,640
+It's just going to take a second for all governments, big companies, infrastructures to adopt the AI into rebuilding everything.
+
+265
+00:22:08,640 --> 00:22:21,400
+I'm also pretty excited at a human level about just service provision and accessibility and access, you know, like I don't think it's a terrible thing that lots of people are using chat GPT for medical advice.
+
+266
+00:22:21,400 --> 00:22:30,640
+I know it's something that really spooks people, but we all know that, you know, it takes forever to get a doctor's appointment that oftentimes doctors have like 15 minutes.
+
+267
+00:22:30,740 --> 00:22:31,259
+You're in and out.
+
+268
+00:22:31,340 --> 00:22:32,620
+You feel like they don't really know you.
+
+269
+00:22:32,619 --> 00:22:43,899
+And I don't think it's necessarily a bad thing if people are talking to a well-designed and well-tested chatbot about some medical experiences they're having.
+
+270
+00:22:44,099 --> 00:22:48,599
+And then they can bring that information into a doctor's appointment with additional contacts.
+
+271
+00:22:48,719 --> 00:22:55,979
+I was talking to also a woman a little while ago who told me that she is going through divorce court right now.
+
+272
+00:22:56,059 --> 00:22:58,619
+And she's not super high income.
+
+273
+00:22:58,619 --> 00:23:00,559
+And she knows the lawyer is really expensive.
+
+274
+00:23:00,559 --> 00:23:01,719
+She has a divorce lawyer.
+
+275
+00:23:01,720 --> 00:23:16,000
+But what she does is she talks to her AI about the documents that she's dealing with, about the contracts that she's looking at, and then comes into every meeting with her lawyer feeling much more prepared and like she can tackle it much more efficiently.
+
+276
+00:23:16,539 --> 00:23:22,559
+And so there are a bunch of ways where like people – there are all these expensive human services that maybe a super wealthy person might have access to.
+
+277
+00:23:22,559 --> 00:23:31,400
+And I actually am excited about the ability for AI to provide at least a baseline standard of service access to a lot more people at a very low cost.
+
+278
+00:23:31,720 --> 00:23:38,460
+So I would argue that GLP-1 has had a bigger impact on people's lives who use it than AI.
+
+279
+00:23:39,420 --> 00:23:41,680
+And yet AI grabs all the headlines.
+
+280
+00:23:42,420 --> 00:23:49,259
+In terms of practical effect on people's lives, where do you think AI will have the biggest impact?
+
+281
+00:23:49,360 --> 00:23:50,680
+Will it be around autonomous?
+
+282
+00:23:51,019 --> 00:23:52,579
+Will we have robots in our houses?
+
+283
+00:23:53,480 --> 00:23:59,279
+Will we be uploading everything around our health and basically have sort of these virtual doctor's visits?
+
+284
+00:23:59,279 --> 00:24:08,539
+So just on a very practical level, if you were to go five years out and think, this is how I think people will say AI is actually changing the way I go about my day.
+
+285
+00:24:09,799 --> 00:24:10,240
+Yeah.
+
+286
+00:24:10,759 --> 00:24:14,899
+I mean, first, like, I think that argument about GLP-1s is really interesting.
+
+287
+00:24:15,119 --> 00:24:24,759
+There's this Stanford study from the Digital Economy Lab that attempted to survey a bunch of users of different technologies, including GLP-1s, including AI, also including stuff like Amazon and Google Maps.
+
+288
+00:24:24,759 --> 00:24:27,700
+And it said, how much would you pay to keep this thing in your life?
+
+289
+00:24:27,700 --> 00:24:32,019
+It was like a willingness to pay or willingness to accept study.
+
+290
+00:24:32,700 --> 00:24:37,860
+And I think that for people who use GLP-1s, people would pay up to like $2,000 or something
+
+291
+00:24:37,860 --> 00:24:41,580
+like that, thousands, in order to keep the GLP-1 in their life.
+
+292
+00:24:41,700 --> 00:24:47,519
+Whereas even regular users of AI, I think the median willingness to pay was something
+
+293
+00:24:47,519 --> 00:24:48,299
+like $120.
+
+294
+00:24:48,860 --> 00:24:51,220
+And then the average was maybe $120.
+
+295
+00:24:51,519 --> 00:24:53,100
+And the median was something like $20 or $30.
+
+296
+00:24:53,500 --> 00:24:54,840
+It was very, very low.
+
+297
+00:24:54,920 --> 00:24:56,380
+It was about the same as eggs, I think.
+
+298
+00:24:56,380 --> 00:25:14,860
+But it was much lower than Google Maps or Uber or Amazon or any of these other sort of digital services, which tells you a lot about the fact that for most people, even people who use AI pretty regularly, it's not as essential to them as something like GLP-1s are or even, again, as online shopping and Uber and Google Maps are.
+
+299
+00:25:15,220 --> 00:25:16,420
+So I agree with your premise.
+
+300
+00:25:16,420 --> 00:25:27,440
+Um, I think that my sense of how AI will transform everyday life, I think that all of our digital interfaces are going to look quite different, um, is one.
+
+301
+00:25:27,800 --> 00:25:32,580
+Um, I do think that natural language is a pretty incredible interface.
+
+302
+00:25:32,580 --> 00:25:38,460
+Like, the idea of tapping around versus being able to, uh, talk or chat with something.
+
+303
+00:25:38,460 --> 00:25:45,700
+like there is a world where my iPhone, instead of having a grid of colorful apps, is simply like my
+
+304
+00:25:45,700 --> 00:25:50,819
+like phoning your assistant and you say what you want to do. It understands intuitively what you
+
+305
+00:25:50,819 --> 00:25:55,420
+mean and it uses all the apps and the interfaces and the settings in the background to accomplish
+
+306
+00:25:55,420 --> 00:26:01,000
+things. And I do think this sense of everybody has a personal assistant that deeply understands
+
+307
+00:26:01,000 --> 00:26:05,120
+them, that can access tools, that's going to access bank accounts, that can plan their life
+
+308
+00:26:05,119 --> 00:26:08,399
+and that all lives inside your phone or your headset or whatever it is.
+
+309
+00:26:08,759 --> 00:26:13,019
+I expect all digital interfaces to move much more towards natural language, personalization,
+
+310
+00:26:13,179 --> 00:26:13,819
+et cetera, et cetera.
+
+311
+00:26:14,519 --> 00:26:18,539
+I would love to see more progress in robotics in the physical world.
+
+312
+00:26:18,659 --> 00:26:22,719
+I do think that one of the reasons people are skeptical of AI is because they're skeptical
+
+313
+00:26:22,719 --> 00:26:24,199
+of digital technology broadly.
+
+314
+00:26:24,479 --> 00:26:26,919
+They want to see their physical world transformed.
+
+315
+00:26:27,079 --> 00:26:31,379
+They want fast trains and more buildings and cleaner streets.
+
+316
+00:26:31,380 --> 00:26:39,640
+And if AI gets to the point where I think on the scale of five years, we might see a lot of robotics progress, probably not on the scale of one or two.
+
+317
+00:26:39,920 --> 00:26:50,300
+But if in five to 10 years we do start to get, you know, street cleaning robots and self-driving cars and buses really, really work and you do get home cleaning robots, I think that would be really exciting for folks.
+
+318
+00:26:50,420 --> 00:27:00,540
+I think that it's notable that people who ride in Waymos do feel that they are much safer afterwards and they update in terms of how excited they are, how safe they feel in self-driving cars.
+
+319
+00:27:00,539 --> 00:27:07,000
+And to me, writing in a Waymo was like kind of a, it's kind of like using a smartphone for the first time.
+
+320
+00:27:07,079 --> 00:27:08,960
+It's kind of like using AirPods for the first time.
+
+321
+00:27:09,079 --> 00:27:10,259
+It just like feels right.
+
+322
+00:27:10,879 --> 00:27:14,819
+And I don't think there are enough experiences like that with AI right now.
+
+323
+00:27:14,899 --> 00:27:15,859
+It's not like GLPs.
+
+324
+00:27:16,039 --> 00:27:17,359
+It's not magic yet.
+
+325
+00:27:17,539 --> 00:27:21,599
+And I think physical experiences will help that, but it's going to take probably five plus years.
+
+326
+00:27:22,240 --> 00:27:26,680
+You joined Ezra Klein to discuss how data centers impact communities on the ground.
+
+327
+00:27:26,680 --> 00:27:29,420
+And you interviewed Abdul El-Sayed in August about AI.
+
+328
+00:27:30,539 --> 00:27:34,039
+Do you think, well, this is a question pregnant with a comment.
+
+329
+00:27:34,339 --> 00:27:38,000
+I worry that the Democrats are going to swing too far to over-regulating AI
+
+330
+00:27:38,000 --> 00:27:41,899
+and create a system where Republican states are open for business,
+
+331
+00:27:41,899 --> 00:27:45,139
+but Democratic states are seen as anti-business.
+
+332
+00:27:45,819 --> 00:27:49,240
+What is your sense of where the Democratic Party is with respect to AI?
+
+333
+00:27:50,519 --> 00:27:52,079
+I think that's a fair prediction.
+
+334
+00:27:53,099 --> 00:27:57,940
+One of the things I think about sometimes is for the 2028 debate stage,
+
+335
+00:27:57,940 --> 00:28:03,519
+every candidate is going to have a big AI plan. We know that Silicon Valley, that billionaires,
+
+336
+00:28:03,799 --> 00:28:09,160
+that AI, all very unpopular, like people hate. Yeah. Like basically AI is kind of the combination
+
+337
+00:28:09,160 --> 00:28:13,680
+of a bunch of cultural trends that are already emerging in American politics, distrust of elites,
+
+338
+00:28:13,820 --> 00:28:17,880
+distrust of billionaires, distrust of AI specifically in data centers, distrust of
+
+339
+00:28:17,880 --> 00:28:23,059
+Silicon Valley and tech bros and things like that. And my sense is that it's actually going
+
+340
+00:28:23,059 --> 00:28:29,000
+to look like a pretty moderate position on that debate stage to want to pause or slow down AI.
+
+341
+00:28:29,759 --> 00:28:38,440
+I think that, you know, we see 80-20 as approval ratings against AI, even among Republicans,
+
+342
+00:28:38,720 --> 00:28:43,519
+though it's sort of changing a bit. I think the vast majority, 60 to 70 percent of Republicans,
+
+343
+00:28:43,519 --> 00:28:49,740
+would want to see AI regulated much more. And among Democrats, it's especially strong. And so
+
+344
+00:28:49,740 --> 00:28:54,299
+my sense is that within the Democratic Party, when you're seeing all these risks, when people
+
+345
+00:28:54,299 --> 00:28:59,099
+are warning about jobs, when people are warning about cyber attacks, when the promised cancer
+
+346
+00:28:59,099 --> 00:29:03,420
+cures feel very, very far away for most people, when people are mad about data centers, it's going
+
+347
+00:29:03,420 --> 00:29:12,660
+to be very hard for a Democrat to make the case for continuing AI progress, because I don't think
+
+348
+00:29:12,660 --> 00:29:16,620
+that people are feeling enough of a benefit in their everyday lives. I mean, one of the things
+
+349
+00:29:16,619 --> 00:29:19,819
+that was interesting to me when I was doing my data center reporting and I was talking to a bunch
+
+350
+00:29:19,819 --> 00:29:24,799
+of normal folks out in the Midwest, people who definitely don't work in technology, was that
+
+351
+00:29:24,799 --> 00:29:28,779
+people, it wasn't necessarily even that people hated AI. It was that they found it useless.
+
+352
+00:29:29,339 --> 00:29:33,519
+They'd just be like, oh, it's kind of like better Google. I mean, it's not essential. Maybe it makes
+
+353
+00:29:33,519 --> 00:29:37,799
+some memes. It's not like a huge deal to them. And so I think when you sort of pose these like
+
+354
+00:29:37,799 --> 00:29:43,259
+huge risks of extinction or job loss or whatever against these marginal, everyday, mundane kind of
+
+355
+00:29:43,259 --> 00:29:48,779
+benefits. People want policymakers to act. And I do think that there's not a lot of,
+
+356
+00:29:49,879 --> 00:29:53,299
+yeah, I think that where the Democratic Party's at, it's already moving in a more economically
+
+357
+00:29:53,299 --> 00:29:59,379
+populist direction. Not sure that standing up for the billionaires is going to get any votes.
+
+358
+00:29:59,879 --> 00:30:04,279
+So yeah, I think I worry a little bit about throwing the baby out with the bathwater,
+
+359
+00:30:04,379 --> 00:30:08,799
+but at the same time, AI is currently less regulated than, you know, food service, than
+
+360
+00:30:08,799 --> 00:30:12,599
+pharmaceuticals. And so I think we do need more regulation.
+
+361
+00:30:13,980 --> 00:30:18,899
+Derek Thompson is worried about AI's impact on kids' ability to develop their own critical
+
+362
+00:30:18,899 --> 00:30:25,639
+thinking. If and when you have kids, how would you let them interface or not with AI? And what
+
+363
+00:30:25,639 --> 00:30:34,960
+fears do you have around education and AI? I think it's probably right for parents to
+
+364
+00:30:34,960 --> 00:30:42,279
+avoid, minimize how much their kids interface with AI, especially unsupervised, until they're
+
+365
+00:30:42,279 --> 00:30:50,059
+teenagers and maybe older, but probably until they're teenagers. It's certainly true that
+
+366
+00:30:50,059 --> 00:30:55,059
+I had this conversation with a Berkeley sophomore a couple of years ago that I still think about
+
+367
+00:30:55,059 --> 00:30:59,799
+where I was at a conference and I ran into a sophomore at Berkeley and he told me,
+
+368
+00:30:59,799 --> 00:31:05,299
+oh, I really like your writing. I'm such a big fan. And I was like, oh, do you write too? Are
+
+369
+00:31:05,299 --> 00:31:10,919
+you also thinking of going into journalism? And he said, no, I don't write. I used to want to be
+
+370
+00:31:10,919 --> 00:31:15,480
+a writer, but then, you know, AI came along. And so there was no really, there's no need to learn
+
+371
+00:31:15,480 --> 00:31:20,859
+how to write anymore. And you're so lucky because you learned to write before ChatGVT. And I thought
+
+372
+00:31:20,859 --> 00:31:26,339
+that this was really shocking as a mindset to have. But I think there is a way where,
+
+373
+00:31:26,339 --> 00:31:31,339
+because this technology can do your job better than you
+
+374
+00:31:31,339 --> 00:31:32,740
+if you are a young person.
+
+375
+00:31:32,859 --> 00:31:34,279
+Like if you are 12 years old,
+
+376
+00:31:34,579 --> 00:31:36,240
+yes, AI is better at math, better at writing,
+
+377
+00:31:36,379 --> 00:31:37,740
+better at basically everything else than you.
+
+378
+00:31:37,959 --> 00:31:40,159
+And I think it really affects people's motivational structure
+
+379
+00:31:40,159 --> 00:31:41,379
+to have the easy way out.
+
+380
+00:31:42,019 --> 00:31:43,559
+Yes, it's true that in theory,
+
+381
+00:31:43,559 --> 00:31:45,740
+you could get a personalized super tutor
+
+382
+00:31:45,740 --> 00:31:48,019
+that where AI is actually helping quiz you
+
+383
+00:31:48,019 --> 00:31:49,220
+and strengthen your mastery.
+
+384
+00:31:49,779 --> 00:31:52,159
+I think maybe that can happen in supervised environments,
+
+385
+00:31:52,159 --> 00:31:53,480
+but I don't know.
+
+386
+00:31:53,559 --> 00:31:54,359
+I think that it's important
+
+387
+00:31:54,359 --> 00:32:00,159
+that people develop cognitive skills and not take the easy way out. I mean, one thing that I find
+
+388
+00:32:00,159 --> 00:32:04,859
+important about the, say, reading and writing conversation is sometimes I'll talk to people
+
+389
+00:32:04,859 --> 00:32:09,379
+and they say, oh, it's OK if, you know, people can't read and write. It's fine if they just
+
+390
+00:32:09,379 --> 00:32:14,179
+focus on their physical skills and relational social skills. And maybe we don't need,
+
+391
+00:32:14,379 --> 00:32:17,500
+it'll be like doing mental math. Like maybe you don't need to learn to read and write in the
+
+392
+00:32:17,500 --> 00:32:23,359
+future. But I'm like, also, we live in a democracy where people's ability to vote on ballots is
+
+393
+00:32:23,359 --> 00:32:28,779
+premised on their ability to read a proposal and to think critically about what that means and then
+
+394
+00:32:28,779 --> 00:32:33,079
+to form a judgment. And so there are a lot of parts of our society that start to fall apart if people
+
+395
+00:32:33,079 --> 00:32:37,139
+don't develop reading and writing skills separate from whether they have economic value. And so,
+
+396
+00:32:37,519 --> 00:32:42,699
+yeah, if I was a parent, I'd be pretty worried about skill development. One other thing I tell
+
+397
+00:32:42,699 --> 00:32:48,799
+college students sometimes is, you know, if you don't want to just use Claude to like code all
+
+398
+00:32:48,799 --> 00:32:53,919
+your stuff. Because if you're relying so much on AI that you are basically a human wrapper around
+
+399
+00:32:53,919 --> 00:32:58,000
+the AI, you're kind of like a meat robot, just like spitting out exactly what the AI says,
+
+400
+00:32:58,119 --> 00:33:02,960
+you have no comparative advantage either. Like why would somebody hire a 22 year old who's just
+
+401
+00:33:02,960 --> 00:33:08,019
+copy pasting clot outputs when they could just, you know, use the clot API. And so I think it's
+
+402
+00:33:08,019 --> 00:33:14,659
+also really important that parents think about developing capacities and skills that AI doesn't
+
+403
+00:33:14,659 --> 00:33:18,500
+have because you just, yes, you should learn how to use AI in your life. And maybe that's the thing
+
+404
+00:33:18,500 --> 00:33:22,660
+when you're a bit older, but otherwise you will just be a rapper on Claude.
+
+405
+00:33:23,819 --> 00:33:30,000
+There appears to be a sentiment, and it seems to be dampening among certain tech leaders
+
+406
+00:33:30,000 --> 00:33:35,380
+of this kind of what I'll call greater man theory, that Jensen Huang is so central to
+
+407
+00:33:35,380 --> 00:33:40,859
+AI and AI is so central to the economy that we should afford Jensen a certain amount of
+
+408
+00:33:40,859 --> 00:33:43,779
+grace or leniency we wouldn't typically afford other CEOs.
+
+409
+00:33:44,279 --> 00:33:47,880
+What are your thoughts on this notion of the tech greater man theory?
+
+410
+00:33:48,500 --> 00:34:06,720
+Yeah, I was actually recently rereading Paul Graham, Y Combinator founder and sort of legendary venture capitalist. He wrote this essay called Founder Mode a few years ago. I think he was talking about Airbnb's Brian Chesky. And he was saying their companies can either be run by managers or founders.
+
+411
+00:34:06,720 --> 00:34:17,199
+And the most important thing in Silicon Valley or something that's been put on a pedestal for ages is the founder CEO, someone like Mark Zuckerberg, who maybe starts a company when they're 20, and they hold on to it the entire time.
+
+412
+00:34:17,199 --> 00:34:19,099
+And they don't replace themselves with a bureaucrat.
+
+413
+00:34:19,099 --> 00:34:24,219
+they don't build a structure where they have a succession plan and they have a sort of normal
+
+414
+00:34:24,219 --> 00:34:28,699
+managerial structure because there's a sense that these founders are so special that they have such
+
+415
+00:34:28,699 --> 00:34:32,839
+a singular vision and an ability to motivate that comes from being the originator of the idea
+
+416
+00:34:32,839 --> 00:34:39,059
+that they are irreplaceable and that companies will suffer more if they try to bring in the
+
+417
+00:34:39,059 --> 00:34:48,099
+adults in the room. And I really saw this mindset two times in the past few years. One was sort of
+
+418
+00:34:48,099 --> 00:34:51,739
+the tech rights turned towards Donald Trump. There's this really interesting essay that
+
+419
+00:34:51,739 --> 00:34:55,799
+Shyam Sankar, the CTO of Palantir, wrote for Pirate Wires, where he says,
+
+420
+00:34:56,159 --> 00:35:00,199
+the reason that we on the tech rights support Trump is because Trump was a founder. He didn't
+
+421
+00:35:00,199 --> 00:35:04,400
+listen to the establishment of the Republican Party. He remade it in his image. He doesn't
+
+422
+00:35:04,400 --> 00:35:09,219
+go through gatekeepers. He speaks directly to the public on social media. And I think that a lot of
+
+423
+00:35:09,219 --> 00:35:15,519
+folks in the tech right who I talked to at the time in 2024, 2025, they saw Trump as sort of a
+
+424
+00:35:15,519 --> 00:35:20,139
+founder-like figure who is singular, who is a visionary, who doesn't care about rules in the
+
+425
+00:35:20,139 --> 00:35:24,739
+establishment. And I think that they are applying that same mindset to Jensen Huang and thinking,
+
+426
+00:35:25,119 --> 00:35:29,340
+man, it's actually maybe a good thing that this guy doesn't have a succession plan and has 60
+
+427
+00:35:29,340 --> 00:35:36,239
+direct reports because that means that he cares so much about his own product. And they see him
+
+428
+00:35:36,239 --> 00:35:41,360
+as irreplaceable. And this is one of the other big things that I argued with people about was,
+
+429
+00:35:41,360 --> 00:35:48,559
+I think folks in Washington see institutions as inherently the individuals are fungible, the institutions are not.
+
+430
+00:35:48,800 --> 00:35:55,420
+Like even with president, the United States president, arguably the most powerful man on earth every four years or woman in the future, hopefully.
+
+431
+00:35:56,039 --> 00:35:59,120
+That person still gets swapped out every four or eight years.
+
+432
+00:35:59,280 --> 00:36:05,220
+And the institution of the United States is expected to survive that despite the leader churning in and out.
+
+433
+00:36:05,220 --> 00:36:11,120
+And I think there's not that expectation with companies where founder led companies are tied so closely to the singular figure at the top.
+
+434
+00:36:11,360 --> 00:36:13,900
+that many companies do die when the founder leaves.
+
+435
+00:36:14,440 --> 00:36:18,180
+And there is a belief that only Jensen can run NVIDIA,
+
+436
+00:36:18,519 --> 00:36:20,740
+which is how he built the company.
+
+437
+00:36:21,019 --> 00:36:22,380
+I think that in Silicon Valley,
+
+438
+00:36:22,380 --> 00:36:24,579
+that makes people willing to disregard
+
+439
+00:36:24,579 --> 00:36:26,460
+some of the national security concerns
+
+440
+00:36:26,460 --> 00:36:29,579
+and make light of the very real issues
+
+441
+00:36:29,579 --> 00:36:31,260
+like can you lie to a member of Congress?
+
+442
+00:36:31,460 --> 00:36:34,140
+And I think Washington feels baffled at the idea
+
+443
+00:36:34,140 --> 00:36:35,880
+that nobody else can run this company
+
+444
+00:36:35,880 --> 00:36:38,079
+because shouldn't all great institutions
+
+445
+00:36:38,079 --> 00:36:39,840
+be able to sustain a change in leadership?
+
+446
+00:36:40,740 --> 00:36:41,720
+Where do you land?
+
+447
+00:36:42,460 --> 00:36:43,039
+Where do I land?
+
+448
+00:36:45,140 --> 00:36:49,660
+I think that great companies can be run by people who are not the founder.
+
+449
+00:36:50,519 --> 00:36:52,860
+You know, Google and Microsoft are no longer run by their founders.
+
+450
+00:36:53,019 --> 00:36:53,519
+Apple is not.
+
+451
+00:36:53,600 --> 00:36:55,960
+All of these are incredibly profitable and successful companies.
+
+452
+00:36:56,300 --> 00:37:03,400
+But NVIDIA specifically, I do think it's possible that Jensen is the only person who can run it because he made it that way, right?
+
+453
+00:37:03,440 --> 00:37:05,380
+He was concentrating power in his own company.
+
+454
+00:37:05,380 --> 00:37:08,940
+He designed a corporate structure so that he could never be booted from it.
+
+455
+00:37:08,940 --> 00:37:12,420
+And I still think you should be held accountable. I don't think that means you get to be above the
+
+456
+00:37:12,420 --> 00:37:15,960
+law just because you designed your company in such a way that it'll fall apart if you leave.
+
+457
+00:37:16,559 --> 00:37:22,179
+But I do think it is a word of warning to people. If I was sitting on a corporate board,
+
+458
+00:37:22,240 --> 00:37:26,519
+if I was an investor, I would want to see a succession plan. No matter how smart a founder
+
+459
+00:37:26,519 --> 00:37:31,260
+was, like they could get, you know, hit by a bus one day. Like you need to have a structure that
+
+460
+00:37:31,260 --> 00:37:36,800
+allows for succession. And I think that Jensen thought he was bulletproof and he never built
+
+461
+00:37:36,800 --> 00:37:44,780
+that. I think Mark Zuckerberg, he has organized Meta in many ways similarly around himself and
+
+462
+00:37:44,780 --> 00:37:50,400
+his own control of the company. But this is just like an ego-driven thing for them. They want it
+
+463
+00:37:50,400 --> 00:37:55,080
+because of course they do, but everybody else, the employees, the investors should desire a
+
+464
+00:37:55,080 --> 00:37:58,460
+different system. And I think that the other big tech companies prove that it's certainly possible.
+
+465
+00:37:59,220 --> 00:38:03,920
+How long have you lived in San Francisco? I've been in and around the Bay Area for about 10
+
+466
+00:38:03,920 --> 00:38:09,360
+years. I've lived in SF continuously for the last five, but I went to school in the Bay and I've
+
+467
+00:38:09,360 --> 00:38:15,240
+been in and out. Do you sense any sort of vibe shift? I lived in, I'm much older than you. I
+
+468
+00:38:15,240 --> 00:38:20,639
+lived in San Francisco kind of through the initial dot-com heyday. I got out of business school in
+
+469
+00:38:20,639 --> 00:38:26,300
+92 and lived there until 2000. So I don't really have a feel for it there. Do you sense in the last
+
+470
+00:38:26,300 --> 00:38:33,180
+decade or so a shift? And if so, what is that shift? Yeah. It's been interesting. So one of
+
+471
+00:38:33,179 --> 00:38:39,319
+the big ones is that it does feel like a much less optimistic place than it did when I got here. And
+
+472
+00:38:39,319 --> 00:38:46,019
+maybe it's because I got to Silicon Valley going to Stanford as an undergrad and everyone's
+
+473
+00:38:46,019 --> 00:38:51,119
+idealistic when they're, you know, 18. So it could be that too. But at that time, I think people were
+
+474
+00:38:51,119 --> 00:38:56,699
+excited to start companies. I was not planning on getting involved with tech or Silicon Valley at
+
+475
+00:38:56,699 --> 00:39:01,119
+all. But actually the thing that drew me to it over going to law school or whatever else I was
+
+476
+00:39:01,119 --> 00:39:08,119
+going to do was I thought it was an exciting idea that someone with a big idea could change the
+
+477
+00:39:08,119 --> 00:39:12,779
+world, even if they didn't have to like climb a big ladder to do it. And, you know, the changing
+
+478
+00:39:12,779 --> 00:39:17,500
+the world plans obviously didn't work like a lot of the time, but sometimes they did. And I thought
+
+479
+00:39:17,500 --> 00:39:21,359
+it was nice that people were optimists when in political circles and academic circles, people
+
+480
+00:39:21,359 --> 00:39:25,359
+tend to be very, very scarcity minded and pessimistic. And the biggest shift that I've
+
+481
+00:39:25,359 --> 00:39:30,339
+seen with AI is that so much of Silicon Valley and the CEOs have just turned so pessimistic about
+
+482
+00:39:30,340 --> 00:39:36,519
+humans. You know, Silicon Valley used to prize this idea of agency that a person who is smart
+
+483
+00:39:36,519 --> 00:39:41,500
+enough, who has had enough drive could change the world. And now I think that the idea of creating
+
+484
+00:39:41,500 --> 00:39:46,160
+a super intelligence that is supposedly, you know, smarter and more powerful than you are
+
+485
+00:39:46,160 --> 00:39:51,640
+has given these employees and founders a sense that even they don't have control. Like we have
+
+486
+00:39:51,640 --> 00:39:55,300
+to build the AI, not because we think it's necessarily even a good thing, but because we
+
+487
+00:39:55,300 --> 00:39:59,460
+feel that we don't have any other choice. That's what's so confusing to me sometimes talking to
+
+488
+00:39:59,460 --> 00:40:04,099
+these AI researchers, whether at Anthropic or elsewhere, when you ask them, like, why are you
+
+489
+00:40:04,099 --> 00:40:08,559
+building something that you think is more likely in some cases to be good for the world than bad?
+
+490
+00:40:08,720 --> 00:40:12,519
+Like, I'm not bad for the world than good. You know, even if I don't share that belief,
+
+491
+00:40:12,639 --> 00:40:17,059
+some people work at these companies do think it's more likely to be bad. And I say, why don't you
+
+492
+00:40:17,059 --> 00:40:22,679
+either stop working on it or like try harder to change the trajectory of your technology in a good
+
+493
+00:40:22,679 --> 00:40:28,220
+direction and to build something more helpful. And they feel powerless in the face of this thing.
+
+494
+00:40:28,219 --> 00:40:35,919
+And so I think that powerlessness is something that is new to AI culture and the way that AI culture has transformed Silicon Valley.
+
+495
+00:40:36,359 --> 00:40:42,259
+This idea that you don't have control over your own technologies, it might not even be a good thing for the world.
+
+496
+00:40:42,379 --> 00:40:51,879
+And it's even affecting like the sort of idealistic young founders where people are like, I don't want to create a software company anymore because Anthropik or OpenAI is going to eat my lunch.
+
+497
+00:40:51,959 --> 00:40:53,779
+They're just going to automate all the code.
+
+498
+00:40:53,780 --> 00:40:59,720
+And so I kind of missed those idealistic days, I think, even though at the time it was a little bit annoying sometimes.
+
+499
+00:41:23,780 --> 00:41:28,320
+directly in the app before you need it and can even use ATMs to avoid those unnecessary fees.
+
+500
+00:41:28,680 --> 00:41:32,800
+With Revolut, there's no foreign exchange fees during the week within your plan limits and on
+
+501
+00:41:32,800 --> 00:41:36,900
+weekends they're minimal, which makes everyday spending feel straightforward without all the
+
+502
+00:41:36,900 --> 00:41:41,540
+added fees. Revolut allows you to focus solely on immersing yourself on vacation instead of
+
+503
+00:41:41,540 --> 00:41:45,780
+worrying about hidden costs and it stops you from the sinking feeling of seeing your bank statement
+
+504
+00:41:45,780 --> 00:41:50,820
+after a big trip. And sending money to your loved ones has never been easier. Revolut allows you to
+
+505
+00:41:50,820 --> 00:41:55,280
+send money to friends or family in over 140 countries around the world. And for the founders
+
+506
+00:41:55,280 --> 00:41:59,140
+and operators listening, the Revolut business product offers the same borderless efficiency
+
+507
+00:41:59,140 --> 00:42:04,059
+to help you scale, pay international vendors, and manage global spend control with low FX rates.
+
+508
+00:42:04,320 --> 00:42:08,760
+Right now, they're offering users a $40 sign-up bonus if you join at Revolut.com
+
+509
+00:42:08,760 --> 00:42:12,600
+slash Scott and wait for the QR code for your $40 sign-up bonus.
+
+510
+00:42:12,600 --> 00:42:16,000
+You can scan the QR code on screen to get Revolut now.
+
+511
+00:42:16,000 --> 00:42:21,960
+Support for the show comes from Glean.
+
+512
+00:42:22,219 --> 00:42:24,280
+There's obviously a lot of hype around AI
+
+513
+00:42:24,280 --> 00:42:25,639
+and what it can do for your workflow,
+
+514
+00:42:25,940 --> 00:42:28,539
+but AI needs more than a capable model to do useful work.
+
+515
+00:42:28,840 --> 00:42:30,780
+It needs context about how your business runs
+
+516
+00:42:30,780 --> 00:42:32,059
+and what your business needs.
+
+517
+00:42:32,480 --> 00:42:33,699
+Glean can bridge that gap.
+
+518
+00:42:34,000 --> 00:42:35,179
+Glean connects enterprise knowledge,
+
+519
+00:42:35,280 --> 00:42:37,159
+people, decisions, and workflows across systems.
+
+520
+00:42:37,440 --> 00:42:39,699
+Employees and AI agents get the context they need
+
+521
+00:42:39,699 --> 00:42:41,260
+to move their most important work forward
+
+522
+00:42:41,260 --> 00:42:43,559
+while preserving your company's existing permissions
+
+523
+00:42:43,559 --> 00:42:44,739
+and security boundaries.
+
+524
+00:42:44,739 --> 00:42:55,599
+And with access to more than 40 open and frontier models, Glean roots tasks based on performance and costs so you can take advantage of better models as they emerge without locking your business into one provider.
+
+525
+00:42:55,979 --> 00:43:01,519
+The result? Every employee can do their best work with powerful AI support without having to babysit every action.
+
+526
+00:43:01,719 --> 00:43:04,939
+That means teams can spend less time organizing and more time optimizing.
+
+527
+00:43:05,399 --> 00:43:07,819
+Glean, the context platform for enterprise AI.
+
+528
+00:43:08,239 --> 00:43:12,879
+Visit glean.com slash propg to unlock an exclusive offer just for listeners of PropG.
+
+529
+00:43:12,880 --> 00:43:16,079
+That's G-L-E-A-N dot com slash Prop G.
+
+530
+00:43:16,280 --> 00:43:17,280
+Terms and conditions apply.
+
+531
+00:43:42,880 --> 00:43:48,160
+words. If you work in marketing, this can happen with ads. You optimize for the numbers that look
+
+532
+00:43:48,160 --> 00:43:52,900
+great, impressions, reach, and reactions. But when they don't show revenue, well, that can turn into
+
+533
+00:43:52,900 --> 00:43:59,019
+an unfund conversation with the CFO. LinkedIn has a word for that, bull spend. Reach the right
+
+534
+00:43:59,019 --> 00:44:04,380
+buyers with LinkedIn ads and invest in what looks good to your CFO. According to the 2026 Dream Data
+
+535
+00:44:04,380 --> 00:44:11,140
+Benchmark Report, LinkedIn ads generated the highest ROAS of all major ad networks. It's 121%.
+
+536
+00:44:11,139 --> 00:44:13,440
+You can target by company, industry, job title, and more.
+
+537
+00:44:14,079 --> 00:44:15,719
+It's time to cut the bull spend.
+
+538
+00:44:16,159 --> 00:44:18,659
+Advertise on LinkedIn, the network that works for you.
+
+539
+00:44:19,179 --> 00:44:23,900
+Spend $250 on your first campaign on LinkedIn ads and get a $250 credit for the next one.
+
+540
+00:44:24,119 --> 00:44:26,339
+Just go to linkedin.com slash Scott.
+
+541
+00:44:26,759 --> 00:44:28,920
+That's linkedin.com slash Scott.
+
+542
+00:44:29,259 --> 00:44:30,379
+Terms and conditions apply.
+
+543
+00:44:30,380 --> 00:44:41,519
+so i'll ask you a question and you can say i don't know and we'll move on to i want to talk
+
+544
+00:44:41,519 --> 00:44:46,539
+a little bit about substack versus the new york times but you're at the helm of the bobsled you
+
+545
+00:44:46,539 --> 00:44:51,640
+see a lot of trends before they kind of emerge do you have any predictions we are each year our
+
+546
+00:44:51,640 --> 00:44:56,860
+most popular piece of content as we do a predictions 2027 and we don't predict to be
+
+547
+00:44:56,860 --> 00:45:02,280
+write, we predict to catalyze a conversation and we get them wrong all the time. Are you comfortable
+
+548
+00:45:02,280 --> 00:45:08,559
+making any predictions about any companies or trends in AI for 27? I have three predictions
+
+549
+00:45:08,559 --> 00:45:13,019
+because I've been thinking about this just for other, you know, ending year is always a good
+
+550
+00:45:13,019 --> 00:45:17,539
+time. I always make a little ins and outs list. I don't know how directly they are about AI, but
+
+551
+00:45:17,539 --> 00:45:25,200
+they're all tech kind of related. They're cultural as well. One is I think that prepping is going to
+
+552
+00:45:25,199 --> 00:45:31,299
+come back. I think that people are worried and scared about what's going to happen. Young people
+
+553
+00:45:31,299 --> 00:45:37,419
+are super anxious. This stuff about are banks safe, cyber attacks, whatever. I think people
+
+554
+00:45:37,419 --> 00:45:42,599
+are going to start creating stashes of like cash, physical cash and hiding it under their mattresses
+
+555
+00:45:42,599 --> 00:45:47,599
+again and figuring out like, should we communicate with the radio? What happens with the internet
+
+556
+00:45:47,599 --> 00:45:51,219
+goes down? Again, it will be a subculture, but I think it's going to be a growing subculture,
+
+557
+00:45:51,339 --> 00:45:55,179
+even for normal people who can't afford to build a bunker is what am I going to do if the
+
+558
+00:45:55,179 --> 00:45:59,079
+grid goes down and the power goes out and I lose access to my bank and I lose access to my phone.
+
+559
+00:45:59,639 --> 00:46:04,139
+So that's one little thing. Kind of inspired because I saw this VC firm Lux that's been
+
+560
+00:46:04,139 --> 00:46:07,539
+giving out prepper go bags and some of the AI people are starting to prep too,
+
+561
+00:46:08,579 --> 00:46:14,819
+including bunkers when they can afford them. Another one is, I don't know if in London,
+
+562
+00:46:14,819 --> 00:46:18,119
+you guys are also seeing the bathhouse trend, like the saunas. Are people doing that?
+
+563
+00:46:19,139 --> 00:46:23,739
+My son does it at university. Yes. So in San Francisco and New York,
+
+564
+00:46:23,739 --> 00:46:29,279
+I know bathhouses have become a super big thing over the last few years. And my theory for why it
+
+565
+00:46:29,279 --> 00:46:35,799
+is, is that they are social and you also can't use your phone. And I think that phone-free social
+
+566
+00:46:35,799 --> 00:46:39,859
+experiences are going to become more popular. Like you're seeing the pouches at concerts,
+
+567
+00:46:40,379 --> 00:46:43,319
+because again, there's a collective action problem where if other people have their phone,
+
+568
+00:46:43,399 --> 00:46:46,799
+you want to have your phone. But if you go somewhere like a bathhouse where you literally
+
+569
+00:46:46,799 --> 00:46:51,879
+cannot bring your phone in because the institution forbids it, people have a lot better of a social
+
+570
+00:46:51,880 --> 00:46:55,860
+experience. And I think that's why one of the reasons, in addition to wellness trends, that a
+
+571
+00:46:55,860 --> 00:46:59,519
+lot of young people are going to the bathhouse socially, which is something that I've observed
+
+572
+00:46:59,519 --> 00:47:04,420
+in San Francisco and New York. No alcohol, no phone, just like you and your friends and like
+
+573
+00:47:04,420 --> 00:47:09,240
+the Russian sauna. And then my final one is I do think we're going to start seeing some of the
+
+574
+00:47:09,240 --> 00:47:14,440
+labor market impacts on new grad hiring. And we've started to see little whispers of it. And
+
+575
+00:47:14,440 --> 00:47:19,559
+there's a lot of skepticism around, you know, how serious is that? Is it because of other causes?
+
+576
+00:47:19,559 --> 00:47:24,880
+I think that there are real reasons to believe that specifically for new grads and white-collar
+
+577
+00:47:24,880 --> 00:47:27,799
+jobs, the job market is going to look pretty tough.
+
+578
+00:47:28,099 --> 00:47:32,699
+And that's a combination of reasons from applications have been ruined to at the most
+
+579
+00:47:32,699 --> 00:47:35,119
+AI-forward firms, they are not hiring junior people anymore.
+
+580
+00:47:35,279 --> 00:47:37,940
+I started to see it when I worked in tech, and it's continuing to be true.
+
+581
+00:47:38,659 --> 00:47:43,039
+I love those, by the way, especially the IRL sauna or bathhouse thing.
+
+582
+00:47:44,659 --> 00:47:48,440
+You work at, is it true, so you still have your Substack and you work at the New York
+
+583
+00:47:48,440 --> 00:47:52,980
+Times as an opinion writer. Is that correct? I can't publish on my Substack anymore and I don't
+
+584
+00:47:52,980 --> 00:47:57,059
+collect any paid subscriptions, but, you know, I have an account there and I can publish notes
+
+585
+00:47:57,059 --> 00:48:01,240
+like the social media part. So given that, even though you're not doing it, quote unquote,
+
+586
+00:48:01,340 --> 00:48:06,659
+concurrently, compare and contrast what it's like to work for what is arguably one of the most
+
+587
+00:48:06,659 --> 00:48:12,400
+venerable or prestigious old media companies and what you were doing on Substack. If someone came
+
+588
+00:48:12,400 --> 00:48:17,079
+to you, granted, very few people get the opportunity to work for the New York Times. I think it's hard
+
+589
+00:48:17,079 --> 00:48:18,380
+to resist that seat.
+
+590
+00:48:19,039 --> 00:48:22,480
+You know, it's like if you're called to play shortstop for the Yankees, you just take the
+
+591
+00:48:22,480 --> 00:48:22,759
+call.
+
+592
+00:48:23,559 --> 00:48:28,039
+So I think being an opinion writer for the New York Times is just, you know, that brand
+
+593
+00:48:28,039 --> 00:48:30,199
+is on your forehead for the rest of your life and it's a good brand.
+
+594
+00:48:31,199 --> 00:48:37,360
+But talk about the difference in terms of economics, what you liked about Substack.
+
+595
+00:48:38,500 --> 00:48:43,460
+And I mean, they're just, they're two ends of the same string, I guess.
+
+596
+00:48:43,460 --> 00:48:49,179
+But compare and contrast trying to have influence on Substack versus doing it at the New York Times.
+
+597
+00:48:50,139 --> 00:48:53,720
+Yeah, I actually did find it a hard decision to take the job, actually.
+
+598
+00:48:54,400 --> 00:48:57,760
+So I think that is probably kind of an old new media differences.
+
+599
+00:48:58,360 --> 00:49:00,119
+Why? Why was it hard to make that decision?
+
+600
+00:49:00,240 --> 00:49:03,519
+I really enjoyed – I mean, you're building a new media brand.
+
+601
+00:49:03,900 --> 00:49:06,440
+You've had your sort of institutional credibility built up.
+
+602
+00:49:06,679 --> 00:49:10,579
+But I'm pretty bullish on the creator economy and new media.
+
+603
+00:49:10,579 --> 00:49:17,460
+I was, my sub stack was growing. I was able to influence sort of big conversations and
+
+604
+00:49:17,460 --> 00:49:22,840
+be on podcasts like, you know, Derek's show or Ezra's show, even without having institutional
+
+605
+00:49:22,840 --> 00:49:29,340
+backing. I was on a path to make as much money as I would probably make. Of course, at the beginning,
+
+606
+00:49:29,340 --> 00:49:34,019
+I'm barely making any money as a freelancer, but there are opportunities and strategies to
+
+607
+00:49:34,019 --> 00:49:38,279
+build income streams. And I kind of saw the light. And then the biggest thing for me was just that I
+
+608
+00:49:38,280 --> 00:49:42,540
+love the freedom of it. I think that one thing that's really special and probably the thing that
+
+609
+00:49:42,540 --> 00:49:48,560
+I'm saddest to lose going into the more institutional perch is that I could really
+
+610
+00:49:48,560 --> 00:49:54,519
+bet on myself as a sub-sacker. So I did this data center reporting trip that was probably my most
+
+611
+00:49:54,519 --> 00:49:58,640
+influential independent piece where I spent two weeks in Michigan and Wisconsin driving around to
+
+612
+00:49:58,640 --> 00:50:02,940
+towns where people were building data centers. I interviewed politicians. I interviewed local
+
+613
+00:50:02,940 --> 00:50:08,659
+government officials. I interviewed activists and normal people and then did like a big 7,000
+
+614
+00:50:08,659 --> 00:50:12,940
+word sub stack essay that sort of led to the Ezra Klein show appearance and some other things.
+
+615
+00:50:13,500 --> 00:50:20,019
+And that essay, I would never have gotten the ability to do if I was a staff writer,
+
+616
+00:50:20,099 --> 00:50:24,980
+because no editor would take someone who had less than two years of journalism experience and say,
+
+617
+00:50:25,119 --> 00:50:30,579
+you go off with like a 15K budget and two months to just do this one gigantic project,
+
+618
+00:50:30,579 --> 00:50:31,599
+because they wouldn't believe me.
+
+619
+00:50:31,679 --> 00:50:33,759
+They would say, that sounds like a bad use of your time.
+
+620
+00:50:33,840 --> 00:50:35,699
+You could write like four or five stories in that time.
+
+621
+00:50:36,000 --> 00:50:37,940
+Why spend two months just doing one thing?
+
+622
+00:50:38,139 --> 00:50:39,659
+But like, I really had the conviction
+
+623
+00:50:39,659 --> 00:50:40,739
+that this was really important,
+
+624
+00:50:40,880 --> 00:50:42,719
+that it was going to be better
+
+625
+00:50:42,719 --> 00:50:44,719
+than all the other things I had read about data centers
+
+626
+00:50:44,719 --> 00:50:45,679
+because I was just gonna do
+
+627
+00:50:45,679 --> 00:50:47,139
+the most ambitious version of the thing.
+
+628
+00:50:47,559 --> 00:50:48,920
+And so I didn't have to ask permission
+
+629
+00:50:48,920 --> 00:50:50,299
+in order to sort of bet on myself
+
+630
+00:50:50,299 --> 00:50:51,980
+and bet on the vision I had for this essay.
+
+631
+00:50:52,079 --> 00:50:53,059
+And it really paid off.
+
+632
+00:50:53,599 --> 00:50:55,340
+And there are a few different stories like that
+
+633
+00:50:55,340 --> 00:50:58,219
+where I think that I was able to take the time
+
+634
+00:50:58,219 --> 00:51:04,000
+as a freelancer who didn't have deadlines or a boss to do much more ambitious stories than I
+
+635
+00:51:04,000 --> 00:51:07,219
+would have been assigned at a big paper, particularly as someone who didn't have
+
+636
+00:51:07,219 --> 00:51:12,219
+a ton of experience and therefore a track record to point to. But in a way, I think that the subsec
+
+637
+00:51:12,219 --> 00:51:19,480
+built the portfolio that then allowed institutions to say, oh, this seems like somebody who can be
+
+638
+00:51:19,480 --> 00:51:23,079
+trusted to do big stories. And I think that without my subsec, I would never, you know,
+
+639
+00:51:23,119 --> 00:51:27,919
+have gotten a job offer at the New York Times. I had, again, no formal journalism training.
+
+640
+00:51:28,219 --> 00:51:35,859
+I think that they showed up because they thought that my sub-stack demonstrated independent judgment and ability to execute ambitious stories.
+
+641
+00:51:36,059 --> 00:51:37,459
+And so to me, they're very complimentary.
+
+642
+00:51:37,639 --> 00:51:38,719
+It's like a portfolio.
+
+643
+00:51:38,719 --> 00:51:45,959
+But, you know, I think that it is fun to have the freedom to, like, just pick the stories and do them on the timelines that you think make sense.
+
+644
+00:51:46,679 --> 00:51:47,959
+Yeah, because we mentioned Derek Thompson.
+
+645
+00:51:48,099 --> 00:51:53,699
+Derek Thompson went from The Atlantic to, I guess, now he's full-time at sub-stack, although he still writes for The Atlantic.
+
+646
+00:51:54,319 --> 00:51:58,179
+What advice would you give to your 22-year-old professional self?
+
+647
+00:51:58,239 --> 00:52:01,439
+Just coming out of Stanford, you think, I want a career in journalism or media.
+
+648
+00:52:02,399 --> 00:52:08,839
+I wish I'd done podcasting earlier or I wish I'd gone all in on, you know, started doing stuff on LinkedIn.
+
+649
+00:52:09,199 --> 00:52:12,319
+Where would you over and under invest in terms of channels and medium?
+
+650
+00:52:13,379 --> 00:52:15,059
+You always have survivorship bias, right?
+
+651
+00:52:15,119 --> 00:52:16,519
+Like, I like the approach I took.
+
+652
+00:52:16,739 --> 00:52:20,159
+I don't know if it would be the advice I'd give to somebody who's starting out this year.
+
+653
+00:52:20,159 --> 00:52:27,099
+Um, but you know, I, I think that a lot of my advice on journalism has to do with the advice
+
+654
+00:52:27,099 --> 00:52:32,879
+I give young people around AI in general, which is like, I do think you have to be really adaptive.
+
+655
+00:52:32,879 --> 00:52:37,759
+I think you have to be very self-starting and also because application systems are so broken
+
+656
+00:52:37,759 --> 00:52:40,599
+and they've been broken in journalism forever because it's been a shrinking industry.
+
+657
+00:52:40,960 --> 00:52:42,960
+Um, and a million people want every job.
+
+658
+00:52:43,059 --> 00:52:44,519
+You have to find the side doors.
+
+659
+00:52:44,639 --> 00:52:49,119
+You have to, uh, just be a little more entrepreneurial and find other ways to be visible.
+
+660
+00:52:49,119 --> 00:52:49,480
+Right.
+
+661
+00:52:49,480 --> 00:53:09,039
+And so I think that the thing that I think worked for me that I would probably still recommend is, and I have recommended to other people, is you don't wait around for somebody to hand you a job because I probably, if I was trying to apply for journalism jobs at age 22, I actually did try in 2020, which was when I left college.
+
+662
+00:53:09,559 --> 00:53:11,840
+And there are no journalism jobs in 2020.
+
+663
+00:53:12,000 --> 00:53:13,400
+So it actually just like totally failed.
+
+664
+00:53:13,719 --> 00:53:15,340
+That's why I went into the tech industry.
+
+665
+00:53:15,480 --> 00:53:16,579
+It just like wasn't going to work.
+
+666
+00:53:16,579 --> 00:53:22,079
+the only way to actually get a job is to do it yourself. Like I was writing on the side,
+
+667
+00:53:22,199 --> 00:53:25,739
+I would write blog posts and sort of build my skills and read a lot and do my little writing
+
+668
+00:53:25,739 --> 00:53:30,779
+groups and then take the chance on myself once I had a bit of savings to freelance,
+
+669
+00:53:30,940 --> 00:53:34,900
+to sub stack and to build my own mini business. And then at that point you have a lot more,
+
+670
+00:53:35,299 --> 00:53:39,360
+you have more visibility. You have more leverage when you kind of get,
+
+671
+00:53:39,360 --> 00:53:42,900
+get joined an institution because you have an alternate path that you can compare against.
+
+672
+00:53:43,319 --> 00:53:46,500
+And I just feel like that's what applying for jobs is going to look like in the future. A lot
+
+673
+00:53:46,500 --> 00:53:50,420
+of the ways that, say, young software engineers get hired these days when it's so hard to get a
+
+674
+00:53:50,420 --> 00:53:55,519
+software job is that they do side projects that maybe go viral on Twitter or they're a big open
+
+675
+00:53:55,519 --> 00:54:01,219
+source contributor or they actually start companies. And in demonstrating the agency and entrepreneurship
+
+676
+00:54:01,219 --> 00:54:06,539
+required to build your own software company, they might get acqui-hired by a bigger company that
+
+677
+00:54:06,539 --> 00:54:10,699
+says, oh, this 22-year-old is really different from all the other 22-year-old engineers. And I
+
+678
+00:54:10,699 --> 00:54:15,059
+think that a lot more industries are going to start looking like that, where AI does allow you
+
+679
+00:54:15,059 --> 00:54:20,759
+to do more yourself. And it allows you to automate a bunch of things that might be sort of like
+
+680
+00:54:20,759 --> 00:54:26,860
+slightly more difficult otherwise. And so I hope that young people use it to
+
+681
+00:54:26,860 --> 00:54:31,199
+be entrepreneurial enough that they either just continue on that path, building their own business,
+
+682
+00:54:31,199 --> 00:54:36,199
+or that gets them the attention and allows them to stand out in the crowd so that they can join
+
+683
+00:54:36,199 --> 00:54:41,420
+a little bit of a more established institution down the line. So you went to Stanford, amazing
+
+684
+00:54:41,420 --> 00:54:47,440
+school probably costs, I don't know, all in $400,000 or $500,000 unless you have financial aid
+
+685
+00:54:47,440 --> 00:54:53,500
+or scholarships, which a lot of people do, but let's assume someone doesn't. In an age of AI,
+
+686
+00:54:53,639 --> 00:54:56,880
+would you still recommend that kids go to, and I realize some of this is situational,
+
+687
+00:54:57,039 --> 00:55:00,800
+but generally speaking, would you say that a college degree is worth less than it was pre-AI?
+
+688
+00:55:01,579 --> 00:55:06,019
+I think there's a huge difference between Stanford and a college degree. So one thing that was true
+
+689
+00:55:06,019 --> 00:55:11,780
+about Stanford the entire time is that you go in order to network and to, you know, meet the rich
+
+690
+00:55:11,780 --> 00:55:17,059
+and powerful and learn their habits. And I think that AI is making the world much more nepotistic
+
+691
+00:55:17,059 --> 00:55:22,460
+because, again, things like application systems, coding interviews have broken. In that world,
+
+692
+00:55:22,460 --> 00:55:28,259
+I think it's really important that you go to the school where, you know, unicorn founders, CEOs,
+
+693
+00:55:28,820 --> 00:55:33,820
+heads of state are visiting and recruiting students from. And it would be worth it if
+
+694
+00:55:33,820 --> 00:55:38,100
+you can afford it or get financial aid. But I think the value of a college, the median college
+
+695
+00:55:38,100 --> 00:55:43,519
+degree, even for good state schools, is going down because there is a total mismatch between,
+
+696
+00:55:44,240 --> 00:55:48,539
+like, this has always seemed ridiculous even before AI to me, is like, you get a degree in
+
+697
+00:55:48,539 --> 00:55:53,160
+international relations or marketing or coding or whatever. And the things that you learn in that
+
+698
+00:55:53,160 --> 00:55:58,280
+degree are so far away from the actual skills and work of the job that you get afterwards.
+
+699
+00:55:58,460 --> 00:56:02,580
+And everyone has known this. Like, there are very few jobs where the classes you take actually have
+
+700
+00:56:02,579 --> 00:56:06,380
+anything to do with the job. And we've sort of accepted that the degree is still a good proxy
+
+701
+00:56:06,380 --> 00:56:10,480
+for the job. And I just think that system was always going to break at some point and AI is
+
+702
+00:56:10,480 --> 00:56:15,279
+going to make it break a lot faster. And I do think that if someone has the ability to do
+
+703
+00:56:15,279 --> 00:56:20,619
+apprenticeships or to do internships or to try to start a small business by themselves and enter
+
+704
+00:56:20,619 --> 00:56:26,500
+the workforce faster, that is a better alternative to college for many people, unless you want to be
+
+705
+00:56:26,500 --> 00:56:31,119
+an academic or you can get into a school that's going to provide you the network. And I think
+
+706
+00:56:31,119 --> 00:56:36,079
+that's a little depressing, but I don't know. College has always been a place that, or college
+
+707
+00:56:36,079 --> 00:56:39,279
+degrees for a long time have been pretty disconnected from the reality of the job market.
+
+708
+00:56:39,759 --> 00:56:44,299
+Last question, Jasmine. 10 years, where would you like to be? Do you want to have written several
+
+709
+00:56:44,299 --> 00:56:49,940
+books? Do you want to be, where, you know, you're, you're, you're kind of on a rocket ship. You're
+
+710
+00:56:49,940 --> 00:56:56,039
+off to like an incredible start. What, do you have a plan? Where would you like to be in 10 years?
+
+711
+00:56:56,460 --> 00:56:59,420
+No, I don't have a plan. I mean, I think that one of the ways that I have.
+
+712
+00:56:59,420 --> 00:57:01,159
+People say that and I never believe them.
+
+713
+00:57:01,400 --> 00:57:02,900
+I find ambitious people are pretty,
+
+714
+00:57:03,039 --> 00:57:04,380
+they have a pretty strong plan
+
+715
+00:57:04,380 --> 00:57:05,519
+and they always say they don't have a plan.
+
+716
+00:57:05,599 --> 00:57:07,760
+You really don't, you really aren't thinking
+
+717
+00:57:07,760 --> 00:57:10,559
+in three to five years, I have this, you know,
+
+718
+00:57:10,659 --> 00:57:11,639
+goals one, two, and three.
+
+719
+00:57:12,159 --> 00:57:14,099
+I think that literally because of AI
+
+720
+00:57:14,099 --> 00:57:15,820
+and the way that I think the economy works,
+
+721
+00:57:15,860 --> 00:57:17,320
+I don't make long-term plans anymore.
+
+722
+00:57:17,519 --> 00:57:18,599
+I make five-year plans.
+
+723
+00:57:18,599 --> 00:57:22,700
+So between 2020 and 2025, my five-year plan was that
+
+724
+00:57:22,700 --> 00:57:24,760
+I was really interested in social media platforms
+
+725
+00:57:24,760 --> 00:57:27,539
+and governance and I wanted to try to help build
+
+726
+00:57:27,539 --> 00:57:29,340
+and design one from scratch that people use.
+
+727
+00:57:29,340 --> 00:57:31,079
+And that was why I joined Substack as a PM.
+
+728
+00:57:31,280 --> 00:57:34,640
+And we built out like the social network there and we built out these community features.
+
+729
+00:57:34,960 --> 00:57:37,760
+And then I felt like I got to work on that and I stopped.
+
+730
+00:57:38,079 --> 00:57:43,360
+Until 2030, my plan is I, you know, I want to do some of the most impactful and highest
+
+731
+00:57:43,360 --> 00:57:45,300
+quality technology and AI journalism.
+
+732
+00:57:46,140 --> 00:57:51,539
+And I, you know, it's good to be at the Times, but I think the work that I want to be proud
+
+733
+00:57:51,539 --> 00:57:55,860
+of is actually being able to point to several pieces that meaningfully change either the
+
+734
+00:57:55,860 --> 00:57:58,740
+policy or the tech conversation that, quote unquote, really made a difference, whatever
+
+735
+00:57:58,740 --> 00:57:59,240
+that means.
+
+736
+00:57:59,340 --> 00:58:03,440
+but after 2030, I have no idea. I don't know where we're going to be. I don't know what jobs
+
+737
+00:58:03,440 --> 00:58:07,240
+are going to be automated and not. I think that like, you know, I hope I'll be doing something
+
+738
+00:58:07,240 --> 00:58:11,960
+fun and interesting, but I honestly don't know what after 2030 looks like.
+
+739
+00:58:12,760 --> 00:58:13,620
+Where did you grow up, Jasmine?
+
+740
+00:58:14,160 --> 00:58:16,160
+Outside Seattle, in the suburbs.
+
+741
+00:58:17,100 --> 00:58:20,280
+And would you ever want to leave anywhere besides San Francisco or Seattle?
+
+742
+00:58:21,280 --> 00:58:24,620
+I like New York. I like London a lot, actually. I think London is
+
+743
+00:58:24,620 --> 00:58:28,980
+quality of life-wise, probably one of the best places to live in terms of
+
+744
+00:58:29,340 --> 00:58:32,260
+a blend of old and new and cultural diversity and whatever.
+
+745
+00:58:33,360 --> 00:58:39,140
+I'm fond of the West Coast because I've grown up here and I do kind of like the frontierness
+
+746
+00:58:39,140 --> 00:58:40,880
+of everything, but I don't know.
+
+747
+00:58:40,940 --> 00:58:41,480
+I like cities.
+
+748
+00:58:41,700 --> 00:58:46,940
+So probably San Francisco, New York, London would be fun to do a stint in, but I'm not
+
+749
+00:58:46,940 --> 00:58:47,280
+really sure.
+
+750
+00:58:47,400 --> 00:58:48,880
+Again, I try not to plan too long-term.
+
+751
+00:58:49,240 --> 00:58:49,820
+We'll see where things take me.
+
+752
+00:58:49,820 --> 00:58:50,300
+You said that.
+
+753
+00:58:50,420 --> 00:58:51,840
+Just a warning.
+
+754
+00:58:52,320 --> 00:58:55,480
+The weather in San Francisco feels like Palm Springs compared to London.
+
+755
+00:58:55,800 --> 00:58:57,640
+It's dark here at 4 p.m.
+
+756
+00:58:57,639 --> 00:59:01,219
+It's don't get too used to the sunlight if you want to live in London.
+
+757
+00:59:01,480 --> 00:59:03,199
+But it's very similar to Seattle is what I've heard.
+
+758
+00:59:03,779 --> 00:59:05,259
+So I'm kind of used to it.
+
+759
+00:59:05,539 --> 00:59:06,379
+That's a fair point.
+
+760
+00:59:06,480 --> 00:59:08,139
+You may be hand in glove here.
+
+761
+00:59:08,699 --> 00:59:14,000
+Jasmine Sun is a San Francisco-based writer and journalist who covers AI and Silicon Valley for the New York Times Opinion.
+
+762
+00:59:14,719 --> 00:59:23,379
+Jasmine, we're trying to find or we're committed to finding emerging talent that is having a huge impact and everyone zeroed in on you.
+
+763
+00:59:23,380 --> 00:59:27,519
+Congratulations on not only your success, but just your velocity.
+
+764
+00:59:27,840 --> 00:59:30,800
+You're an incredibly impressive voice.
+
+765
+00:59:31,180 --> 00:59:33,840
+So well done, and we look forward to tracking your progress.
+
+766
+00:59:34,300 --> 00:59:34,800
+Thanks so much.
+
+767
+00:59:34,920 --> 00:59:38,019
+It was really fun being on, and I appreciate the kind words.
