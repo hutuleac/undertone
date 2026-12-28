@@ -14,11 +14,11 @@
   "Simon Willison says **98% of their code** from the past 6 months was written for them, and typing code is the only engineering skill fading away.",
   "Claude Fable 5.2 is clearing problems they had put off for years, with six releases shipped on one Sunday.",
   "The cost is **AI mania** and fatigue: the easy work is gone, so what is left is all hard decisions.",
-  "Vibe coding a game is the low-risk way in: an overnight run with Claude Opus 5.5 turned a dull strategy game into a fun one.",
+  "Vibe coding a game is the low-risk way in (almost everyone Willison met at AI Code Summit had one): an overnight run with Claude Opus 5.5 turned a dull strategy game into a fun one.",
   "Security is the **big worry**: models find and exploit bugs, patches ship slowly, and strong open-weight models are already out.",
   "Prompt injection, long expected to cause a disaster, has turned out far better than Willison predicted on the top models.",
   "Willison still thinks things will be okay: agents lack **agency**, and people adapt and react.",
-  "Next, Willison expects much faster models, OpenAI and Google level with Anthropic, and agents speeding up model building itself."
+  "Next, Willison expects much faster models, OpenAI to catch up with Anthropic, where Google already has, and agents speeding up model building itself."
  ],
  "themes": [
   {
@@ -61,14 +61,14 @@
    "bullets": [
     "On one Sunday Willison shipped **six releases** of features they had expected to take weeks, each done in hours or half a day.",
     "Taste is the change: without being told, it found similar software Willison had written and produced the design they would have reached after hours of thought, in minutes.",
-    "Beep hunt: **five microphones** on phones, laptops and an iPad located a smoke-detector beep among 40 unpacked boxes to within 40 cm, in about 90 minutes.",
-    "The agent found Microsoft Research's 2007 **BeepBeep** paper, spotted a beep every 62 seconds and asked for a spare laptop in a chosen spot.",
+    "Beep hunt: **five microphones** on phones, laptops and an iPad located a smoke-detector beep among 40 still-packed boxes to within 40 cm, in about 90 minutes.",
+    "The agent found Microsoft Research's 2007 **BeepBeep** paper, spotted a beep every 62 seconds and, offered a spare laptop, marked where the extra microphone should go.",
     "It works when the goal is clear, the tools are there and the thing is possible; knowing what is possible still takes experience.",
     "Anthropic's launch post said Fable 5.2 solved two open problems in black-hole physics, and benchmark makers struggle to find things models can't do.",
     "Anthropic is ahead of OpenAI right now, but Willison expects OpenAI to catch up within months, as it has before."
    ],
    "quote": {
-    "text": "If you can define the goal and provide the right tools and set it off in the right direction, which I still think takes an enormous amount of skill",
+    "text": "it almost feels like I've been able to sort of clone myself",
     "cite": "— Simon Willison"
    },
    "watch": "Willison says they may simply share Fable's taste, which would flatter the results.",
@@ -110,7 +110,7 @@
     "The same spatial reasoning lets GPT-6 Astra drive robot arms with a camera, which may undercut the case for dedicated world models, the pitch of Fei-Fei Li's World Labs.",
     "Willison's best game took only **7 or 8 hours** of their own time over a couple of months.",
     "Game design has a culture war: Steam users review-bomb any hint of AI, so share with friends and don't push it on game people.",
-    "Next idea: instant casual multiplayer joined by QR code, since nobody at a conference waits five minutes while you build a base."
+    "Multiplayer over sound gave Willison's wife a three-day headache; a relay server fixed it. A Tron game inspires the next idea: instant play by QR code."
    ],
    "quote": {
     "text": "Because we can just do things, right?",
@@ -133,7 +133,7 @@
    "bullets": [
     "**AI mania**: you can't put it down, one more prompt; distinct from AI psychosis, and Willison is in a bout of it now.",
     "Tidy-up afternoons of refactoring are gone, the agent does them in 30 seconds, so every remaining decision is load-bearing.",
-    "Hard problems keep an agent busy for up to an hour, so you start others: **six projects** in flight, constant switching.",
+    "Hard problems keep an agent busy for up to an hour, so you start others: **six projects** in flight. Interruptions used to cost a programmer 15-30 minutes; now the agent holds the context.",
     "Managing agents resembles managing people; friends with team-lead experience are doing best, those who avoided it are most at sea.",
     "**Deep Blue**, coined on the Oxide and Friends podcast after the 1997 Kasparov match, names the dread of losing skills you thought made you special.",
     "Willison's way through: as a Tour de France rider put it (paraphrased), it doesn't get easier, you just get faster.",
@@ -191,7 +191,7 @@
    "badge": "Forecast",
    "status": "LOOKING INTO 2027",
    "title": "Speed is the next leap, and agents already help build models",
-   "lead": "Willison would take today's Fable 5.2 for a year if it ran faster, and calls recursive self-improvement already under way.",
+   "lead": "Willison would be happy with Fable 5.2 for a year, wants it faster, and says recursive self-improvement is already under way.",
    "bullets": [
     "Top models write about **30 to 60 tokens** a second; outside fast options such as Cerebras; Willison is very confident that will rise, making live iteration and real-time voice work.",
     "Self-improvement, weak form: at OpenAI and Anthropic agents write 80-90% of researchers' model code.",
@@ -253,22 +253,16 @@
    "why": "a number on their own work"
   },
   {
-   "take": "The only one that's sort of fading away is the ability to sit and type out the code.",
+   "take": "At this point, if you're manually writing code, it's out of principle.",
    "cite": "— Simon Willison",
    "theme": "typing-code",
-   "why": "ranks the skills"
+   "why": "dismissal"
   },
   {
-   "take": "I think they've got it a lot worse than the software engineers have",
+   "take": "anyone with an idea for a game and a Claude or ChatGPT subscription can build a working version of that game.",
    "cite": "— Simon Willison",
-   "theme": "deep-blue",
-   "why": "mathematicians vs engineers"
-  },
-  {
-   "take": "you probably don't need to worry very much about this happening.",
-   "cite": "— Simon Willison",
-   "theme": "security",
-   "why": "reversal on prompt injection"
+   "theme": "vibe-games",
+   "why": "flat claim"
   },
   {
    "take": "I'm very confident that the speed is going to go up.",
@@ -360,7 +354,7 @@
   },
   {
    "icon": "🚀",
-   "title": "Easy launches mean flat moats: a new CRM meets **two dozen competitors**, so go-to-market is the scarce skill and builders now look for a marketing co-founder.",
+   "title": "Easy launches mean flat moats: a new CRM meets **two dozen competitors**, so go-to-market is the scarce skill and builders now look for a marketing co-founder; Claude's go-to-market coaching is decent for getting unstuck.",
    "tag": "Startups"
   },
   {
@@ -444,7 +438,7 @@
    "name": "Burn leftover tokens before the weekly reset",
    "ai": "agents",
    "kind": "tip",
-   "what": "Run the expensive ultra code mode the night before the subscription resets",
+   "what": "On the $200 a month plan, run the expensive ultra code mode the night before the weekly reset",
    "tool": "Claude Code",
    "who": "Simon Willison",
    "theme": "vibe-games"
