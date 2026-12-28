@@ -63,7 +63,7 @@ def card_html(row, c, esc):
     what = f'<p>{esc(c["what"])}</p>' if c.get("what") else ""
     steps = f'<ol>{"".join(f"<li>{esc(s)}</li>" for s in c["steps"])}</ol>' if c.get("steps") else ""
     by = " · ".join(filter(None, [c.get("who"), row["channel"]]))
-    return (f'<details class="ap" data-a="{c["ai"]}" data-k="{kind}"><summary><b>{esc(c["name"])}</b>'
+    return (f'<details class="ap" data-a="{c["ai"]}" data-k="{kind}" data-t="{1 if c.get("tool") else 0}"><summary><b>{esc(c["name"])}</b>'
             f'<small>{esc(meta)}</small></summary><div class="ap-body">{what}{steps}'
             f'<p class="ap-src">{esc(by)} · <a href="{esc(dossier.link(row))}">From the brief &rarr;</a></p></div></details>')
 
@@ -71,7 +71,7 @@ def card_html(row, c, esc):
 def _chips(group, labels, used):
     return f'<div class="ap-chips" data-g="{group}">' + "".join(
         f'<button type="button" data-v="{k}" aria-pressed="{str(not k).lower()}">{v}</button>'
-        for k, v in [("", "All"), *((k, v) for k, v in labels.items() if k in used)]) + "</div>"
+        for k, v in [("", "All"), *((k, "Names a tool" if k == "tool" else v) for k, v in labels.items() if k in used or k == "tool")]) + "</div>"
 
 
 def build_all(db):
@@ -96,6 +96,7 @@ CSS = """
 .ap-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
 .ap-chips button{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:transparent;color:inherit;cursor:pointer;}
 .ap-chips button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;}
+html.dark .ap-chips button[aria-pressed=true]{color:#1c1a17;}
 #ap-n{font-size:13px;color:var(--muted);margin:10px 0 0;}
 .ap{border-top:1px solid var(--line);}
 .ap summary{cursor:pointer;padding:13px 0;line-height:1.45;}
@@ -110,7 +111,7 @@ CSS = """
 JS = """(function(){var q=document.getElementById('ap-q'),n=document.getElementById('ap-n'),on={a:'',k:''},
 items=[].slice.call(document.querySelectorAll('details.ap'));
 function apply(){var words=q.value.toLowerCase().split(/\\s+/).filter(Boolean),shown=0;items.forEach(function(e){
-var t=e.textContent.toLowerCase(),ok=(!on.a||e.dataset.a===on.a)&&(!on.k||e.dataset.k===on.k)&&words.every(function(w){return t.indexOf(w)>=0});
+var t=e.textContent.toLowerCase(),ok=(!on.a||e.dataset.a===on.a)&&(!on.k||(on.k==='tool'?e.dataset.t==='1':e.dataset.k===on.k))&&words.every(function(w){return t.indexOf(w)>=0});
 e.hidden=!ok;if(ok)shown++});n.textContent=shown===items.length?'':shown+' of '+items.length}
 q.addEventListener('input',apply);[].forEach.call(document.querySelectorAll('.ap-chips'),function(g){g.addEventListener('click',function(ev){
 var b=ev.target.closest('button');if(!b)return;on[g.dataset.g]=b.dataset.v;

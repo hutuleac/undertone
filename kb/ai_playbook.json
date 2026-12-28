@@ -106,7 +106,7 @@
     "Let the agent run the app and reproduce the bug"
    ],
    "tool": "Cursor",
-   "who": "Lauren Tan",
+   "who": "Lauren Tan, who works on it",
    "theme": "verification"
   },
   {
@@ -160,7 +160,7 @@
  "y2-O5g-4qzQ": [
   {
    "ai": "everyday",
-   "kind": "prompt",
+   "kind": "tip",
    "name": "Ask for the pro and con as for a six-year-old",
    "what": "Explaining both sides simply teaches a child how to think, not just the answer",
    "who": "Jordi Visser",
@@ -180,7 +180,7 @@
  "MbKlEvW9YAQ": [
   {
    "ai": "research",
-   "kind": "prompt",
+   "kind": "tip",
    "name": "Ask why two companies attack the same space differently",
    "what": "Better than show me the next big stock: ask how A and B differ and who has the edge",
    "who": "Eric Jackson",
@@ -215,7 +215,7 @@
    "ai": "business",
    "kind": "prompt",
    "name": "Ask for a 45-day plan to sell a stuck asset",
-   "what": "Grok returned comparables and a list of local buyers to call",
+   "what": "Give it the address and the deadline: \"Come up with a plan, do the research\". It returned comparables and local buyers",
    "tool": "Grok",
    "who": "Anthony Pompliano",
    "theme": "ai-smarter-than-you"
@@ -282,7 +282,7 @@
    "ai": "writing",
    "kind": "prompt",
    "name": "Find the keywords your resume is missing",
-   "what": "Paste the job description and resume and ask what important keywords are absent; don't claim skills you lack",
+   "what": "Paste both and ask: \"What important keywords are missing?\" Don't claim skills you lack",
    "who": "Jeremy Schifeling",
    "theme": "where-ai-helps-and-hurts"
   },
@@ -290,7 +290,7 @@
    "ai": "research",
    "kind": "prompt",
    "name": "Ask which roles fit your strengths",
-   "what": "Feed it strengths and interests to surface paths you would not guess",
+   "what": "Give it your strengths and passions and ask it to \"recommend 10 jobs\"",
    "who": "Jeremy Schifeling",
    "theme": "where-ai-helps-and-hurts"
   },
@@ -364,7 +364,7 @@
    "ai": "coding",
    "kind": "prompt",
    "name": "Say a brilliant friend found a tenfold speedup",
-   "what": "Then ask the agent to help you find it; on well-tuned code it returned sixfold",
+   "what": "Say an engineering friend saw a tenfold speedup and end with \"I just can't find it. Can you help?\" On tuned code it returned sixfold",
    "who": "Tobi Lütke, told by David Heinemeier Hansson",
    "theme": "open-prompts"
   },
@@ -554,7 +554,7 @@
    "kind": "tip",
    "name": "Give the model a goal and tools, not a flowchart",
    "what": "Fixed step-by-step pipelines with a model call at each step are outdated",
-   "who": "Boris Cherny",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "model-as-coordinator"
   },
   {
@@ -563,7 +563,7 @@
    "name": "Let the model load what it needs",
    "what": "Move context out of an always-loaded CLAUDE.md into skills, tools and MCPs",
    "tool": "Claude Code",
-   "who": "Boris Cherny",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "model-as-coordinator"
   },
   {
@@ -578,7 +578,7 @@
     "Use orchestrated teams for large migrations"
    ],
    "tool": "Claude Code",
-   "who": "Boris Cherny",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "agent-scaling"
   },
   {
@@ -586,7 +586,7 @@
    "kind": "tip",
    "name": "Evals for repeated work, feel for product",
    "what": "Use evals for runs repeated thousands of times and model swaps; judge product by use",
-   "who": "Boris Cherny",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "roi-return"
   },
   {
@@ -595,7 +595,7 @@
    "name": "Replace approval clicks with a permission classifier",
    "what": "People stop reading and click yes; a separate model decides instead",
    "tool": "Claude Code auto mode",
-   "who": "Boris Cherny, who builds it",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "trust-layers"
   }
  ],
@@ -638,15 +638,6 @@
    "kind": "tip",
    "name": "Design what the agent loads, not just the request",
    "what": "A bare agent gets worse as a session grows; context engineering fixes that",
-   "who": "Cristian Ionesi",
-   "theme": "juniors-context"
-  },
-  {
-   "ai": "everyday",
-   "kind": "tip",
-   "name": "Juniors: build one project and show it publicly",
-   "what": "A $20 subscription is enough to start; document it and share it",
-   "tool": "Claude, Codex",
    "who": "Cristian Ionesi",
    "theme": "juniors-context"
   }
@@ -745,13 +736,13 @@
    "ai": "everyday",
    "kind": "prompt",
    "name": "Ask your agent what it is like to work with you",
-   "what": "Agreement is the default, so ask for criticism outright",
+   "what": "Ask it to \"tell me what it's actually like to work with me\"; agreement is the default, so ask outright",
    "who": "Keith Ferrazzi",
    "theme": "agents-review-humans"
   },
   {
    "ai": "everyday",
-   "kind": "prompt",
+   "kind": "tip",
    "name": "Ask how a named thinker would solve it",
    "what": "How would Steve Jobs solve this?; one client gets a weekly recap from 10 expert views",
    "who": "Keith Ferrazzi",
@@ -775,7 +766,7 @@
    "name": "Give standing goals, not single fixes",
    "what": "Keep the codebase healthy rather than \"fix this test\"",
    "tool": "Claude Code",
-   "who": "Boris Cherny, who builds it",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "agent-work"
   },
   {
@@ -783,7 +774,7 @@
    "kind": "tip",
    "name": "Talk your prompts instead of typing them",
    "what": "Voice input, when ideas are the bottleneck",
-   "who": "Boris Cherny",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "all-code-ai"
   },
   {
@@ -792,7 +783,7 @@
    "name": "Delete old instructions when the model improves",
    "what": "Most of the system prompt, plan mode and custom sub-agents fell away; plain grep replaced a vector database",
    "tool": "Claude Code",
-   "who": "Boris Cherny, who builds it",
+   "who": "Boris Cherny, who leads Claude Code",
    "theme": "bitter-lesson"
   }
  ],
@@ -897,7 +888,7 @@
    "ai": "everyday",
    "kind": "prompt",
    "name": "Tell the model to disagree with you",
-   "what": "An instruction file asking it to be direct, challenge assumptions and say what coworkers won't",
+   "what": "An instruction file asking it to challenge your assumptions and \"disagree when you genuinely disagree\"",
    "tool": "Cursor agents.md",
    "who": "Wade Foster",
    "theme": "war-council"
@@ -938,7 +929,7 @@
    "ai": "coding",
    "kind": "prompt",
    "name": "\"Grill me\": have the agent interview you first",
-   "what": "What you leave out, the agent makes up",
+   "what": "The \"grill me\" skill makes the agent interview you; what you leave out, it makes up",
    "tool": "Grill me skill",
    "who": "Matt Pocock",
    "theme": "say-what-you-care"
@@ -992,14 +983,6 @@
   }
  ],
  "H5ZLorBJCDk": [
-  {
-   "ai": "business",
-   "kind": "tip",
-   "name": "Sell a data archive to an AI lab with your own price on it",
-   "what": "Package it as a ready due-diligence deal; labs have no time to negotiate",
-   "who": "Dave Blundin",
-   "theme": "ai-era-playbook"
-  },
   {
    "ai": "everyday",
    "kind": "tip",
@@ -1112,7 +1095,7 @@
     "Read the digest and say what is done or not a priority.",
     "Keep sending in your own hands: it drafts, you press send."
    ],
-   "who": "Karan Ahuja",
+   "who": "Karan Ahuja, who builds it",
    "theme": "chief-of-staff"
   },
   {
@@ -1126,7 +1109,7 @@
     "Show them to one person who can design and build.",
     "Adjust, then ship it together."
    ],
-   "who": "Karan Ahuja"
+   "who": "Karan Ahuja, who builds it"
   },
   {
    "ai": "business",
@@ -1139,7 +1122,7 @@
     "Have it book the interviews.",
     "Send your own complaints about the product to the team's channel."
    ],
-   "who": "Karan Ahuja"
+   "who": "Karan Ahuja, who builds it"
   }
  ],
  "2hVMu9GBxDA": [
@@ -1210,7 +1193,7 @@
    "ai": "research",
    "kind": "prompt",
    "name": "Ask who wins and who loses from a launch",
-   "what": "Run several models and translate the answer into revenue and price",
+   "what": "Ask several models \"who could benefit and who could lose\", then turn the answer into revenue and price",
    "steps": [
     "Describe the launch",
     "Ask several models who gains and loses",
@@ -1293,7 +1276,7 @@
    "ai": "everyday",
    "kind": "prompt",
    "name": "Ask the chatbot to interview you and propose ten uses",
-   "what": "A way in when you don't know what to use it for",
+   "what": "Tell it \"Keep asking me questions. Interview me.\" A way in when you don't know what to use it for",
    "who": "Erik Brynjolfsson",
    "theme": "define-execute-evaluate"
   }
@@ -1314,7 +1297,7 @@
    "ai": "everyday",
    "kind": "prompt",
    "name": "Health questions: give facts, not your theory",
-   "what": "Describe symptoms plainly; a suggested diagnosis leads it astray",
+   "what": "Describe symptoms in \"objective statements\"; a suggested diagnosis leads it astray",
    "who": "Dr. Jonathan Chen",
    "theme": "how-to-ask"
   },
@@ -1322,7 +1305,7 @@
    "ai": "everyday",
    "kind": "prompt",
    "name": "\"Convince me why it's not\"",
-   "what": "Ask it to argue the opposite and follow up, using it as a sparring partner",
+   "what": "Say \"convince me why it's not\" and follow up, using it as a sparring partner",
    "who": "Dr. Jonathan Chen",
    "theme": "how-to-ask"
   },
@@ -1360,8 +1343,8 @@
   {
    "ai": "research",
    "kind": "prompt",
-   "name": "Fire off five threads to prove it wrong",
-   "what": "Critic sessions attack the work, a judge sorts the useful criticism, the original decides",
+   "name": "Have other sessions try to prove it wrong",
+   "what": "Tell it to \"fire off five threads\" that attack the work; a judge sorts the criticism and the original decides",
    "steps": [
     "Finish a draft or result",
     "Start several sessions whose only job is to prove it wrong",
@@ -1396,7 +1379,7 @@
    "ai": "research",
    "kind": "prompt",
    "name": "\"What is the strongest counterargument?\"",
-   "what": "A writer's two prompts: that one and magnify my argument by 100",
+   "what": "Ask \"what is the strongest counterargument?\" or to \"magnify it by 100\"",
    "who": "Adam Davidson, told by Felix Rieseberg",
    "theme": "process-over-output"
   },
@@ -1404,7 +1387,7 @@
    "ai": "agents",
    "kind": "prompt",
    "name": "Take the same steps a professional would",
-   "what": "Ask for the method and tools of a top practitioner, not act like a good accountant",
+   "what": "Ask it to \"take the same steps that a professional in this field would take\", not to act like one",
    "who": "Felix Rieseberg, who works on Claude",
    "theme": "process-over-output"
   },
@@ -1443,7 +1426,7 @@
  "vFOnDsy58NU": [
   {
    "ai": "research",
-   "kind": "prompt",
+   "kind": "tip",
    "name": "Ask for three arguments against, then red flags and black swans",
    "what": "Never take the first answer; don't let it pick the method for you",
    "who": "Karim Lakhani",
@@ -1451,7 +1434,7 @@
   },
   {
    "ai": "research",
-   "kind": "prompt",
+   "kind": "tip",
    "name": "A system prompt that opens with the opposing case",
    "what": "Each claim carries its basis, confidence and weak points",
    "tool": "Claude",
@@ -1580,7 +1563,7 @@
    "name": "Turn a coffee chat into a consulting proposal",
    "what": "Record it, let AI draft, price it",
    "steps": [
-    "Record the meeting with permission",
+    "Record the meeting",
     "Have AI draft the proposal",
     "Quote a setup fee plus a monthly one"
    ],
@@ -1761,7 +1744,7 @@
  "drOg1MMECHI": [
   {
    "ai": "business",
-   "kind": "prompt",
+   "kind": "tip",
    "name": "Ask for pros and cons, keep the decision",
    "what": "Use the model to lay out company decisions without handing over the call",
    "theme": "risk-agency"
@@ -1770,14 +1753,9 @@
  "7l4e24aFYmE": [
   {
    "ai": "business",
-   "kind": "workflow",
-   "name": "A script that flags who didn't take part",
-   "what": "Built with Claude to enforce a community rule",
-   "steps": [
-    "Set the rule",
-    "Have the model write a script that lists non-reactors",
-    "Run it and remove them monthly"
-   ],
+   "kind": "tip",
+   "name": "Have the model build a script that flags who didn't take part",
+   "what": "Built with Claude for a rule: react to the daily post within 24 hours or you are removed",
    "tool": "Claude",
    "who": "Alex Huditan",
    "theme": "24h-rule"
@@ -1788,11 +1766,10 @@
    "ai": "research",
    "kind": "prompt",
    "name": "List every question, ask for one report with charts",
-   "what": "Comparative research in minutes instead of a weekend",
+   "what": "Describe every question you have and ask it to \"create a nice report\"; minutes instead of a weekend",
    "steps": [
     "Write down all your questions",
-    "Ask for a single report answering each, with charts",
-    "Read and follow up"
+    "Ask for a single report answering each, with charts"
    ],
    "tool": "Claude",
    "who": "Jensen Huang",
@@ -1807,7 +1784,7 @@
    "what": "Ask a model to validate it, find exposed companies and check what is priced in",
    "steps": [
     "State the trend you see",
-    "Ask the model to validate or break it",
+    "Ask the model to validate it",
     "Ask which companies are exposed",
     "Check what is already priced in"
    ],
@@ -1830,7 +1807,7 @@
    "ai": "research",
    "kind": "prompt",
    "name": "Score your own views over time",
-   "what": "Feed your dated notes in order and ask how short and long-term conviction held",
+   "what": "Ask it to \"analyze a chronological series of weekly market commentary transcripts\" and track how conviction changes",
    "who": "Jordi Visser",
    "theme": "portfolio-scorecard"
   }
@@ -1840,7 +1817,7 @@
    "ai": "research",
    "kind": "tip",
    "name": "Ask four models the same question",
-   "what": "Agreement or disagreement between them is the signal",
+   "what": "One question to four assistants: is crypto easier to upgrade than the traditional financial system?",
    "tool": "ChatGPT, Claude, Grok, Gemini",
    "theme": "encryption-race"
   }
@@ -1848,7 +1825,7 @@
  "NRjgAC-EcsY": [
   {
    "ai": "everyday",
-   "kind": "prompt",
+   "kind": "tip",
    "name": "Ask for a podcast in your target language",
    "what": "Personalised native content, such as a Mandarin version of a show you like",
    "tool": "ChatGPT, Claude",
