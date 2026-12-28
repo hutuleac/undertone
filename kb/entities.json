@@ -2,6 +2,7 @@
   "_doc": "Permanent entity/speaker identities. Key never changes; edit name/ticker/kind freely. Kinds: commodity, company, country, crypto, fund, government, group, org, other, person, product. See skill/undertone/scripts/entities.py.",
   "137-ventures": {"name": "137 Ventures", "ticker": null, "kind": "fund", "aliases": []},
   "1x": {"name": "1X", "ticker": null, "kind": "company", "aliases": []},
+  "29029": {"name": "29029", "ticker": null, "kind": "company", "aliases": []},
   "37signals": {"name": "37signals", "ticker": null, "kind": "company", "aliases": []},
   "3dfx": {"name": "3dfx", "ticker": null, "kind": "company", "aliases": []},
   "8090": {"name": "8090", "ticker": null, "kind": "company", "aliases": []},

@@ -19,6 +19,24 @@
    "entities": []
   },
   {
+   "html": "my-first-million_2026-12-28_the-happiest-billionaire-i-know-showed-me-how-he-plans-his-year.html",
+   "title": "The happiest billionaire I know showed me how he plans his year",
+   "channel": "My First Million",
+   "date": "2026-12-28",
+   "speakers": "Jesse Itzler, Shaan Puri",
+   "thread_line": "6 threads · Jesse Itzler's Misogi year planning · last visit energy · grit · adult friendships · Sara Blakely",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "career",
+    "family",
+    "health",
+    "mindset",
+    "relationships"
+   ],
+   "entities": []
+  },
+  {
    "html": "jordi-visser_2026-12-27_trust-is-the-new-liquidity-inside-the-cross-asset-risk-monitor.html",
    "title": "Trust Is the New Liquidity: Inside the Cross-Asset Risk Monitor",
    "channel": "Jordi Visser",
@@ -1424,6 +1442,69 @@
     "relationships"
    ],
    "entities": []
+  },
+  {
+   "html": "simply-bitcoin_2026-12-23_lyn-alden-explains-why-you-won-t-see-the-next-bull-run-coming.html",
+   "title": "Lyn Alden Explains Why You WON'T See The Next Bull Run Coming",
+   "channel": "Simply Bitcoin",
+   "date": "2026-12-23",
+   "speakers": "Lyn Alden",
+   "thread_line": "3 threads · Bitcoin cycle and adoption · AI trade into 2027 · chips over frontier labs and hyperscalers",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "crypto",
+    "semis",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
   },
   {
    "html": "vric-media_2026-12-23_december-23-lyn-alden-predicts-what-s-coming-for-the-fed-the-dollar-and-ai-in-2027.html",
