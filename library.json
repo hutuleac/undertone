@@ -8469,6 +8469,65 @@
    ]
   },
   {
+   "html": "lenny-s-podcast_2026-11-29_coding-is-solved-now-what-do-we-do-simon-willison.html",
+   "title": "Coding is solved: Now what do we do? | Simon Willison",
+   "channel": "Lenny's Podcast",
+   "date": "2026-11-29",
+   "speakers": "Simon Willison, Lenny Rachitsky",
+   "thread_line": "6 threads · Simon Willison on Claude Fable 5.2 · AI security and rogue agents · vibe coding games · engineer burnout",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "dev-workflow",
+    "health",
+    "mindset",
+    "policy",
+    "robotics",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "next few months",
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "3-6 months",
+     "color": "green"
+    },
+    {
+     "key": "hugging-face",
+     "ticker": null,
+     "display": "Hugging Face",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "old-school-motivation_2026-11-27_do-it-your-way-old-school-motivation-rick-rubin.html",
    "title": "Do it YOUR Way | Old School Motivation | Rick Rubin",
    "channel": "Old School Motivation",

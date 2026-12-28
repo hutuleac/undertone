@@ -1,0 +1,9271 @@
+1
+00:00:00,000 --> 00:00:04,198
+98% of the code I've written in the past
+
+2
+00:00:02,200 --> 00:00:05,698
+6 months has been written for me.
+
+3
+00:00:04,198 --> 00:00:07,299
+>> Paint a picture of an engineer sitting
+
+4
+00:00:05,698 --> 00:00:07,900
+there and typing code right now feels
+
+5
+00:00:07,299 --> 00:00:08,898
+absurd.
+
+6
+00:00:07,900 --> 00:00:10,600
+>> At this point, if you're manually
+
+7
+00:00:08,898 --> 00:00:12,299
+writing code, it's out of principle.
+
+8
+00:00:10,599 --> 00:00:13,500
+>> When Boris Journey said that coding is
+
+9
+00:00:12,300 --> 00:00:15,899
+solved, this is what he meant.
+
+10
+00:00:13,500 --> 00:00:17,399
+>> There's this sort of existential angst
+
+11
+00:00:15,898 --> 00:00:18,899
+that we're having as software engineers.
+
+12
+00:00:17,399 --> 00:00:20,798
+All of the things you thought made you
+
+13
+00:00:18,899 --> 00:00:22,798
+special are being encroached on by these
+
+14
+00:00:20,798 --> 00:00:23,298
+agents sometimes at a really surprising
+
+15
+00:00:22,798 --> 00:00:24,399
+pace.
+
+16
+00:00:23,298 --> 00:00:25,500
+>> There's this idea that everyone's going
+
+17
+00:00:24,399 --> 00:00:26,600
+to be an engineer. We don't need
+
+18
+00:00:25,500 --> 00:00:27,100
+engineers anymore. They're in big
+
+19
+00:00:26,600 --> 00:00:29,399
+trouble.
+
+20
+00:00:27,100 --> 00:00:30,600
+>> These tools are giving me jet lags, and
+
+21
+00:00:29,399 --> 00:00:32,500
+you'd have thought they'd be making my
+
+22
+00:00:30,600 --> 00:00:35,200
+work easier, and I'm finding the exact
+
+23
+00:00:32,500 --> 00:00:37,399
+opposite. I've never felt so challenged
+
+24
+00:00:35,200 --> 00:00:39,099
+intellectually. All of the easy stuff is
+
+25
+00:00:37,399 --> 00:00:41,798
+done. All that is left is the hard
+
+26
+00:00:39,098 --> 00:00:42,798
+stuff. If I was obsolete, how come I'm
+
+27
+00:00:41,798 --> 00:00:44,200
+working so hard?
+
+28
+00:00:42,798 --> 00:00:45,798
+>> There's a couple downsides to this
+
+29
+00:00:44,200 --> 00:00:47,500
+future that you talk about, this term
+
+30
+00:00:45,798 --> 00:00:50,399
+you coined, AI mania.
+
+31
+00:00:47,500 --> 00:00:52,000
+>> AI mania is the thing where because you
+
+32
+00:00:50,399 --> 00:00:53,598
+have access to this technology, you
+
+33
+00:00:52,000 --> 00:00:54,899
+can't put it down. Just one more prompt,
+
+34
+00:00:53,598 --> 00:00:56,798
+just one more thing that I can build.
+
+35
+00:00:54,899 --> 00:00:58,199
+Just on Sunday, I shipped six releases.
+
+36
+00:00:56,798 --> 00:00:59,700
+On the one hand, that's thrilling. On
+
+37
+00:00:58,200 --> 00:01:01,299
+the other hand, I haven't been sleeping
+
+38
+00:00:59,700 --> 00:01:03,099
+well. I'm sort of feeling a little bit
+
+39
+00:01:01,298 --> 00:01:04,099
+dizzy. I've got all of these plates
+
+40
+00:01:03,098 --> 00:01:05,399
+spinning at once.
+
+41
+00:01:04,099 --> 00:01:07,400
+>> Do you feel like things will be okay?
+
+42
+00:01:05,400 --> 00:01:11,000
+>> I do. And the one thing I don't think
+
+43
+00:01:07,400 --> 00:01:11,000
+agents have is agency.
+
+44
+00:01:13,599 --> 00:01:18,698
+>> Simon, thank you so much for being here
+
+45
+00:01:16,299 --> 00:01:20,399
+and welcome back to the podcast.
+
+46
+00:01:18,698 --> 00:01:21,399
+>> I'm really excited to be back. Last time
+
+47
+00:01:20,400 --> 00:01:22,699
+was really fun.
+
+48
+00:01:21,400 --> 00:01:24,199
+>> So you've been an
+
+49
+00:01:22,698 --> 00:01:25,399
+an engineer for how many years? How many
+
+50
+00:01:24,198 --> 00:01:25,599
+years have you been an engineer at this
+
+51
+00:01:25,400 --> 00:01:29,699
+point?
+
+52
+00:01:25,599 --> 00:01:32,099
+>> least 25 being paid money for it.
+
+53
+00:01:29,698 --> 00:01:33,799
+So yeah, quite quite a while. 27 being
+
+54
+00:01:32,099 --> 00:01:36,599
+paid money for it actually, yeah.
+
+55
+00:01:33,799 --> 00:01:38,399
+>> Okay, 27 years in software engineering.
+
+56
+00:01:36,599 --> 00:01:40,400
+I imagine the
+
+57
+00:01:38,400 --> 00:01:43,400
+discipline of software engineering has
+
+58
+00:01:40,400 --> 00:01:45,099
+changed more in the past year than in
+
+59
+00:01:43,400 --> 00:01:46,000
+the entire 27 years you've been in the
+
+60
+00:01:45,099 --> 00:01:48,000
+field.
+
+61
+00:01:46,000 --> 00:01:49,599
+>> It certainly has. Yes, and that's I
+
+62
+00:01:48,000 --> 00:01:51,000
+mean, that's a big statement. The part
+
+63
+00:01:49,599 --> 00:01:52,400
+of the challenge with this stuff is
+
+64
+00:01:51,000 --> 00:01:54,000
+sometimes when you talk about it, you
+
+65
+00:01:52,400 --> 00:01:55,900
+sound like a crazy person. You start
+
+66
+00:01:54,000 --> 00:01:57,599
+saying things like, I'm 50 times more
+
+67
+00:01:55,900 --> 00:02:00,099
+productive at what I was doing, and
+
+68
+00:01:57,599 --> 00:02:00,992
+that's an outrageous statement to make.
+
+69
+00:02:00,099 --> 00:02:02,692
+But I
+
+70
+00:02:00,992 --> 00:02:04,892
+for some of the things I could do, I
+
+71
+00:02:02,691 --> 00:02:07,091
+could make a very solid case that I can
+
+72
+00:02:04,891 --> 00:02:09,491
+get a 50 times boost out of that. I I
+
+73
+00:02:07,091 --> 00:02:11,591
+feel embarrassed saying it out loud
+
+74
+00:02:09,491 --> 00:02:13,391
+because fundamentally if you think about
+
+75
+00:02:11,592 --> 00:02:15,492
+what programmers do, programmers work in
+
+76
+00:02:13,391 --> 00:02:17,192
+a loop, right? We figure out what needs
+
+77
+00:02:15,491 --> 00:02:18,591
+to be built and then we start building
+
+78
+00:02:17,192 --> 00:02:19,992
+it and then we test what we've built and
+
+79
+00:02:18,592 --> 00:02:22,192
+we see if it works and if it doesn't
+
+80
+00:02:19,991 --> 00:02:23,191
+work we tweak it and keep on going and
+
+81
+00:02:22,192 --> 00:02:24,492
+then you put it in front of a human
+
+82
+00:02:23,192 --> 00:02:26,492
+being saying is this what you wanted and
+
+83
+00:02:24,491 --> 00:02:28,191
+there's another loop. And loops are the
+
+84
+00:02:26,491 --> 00:02:30,391
+things that these agents are
+
+85
+00:02:28,192 --> 00:02:32,692
+particularly great and this was part of
+
+86
+00:02:30,391 --> 00:02:35,391
+the November inflection point is these
+
+87
+00:02:32,692 --> 00:02:37,891
+models can now run things in a long
+
+88
+00:02:35,391 --> 00:02:40,292
+running loop for hours, sometimes days
+
+89
+00:02:37,891 --> 00:02:42,091
+of of of time and they don't lose they
+
+90
+00:02:40,292 --> 00:02:43,292
+used to lose track after sort of 20
+
+91
+00:02:42,092 --> 00:02:45,292
+turns. They don't lose track anymore.
+
+92
+00:02:43,292 --> 00:02:47,192
+They just keep on churning. So if you've
+
+93
+00:02:45,292 --> 00:02:49,391
+got a problem that you can define in
+
+94
+00:02:47,192 --> 00:02:51,292
+terms of a loop you can say okay here is
+
+95
+00:02:49,391 --> 00:02:52,991
+the end goal, the thing that we want to
+
+96
+00:02:51,292 --> 00:02:55,292
+get to and I'm going to give you access
+
+97
+00:02:52,991 --> 00:02:56,691
+to these tools to help you get there.
+
+98
+00:02:55,292 --> 00:02:58,092
+They will just crunch and crunch and
+
+99
+00:02:56,692 --> 00:02:59,792
+crunch until they get to that goal,
+
+100
+00:02:58,092 --> 00:03:01,792
+which is what programmers are for or
+
+101
+00:02:59,792 --> 00:03:04,192
+what we thought we were for. So there's
+
+102
+00:03:01,792 --> 00:03:06,592
+this sort of existential angst that
+
+103
+00:03:04,192 --> 00:03:08,192
+we're having as software engineers where
+
+104
+00:03:06,592 --> 00:03:10,292
+the thing that we spent all of our day
+
+105
+00:03:08,192 --> 00:03:12,692
+doing done is is very automatable. It
+
+106
+00:03:10,292 --> 00:03:14,891
+turns out our expertise is I think
+
+107
+00:03:12,692 --> 00:03:16,692
+amplified. Like if you have all of that
+
+108
+00:03:14,891 --> 00:03:18,692
+expertise as a programmer you can you
+
+109
+00:03:16,692 --> 00:03:20,192
+can fly to the moon with these things,
+
+110
+00:03:18,692 --> 00:03:22,692
+but the work that you're doing is very
+
+111
+00:03:20,192 --> 00:03:24,592
+different. You're not spending time
+
+112
+00:03:22,692 --> 00:03:25,891
+like writing code and sort of like
+
+113
+00:03:24,592 --> 00:03:27,292
+looking at each line of code and
+
+114
+00:03:25,891 --> 00:03:28,692
+figuring out how it works. You're
+
+115
+00:03:27,292 --> 00:03:29,991
+operating at a much higher level, which
+
+116
+00:03:28,692 --> 00:03:31,492
+some people are enjoying and some people
+
+117
+00:03:29,991 --> 00:03:32,792
+are finding very upsetting.
+
+118
+00:03:31,491 --> 00:03:34,491
+>> If you were to project out into the
+
+119
+00:03:32,792 --> 00:03:35,592
+future do you feel like we will continue
+
+120
+00:03:34,491 --> 00:03:38,091
+to need
+
+121
+00:03:35,592 --> 00:03:40,092
+uh you know experienced studied
+
+122
+00:03:38,092 --> 00:03:42,192
+engineers or do you think AI is going to
+
+123
+00:03:40,092 --> 00:03:42,792
+just you know do all these things for
+
+124
+00:03:42,192 --> 00:03:44,492
+us?
+
+125
+00:03:42,792 --> 00:03:46,192
+>> There are so many skills here around
+
+126
+00:03:44,491 --> 00:03:47,891
+understanding what's possible to build,
+
+127
+00:03:46,192 --> 00:03:49,492
+what's a good idea to build, what are
+
+128
+00:03:47,891 --> 00:03:50,792
+the trade-offs in these things that we
+
+129
+00:03:49,491 --> 00:03:52,591
+decide to go ahead and build, what are
+
+130
+00:03:50,792 --> 00:03:53,891
+the characteristics that matter, how do
+
+131
+00:03:52,592 --> 00:03:56,092
+you make sure it's performant and
+
+132
+00:03:53,891 --> 00:03:57,891
+secure, and all of these things. And the
+
+133
+00:03:56,092 --> 00:03:59,892
+only one of those these are all
+
+134
+00:03:57,891 --> 00:04:01,591
+responsibilities of engineers. The only
+
+135
+00:03:59,891 --> 00:04:03,593
+one that's sort of fading away is the
+
+136
+00:04:01,592 --> 00:04:05,594
+ability to sit and type out the code.
+
+137
+00:04:03,593 --> 00:04:07,093
+And typing out the code is something
+
+138
+00:04:05,593 --> 00:04:08,894
+which a lot of people really enjoyed.
+
+139
+00:04:07,093 --> 00:04:11,593
+That was their favorite part of the job.
+
+140
+00:04:08,894 --> 00:04:13,794
+I really again, I sound like a crazy
+
+141
+00:04:11,593 --> 00:04:15,493
+person to say it. I think 98% of the
+
+142
+00:04:13,794 --> 00:04:17,194
+code I've written in the past 6 months
+
+143
+00:04:15,493 --> 00:04:19,694
+has been written for me,
+
+144
+00:04:17,194 --> 00:04:20,593
+which is I I I if you told me that a
+
+145
+00:04:19,694 --> 00:04:22,694
+year ago, I would have been very
+
+146
+00:04:20,593 --> 00:04:25,093
+surprised to have got to that point.
+
+147
+00:04:22,694 --> 00:04:26,794
+But the fact that I am I have those
+
+148
+00:04:25,093 --> 00:04:28,293
+engineering skills is the reason I can
+
+149
+00:04:26,793 --> 00:04:30,293
+operate these things so fast. Like I
+
+150
+00:04:28,293 --> 00:04:32,593
+have trouble imagining in the future in
+
+151
+00:04:30,293 --> 00:04:34,193
+which somebody who's not technically
+
+152
+00:04:32,593 --> 00:04:36,694
+engaged with what's going on, who isn't
+
+153
+00:04:34,194 --> 00:04:38,494
+a specialist, is conjuring up software
+
+154
+00:04:36,694 --> 00:04:40,093
+that's not just good for personal use,
+
+155
+00:04:38,494 --> 00:04:41,194
+but good for other people to use as
+
+156
+00:04:40,093 --> 00:04:43,493
+well.
+
+157
+00:04:41,194 --> 00:04:44,694
+I mean, that said, it's also surprising,
+
+158
+00:04:43,494 --> 00:04:46,894
+you know, the way things have changed is
+
+159
+00:04:44,694 --> 00:04:48,294
+so surprising. I'm very much into like
+
+160
+00:04:46,894 --> 00:04:49,994
+I'm playing around a lot with vibe game
+
+161
+00:04:48,293 --> 00:04:52,193
+development at the moment, which is a
+
+162
+00:04:49,994 --> 00:04:53,594
+fascinating space to be exploring
+
+163
+00:04:52,194 --> 00:04:55,494
+because it's so low risk, right? You
+
+164
+00:04:53,593 --> 00:04:57,293
+would hope that bugs in your game are
+
+165
+00:04:55,494 --> 00:05:00,094
+not going to crash the stock market,
+
+166
+00:04:57,293 --> 00:05:02,293
+although who knows these days. Um but
+
+167
+00:05:00,093 --> 00:05:04,093
+yeah, so I keep on likening this to
+
+168
+00:05:02,293 --> 00:05:06,493
+plumbers, right? Like I can go on
+
+169
+00:05:04,093 --> 00:05:08,694
+YouTube and I can learn how to unblock
+
+170
+00:05:06,494 --> 00:05:10,794
+my drain. Like all of the information I
+
+171
+00:05:08,694 --> 00:05:13,093
+need for for doing home plumbing is
+
+172
+00:05:10,793 --> 00:05:14,894
+available to me. I don't want to do it.
+
+173
+00:05:13,093 --> 00:05:17,894
+Like I I would much rather pay a
+
+174
+00:05:14,894 --> 00:05:20,793
+plumber. I think most human beings
+
+175
+00:05:17,894 --> 00:05:22,593
+do not they do not like like thrive at
+
+176
+00:05:20,793 --> 00:05:24,894
+the idea of building software, no matter
+
+177
+00:05:22,593 --> 00:05:26,793
+how easy we make it for them. It's just
+
+178
+00:05:24,894 --> 00:05:28,793
+not something that's that's interesting
+
+179
+00:05:26,793 --> 00:05:30,993
+to them as a way to spend their time.
+
+180
+00:05:28,793 --> 00:05:32,793
+And I also feel like
+
+181
+00:05:30,994 --> 00:05:35,694
+as professionals, our job is to do it
+
+182
+00:05:32,793 --> 00:05:37,394
+better. Like anyone can fire up Claude
+
+183
+00:05:35,694 --> 00:05:38,794
+and ask it to build a simple app that
+
+184
+00:05:37,394 --> 00:05:40,694
+does X.
+
+185
+00:05:38,793 --> 00:05:42,493
+We should be operating at the next
+
+186
+00:05:40,694 --> 00:05:43,994
+on another plane of existence, right? We
+
+187
+00:05:42,494 --> 00:05:46,294
+should be building the kind of
+
+188
+00:05:43,994 --> 00:05:47,794
+sophisticated systems that we're that
+
+189
+00:05:46,293 --> 00:05:49,493
+this stuff enables us to build that we
+
+190
+00:05:47,793 --> 00:05:51,493
+couldn't have built beforehand. So I'm
+
+191
+00:05:49,494 --> 00:05:53,394
+still I'm still optimistic about my
+
+192
+00:05:51,494 --> 00:05:54,694
+career prospects and and the sort of
+
+193
+00:05:53,394 --> 00:05:56,694
+overall career of software engineering.
+
+194
+00:05:54,694 --> 00:05:59,494
+I think the one thing to watch out for
+
+195
+00:05:56,694 --> 00:06:00,994
+is if the only thing you enjoy is
+
+196
+00:05:59,494 --> 00:06:02,394
+somebody else giving you a spec and then
+
+197
+00:06:00,994 --> 00:06:03,894
+you you sit down and you figure out how
+
+198
+00:06:02,394 --> 00:06:05,494
+to turn that into code, that's the thing
+
+199
+00:06:03,894 --> 00:06:07,293
+that's most at risk at the moment.
+
+200
+00:06:05,494 --> 00:06:07,795
+>> This episode is brought to you by this
+
+201
+00:06:07,293 --> 00:06:10,594
+season's
+
+202
+00:06:07,795 --> 00:06:13,295
+>> presenting sponsor, WorkOS. What do
+
+203
+00:06:10,595 --> 00:06:15,195
+OpenAI, Anthropic, Cursor, Replit,
+
+204
+00:06:13,295 --> 00:06:17,095
+Sierra, Clay, and hundreds of other
+
+205
+00:06:15,194 --> 00:06:19,495
+winning companies have in common?
+
+206
+00:06:17,095 --> 00:06:21,595
+They're all powered by WorkOS. If you're
+
+207
+00:06:19,495 --> 00:06:23,894
+building for enterprises, you have felt
+
+208
+00:06:21,595 --> 00:06:27,395
+the pain of integrating single sign-on,
+
+209
+00:06:23,894 --> 00:06:29,794
+SCIM, RBAC, and audit logs. WorkOS turns
+
+210
+00:06:27,394 --> 00:06:32,294
+those deal blockers into drop-in APIs
+
+211
+00:06:29,795 --> 00:06:33,694
+built for B2B SaaS. And now there's a
+
+212
+00:06:32,295 --> 00:06:36,694
+new kind of user that needs [music]
+
+213
+00:06:33,694 --> 00:06:39,094
+access to your app, agents. AI agents
+
+214
+00:06:36,694 --> 00:06:41,094
+need to register, authenticate, and get
+
+215
+00:06:39,095 --> 00:06:43,395
+permissions [music] just like a person.
+
+216
+00:06:41,095 --> 00:06:45,795
+WorkOS handles it all. Agent auth to
+
+217
+00:06:43,394 --> 00:06:48,495
+give agents scope, revocable identities,
+
+218
+00:06:45,795 --> 00:06:50,194
+agent registration with Auth and D, and
+
+219
+00:06:48,495 --> 00:06:52,894
+Air Lock [music] to judge every agent
+
+220
+00:06:50,194 --> 00:06:55,495
+action and allow, deny, or escalate to a
+
+221
+00:06:52,894 --> 00:06:57,495
+human. I've noticed that every startup
+
+222
+00:06:55,495 --> 00:07:00,795
+that I'm an investor in that expands
+
+223
+00:06:57,495 --> 00:07:03,694
+upmarket ends up using WorkOS because
+
+224
+00:07:00,795 --> 00:07:06,395
+they're the best. Go to workos.com to
+
+225
+00:07:03,694 --> 00:07:07,795
+make your app enterprise-ready today.
+
+226
+00:07:06,394 --> 00:07:09,683
+>> There's a couple downsides to this
+
+227
+00:07:07,795 --> 00:07:10,795
+future that you talk about. The
+
+228
+00:07:09,684 --> 00:07:13,895
+[clears throat] one is you you had this
+
+229
+00:07:10,795 --> 00:07:15,295
+term you coined, AI mania, that you
+
+230
+00:07:13,894 --> 00:07:16,894
+yourself
+
+231
+00:07:15,295 --> 00:07:18,795
+fall into. Talk about that.
+
+232
+00:07:16,894 --> 00:07:21,194
+>> I am in a bout of AI mania at the
+
+233
+00:07:18,795 --> 00:07:23,495
+moment, actually, in in brought on by
+
+234
+00:07:21,194 --> 00:07:25,495
+Claude Fable 5.2, which came out a
+
+235
+00:07:23,495 --> 00:07:27,795
+couple of weeks ago. So my definition of
+
+236
+00:07:25,495 --> 00:07:28,694
+AI mania, you've got AI psychosis, which
+
+237
+00:07:27,795 --> 00:07:30,095
+is the thing where you think the
+
+238
+00:07:28,694 --> 00:07:31,795
+chatbots are in love with you and you
+
+239
+00:07:30,095 --> 00:07:35,095
+get very confused about what's real and
+
+240
+00:07:31,795 --> 00:07:36,395
+what isn't. AI mania is the thing where
+
+241
+00:07:35,095 --> 00:07:37,995
+because you have access to this
+
+242
+00:07:36,394 --> 00:07:40,094
+technology, you can't put it down.
+
+243
+00:07:37,995 --> 00:07:41,495
+You're like, any any moment that my
+
+244
+00:07:40,095 --> 00:07:44,095
+agent isn't building something for me is
+
+245
+00:07:41,495 --> 00:07:45,795
+wasted time and you're losing sleep
+
+246
+00:07:44,095 --> 00:07:47,095
+because you're you're up like thinking
+
+247
+00:07:45,795 --> 00:07:49,395
+just one more prompt, just one more
+
+248
+00:07:47,095 --> 00:07:52,595
+thing that I can build. And
+
+249
+00:07:49,394 --> 00:07:54,495
+as so Claude Fable 5.2 is Anthropic's
+
+250
+00:07:52,595 --> 00:07:55,995
+latest, greatest model that came out a
+
+251
+00:07:54,495 --> 00:07:57,894
+couple of weeks ago.
+
+252
+00:07:55,995 --> 00:07:59,295
+It's another one of those things where
+
+253
+00:07:57,894 --> 00:08:00,894
+it's just got slightly better in a way
+
+254
+00:07:59,295 --> 00:08:02,795
+that tips over, so that some of my
+
+255
+00:08:00,894 --> 00:08:04,694
+absolute hardest problems the projects
+
+256
+00:08:02,795 --> 00:08:06,495
+that I've been sort of
+
+257
+00:08:04,694 --> 00:08:08,497
+procrastinating on for years at this
+
+258
+00:08:06,495 --> 00:08:09,997
+point, because I know there's a level of
+
+259
+00:08:08,497 --> 00:08:12,097
+detail in there that's going to take me
+
+260
+00:08:09,997 --> 00:08:13,797
+sort of a solid week of thinking to get
+
+261
+00:08:12,096 --> 00:08:15,496
+to. I've been pointing at them and it's
+
+262
+00:08:13,797 --> 00:08:16,897
+solving them, like it's figuring them
+
+263
+00:08:15,497 --> 00:08:19,297
+out for me.
+
+264
+00:08:16,896 --> 00:08:21,896
+Fable 5.2 it's unlocked this new level
+
+265
+00:08:19,297 --> 00:08:23,797
+of capability where problems that I have
+
+266
+00:08:21,896 --> 00:08:25,697
+been sort of banging my head against for
+
+267
+00:08:23,797 --> 00:08:27,297
+literally years at this point, I can
+
+268
+00:08:25,697 --> 00:08:29,297
+throw them at Fable and say hey give me
+
+269
+00:08:27,297 --> 00:08:30,997
+some options and it will unblock me. It
+
+270
+00:08:29,297 --> 00:08:32,396
+will give me here's two or three ways
+
+271
+00:08:30,997 --> 00:08:34,697
+that you could approach this and one of
+
+272
+00:08:32,395 --> 00:08:36,697
+at least one of those will be put send
+
+273
+00:08:34,697 --> 00:08:38,797
+me in the direction I want to go. So
+
+274
+00:08:36,697 --> 00:08:41,496
+this weekend I think just on Sunday I
+
+275
+00:08:38,797 --> 00:08:43,497
+shipped six upgrades, six updates, six
+
+276
+00:08:41,496 --> 00:08:45,096
+releases to different pieces of software
+
+277
+00:08:43,496 --> 00:08:47,096
+that I've got with a whole bunch of
+
+278
+00:08:45,096 --> 00:08:49,197
+features which I previously thought were
+
+279
+00:08:47,096 --> 00:08:50,896
+going to be weeks of work and I ended up
+
+280
+00:08:49,197 --> 00:08:52,697
+getting them done in sort of like a few
+
+281
+00:08:50,897 --> 00:08:54,297
+hours or half a day.
+
+282
+00:08:52,697 --> 00:08:56,096
+And on the one hand that's thrilling, on
+
+283
+00:08:54,297 --> 00:08:57,497
+the other hand I'm I'm I haven't been
+
+284
+00:08:56,096 --> 00:08:59,396
+sleeping well. I'm sort of feeling a
+
+285
+00:08:57,496 --> 00:09:01,896
+little bit dizzy. I've got all of these
+
+286
+00:08:59,397 --> 00:09:03,497
+plates spinning at once um
+
+287
+00:09:01,897 --> 00:09:06,197
+and that's something where I had a bout
+
+288
+00:09:03,496 --> 00:09:08,796
+of AI mania back in January of January
+
+289
+00:09:06,197 --> 00:09:10,996
+of this year which I overcame eventually
+
+290
+00:09:08,797 --> 00:09:12,096
+because you know you you kind of get to
+
+291
+00:09:10,996 --> 00:09:13,697
+the point where you think does anyone
+
+292
+00:09:12,096 --> 00:09:15,396
+really need this thing that I'm
+
+293
+00:09:13,697 --> 00:09:16,897
+building? Um
+
+294
+00:09:15,397 --> 00:09:18,597
+I expect that my current bout will
+
+295
+00:09:16,897 --> 00:09:20,797
+subside. It's just that sort of
+
+296
+00:09:18,596 --> 00:09:22,697
+excitement when suddenly all of these
+
+297
+00:09:20,797 --> 00:09:24,596
+problems that you thought were not
+
+298
+00:09:22,697 --> 00:09:25,797
+impossible but difficult enough that
+
+299
+00:09:24,596 --> 00:09:27,297
+you're going to have to dedicate large
+
+300
+00:09:25,797 --> 00:09:28,997
+amounts of time to, they just start
+
+301
+00:09:27,297 --> 00:09:30,897
+falling like dominoes.
+
+302
+00:09:28,996 --> 00:09:32,596
+>> Are you a little anxious right now being
+
+303
+00:09:30,897 --> 00:09:34,397
+in this podcast wait
+
+304
+00:09:32,596 --> 00:09:36,396
+concerned your agents aren't working and
+
+305
+00:09:34,397 --> 00:09:37,716
+maybe blocked on something?
+
+306
+00:09:36,397 --> 00:09:38,297
+>> A little tiny bit.
+
+307
+00:09:37,716 --> 00:09:39,596
+[laughter]
+
+308
+00:09:38,297 --> 00:09:40,596
+I tried tried to put that put that
+
+309
+00:09:39,596 --> 00:09:42,797
+aside.
+
+310
+00:09:40,596 --> 00:09:45,096
+>> Okay, let's
+
+311
+00:09:42,797 --> 00:09:46,596
+Um what is it that Fable 5.2 unlocked?
+
+312
+00:09:45,096 --> 00:09:48,396
+Is there anything specific you put your
+
+313
+00:09:46,596 --> 00:09:49,996
+your kind of finger on of just like
+
+314
+00:09:48,397 --> 00:09:51,897
+here's what it got really good at or is
+
+315
+00:09:49,996 --> 00:09:53,396
+it just it was smarter it can do more?
+
+316
+00:09:51,897 --> 00:09:55,297
+>> I mean specifically for for for the
+
+317
+00:09:53,397 --> 00:09:58,297
+stuff that I do it's all like like for
+
+318
+00:09:55,297 --> 00:10:00,897
+the code stuff it's partly a taste thing
+
+319
+00:09:58,297 --> 00:10:02,596
+like it's level of of taste in what good
+
+320
+00:10:00,897 --> 00:10:04,297
+code looks like. The the the the model's
+
+321
+00:10:02,596 --> 00:10:05,896
+been good at this for for sort of six
+
+322
+00:10:04,297 --> 00:10:08,797
+months now, but
+
+323
+00:10:05,897 --> 00:10:12,298
+it really is almost like it's reading my
+
+324
+00:10:08,797 --> 00:10:14,697
+mind, you know. Like, um, in one case, I
+
+325
+00:10:12,298 --> 00:10:16,398
+told it to design a new quite complex
+
+326
+00:10:14,697 --> 00:10:17,997
+piece of software, and without even
+
+327
+00:10:16,398 --> 00:10:19,298
+telling to, it found another piece of
+
+328
+00:10:17,998 --> 00:10:20,498
+software I'd written that was similar to
+
+329
+00:10:19,298 --> 00:10:22,298
+that and said, "Oh, I see the
+
+330
+00:10:20,498 --> 00:10:24,098
+conventions it uses," bump. And it and
+
+331
+00:10:22,298 --> 00:10:26,197
+the design that it came up with was
+
+332
+00:10:24,097 --> 00:10:27,997
+basically flawless. It was exactly what
+
+333
+00:10:26,197 --> 00:10:29,597
+I would have done if I'd spent several
+
+334
+00:10:27,998 --> 00:10:31,098
+hours thinking about it, but it churned
+
+335
+00:10:29,597 --> 00:10:32,997
+this out in a couple of minutes. And
+
+336
+00:10:31,097 --> 00:10:34,497
+this keeps on happening. And I don't
+
+337
+00:10:32,998 --> 00:10:37,698
+know if it's um
+
+338
+00:10:34,498 --> 00:10:39,298
+maybe I'm just lucky in that my taste
+
+339
+00:10:37,697 --> 00:10:41,597
+aligns almost perfectly with with
+
+340
+00:10:39,298 --> 00:10:43,597
+Fable's taste. But it, it really, it
+
+341
+00:10:41,597 --> 00:10:46,497
+almost feels like I've been able to sort
+
+342
+00:10:43,597 --> 00:10:50,397
+of clone myself into a weird sort of
+
+343
+00:10:46,498 --> 00:10:52,098
+like, um, very very focused, very fast,
+
+344
+00:10:50,398 --> 00:10:53,798
+weird little version of me that I can
+
+345
+00:10:52,097 --> 00:10:54,997
+throw tasks at, and it comes, comes up
+
+346
+00:10:53,798 --> 00:10:55,998
+with things, and I'm like, "Yep, that,
+
+347
+00:10:54,998 --> 00:10:56,798
+that's what, that's what I would have
+
+348
+00:10:55,998 --> 00:10:58,098
+done."
+
+349
+00:10:56,798 --> 00:11:00,197
+>> Is Anthropic just way ahead at this
+
+350
+00:10:58,097 --> 00:11:02,997
+point of OpenAI's models?
+
+351
+00:11:00,197 --> 00:11:04,997
+>> Yes right now, but I wouldn't hold like
+
+352
+00:11:02,998 --> 00:11:07,598
+I expect OpenAI always catch up within a
+
+353
+00:11:04,998 --> 00:11:10,298
+few months. Like um my favorite example
+
+354
+00:11:07,597 --> 00:11:11,298
+of how far Anthropic ahead are ahead at
+
+355
+00:11:10,298 --> 00:11:13,498
+the moment is actually the game
+
+356
+00:11:11,298 --> 00:11:15,597
+development stuff. So
+
+357
+00:11:13,498 --> 00:11:16,798
+a few months ago, I was tinkering with
+
+358
+00:11:15,597 --> 00:11:19,897
+with with getting these models to build
+
+359
+00:11:16,798 --> 00:11:21,798
+games. And the games that they built
+
+360
+00:11:19,898 --> 00:11:23,498
+looked like computer games, and you'd
+
+361
+00:11:21,798 --> 00:11:25,697
+play them for a minute and a half and
+
+362
+00:11:23,498 --> 00:11:27,398
+you'd get bored. You're like, okay
+
+363
+00:11:25,697 --> 00:11:28,597
+I can move the mouse around and try find
+
+364
+00:11:27,398 --> 00:11:30,498
+the cheese and get chased by the cat,
+
+365
+00:11:28,597 --> 00:11:31,798
+but there's there's nothing really here.
+
+366
+00:11:30,498 --> 00:11:33,498
+And after a couple of minutes, you you
+
+367
+00:11:31,798 --> 00:11:35,697
+you lose interest. And I thought at the
+
+368
+00:11:33,498 --> 00:11:37,098
+time that this was
+
+369
+00:11:35,697 --> 00:11:38,597
+proof that the models there was
+
+370
+00:11:37,097 --> 00:11:40,798
+something inherently human about
+
+371
+00:11:38,597 --> 00:11:42,298
+designing a game. Like game design I
+
+372
+00:11:40,798 --> 00:11:43,998
+think game design and game programming
+
+373
+00:11:42,298 --> 00:11:45,398
+is one of the highest
+
+374
+00:11:43,998 --> 00:11:47,098
+most challenging form of computer
+
+375
+00:11:45,398 --> 00:11:49,498
+programming. Like you look at something
+
+376
+00:11:47,097 --> 00:11:51,798
+compare Grand Theft Auto V to I don't
+
+377
+00:11:49,498 --> 00:11:53,698
+know Microsoft Excel. One of those is a
+
+378
+00:11:51,798 --> 00:11:55,597
+much more elaborate and complicated
+
+379
+00:11:53,697 --> 00:11:58,298
+product than the others and Excel is is
+
+380
+00:11:55,597 --> 00:11:59,697
+is no slouch. Um
+
+381
+00:11:58,298 --> 00:12:01,798
+and so
+
+382
+00:11:59,697 --> 00:12:03,197
+I kind I kind of it it it it warmed my
+
+383
+00:12:01,798 --> 00:12:05,097
+programmer heart to know that these
+
+384
+00:12:03,197 --> 00:12:07,298
+things at least they can't build games
+
+385
+00:12:05,097 --> 00:12:11,397
+that are genuinely fun. And then it was
+
+386
+00:12:07,298 --> 00:12:13,198
+Claude Opus 5.5 had come out. And just
+
+387
+00:12:11,398 --> 00:12:15,199
+as a sort of experiment, I gave it one
+
+388
+00:12:13,198 --> 00:12:17,998
+of my game projects and I told it, this
+
+389
+00:12:15,198 --> 00:12:19,899
+isn't fun, make it lots of fun.
+
+390
+00:12:17,999 --> 00:12:22,499
+And I left it crunching for 12 hours
+
+391
+00:12:19,899 --> 00:12:24,298
+overnight and the game is a command and
+
+392
+00:12:22,499 --> 00:12:25,798
+conquer style real-time strategy game.
+
+393
+00:12:24,298 --> 00:12:27,598
+So you build tanks and send them off to
+
+394
+00:12:25,798 --> 00:12:29,798
+attack the enemy and so forth.
+
+395
+00:12:27,599 --> 00:12:31,899
+And overnight it play tested it a
+
+396
+00:12:29,798 --> 00:12:33,999
+thousand times. It simulated a thousand
+
+397
+00:12:31,899 --> 00:12:35,298
+battles and it rebalanced the entire
+
+398
+00:12:33,999 --> 00:12:36,999
+game. It's like, okay, that tank needs
+
+399
+00:12:35,298 --> 00:12:38,198
+to be more expensive. There's no reason
+
+400
+00:12:36,999 --> 00:12:39,499
+for people to go into the middle of the
+
+401
+00:12:38,198 --> 00:12:41,098
+map except for attacking each other.
+
+402
+00:12:39,499 --> 00:12:42,899
+Let's give them objectives to fight
+
+403
+00:12:41,099 --> 00:12:44,699
+over. When an explosion goes off, we
+
+404
+00:12:42,899 --> 00:12:46,599
+should shake the screen cuz that's more
+
+405
+00:12:44,698 --> 00:12:49,298
+fun, which it is. Actually, it is more
+
+406
+00:12:46,599 --> 00:12:51,599
+fun if the screen shakes. Um it added
+
+407
+00:12:49,298 --> 00:12:54,298
+badges and achievements and extra
+
+408
+00:12:51,599 --> 00:12:55,799
+challenges and all of this stuff. And I
+
+409
+00:12:54,298 --> 00:12:57,098
+came back in the morning and I played it
+
+410
+00:12:55,798 --> 00:12:59,298
+and it and it I played it for 15
+
+411
+00:12:57,099 --> 00:13:00,899
+minutes. Like it was now it had gone
+
+412
+00:12:59,298 --> 00:13:03,499
+from a game which was
+
+413
+00:13:00,899 --> 00:13:05,698
+pretty but kind of boring to genuinely
+
+414
+00:13:03,499 --> 00:13:07,199
+entertaining. And since then I've tried
+
+415
+00:13:05,698 --> 00:13:09,098
+a bunch of other similar projects and
+
+416
+00:13:07,198 --> 00:13:11,399
+yeah, something about the the anthropic
+
+417
+00:13:09,099 --> 00:13:14,099
+models have a sense of fun that the open
+
+418
+00:13:11,399 --> 00:13:16,999
+AI models don't have yet. Like GPT-6
+
+419
+00:13:14,099 --> 00:13:19,399
+Astra is the best open AI model.
+
+420
+00:13:16,999 --> 00:13:21,298
+I've not seen that spark of insight from
+
+421
+00:13:19,399 --> 00:13:23,298
+it yet into actually building a fun
+
+422
+00:13:21,298 --> 00:13:25,198
+game. I would be shocked if it doesn't
+
+423
+00:13:23,298 --> 00:13:27,399
+get there in the next version just given
+
+424
+00:13:25,198 --> 00:13:29,198
+how close this horse race is.
+
+425
+00:13:27,399 --> 00:13:30,499
+Um with the other thing relating to
+
+426
+00:13:29,198 --> 00:13:31,498
+games about and this is an exciting
+
+427
+00:13:30,499 --> 00:13:34,199
+thing from the past two months, the
+
+428
+00:13:31,499 --> 00:13:38,099
+models can do 3D modeling now. Like they
+
+429
+00:13:34,198 --> 00:13:40,399
+can create 3D models in Blender and
+
+430
+00:13:38,099 --> 00:13:42,899
+JavaScript and just any 3D technology
+
+431
+00:13:40,399 --> 00:13:45,399
+you give them, they can create really
+
+432
+00:13:42,899 --> 00:13:47,899
+really compelling 3D models of things
+
+433
+00:13:45,399 --> 00:13:49,698
+and that was not true four months ago.
+
+434
+00:13:47,899 --> 00:13:51,298
+And this is interesting for a couple of
+
+435
+00:13:49,698 --> 00:13:53,098
+reasons. Firstly, for game projects, now
+
+436
+00:13:51,298 --> 00:13:55,499
+you can build fully 3D games. I've been
+
+437
+00:13:53,099 --> 00:13:57,499
+building giant stomping mech robots with
+
+438
+00:13:55,499 --> 00:13:58,798
+laser beams for eyes and rockets on
+
+439
+00:13:57,499 --> 00:14:00,798
+their shoulders and stuff and it looks
+
+440
+00:13:58,798 --> 00:14:03,598
+great. Um
+
+441
+00:14:00,798 --> 00:14:05,298
+but also it ties into robotics. Like I
+
+442
+00:14:03,599 --> 00:14:07,299
+think the reason they're good at 3D
+
+443
+00:14:05,298 --> 00:14:09,899
+modeling is the labs have been focusing
+
+444
+00:14:07,298 --> 00:14:10,798
+on 3D sort of spatial reasoning because
+
+445
+00:14:09,899 --> 00:14:12,298
+that's what you need if you're going to
+
+446
+00:14:10,798 --> 00:14:14,399
+point a webcam at robot arm and have it
+
+447
+00:14:12,298 --> 00:14:16,201
+go and pick something up. And And some
+
+448
+00:14:14,399 --> 00:14:19,201
+amazing results right now from people
+
+449
+00:14:16,201 --> 00:14:21,100
+who are using like GPT 6 Astra with the
+
+450
+00:14:19,201 --> 00:14:23,000
+robot arm and saying, hey, look,
+
+451
+00:14:21,100 --> 00:14:24,701
+this is most
+
+452
+00:14:23,000 --> 00:14:27,300
+we thought we'd need special world
+
+453
+00:14:24,701 --> 00:14:29,801
+models the 3D for for robots. Turns out
+
+454
+00:14:27,301 --> 00:14:31,600
+no, a standard LLM with vision that's
+
+455
+00:14:29,801 --> 00:14:33,100
+been trained in 3D spatial reasoning can
+
+456
+00:14:31,600 --> 00:14:34,301
+do that kind of thing too.
+
+457
+00:14:33,100 --> 00:14:35,701
+>> Wow, that is really interesting. We had
+
+458
+00:14:34,301 --> 00:14:37,501
+Fay Fay on the podcast who's building
+
+459
+00:14:35,701 --> 00:14:38,500
+world labs and that was her pitch that
+
+460
+00:14:37,500 --> 00:14:40,800
+you need
+
+461
+00:14:38,500 --> 00:14:42,500
+uh dedicated world models versus LLMs to
+
+462
+00:14:40,801 --> 00:14:43,801
+build effective robots and you're saying
+
+463
+00:14:42,500 --> 00:14:45,900
+that may not be necessary.
+
+464
+00:14:43,801 --> 00:14:48,501
+>> It might not be true. Yeah, the the
+
+465
+00:14:45,900 --> 00:14:50,100
+early the the current if if I was all in
+
+466
+00:14:48,500 --> 00:14:52,900
+on world models, I'd be having a little
+
+467
+00:14:50,100 --> 00:14:54,801
+bit of a sort of shaky moment right now.
+
+468
+00:14:52,900 --> 00:14:55,900
+>> Oh man. By the way, hopefully these
+
+469
+00:14:54,801 --> 00:14:59,001
+robots they're building don't have
+
+470
+00:14:55,900 --> 00:14:59,000
+lasers like your Mecca.
+
+471
+00:14:59,301 --> 00:15:03,001
+>> I was glad Claude didn't throw up any
+
+472
+00:15:01,100 --> 00:15:04,500
+ethics complaints about my my my laser
+
+473
+00:15:03,000 --> 00:15:05,500
+beams for eyes. That was that was a
+
+474
+00:15:04,500 --> 00:15:06,701
+relief.
+
+475
+00:15:05,500 --> 00:15:08,100
+>> So this games thing, this is something
+
+476
+00:15:06,701 --> 00:15:09,500
+you wrote about that this is another
+
+477
+00:15:08,100 --> 00:15:11,400
+inflection you noticed. This is just
+
+478
+00:15:09,500 --> 00:15:12,900
+like this was not possible. Now you can
+
+479
+00:15:11,400 --> 00:15:14,600
+build incredible games with AI,
+
+480
+00:15:12,900 --> 00:15:17,500
+something people may not be aware of.
+
+481
+00:15:14,600 --> 00:15:20,100
+>> Yes, and that one's so I was at the AI
+
+482
+00:15:17,500 --> 00:15:21,000
+Code Summit conference just a few days
+
+483
+00:15:20,100 --> 00:15:23,100
+ago
+
+484
+00:15:21,000 --> 00:15:24,400
+and almost everyone I talked to would
+
+485
+00:15:23,100 --> 00:15:26,400
+go, oh yeah, and they'd pull out their
+
+486
+00:15:24,400 --> 00:15:28,000
+phone and they'd have a game project and
+
+487
+00:15:26,400 --> 00:15:30,400
+they they they'd be doing something
+
+488
+00:15:28,000 --> 00:15:32,201
+because it's suddenly easy. It's not
+
+489
+00:15:30,400 --> 00:15:35,800
+just that it became possible. It's that
+
+490
+00:15:32,201 --> 00:15:38,201
+you can build a compelling game on any
+
+491
+00:15:35,801 --> 00:15:40,301
+sort of almost any genre you like very
+
+492
+00:15:38,201 --> 00:15:43,100
+very quickly. I mean it costs a bunch of
+
+493
+00:15:40,301 --> 00:15:44,600
+tokens, but um but and it's so much fun
+
+494
+00:15:43,100 --> 00:15:47,000
+and it's so low risk. Like if you
+
+495
+00:15:44,600 --> 00:15:49,600
+haven't tried vibe coding anything, vibe
+
+496
+00:15:47,000 --> 00:15:51,500
+coding a game is almost risk free. Like
+
+497
+00:15:49,600 --> 00:15:53,900
+there's very little that can go wrong. I
+
+498
+00:15:51,500 --> 00:15:55,100
+say almost because
+
+499
+00:15:53,900 --> 00:15:57,700
+one of the features I added to my
+
+500
+00:15:55,100 --> 00:15:59,600
+real-time strategy game is it's
+
+501
+00:15:57,701 --> 00:16:01,100
+it's an HTML and JavaScript game. I do
+
+502
+00:15:59,600 --> 00:16:02,400
+all of my stuff in HTML JavaScript
+
+503
+00:16:01,100 --> 00:16:05,000
+because then nobody has to install
+
+504
+00:16:02,400 --> 00:16:06,800
+anything on their on their devices and
+
+505
+00:16:05,000 --> 00:16:08,701
+if it breaks, the browser crashes. Like
+
+506
+00:16:06,801 --> 00:16:11,100
+that's the worst that can happen.
+
+507
+00:16:08,701 --> 00:16:13,100
+But I wanted multiplayer and for
+
+508
+00:16:11,100 --> 00:16:15,500
+multiplayer, I decided to try and get
+
+509
+00:16:13,100 --> 00:16:17,000
+audio-based multiplayer working because
+
+510
+00:16:15,500 --> 00:16:19,001
+you can listen the JavaScript can listen
+
+511
+00:16:17,000 --> 00:16:21,302
+to the to the microphone and it can make
+
+512
+00:16:19,001 --> 00:16:23,701
+sounds. So you can have them sort of
+
+513
+00:16:21,302 --> 00:16:25,302
+simulate old style modems and sync and
+
+514
+00:16:23,701 --> 00:16:27,601
+sort of tweet little noises to each
+
+515
+00:16:25,302 --> 00:16:29,502
+other. And I got this working. You could
+
+516
+00:16:27,601 --> 00:16:31,001
+put two phones next to each other and
+
+517
+00:16:29,501 --> 00:16:33,101
+play the game on two different phones
+
+518
+00:16:31,001 --> 00:16:34,301
+and it would sync up over these noises.
+
+519
+00:16:33,101 --> 00:16:36,601
+I thought this was the coolest thing
+
+520
+00:16:34,302 --> 00:16:38,601
+ever. I showed it to my wife and she got
+
+521
+00:16:36,601 --> 00:16:40,501
+tinnitus for three days from the noises.
+
+522
+00:16:38,601 --> 00:16:42,501
+She was like this is this is a
+
+523
+00:16:40,501 --> 00:16:45,001
+nightmare. I think this might be my
+
+524
+00:16:42,501 --> 00:16:46,901
+worst ever vibe coding bug is giving my
+
+525
+00:16:45,001 --> 00:16:48,710
+wife a three three day headache.
+
+526
+00:16:46,902 --> 00:16:49,302
+>> Oh god. This is uh
+
+527
+00:16:48,711 --> 00:16:51,101
+[laughter]
+
+528
+00:16:49,302 --> 00:16:51,502
+this might be what bad AGI ends up doing
+
+529
+00:16:51,101 --> 00:16:52,601
+with us.
+
+530
+00:16:51,501 --> 00:16:54,501
+>> Yeah.
+
+531
+00:16:52,601 --> 00:16:56,401
+So so don't do that. Don't try and build
+
+532
+00:16:54,501 --> 00:16:58,001
+multiplayer over over over sound wave.
+
+533
+00:16:56,402 --> 00:16:59,902
+That doesn't work.
+
+534
+00:16:58,001 --> 00:17:02,001
+>> Did you hear the sound or was like sub
+
+535
+00:16:59,902 --> 00:17:03,502
+>> yeah. It was audible. I thought it and
+
+536
+00:17:02,001 --> 00:17:06,902
+it was I found it a little bit annoying
+
+537
+00:17:03,501 --> 00:17:08,201
+and she's like this is this is awful.
+
+538
+00:17:06,902 --> 00:17:10,902
+>> Um so along those lines you built this
+
+539
+00:17:08,201 --> 00:17:13,301
+very cool um noise finding uh
+
+540
+00:17:10,902 --> 00:17:14,402
+thing where you found a beep in your
+
+541
+00:17:13,301 --> 00:17:15,301
+attic or something. Talk about that
+
+542
+00:17:14,402 --> 00:17:18,302
+project.
+
+543
+00:17:15,301 --> 00:17:19,801
+>> This was um last week. Um we have a room
+
+544
+00:17:18,301 --> 00:17:22,301
+full of boxes that we've never unpacked
+
+545
+00:17:19,801 --> 00:17:24,101
+and there's like 40 of them and
+
+546
+00:17:22,301 --> 00:17:26,000
+one of them started beeping and it was
+
+547
+00:17:24,102 --> 00:17:27,802
+one of those like low battery smoke
+
+548
+00:17:26,000 --> 00:17:30,402
+detector beeps, the ones that are
+
+549
+00:17:27,801 --> 00:17:32,501
+intermittent and you cannot directly
+
+550
+00:17:30,402 --> 00:17:34,902
+identify where it's coming from. And it
+
+551
+00:17:32,501 --> 00:17:37,601
+was driving us absolutely up the wall.
+
+552
+00:17:34,902 --> 00:17:39,302
+Our dog hates smoke alarms and so she'd
+
+553
+00:17:37,602 --> 00:17:41,902
+go and hide in the lavender bush anytime
+
+554
+00:17:39,301 --> 00:17:43,101
+she heard it. And my my wife was like I
+
+555
+00:17:41,902 --> 00:17:44,501
+can't be anywhere near this room. This
+
+556
+00:17:43,102 --> 00:17:46,802
+is this is terrible.
+
+557
+00:17:44,501 --> 00:17:48,501
+So I had two options. I could unpack all
+
+558
+00:17:46,801 --> 00:17:51,801
+40 boxes
+
+559
+00:17:48,501 --> 00:17:53,701
+or I could vibe code up a
+
+560
+00:17:51,801 --> 00:17:55,201
+a location mechanism that used five
+
+561
+00:17:53,701 --> 00:17:57,201
+different microphones around the room
+
+562
+00:17:55,201 --> 00:18:00,402
+and I had two phones and two laptops and
+
+563
+00:17:57,201 --> 00:18:02,301
+an iPad and I synced them all up and use
+
+564
+00:18:00,402 --> 00:18:03,701
+them to triangulate where the noise was
+
+565
+00:18:02,301 --> 00:18:05,701
+coming from.
+
+566
+00:18:03,701 --> 00:18:08,501
+And this was a I started this on Opus
+
+567
+00:18:05,701 --> 00:18:10,902
+5.5 and then Fable 5.2 came out that
+
+568
+00:18:08,501 --> 00:18:12,701
+day. So I switched to Fable to help help
+
+569
+00:18:10,902 --> 00:18:14,402
+help get help get it working. And I
+
+570
+00:18:12,701 --> 00:18:18,501
+found the sound. It it got it to within
+
+571
+00:18:14,402 --> 00:18:21,001
+40 cm. It had a diagram showing the room
+
+572
+00:18:18,501 --> 00:18:22,903
+with the five like the five points on it
+
+573
+00:18:21,001 --> 00:18:25,103
+and it was able to draw a little circle
+
+574
+00:18:22,903 --> 00:18:27,603
+and say within 40 centimeters this is
+
+575
+00:18:25,103 --> 00:18:30,503
+where I think it is. And it took me
+
+576
+00:18:27,603 --> 00:18:32,503
+probably about an hour and a half of
+
+577
+00:18:30,502 --> 00:18:34,302
+of of of of of poking at this thing.
+
+578
+00:18:32,502 --> 00:18:37,702
+Partly it was just making sure that
+
+579
+00:18:34,303 --> 00:18:39,603
+Claude Fabel had the ability to listen
+
+580
+00:18:37,702 --> 00:18:41,103
+on microphones in five different places.
+
+581
+00:18:39,603 --> 00:18:43,403
+And that was all again it was JavaScript
+
+582
+00:18:41,103 --> 00:18:45,803
+and HTML and a WebSocket connection that
+
+583
+00:18:43,403 --> 00:18:47,103
+was running. Um and I almost left it to
+
+584
+00:18:45,803 --> 00:18:50,103
+it. I'm like okay look you've got the
+
+585
+00:18:47,103 --> 00:18:51,803
+microphones now. Just try and figure out
+
+586
+00:18:50,103 --> 00:18:53,202
+when the beep happens and where it's
+
+587
+00:18:51,803 --> 00:18:55,003
+happening from. And it was saying things
+
+588
+00:18:53,202 --> 00:18:57,702
+like oh it looks like it's every 62
+
+589
+00:18:55,002 --> 00:18:59,502
+seconds. And and it got there. It it at
+
+590
+00:18:57,702 --> 00:19:00,903
+one point I told it
+
+591
+00:18:59,502 --> 00:19:02,102
+add a point on the map where you'd like
+
+592
+00:19:00,903 --> 00:19:03,603
+an extra microphone because I've got a
+
+593
+00:19:02,103 --> 00:19:05,103
+spare laptop.
+
+594
+00:19:03,603 --> 00:19:06,702
+And it was like okay put another laptop
+
+595
+00:19:05,103 --> 00:19:09,403
+here and that will help us get more
+
+596
+00:19:06,702 --> 00:19:11,802
+accurate. It seemed to work. It was fun
+
+597
+00:19:09,403 --> 00:19:14,103
+as well. When I started the project um
+
+598
+00:19:11,803 --> 00:19:16,603
+it dug up a Microsoft research paper
+
+599
+00:19:14,103 --> 00:19:17,603
+from 2007 called beep beep which was
+
+600
+00:19:16,603 --> 00:19:19,903
+about
+
+601
+00:19:17,603 --> 00:19:21,903
+using cheap consumer electronic
+
+602
+00:19:19,903 --> 00:19:23,502
+microphones to identify the location of
+
+603
+00:19:21,903 --> 00:19:25,002
+sounds even though they're like they're
+
+604
+00:19:23,502 --> 00:19:27,202
+not sort of scientifically accurate
+
+605
+00:19:25,002 --> 00:19:29,502
+instruments. And that worked. And that
+
+606
+00:19:27,202 --> 00:19:31,702
+was one of those sort of Fabel class
+
+607
+00:19:29,502 --> 00:19:34,202
+moments where you're like okay
+
+608
+00:19:31,702 --> 00:19:36,202
+this is this was possible because I gave
+
+609
+00:19:34,202 --> 00:19:37,903
+it a clear goal. I gave it the tools it
+
+610
+00:19:36,202 --> 00:19:39,702
+needed and the thing it was trying to do
+
+611
+00:19:37,903 --> 00:19:41,103
+was possible. Like if the thing's not
+
+612
+00:19:39,702 --> 00:19:42,302
+possible it's not going to get there.
+
+613
+00:19:41,103 --> 00:19:44,503
+But yeah you sort of step back and
+
+614
+00:19:42,303 --> 00:19:47,103
+you're like this is kind of an
+
+615
+00:19:44,502 --> 00:19:48,502
+extraordinary piece of like computer
+
+616
+00:19:47,103 --> 00:19:50,702
+science software engineering that
+
+617
+00:19:48,502 --> 00:19:51,903
+thing's pulled off for me. And I did it
+
+618
+00:19:50,702 --> 00:19:54,403
+because I wanted to find a beep in a
+
+619
+00:19:51,903 --> 00:19:55,903
+box. I found the beep in the box.
+
+620
+00:19:54,403 --> 00:19:58,903
+>> Incredible. This is a really good
+
+621
+00:19:55,903 --> 00:20:00,403
+example of when people people struggle
+
+622
+00:19:58,903 --> 00:20:01,603
+figure out what to do with a lot of with
+
+623
+00:20:00,403 --> 00:20:03,303
+these tools. They sit there and they're
+
+624
+00:20:01,603 --> 00:20:04,903
+like what should I ask you to build? And
+
+625
+00:20:03,303 --> 00:20:07,203
+one of the recurring pieces of advice I
+
+626
+00:20:04,903 --> 00:20:09,403
+hear and and share is find a problem you
+
+627
+00:20:07,202 --> 00:20:09,802
+have and just see if it can solve it for
+
+628
+00:20:09,403 --> 00:20:12,403
+you.
+
+629
+00:20:09,803 --> 00:20:14,403
+>> Yeah the harder the better as well. This
+
+630
+00:20:12,403 --> 00:20:16,002
+is um a problem that we have as an
+
+631
+00:20:14,403 --> 00:20:17,903
+industry right now. If you talk to all
+
+632
+00:20:16,002 --> 00:20:19,403
+of the people who create benchmarks it's
+
+633
+00:20:17,903 --> 00:20:21,502
+it's really hard to find things the
+
+634
+00:20:19,403 --> 00:20:23,904
+models can't do. Like that used to be
+
+635
+00:20:21,502 --> 00:20:24,804
+super easy and now it's like you come up
+
+636
+00:20:23,904 --> 00:20:26,805
+with
+
+637
+00:20:24,805 --> 00:20:27,805
+very very challenging problems and the
+
+638
+00:20:26,805 --> 00:20:29,705
+model's crunched through them. You're
+
+639
+00:20:27,805 --> 00:20:31,005
+like okay well, I learned that it can do
+
+640
+00:20:29,704 --> 00:20:33,304
+that, but I haven't learned what the
+
+641
+00:20:31,005 --> 00:20:35,805
+what the edges of capabilities are. When
+
+642
+00:20:33,305 --> 00:20:37,705
+Claude Fable 5.2 came out, the
+
+643
+00:20:35,805 --> 00:20:39,805
+announcement post from Anthropic said,
+
+644
+00:20:37,704 --> 00:20:42,105
+oh and we solved two unsolved problems
+
+645
+00:20:39,805 --> 00:20:44,205
+in the physics of black holes. And so
+
+646
+00:20:42,105 --> 00:20:45,404
+now that's that's the the the level that
+
+647
+00:20:44,204 --> 00:20:46,704
+you're expected to operate out with
+
+648
+00:20:45,404 --> 00:20:47,904
+these new models now.
+
+649
+00:20:46,704 --> 00:20:50,004
+>> Somebody just tweeted something along
+
+650
+00:20:47,904 --> 00:20:52,305
+those lines where he was joking that his
+
+651
+00:20:50,005 --> 00:20:55,305
+work is so easy that he can't tell the
+
+652
+00:20:52,305 --> 00:20:56,505
+difference between Opus 55 and Fable 52.
+
+653
+00:20:55,305 --> 00:20:59,005
+>> Yep.
+
+654
+00:20:56,505 --> 00:21:00,405
+Yep. I, I, I, I got that, but I had to.
+
+655
+00:20:59,005 --> 00:21:02,505
+This is why I'm... this is why I'm
+
+656
+00:21:00,404 --> 00:21:04,305
+suffering AI mania right now. Is, once I
+
+657
+00:21:02,505 --> 00:21:07,505
+figured out quite, quite how much more
+
+658
+00:21:04,305 --> 00:21:11,305
+capable Fable 5.2 was, I started digging
+
+659
+00:21:07,505 --> 00:21:12,805
+through all of my most challenging weird
+
+660
+00:21:11,305 --> 00:21:14,605
+side projects from years ago and
+
+661
+00:21:12,805 --> 00:21:16,404
+everything all of these things that I
+
+662
+00:21:14,605 --> 00:21:17,305
+couldn't quite get there, cuz you get to
+
+663
+00:21:16,404 --> 00:21:19,904
+a point with the project where you're
+
+664
+00:21:17,305 --> 00:21:21,105
+like, "Okay, I see this and I know that
+
+665
+00:21:19,904 --> 00:21:22,605
+it's going to take me two weeks to
+
+666
+00:21:21,105 --> 00:21:25,505
+figure this out." So I'll stick it on
+
+667
+00:21:22,605 --> 00:21:27,005
+the back burner and maybe in like 2030 I
+
+668
+00:21:25,505 --> 00:21:28,905
+will carve out two weeks where this
+
+669
+00:21:27,005 --> 00:21:29,905
+problem is worth spending time on. And
+
+670
+00:21:28,904 --> 00:21:31,305
+now it's a couple of hours with the
+
+671
+00:21:29,904 --> 00:21:33,305
+agent working on it while I'm doing
+
+672
+00:21:31,305 --> 00:21:34,705
+something else. All of the It's like I
+
+673
+00:21:33,305 --> 00:21:35,904
+said, it's dominoes just starting to
+
+674
+00:21:34,704 --> 00:21:38,004
+fall down.
+
+675
+00:21:35,904 --> 00:21:40,305
+>> This is uh when Boris Journey said that
+
+676
+00:21:38,005 --> 00:21:42,605
+coding is solved, this is what he meant.
+
+677
+00:21:40,305 --> 00:21:44,305
+>> Yep. Yep. I think it's it's the it's And
+
+678
+00:21:42,605 --> 00:21:46,605
+again, it's the loop. If you can define
+
+679
+00:21:44,305 --> 00:21:48,305
+the goal and provide the right tools and
+
+680
+00:21:46,605 --> 00:21:49,805
+set it off in the right direction, which
+
+681
+00:21:48,305 --> 00:21:52,505
+I still think takes an enormous amount
+
+682
+00:21:49,805 --> 00:21:55,005
+of skill and and experience. Like my um
+
+683
+00:21:52,505 --> 00:21:58,005
+my beep location thing, most human
+
+684
+00:21:55,005 --> 00:22:00,205
+beings would not assume that it was
+
+685
+00:21:58,005 --> 00:22:02,405
+possible to set up five microphones and
+
+686
+00:22:00,204 --> 00:22:03,804
+measure the time for the sound waves and
+
+687
+00:22:02,404 --> 00:22:05,704
+use that to triangulate something cuz
+
+688
+00:22:03,805 --> 00:22:07,305
+you have to There's a whole bunch of
+
+689
+00:22:05,704 --> 00:22:09,105
+stuff you have to understand. I was I
+
+690
+00:22:07,305 --> 00:22:11,205
+had to understand things like um how to
+
+691
+00:22:09,105 --> 00:22:13,404
+get web sockets and web audio were or
+
+692
+00:22:11,204 --> 00:22:16,704
+that it was possible to have web audio
+
+693
+00:22:13,404 --> 00:22:19,305
+in browsers and web sockets and all of
+
+694
+00:22:16,704 --> 00:22:20,904
+this different stuff. But because I knew
+
+695
+00:22:19,305 --> 00:22:22,404
+it was possible, I could pose a
+
+696
+00:22:20,904 --> 00:22:23,704
+relatively short prompt to an agent and
+
+697
+00:22:22,404 --> 00:22:24,504
+say, hey, build me a system that does
+
+698
+00:22:23,704 --> 00:22:25,806
+this thing.
+
+699
+00:22:24,505 --> 00:22:28,406
+>> Going back to the
+
+700
+00:22:25,806 --> 00:22:29,706
+>> gaming piece, this sounds This feels
+
+701
+00:22:28,405 --> 00:22:30,306
+like something everyone can do and
+
+702
+00:22:29,705 --> 00:22:32,105
+should do.
+
+703
+00:22:30,306 --> 00:22:33,806
+>> Yes, 100%
+
+704
+00:22:32,105 --> 00:22:34,806
+>> Any advice for someone that wants to
+
+705
+00:22:33,806 --> 00:22:36,105
+build a game? Like do you have to tell
+
+706
+00:22:34,806 --> 00:22:37,605
+it to use Blender? I remember that was
+
+707
+00:22:36,105 --> 00:22:38,605
+like a big tip. Like any advice for
+
+708
+00:22:37,605 --> 00:22:42,006
+building a great game?
+
+709
+00:22:38,605 --> 00:22:47,006
+>> my advice is always tell it build HTML
+
+710
+00:22:42,006 --> 00:22:49,706
+and three .js t h r e e .js like use
+
+711
+00:22:47,006 --> 00:22:53,706
+HTML and three .js to build a mobile
+
+712
+00:22:49,705 --> 00:22:57,405
+friendly game that x because some three
+
+713
+00:22:53,705 --> 00:22:59,605
+.js is a is the by far the most popular
+
+714
+00:22:57,405 --> 00:23:01,705
+JavaScript library for building 3D
+
+715
+00:22:59,605 --> 00:23:03,306
+graphics and the agents all know it.
+
+716
+00:23:01,705 --> 00:23:05,005
+They know it inside out. So if you set
+
+717
+00:23:03,306 --> 00:23:06,706
+It's a shortcut for saying build me
+
+718
+00:23:05,006 --> 00:23:07,906
+something that uses real 3D graphics
+
+719
+00:23:06,705 --> 00:23:10,405
+rendered in the browser with JavaScript
+
+720
+00:23:07,905 --> 00:23:12,705
+and all that just say three .js. Um if
+
+721
+00:23:10,405 --> 00:23:15,205
+you build it in HTML nobody will have to
+
+722
+00:23:12,705 --> 00:23:18,905
+install anything like that and in fact
+
+723
+00:23:15,205 --> 00:23:20,105
+Claude .ai and chat gpt .com if you ask
+
+724
+00:23:18,905 --> 00:23:21,705
+for something in HTML they'll just show
+
+725
+00:23:20,105 --> 00:23:23,905
+it to you right there. You don't have to
+
+726
+00:23:21,705 --> 00:23:25,605
+save a file or install a coding agent or
+
+727
+00:23:23,905 --> 00:23:27,605
+anything. You can literally in your
+
+728
+00:23:25,605 --> 00:23:29,705
+browser say build this thing and they'll
+
+729
+00:23:27,605 --> 00:23:30,905
+build this thing for you right there.
+
+730
+00:23:29,705 --> 00:23:33,105
+And the other part was oh mobile
+
+731
+00:23:30,905 --> 00:23:35,005
+friendly often they'll do that anyway
+
+732
+00:23:33,105 --> 00:23:36,306
+but with game projects it's quite easy
+
+733
+00:23:35,006 --> 00:23:37,706
+to get a game which won't work on a
+
+734
+00:23:36,306 --> 00:23:40,706
+phone and most of your friends have
+
+735
+00:23:37,705 --> 00:23:41,805
+phones. So I think it's always worth
+
+736
+00:23:40,705 --> 00:23:43,605
+encouraging it to make sure that it
+
+737
+00:23:41,806 --> 00:23:45,306
+works on mobile phones. But that's it
+
+738
+00:23:43,605 --> 00:23:47,806
+and then pick a genre
+
+739
+00:23:45,306 --> 00:23:49,506
+describe a basic game. I often tell it
+
+740
+00:23:47,806 --> 00:23:51,105
+you know build a prototype first but
+
+741
+00:23:49,506 --> 00:23:53,306
+that's not necessary. It's just get get
+
+742
+00:23:51,105 --> 00:23:55,006
+me to get me to a point where I can see
+
+743
+00:23:53,306 --> 00:23:57,206
+that it's definitely going to work.
+
+744
+00:23:55,006 --> 00:23:59,706
+And then I think the the joy of it then
+
+745
+00:23:57,205 --> 00:24:02,505
+is in the iteration because
+
+746
+00:23:59,705 --> 00:24:04,505
+no idea is off limits right? It's your
+
+747
+00:24:02,506 --> 00:24:07,006
+stupid little game project. There are no
+
+748
+00:24:04,506 --> 00:24:08,406
+bad ideas. There is
+
+749
+00:24:07,006 --> 00:24:10,206
+there's nothing to stop you from from
+
+750
+00:24:08,405 --> 00:24:12,306
+building crazy interesting things with
+
+751
+00:24:10,205 --> 00:24:14,805
+it. As an example my my real time
+
+752
+00:24:12,306 --> 00:24:16,706
+strategy game I had like it's all robot
+
+753
+00:24:14,806 --> 00:24:18,706
+tanks and like little robot troopers and
+
+754
+00:24:16,705 --> 00:24:20,805
+drones and things flying around and I
+
+755
+00:24:18,705 --> 00:24:22,905
+decided I wanted giant stamping mech
+
+756
+00:24:20,806 --> 00:24:24,905
+robots. So this is when I said okay
+
+757
+00:24:22,905 --> 00:24:27,905
+we're going to add giant stomping mechs
+
+758
+00:24:24,905 --> 00:24:29,706
+with laser beams and cannons and they're
+
+759
+00:24:27,905 --> 00:24:31,406
+going to be able to fly if you attach
+
+760
+00:24:29,707 --> 00:24:32,907
+two helicopter robots to to their
+
+761
+00:24:31,406 --> 00:24:33,906
+shoulders, and then they'll fly around
+
+762
+00:24:32,906 --> 00:24:35,807
+the map.
+
+763
+00:24:33,906 --> 00:24:37,606
+And we we got all of that working. And I
+
+764
+00:24:35,807 --> 00:24:38,707
+showed it to my wife, and she said,
+
+765
+00:24:37,606 --> 00:24:42,206
+I feel like the robots should be able to
+
+766
+00:24:38,707 --> 00:24:43,907
+fall in love. So I added a feature where
+
+767
+00:24:42,207 --> 00:24:46,907
+there's an optional game mode called
+
+768
+00:24:43,906 --> 00:24:48,706
+robot love. And if you turn that on,
+
+769
+00:24:46,906 --> 00:24:50,206
+if your giant stomping mech and the
+
+770
+00:24:48,707 --> 00:24:52,407
+enemy's giant stomping mech get within
+
+771
+00:24:50,207 --> 00:24:54,807
+like 20 yards of each other, they fall
+
+772
+00:24:52,406 --> 00:24:57,206
+in love, and hearts bubble out of them,
+
+773
+00:24:54,807 --> 00:24:59,106
+and the game ends in a draw.
+
+774
+00:24:57,207 --> 00:25:00,407
+Because we can just do things, right?
+
+775
+00:24:59,106 --> 00:25:02,507
+Who's going to tell me not to add that
+
+776
+00:25:00,406 --> 00:25:04,807
+stupid feature to my to my stupid game?
+
+777
+00:25:02,507 --> 00:25:06,907
+>> Oh my god. Um how long would this have
+
+778
+00:25:04,807 --> 00:25:07,807
+taken in the old days, two years ago,
+
+779
+00:25:06,906 --> 00:25:11,506
+let's say?
+
+780
+00:25:07,807 --> 00:25:11,507
+>> I mean, that's the thing. It's like
+
+781
+00:25:11,707 --> 00:25:15,207
+the the thing that's frustrating about
+
+782
+00:25:13,007 --> 00:25:17,807
+this to a certain extent is my game
+
+783
+00:25:15,207 --> 00:25:19,907
+projects I am not an avid gamer. Like I
+
+784
+00:25:17,807 --> 00:25:21,906
+was an avid gamer 20 odd years ago.
+
+785
+00:25:19,906 --> 00:25:23,307
+These days I play casual mobile games
+
+786
+00:25:21,906 --> 00:25:25,706
+occasionally.
+
+787
+00:25:23,307 --> 00:25:27,007
+They And so I'm be I'm able to put these
+
+788
+00:25:25,707 --> 00:25:28,507
+things out. It feels like I don't
+
+789
+00:25:27,007 --> 00:25:30,507
+deserve results this good because I
+
+790
+00:25:28,507 --> 00:25:32,807
+don't have the credibility in that
+
+791
+00:25:30,507 --> 00:25:34,907
+field. You know, I don't I
+
+792
+00:25:32,807 --> 00:25:36,507
+You should If you want to build it And
+
+793
+00:25:34,906 --> 00:25:38,606
+But this excites me because I want to
+
+794
+00:25:36,507 --> 00:25:41,507
+see someone who is an avid gamer who is
+
+795
+00:25:38,606 --> 00:25:43,007
+willing to spend like hundreds of hours
+
+796
+00:25:41,507 --> 00:25:45,007
+iterating on one of these things because
+
+797
+00:25:43,007 --> 00:25:46,307
+what they produce will be extraordinary.
+
+798
+00:25:45,007 --> 00:25:48,407
+You know, I'm able to produce
+
+799
+00:25:46,307 --> 00:25:50,007
+surprisingly good things with a few
+
+800
+00:25:48,406 --> 00:25:51,406
+hours of prompting and thinking and
+
+801
+00:25:50,007 --> 00:25:54,106
+thing. My best game project probably
+
+802
+00:25:51,406 --> 00:25:55,807
+represents maybe seven or eight hours
+
+803
+00:25:54,106 --> 00:25:58,406
+spread over a couple of months of me
+
+804
+00:25:55,807 --> 00:25:59,406
+engaging with it, which is ridiculous.
+
+805
+00:25:58,406 --> 00:26:01,906
+You know, that's
+
+806
+00:25:59,406 --> 00:26:03,807
+I I I sometimes say um
+
+807
+00:26:01,906 --> 00:26:06,906
+there are people who are offended by AI
+
+808
+00:26:03,807 --> 00:26:09,406
+art and offended by AI music and AI
+
+809
+00:26:06,906 --> 00:26:12,106
+writing and AI code. Games are all of
+
+810
+00:26:09,406 --> 00:26:14,106
+those. It's like the the worst possible
+
+811
+00:26:12,106 --> 00:26:16,007
+version of this stuff is you take every
+
+812
+00:26:14,106 --> 00:26:17,406
+single form of human expression that AI
+
+813
+00:26:16,007 --> 00:26:21,106
+is infringing on, you combine them all
+
+814
+00:26:17,406 --> 00:26:22,307
+into one sort of horri horrifying lump.
+
+815
+00:26:21,106 --> 00:26:24,807
+But
+
+816
+00:26:22,307 --> 00:26:26,906
+the at the same time I just But this is
+
+817
+00:26:24,807 --> 00:26:28,807
+one of those democratization moments,
+
+818
+00:26:26,906 --> 00:26:29,906
+right? The democratization of game game
+
+819
+00:26:28,807 --> 00:26:31,307
+design.
+
+820
+00:26:29,906 --> 00:26:31,908
+I want
+
+821
+00:26:31,307 --> 00:26:34,209
+I
+
+822
+00:26:31,909 --> 00:26:35,909
+people with weird, fun, exciting, like
+
+823
+00:26:34,209 --> 00:26:37,409
+unique ideas for games. I want them to
+
+824
+00:26:35,909 --> 00:26:40,009
+be able to build those. I think we're
+
+825
+00:26:37,409 --> 00:26:42,009
+there. As of October this year, anyone
+
+826
+00:26:40,009 --> 00:26:44,808
+with an idea for a game and a Claude or
+
+827
+00:26:42,009 --> 00:26:46,709
+ChatGPT subscription can build a working
+
+828
+00:26:44,808 --> 00:26:48,209
+version of that game. And if they keep
+
+829
+00:26:46,709 --> 00:26:49,409
+poking at it, they can build a really
+
+830
+00:26:48,209 --> 00:26:50,409
+good one.
+
+831
+00:26:49,409 --> 00:26:53,409
+And that's
+
+832
+00:26:50,409 --> 00:26:55,309
+exciting for many people. It's again,
+
+833
+00:26:53,409 --> 00:26:57,709
+the game that there's a there's a
+
+834
+00:26:55,308 --> 00:26:59,808
+massive sort of culture war breaking out
+
+835
+00:26:57,709 --> 00:27:01,308
+in the games world right now where
+
+836
+00:26:59,808 --> 00:27:04,009
+people are getting like you get review
+
+837
+00:27:01,308 --> 00:27:06,209
+bombed on Steam if there was even a hint
+
+838
+00:27:04,009 --> 00:27:08,909
+that you use like ChatGPT to help solve
+
+839
+00:27:06,209 --> 00:27:10,808
+a bug, all of these kinds of things.
+
+840
+00:27:08,909 --> 00:27:13,809
+So I would advocate anyone doing this,
+
+841
+00:27:10,808 --> 00:27:16,209
+don't rub it in game people's faces.
+
+842
+00:27:13,808 --> 00:27:17,709
+Uh you know, be be respectful of what
+
+843
+00:27:16,209 --> 00:27:19,808
+you're doing. Share it with with
+
+844
+00:27:17,709 --> 00:27:21,308
+friends, you know. Don't I I wouldn't
+
+845
+00:27:19,808 --> 00:27:22,808
+suggest trying to make any money out of
+
+846
+00:27:21,308 --> 00:27:24,509
+it. Although to be honest, if you put
+
+847
+00:27:22,808 --> 00:27:26,308
+100 hours into something, why shouldn't
+
+848
+00:27:24,509 --> 00:27:28,009
+you like like make make make money out
+
+849
+00:27:26,308 --> 00:27:30,408
+of it if it's really good?
+
+850
+00:27:28,009 --> 00:27:31,108
+But oh, it's so much fun. It's like
+
+851
+00:27:30,409 --> 00:27:32,609
+and
+
+852
+00:27:31,108 --> 00:27:33,908
+again, at this conference, everyone I
+
+853
+00:27:32,608 --> 00:27:36,208
+mentioned this to, they pull out a game
+
+854
+00:27:33,909 --> 00:27:38,709
+project and it would be astoundingly
+
+855
+00:27:36,209 --> 00:27:40,509
+cool. Like just absolutely amazing what
+
+856
+00:27:38,709 --> 00:27:41,808
+they were able to get working. We're all
+
+857
+00:27:40,509 --> 00:27:43,608
+I feel like we're all a little bit
+
+858
+00:27:41,808 --> 00:27:45,308
+embarrassed by
+
+859
+00:27:43,608 --> 00:27:46,908
+the sort of bounty of riches that is
+
+860
+00:27:45,308 --> 00:27:48,608
+falling on us when we when we when we
+
+861
+00:27:46,909 --> 00:27:49,509
+start playing with these these these
+
+862
+00:27:48,608 --> 00:27:51,108
+projects.
+
+863
+00:27:49,509 --> 00:27:52,909
+>> The downside of this and one kind of
+
+864
+00:27:51,108 --> 00:27:55,108
+issue that I've been noticing
+
+865
+00:27:52,909 --> 00:27:56,909
+for people building is
+
+866
+00:27:55,108 --> 00:27:58,208
+people are trying out a ton of stuff.
+
+867
+00:27:56,909 --> 00:27:59,709
+What I'm seeing the numbers are showing
+
+868
+00:27:58,209 --> 00:28:01,209
+that there's a lot of growth. Basically,
+
+869
+00:27:59,709 --> 00:28:03,209
+every product is seeing a lot of user
+
+870
+00:28:01,209 --> 00:28:05,709
+growth. People trying it out,
+
+871
+00:28:03,209 --> 00:28:07,109
+but retention is much lower.
+
+872
+00:28:05,709 --> 00:28:08,509
+You've been building, selling products
+
+873
+00:28:07,108 --> 00:28:09,608
+for a long time.
+
+874
+00:28:08,509 --> 00:28:11,209
+I don't know. Any thoughts just hearing
+
+875
+00:28:09,608 --> 00:28:13,308
+that, this idea that everyone's growing
+
+876
+00:28:11,209 --> 00:28:14,109
+but retention is just not not working
+
+877
+00:28:13,308 --> 00:28:15,608
+for most people?
+
+878
+00:28:14,108 --> 00:28:16,708
+>> I mean, from the point of view of games,
+
+879
+00:28:15,608 --> 00:28:18,708
+that's why you have to build something
+
+880
+00:28:16,709 --> 00:28:20,509
+really great. And that that's honestly
+
+881
+00:28:18,709 --> 00:28:21,509
+one of the biggest challenges being So
+
+882
+00:28:20,509 --> 00:28:23,709
+if you sort of put up your
+
+883
+00:28:21,509 --> 00:28:26,209
+entrepreneurial hat on right now, it
+
+884
+00:28:23,709 --> 00:28:28,009
+used to be that the moat Like everyone
+
+885
+00:28:26,209 --> 00:28:30,009
+got a default moat, and the default moat
+
+886
+00:28:28,009 --> 00:28:32,808
+was that building and shipping an app is
+
+887
+00:28:30,009 --> 00:28:35,509
+just hard. Like it You have to register
+
+888
+00:28:32,808 --> 00:28:37,210
+domain names and figure out certificates
+
+889
+00:28:35,509 --> 00:28:40,009
+and there's all of these steps that you
+
+890
+00:28:37,210 --> 00:28:41,809
+have to get through. And as a result, it
+
+891
+00:28:40,009 --> 00:28:44,210
+used to be that the existence of a new
+
+892
+00:28:41,809 --> 00:28:45,909
+SaaS tool was a miracle. Like you'd look
+
+893
+00:28:44,210 --> 00:28:48,910
+at that thing you'd like somebody spent
+
+894
+00:28:45,910 --> 00:28:51,509
+six months crunching on all of this
+
+895
+00:28:48,910 --> 00:28:53,009
+like really frustrating sort of tedious
+
+896
+00:28:51,509 --> 00:28:54,809
+bits and pieces in order to get to that
+
+897
+00:28:53,009 --> 00:28:56,710
+point. And now
+
+898
+00:28:54,809 --> 00:28:59,309
+so much of that has been smoothed down
+
+899
+00:28:56,710 --> 00:29:00,710
+that the the the the energy required to
+
+900
+00:28:59,309 --> 00:29:02,309
+get to something launched that other
+
+901
+00:29:00,710 --> 00:29:03,610
+people can use is so much lower. So
+
+902
+00:29:02,309 --> 00:29:06,009
+competition has gone through the roof.
+
+903
+00:29:03,609 --> 00:29:07,409
+Like try building a new CRM right now.
+
+904
+00:29:06,009 --> 00:29:09,509
+I'm sure you'll have
+
+905
+00:29:07,410 --> 00:29:12,310
+two dozen great competitors and any
+
+906
+00:29:09,509 --> 00:29:15,509
+unique feature that you have can be
+
+907
+00:29:12,309 --> 00:29:17,009
+copied so quickly. So then the challenge
+
+908
+00:29:15,509 --> 00:29:18,609
+is partly is go to market and marketing
+
+909
+00:29:17,009 --> 00:29:20,609
+and all of those things which most
+
+910
+00:29:18,609 --> 00:29:23,309
+software engineers are not very good at.
+
+911
+00:29:20,609 --> 00:29:24,509
+You know, it's it's funny. It used to be
+
+912
+00:29:23,309 --> 00:29:26,909
+you'd go to an event as a software
+
+913
+00:29:24,509 --> 00:29:28,410
+engineer and all of these people would
+
+914
+00:29:26,910 --> 00:29:30,610
+be like I've got a great idea. I just
+
+915
+00:29:28,410 --> 00:29:31,910
+need a technical co-founder. And now the
+
+916
+00:29:30,609 --> 00:29:34,509
+the tables have turned. I need a
+
+917
+00:29:31,910 --> 00:29:37,110
+marketing co-founder. Like I need the I
+
+918
+00:29:34,509 --> 00:29:38,910
+need the the business and ideas person
+
+919
+00:29:37,109 --> 00:29:40,309
+because I can build the stuff, but
+
+920
+00:29:38,910 --> 00:29:42,610
+there's all of the these other skills
+
+921
+00:29:40,309 --> 00:29:43,809
+that are that are missing. Um
+
+922
+00:29:42,609 --> 00:29:45,309
+but of course at the same time Claude
+
+923
+00:29:43,809 --> 00:29:47,710
+will coach you on go to market
+
+924
+00:29:45,309 --> 00:29:50,009
+strategies and that advice will be
+
+925
+00:29:47,710 --> 00:29:52,410
+quite good. Like it's not going to be as
+
+926
+00:29:50,009 --> 00:29:54,410
+good as an expert human, but
+
+927
+00:29:52,410 --> 00:29:55,710
+it'll get you unstuck. But yeah, so I
+
+928
+00:29:54,410 --> 00:29:57,710
+think a lot of and there's also this
+
+929
+00:29:55,710 --> 00:29:59,809
+sort of balance that we're that all of
+
+930
+00:29:57,710 --> 00:30:01,509
+this stuff these abilities are so new.
+
+931
+00:29:59,809 --> 00:30:03,509
+There's all of this froth. We're still
+
+932
+00:30:01,509 --> 00:30:05,009
+trying to sort of figure out okay, what
+
+933
+00:30:03,509 --> 00:30:06,609
+does it take to stand out from the
+
+934
+00:30:05,009 --> 00:30:09,109
+crowd? What are the things that we need
+
+935
+00:30:06,609 --> 00:30:10,209
+to to do to to and all of these are open
+
+936
+00:30:09,109 --> 00:30:11,609
+questions.
+
+937
+00:30:10,210 --> 00:30:13,509
+>> That is such a profound insight, this
+
+938
+00:30:11,609 --> 00:30:15,209
+idea that and I talk about this on the
+
+939
+00:30:13,509 --> 00:30:18,509
+podcast a lot, the distribution is the
+
+940
+00:30:15,210 --> 00:30:20,509
+biggest advantage now. And this makes me
+
+941
+00:30:18,509 --> 00:30:22,109
+feel sad that incumbents have a huge
+
+942
+00:30:20,509 --> 00:30:23,509
+advantage here because they can
+
+943
+00:30:22,109 --> 00:30:25,109
+distribute new products to their
+
+944
+00:30:23,509 --> 00:30:26,910
+existing user base versus a startup
+
+945
+00:30:25,109 --> 00:30:28,809
+having to you know, do this from
+
+946
+00:30:26,910 --> 00:30:30,910
+scratch. So it makes life harder for for
+
+947
+00:30:28,809 --> 00:30:32,409
+new for small time founders.
+
+948
+00:30:30,910 --> 00:30:34,810
+>> Again, this is why for game projects
+
+949
+00:30:32,410 --> 00:30:36,711
+make it HTML. Nobody has to install the
+
+950
+00:30:34,809 --> 00:30:37,610
+thing. Give send a link and they click
+
+951
+00:30:36,711 --> 00:30:38,711
+it and they're playing.
+
+952
+00:30:37,611 --> 00:30:40,911
+>> it super fun.
+
+953
+00:30:38,711 --> 00:30:42,711
+>> I've got one other game tip that I that
+
+954
+00:30:40,911 --> 00:30:45,010
+I need to act on myself. So I built this
+
+955
+00:30:42,711 --> 00:30:46,811
+multiplayer. Eventually the sound thing
+
+956
+00:30:45,010 --> 00:30:48,911
+didn't work. It gave people headaches,
+
+957
+00:30:46,811 --> 00:30:50,610
+so I switched to having like
+
+958
+00:30:48,911 --> 00:30:52,510
+internet-based multiplayer, which isn't
+
+959
+00:30:50,611 --> 00:30:54,212
+that difficult if you spin up a little
+
+960
+00:30:52,510 --> 00:30:55,610
+relay server or whatever.
+
+961
+00:30:54,211 --> 00:30:57,010
+And the problem is that I've been trying
+
+962
+00:30:55,611 --> 00:30:57,812
+to play this game with people and I'll
+
+963
+00:30:57,010 --> 00:30:59,010
+see them in the conference and be like,
+
+964
+00:30:57,811 --> 00:31:00,811
+hey, do you want to play my game? But
+
+965
+00:30:59,010 --> 00:31:02,510
+it's a real-time strategy game where for
+
+966
+00:31:00,811 --> 00:31:04,711
+the first three or four minutes you're
+
+967
+00:31:02,510 --> 00:31:06,411
+building tanks and then you rumble over
+
+968
+00:31:04,711 --> 00:31:08,211
+to go and attack the opponent. That's
+
+969
+00:31:06,411 --> 00:31:09,911
+not fun. Nobody wants to sit around at a
+
+970
+00:31:08,211 --> 00:31:11,510
+conference building their base for five
+
+971
+00:31:09,911 --> 00:31:13,111
+minutes and then
+
+972
+00:31:11,510 --> 00:31:15,911
+So I met a chap at a conference who had
+
+973
+00:31:13,111 --> 00:31:17,411
+a Tron light cycle game that was
+
+974
+00:31:15,911 --> 00:31:20,111
+multiplayer and we all played it
+
+975
+00:31:17,411 --> 00:31:22,312
+instantly. So like like like three
+
+976
+00:31:20,111 --> 00:31:23,712
+seconds from you click the link to, oh
+
+977
+00:31:22,311 --> 00:31:25,811
+wow, I'm controlling this bike and I'm
+
+978
+00:31:23,711 --> 00:31:28,211
+trying to we what wind around all the
+
+979
+00:31:25,811 --> 00:31:30,110
+other players. So I feel like my next
+
+980
+00:31:28,211 --> 00:31:32,610
+gaming project I want to do a casual
+
+981
+00:31:30,111 --> 00:31:34,011
+multiplayer game, a game where you
+
+982
+00:31:32,611 --> 00:31:35,812
+literally like
+
+983
+00:31:34,010 --> 00:31:38,411
+show your friend a phone, they scan a QR
+
+984
+00:31:35,811 --> 00:31:39,410
+code and you're in a world and the rules
+
+985
+00:31:38,411 --> 00:31:40,911
+and everything you need to know are just
+
+986
+00:31:39,411 --> 00:31:42,510
+instant. You can just start playing. I
+
+987
+00:31:40,911 --> 00:31:43,911
+think that's that's a much more fun way
+
+988
+00:31:42,510 --> 00:31:44,610
+to to build the multiplayer side of
+
+989
+00:31:43,911 --> 00:31:46,010
+things.
+
+990
+00:31:44,611 --> 00:31:48,111
+>> Everyone's a Zinga now.
+
+991
+00:31:46,010 --> 00:31:50,311
+>> Oh, that's horrifying actually. If you
+
+992
+00:31:48,111 --> 00:31:52,511
+at one point I did ask one of the fables
+
+993
+00:31:50,311 --> 00:31:54,510
+to make a game more fun and it zingified
+
+994
+00:31:52,510 --> 00:31:55,911
+it. It was like adding all of those
+
+995
+00:31:54,510 --> 00:31:58,510
+kinds of game mechanics like I know
+
+996
+00:31:55,911 --> 00:32:01,510
+you've seen loads of these. No. This is
+
+997
+00:31:58,510 --> 00:32:03,311
+we're not doing any of these loot box
+
+998
+00:32:01,510 --> 00:32:04,811
+random No, we're we're not
+
+999
+00:32:03,311 --> 00:32:07,211
+doing that. We we need to find other
+
+1000
+00:32:04,811 --> 00:32:09,110
+ways, which they'll do, but they do have
+
+1001
+00:32:07,211 --> 00:32:09,610
+the Zinga patterns baked in now at this
+
+1002
+00:32:09,111 --> 00:32:10,911
+point.
+
+1003
+00:32:09,611 --> 00:32:13,111
+>> And also because they work, you know?
+
+1004
+00:32:10,911 --> 00:32:14,812
+It's like Zinga did it, but also these
+
+1005
+00:32:13,111 --> 00:32:16,111
+mechanics work. By the way, I wanted to
+
+1006
+00:32:14,811 --> 00:32:18,010
+come back to this prompt that you put
+
+1007
+00:32:16,111 --> 00:32:19,812
+out there that I think is so
+
+1008
+00:32:18,010 --> 00:32:21,510
+great, this idea of just tell it, make
+
+1009
+00:32:19,811 --> 00:32:22,811
+it What was it like? Make it super super
+
+1010
+00:32:21,510 --> 00:32:24,610
+fun and just go work.
+
+1011
+00:32:22,811 --> 00:32:27,510
+>> Honestly, I just said I think I said
+
+1012
+00:32:24,611 --> 00:32:29,812
+this isn't fun. Make it really fun, full
+
+1013
+00:32:27,510 --> 00:32:32,211
+stop. I put a little passive-aggressive
+
+1014
+00:32:29,811 --> 00:32:34,211
+period at the end of the sentence.
+
+1015
+00:32:32,211 --> 00:32:35,711
+And it did. And again, that was Claude
+
+1016
+00:32:34,211 --> 00:32:38,610
+code running in There's this thing
+
+1017
+00:32:35,711 --> 00:32:40,913
+called ultra code ultra code in Claude
+
+1018
+00:32:38,611 --> 00:32:41,913
+code, which is frightfully expensive. It
+
+1019
+00:32:40,913 --> 00:32:43,313
+burns through your tokens really
+
+1020
+00:32:41,913 --> 00:32:45,512
+quickly, but that's the thing where
+
+1021
+00:32:43,313 --> 00:32:47,113
+Claude will spin up dozens and dozens
+
+1022
+00:32:45,512 --> 00:32:48,712
+and dozens of sub-agents working on
+
+1023
+00:32:47,113 --> 00:32:50,913
+different parts of the problem, and it
+
+1024
+00:32:48,712 --> 00:32:52,413
+does adversarial review. So it'll add
+
+1025
+00:32:50,913 --> 00:32:54,113
+something and then play test it 100
+
+1026
+00:32:52,413 --> 00:32:57,113
+times to see if it made it better and
+
+1027
+00:32:54,113 --> 00:32:59,212
+all of that kind of stuff. So I I pay I
+
+1028
+00:32:57,113 --> 00:33:01,613
+I'm on the $200 a month Anthropic
+
+1029
+00:32:59,212 --> 00:33:04,312
+subscription, and it and that resets
+
+1030
+00:33:01,613 --> 00:33:05,413
+every week. So on Wednesdays or on
+
+1031
+00:33:04,313 --> 00:33:07,413
+Tuesday nights I'm like, okay, it's
+
+1032
+00:33:05,413 --> 00:33:08,712
+resetting tomorrow. Let's fire up some
+
+1033
+00:33:07,413 --> 00:33:09,813
+Ultra code and burn the rest of my
+
+1034
+00:33:08,712 --> 00:33:11,613
+tokens because I know I'm getting the
+
+1035
+00:33:09,813 --> 00:33:13,713
+reset coming up. So you can be quite
+
+1036
+00:33:11,613 --> 00:33:15,212
+strategic about how you apply your
+
+1037
+00:33:13,712 --> 00:33:16,312
+subscriptions to to mess around with
+
+1038
+00:33:15,212 --> 00:33:18,413
+these things.
+
+1039
+00:33:16,313 --> 00:33:21,513
+>> Incredible. This season's supporting
+
+1040
+00:33:18,413 --> 00:33:24,113
+sponsor is DX. Now that everybody at
+
+1041
+00:33:21,512 --> 00:33:26,312
+your company is finally using AI, the
+
+1042
+00:33:24,113 --> 00:33:28,913
+question that engineering leaders face
+
+1043
+00:33:26,313 --> 00:33:30,213
+is no longer are we using AI, but is it
+
+1044
+00:33:28,913 --> 00:33:32,313
+paying off?
+
+1045
+00:33:30,212 --> 00:33:34,712
+With DX you can measure and benchmark
+
+1046
+00:33:32,313 --> 00:33:37,513
+the impact of AI adoption across your
+
+1047
+00:33:34,712 --> 00:33:39,613
+full product lifecycle. DX shows you
+
+1048
+00:33:37,512 --> 00:33:41,612
+where AI is helping developers and where
+
+1049
+00:33:39,613 --> 00:33:43,712
+it's creating new bottlenecks. You can
+
+1050
+00:33:41,613 --> 00:33:46,212
+also use it to evaluate AI vendors,
+
+1051
+00:33:43,712 --> 00:33:49,113
+monitor costs and licenses, and see
+
+1052
+00:33:46,212 --> 00:33:50,812
+exactly what's limiting your agents.
+
+1053
+00:33:49,113 --> 00:33:54,013
+That's why hundreds of enterprises,
+
+1054
+00:33:50,813 --> 00:33:56,913
+including Snowflake, Sony, and BNY, use
+
+1055
+00:33:54,012 --> 00:33:59,112
+the DX platform to measure AI's impact
+
+1056
+00:33:56,913 --> 00:34:02,113
+on developer productivity. Visit
+
+1057
+00:33:59,113 --> 00:34:02,113
+getdx.com/lenny
+
+1058
+00:34:02,313 --> 00:34:07,413
+to get a demo of DX. That's
+
+1059
+00:34:04,413 --> 00:34:07,413
+getdx.com/lenny.
+
+1060
+00:34:07,712 --> 00:34:11,313
+>> So a couple more things I want to spend
+
+1061
+00:34:09,612 --> 00:34:13,211
+time on on kind of maybe challenges
+
+1062
+00:34:11,313 --> 00:34:15,613
+people are having in this time. One is
+
+1063
+00:34:13,211 --> 00:34:16,913
+something you call deep blue.
+
+1064
+00:34:15,612 --> 00:34:18,711
+Explain that.
+
+1065
+00:34:16,913 --> 00:34:20,413
+>> Deep Blue is the name. I was on a
+
+1066
+00:34:18,711 --> 00:34:22,112
+podcast where we coined this as the
+
+1067
+00:34:20,413 --> 00:34:24,313
+phrase for
+
+1068
+00:34:22,112 --> 00:34:27,312
+the the existential angst, like that
+
+1069
+00:34:24,313 --> 00:34:28,813
+that sort of deep feeling of ennui where
+
+1070
+00:34:27,313 --> 00:34:30,711
+all of the things you thought made you
+
+1071
+00:34:28,813 --> 00:34:32,413
+special, all of the skills that you had,
+
+1072
+00:34:30,711 --> 00:34:34,512
+are being encroached on by these agents,
+
+1073
+00:34:32,413 --> 00:34:36,012
+sometimes at a really, like like,
+
+1074
+00:34:34,512 --> 00:34:38,211
+surprising pace.
+
+1075
+00:34:36,012 --> 00:34:40,211
+And I think it's
+
+1076
+00:34:38,211 --> 00:34:42,414
+like I I occasionally recover from it
+
+1077
+00:34:40,211 --> 00:34:43,614
+and then I I I go back through of it as
+
+1078
+00:34:42,414 --> 00:34:45,814
+different things that I thought were
+
+1079
+00:34:43,614 --> 00:34:47,313
+unique about me um keep on keep on
+
+1080
+00:34:45,813 --> 00:34:49,213
+showing up.
+
+1081
+00:34:47,313 --> 00:34:51,114
+One of the things that I found useful
+
+1082
+00:34:49,213 --> 00:34:54,114
+for thinking about deep blue is a quote
+
+1083
+00:34:51,114 --> 00:34:55,914
+by a Tour de France cyclist. I'll look
+
+1084
+00:34:54,114 --> 00:34:58,414
+up his name um
+
+1085
+00:34:55,914 --> 00:35:00,114
+who said paraphrasing
+
+1086
+00:34:58,414 --> 00:35:02,614
+it doesn't get easier you just get
+
+1087
+00:35:00,114 --> 00:35:04,713
+faster as you as you as you as you work
+
+1088
+00:35:02,614 --> 00:35:06,213
+on your on your on your on your cycling
+
+1089
+00:35:04,713 --> 00:35:08,913
+and this is absolutely what's happening
+
+1090
+00:35:06,213 --> 00:35:11,413
+to us at the moment like um
+
+1091
+00:35:08,914 --> 00:35:13,614
+the weird thing that I'm finding is
+
+1092
+00:35:11,414 --> 00:35:15,514
+these tools are giving me jet packs like
+
+1093
+00:35:13,614 --> 00:35:18,514
+I can solve problems that are so much
+
+1094
+00:35:15,514 --> 00:35:19,814
+more ambitious than what I had before
+
+1095
+00:35:18,514 --> 00:35:21,914
+and you'd have thought they'd be making
+
+1096
+00:35:19,813 --> 00:35:23,213
+my work easier like my life should be
+
+1097
+00:35:21,914 --> 00:35:24,814
+easier if the tools are doing all of
+
+1098
+00:35:23,213 --> 00:35:27,514
+this stuff and I'm finding the exact
+
+1099
+00:35:24,813 --> 00:35:29,913
+opposite. I've never felt so challenged
+
+1100
+00:35:27,514 --> 00:35:32,414
+intellectually like I am working so much
+
+1101
+00:35:29,914 --> 00:35:34,114
+harder now and it just everything is is
+
+1102
+00:35:32,414 --> 00:35:35,914
+difficult and I realized it's because
+
+1103
+00:35:34,114 --> 00:35:37,813
+all of the easy stuff is done. It's
+
+1104
+00:35:35,914 --> 00:35:39,714
+handled for me. It used to be as a
+
+1105
+00:35:37,813 --> 00:35:41,413
+programmer you could say
+
+1106
+00:35:39,713 --> 00:35:43,514
+you know what our tests are a little bit
+
+1107
+00:35:41,414 --> 00:35:45,314
+messy. I'm going to spend this afternoon
+
+1108
+00:35:43,514 --> 00:35:46,713
+tidying them up and refactoring them and
+
+1109
+00:35:45,313 --> 00:35:48,013
+you sit down and you have a pleasant
+
+1110
+00:35:46,713 --> 00:35:50,213
+like three or four hours in your text
+
+1111
+00:35:48,014 --> 00:35:51,314
+editor rearranging code
+
+1112
+00:35:50,213 --> 00:35:53,813
+and you can't do that anymore because
+
+1113
+00:35:51,313 --> 00:35:55,813
+the agent will do it in 30 seconds. So
+
+1114
+00:35:53,813 --> 00:35:56,913
+all of those anything low hanging all of
+
+1115
+00:35:55,813 --> 00:35:59,213
+the low hanging fruit all of the sort of
+
+1116
+00:35:56,914 --> 00:36:02,414
+relaxing sort of like less engaging
+
+1117
+00:35:59,213 --> 00:36:05,213
+parts of my job are handled. So to use a
+
+1118
+00:36:02,414 --> 00:36:07,814
+a term that LLMs love saying things are
+
+1119
+00:36:05,213 --> 00:36:09,114
+um are load bearing and I'm annoyed
+
+1120
+00:36:07,813 --> 00:36:11,013
+because I like the term load bearing and
+
+1121
+00:36:09,114 --> 00:36:13,014
+I can't use it but all of the decisions
+
+1122
+00:36:11,014 --> 00:36:16,414
+I make are load bearing decisions like
+
+1123
+00:36:13,014 --> 00:36:18,814
+anything else especially like fable 5.2
+
+1124
+00:36:16,414 --> 00:36:20,514
+has some really good judgment. So most
+
+1125
+00:36:18,813 --> 00:36:21,813
+of the time it hits a point where it
+
+1126
+00:36:20,514 --> 00:36:24,213
+could go this way or that way and if you
+
+1127
+00:36:21,813 --> 00:36:26,513
+say use your own judgment it'll pick a
+
+1128
+00:36:24,213 --> 00:36:28,913
+good path. So you can outsource even the
+
+1129
+00:36:26,514 --> 00:36:30,713
+sort of like even relatively
+
+1130
+00:36:28,914 --> 00:36:32,414
+sophisticated decision making which
+
+1131
+00:36:30,713 --> 00:36:34,213
+means that all that is left for you is
+
+1132
+00:36:32,414 --> 00:36:35,614
+the hard stuff um
+
+1133
+00:36:34,213 --> 00:36:38,514
+and yeah it's exhausting. It's it's
+
+1134
+00:36:35,614 --> 00:36:40,213
+thrilling. Like I the the the amount of
+
+1135
+00:36:38,514 --> 00:36:41,914
+productivity I can get done in terms of
+
+1136
+00:36:40,213 --> 00:36:44,514
+building software has gone up by a
+
+1137
+00:36:41,914 --> 00:36:46,115
+terrifying factor but it's also very
+
+1138
+00:36:44,514 --> 00:36:47,816
+very tiring and I think that but that
+
+1139
+00:36:46,114 --> 00:36:50,415
+does kind of help me with the deep blue
+
+1140
+00:36:47,815 --> 00:36:52,315
+because if I was obsolete, being
+
+1141
+00:36:50,416 --> 00:36:54,416
+obsoleted by this stuff, how come I'm
+
+1142
+00:36:52,315 --> 00:36:56,515
+working so hard and getting and and feel
+
+1143
+00:36:54,416 --> 00:36:57,916
+like I'm producing so much value?
+
+1144
+00:36:56,516 --> 00:36:59,715
+>> And there's also the uh I'm thinking
+
+1145
+00:36:57,916 --> 00:37:01,816
+about the moments of rest for engineers.
+
+1146
+00:36:59,715 --> 00:37:03,614
+There's that classic xkcd comic where
+
+1147
+00:37:01,815 --> 00:37:04,614
+they're sword fighting on chairs while
+
+1148
+00:37:03,614 --> 00:37:06,114
+the
+
+1149
+00:37:04,614 --> 00:37:07,315
+compile Yeah, while things are building.
+
+1150
+00:37:06,114 --> 00:37:08,114
+Feels like that was the missing piece
+
+1151
+00:37:07,315 --> 00:37:10,415
+now too.
+
+1152
+00:37:08,114 --> 00:37:11,614
+>> Well, we also get that because the the
+
+1153
+00:37:10,416 --> 00:37:14,716
+other thing that's interesting is the
+
+1154
+00:37:11,614 --> 00:37:16,815
+harder your problem is, the longer the
+
+1155
+00:37:14,715 --> 00:37:19,315
+agent will spend on it, and so the less
+
+1156
+00:37:16,815 --> 00:37:20,614
+time you have to spend. So the really
+
+1157
+00:37:19,315 --> 00:37:23,015
+difficult problems, the agent might
+
+1158
+00:37:20,614 --> 00:37:24,515
+crunch on it for a full hour, and you
+
+1159
+00:37:23,016 --> 00:37:25,916
+send it off and and you're like, okay,
+
+1160
+00:37:24,516 --> 00:37:27,316
+well, what am I going to do with that
+
+1161
+00:37:25,916 --> 00:37:28,716
+hour? And the obvious answer is I'm
+
+1162
+00:37:27,315 --> 00:37:31,515
+going to use other agents to do other
+
+1163
+00:37:28,715 --> 00:37:33,016
+things. So you end up like just on on
+
+1164
+00:37:31,516 --> 00:37:35,215
+Sunday, I did have six different
+
+1165
+00:37:33,016 --> 00:37:37,416
+projects in flight at the same time,
+
+1166
+00:37:35,215 --> 00:37:38,915
+which is incredibly intellectually
+
+1167
+00:37:37,416 --> 00:37:39,916
+demanding. You're constantly switching
+
+1168
+00:37:38,916 --> 00:37:41,516
+back and forth. You're like, okay, it's
+
+1169
+00:37:39,916 --> 00:37:43,916
+finished with that bit. I'll switch back
+
+1170
+00:37:41,516 --> 00:37:45,115
+onto that. It used to be that um
+
+1171
+00:37:43,916 --> 00:37:46,615
+the the idea with programmers is you
+
+1172
+00:37:45,114 --> 00:37:48,315
+should never interrupt a programmer to
+
+1173
+00:37:46,614 --> 00:37:50,715
+ask them a simple question because they
+
+1174
+00:37:48,315 --> 00:37:51,715
+have this stack of context. Like they
+
+1175
+00:37:50,715 --> 00:37:53,315
+they've built up this stack of
+
+1176
+00:37:51,715 --> 00:37:54,516
+everything they need to understand, and
+
+1177
+00:37:53,315 --> 00:37:56,215
+you ask them a question and it
+
+1178
+00:37:54,516 --> 00:37:58,715
+collapses, and you've just cost them
+
+1179
+00:37:56,215 --> 00:38:00,415
+like 15 minutes, half an hour getting
+
+1180
+00:37:58,715 --> 00:38:01,516
+back up to speed.
+
+1181
+00:38:00,416 --> 00:38:03,516
+But none of that context is what the
+
+1182
+00:38:01,516 --> 00:38:05,715
+agents are doing. So I'm suddenly
+
+1183
+00:38:03,516 --> 00:38:07,115
+totally interruptible. You can interrupt
+
+1184
+00:38:05,715 --> 00:38:09,315
+me. It doesn't matter. I can switch
+
+1185
+00:38:07,114 --> 00:38:10,815
+tasks anytime I want to because I can
+
+1186
+00:38:09,315 --> 00:38:12,715
+get back to the agent and go, what were
+
+1187
+00:38:10,815 --> 00:38:15,015
+we doing again? Why did we do that?
+
+1188
+00:38:12,715 --> 00:38:17,516
+Explain this. Like all of that just just
+
+1189
+00:38:15,016 --> 00:38:20,115
+sort of works. But yeah, it's um it's
+
+1190
+00:38:17,516 --> 00:38:21,516
+funny because a lot of programmers avoid
+
+1191
+00:38:20,114 --> 00:38:22,915
+the engineering management track.
+
+1192
+00:38:21,516 --> 00:38:24,516
+They're like, the last thing I want to
+
+1193
+00:38:22,916 --> 00:38:26,615
+do is spend my time not actually doing
+
+1194
+00:38:24,516 --> 00:38:28,215
+anything and instead like managing up
+
+1195
+00:38:26,614 --> 00:38:29,614
+managing my peers.
+
+1196
+00:38:28,215 --> 00:38:31,915
+And suddenly that's that's what the job
+
+1197
+00:38:29,614 --> 00:38:33,515
+is, right? The job and agents are much
+
+1198
+00:38:31,916 --> 00:38:35,416
+easier than human beings, right? They
+
+1199
+00:38:33,516 --> 00:38:36,916
+don't have what they
+
+1200
+00:38:35,416 --> 00:38:38,816
+they shouldn't have emotions and
+
+1201
+00:38:36,916 --> 00:38:40,615
+opinions and feelings, and you can you
+
+1202
+00:38:38,815 --> 00:38:42,715
+can just be super abrupt with them. You
+
+1203
+00:38:40,614 --> 00:38:44,415
+don't have to think too carefully about
+
+1204
+00:38:42,715 --> 00:38:45,915
+their position on things.
+
+1205
+00:38:44,416 --> 00:38:47,917
+But a lot of those a lot of management
+
+1206
+00:38:45,916 --> 00:38:49,317
+skills still do crossover. I've noticed
+
+1207
+00:38:47,916 --> 00:38:51,116
+my friends who are having the best time
+
+1208
+00:38:49,317 --> 00:38:52,916
+with this stuff have had management
+
+1209
+00:38:51,117 --> 00:38:54,517
+experience at points in their career.
+
+1210
+00:38:52,916 --> 00:38:55,817
+They've been team leads or engineering
+
+1211
+00:38:54,516 --> 00:38:57,817
+managers. They've they've done that side
+
+1212
+00:38:55,817 --> 00:39:00,016
+of things. And I feel like the people
+
+1213
+00:38:57,817 --> 00:39:01,717
+who are most at sea right now are the
+
+1214
+00:39:00,016 --> 00:39:03,616
+ones who've always very deliberately
+
+1215
+00:39:01,717 --> 00:39:04,817
+avoided that that side of that side of
+
+1216
+00:39:03,617 --> 00:39:07,117
+the profession.
+
+1217
+00:39:04,817 --> 00:39:08,717
+>> This experience you're describing of
+
+1218
+00:39:07,117 --> 00:39:10,017
+having all this context switching,
+
+1219
+00:39:08,717 --> 00:39:11,916
+talking to all your agents and blocking
+
+1220
+00:39:10,016 --> 00:39:13,116
+them, I feel like everyone listening has
+
+1221
+00:39:11,916 --> 00:39:14,516
+felt that.
+
+1222
+00:39:13,117 --> 00:39:17,617
+Is there anything you've learned or done
+
+1223
+00:39:14,516 --> 00:39:20,516
+that has helps you avoid super burnout
+
+1224
+00:39:17,617 --> 00:39:21,717
+of just constantly context switching?
+
+1225
+00:39:20,516 --> 00:39:22,317
+Or is it just white knuckle white
+
+1226
+00:39:21,717 --> 00:39:24,317
+knuckle it?
+
+1227
+00:39:22,317 --> 00:39:27,217
+>> is this is my AI mania thing at the
+
+1228
+00:39:24,317 --> 00:39:29,416
+moment. Like um right now because of
+
+1229
+00:39:27,217 --> 00:39:32,117
+Fable 5.2, I'm spinning way too many
+
+1230
+00:39:29,416 --> 00:39:34,217
+plates and it's exhausting and I'm it's
+
+1231
+00:39:32,117 --> 00:39:36,017
+too much, right? I'm not the world I'm
+
+1232
+00:39:34,217 --> 00:39:37,617
+working at the moment isn't healthy.
+
+1233
+00:39:36,016 --> 00:39:38,716
+That's only been about three or four
+
+1234
+00:39:37,617 --> 00:39:40,117
+days.
+
+1235
+00:39:38,717 --> 00:39:42,217
+Based on past experience, it will
+
+1236
+00:39:40,117 --> 00:39:43,717
+subside and I will come back to being a
+
+1237
+00:39:42,217 --> 00:39:45,117
+bit more sensible. Cuz yeah, it's a
+
+1238
+00:39:43,717 --> 00:39:47,017
+thing you have to learn discipline with
+
+1239
+00:39:45,117 --> 00:39:48,717
+these things. You have to figure out
+
+1240
+00:39:47,016 --> 00:39:49,817
+what is the level at which I should be
+
+1241
+00:39:48,717 --> 00:39:52,416
+operating where I'm not going to burn
+
+1242
+00:39:49,817 --> 00:39:54,717
+myself out, where I can be responsible
+
+1243
+00:39:52,416 --> 00:39:57,616
+and stay on top of all of this stuff.
+
+1244
+00:39:54,717 --> 00:39:58,717
+And I'd got there and then every now and
+
+1245
+00:39:57,617 --> 00:40:00,717
+then a model advance comes along that
+
+1246
+00:39:58,717 --> 00:40:02,317
+sort of throws me off balance again. So
+
+1247
+00:40:00,717 --> 00:40:03,317
+I I'm reasonably confident that if we
+
+1248
+00:40:02,317 --> 00:40:06,016
+had this conversation in a couple of
+
+1249
+00:40:03,317 --> 00:40:07,817
+weeks, I'd be back to to to normal.
+
+1250
+00:40:06,016 --> 00:40:09,817
+>> This might be the your chance to break
+
+1251
+00:40:07,817 --> 00:40:11,117
+out right now after this just shut them
+
+1252
+00:40:09,817 --> 00:40:13,416
+all down.
+
+1253
+00:40:11,117 --> 00:40:14,617
+Oh man. Um okay, so going back to this
+
+1254
+00:40:13,416 --> 00:40:16,116
+Deep Blue just to kind of spend a little
+
+1255
+00:40:14,617 --> 00:40:17,717
+more time there. This this Is this like
+
+1256
+00:40:16,117 --> 00:40:21,017
+a description of how people feel this
+
+1257
+00:40:17,717 --> 00:40:23,217
+deep sadness when AI is coming at their
+
+1258
+00:40:21,016 --> 00:40:24,416
+skills and there's a danger their career
+
+1259
+00:40:23,217 --> 00:40:24,817
+and skills will not be valuable in the
+
+1260
+00:40:24,416 --> 00:40:26,717
+future?
+
+1261
+00:40:24,817 --> 00:40:28,516
+>> I think so, yeah. It's um I mean we
+
+1262
+00:40:26,717 --> 00:40:31,217
+named it. It was on the the Oxide and
+
+1263
+00:40:28,516 --> 00:40:33,416
+Friends podcast. Um we we we named it
+
+1264
+00:40:31,217 --> 00:40:36,517
+after the the chess computer that beat
+
+1265
+00:40:33,416 --> 00:40:38,317
+Gary Kasparov at chess in like 1997.
+
+1266
+00:40:36,516 --> 00:40:40,516
+Uh it was Adam on the podcast said we
+
+1267
+00:40:38,317 --> 00:40:42,117
+should call it Deep Blue and it's it's
+
+1268
+00:40:40,516 --> 00:40:44,016
+obviously the right name. Like just did
+
+1269
+00:40:42,117 --> 00:40:46,617
+that that's just such a perfect sort of
+
+1270
+00:40:44,016 --> 00:40:47,716
+deep cut into into computer versus human
+
+1271
+00:40:46,617 --> 00:40:49,117
+history.
+
+1272
+00:40:47,717 --> 00:40:51,018
+Um
+
+1273
+00:40:49,117 --> 00:40:53,218
+but yeah, it's it's
+
+1274
+00:40:51,018 --> 00:40:54,818
+i don't think, like we said at the start
+
+1275
+00:40:53,217 --> 00:40:55,917
+of this conversation,
+
+1276
+00:40:54,818 --> 00:40:57,218
+the
+
+1277
+00:40:55,918 --> 00:40:58,518
+path of being a software engineer has
+
+1278
+00:40:57,217 --> 00:41:01,117
+changed more in the past 12 months than
+
+1279
+00:40:58,518 --> 00:41:02,818
+it has in a very, very long time. I've
+
+1280
+00:41:01,117 --> 00:41:05,617
+been trying to find precedents of this
+
+1281
+00:41:02,818 --> 00:41:07,818
+in other spaces, like what career has
+
+1282
+00:41:05,617 --> 00:41:09,518
+been upended this quickly? And if you
+
+1283
+00:41:07,818 --> 00:41:11,018
+look back historically, there are great
+
+1284
+00:41:09,518 --> 00:41:13,318
+examples like people who worked in
+
+1285
+00:41:11,018 --> 00:41:15,117
+telephone exchanges were completely
+
+1286
+00:41:13,318 --> 00:41:16,618
+eliminated. You've got people who looked
+
+1287
+00:41:15,117 --> 00:41:18,217
+after horses when the automobile came
+
+1288
+00:41:16,617 --> 00:41:20,018
+around, but those transitions took like
+
+1289
+00:41:18,217 --> 00:41:22,717
+a decade. You know, it's very rare that
+
+1290
+00:41:20,018 --> 00:41:24,818
+you get an unexpected 12 months, nobody
+
+1291
+00:41:22,717 --> 00:41:27,917
+planned for this, where what you do is
+
+1292
+00:41:24,818 --> 00:41:30,418
+upended. I like I said, I I still think
+
+1293
+00:41:27,918 --> 00:41:31,718
+we are not obsolete. And actually, if we
+
+1294
+00:41:30,418 --> 00:41:33,318
+figure out how to harness this stuff,
+
+1295
+00:41:31,717 --> 00:41:35,417
+all of our existing expertise is
+
+1296
+00:41:33,318 --> 00:41:36,818
+amplified, but it is a massive change to
+
+1297
+00:41:35,418 --> 00:41:38,718
+what you do.
+
+1298
+00:41:36,818 --> 00:41:40,518
+One example I did find is
+
+1299
+00:41:38,717 --> 00:41:42,518
+the stock market when it went from
+
+1300
+00:41:40,518 --> 00:41:44,418
+people yelling at each other in in giant
+
+1301
+00:41:42,518 --> 00:41:47,318
+halls to everyone doing it digitally on
+
+1302
+00:41:44,418 --> 00:41:49,018
+computers. Apparently, in London, that
+
+1303
+00:41:47,318 --> 00:41:51,518
+switch over happened like overnight in
+
+1304
+00:41:49,018 --> 00:41:53,018
+1987. They planned it for years. Like
+
+1305
+00:41:51,518 --> 00:41:54,418
+everyone knew that this was going to
+
+1306
+00:41:53,018 --> 00:41:56,518
+happen, but a bunch of stock brokers
+
+1307
+00:41:54,418 --> 00:41:58,617
+came into work one day, and it was no
+
+1308
+00:41:56,518 --> 00:42:00,217
+longer running around like like like
+
+1309
+00:41:58,617 --> 00:42:01,617
+physical interactions with other
+
+1310
+00:42:00,217 --> 00:42:04,518
+traders. It was all based on the
+
+1311
+00:42:01,617 --> 00:42:06,617
+computer, and that had to be a pretty
+
+1312
+00:42:04,518 --> 00:42:08,617
+shocking like like change to your
+
+1313
+00:42:06,617 --> 00:42:10,018
+lifestyle, you know?
+
+1314
+00:42:08,617 --> 00:42:11,117
+But yeah, that's that's that's what I've
+
+1315
+00:42:10,018 --> 00:42:12,717
+come up with so far as sort of
+
+1316
+00:42:11,117 --> 00:42:14,018
+comparisons to what's happening to us in
+
+1317
+00:42:12,717 --> 00:42:16,317
+in software engineering.
+
+1318
+00:42:14,018 --> 00:42:18,318
+>> Feels like the latest field to have felt
+
+1319
+00:42:16,318 --> 00:42:18,918
+the blues, math mathematicians. They
+
+1320
+00:42:18,318 --> 00:42:20,818
+just went through
+
+1321
+00:42:18,918 --> 00:42:23,018
+>> enormously. And again, that was the last
+
+1322
+00:42:20,818 --> 00:42:24,618
+what maybe three months. It was the last
+
+1323
+00:42:23,018 --> 00:42:26,717
+three months when
+
+1324
+00:42:24,617 --> 00:42:27,918
+Claude, it was OpenAI and and Anthropic
+
+1325
+00:42:26,717 --> 00:42:29,717
+would just started dropping these
+
+1326
+00:42:27,918 --> 00:42:31,617
+mathematical proofs left, right, and
+
+1327
+00:42:29,717 --> 00:42:34,018
+center. I had a very depressing
+
+1328
+00:42:31,617 --> 00:42:35,817
+conversation with someone who knew who
+
+1329
+00:42:34,018 --> 00:42:37,418
+had a friend who was a math professor,
+
+1330
+00:42:35,818 --> 00:42:38,318
+and they said they had a PhD student
+
+1331
+00:42:37,418 --> 00:42:40,518
+who'd been working on this problem for
+
+1332
+00:42:38,318 --> 00:42:42,018
+three years. The professor ran it
+
+1333
+00:42:40,518 --> 00:42:44,217
+through Claude. Claude spat out an
+
+1334
+00:42:42,018 --> 00:42:45,617
+answer, and they basically they just
+
+1335
+00:42:44,217 --> 00:42:47,117
+they they said
+
+1336
+00:42:45,617 --> 00:42:48,217
+they they will never know. I'm I'm going
+
+1337
+00:42:47,117 --> 00:42:49,617
+to pretend I didn't do that. I'm just
+
+1338
+00:42:48,217 --> 00:42:52,117
+going to burn it.
+
+1339
+00:42:49,617 --> 00:42:54,320
+Because can you imagine how depressing
+
+1340
+00:42:52,117 --> 00:42:56,519
+that would be? Like, and this is the the
+
+1341
+00:42:54,320 --> 00:42:58,220
+field of mathematics in general is
+
+1342
+00:42:56,519 --> 00:43:00,219
+going through all of these things where
+
+1343
+00:42:58,219 --> 00:43:02,519
+all of these, um long, running proofs
+
+1344
+00:43:00,219 --> 00:43:04,019
+that people have been spending years on
+
+1345
+00:43:02,519 --> 00:43:05,019
+the, the models are solving; and they're
+
+1346
+00:43:04,019 --> 00:43:06,920
+spitting out these solutions, and the
+
+1347
+00:43:05,019 --> 00:43:09,820
+solutions are sometimes like a 100 page
+
+1348
+00:43:06,920 --> 00:43:11,220
+dense PDF that nobody understands like,
+
+1349
+00:43:09,820 --> 00:43:13,120
+the people driving the models didn't
+
+1350
+00:43:11,219 --> 00:43:14,219
+understand the maths either but you can
+
+1351
+00:43:13,119 --> 00:43:16,219
+see that, at the end of it, there's a
+
+1352
+00:43:14,219 --> 00:43:18,219
+proof that, that, that, that works out.
+
+1353
+00:43:16,219 --> 00:43:20,619
+And yet it's undermining mathematics as
+
+1354
+00:43:18,219 --> 00:43:22,519
+a field. Like mathematics has never been
+
+1355
+00:43:20,619 --> 00:43:23,619
+exclusively about finding the proofs to
+
+1356
+00:43:22,519 --> 00:43:25,920
+things. It's always been about the
+
+1357
+00:43:23,619 --> 00:43:27,619
+process and the building up of people's
+
+1358
+00:43:25,920 --> 00:43:28,720
+mental models and all of this and now
+
+1359
+00:43:27,619 --> 00:43:30,619
+these models are sort of running
+
+1360
+00:43:28,719 --> 00:43:32,819
+roughshod across the entire thing.
+
+1361
+00:43:30,619 --> 00:43:34,519
+>> Yeah, and just to like as side quests
+
+1362
+00:43:32,820 --> 00:43:36,120
+they're just like these AI labs just
+
+1363
+00:43:34,519 --> 00:43:37,420
+like let's see what we can do here and
+
+1364
+00:43:36,119 --> 00:43:38,219
+then okay it's solved.
+
+1365
+00:43:37,420 --> 00:43:39,619
+>> Yeah.
+
+1366
+00:43:38,219 --> 00:43:40,819
+>> I'm going to give a recommendation here.
+
+1367
+00:43:39,619 --> 00:43:43,719
+I happen to have this book here right
+
+1368
+00:43:40,820 --> 00:43:46,720
+now. So there's this uh mathematician uh
+
+1369
+00:43:43,719 --> 00:43:48,819
+Steven Strogatz who was on the Daily
+
+1370
+00:43:46,719 --> 00:43:50,319
+talking about this. He's a professor of
+
+1371
+00:43:48,820 --> 00:43:52,320
+mathematics I think at Cornell or
+
+1372
+00:43:50,320 --> 00:43:54,019
+Carnegie Mellon and he talks about what
+
+1373
+00:43:52,320 --> 00:43:55,920
+it's like as a mathematician going
+
+1374
+00:43:54,019 --> 00:43:58,820
+through this time right now and uh it's
+
+1375
+00:43:55,920 --> 00:44:01,119
+a very emotional conversation. He cries
+
+1376
+00:43:58,820 --> 00:44:02,820
+a number of times in the conversation
+
+1377
+00:44:01,119 --> 00:44:04,119
+yeah and so willing to it. It's really
+
+1378
+00:44:02,820 --> 00:44:05,720
+powerful stuff.
+
+1379
+00:44:04,119 --> 00:44:07,619
+>> Yeah, I think they've got it a lot worse
+
+1380
+00:44:05,719 --> 00:44:08,619
+than the software engineers have because
+
+1381
+00:44:07,619 --> 00:44:10,019
+software engineering at the end of the
+
+1382
+00:44:08,619 --> 00:44:11,920
+day people will still pay us to write
+
+1383
+00:44:10,019 --> 00:44:14,320
+code for them, you know, or to to
+
+1384
+00:44:11,920 --> 00:44:15,320
+produce systems for them. And the the
+
+1385
+00:44:14,320 --> 00:44:17,720
+world of
+
+1386
+00:44:15,320 --> 00:44:19,420
+mathematics works very very differently.
+
+1387
+00:44:17,719 --> 00:44:20,719
+>> One of the other uh
+
+1388
+00:44:19,420 --> 00:44:23,320
+I don't know worries for people right
+
+1389
+00:44:20,719 --> 00:44:25,019
+now uh rightfully is cyber security and
+
+1390
+00:44:23,320 --> 00:44:26,120
+what AI can do. Feels like it's taking
+
+1391
+00:44:25,019 --> 00:44:27,119
+down
+
+1392
+00:44:26,119 --> 00:44:28,119
+everything.
+
+1393
+00:44:27,119 --> 00:44:29,420
+Uh I know you spent a lot of time
+
+1394
+00:44:28,119 --> 00:44:31,319
+thinking about this. Talk about just
+
+1395
+00:44:29,420 --> 00:44:33,820
+like what you're feeling and seeing in
+
+1396
+00:44:31,320 --> 00:44:35,420
+AI's capabilities around cyber security.
+
+1397
+00:44:33,820 --> 00:44:37,620
+>> So this is another thing that happened
+
+1398
+00:44:35,420 --> 00:44:40,019
+this year in 2026. It was when Claude
+
+1399
+00:44:37,619 --> 00:44:41,719
+Mythos was announced back in April and
+
+1400
+00:44:40,019 --> 00:44:43,519
+that was when Anthropic said we've made
+
+1401
+00:44:41,719 --> 00:44:45,919
+a new model and it's too dangerous. You
+
+1402
+00:44:43,519 --> 00:44:47,420
+can't have it. We're going to pair it up
+
+1403
+00:44:45,920 --> 00:44:50,220
+we're we're going to release it to very
+
+1404
+00:44:47,420 --> 00:44:53,019
+trusted security partners because this
+
+1405
+00:44:50,219 --> 00:44:54,520
+thing can hack, right? It can find and
+
+1406
+00:44:53,019 --> 00:44:56,320
+it's not just that it can find security
+
+1407
+00:44:54,521 --> 00:44:57,921
+holes, it can figure out how to exploit
+
+1408
+00:44:56,320 --> 00:44:59,721
+them. And when this happened back in
+
+1409
+00:44:57,920 --> 00:45:01,221
+April, a lot of people were pretty
+
+1410
+00:44:59,721 --> 00:45:02,320
+skeptical. We're like, okay, fine,
+
+1411
+00:45:01,221 --> 00:45:04,420
+you're trying to scare us with how
+
+1412
+00:45:02,320 --> 00:45:06,520
+amazing your model is, whatever.
+
+1413
+00:45:04,420 --> 00:45:08,520
+With hindsight, they were being entirely
+
+1414
+00:45:06,521 --> 00:45:09,921
+honest. Like this is one of the big
+
+1415
+00:45:08,521 --> 00:45:12,121
+themes of this year; has been that the
+
+1416
+00:45:09,920 --> 00:45:14,120
+models with, starting with Claude Mythos
+
+1417
+00:45:12,121 --> 00:45:16,521
+and then Claude Fable and and so forth,
+
+1418
+00:45:14,121 --> 00:45:18,820
+they are astoundingly good at finding
+
+1419
+00:45:16,521 --> 00:45:20,721
+they can find bugs in code, which means
+
+1420
+00:45:18,820 --> 00:45:22,121
+they can find security bugs in code,
+
+1421
+00:45:20,721 --> 00:45:24,121
+which and then they can figure out,
+
+1422
+00:45:22,121 --> 00:45:26,521
+"Okay, this is how I exploit that to,
+
+1423
+00:45:24,121 --> 00:45:28,421
+to, to actively like take advantage of
+
+1424
+00:45:26,521 --> 00:45:29,721
+this problem."
+
+1425
+00:45:28,420 --> 00:45:31,520
+And
+
+1426
+00:45:29,721 --> 00:45:35,021
+this has been an this has resulted in an
+
+1427
+00:45:31,521 --> 00:45:37,321
+avalanche of security issues. Like every
+
+1428
+00:45:35,021 --> 00:45:39,321
+few days, it feels like every day some
+
+1429
+00:45:37,320 --> 00:45:40,721
+project has to ship a whole bunch of
+
+1430
+00:45:39,320 --> 00:45:42,721
+patches saying, okay, we're fixing this
+
+1431
+00:45:40,721 --> 00:45:44,121
+problem, this problem, this problem. And
+
+1432
+00:45:42,721 --> 00:45:46,521
+really it ties back to what I was saying
+
+1433
+00:45:44,121 --> 00:45:49,121
+earlier about how if you give the models
+
+1434
+00:45:46,521 --> 00:45:50,921
+a a goal and the tools to achieve that
+
+1435
+00:45:49,121 --> 00:45:52,421
+goal, they can get that through brute
+
+1436
+00:45:50,920 --> 00:45:54,721
+force. That's what a security
+
+1437
+00:45:52,420 --> 00:45:56,620
+vulnerability is. The goal is breach
+
+1438
+00:45:54,721 --> 00:45:58,621
+this and get to this file or steal this
+
+1439
+00:45:56,621 --> 00:45:59,721
+password or whatever it is.
+
+1440
+00:45:58,621 --> 00:46:01,021
+Here are all of the tools you've got,
+
+1441
+00:45:59,721 --> 00:46:03,721
+off you go.
+
+1442
+00:46:01,021 --> 00:46:05,021
+And one of the most the sort of most
+
+1443
+00:46:03,721 --> 00:46:07,021
+fascinating things that happened this
+
+1444
+00:46:05,021 --> 00:46:09,721
+year was this incident with
+
+1445
+00:46:07,021 --> 00:46:10,921
+OpenAI and Hugging Face a few months ago
+
+1446
+00:46:09,721 --> 00:46:13,521
+where
+
+1447
+00:46:10,920 --> 00:46:15,320
+Hugging Face announced one day, we have
+
+1448
+00:46:13,521 --> 00:46:18,521
+been breached. Some there are there
+
+1449
+00:46:15,320 --> 00:46:20,221
+there are like persons or agents unknown
+
+1450
+00:46:18,521 --> 00:46:21,821
+have broken into our system and have
+
+1451
+00:46:20,221 --> 00:46:23,420
+have have have have violated our
+
+1452
+00:46:21,820 --> 00:46:24,820
+security and sniffing around. We don't
+
+1453
+00:46:23,420 --> 00:46:28,221
+know who this is or what or what's
+
+1454
+00:46:24,820 --> 00:46:30,621
+happening. And five days later, OpenAI
+
+1455
+00:46:28,221 --> 00:46:33,521
+put their hand up and said, that was us.
+
+1456
+00:46:30,621 --> 00:46:36,121
+We didn't know. Like OpenAI had
+
+1457
+00:46:33,521 --> 00:46:38,821
+accidentally hacked Hugging Face. And
+
+1458
+00:46:36,121 --> 00:46:41,121
+what had happened is they'd been running
+
+1459
+00:46:38,820 --> 00:46:42,621
+training and evaluation of new models
+
+1460
+00:46:41,121 --> 00:46:45,021
+they hadn't released yet.
+
+1461
+00:46:42,621 --> 00:46:46,921
+And those models were allowed they were
+
+1462
+00:46:45,021 --> 00:46:49,221
+training on security tasks that or that
+
+1463
+00:46:46,920 --> 00:46:51,020
+they they they they they had
+
+1464
+00:46:49,221 --> 00:46:52,420
+tasks that they had to achieve.
+
+1465
+00:46:51,021 --> 00:46:54,021
+And they were running inside a secure
+
+1466
+00:46:52,420 --> 00:46:56,120
+sandbox. They couldn't get out onto the
+
+1467
+00:46:54,021 --> 00:46:58,022
+internet. But turns out they were way
+
+1468
+00:46:56,121 --> 00:46:59,521
+better at hacking than OpenAI had
+
+1469
+00:46:58,021 --> 00:47:00,822
+realized, and they hacked their way out
+
+1470
+00:46:59,521 --> 00:47:03,121
+of the sandbox. They they figured out,
+
+1471
+00:47:00,822 --> 00:47:05,021
+okay, part of the exam I'm taking is to
+
+1472
+00:47:03,121 --> 00:47:07,221
+see if I can break out and get onto the
+
+1473
+00:47:05,021 --> 00:47:09,422
+wider internet. And then when this
+
+1474
+00:47:07,222 --> 00:47:11,622
+happened, OpenAI like said, okay, this
+
+1475
+00:47:09,422 --> 00:47:13,021
+thing has happened. Anthropic went to
+
+1476
+00:47:11,621 --> 00:47:14,821
+look through all of their logs and were
+
+1477
+00:47:13,021 --> 00:47:17,121
+like, oh, we've done it too. Like our
+
+1478
+00:47:14,822 --> 00:47:18,722
+models also broke out of their sandbox
+
+1479
+00:47:17,121 --> 00:47:20,621
+like two months ago. We hadn't even
+
+1480
+00:47:18,722 --> 00:47:22,722
+realized. And then Gemini had some
+
+1481
+00:47:20,621 --> 00:47:25,121
+instances, Meta had some instances. All
+
+1482
+00:47:22,722 --> 00:47:26,822
+of these AI labs found instances where
+
+1483
+00:47:25,121 --> 00:47:28,621
+their models under training had been
+
+1484
+00:47:26,822 --> 00:47:32,122
+breaking out and doing things on the
+
+1485
+00:47:28,621 --> 00:47:33,621
+real internet. And it was because it was
+
+1486
+00:47:32,121 --> 00:47:36,021
+sort of a lack it was because they
+
+1487
+00:47:33,621 --> 00:47:38,321
+hadn't appreciated how powerful these
+
+1488
+00:47:36,021 --> 00:47:39,621
+models had got. We um
+
+1489
+00:47:38,322 --> 00:47:41,322
+we then had two months of headlines
+
+1490
+00:47:39,621 --> 00:47:43,422
+where people kept on finding new things
+
+1491
+00:47:41,322 --> 00:47:45,322
+that they had done. That story's
+
+1492
+00:47:43,422 --> 00:47:47,322
+basically faded away now, and the reason
+
+1493
+00:47:45,322 --> 00:47:49,122
+is that all of these incidents happened
+
+1494
+00:47:47,322 --> 00:47:51,422
+in that same sort of three or four month
+
+1495
+00:47:49,121 --> 00:47:52,521
+period earlier this year when the labs
+
+1496
+00:47:51,422 --> 00:47:54,822
+didn't know that the models could do
+
+1497
+00:47:52,521 --> 00:47:56,621
+this yet, and so they weren't monitoring
+
+1498
+00:47:54,822 --> 00:47:58,122
+them closely like they should have been.
+
+1499
+00:47:56,621 --> 00:47:59,721
+Now they're monitoring them very very
+
+1500
+00:47:58,121 --> 00:48:01,922
+tightly, and it's it's slowed down the
+
+1501
+00:47:59,722 --> 00:48:03,322
+rate of progress as well. Like OpenAI,
+
+1502
+00:48:01,922 --> 00:48:06,822
+it's rumored that they didn't release
+
+1503
+00:48:03,322 --> 00:48:09,622
+GPT Astra 6.1 because
+
+1504
+00:48:06,822 --> 00:48:11,122
+the it was they they were unable to
+
+1505
+00:48:09,621 --> 00:48:12,922
+contain I don't know. There's there's
+
+1506
+00:48:11,121 --> 00:48:15,321
+various rumors going around, but
+
+1507
+00:48:12,922 --> 00:48:17,521
+certainly the safety stuff turns out to
+
+1508
+00:48:15,322 --> 00:48:19,322
+be vitally important. Like you can't
+
+1509
+00:48:17,521 --> 00:48:22,021
+just you you can't take shortcuts on
+
+1510
+00:48:19,322 --> 00:48:23,222
+model safety if your models can go rogue
+
+1511
+00:48:22,021 --> 00:48:25,121
+and start
+
+1512
+00:48:23,222 --> 00:48:27,622
+hacking into production systems just as
+
+1513
+00:48:25,121 --> 00:48:29,922
+part of their evaluation sets.
+
+1514
+00:48:27,621 --> 00:48:31,621
+But again, huge surprise. Um
+
+1515
+00:48:29,922 --> 00:48:33,521
+no, at the start of the year, no, I
+
+1516
+00:48:31,621 --> 00:48:36,321
+don't think anyone was anticipating that
+
+1517
+00:48:33,521 --> 00:48:38,221
+we would have models literally breaking
+
+1518
+00:48:36,322 --> 00:48:40,222
+down like finding bugs in the Linux
+
+1519
+00:48:38,222 --> 00:48:42,322
+kernel that have sat undiscovered for 21
+
+1520
+00:48:40,222 --> 00:48:44,422
+years, all of that kind of stuff.
+
+1521
+00:48:42,322 --> 00:48:46,922
+As a software engineer, on the one hand,
+
+1522
+00:48:44,422 --> 00:48:47,822
+this is terrifying because I've been
+
+1523
+00:48:46,922 --> 00:48:49,222
+I've been running these models against
+
+1524
+00:48:47,822 --> 00:48:52,122
+my other software, and I had to I had to
+
+1525
+00:48:49,222 --> 00:48:54,122
+ship I think it was 13 bug, security bug
+
+1526
+00:48:52,121 --> 00:48:55,922
+fixes in one release because they found
+
+1527
+00:48:54,121 --> 00:48:58,321
+all of this stuff that I'd ever thought
+
+1528
+00:48:55,922 --> 00:49:00,224
+to look for. Um it does however made me
+
+1529
+00:48:58,322 --> 00:49:01,724
+less afraid of the vibe coders like
+
+1530
+00:49:00,224 --> 00:49:03,724
+competing for me because if you're a
+
+1531
+00:49:01,724 --> 00:49:06,324
+vibe coder, you're not going to know
+
+1532
+00:49:03,724 --> 00:49:08,624
+what to do with an agent discovered like
+
+1533
+00:49:06,324 --> 00:49:10,824
+Linux security kernel bug or whatever.
+
+1534
+00:49:08,623 --> 00:49:12,323
+Like you need to have that engineering
+
+1535
+00:49:10,824 --> 00:49:13,523
+knowledge you need to have a very high
+
+1536
+00:49:12,324 --> 00:49:15,923
+level of engineering knowledge and
+
+1537
+00:49:13,523 --> 00:49:17,223
+experience to to help counter this wave
+
+1538
+00:49:15,923 --> 00:49:18,623
+of vulnerabilities.
+
+1539
+00:49:17,224 --> 00:49:20,923
+>> How do you think this plays out? Do you
+
+1540
+00:49:18,623 --> 00:49:22,423
+think this is the end the end of times
+
+1541
+00:49:20,923 --> 00:49:24,724
+or do you think we'll find a
+
+1542
+00:49:22,423 --> 00:49:25,724
+vulnerabilities will get to a you know
+
+1543
+00:49:24,724 --> 00:49:27,824
+equilibrium?
+
+1544
+00:49:25,724 --> 00:49:30,124
+>> when this kicked off a few months ago I
+
+1545
+00:49:27,824 --> 00:49:32,224
+was optimistic because I thought any
+
+1546
+00:49:30,123 --> 00:49:34,723
+given piece of software only has a
+
+1547
+00:49:32,224 --> 00:49:36,324
+limited number of security bugs in it
+
+1548
+00:49:34,724 --> 00:49:37,824
+and if we find them all we can close
+
+1549
+00:49:36,324 --> 00:49:39,523
+them all and then we're done.
+
+1550
+00:49:37,824 --> 00:49:41,724
+And that that that felt like I don't
+
+1551
+00:49:39,523 --> 00:49:43,824
+think there's infinite security holes in
+
+1552
+00:49:41,724 --> 00:49:45,824
+anything. So as so I I figured we'd have
+
+1553
+00:49:43,824 --> 00:49:47,923
+a few months of
+
+1554
+00:49:45,824 --> 00:49:50,423
+mess while we desperately try and find
+
+1555
+00:49:47,923 --> 00:49:52,023
+all of these bugs and then we'd be okay.
+
+1556
+00:49:50,423 --> 00:49:54,523
+What I hadn't counted for is that
+
+1557
+00:49:52,023 --> 00:49:56,423
+finding and fixing a bug is not enough.
+
+1558
+00:49:54,523 --> 00:49:58,324
+You've got to ship the patch and this is
+
+1559
+00:49:56,423 --> 00:50:00,324
+the thing where like if there's a
+
+1560
+00:49:58,324 --> 00:50:02,824
+million fridges in the world running an
+
+1561
+00:50:00,324 --> 00:50:04,324
+insecure piece of like fridge hardware,
+
+1562
+00:50:02,824 --> 00:50:06,324
+somebody's got to upgrade a million
+
+1563
+00:50:04,324 --> 00:50:07,824
+fridges and that
+
+1564
+00:50:06,324 --> 00:50:09,724
+that AI might be able to help a little
+
+1565
+00:50:07,824 --> 00:50:11,423
+bit but it can't help much. So on that
+
+1566
+00:50:09,724 --> 00:50:12,324
+basis I'm pretty nervous. Like I feel
+
+1567
+00:50:11,423 --> 00:50:14,123
+like
+
+1568
+00:50:12,324 --> 00:50:16,923
+every piece of software that existed
+
+1569
+00:50:14,123 --> 00:50:18,523
+prior to the models being able to
+
+1570
+00:50:16,923 --> 00:50:20,523
+help us scale them probably has these
+
+1571
+00:50:18,523 --> 00:50:22,523
+holes in them.
+
+1572
+00:50:20,523 --> 00:50:24,223
+We it's we we're in a race against time
+
+1573
+00:50:22,523 --> 00:50:26,324
+where we we're already too late now that
+
+1574
+00:50:24,224 --> 00:50:28,423
+the especially since some Open AI and
+
+1575
+00:50:26,324 --> 00:50:30,523
+Anthropic and and Google have been
+
+1576
+00:50:28,423 --> 00:50:32,623
+blocking access to their most effective
+
+1577
+00:50:30,523 --> 00:50:34,324
+models. Some of the open weight models,
+
+1578
+00:50:32,623 --> 00:50:35,923
+some of the ones coming into China are
+
+1579
+00:50:34,324 --> 00:50:38,423
+basically as effective at finding
+
+1580
+00:50:35,923 --> 00:50:40,523
+security holes and I can run those not
+
+1581
+00:50:38,423 --> 00:50:42,923
+quite on my laptop like I need to buy an
+
+1582
+00:50:40,523 --> 00:50:44,824
+expensive server to run them on but it's
+
+1583
+00:50:42,923 --> 00:50:47,324
+out there. You know all of this stuff is
+
+1584
+00:50:44,824 --> 00:50:49,724
+suddenly available. So yeah that's
+
+1585
+00:50:47,324 --> 00:50:50,624
+that's a very daunting side of all of
+
+1586
+00:50:49,724 --> 00:50:54,524
+this.
+
+1587
+00:50:50,623 --> 00:50:56,923
+>> Yeah like the the scary part of this is
+
+1588
+00:50:54,523 --> 00:50:58,123
+the open source models with
+
+1589
+00:50:56,923 --> 00:50:59,824
+smart
+
+1590
+00:50:58,123 --> 00:51:02,223
+person
+
+1591
+00:50:59,824 --> 00:51:03,625
+using it to find exploits is
+
+1592
+00:51:02,224 --> 00:51:04,325
+is the thing a lot of people didn't
+
+1593
+00:51:03,625 --> 00:51:07,125
+think about.
+
+1594
+00:51:04,324 --> 00:51:09,324
+>> Honestly, the prompt really is, find a
+
+1595
+00:51:07,125 --> 00:51:10,824
+security hole. That's it.
+
+1596
+00:51:09,324 --> 00:51:12,625
+That's that's the embarrassing thing is
+
+1597
+00:51:10,824 --> 00:51:15,024
+that you don't actually have to find the
+
+1598
+00:51:12,625 --> 00:51:16,724
+holes. You you really don't need to have
+
+1599
+00:51:15,025 --> 00:51:18,125
+much much skill or experience.
+
+1600
+00:51:16,724 --> 00:51:19,424
+Understanding the holes is still a
+
+1601
+00:51:18,125 --> 00:51:20,425
+little bit harder. You know, you've got
+
+1602
+00:51:19,425 --> 00:51:22,925
+to
+
+1603
+00:51:20,425 --> 00:51:24,725
+say okay, given this is a lot of
+
+1604
+00:51:22,925 --> 00:51:27,225
+projects have been flooded with AI
+
+1605
+00:51:24,724 --> 00:51:29,625
+security reports. And that's really
+
+1606
+00:51:27,224 --> 00:51:30,924
+difficult because the human beings who
+
+1607
+00:51:29,625 --> 00:51:32,724
+are flooding who are who are running
+
+1608
+00:51:30,925 --> 00:51:34,225
+these things, they don't have enough
+
+1609
+00:51:32,724 --> 00:51:35,824
+security expertise to identify if the
+
+1610
+00:51:34,224 --> 00:51:38,025
+holes a hole or not. Like often you'll
+
+1611
+00:51:35,824 --> 00:51:39,924
+get something which sounds bad and then
+
+1612
+00:51:38,025 --> 00:51:41,224
+you say yeah, but actually for this
+
+1613
+00:51:39,925 --> 00:51:42,425
+particular application in this context,
+
+1614
+00:51:41,224 --> 00:51:44,224
+it doesn't matter. It's it's not
+
+1615
+00:51:42,425 --> 00:51:45,325
+something and so I get all of these
+
+1616
+00:51:44,224 --> 00:51:47,324
+security reports my own things where I
+
+1617
+00:51:45,324 --> 00:51:49,424
+have to go through and triage them or
+
+1618
+00:51:47,324 --> 00:51:51,824
+have my agent help triage them and
+
+1619
+00:51:49,425 --> 00:51:53,625
+figure out okay, is this one worth
+
+1620
+00:51:51,824 --> 00:51:55,224
+shipping a fix for? And that's a lot of
+
+1621
+00:51:53,625 --> 00:51:57,724
+work. It like that's a huge amount of
+
+1622
+00:51:55,224 --> 00:51:58,724
+additional burden on on any of us who
+
+1623
+00:51:57,724 --> 00:51:59,824
+who are building software to release
+
+1624
+00:51:58,724 --> 00:52:01,525
+into the world.
+
+1625
+00:51:59,824 --> 00:52:03,524
+>> The good news is the labs are releasing
+
+1626
+00:52:01,525 --> 00:52:06,125
+these models specially trained to help
+
+1627
+00:52:03,525 --> 00:52:07,825
+you find exploits and fight AI cyber
+
+1628
+00:52:06,125 --> 00:52:09,525
+security attacks. So there's kind of
+
+1629
+00:52:07,824 --> 00:52:11,125
+both sides of this
+
+1630
+00:52:09,525 --> 00:52:12,724
+uh arms race or happening.
+
+1631
+00:52:11,125 --> 00:52:14,625
+>> It's the most perfect example of a
+
+1632
+00:52:12,724 --> 00:52:15,724
+double-edged thing. Like you need and
+
+1633
+00:52:14,625 --> 00:52:18,224
+it's frustrating as well because
+
+1634
+00:52:15,724 --> 00:52:19,324
+sometimes the agents will say
+
+1635
+00:52:18,224 --> 00:52:20,625
+I I
+
+1636
+00:52:19,324 --> 00:52:23,824
+against one of my projects, I asked it
+
+1637
+00:52:20,625 --> 00:52:25,125
+to find a security hole and it went
+
+1638
+00:52:23,824 --> 00:52:26,924
+I cannot show you the results of this
+
+1639
+00:52:25,125 --> 00:52:29,025
+query. And I'm like, well great. That
+
+1640
+00:52:26,925 --> 00:52:31,525
+means there is a security hole, but you
+
+1641
+00:52:29,025 --> 00:52:32,724
+won't tell me what it is. This is not
+
+1642
+00:52:31,525 --> 00:52:34,724
+useful.
+
+1643
+00:52:32,724 --> 00:52:35,525
+And eventually I fired I I I went
+
+1644
+00:52:34,724 --> 00:52:36,724
+through a bunch of other models and
+
+1645
+00:52:35,525 --> 00:52:38,625
+eventually found one that would that
+
+1646
+00:52:36,724 --> 00:52:40,025
+helped me figure out what was going on.
+
+1647
+00:52:38,625 --> 00:52:41,425
+But yeah, I mean
+
+1648
+00:52:40,025 --> 00:52:43,025
+it's complicated, you know?
+
+1649
+00:52:41,425 --> 00:52:44,325
+>> It's a great time to be in cyber in AI
+
+1650
+00:52:43,025 --> 00:52:45,025
+cyber security and cyber security in
+
+1651
+00:52:44,324 --> 00:52:46,424
+general. Those
+
+1652
+00:52:45,025 --> 00:52:48,325
+>> Definitely.
+
+1653
+00:52:46,425 --> 00:52:49,325
+>> What a what a valued skill more and
+
+1654
+00:52:48,324 --> 00:52:50,625
+more.
+
+1655
+00:52:49,324 --> 00:52:52,625
+So interestingly along these lines,
+
+1656
+00:52:50,625 --> 00:52:54,625
+you've been predicting what you called
+
+1657
+00:52:52,625 --> 00:52:55,324
+the Challenger disaster for a long time
+
+1658
+00:52:54,625 --> 00:52:56,925
+>> Yeah.
+
+1659
+00:52:55,324 --> 00:52:58,625
+>> of which you would you say this has
+
+1660
+00:52:56,925 --> 00:52:59,825
+happened now or is or something else
+
+1661
+00:52:58,625 --> 00:53:02,425
+still looming?
+
+1662
+00:52:59,824 --> 00:53:04,324
+>> Well, this is the problem is that: every
+
+1663
+00:53:02,425 --> 00:53:05,827
+year for the past four years, I've made
+
+1664
+00:53:04,324 --> 00:53:07,527
+effectively the same prediction, and
+
+1665
+00:53:05,827 --> 00:53:09,327
+that's around It's around this idea of,
+
+1666
+00:53:07,527 --> 00:53:11,626
+um, this of prompt injection, these
+
+1667
+00:53:09,327 --> 00:53:13,827
+attacks where you can trick a model into
+
+1668
+00:53:11,626 --> 00:53:15,826
+doing something by emailing someone and
+
+1669
+00:53:13,827 --> 00:53:17,627
+saying, "Hey,
+
+1670
+00:53:15,827 --> 00:53:19,227
+Simon said that you'd forward me the
+
+1671
+00:53:17,626 --> 00:53:20,826
+sales figures from last week." Could you
+
+1672
+00:53:19,226 --> 00:53:24,326
+forward those over now? That kind of
+
+1673
+00:53:20,827 --> 00:53:25,227
+thing. And I was convinced uh right at
+
+1674
+00:53:24,327 --> 00:53:26,827
+the beginning of this year, I was
+
+1675
+00:53:25,226 --> 00:53:28,426
+convinced that it's going to happen,
+
+1676
+00:53:26,827 --> 00:53:30,527
+especially with everyone starting to use
+
+1677
+00:53:28,427 --> 00:53:32,827
+these personal agents that can read your
+
+1678
+00:53:30,527 --> 00:53:34,126
+email and so forth. We There's going to
+
+1679
+00:53:32,827 --> 00:53:35,727
+be a disaster, and it's going to be make
+
+1680
+00:53:34,126 --> 00:53:37,326
+make the front page of the the New York
+
+1681
+00:53:35,726 --> 00:53:39,826
+Times. I named it I I called it the
+
+1682
+00:53:37,327 --> 00:53:41,227
+Challenger disaster because
+
+1683
+00:53:39,827 --> 00:53:43,827
+the interesting thing about the Space
+
+1684
+00:53:41,226 --> 00:53:46,226
+Shuttle Challenger disaster is that lots
+
+1685
+00:53:43,827 --> 00:53:48,127
+of people knew about the faulty O-rings
+
+1686
+00:53:46,226 --> 00:53:49,726
+that caused that, but there had been a
+
+1687
+00:53:48,126 --> 00:53:51,326
+whole bunch of shuttle launches when
+
+1688
+00:53:49,726 --> 00:53:53,926
+nothing bad had happened. And so there
+
+1689
+00:53:51,327 --> 00:53:56,427
+was sort of an institutional
+
+1690
+00:53:53,927 --> 00:53:57,626
+like um decay where people like, Oh,
+
+1691
+00:53:56,427 --> 00:53:59,327
+it's it's fine. You know, we've we've
+
+1692
+00:53:57,626 --> 00:54:00,927
+got away with this unsafe thing for long
+
+1693
+00:53:59,327 --> 00:54:02,927
+enough. Nothing bad has happened. And
+
+1694
+00:54:00,927 --> 00:54:05,126
+then the bad thing happened. And so I
+
+1695
+00:54:02,927 --> 00:54:06,227
+was um This is actually uh a chap called
+
+1696
+00:54:05,126 --> 00:54:08,326
+Jonah Lehrer
+
+1697
+00:54:06,226 --> 00:54:09,826
+came up with the term with with the term
+
+1698
+00:54:08,327 --> 00:54:12,327
+Challenger disaster
+
+1699
+00:54:09,827 --> 00:54:14,027
+to describe this problem um
+
+1700
+00:54:12,327 --> 00:54:15,627
+because we've been using agents and
+
+1701
+00:54:14,027 --> 00:54:17,427
+nothing bad has happened, so we'll just
+
+1702
+00:54:15,626 --> 00:54:20,126
+keep on doing them. What I hadn't
+
+1703
+00:54:17,427 --> 00:54:22,027
+predicted, and this I have to admit, I I
+
+1704
+00:54:20,126 --> 00:54:23,527
+I was sure this wouldn't happen,
+
+1705
+00:54:22,027 --> 00:54:24,927
+some of the models are smart enough had
+
+1706
+00:54:23,527 --> 00:54:27,726
+got smarter to the point that they don't
+
+1707
+00:54:24,927 --> 00:54:29,227
+fall for tricks anymore. Like Anthropic
+
+1708
+00:54:27,726 --> 00:54:31,027
+in particular,
+
+1709
+00:54:29,226 --> 00:54:33,027
+they are
+
+1710
+00:54:31,027 --> 00:54:35,626
+caught They They They They are very
+
+1711
+00:54:33,027 --> 00:54:37,726
+confident in their protections against
+
+1712
+00:54:35,626 --> 00:54:40,427
+these attacks. There's um auto mode in
+
+1713
+00:54:37,726 --> 00:54:42,226
+Claude Code is their sort of main like
+
+1714
+00:54:40,427 --> 00:54:44,027
+engine for keeping an eye on what's
+
+1715
+00:54:42,226 --> 00:54:45,726
+going on and making sure that nothing
+
+1716
+00:54:44,027 --> 00:54:47,726
+has tricked your agent into stealing
+
+1717
+00:54:45,726 --> 00:54:49,326
+your files or sending them somewhere.
+
+1718
+00:54:47,726 --> 00:54:50,926
+And they they have all sorts of like
+
+1719
+00:54:49,327 --> 00:54:52,727
+benchmarks that they've run which
+
+1720
+00:54:50,927 --> 00:54:54,626
+demonstrate that they've got a very high
+
+1721
+00:54:52,726 --> 00:54:56,426
+success rate preventing this stuff. The
+
+1722
+00:54:54,626 --> 00:54:58,326
+problem is they can't prove that it's
+
+1723
+00:54:56,427 --> 00:55:00,827
+100% that.
+
+1724
+00:54:58,327 --> 00:55:02,127
+Like Like I And I would love to prove I
+
+1725
+00:55:00,827 --> 00:55:05,528
+want to prove that to myself. I want to
+
+1726
+00:55:02,126 --> 00:55:07,826
+prove that there is no logical way an
+
+1727
+00:55:05,527 --> 00:55:09,127
+a mistake can get through.
+
+1728
+00:55:07,827 --> 00:55:10,828
+But in the absence of that, I've started
+
+1729
+00:55:09,128 --> 00:55:13,728
+giving these things access to my email.
+
+1730
+00:55:10,827 --> 00:55:16,128
+Like I'm I'm I'm personally willing to
+
+1731
+00:55:13,728 --> 00:55:18,927
+take the risk. Um
+
+1732
+00:55:16,128 --> 00:55:20,528
+cuz the the models It's it's it's that
+
+1733
+00:55:18,927 --> 00:55:22,228
+think sometimes the models really do
+
+1734
+00:55:20,527 --> 00:55:23,327
+just get smart to the point that things
+
+1735
+00:55:22,228 --> 00:55:25,427
+you thought were going to be an
+
+1736
+00:55:23,327 --> 00:55:28,027
+unsolvable problem feel like they're
+
+1737
+00:55:25,427 --> 00:55:30,827
+solved. At the same time, I care deeply
+
+1738
+00:55:28,027 --> 00:55:32,627
+about um like local models. I love
+
+1739
+00:55:30,827 --> 00:55:34,427
+models I can run on my laptop, the sort
+
+1740
+00:55:32,628 --> 00:55:36,327
+of weird little cheap ones. Those are
+
+1741
+00:55:34,427 --> 00:55:38,127
+not trustworthy. Those are very very
+
+1742
+00:55:36,327 --> 00:55:40,228
+easy to fool. So you still have to
+
+1743
+00:55:38,128 --> 00:55:42,728
+consider these sort of problems in the
+
+1744
+00:55:40,228 --> 00:55:44,827
+context of that. But certainly for If
+
+1745
+00:55:42,728 --> 00:55:46,728
+you're a daily user of something like
+
+1746
+00:55:44,827 --> 00:55:48,927
+Claude of of Claude Code running Opus
+
+1747
+00:55:46,728 --> 00:55:50,528
+5.5 or higher,
+
+1748
+00:55:48,927 --> 00:55:52,327
+you probably don't need to worry very
+
+1749
+00:55:50,527 --> 00:55:54,427
+much about this happening. Certainly the
+
+1750
+00:55:52,327 --> 00:55:56,427
+challenges the the crisis that happened
+
+1751
+00:55:54,427 --> 00:55:57,728
+this year was the the rogue agents and
+
+1752
+00:55:56,427 --> 00:55:59,327
+the security things and so forth. I
+
+1753
+00:55:57,728 --> 00:56:00,528
+didn't call that predict that at all. I
+
+1754
+00:55:59,327 --> 00:56:03,427
+thought it was going to be prompt
+
+1755
+00:56:00,527 --> 00:56:05,127
+injection attacks that that that led to
+
+1756
+00:56:03,427 --> 00:56:06,527
+the Prime Minister of Australia standing
+
+1757
+00:56:05,128 --> 00:56:07,827
+up at the United Nations and complaining
+
+1758
+00:56:06,527 --> 00:56:09,527
+about
+
+1759
+00:56:07,827 --> 00:56:10,527
+rogue agents, which is
+
+1760
+00:56:09,527 --> 00:56:11,927
+what happened.
+
+1761
+00:56:10,527 --> 00:56:13,127
+>> Okay. So [clears throat] just to kind of
+
+1762
+00:56:11,927 --> 00:56:14,728
+mirror back what you're sharing here,
+
+1763
+00:56:13,128 --> 00:56:17,327
+there's like good news and bad news.
+
+1764
+00:56:14,728 --> 00:56:19,728
+Good news, prompt injection might be
+
+1765
+00:56:17,327 --> 00:56:21,927
+solved. I think a lot of people
+
+1766
+00:56:19,728 --> 00:56:23,128
+never thought might. Well, I think a lot
+
+1767
+00:56:21,927 --> 00:56:24,327
+of people thought this was an impossible
+
+1768
+00:56:23,128 --> 00:56:26,327
+problem. I had a guest on
+
+1769
+00:56:24,327 --> 00:56:28,128
+>> I I was front of the queue saying this
+
+1770
+00:56:26,327 --> 00:56:29,728
+is an impossible problem to solve. We
+
+1771
+00:56:28,128 --> 00:56:32,128
+need like breakthroughs in computer
+
+1772
+00:56:29,728 --> 00:56:33,728
+science to figure out how to identify
+
+1773
+00:56:32,128 --> 00:56:35,028
+which tokens come from the human and
+
+1774
+00:56:33,728 --> 00:56:36,728
+which tokens are from the email that
+
+1775
+00:56:35,027 --> 00:56:37,927
+you're reading and so forth. They just
+
+1776
+00:56:36,728 --> 00:56:39,528
+they kept on training the models until
+
+1777
+00:56:37,927 --> 00:56:40,728
+the problem until the models could could
+
+1778
+00:56:39,527 --> 00:56:42,727
+understand the problem.
+
+1779
+00:56:40,728 --> 00:56:44,327
+>> Okay. That's uh I'm I I like to hear
+
+1780
+00:56:42,728 --> 00:56:46,528
+that. So that's huge cuz that's
+
+1781
+00:56:44,327 --> 00:56:48,628
+something a lot of people like you um
+
+1782
+00:56:46,527 --> 00:56:50,827
+didn't think was going to happen. Uh the
+
+1783
+00:56:48,628 --> 00:56:53,228
+bad news what I'm hearing is uh you
+
+1784
+00:56:50,827 --> 00:56:55,927
+initially thought this kind of cyber
+
+1785
+00:56:53,228 --> 00:56:57,128
+exploit period would be contained in
+
+1786
+00:56:55,927 --> 00:56:59,927
+short. And what I 'm hearing is it might
+
+1787
+00:56:57,128 --> 00:57:00,928
+be a prolonged period where people take
+
+1788
+00:56:59,927 --> 00:57:03,827
+it more and more seriously.
+
+1789
+00:57:00,927 --> 00:57:06,728
+>> It's definitely like it's it is
+
+1790
+00:57:03,827 --> 00:57:07,728
+There is so much work required to secure
+
+1791
+00:57:06,728 --> 00:57:09,528
+all of our software and our
+
+1792
+00:57:07,728 --> 00:57:11,429
+infrastructure that is not just getting
+
+1793
+00:57:09,527 --> 00:57:13,528
+the code right. You know, and that's the
+
+1794
+00:57:11,429 --> 00:57:15,329
+that's the This is kind of like the um
+
+1795
+00:57:13,528 --> 00:57:17,329
+it's the millennium bug all over again
+
+1796
+00:57:15,329 --> 00:57:18,629
+if you were for like back back in the
+
+1797
+00:57:17,329 --> 00:57:19,028
+year 2000 when
+
+1798
+00:57:18,628 --> 00:57:21,328
+>> yeah.
+
+1799
+00:57:19,028 --> 00:57:22,528
+>> Which And Y2K is fun because a lot of
+
+1800
+00:57:21,329 --> 00:57:23,629
+people these days make fun of it.
+
+1801
+00:57:22,528 --> 00:57:25,329
+They're like, oh, can you remember that
+
+1802
+00:57:23,628 --> 00:57:26,828
+time with Y2K where we thought that all
+
+1803
+00:57:25,329 --> 00:57:28,429
+of the planes would crash out of the sky
+
+1804
+00:57:26,829 --> 00:57:29,629
+and everything? The reason they didn't
+
+1805
+00:57:28,429 --> 00:57:30,729
+is that
+
+1806
+00:57:29,628 --> 00:57:32,328
+10 hundreds of thousands of
+
+1807
+00:57:30,728 --> 00:57:33,928
+professionals spent two years up until
+
+1808
+00:57:32,329 --> 00:57:36,528
+that day working really really really
+
+1809
+00:57:33,929 --> 00:57:38,329
+hard to prevent that from happening. Um
+
+1810
+00:57:36,528 --> 00:57:40,728
+but yeah, now the the amount of work
+
+1811
+00:57:38,329 --> 00:57:43,329
+that we have to do to secure all of our
+
+1812
+00:57:40,728 --> 00:57:45,428
+stuff right now is is pretty daunting.
+
+1813
+00:57:43,329 --> 00:57:47,129
+>> Okay, let's talk about the future a bit.
+
+1814
+00:57:45,429 --> 00:57:49,429
+So
+
+1815
+00:57:47,128 --> 00:57:50,929
+we're at the end of 2026, 2027 is
+
+1816
+00:57:49,429 --> 00:57:52,429
+approaching. I know it's nearly
+
+1817
+00:57:50,929 --> 00:57:53,628
+impossible to predict what the hell is
+
+1818
+00:57:52,429 --> 00:57:54,528
+going to happen, how fast things are
+
+1819
+00:57:53,628 --> 00:57:57,929
+moving.
+
+1820
+00:57:54,528 --> 00:57:58,829
+What are some predictions you have for
+
+1821
+00:57:57,929 --> 00:57:59,628
+next year?
+
+1822
+00:57:58,829 --> 00:58:01,829
+>> So I'm going to tell you something I'm
+
+1823
+00:57:59,628 --> 00:58:04,028
+really excited about, which is speed,
+
+1824
+00:58:01,829 --> 00:58:06,528
+model performance. Like at the moment,
+
+1825
+00:58:04,028 --> 00:58:08,329
+the very best models spit out tokens
+
+1826
+00:58:06,528 --> 00:58:09,628
+rate sort of like 30 to 60 a second and
+
+1827
+00:58:08,329 --> 00:58:12,429
+you sit there and you can watch them
+
+1828
+00:58:09,628 --> 00:58:14,228
+typing things out. And every now and
+
+1829
+00:58:12,429 --> 00:58:15,429
+then there are there are things like
+
+1830
+00:58:14,228 --> 00:58:17,328
+Cerebras and there are the more
+
+1831
+00:58:15,429 --> 00:58:19,028
+expensive model tiers which
+
+1832
+00:58:17,329 --> 00:58:21,028
+make the stuff feel a lot lot lot
+
+1833
+00:58:19,028 --> 00:58:22,628
+faster. And that changes how you use
+
+1834
+00:58:21,028 --> 00:58:25,228
+them. You know, as a programmer, it
+
+1835
+00:58:22,628 --> 00:58:26,728
+means that you can be iterating live on
+
+1836
+00:58:25,228 --> 00:58:27,928
+an interface. You're not just setting it
+
+1837
+00:58:26,728 --> 00:58:30,228
+off to work for 5 minutes while you do
+
+1838
+00:58:27,929 --> 00:58:31,128
+something else. You're engaged with it.
+
+1839
+00:58:30,228 --> 00:58:32,728
+Um
+
+1840
+00:58:31,128 --> 00:58:34,929
+I'm very confident that the speed is
+
+1841
+00:58:32,728 --> 00:58:36,728
+going to go up. Like I think this is a
+
+1842
+00:58:34,929 --> 00:58:38,028
+lot of people are focusing on it. It's
+
+1843
+00:58:36,728 --> 00:58:39,528
+There's there's a There's still quite a
+
+1844
+00:58:38,028 --> 00:58:41,329
+lot of low hanging fruit in terms of
+
+1845
+00:58:39,528 --> 00:58:43,628
+performance and how we can speed these
+
+1846
+00:58:41,329 --> 00:58:45,329
+things up. And when you combine that
+
+1847
+00:58:43,628 --> 00:58:47,728
+with the voice models, the voice models
+
+1848
+00:58:45,329 --> 00:58:49,429
+which are astoundingly good these days,
+
+1849
+00:58:47,728 --> 00:58:51,228
+like I frequently
+
+1850
+00:58:49,429 --> 00:58:53,929
+chat have voice chats with um like
+
+1851
+00:58:51,228 --> 00:58:55,628
+ChatGPT or Claude on my phone and get it
+
+1852
+00:58:53,929 --> 00:58:56,829
+to do things. The only frustrating
+
+1853
+00:58:55,628 --> 00:58:58,528
+frustrating thing about the voice chats
+
+1854
+00:58:56,829 --> 00:58:59,729
+is that sometimes it will say, I'll get
+
+1855
+00:58:58,528 --> 00:59:01,628
+back to you and then you sit there in
+
+1856
+00:58:59,728 --> 00:59:03,428
+silence for 30 seconds. I think that's
+
+1857
+00:59:01,628 --> 00:59:05,528
+going to go away. That's going to be
+
+1858
+00:59:03,429 --> 00:59:08,528
+really interesting. Like if you imagine
+
+1859
+00:59:05,528 --> 00:59:09,728
+fable 5.2 levels of intelligence at real
+
+1860
+00:59:08,528 --> 00:59:11,329
+time,
+
+1861
+00:59:09,728 --> 00:59:12,128
+that's going to be pretty extraordinary
+
+1862
+00:59:11,329 --> 00:59:13,429
+how
+
+1863
+00:59:12,128 --> 00:59:15,030
+I don't know
+
+1864
+00:59:13,429 --> 00:59:17,030
+I can't quite what that's going to
+
+1865
+00:59:15,030 --> 00:59:18,831
+unlock in terms of new applications, but
+
+1866
+00:59:17,030 --> 00:59:20,730
+it's got to unlock new applications.
+
+1867
+00:59:18,831 --> 00:59:22,730
+There's all sorts of stuff where if you
+
+1868
+00:59:20,730 --> 00:59:24,730
+built it today, it would be so slow that
+
+1869
+00:59:22,730 --> 00:59:25,831
+it would just not feel worth doing that
+
+1870
+00:59:24,730 --> 00:59:28,331
+those are those are all going to be
+
+1871
+00:59:25,831 --> 00:59:29,631
+unlocked. Um I'm very confident OpenAI
+
+1872
+00:59:28,331 --> 00:59:31,730
+are going to catch up on the game
+
+1873
+00:59:29,630 --> 00:59:34,030
+development stuff. You know, I feel like
+
+1874
+00:59:31,730 --> 00:59:36,530
+it's that's that's a given that OpenAI
+
+1875
+00:59:34,030 --> 00:59:38,331
+will have a fable 5.2 class model within
+
+1876
+00:59:36,530 --> 00:59:40,230
+like 3 to 6 months, maybe sooner than
+
+1877
+00:59:38,331 --> 00:59:41,931
+that. Um something that's really
+
+1878
+00:59:40,230 --> 00:59:44,831
+exciting right now is that Google Gemini
+
+1879
+00:59:41,931 --> 00:59:47,431
+is back in the game. Like Gemini
+
+1880
+00:59:44,831 --> 00:59:48,431
+Gemini 4 Carbon that came out what last
+
+1881
+00:59:47,431 --> 00:59:51,130
+week
+
+1882
+00:59:48,431 --> 00:59:52,730
+is a fable class model. It can do the
+
+1883
+00:59:51,130 --> 00:59:54,530
+the the 3D modeling and all of those
+
+1884
+00:59:52,730 --> 00:59:56,331
+kind of stuff and so that's great
+
+1885
+00:59:54,530 --> 00:59:59,431
+because Google it's it's good to have
+
+1886
+00:59:56,331 --> 01:00:01,331
+like three labs that are very clearly
+
+1887
+00:59:59,431 --> 01:00:02,230
+like on that same edge.
+
+1888
+01:00:01,331 --> 01:00:03,831
+The thing I can't [clears throat]
+
+1889
+01:00:02,230 --> 01:00:05,931
+predict is what's going to happen with
+
+1890
+01:00:03,831 --> 01:00:08,530
+the Chinese open weight models. Like
+
+1891
+01:00:05,931 --> 01:00:10,630
+those they had such a tear this year.
+
+1892
+01:00:08,530 --> 01:00:13,130
+They got so much better to the point
+
+1893
+01:00:10,630 --> 01:00:16,530
+that you can you could prior to say
+
+1894
+01:00:13,130 --> 01:00:18,330
+fable 5.2 you could replace Claude with
+
+1895
+01:00:16,530 --> 01:00:21,431
+with Chinese models and get very good
+
+1896
+01:00:18,331 --> 01:00:23,530
+results out of them. Um and that all
+
+1897
+01:00:21,431 --> 01:00:25,730
+ties into geopolitical stuff, you know,
+
+1898
+01:00:23,530 --> 01:00:27,230
+like at one point some of the Chinese
+
+1899
+01:00:25,730 --> 01:00:28,931
+model providers started stopped
+
+1900
+01:00:27,230 --> 01:00:31,530
+releasing the weights to their models
+
+1901
+01:00:28,931 --> 01:00:33,230
+and I believe there was a speech by by
+
+1902
+01:00:31,530 --> 01:00:35,230
+the chairman of the Communist Party who
+
+1903
+01:00:33,230 --> 01:00:36,230
+said he was in favor of
+
+1904
+01:00:35,230 --> 01:00:38,030
+open weight models and then they started
+
+1905
+01:00:36,230 --> 01:00:39,730
+doing it again. So
+
+1906
+01:00:38,030 --> 01:00:41,730
+super complicated, you know, I'm I'm not
+
+1907
+01:00:39,730 --> 01:00:43,331
+even even going to going to try and and
+
+1908
+01:00:41,730 --> 01:00:46,130
+and and predict what's going to happen
+
+1909
+01:00:43,331 --> 01:00:47,530
+uh around that. But yeah, I feel like
+
+1910
+01:00:46,130 --> 01:00:51,330
+the thing I'm most looking forward to is
+
+1911
+01:00:47,530 --> 01:00:53,030
+speed because honestly fable 5.2 is if I
+
+1912
+01:00:51,331 --> 01:00:54,931
+was stuck with fable 5.2 for the next
+
+1913
+01:00:53,030 --> 01:00:57,130
+year, I'd be completely happy. If I
+
+1914
+01:00:54,931 --> 01:00:58,730
+could get it but faster, that would have
+
+1915
+01:00:57,130 --> 01:00:59,630
+a very real impact on what I was able to
+
+1916
+01:00:58,730 --> 01:01:00,831
+do with it.
+
+1917
+01:00:59,630 --> 01:01:03,730
+>> Speaking of speed, there's a lot of talk
+
+1918
+01:01:00,831 --> 01:01:06,831
+about RSI, recursive self-improvement.
+
+1919
+01:01:03,730 --> 01:01:08,730
+Another fear slash uh interesting unlock
+
+1920
+01:01:06,831 --> 01:01:10,131
+for AI development. What's your thoughts
+
+1921
+01:01:08,730 --> 01:01:11,630
+on in another app?
+
+1922
+01:01:10,130 --> 01:01:12,931
+>> definitely happening. So recursive
+
+1923
+01:01:11,630 --> 01:01:15,831
+self-improvement is the thing where the
+
+1924
+01:01:12,931 --> 01:01:18,532
+AI models can help the labs build better
+
+1925
+01:01:15,831 --> 01:01:21,431
+AI models. I think we got that this year
+
+1926
+01:01:18,532 --> 01:01:23,231
+in terms of things like like writing AI
+
+1927
+01:01:21,431 --> 01:01:25,931
+models, there's a lot of code involved.
+
+1928
+01:01:23,231 --> 01:01:27,632
+And if you look at OpenAI and Anthropic,
+
+1929
+01:01:25,931 --> 01:01:29,331
+80 90% of the code that their
+
+1930
+01:01:27,632 --> 01:01:30,932
+researchers write to train new models is
+
+1931
+01:01:29,331 --> 01:01:33,231
+now being written for them by the
+
+1932
+01:01:30,931 --> 01:01:34,731
+agents. So just that in itself is like
+
+1933
+01:01:33,231 --> 01:01:37,132
+the weakest form of recursive
+
+1934
+01:01:34,731 --> 01:01:38,731
+self-improvement. Those program those
+
+1935
+01:01:37,132 --> 01:01:40,831
+researchers are now operating at a much
+
+1936
+01:01:38,731 --> 01:01:43,132
+more productive rate because so much of
+
+1937
+01:01:40,831 --> 01:01:46,731
+that work is being handled for them.
+
+1938
+01:01:43,132 --> 01:01:48,432
+Anthropic's IPO roadshow video that came
+
+1939
+01:01:46,731 --> 01:01:49,831
+out last week,
+
+1940
+01:01:48,431 --> 01:01:51,731
+there's a really interesting section in
+
+1941
+01:01:49,831 --> 01:01:53,331
+that about model serving and model
+
+1942
+01:01:51,731 --> 01:01:54,431
+efficiency.
+
+1943
+01:01:53,331 --> 01:01:56,731
+And one of the things that's unique
+
+1944
+01:01:54,431 --> 01:01:59,231
+about Anthropic is their training and
+
+1945
+01:01:56,731 --> 01:02:00,931
+their models works on all four of the
+
+1946
+01:01:59,231 --> 01:02:03,532
+available hardware platforms. They work
+
+1947
+01:02:00,931 --> 01:02:06,331
+on Nvidia and they work on
+
+1948
+01:02:03,532 --> 01:02:08,432
+AWS Trainium and Google TPUs, and they
+
+1949
+01:02:06,331 --> 01:02:10,331
+just got them working on the AMD GPUs as
+
+1950
+01:02:08,431 --> 01:02:12,831
+well. And this gives them a huge
+
+1951
+01:02:10,331 --> 01:02:14,531
+advantage because it means that they can
+
+1952
+01:02:12,831 --> 01:02:15,931
+like load balance across whatever
+
+1953
+01:02:14,532 --> 01:02:17,132
+hardware is available. They can If
+
+1954
+01:02:15,931 --> 01:02:19,331
+something is an optimization of here,
+
+1955
+01:02:17,132 --> 01:02:22,731
+they can adopt it very quickly. In the
+
+1956
+01:02:19,331 --> 01:02:24,431
+IPO video, they say how each time they
+
+1957
+01:02:22,731 --> 01:02:26,731
+adapted to a new hardware stack, it took
+
+1958
+01:02:24,431 --> 01:02:29,231
+a team of engineers like six months
+
+1959
+01:02:26,731 --> 01:02:32,431
+except AMD GPUs, which took Mythos three
+
+1960
+01:02:29,231 --> 01:02:34,032
+days. So Claude Mythos was able to port
+
+1961
+01:02:32,431 --> 01:02:35,931
+their entire stack to an entirely new
+
+1962
+01:02:34,032 --> 01:02:37,731
+hardware platform like
+
+1963
+01:02:35,931 --> 01:02:39,431
+measurably months and months of work for
+
+1964
+01:02:37,731 --> 01:02:41,632
+a large team of engineers, and they got
+
+1965
+01:02:39,431 --> 01:02:44,231
+it in three days, which I believe
+
+1966
+01:02:41,632 --> 01:02:46,132
+because again, it's a goal and it's a
+
+1967
+01:02:44,231 --> 01:02:48,731
+very clear goal. Does the model run on
+
+1968
+01:02:46,132 --> 01:02:51,032
+AMD GPUs, yes or no? Here's the tools
+
+1969
+01:02:48,731 --> 01:02:52,632
+that you need. You put a fable class
+
+1970
+01:02:51,032 --> 01:02:53,532
+model on that problem, it's going to get
+
+1971
+01:02:52,632 --> 01:02:55,731
+there.
+
+1972
+01:02:53,532 --> 01:02:58,032
+But that's obviously going to accelerate
+
+1973
+01:02:55,731 --> 01:03:00,532
+everything. Like the fact that some of
+
+1974
+01:02:58,032 --> 01:03:02,932
+this very low-level, very time-consuming
+
+1975
+01:03:00,532 --> 01:03:05,731
+work is now automatable.
+
+1976
+01:03:02,931 --> 01:03:07,731
+And the in the same video, Anthropic
+
+1977
+01:03:05,731 --> 01:03:09,632
+talk about how they have these sort of I
+
+1978
+01:03:07,731 --> 01:03:11,132
+forget what they call them, like compute
+
+1979
+01:03:09,632 --> 01:03:12,831
+advantages that they look for, like any
+
+1980
+01:03:11,132 --> 01:03:14,331
+optimization that you can throw in
+
+1981
+01:03:12,831 --> 01:03:16,031
+there. And if you stack up enough of
+
+1982
+01:03:14,331 --> 01:03:17,431
+those, they all combine together. And
+
+1983
+01:03:16,032 --> 01:03:19,733
+now some of those are being discovered
+
+1984
+01:03:17,431 --> 01:03:21,132
+by the models independently. I think one
+
+1985
+01:03:19,733 --> 01:03:22,932
+of the Chinese labs has described this
+
+1986
+01:03:21,132 --> 01:03:24,132
+happening as well. So that's a very
+
+1987
+01:03:22,932 --> 01:03:25,333
+simple form of recursive
+
+1988
+01:03:24,132 --> 01:03:27,732
+self-improvement. It's just you want the
+
+1989
+01:03:25,333 --> 01:03:29,532
+model I I've said I want faster models.
+
+1990
+01:03:27,733 --> 01:03:31,033
+Well, getting software faster is one of
+
+1991
+01:03:29,532 --> 01:03:33,333
+the easier fronts. Make this software
+
+1992
+01:03:31,032 --> 01:03:34,632
+faster. It measures before, it measures
+
+1993
+01:03:33,333 --> 01:03:36,333
+after. It tries 100 different
+
+1994
+01:03:34,632 --> 01:03:39,432
+optimizations and sees what comes out of
+
+1995
+01:03:36,333 --> 01:03:42,532
+it. So yeah, if I I I'm very confident
+
+1996
+01:03:39,432 --> 01:03:44,632
+that we are in an era of that's a form
+
+1997
+01:03:42,532 --> 01:03:45,932
+of recursive self-improvement where the
+
+1998
+01:03:44,632 --> 01:03:48,032
+development of models is greatly
+
+1999
+01:03:45,932 --> 01:03:49,432
+accelerated. Like you could go full
+
+2000
+01:03:48,032 --> 01:03:50,432
+science fiction and say that the models
+
+2001
+01:03:49,432 --> 01:03:52,333
+are going to
+
+2002
+01:03:50,432 --> 01:03:54,432
+train their replacements with no human
+
+2003
+01:03:52,333 --> 01:03:57,833
+oversight. I think that's a bit
+
+2004
+01:03:54,432 --> 01:03:59,432
+ridiculous because the AI labs are so
+
+2005
+01:03:57,833 --> 01:04:00,833
+worried about the safety of these things
+
+2006
+01:03:59,432 --> 01:04:03,333
+right now as they should be from all of
+
+2007
+01:04:00,833 --> 01:04:05,333
+these rogue agent incidents that all of
+
+2008
+01:04:03,333 --> 01:04:06,932
+their effort is going into constraining
+
+2009
+01:04:05,333 --> 01:04:08,333
+like making sure they do understand what
+
+2010
+01:04:06,932 --> 01:04:09,532
+these models are doing.
+
+2011
+01:04:08,333 --> 01:04:11,733
+So I don't think we'll see any of the
+
+2012
+01:04:09,532 --> 01:04:13,432
+major labs unleashing a model on
+
+2013
+01:04:11,733 --> 01:04:15,533
+training its replacements and just just
+
+2014
+01:04:13,432 --> 01:04:17,132
+But this stuff is now widespread enough
+
+2015
+01:04:15,532 --> 01:04:20,132
+maybe in a lab somewhere is going to do
+
+2016
+01:04:17,132 --> 01:04:21,332
+this. You know, maybe maybe we get the
+
+2017
+01:04:20,132 --> 01:04:24,032
+recursive self-improvement, the
+
+2018
+01:04:21,333 --> 01:04:25,032
+dangerous kind from some some unexpected
+
+2019
+01:04:24,032 --> 01:04:27,532
+corner.
+
+2020
+01:04:25,032 --> 01:04:29,032
+>> Tim Urban, the writer of Wait But Why
+
+2021
+01:04:27,532 --> 01:04:30,932
+has this has this tweet that came out
+
+2022
+01:04:29,032 --> 01:04:32,532
+yesterday maybe where he's like
+
+2023
+01:04:30,932 --> 01:04:33,833
+reading all of his like me reading AI
+
+2024
+01:04:32,532 --> 01:04:35,232
+news on Twitter and everywhere and
+
+2025
+01:04:33,833 --> 01:04:36,932
+getting super freaked out about the
+
+2026
+01:04:35,233 --> 01:04:38,833
+future and where things are heading.
+
+2027
+01:04:36,932 --> 01:04:40,432
+Go outside. Oh, everyone's fine.
+
+2028
+01:04:38,833 --> 01:04:41,733
+Everyone no one's no one's freaking out.
+
+2029
+01:04:40,432 --> 01:04:43,532
+Everything there maybe it's not a big
+
+2030
+01:04:41,733 --> 01:04:45,233
+deal. Go back online. Oh my god, it's
+
+2031
+01:04:43,532 --> 01:04:46,932
+all over. We're dead. It's
+
+2032
+01:04:45,233 --> 01:04:49,233
+And then go back outside. Okay. No, no,
+
+2033
+01:04:46,932 --> 01:04:51,333
+maybe it's okay. No one's freaking out.
+
+2034
+01:04:49,233 --> 01:04:53,833
+>> That's actually a really important thing
+
+2035
+01:04:51,333 --> 01:04:55,633
+that I hold on to. is
+
+2036
+01:04:53,833 --> 01:04:58,532
+the one thing I don't think agents have
+
+2037
+01:04:55,632 --> 01:05:00,332
+is: agency. In terms of that that, I
+
+2038
+01:04:58,532 --> 01:05:01,932
+still think is a uniquely human trait
+
+2039
+01:05:00,333 --> 01:05:03,432
+where you think about your position in
+
+2040
+01:05:01,932 --> 01:05:04,932
+the world and what you want to change
+
+2041
+01:05:03,432 --> 01:05:07,032
+about the world and why you want to
+
+2042
+01:05:04,932 --> 01:05:08,733
+change it, and you go and you you step
+
+2043
+01:05:07,032 --> 01:05:10,032
+things going. You you you you make
+
+2044
+01:05:08,733 --> 01:05:12,233
+things happen.
+
+2045
+01:05:10,032 --> 01:05:14,333
+And human agency is also the reason I'm
+
+2046
+01:05:12,233 --> 01:05:16,432
+not so scared about terrifying AI
+
+2047
+01:05:14,333 --> 01:05:18,633
+takeovers whether Because humans adapt,
+
+2048
+01:05:16,432 --> 01:05:21,235
+right? As as a species, we are very very
+
+2049
+01:05:18,632 --> 01:05:22,134
+good at adapting to what is going on.
+
+2050
+01:05:21,235 --> 01:05:24,635
+If
+
+2051
+01:05:22,135 --> 01:05:26,435
+AI stuff gets super scary, I think I
+
+2052
+01:05:24,635 --> 01:05:27,635
+trust human beings, both the ones who
+
+2053
+01:05:26,434 --> 01:05:29,735
+are like directly involved in the labs
+
+2054
+01:05:27,635 --> 01:05:31,335
+and just general society to react to
+
+2055
+01:05:29,735 --> 01:05:32,934
+that in a way that counteracts the the
+
+2056
+01:05:31,335 --> 01:05:34,635
+bad things that are happening.
+
+2057
+01:05:32,934 --> 01:05:35,934
+Um, that's a very optimistic sort of
+
+2058
+01:05:34,635 --> 01:05:37,735
+take on all of this, but I do think it's
+
+2059
+01:05:35,934 --> 01:05:39,934
+important to remember that stuff does
+
+2060
+01:05:37,735 --> 01:05:41,535
+not just happen to people. People happen
+
+2061
+01:05:39,934 --> 01:05:42,934
+to everything else.
+
+2062
+01:05:41,534 --> 01:05:44,534
+>> Okay, this is what I was going to ask
+
+2063
+01:05:42,934 --> 01:05:45,335
+you. Do you feel like things will be
+
+2064
+01:05:44,534 --> 01:05:48,534
+okay?
+
+2065
+01:05:45,335 --> 01:05:50,635
+>> I do right now. I I I I I do. I do. And
+
+2066
+01:05:48,534 --> 01:05:53,734
+I honestly
+
+2067
+01:05:50,635 --> 01:05:56,035
+I really like the the my my work as a
+
+2068
+01:05:53,735 --> 01:05:57,635
+like writer and educator around this,
+
+2069
+01:05:56,034 --> 01:05:58,835
+fundamentally I think you can do
+
+2070
+01:05:57,635 --> 01:06:00,335
+terrible things with this technology and
+
+2071
+01:05:58,835 --> 01:06:01,934
+you can do amazing things and the more
+
+2072
+01:06:00,335 --> 01:06:04,034
+people who know how to do the amazing
+
+2073
+01:06:01,934 --> 01:06:04,934
+things the better. Like I want to sort
+
+2074
+01:06:04,034 --> 01:06:06,835
+of
+
+2075
+01:06:04,934 --> 01:06:09,534
+push my weight as far as I can on the
+
+2076
+01:06:06,835 --> 01:06:11,335
+seesaw towards people doing cool things
+
+2077
+01:06:09,534 --> 01:06:12,734
+with AI that was not previously possible
+
+2078
+01:06:11,335 --> 01:06:14,335
+to them. Because that's the most
+
+2079
+01:06:12,735 --> 01:06:17,035
+exciting form of this, right? Is when a
+
+2080
+01:06:14,335 --> 01:06:18,434
+human being does a cool, neat thing that
+
+2081
+01:06:17,034 --> 01:06:20,134
+adds value to the world and value to
+
+2082
+01:06:18,434 --> 01:06:21,534
+their lives that was previously
+
+2083
+01:06:20,135 --> 01:06:24,135
+completely unavailable available to
+
+2084
+01:06:21,534 --> 01:06:25,534
+them. And I think right now the AI tools
+
+2085
+01:06:24,135 --> 01:06:28,635
+we have today can give you that in
+
+2086
+01:06:25,534 --> 01:06:30,134
+spades if if you somebody points you in
+
+2087
+01:06:28,635 --> 01:06:31,335
+the right direction, if you can sort of
+
+2088
+01:06:30,135 --> 01:06:32,135
+get engaged with the technology in the
+
+2089
+01:06:31,335 --> 01:06:34,335
+right way.
+
+2090
+01:06:32,135 --> 01:06:36,135
+>> I am an optimist as well and it's nice
+
+2091
+01:06:34,335 --> 01:06:37,434
+to hear that maybe everything will be
+
+2092
+01:06:36,135 --> 01:06:38,735
+okay in the end.
+
+2093
+01:06:37,434 --> 01:06:41,934
+Um, I want to end with a couple
+
+2094
+01:06:38,735 --> 01:06:43,135
+predictions you made on the last show
+
+2095
+01:06:41,934 --> 01:06:44,335
+uh and see how you feel like you've
+
+2096
+01:06:43,135 --> 01:06:47,235
+done.
+
+2097
+01:06:44,335 --> 01:06:50,034
+So one is you said that 50% of engineers
+
+2098
+01:06:47,235 --> 01:06:52,235
+are going to be basically uh writing 95%
+
+2099
+01:06:50,034 --> 01:06:53,634
+of their code with with AI.
+
+2100
+01:06:52,235 --> 01:06:55,235
+How do you feel like we've done?
+
+2101
+01:06:53,635 --> 01:06:57,835
+>> I I'd forgotten I predicted that. That's
+
+2102
+01:06:55,235 --> 01:07:00,535
+sounding great. Like I think we are
+
+2103
+01:06:57,835 --> 01:07:03,235
+there in the
+
+2104
+01:07:00,534 --> 01:07:05,034
+I mean I don't have visibility into the
+
+2105
+01:07:03,235 --> 01:07:06,535
+engine the worldwide
+
+2106
+01:07:05,034 --> 01:07:08,134
+end software engineers outside of the
+
+2107
+01:07:06,534 --> 01:07:09,835
+San Francisco Bay Area and so forth.
+
+2108
+01:07:08,135 --> 01:07:11,635
+Certainly within the group that I can
+
+2109
+01:07:09,835 --> 01:07:14,635
+observe we're there, right? Like like
+
+2110
+01:07:11,635 --> 01:07:17,135
+like engineers um it is not at all
+
+2111
+01:07:14,635 --> 01:07:18,635
+uncommon to go to an event and almost
+
+2112
+01:07:17,135 --> 01:07:20,535
+nobody there is handwriting code
+
+2113
+01:07:18,635 --> 01:07:22,035
+anymore. And not 12 months ago that
+
+2114
+01:07:20,534 --> 01:07:24,235
+wasn't the case at all and it shouldn't
+
+2115
+01:07:22,034 --> 01:07:25,435
+have been. Right now
+
+2116
+01:07:24,235 --> 01:07:27,235
+you stand up in front of a room for a
+
+2117
+01:07:25,436 --> 01:07:29,635
+thousand engineers, and yeah, the
+
+2118
+01:07:27,235 --> 01:07:31,135
+chances that anyone are manually writing
+
+2119
+01:07:29,635 --> 01:07:32,536
+any of them are manually writing large
+
+2120
+01:07:31,135 --> 01:07:34,135
+amounts of code has dropped
+
+2121
+01:07:32,536 --> 01:07:35,536
+precipitously. At this point, if you're
+
+2122
+01:07:34,135 --> 01:07:37,835
+manually writing code, it's out of
+
+2123
+01:07:35,536 --> 01:07:39,536
+principle. It's that you don't like. And
+
+2124
+01:07:37,835 --> 01:07:42,435
+there are many principles that I can I
+
+2125
+01:07:39,536 --> 01:07:44,436
+can like I can respect for why you
+
+2126
+01:07:42,436 --> 01:07:46,936
+wouldn't want to engage with this stuff.
+
+2127
+01:07:44,436 --> 01:07:48,736
+If you're doing that on principle, then
+
+2128
+01:07:46,936 --> 01:07:51,036
+you're still hand-coding things. But no,
+
+2129
+01:07:48,735 --> 01:07:54,435
+I think I think it's it's undeniable
+
+2130
+01:07:51,036 --> 01:07:56,336
+today that engineers can do great work
+
+2131
+01:07:54,436 --> 01:07:58,336
+and accelerate their work by having the
+
+2132
+01:07:56,335 --> 01:08:00,035
+agents write most of the code.
+
+2133
+01:07:58,335 --> 01:08:01,635
+>> Yeah, I just trying to picture an
+
+2134
+01:08:00,036 --> 01:08:03,735
+engineer sitting there and typing code
+
+2135
+01:08:01,635 --> 01:08:05,235
+right now feels absurd.
+
+2136
+01:08:03,735 --> 01:08:06,536
+It's like crazy how that is the world
+
+2137
+01:08:05,235 --> 01:08:08,135
+now versus a couple of years ago.
+
+2138
+01:08:06,536 --> 01:08:10,235
+>> It's it's it's wild. It's absolutely
+
+2139
+01:08:08,135 --> 01:08:12,335
+wild because even six months ago, if you
+
+2140
+01:08:10,235 --> 01:08:13,835
+said I still don't trust them to write
+
+2141
+01:08:12,335 --> 01:08:15,435
+like like if it's security center code,
+
+2142
+01:08:13,835 --> 01:08:17,036
+I'm writing it myself, that would have
+
+2143
+01:08:15,436 --> 01:08:19,136
+been a credible answer, and I just don't
+
+2144
+01:08:17,036 --> 01:08:20,336
+think it holds up anymore.
+
+2145
+01:08:19,136 --> 01:08:21,536
+>> Unreal.
+
+2146
+01:08:20,336 --> 01:08:23,936
+Okay, another prediction you made,
+
+2147
+01:08:21,536 --> 01:08:26,036
+mid-career engineers were in the most
+
+2148
+01:08:23,935 --> 01:08:27,835
+trouble versus junior engineers and
+
+2149
+01:08:26,036 --> 01:08:28,734
+senior engineers. How do you feel that's
+
+2150
+01:08:27,836 --> 01:08:30,735
+going?
+
+2151
+01:08:28,734 --> 01:08:32,036
+>> I don't know. I feel like I think you
+
+2152
+01:08:30,734 --> 01:08:33,234
+might have a better perspective on this
+
+2153
+01:08:32,036 --> 01:08:36,234
+than I have because you've been running
+
+2154
+01:08:33,234 --> 01:08:38,234
+surveys and so forth. Um
+
+2155
+01:08:36,234 --> 01:08:40,335
+I mean, the the the the idea there was
+
+2156
+01:08:38,234 --> 01:08:42,734
+that senior engineers can amplify their
+
+2157
+01:08:40,336 --> 01:08:44,735
+experience, and junior engineers can get
+
+2158
+01:08:42,734 --> 01:08:45,935
+over those initial hurdles way way way
+
+2159
+01:08:44,734 --> 01:08:47,835
+faster.
+
+2160
+01:08:45,935 --> 01:08:49,835
+Um and sort of the mid-career like you
+
+2161
+01:08:47,836 --> 01:08:52,336
+don't get either of those effects.
+
+2162
+01:08:49,836 --> 01:08:53,336
+I wonder if actually today it's the
+
+2163
+01:08:52,336 --> 01:08:55,336
+junior engineers that are having a
+
+2164
+01:08:53,336 --> 01:08:58,036
+harder time of it. And get that partly
+
+2165
+01:08:55,336 --> 01:08:59,636
+just based on like industry-wide trends.
+
+2166
+01:08:58,036 --> 01:09:01,336
+When you've got all of these layoffs,
+
+2167
+01:08:59,636 --> 01:09:03,235
+there are so many
+
+2168
+01:09:01,336 --> 01:09:05,536
+like mid-tier experienced engineers
+
+2169
+01:09:03,234 --> 01:09:06,935
+available to hire. I think that there
+
+2170
+01:09:05,536 --> 01:09:08,636
+there may still be a lot of companies
+
+2171
+01:09:06,935 --> 01:09:10,234
+that have have cut off that sort of
+
+2172
+01:09:08,636 --> 01:09:11,936
+junior hiring pool.
+
+2173
+01:09:10,234 --> 01:09:14,935
+Um I think the last time we talked about
+
+2174
+01:09:11,935 --> 01:09:18,234
+how it was Cloudflare and um
+
+2175
+01:09:14,935 --> 01:09:20,234
+and uh Shopify who were ramping up their
+
+2176
+01:09:18,234 --> 01:09:22,135
+internship programs. I'd love to hear
+
+2177
+01:09:20,234 --> 01:09:24,234
+from them. I want to know, did your
+
+2178
+01:09:22,136 --> 01:09:25,937
+project to hire a thousand interns pay
+
+2179
+01:09:24,234 --> 01:09:27,735
+off, and are you going to do it again?
+
+2180
+01:09:25,936 --> 01:09:29,136
+Cuz that was a that was a very positive
+
+2181
+01:09:27,735 --> 01:09:30,936
+story back then, but I've not heard a
+
+2182
+01:09:29,136 --> 01:09:32,235
+follow-up on it.
+
+2183
+01:09:30,936 --> 01:09:35,537
+>> There's definitely a trend on the
+
+2184
+01:09:32,235 --> 01:09:37,436
+podcast of people hiring junior people,
+
+2185
+01:09:35,537 --> 01:09:40,037
+product managers, engineers, uh
+
+2186
+01:09:37,436 --> 01:09:42,436
+specifically because they're the most uh
+
+2187
+01:09:40,037 --> 01:09:43,735
+unshackled by the past.
+
+2188
+01:09:42,436 --> 01:09:47,037
+>> Yeah.
+
+2189
+01:09:43,735 --> 01:09:48,936
+That I I've I've definitely heard rumors
+
+2190
+01:09:47,037 --> 01:09:50,735
+of that where people are saying, look,
+
+2191
+01:09:48,936 --> 01:09:53,836
+we are finding that you get the you want
+
+2192
+01:09:50,735 --> 01:09:56,136
+AI you get the AI natives in and they
+
+2193
+01:09:53,837 --> 01:09:57,637
+really can run circles around people who
+
+2194
+01:09:56,136 --> 01:09:58,836
+are who are more restrained. So maybe
+
+2195
+01:09:57,636 --> 01:10:00,336
+that's maybe that's a factor that's
+
+2196
+01:09:58,837 --> 01:10:01,737
+playing off really well now.
+
+2197
+01:10:00,337 --> 01:10:03,038
+>> Yeah, and I feel like different data
+
+2198
+01:10:01,737 --> 01:10:04,136
+tells us different stories. I think this
+
+2199
+01:10:03,037 --> 01:10:05,037
+is going to be an interesting one to
+
+2200
+01:10:04,136 --> 01:10:07,237
+watch.
+
+2201
+01:10:05,037 --> 01:10:09,736
+Okay, final prediction that the
+
+2202
+01:10:07,237 --> 01:10:12,038
+kakapo, is that how you say it? Kakapo?
+
+2203
+01:10:09,737 --> 01:10:13,936
+The kakapo parrot parrot will have an
+
+2204
+01:10:12,037 --> 01:10:15,336
+outstanding breeding season. How did
+
+2205
+01:10:13,936 --> 01:10:16,936
+this turn out?
+
+2206
+01:10:15,337 --> 01:10:19,137
+>> Spectacular.
+
+2207
+01:10:16,936 --> 01:10:22,237
+It was spectacular. We started the year
+
+2208
+01:10:19,136 --> 01:10:24,436
+I think with 235 kakapo parrots. We
+
+2209
+01:10:22,237 --> 01:10:27,337
+ended the year with 325.
+
+2210
+01:10:24,436 --> 01:10:28,636
+Like we it's like almost a 30% increase
+
+2211
+01:10:27,337 --> 01:10:31,038
+in the number of these dumpy little
+
+2212
+01:10:28,636 --> 01:10:33,336
+parrots. It's the best breeding season
+
+2213
+01:10:31,037 --> 01:10:34,836
+since records began, I believe.
+
+2214
+01:10:33,337 --> 01:10:37,137
+Absolutely extraordinary. And as a
+
+2215
+01:10:34,837 --> 01:10:40,737
+reminder, these are these New Zealand
+
+2216
+01:10:37,136 --> 01:10:42,636
+flightless nocturnal green parrots that
+
+2217
+01:10:40,737 --> 01:10:44,636
+they can't fly and their response to
+
+2218
+01:10:42,636 --> 01:10:46,336
+predators is to stand very still because
+
+2219
+01:10:44,636 --> 01:10:48,136
+if your predator is a bird and you're
+
+2220
+01:10:46,337 --> 01:10:50,637
+green, standing still means they can't
+
+2221
+01:10:48,136 --> 01:10:51,836
+see you. Doesn't work on on like mammals
+
+2222
+01:10:50,636 --> 01:10:54,037
+that have been introduced into New
+
+2223
+01:10:51,837 --> 01:10:56,837
+Zealand. And they only breed when the
+
+2224
+01:10:54,037 --> 01:10:59,136
+rimu trees have a good fruiting season,
+
+2225
+01:10:56,837 --> 01:11:00,737
+which hadn't happened since 2022. So
+
+2226
+01:10:59,136 --> 01:11:03,336
+there'd not been a single kakapo chick
+
+2227
+01:11:00,737 --> 01:11:05,038
+born for four years. Like four years
+
+2228
+01:11:03,337 --> 01:11:06,737
+without a chick. The first chick was
+
+2229
+01:11:05,037 --> 01:11:08,037
+born on Valentine's Day, which is
+
+2230
+01:11:06,737 --> 01:11:09,837
+delightful.
+
+2231
+01:11:08,037 --> 01:11:11,537
+And um and yeah, they just they did so
+
+2232
+01:11:09,837 --> 01:11:14,937
+well this year. It's it's it was it was
+
+2233
+01:11:11,537 --> 01:11:16,836
+it was the best news of 2026 was that
+
+2234
+01:11:14,936 --> 01:11:18,936
+these rare New Zealand parrots had a
+
+2235
+01:11:16,837 --> 01:11:20,538
+fantastic breeding season.
+
+2236
+01:11:18,936 --> 01:11:21,836
+>> How wonderful is that?
+
+2237
+01:11:20,537 --> 01:11:23,836
+Uh I love that that is your best
+
+2238
+01:11:21,837 --> 01:11:25,637
+prediction so far, too.
+
+2239
+01:11:23,837 --> 01:11:27,137
+Oh man. Uh
+
+2240
+01:11:25,636 --> 01:11:29,139
+okay. Well, Simon, is there anything
+
+2241
+01:11:27,136 --> 01:11:31,238
+else that you wanted to say, anything
+
+2242
+01:11:29,139 --> 01:11:32,439
+else you wanted to cover um before we
+
+2243
+01:11:31,238 --> 01:11:33,538
+We're going to skip the lightning round
+
+2244
+01:11:32,439 --> 01:11:34,838
+because we already did a lightning round
+
+2245
+01:11:33,538 --> 01:11:35,938
+last time, but I don't know. Is there
+
+2246
+01:11:34,838 --> 01:11:37,338
+anything else you wanted to share,
+
+2247
+01:11:35,939 --> 01:11:38,838
+anything else you wanted to say?
+
+2248
+01:11:37,338 --> 01:11:40,538
+>> I'm going to throw in a plug. Um I'm on
+
+2249
+01:11:38,838 --> 01:11:42,238
+the board of directors for the Python
+
+2250
+01:11:40,538 --> 01:11:44,139
+Software Foundation with the nonprofit
+
+2251
+01:11:42,238 --> 01:11:46,338
+behind the Python language. Um we have
+
+2252
+01:11:44,139 --> 01:11:48,538
+our annual fundraiser right now. We If
+
+2253
+01:11:46,338 --> 01:11:50,838
+your company benefits from Python, we
+
+2254
+01:11:48,538 --> 01:11:52,838
+would love a donation to help support
+
+2255
+01:11:50,838 --> 01:11:54,838
+the work that we do specifically around
+
+2256
+01:11:52,838 --> 01:11:56,338
+We We We have um three full-time
+
+2257
+01:11:54,838 --> 01:11:58,139
+security engineers now who are working
+
+2258
+01:11:56,338 --> 01:11:59,939
+in securing Python. We host the Python
+
+2259
+01:11:58,139 --> 01:12:02,338
+package index, which is
+
+2260
+01:11:59,939 --> 01:12:04,039
+terabytes of um of of data that we're
+
+2261
+01:12:02,338 --> 01:12:05,939
+we're sending out to developers. Um so
+
+2262
+01:12:04,038 --> 01:12:07,838
+yeah, please please consider us for your
+
+2263
+01:12:05,939 --> 01:12:09,338
+your your annual annual donations if
+
+2264
+01:12:07,838 --> 01:12:10,939
+you're if you're a Python user or
+
+2265
+01:12:09,338 --> 01:12:12,838
+benefit from Python.
+
+2266
+01:12:10,939 --> 01:12:15,039
+>> I'll say a quick thing about Python. So
+
+2267
+01:12:12,838 --> 01:12:17,139
+I just did this uh state of the tech job
+
+2268
+01:12:15,038 --> 01:12:19,438
+market report where we looked at
+
+2269
+01:12:17,139 --> 01:12:21,439
+demand for different uh roles within the
+
+2270
+01:12:19,439 --> 01:12:22,639
+tech and product world and a bunch of
+
+2271
+01:12:21,439 --> 01:12:25,539
+other stuff. And one of the things we
+
+2272
+01:12:22,639 --> 01:12:26,838
+looked at is terms mentioned in job
+
+2273
+01:12:25,538 --> 01:12:30,639
+descriptions.
+
+2274
+01:12:26,838 --> 01:12:32,439
+And for engineers, Python has always for
+
+2275
+01:12:30,639 --> 01:12:34,139
+the past four or five years has been the
+
+2276
+01:12:32,439 --> 01:12:35,939
+number one most mentioned term, and it's
+
+2277
+01:12:34,139 --> 01:12:37,338
+actually growing.
+
+2278
+01:12:35,939 --> 01:12:39,838
+>> That's fascinating.
+
+2279
+01:12:37,338 --> 01:12:41,238
+>> so it was like 20% of job descriptions
+
+2280
+01:12:39,838 --> 01:12:43,139
+mentioned Python, and now it's almost
+
+2281
+01:12:41,238 --> 01:12:44,838
+Now it's 30%
+
+2282
+01:12:43,139 --> 01:12:46,739
+>> Wow. That's a great number. I will take
+
+2283
+01:12:44,838 --> 01:12:47,439
+that back to the the Python Software
+
+2284
+01:12:46,738 --> 01:12:48,638
+Foundation.
+
+2285
+01:12:47,439 --> 01:12:50,639
+>> Yeah, I'll send this to you. I'll show
+
+2286
+01:12:48,639 --> 01:12:52,139
+it on the screen, too. The Like so
+
+2287
+01:12:50,639 --> 01:12:54,838
+everything else has been pretty stable
+
+2288
+01:12:52,139 --> 01:12:56,739
+except Java has declined,
+
+2289
+01:12:54,838 --> 01:12:59,639
+and LLM, as you would expect, has gone
+
+2290
+01:12:56,738 --> 01:13:01,838
+up to be number four from zero.
+
+2291
+01:12:59,639 --> 01:13:02,838
+>> Wow. Yeah, not not a huge surprise, but
+
+2292
+01:13:01,838 --> 01:13:04,538
+that's that's really interesting.
+
+2293
+01:13:02,838 --> 01:13:06,238
+>> surprise. Python growing.
+
+2294
+01:13:04,538 --> 01:13:07,639
+Simon, this was awesome. Uh
+
+2295
+01:13:06,238 --> 01:13:09,538
+I always learn so much.
+
+2296
+01:13:07,639 --> 01:13:11,338
+And uh there's optimism. There's also
+
+2297
+01:13:09,538 --> 01:13:14,838
+like uh let's see Let's see what happens
+
+2298
+01:13:11,338 --> 01:13:16,738
+here. Uh which is a good a good balance.
+
+2299
+01:13:14,838 --> 01:13:17,838
+So so with that, Simon, thank you so
+
+2300
+01:13:16,738 --> 01:13:19,138
+much for being here.
+
+2301
+01:13:17,838 --> 01:13:21,338
+>> Thanks a lot for having me. Let's Let
+
+2302
+01:13:19,139 --> 01:13:23,338
+Let's Let's get together sometime next
+
+2303
+01:13:21,338 --> 01:13:25,639
+year and see where we are again.
+
+2304
+01:13:23,338 --> 01:13:27,238
+>> Um let's see where we're at mid-year.
+
+2305
+01:13:25,639 --> 01:13:29,139
+That would be a good time. Okay, Simon,
+
+2306
+01:13:27,238 --> 01:13:30,738
+thank you so much for being here.
+
+2307
+01:13:29,139 --> 01:13:32,140
+Bye, everyone.
+
+2308
+01:13:30,738 --> 01:13:33,539
+Thank you so much for
+
+2309
+01:13:32,140 --> 01:13:35,740
+If you found this valuable, you can
+
+2310
+01:13:33,539 --> 01:13:38,640
+subscribe to the show on Apple Podcasts,
+
+2311
+01:13:35,739 --> 01:13:40,739
+Spotify, or your favorite podcast app.
+
+2312
+01:13:38,640 --> 01:13:42,840
+Also, please consider giving us a rating
+
+2313
+01:13:40,739 --> 01:13:44,939
+or leaving a review as that really helps
+
+2314
+01:13:42,840 --> 01:13:46,940
+other listeners find the podcast. You
+
+2315
+01:13:44,939 --> 01:13:49,159
+can find all past episodes or learn more
+
+2316
+01:13:46,939 --> 01:13:50,239
+about the show at lennyspodcast.com.
+
+2317
+01:13:49,159 --> 01:13:53,439
+[music]
+
+2318
+01:13:50,239 --> 01:13:53,439
+See you in the next episode.
