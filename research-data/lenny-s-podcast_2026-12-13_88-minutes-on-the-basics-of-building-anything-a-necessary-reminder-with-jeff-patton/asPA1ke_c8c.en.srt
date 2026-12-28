@@ -1,0 +1,8771 @@
+1
+00:00:00,079 --> 00:00:05,158
+AI allows us to do dumb things faster.
+
+2
+00:00:03,119 --> 00:00:07,159
+AI will build [music] your cool ideas as
+
+3
+00:00:05,158 --> 00:00:08,559
+quickly as you want, but it doesn't make
+
+4
+00:00:07,158 --> 00:00:10,118
+sure that you're actually solving a
+
+5
+00:00:08,560 --> 00:00:12,079
+problem for someone. I [music] can
+
+6
+00:00:10,118 --> 00:00:14,399
+guarantee you Claude doesn't feel as
+
+7
+00:00:12,079 --> 00:00:16,200
+strongly as you do when you watch a
+
+8
+00:00:14,398 --> 00:00:17,119
+customer struggle with your product.
+
+9
+00:00:16,199 --> 00:00:18,798
+>> What are some of the most common
+
+10
+00:00:17,120 --> 00:00:20,239
+mistakes you see people make when
+
+11
+00:00:18,798 --> 00:00:22,269
+they're building with AI?
+
+12
+00:00:20,239 --> 00:00:24,879
+>> They're just moving fast and breaking
+
+13
+00:00:22,269 --> 00:00:27,439
+[music] things. When I see people vibe
+
+14
+00:00:24,879 --> 00:00:29,359
+coding, I don't see them being excited
+
+15
+00:00:27,440 --> 00:00:32,118
+because that's really good software.
+
+16
+00:00:29,359 --> 00:00:34,959
+I see them being excited [music] because
+
+17
+00:00:32,118 --> 00:00:37,278
+that's dancing bearware. You know that
+
+18
+00:00:34,959 --> 00:00:39,520
+bear is not a good dancer. [music]
+
+19
+00:00:37,279 --> 00:00:40,040
+You're just shocked that it can and
+
+20
+00:00:39,520 --> 00:00:41,639
+does.
+
+21
+00:00:40,039 --> 00:00:43,319
+>> AI is just kind of accelerating a lot of
+
+22
+00:00:41,639 --> 00:00:45,118
+broken approaches of building.
+
+23
+00:00:43,319 --> 00:00:48,439
+>> I worked with a company earlier this
+
+24
+00:00:45,118 --> 00:00:49,880
+year. They had 2.65 million users. Their
+
+25
+00:00:48,439 --> 00:00:51,639
+teams internally had been telling them
+
+26
+00:00:49,880 --> 00:00:53,840
+for a long time, we can't get all this
+
+27
+00:00:51,639 --> 00:00:55,639
+stuff done. The leadership pushed back
+
+28
+00:00:53,840 --> 00:00:59,599
+and said, yes, [music] you can. And they
+
+29
+00:00:55,639 --> 00:01:01,319
+did get built with AI. They released it
+
+30
+00:00:59,598 --> 00:01:03,239
+and people hated it.
+
+31
+00:01:01,319 --> 00:01:04,518
+>> You noted that so many of the things we
+
+32
+00:01:03,240 --> 00:01:05,838
+talk about on this podcast, you call
+
+33
+00:01:04,518 --> 00:01:06,480
+them first world problems [music] for
+
+34
+00:01:05,838 --> 00:01:09,959
+product teams.
+
+35
+00:01:06,480 --> 00:01:12,000
+>> I am working with so many people where
+
+36
+00:01:09,959 --> 00:01:14,159
+for them, being a product manager,
+
+37
+00:01:12,000 --> 00:01:16,319
+they're living in that rock and a hard
+
+38
+00:01:14,159 --> 00:01:18,238
+space in between stakeholders and in
+
+39
+00:01:16,319 --> 00:01:19,558
+between development teams. Their job is
+
+40
+00:01:18,239 --> 00:01:22,198
+to build [music] what they're asked to
+
+41
+00:01:19,558 --> 00:01:24,198
+build. That's their third world problem.
+
+42
+00:01:22,198 --> 00:01:26,359
+But products succeed when they solve a
+
+43
+00:01:24,198 --> 00:01:28,359
+problem that no other product does. The
+
+44
+00:01:26,359 --> 00:01:30,079
+hard part isn't [music] building, and I
+
+45
+00:01:28,359 --> 00:01:32,500
+think it's taking the market a while to
+
+46
+00:01:30,079 --> 00:01:32,500
+figure that out.
+
+47
+00:01:34,918 --> 00:01:38,918
+>> Jeff, thank you so much for being here
+
+48
+00:01:37,599 --> 00:01:40,760
+and welcome to the podcast.
+
+49
+00:01:38,918 --> 00:01:42,878
+>> I am super thrilled to be here.
+
+50
+00:01:40,760 --> 00:01:46,160
+>> I'm even more thrilled to have you here.
+
+51
+00:01:42,879 --> 00:01:48,800
+You are the famed author of User Story
+
+52
+00:01:46,159 --> 00:01:50,959
+Mapping, one of the most influential
+
+53
+00:01:48,799 --> 00:01:52,079
+books in the annals of product
+
+54
+00:01:50,959 --> 00:01:54,198
+management.
+
+55
+00:01:52,079 --> 00:01:56,000
+You've been coaching product teams for
+
+56
+00:01:54,198 --> 00:01:58,558
+decades. You've been at this for a very
+
+57
+00:01:56,000 --> 00:02:00,132
+long time. And why I'm very excited to
+
+58
+00:01:58,558 --> 00:02:01,891
+have this conversation is I spend a lot
+
+59
+00:02:00,132 --> 00:02:03,532
+of time on this podcast talking about
+
+60
+00:02:01,891 --> 00:02:06,171
+what's changing? What do people need to
+
+61
+00:02:03,531 --> 00:02:08,091
+do differently? Where things heading?
+
+62
+00:02:06,171 --> 00:02:10,010
+And in reality, a lot of things aren't
+
+63
+00:02:08,091 --> 00:02:12,092
+actually changing and a lot of things
+
+64
+00:02:10,010 --> 00:02:14,132
+are still very broken in how people
+
+65
+00:02:12,092 --> 00:02:16,292
+operate. AI is just kind of accelerating
+
+66
+00:02:14,132 --> 00:02:18,572
+a lot of broken approaches of building.
+
+67
+00:02:16,292 --> 00:02:20,012
+>> Yeah, I've got some stories to share.
+
+68
+00:02:18,572 --> 00:02:22,451
+>> Okay, excellent.
+
+69
+00:02:20,012 --> 00:02:23,972
+>> I've seen seen a lot of breakage.
+
+70
+00:02:22,451 --> 00:02:25,211
+>> That's Okay, so that's the goal of this
+
+71
+00:02:23,972 --> 00:02:26,412
+conversation. Spend all the time talking
+
+72
+00:02:25,211 --> 00:02:27,251
+about just like what is not changing?
+
+73
+00:02:26,412 --> 00:02:28,932
+What do people need What are the
+
+74
+00:02:27,252 --> 00:02:30,731
+foundations that people need to
+
+75
+00:02:28,931 --> 00:02:31,731
+understand that they're still missing?
+
+76
+00:02:30,731 --> 00:02:33,651
+And so I want to start with this
+
+77
+00:02:31,731 --> 00:02:35,312
+question, kind of the opposite of what I
+
+78
+00:02:33,651 --> 00:02:38,351
+ask most people.
+
+79
+00:02:35,312 --> 00:02:40,912
+What is not changing? What is not new in
+
+80
+00:02:38,352 --> 00:02:44,872
+what it takes to build a great product?
+
+81
+00:02:40,912 --> 00:02:48,492
+>> The foundation isn't changing. The What
+
+82
+00:02:44,872 --> 00:02:51,272
+a product is seems to be a
+
+83
+00:02:48,491 --> 00:02:54,991
+weird concept that so many people still
+
+84
+00:02:51,271 --> 00:02:56,871
+don't get. Uh that we build or we make
+
+85
+00:02:54,991 --> 00:02:59,031
+products and there's this weird value
+
+86
+00:02:56,872 --> 00:03:01,472
+exchange. For us to build a successful
+
+87
+00:02:59,032 --> 00:03:03,552
+product, we need to build it for someone
+
+88
+00:03:01,472 --> 00:03:05,072
+who has a need or a problem that we
+
+89
+00:03:03,551 --> 00:03:07,991
+solve. And for the product to be
+
+90
+00:03:05,072 --> 00:03:10,352
+successful, they have to uh the mantra I
+
+91
+00:03:07,991 --> 00:03:12,751
+use in teaching is see it, try it, use
+
+92
+00:03:10,352 --> 00:03:14,872
+it, keep using it, say good things. Also
+
+93
+00:03:12,752 --> 00:03:16,812
+known as acquisition, activation,
+
+94
+00:03:14,872 --> 00:03:19,052
+retention, referral.
+
+95
+00:03:16,812 --> 00:03:21,612
+Uh and then when they do that, your
+
+96
+00:03:19,051 --> 00:03:23,891
+company makes money. If you don't help
+
+97
+00:03:21,611 --> 00:03:26,292
+them, they don't pay you, you don't make
+
+98
+00:03:23,891 --> 00:03:28,491
+money. Uh they'll pay you if you cheat
+
+99
+00:03:26,292 --> 00:03:31,132
+them. And that's the fundamental that so
+
+100
+00:03:28,491 --> 00:03:33,331
+many organizations seem to forget. The
+
+101
+00:03:31,132 --> 00:03:35,292
+customers don't want what you want. They
+
+102
+00:03:33,331 --> 00:03:38,651
+don't want your EBITDA to go up. They
+
+103
+00:03:35,292 --> 00:03:41,451
+don want uh to see an increase in market
+
+104
+00:03:38,651 --> 00:03:43,931
+share. They don't want to see your net
+
+105
+00:03:41,451 --> 00:03:45,611
+promoter score go up. Your company does,
+
+106
+00:03:43,931 --> 00:03:47,171
+but that's not what they want. For your
+
+107
+00:03:45,611 --> 00:03:49,792
+company to get what it wants, you've got
+
+108
+00:03:47,171 --> 00:03:53,412
+to find people that want something else.
+
+109
+00:03:49,792 --> 00:03:56,171
+I get so messed up uh working with
+
+110
+00:03:53,412 --> 00:03:57,731
+organizations and even product people
+
+111
+00:03:56,171 --> 00:03:59,532
+that say, well, we're trying to increase
+
+112
+00:03:57,731 --> 00:04:00,972
+users. We're trying to increase the the
+
+113
+00:03:59,532 --> 00:04:03,454
+time they spend on our app. We're trying
+
+114
+00:04:00,972 --> 00:04:06,534
+to increase revenue. Uh and I'm saying,
+
+115
+00:04:03,454 --> 00:04:09,694
+well, that's good, but what are you
+
+116
+00:04:06,533 --> 00:04:12,733
+going to how you can't do that unless
+
+117
+00:04:09,693 --> 00:04:14,933
+you're you do unless you remember the
+
+118
+00:04:12,734 --> 00:04:17,134
+basics. And and that's what I keep
+
+119
+00:04:14,933 --> 00:04:21,173
+continuously running into is forgetting
+
+120
+00:04:17,134 --> 00:04:24,533
+the basics. And now in the Claude world
+
+121
+00:04:21,173 --> 00:04:26,653
+or the AI world, uh
+
+122
+00:04:24,533 --> 00:04:28,653
+I will build your cool ideas as quickly
+
+123
+00:04:26,653 --> 00:04:30,053
+as you want, but it doesn't make sure
+
+124
+00:04:28,653 --> 00:04:33,574
+that you're actually solving the problem
+
+125
+00:04:30,053 --> 00:04:35,693
+for someone and it doesn't even make
+
+126
+00:04:33,574 --> 00:04:37,614
+sure you
+
+127
+00:04:35,694 --> 00:04:39,874
+instrument or measure that anybody
+
+128
+00:04:37,613 --> 00:04:41,633
+actually used what you bought.
+
+129
+00:04:39,874 --> 00:04:44,594
+>> This episode is brought to you by this
+
+130
+00:04:41,634 --> 00:04:46,913
+season's presenting sponsor, WorkOS.
+
+131
+00:04:44,593 --> 00:04:49,314
+What do OpenAI, Anthropic, Cursor,
+
+132
+00:04:46,913 --> 00:04:50,593
+Replit, Sierra, Clay, and hundreds of
+
+133
+00:04:49,314 --> 00:04:53,354
+other winning companies [music] have in
+
+134
+00:04:50,593 --> 00:04:55,274
+common? They're all powered by WorkOS.
+
+135
+00:04:53,353 --> 00:04:57,353
+If you're building for enterprises, you
+
+136
+00:04:55,274 --> 00:04:59,673
+have felt the pain of integrating single
+
+137
+00:04:57,353 --> 00:05:02,193
+sign-on, skim, our back, [music] and
+
+138
+00:04:59,673 --> 00:05:05,073
+audit logs. WorkOS turns those deal
+
+139
+00:05:02,194 --> 00:05:05,894
+blockers into drop-in APIs built for B2B
+
+140
+00:05:05,074 --> 00:05:07,754
+SaaS.
+
+141
+00:05:05,894 --> 00:05:10,514
+And now there's a new kind of user that
+
+142
+00:05:07,754 --> 00:05:12,994
+needs access to your app, agents. AI
+
+143
+00:05:10,514 --> 00:05:14,634
+agents need to register, authenticate,
+
+144
+00:05:12,994 --> 00:05:17,234
+and get permissions [music] just like a
+
+145
+00:05:14,634 --> 00:05:19,194
+person. WorkOS handles it all. Agent
+
+146
+00:05:17,233 --> 00:05:21,473
+Auth to give agents scope, revocable
+
+147
+00:05:19,194 --> 00:05:23,754
+identities, agent registration with
+
+148
+00:05:21,473 --> 00:05:26,433
+AuthKit, and AirLock [music] to judge
+
+149
+00:05:23,754 --> 00:05:28,033
+every agent action and allow, deny, or
+
+150
+00:05:26,434 --> 00:05:29,713
+escalate to a human.
+
+151
+00:05:28,033 --> 00:05:31,873
+I've noticed that every startup [music]
+
+152
+00:05:29,713 --> 00:05:35,033
+that I'm an investor in that expands
+
+153
+00:05:31,874 --> 00:05:38,034
+upmarket ends up using WorkOS because
+
+154
+00:05:35,033 --> 00:05:41,093
+they're the best. Go to workos.com to
+
+155
+00:05:38,033 --> 00:05:42,033
+make your app enterprise ready today.
+
+156
+00:05:41,093 --> 00:05:43,274
+When we were chatting ahead of this
+
+157
+00:05:42,033 --> 00:05:44,713
+conversation, you mentioned that you
+
+158
+00:05:43,274 --> 00:05:46,673
+were listening to a bunch of episodes
+
+159
+00:05:44,713 --> 00:05:48,074
+and you noted that so many of the things
+
+160
+00:05:46,673 --> 00:05:49,473
+we talk about on this podcast, you call
+
+161
+00:05:48,074 --> 00:05:50,954
+them first world problems, kind of
+
+162
+00:05:49,473 --> 00:05:53,233
+champagne problems for product teams.
+
+163
+00:05:50,954 --> 00:05:57,394
+>> Yeah. Yeah. I am working with so many
+
+164
+00:05:53,233 --> 00:05:59,913
+people in so many organizations where,
+
+165
+00:05:57,394 --> 00:06:01,913
+for them, being a product manager I
+
+166
+00:05:59,913 --> 00:06:04,153
+mean, first off, they're living in that
+
+167
+00:06:01,913 --> 00:06:06,055
+in that rock and a hard space in between
+
+168
+00:06:04,153 --> 00:06:08,774
+stakeholders and between development
+
+169
+00:06:06,055 --> 00:06:11,375
+teams, and their job is to build what
+
+170
+00:06:08,774 --> 00:06:13,294
+they're asked to build, and not building
+
+171
+00:06:11,375 --> 00:06:15,095
+what they're asked to build is a career
+
+172
+00:06:13,295 --> 00:06:20,735
+limiting move for them.
+
+173
+00:06:15,095 --> 00:06:24,335
+Uh it's it's they're just trying to both
+
+174
+00:06:20,735 --> 00:06:25,935
+understand and help people in their
+
+175
+00:06:24,334 --> 00:06:27,375
+organizations
+
+176
+00:06:25,935 --> 00:06:28,795
+understand what it really means to be a
+
+177
+00:06:27,375 --> 00:06:30,975
+product manager.
+
+178
+00:06:28,795 --> 00:06:31,694
+It that's that's their third world
+
+179
+00:06:30,975 --> 00:06:33,015
+problem.
+
+180
+00:06:31,694 --> 00:06:34,974
+>> And what you're describing essentially a
+
+181
+00:06:33,014 --> 00:06:36,974
+lot of product managers are not they
+
+182
+00:06:34,975 --> 00:06:38,215
+don't have any agency. They're just
+
+183
+00:06:36,975 --> 00:06:39,735
+being told build this thing. Basically
+
+184
+00:06:38,214 --> 00:06:40,994
+feature factories is the reality of a
+
+185
+00:06:39,735 --> 00:06:42,795
+lot of product teams you work with.
+
+186
+00:06:40,995 --> 00:06:44,435
+>> Yes, my my friend Marty is who I
+
+187
+00:06:42,795 --> 00:06:47,835
+remember as soon as I hear feature teams
+
+188
+00:06:44,435 --> 00:06:49,355
+and feature factories and yeah. Uh yeah,
+
+189
+00:06:47,834 --> 00:06:52,194
+there are so many organizations that are
+
+190
+00:06:49,355 --> 00:06:53,475
+like that and so many leaders uh that
+
+191
+00:06:52,194 --> 00:06:55,795
+believe that that's what product
+
+192
+00:06:53,475 --> 00:06:57,275
+managers should be doing is building
+
+193
+00:06:55,795 --> 00:06:58,835
+what we ask them to build.
+
+194
+00:06:57,274 --> 00:07:01,154
+>> Imagine many people listening to this
+
+195
+00:06:58,834 --> 00:07:02,954
+are in that world and they have and
+
+196
+00:07:01,154 --> 00:07:03,714
+there's and they struggle and they don't
+
+197
+00:07:02,954 --> 00:07:05,194
+feel like
+
+198
+00:07:03,714 --> 00:07:07,634
+>> Oh yeah. Yeah. It's let me interrupt you
+
+199
+00:07:05,194 --> 00:07:09,714
+here. Is that true? Lenny, you talk to a
+
+200
+00:07:07,634 --> 00:07:11,954
+lot of product experts. Uh what I'm
+
+201
+00:07:09,714 --> 00:07:14,514
+hoping is that the the the world that I
+
+202
+00:07:11,954 --> 00:07:16,555
+experience, the the
+
+203
+00:07:14,514 --> 00:07:18,314
+the the third world product culture, I'm
+
+204
+00:07:16,555 --> 00:07:20,115
+going to refer to it as I just brought
+
+205
+00:07:18,314 --> 00:07:25,014
+it out last night thinking about getting
+
+206
+00:07:20,115 --> 00:07:28,095
+ready for this. Uh is that am I wrong?
+
+207
+00:07:25,014 --> 00:07:30,094
+Uh is that what people see? When I'm
+
+208
+00:07:28,095 --> 00:07:32,895
+seeing the very talented people you talk
+
+209
+00:07:30,095 --> 00:07:35,175
+to, uh
+
+210
+00:07:32,894 --> 00:07:37,814
+they're really going deep, getting
+
+211
+00:07:35,175 --> 00:07:38,975
+better at this stuff, but I'm working
+
+212
+00:07:37,814 --> 00:07:41,454
+with so many people that aren't. Is it
+
+213
+00:07:38,975 --> 00:07:43,375
+as big a problem as we think it is? Or
+
+214
+00:07:41,454 --> 00:07:46,094
+as I think it is? Not we, I.
+
+215
+00:07:43,375 --> 00:07:47,814
+>> I think it is because I have so many
+
+216
+00:07:46,095 --> 00:07:49,455
+folks from like Anthropic, OpenAi in the
+
+217
+00:07:47,814 --> 00:07:51,654
+podcast and I get all these comments on
+
+218
+00:07:49,454 --> 00:07:53,414
+YouTube of just like this is nothing
+
+219
+00:07:51,654 --> 00:07:56,054
+like we work. Stop bringing these people
+
+220
+00:07:53,415 --> 00:07:58,155
+on. I have nothing I can do about the
+
+221
+00:07:56,055 --> 00:07:59,694
+way we work. I can't work like this.
+
+222
+00:07:58,154 --> 00:08:00,814
+[laughter] And so I think having someone
+
+223
+00:07:59,694 --> 00:08:02,214
+like you on this podcast is really
+
+224
+00:08:00,814 --> 00:08:04,454
+refreshing to a lot of people. I'm like,
+
+225
+00:08:02,214 --> 00:08:05,774
+okay, I see. I'm I finally feel heard
+
+226
+00:08:04,454 --> 00:08:07,937
+and seen.
+
+227
+00:08:05,774 --> 00:08:10,976
+>> Well, it's it's uh one of the metaphors
+
+228
+00:08:07,937 --> 00:08:12,576
+I'm known for that I uh used a long time
+
+229
+00:08:10,976 --> 00:08:14,176
+ago is you're you're constantly in this
+
+230
+00:08:12,576 --> 00:08:16,937
+place where people are asking you for
+
+231
+00:08:14,177 --> 00:08:20,057
+something. And uh I'll I'll draw a
+
+232
+00:08:16,937 --> 00:08:21,896
+continuum out and on the left side I'll
+
+233
+00:08:20,057 --> 00:08:22,937
+put uh waiter, on the right side I'll
+
+234
+00:08:21,896 --> 00:08:24,377
+put doctor.
+
+235
+00:08:22,937 --> 00:08:26,137
+And I'll say you need to be more like a
+
+236
+00:08:24,377 --> 00:08:27,617
+doctor and less like a waiter. A
+
+237
+00:08:26,137 --> 00:08:29,656
+successful waiter brings you what you
+
+238
+00:08:27,617 --> 00:08:32,057
+want, brings you what you ask for, make
+
+239
+00:08:29,656 --> 00:08:35,256
+sure you have a great meal. But try that
+
+240
+00:08:32,057 --> 00:08:36,537
+in a doctor's office. Show up and tell
+
+241
+00:08:35,256 --> 00:08:37,816
+them what prescription you'd like them
+
+242
+00:08:36,537 --> 00:08:40,216
+to write and tell them what surgery
+
+243
+00:08:37,817 --> 00:08:41,937
+you'd like uh to schedule and they will
+
+244
+00:08:40,216 --> 00:08:44,496
+say that's nice, tell me where it hurts
+
+245
+00:08:41,937 --> 00:08:45,736
+because they're obligated to actually
+
+246
+00:08:44,496 --> 00:08:47,616
+they're obligated to focus on the
+
+247
+00:08:45,736 --> 00:08:49,937
+outcome. When you say medical outcome to
+
+248
+00:08:47,616 --> 00:08:51,697
+a doctor, doctors with the best outcomes
+
+249
+00:08:49,937 --> 00:08:53,657
+aren't the ones that ship the most the
+
+250
+00:08:51,697 --> 00:08:57,697
+fastest or wrote the most prescriptions
+
+251
+00:08:53,657 --> 00:08:59,897
+the fastest. It's just uh for a lot of
+
+252
+00:08:57,697 --> 00:09:01,177
+the product managers I end up working
+
+253
+00:08:59,897 --> 00:09:02,977
+with and a lot of the product teams I
+
+254
+00:09:01,177 --> 00:09:04,817
+end up working with, it's just starting
+
+255
+00:09:02,976 --> 00:09:07,616
+to help them understand what they're
+
+256
+00:09:04,817 --> 00:09:09,417
+really accountable for and how to start
+
+257
+00:09:07,616 --> 00:09:11,416
+to build that bedside manner.
+
+258
+00:09:09,417 --> 00:09:13,817
+That's
+
+259
+00:09:11,417 --> 00:09:14,817
+and that's the in some cases the best
+
+260
+00:09:13,817 --> 00:09:16,376
+they can do.
+
+261
+00:09:14,817 --> 00:09:17,856
+>> What does it take to actually change
+
+262
+00:09:16,376 --> 00:09:19,456
+change a culture, change a product team
+
+263
+00:09:17,856 --> 00:09:22,616
+where say they're in this world? Is it
+
+264
+00:09:19,456 --> 00:09:24,216
+like bringing new leader? Is it bottom
+
+265
+00:09:22,616 --> 00:09:25,937
+up? Is it having you come in and have
+
+266
+00:09:24,216 --> 00:09:28,937
+them understand how messed up things
+
+267
+00:09:25,937 --> 00:09:28,937
+are?
+
+268
+00:09:29,096 --> 00:09:31,776
+>> This is a pregnant pause.
+
+269
+00:09:31,166 --> 00:09:33,377
+[laughter]
+
+270
+00:09:31,777 --> 00:09:34,537
+I don't know.
+
+271
+00:09:33,376 --> 00:09:40,056
+>> Not possible.
+
+272
+00:09:34,537 --> 00:09:43,377
+>> If I knew that, uh uh I I wouldn't I'd
+
+273
+00:09:40,057 --> 00:09:45,336
+be, you know, I we'd be taking this call
+
+274
+00:09:43,376 --> 00:09:48,256
+and I'd be sitting on a lounge chair on
+
+275
+00:09:45,336 --> 00:09:49,937
+a beach in the Mediterranean.
+
+276
+00:09:48,256 --> 00:09:51,896
+Uh and I'd say, give me a minute, I need
+
+277
+00:09:49,937 --> 00:09:54,137
+to relight my pipe here and let me
+
+278
+00:09:51,897 --> 00:09:57,377
+explain to you or let me how this works.
+
+279
+00:09:54,136 --> 00:10:01,536
+I don't know. Um I was lucky enough to
+
+280
+00:09:57,376 --> 00:10:03,456
+get involved early with a big project to
+
+281
+00:10:01,537 --> 00:10:05,817
+product or product transformation at the
+
+282
+00:10:03,456 --> 00:10:09,336
+US company Target.
+
+283
+00:10:05,817 --> 00:10:10,538
+And they caught on to product thinking
+
+284
+00:10:09,336 --> 00:10:11,898
+and this is another thing we need to
+
+285
+00:10:10,538 --> 00:10:13,778
+come back to and talk about product
+
+286
+00:10:11,898 --> 00:10:16,817
+thinking. Is it just about the things
+
+287
+00:10:13,778 --> 00:10:18,658
+that you sell to your customers? It's it
+
+288
+00:10:16,817 --> 00:10:21,298
+carries all the way through into your
+
+289
+00:10:18,658 --> 00:10:23,378
+organization, into the culture.
+
+290
+00:10:21,298 --> 00:10:27,298
+Uh they grabbed onto this. They worked
+
+291
+00:10:23,378 --> 00:10:29,298
+well. It was well supported by uh by
+
+292
+00:10:27,298 --> 00:10:31,177
+executives. The the CTO of the
+
+293
+00:10:29,298 --> 00:10:34,018
+organization championed this wave of
+
+294
+00:10:31,177 --> 00:10:38,057
+working. The target saw some
+
+295
+00:10:34,018 --> 00:10:39,697
+improvements to uh the share price and
+
+296
+00:10:38,057 --> 00:10:45,457
+to market share and other things like
+
+297
+00:10:39,697 --> 00:10:48,778
+that. Then the CTO uh gracefully retired
+
+298
+00:10:45,457 --> 00:10:51,298
+and things start to backslide.
+
+299
+00:10:48,778 --> 00:10:55,337
+And this isn't a process change. This is
+
+300
+00:10:51,298 --> 00:10:57,577
+a culture change. And [sighs] I see
+
+301
+00:10:55,337 --> 00:10:59,497
+organizations. Yeah. So the first thing
+
+302
+00:10:57,577 --> 00:11:00,398
+is I really think leadership matters a
+
+303
+00:10:59,498 --> 00:11:03,138
+lot.
+
+304
+00:11:00,398 --> 00:11:04,658
+I really have a hard time helping
+
+305
+00:11:03,138 --> 00:11:06,418
+organizations and again, that silly
+
+306
+00:11:04,658 --> 00:11:07,858
+metaphor I use, them more like a doctor,
+
+307
+00:11:06,418 --> 00:11:09,258
+less like a waiter thing. Yes, you can
+
+308
+00:11:07,857 --> 00:11:11,377
+improve your bedside manner, but it's
+
+309
+00:11:09,258 --> 00:11:12,698
+really difficult to change the the
+
+310
+00:11:11,378 --> 00:11:14,578
+culture of an organization without
+
+311
+00:11:12,697 --> 00:11:19,217
+leadership support. So yes, it takes
+
+312
+00:11:14,577 --> 00:11:24,177
+leaders and uh the even the best leaders
+
+313
+00:11:19,217 --> 00:11:24,177
+I see slip. Uh they
+
+314
+00:11:24,998 --> 00:11:28,838
+the only
+
+315
+00:11:26,677 --> 00:11:30,237
+only people or group that scares a CEO
+
+316
+00:11:28,837 --> 00:11:33,158
+of an organization is the board of
+
+317
+00:11:30,238 --> 00:11:35,038
+directors. And when an organization
+
+318
+00:11:33,158 --> 00:11:37,317
+isn't
+
+319
+00:11:35,038 --> 00:11:40,918
+meeting its growth targets, isn't
+
+320
+00:11:37,317 --> 00:11:42,097
+meeting its revenue targets, they get
+
+321
+00:11:40,918 --> 00:11:44,998
+afraid.
+
+322
+00:11:42,097 --> 00:11:47,757
+Uh and a lot of things slip because of
+
+323
+00:11:44,998 --> 00:11:49,958
+that. It's hard to focus on product
+
+324
+00:11:47,758 --> 00:11:51,478
+essentials uh if you're not growing and
+
+325
+00:11:49,957 --> 00:11:52,918
+it's
+
+326
+00:11:51,477 --> 00:11:55,877
+uh if you are growing and things are
+
+327
+00:11:52,918 --> 00:11:57,557
+going well, it's sort of easier to do
+
+328
+00:11:55,878 --> 00:11:58,638
+the the the right thing.
+
+329
+00:11:57,557 --> 00:12:00,278
+>> There's something you mentioned that I
+
+330
+00:11:58,638 --> 00:12:01,998
+want to dig into, which is just product
+
+331
+00:12:00,278 --> 00:12:04,298
+thinking. And this connects to when I
+
+332
+00:12:01,998 --> 00:12:05,518
+asked you ahead of this, what's
+
+333
+00:12:04,298 --> 00:12:06,798
+what's the one thing you want people to
+
+334
+00:12:05,518 --> 00:12:08,638
+get out of this conversation? Something
+
+335
+00:12:06,798 --> 00:12:09,638
+you really want to get across to people.
+
+336
+00:12:08,638 --> 00:12:11,238
+You said it was helping people
+
+337
+00:12:09,638 --> 00:12:13,197
+understand the real foundations of
+
+338
+00:12:11,238 --> 00:12:15,299
+product thinking, the way it really
+
+339
+00:12:13,197 --> 00:12:17,218
+works. let's spend a little time there.
+
+340
+00:12:15,298 --> 00:12:18,978
+What is what is real product thinking?
+
+341
+00:12:17,219 --> 00:12:22,419
+>> Look, I I wrote that story mapping book
+
+342
+00:12:18,979 --> 00:12:24,739
+now 12 years ago and I should have had a
+
+343
+00:12:22,418 --> 00:12:26,739
+second and third edition by now. I'm so
+
+344
+00:12:24,739 --> 00:12:28,859
+terrible at at doing that and I'm super
+
+345
+00:12:26,739 --> 00:12:30,259
+glad I didn't write
+
+346
+00:12:28,859 --> 00:12:33,299
+another edition because I'd be writing
+
+347
+00:12:30,259 --> 00:12:34,938
+an AI version right now uh if I had
+
+348
+00:12:33,298 --> 00:12:37,418
+written a previous edition. But in the
+
+349
+00:12:34,938 --> 00:12:40,738
+beginning of that book is the foundation
+
+350
+00:12:37,418 --> 00:12:43,019
+and I redraw the model over and over uh
+
+351
+00:12:40,739 --> 00:12:45,739
+and the language has caught on. I've
+
+352
+00:12:43,019 --> 00:12:47,459
+been talking this way for 15 close to 20
+
+353
+00:12:45,739 --> 00:12:48,459
+years now, but I need people to
+
+354
+00:12:47,458 --> 00:12:50,238
+understand the difference between
+
+355
+00:12:48,458 --> 00:12:53,318
+output, outcome and impact. And
+
+356
+00:12:50,239 --> 00:12:56,158
+everybody says outcome now. But I tangle
+
+357
+00:12:53,318 --> 00:12:57,918
+with uh my friend Marty Cagan with uh
+
+358
+00:12:56,158 --> 00:13:00,438
+friend Teresa Torres because they say
+
+359
+00:12:57,918 --> 00:13:03,519
+outcome, but then they bifurcate outcome
+
+360
+00:13:00,438 --> 00:13:04,519
+to say user outcome and business
+
+361
+00:13:03,519 --> 00:13:06,959
+outcome.
+
+362
+00:13:04,519 --> 00:13:09,318
+And but I use outcome out excuse me,
+
+363
+00:13:06,958 --> 00:13:12,238
+output outcome and impact because
+
+364
+00:13:09,318 --> 00:13:14,278
+outcome is the benefit and I'll I I kind
+
+365
+00:13:12,239 --> 00:13:15,839
+of sharply define that as the benefit
+
+366
+00:13:14,278 --> 00:13:17,519
+people using your product get [snorts]
+
+367
+00:13:15,839 --> 00:13:18,359
+and impact is the benefit your
+
+368
+00:13:17,519 --> 00:13:20,119
+organization
+
+369
+00:13:18,359 --> 00:13:22,158
+organization organization gets as a
+
+370
+00:13:20,119 --> 00:13:23,879
+consequence. And what people sometimes
+
+371
+00:13:22,158 --> 00:13:25,999
+don't understand is the tension between
+
+372
+00:13:23,879 --> 00:13:28,079
+those two things.
+
+373
+00:13:25,999 --> 00:13:30,319
+What we talked about earlier, that your
+
+374
+00:13:28,078 --> 00:13:32,278
+organization succeeds when you build
+
+375
+00:13:30,318 --> 00:13:33,458
+something that helps other people
+
+376
+00:13:32,278 --> 00:13:36,219
+succeed.
+
+377
+00:13:33,458 --> 00:13:39,618
+Uh but focusing on making your
+
+378
+00:13:36,219 --> 00:13:42,499
+organization succeed
+
+379
+00:13:39,619 --> 00:13:44,379
+helps not helps it causes people to
+
+380
+00:13:42,499 --> 00:13:46,939
+forget the foundation.
+
+381
+00:13:44,379 --> 00:13:48,619
+Causes people to forget that we can't
+
+382
+00:13:46,938 --> 00:13:50,938
+help our organization succeed unless we
+
+383
+00:13:48,619 --> 00:13:54,019
+find someone's problem we can solve or
+
+384
+00:13:50,938 --> 00:13:56,379
+someone's need to uh to fulfill.
+
+385
+00:13:54,019 --> 00:13:58,739
+Uh [snorts] our company won't succeed
+
+386
+00:13:56,379 --> 00:14:01,178
+unless we make something that actually
+
+387
+00:13:58,739 --> 00:14:03,019
+does fulfill that need and the the
+
+388
+00:14:01,178 --> 00:14:05,058
+repercussions of that are the is the
+
+389
+00:14:03,019 --> 00:14:06,778
+impact or the business benefit is a
+
+390
+00:14:05,058 --> 00:14:10,458
+lagging indicator. It comes as a
+
+391
+00:14:06,778 --> 00:14:12,058
+consequence of helping people. And
+
+392
+00:14:10,458 --> 00:14:14,258
+there's a there's a big asterisks by
+
+393
+00:14:12,058 --> 00:14:15,900
+what I just said too, but that's the
+
+394
+00:14:14,259 --> 00:14:18,260
+foundation I keep having to remind
+
+395
+00:14:15,900 --> 00:14:20,820
+people of and I am shocked that I have
+
+396
+00:14:18,260 --> 00:14:22,500
+to keep reminding people of that. I'm
+
+397
+00:14:20,821 --> 00:14:24,380
+concerned that the listeners of this
+
+398
+00:14:22,500 --> 00:14:25,900
+will say, well, Jeff, that's obvious.
+
+399
+00:14:24,380 --> 00:14:28,740
+Why do you keep bringing that out? Why
+
+400
+00:14:25,900 --> 00:14:31,140
+are you talking about that? And it ends
+
+401
+00:14:28,740 --> 00:14:32,100
+up being a a big problem in a lot of
+
+402
+00:14:31,140 --> 00:14:33,980
+organizations.
+
+403
+00:14:32,100 --> 00:14:35,461
+>> So going back to this just this idea of
+
+404
+00:14:33,980 --> 00:14:37,941
+product thinking, what it looks like,
+
+405
+00:14:35,461 --> 00:14:39,140
+how people uh are doing it wrong. What's
+
+406
+00:14:37,941 --> 00:14:40,541
+what's kind of the main thing you want
+
+407
+00:14:39,140 --> 00:14:41,660
+people to hear? What's the main thing
+
+408
+00:14:40,541 --> 00:14:43,421
+they get wrong?
+
+409
+00:14:41,660 --> 00:14:44,940
+>> Uh I think you asked a question when we
+
+410
+00:14:43,421 --> 00:14:46,261
+were getting ready for this or how do
+
+411
+00:14:44,941 --> 00:14:47,581
+you tell you're talking with a good
+
+412
+00:14:46,260 --> 00:14:51,380
+product team?
+
+413
+00:14:47,581 --> 00:14:53,341
+Uh and that I wrote the the two
+
+414
+00:14:51,380 --> 00:14:55,221
+foundational things I look at is they
+
+415
+00:14:53,341 --> 00:14:58,221
+actually
+
+416
+00:14:55,221 --> 00:15:01,821
+understand and spend time with the
+
+417
+00:14:58,221 --> 00:15:03,941
+people that use their product.
+
+418
+00:15:01,821 --> 00:15:07,301
+Uh they know them, they know how it
+
+419
+00:15:03,941 --> 00:15:08,941
+works, and when they make a change, they
+
+420
+00:15:07,301 --> 00:15:10,661
+make a they deliver the product, they
+
+421
+00:15:08,941 --> 00:15:13,941
+actually pay attention to what happens
+
+422
+00:15:10,660 --> 00:15:15,980
+and whether they uh whether they help.
+
+423
+00:15:13,941 --> 00:15:19,021
+Uh what's the foundation that people get
+
+424
+00:15:15,980 --> 00:15:22,061
+wrong is not budgeting any time for
+
+425
+00:15:19,020 --> 00:15:24,700
+doing that. Uh I see so many product
+
+426
+00:15:22,061 --> 00:15:26,860
+managers that don't spend any time with
+
+427
+00:15:24,701 --> 00:15:29,620
+anybody who use their product. Uh I see
+
+428
+00:15:26,860 --> 00:15:31,620
+a lot of product managers in in large
+
+429
+00:15:29,620 --> 00:15:32,740
+organizations that are not only don't
+
+430
+00:15:31,620 --> 00:15:34,500
+spend time with the people that use
+
+431
+00:15:32,740 --> 00:15:36,900
+their product, are forbidden to spend
+
+432
+00:15:34,500 --> 00:15:38,581
+time with people who use their products.
+
+433
+00:15:36,900 --> 00:15:40,420
+That's that's sales or you need
+
+434
+00:15:38,581 --> 00:15:43,701
+permission or they're too busy to talk
+
+435
+00:15:40,421 --> 00:15:45,861
+to you things. And I can't tell you how
+
+436
+00:15:43,701 --> 00:15:48,021
+many times I walk into an organization
+
+437
+00:15:45,860 --> 00:15:49,740
+and they're very proud of the release
+
+438
+00:15:48,020 --> 00:15:50,721
+they just got out, the thing they just
+
+439
+00:15:49,740 --> 00:15:52,841
+shipped.
+
+440
+00:15:50,721 --> 00:15:54,441
+And I'll ask them, uh how did that go?
+
+441
+00:15:52,841 --> 00:15:56,801
+And I get a little bit of a blank stare.
+
+442
+00:15:54,441 --> 00:15:59,561
+I said, anybody use it? Uh how do they
+
+443
+00:15:56,801 --> 00:16:00,561
+like it? And I continue to get a blank
+
+444
+00:15:59,561 --> 00:16:02,921
+stare.
+
+445
+00:16:00,561 --> 00:16:05,281
+They don't know. They don't actually
+
+446
+00:16:02,921 --> 00:16:06,641
+measure the basics. They certainly
+
+447
+00:16:05,280 --> 00:16:09,120
+measure the things that matter to their
+
+448
+00:16:06,640 --> 00:16:12,000
+business. They measure market share and
+
+449
+00:16:09,120 --> 00:16:14,240
+revenue and uh retention.
+
+450
+00:16:12,000 --> 00:16:17,321
+Uh but they don't measure whether the
+
+451
+00:16:14,240 --> 00:16:19,081
+thing they last used made a difference.
+
+452
+00:16:17,321 --> 00:16:20,502
+So those are the foundations. Those are
+
+453
+00:16:19,081 --> 00:16:23,701
+the basics. Those are the two things I
+
+454
+00:16:20,501 --> 00:16:24,901
+look for. Uh do you understand the
+
+455
+00:16:23,701 --> 00:16:26,461
+problems yourself? Can you actually
+
+456
+00:16:24,902 --> 00:16:28,022
+measure whether anything you build makes
+
+457
+00:16:26,461 --> 00:16:30,861
+a difference? And if I can get
+
+458
+00:16:28,022 --> 00:16:32,862
+organizations just to do those basics,
+
+459
+00:16:30,861 --> 00:16:34,581
+that that goes a long way.
+
+460
+00:16:32,861 --> 00:16:36,581
+It it motivates a lot of other good
+
+461
+00:16:34,581 --> 00:16:37,981
+behavior anyway after that.
+
+462
+00:16:36,581 --> 00:16:40,381
+>> That's awesome. I love how simple this
+
+463
+00:16:37,981 --> 00:16:42,302
+is. Uh so the first bucket is basically
+
+464
+00:16:40,381 --> 00:16:45,341
+spending time. It is very simple. It's
+
+465
+00:16:42,302 --> 00:16:46,542
+two things. So we got we got this. Um
+
+466
+00:16:45,341 --> 00:16:48,782
+that first one, so they're both
+
+467
+00:16:46,542 --> 00:16:49,942
+deceivingly hard is the trick. So
+
+468
+00:16:48,782 --> 00:16:51,701
+>> Yeah, that's right.
+
+469
+00:16:49,942 --> 00:16:53,621
+>> So number one was is spend time with
+
+470
+00:16:51,701 --> 00:16:56,062
+people you're building the products for,
+
+471
+00:16:53,621 --> 00:16:57,341
+understand their problems, pains,
+
+472
+00:16:56,062 --> 00:16:58,241
+opportunities to solve problems for
+
+473
+00:16:57,341 --> 00:17:00,361
+them.
+
+474
+00:16:58,241 --> 00:17:01,881
+Uh I I was guilty of this. I always felt
+
+475
+00:17:00,361 --> 00:17:03,322
+like, okay, I'm doing this. I'm chatting
+
+476
+00:17:01,881 --> 00:17:04,760
+with I was at Airbnb for a long time.
+
+477
+00:17:03,322 --> 00:17:06,721
+I'm like, oh, I'm chat with host once in
+
+478
+00:17:04,760 --> 00:17:08,162
+a while. I understand everything they
+
+479
+00:17:06,721 --> 00:17:11,281
+need. I'm reading all their support
+
+480
+00:17:08,162 --> 00:17:13,042
+tickets. But I feel like people don't do
+
+481
+00:17:11,281 --> 00:17:14,880
+this as much as they're not doing it
+
+482
+00:17:13,041 --> 00:17:16,081
+enough is the issue. What's a what's
+
+483
+00:17:14,881 --> 00:17:18,761
+kind of the heuristic that tells you
+
+484
+00:17:16,082 --> 00:17:20,241
+you're doing this enough? You're you're
+
+485
+00:17:18,760 --> 00:17:22,201
+you're talking to enough customers,
+
+486
+00:17:20,240 --> 00:17:23,121
+you're seeing enough on the ground
+
+487
+00:17:22,201 --> 00:17:27,602
+information.
+
+488
+00:17:23,121 --> 00:17:28,722
+>> The heuristic I might uh tell, I do ask
+
+489
+00:17:27,602 --> 00:17:31,522
+uh when's the last time you talk to
+
+490
+00:17:28,721 --> 00:17:33,241
+somebody using this? And if they uh they
+
+491
+00:17:31,521 --> 00:17:35,721
+look at their calendar to figure it out,
+
+492
+00:17:33,241 --> 00:17:38,682
+that's a problem. Uh I expect people to
+
+493
+00:17:35,721 --> 00:17:39,841
+be talking with someone at least every
+
+494
+00:17:38,682 --> 00:17:44,241
+week.
+
+495
+00:17:39,842 --> 00:17:47,322
+But the other test for enough is when
+
+496
+00:17:44,241 --> 00:17:49,241
+you can predict problems before they
+
+497
+00:17:47,321 --> 00:17:51,401
+show up in support tickets.
+
+498
+00:17:49,241 --> 00:17:52,922
+When you understand people using the
+
+499
+00:17:51,402 --> 00:17:56,001
+products
+
+500
+00:17:52,922 --> 00:17:57,922
+well enough uh to say this is starting
+
+501
+00:17:56,001 --> 00:18:02,081
+to be a problem and we need to look at
+
+502
+00:17:57,922 --> 00:18:04,362
+it. Uh and maybe another test for enough
+
+503
+00:18:02,082 --> 00:18:06,762
+is what you learn from talking to people
+
+504
+00:18:04,362 --> 00:18:10,442
+who use your products has a big
+
+505
+00:18:06,761 --> 00:18:13,881
+influence on what your company chooses
+
+506
+00:18:10,442 --> 00:18:16,162
+to build. It it informs your strategy.
+
+507
+00:18:13,882 --> 00:18:18,802
+Your strategy is not informed by intense
+
+508
+00:18:16,162 --> 00:18:22,182
+market research or I've seen so many
+
+509
+00:18:18,801 --> 00:18:24,782
+companies succeed wildly when they
+
+510
+00:18:22,182 --> 00:18:28,063
+perceive a problem
+
+511
+00:18:24,782 --> 00:18:30,342
+faster than their competitors do and
+
+512
+00:18:28,063 --> 00:18:31,823
+move to solve it, and I can guarantee
+
+513
+00:18:30,343 --> 00:18:34,202
+you it wasn't in their road map or
+
+514
+00:18:31,823 --> 00:18:37,663
+wasn't in their strategic plan.
+
+515
+00:18:34,202 --> 00:18:39,702
+It's paying attention. Um I I don't know
+
+516
+00:18:37,663 --> 00:18:40,343
+if I can clearly and concisely answer
+
+517
+00:18:39,702 --> 00:18:41,822
+that question.
+
+518
+00:18:40,343 --> 00:18:42,063
+>> No, that was great. That was extremely
+
+519
+00:18:41,823 --> 00:18:44,823
+helpful.
+
+520
+00:18:42,063 --> 00:18:47,103
+>> It's a you you can smell enough of it's
+
+521
+00:18:44,823 --> 00:18:47,903
+enough in any the number of hours you
+
+522
+00:18:47,103 --> 00:18:49,263
+put in every day.
+
+523
+00:18:47,903 --> 00:18:51,262
+>> The problem though is everyone thinks
+
+524
+00:18:49,262 --> 00:18:53,143
+it's enough. Like every product person's
+
+525
+00:18:51,262 --> 00:18:53,462
+like, ah, I got this. I'm I'm doing
+
+526
+00:18:53,143 --> 00:18:56,438
+check.
+
+527
+00:18:53,462 --> 00:18:57,742
+>> Oh yeah, of course. And so do I.
+
+528
+00:18:56,438 --> 00:18:58,663
+[laughter]
+
+529
+00:18:57,742 --> 00:19:01,903
+I do.
+
+530
+00:18:58,663 --> 00:19:04,823
+I am uh uh
+
+531
+00:19:01,903 --> 00:19:06,663
+boy, I just released a a Claude plugin
+
+532
+00:19:04,823 --> 00:19:07,503
+for doing story mapping.
+
+533
+00:19:06,663 --> 00:19:10,543
+>> Wow. Look at that.
+
+534
+00:19:07,502 --> 00:19:12,262
+>> freaking kind that I did. And I broke.
+
+535
+00:19:10,542 --> 00:19:15,742
+I I I was a guilty of the do as I say,
+
+536
+00:19:12,262 --> 00:19:18,262
+not as I do thing. I uh built the plugin
+
+537
+00:19:15,742 --> 00:19:20,822
+based upon what I thought people should
+
+538
+00:19:18,262 --> 00:19:22,982
+do without talking to people using it. I
+
+539
+00:19:20,823 --> 00:19:24,503
+I did immediately start going in and
+
+540
+00:19:22,982 --> 00:19:27,022
+working with people who have them use
+
+541
+00:19:24,502 --> 00:19:30,462
+it. And I just realized there's a lot I
+
+542
+00:19:27,022 --> 00:19:34,262
+didn't think about because I didn't and
+
+543
+00:19:30,462 --> 00:19:35,942
+still don't understand the the people
+
+544
+00:19:34,262 --> 00:19:38,622
+well who'll be using it.
+
+545
+00:19:35,942 --> 00:19:43,143
+Uh um
+
+546
+00:19:38,623 --> 00:19:45,623
+yeah, yeah, we're we're all guilty of
+
+547
+00:19:43,143 --> 00:19:47,603
+a little bit of hubris, a little bit of
+
+548
+00:19:45,623 --> 00:19:50,442
+believing we got this.
+
+549
+00:19:47,603 --> 00:19:51,763
+And yeah, I do that constantly.
+
+550
+00:19:50,442 --> 00:19:54,923
+>> I love that story. You've been teaching
+
+551
+00:19:51,762 --> 00:19:56,403
+this for 20 plus years and even you uh
+
+552
+00:19:54,923 --> 00:19:58,663
+didn't spend enough time talking to
+
+553
+00:19:56,403 --> 00:19:59,522
+people using the product.
+
+554
+00:19:58,663 --> 00:20:00,803
+[laughter]
+
+555
+00:19:59,522 --> 00:20:00,962
+>> Yeah.
+
+556
+00:20:00,803 --> 00:20:02,123
+Yeah.
+
+557
+00:20:00,962 --> 00:20:03,522
+>> I love that because that makes, you
+
+558
+00:20:02,123 --> 00:20:05,083
+know, that makes everyone feel better a
+
+559
+00:20:03,522 --> 00:20:07,762
+little bit. I'm like, all right, uh it's
+
+560
+00:20:05,083 --> 00:20:09,123
+okay if I'm not doing that. Okay, so so
+
+561
+00:20:07,762 --> 00:20:10,643
+going back to this list, I love this. So
+
+562
+00:20:09,123 --> 00:20:12,363
+kind of a sign that you are doing things
+
+563
+00:20:10,643 --> 00:20:14,002
+well, uh you're spending a lot of time
+
+564
+00:20:12,363 --> 00:20:16,003
+talking to people using the product.
+
+565
+00:20:14,002 --> 00:20:18,562
+You're paying attention to what happens
+
+566
+00:20:16,002 --> 00:20:20,482
+when they use the product.
+
+567
+00:20:18,563 --> 00:20:23,043
+There's a lot of tools these days that I
+
+568
+00:20:20,482 --> 00:20:24,825
+imagine you've seen that promise to tell
+
+569
+00:20:23,042 --> 00:20:26,024
+you what people are doing and seeing and
+
+570
+00:20:24,825 --> 00:20:27,745
+thinking and then tell you what to
+
+571
+00:20:26,025 --> 00:20:29,225
+build. They basically synthesize all
+
+572
+00:20:27,744 --> 00:20:32,204
+your data. Here's the thing. Here's your
+
+573
+00:20:29,224 --> 00:20:33,464
+roadmap prioritized. Thoughts on that?
+
+574
+00:20:32,204 --> 00:20:35,784
+Do you see that being effective?
+
+575
+00:20:33,464 --> 00:20:38,105
+>> Oh, I was remembering that recall call
+
+576
+00:20:35,785 --> 00:20:40,505
+that with a client earlier this year
+
+577
+00:20:38,105 --> 00:20:44,025
+that was telling me about their fabulous
+
+578
+00:20:40,505 --> 00:20:44,945
+voice of the customer agent uh that's
+
+579
+00:20:44,025 --> 00:20:47,505
+that
+
+580
+00:20:44,944 --> 00:20:51,384
+spooled through all reviews, all public
+
+581
+00:20:47,505 --> 00:20:53,625
+mentions, uh lots of information. Every
+
+582
+00:20:51,384 --> 00:20:55,345
+time they had a new idea, they would run
+
+583
+00:20:53,625 --> 00:20:57,065
+it through the voice of the customer to
+
+584
+00:20:55,345 --> 00:20:59,644
+get some subjective feedback on whether
+
+585
+00:20:57,065 --> 00:21:00,884
+this was a good idea or a bad idea.
+
+586
+00:20:59,644 --> 00:21:03,164
+There's a lot of tools we could use
+
+587
+00:21:00,884 --> 00:21:07,325
+today to really synthesize and and my
+
+588
+00:21:03,164 --> 00:21:10,085
+gosh, make uh spot a trend and tell us
+
+589
+00:21:07,325 --> 00:21:14,485
+about this. But I I continue to get
+
+590
+00:21:10,085 --> 00:21:16,005
+reminded of uh the the old doctor's
+
+591
+00:21:14,484 --> 00:21:18,684
+process. If anyone listening to this
+
+592
+00:21:16,005 --> 00:21:22,045
+knows a doctor or knows a clinician,
+
+593
+00:21:18,684 --> 00:21:24,845
+even a veterinarian or uh somebody works
+
+594
+00:21:22,045 --> 00:21:27,125
+in in in emergency or intensive care
+
+595
+00:21:24,845 --> 00:21:29,365
+unit, all doctors learn a process called
+
+596
+00:21:27,125 --> 00:21:32,125
+the soap note process. Did you ever
+
+597
+00:21:29,365 --> 00:21:34,085
+heard that before? Lenny? Is this So,
+
+598
+00:21:32,125 --> 00:21:36,765
+every found the foundational process
+
+599
+00:21:34,085 --> 00:21:39,525
+every doctor is taught. Uh and my my
+
+600
+00:21:36,765 --> 00:21:42,565
+partner Heather is uh is a therapist and
+
+601
+00:21:39,525 --> 00:21:44,685
+she does soap notes. So, even for so any
+
+602
+00:21:42,565 --> 00:21:46,445
+the large animal veterinarians and
+
+603
+00:21:44,684 --> 00:21:48,444
+therapists all use the process. They
+
+604
+00:21:46,444 --> 00:21:50,964
+gather subjective data. They gather
+
+605
+00:21:48,444 --> 00:21:52,644
+objective data. They combine those two
+
+606
+00:21:50,964 --> 00:21:54,804
+things in an assessment and then they
+
+607
+00:21:52,644 --> 00:21:56,764
+create a treatment plan based upon what
+
+608
+00:21:54,805 --> 00:21:59,565
+they know and it has a cycle time and
+
+609
+00:21:56,765 --> 00:22:00,645
+then they loop back around and see what
+
+610
+00:21:59,565 --> 00:22:04,245
+happened.
+
+611
+00:22:00,644 --> 00:22:06,085
+Uh so, gathering subjective information,
+
+612
+00:22:04,244 --> 00:22:07,844
+talking to people, seeing people,
+
+613
+00:22:06,085 --> 00:22:09,565
+understanding how they feel and spending
+
+614
+00:22:07,845 --> 00:22:12,444
+time with them, that's subjective.
+
+615
+00:22:09,565 --> 00:22:15,644
+Objective are all those test results and
+
+616
+00:22:12,444 --> 00:22:17,444
+what you can clearly observe.
+
+617
+00:22:15,644 --> 00:22:21,244
+Relying on either one of them is
+
+618
+00:22:17,444 --> 00:22:26,004
+considered medical malpractice.
+
+619
+00:22:21,244 --> 00:22:28,985
+And relying purely on agentic research
+
+620
+00:22:26,005 --> 00:22:31,626
+to tell something is a good idea, it
+
+621
+00:22:28,986 --> 00:22:36,026
+might sound subjective, but I can
+
+622
+00:22:31,625 --> 00:22:38,385
+guarantee you Claude doesn't feel uh as
+
+623
+00:22:36,026 --> 00:22:40,706
+strongly as you do when you watch a
+
+624
+00:22:38,385 --> 00:22:45,185
+customer struggle with your product.
+
+625
+00:22:40,705 --> 00:22:46,665
+Uh it it doesn't get the same I I'm kind
+
+626
+00:22:45,185 --> 00:22:50,185
+of surprised about the insights it get
+
+627
+00:22:46,665 --> 00:22:52,465
+sometimes, but uh it may not sense the
+
+628
+00:22:50,185 --> 00:22:53,905
+the need that you would being there.
+
+629
+00:22:52,465 --> 00:22:57,025
+Leverage the information you get from
+
+630
+00:22:53,905 --> 00:22:59,665
+something that's objective or data you
+
+631
+00:22:57,026 --> 00:23:02,226
+get elsewhere, but you got to your
+
+632
+00:22:59,665 --> 00:23:03,705
+judgment has to be in there somewhere.
+
+633
+00:23:02,226 --> 00:23:05,546
+Otherwise, you'll get sued for product
+
+634
+00:23:03,705 --> 00:23:07,825
+malpractice.
+
+635
+00:23:05,546 --> 00:23:09,306
+>> Uh following that same thread, I imagine
+
+636
+00:23:07,826 --> 00:23:12,346
+you see a lot of people using AI to
+
+637
+00:23:09,306 --> 00:23:14,026
+build things now. Um what are some of
+
+638
+00:23:12,346 --> 00:23:16,385
+the most common mistakes you see people
+
+639
+00:23:14,026 --> 00:23:18,226
+make when they're building with AI?
+
+640
+00:23:16,385 --> 00:23:19,625
+>> I worked with a company earlier this
+
+641
+00:23:18,226 --> 00:23:23,146
+year who asked me to come in and help
+
+642
+00:23:19,625 --> 00:23:25,985
+them rethink their vision and strategy
+
+643
+00:23:23,145 --> 00:23:28,985
+because they just released something
+
+644
+00:23:25,986 --> 00:23:32,546
+that caused them to go horribly wrong.
+
+645
+00:23:28,986 --> 00:23:34,986
+Um they had worked very hard to improve
+
+646
+00:23:32,546 --> 00:23:36,986
+their product and integrate a a large
+
+647
+00:23:34,986 --> 00:23:40,786
+new service offering into the product.
+
+648
+00:23:36,986 --> 00:23:43,346
+They had 2.65 million users and they
+
+649
+00:23:40,786 --> 00:23:46,026
+released the product and people used
+
+650
+00:23:43,346 --> 00:23:47,006
+this product daily every day and people
+
+651
+00:23:46,026 --> 00:23:49,246
+hated it.
+
+652
+00:23:47,006 --> 00:23:50,766
+Now, their teams internally had been
+
+653
+00:23:49,246 --> 00:23:52,686
+telling them for a long time, we can't
+
+654
+00:23:50,766 --> 00:23:55,766
+get all this stuff done by the end of
+
+655
+00:23:52,685 --> 00:23:59,086
+the year. Uh the leadership pushed back
+
+656
+00:23:55,766 --> 00:24:01,726
+and said, yes, you can and uh axed a lot
+
+657
+00:23:59,086 --> 00:24:03,566
+of people in the organization. Found a
+
+658
+00:24:01,726 --> 00:24:05,926
+consultancy or an outside firm that said
+
+659
+00:24:03,566 --> 00:24:09,566
+they could build it using Claude and it
+
+660
+00:24:05,925 --> 00:24:12,005
+did get built with AI. Um you heard of
+
+661
+00:24:09,566 --> 00:24:14,206
+this old guy named Alan Cooper?
+
+662
+00:24:12,006 --> 00:24:15,206
+>> Hm, maybe.
+
+663
+00:24:14,205 --> 00:24:17,390
+>> Maybe? Uh
+
+664
+00:24:15,205 --> 00:24:17,965
+>> Alan Cooper.
+
+665
+00:24:17,391 --> 00:24:19,046
+[laughter]
+
+666
+00:24:17,965 --> 00:24:21,005
+>> I'm sorry, I don't mean to put you on
+
+667
+00:24:19,046 --> 00:24:22,006
+the spot. It was kind of a thing. So, an
+
+668
+00:24:21,006 --> 00:24:23,365
+old friend of mine wrote one of the
+
+669
+00:24:22,006 --> 00:24:26,086
+forwards for him, but the guy named Alan
+
+670
+00:24:23,365 --> 00:24:28,925
+Cooper. We use the term persona uh
+
+671
+00:24:26,086 --> 00:24:31,227
+because Alan adapted that concept. Alan
+
+672
+00:24:28,925 --> 00:24:33,106
+wrote the It Made to Run in the Asylum.
+
+673
+00:24:31,227 --> 00:24:35,067
+Alan is the godfather of interaction
+
+674
+00:24:33,106 --> 00:24:37,146
+design. He's older. He's retired now.
+
+675
+00:24:35,067 --> 00:24:39,787
+When I drive through Petaluma, I visit
+
+676
+00:24:37,146 --> 00:24:41,426
+uh Alan's house at the Monkey Ranch.
+
+677
+00:24:39,787 --> 00:24:43,866
+That's what he called the ranch property
+
+678
+00:24:41,426 --> 00:24:45,706
+out there. Uh Alan is great. And an old
+
+679
+00:24:43,866 --> 00:24:48,146
+Alan Cooper metaphor is dancing
+
+680
+00:24:45,707 --> 00:24:50,547
+bearware. Uh we built a lot of software
+
+681
+00:24:48,146 --> 00:24:52,586
+that is dancing bearware, and it's it's
+
+682
+00:24:50,547 --> 00:24:53,947
+the old idea of a a dancing bear because
+
+683
+00:24:52,586 --> 00:24:56,787
+when you go to a circus and you see a
+
+684
+00:24:53,946 --> 00:24:58,546
+dancing bear, you are shocked and and
+
+685
+00:24:56,787 --> 00:25:01,747
+that's incredible to see that bear
+
+686
+00:24:58,547 --> 00:25:03,987
+dancing. Now, you know that bear is not
+
+687
+00:25:01,747 --> 00:25:05,507
+a good dancer. And you don't say, I love
+
+688
+00:25:03,987 --> 00:25:08,907
+the way that bear dance. You're just
+
+689
+00:25:05,507 --> 00:25:11,907
+shocked that it can and does. And when I
+
+690
+00:25:08,906 --> 00:25:13,586
+see people vibe coding, I don't see them
+
+691
+00:25:11,906 --> 00:25:14,626
+being excited because that's really good
+
+692
+00:25:13,586 --> 00:25:17,706
+software.
+
+693
+00:25:14,626 --> 00:25:20,307
+I see them being excited because that's
+
+694
+00:25:17,707 --> 00:25:21,907
+dancing bearware. I was shocked that I
+
+695
+00:25:20,307 --> 00:25:23,747
+could give it just a little bit of
+
+696
+00:25:21,906 --> 00:25:26,547
+instruction, a little bit of guidance,
+
+697
+00:25:23,747 --> 00:25:30,067
+and there it is, and it's working.
+
+698
+00:25:26,547 --> 00:25:32,747
+And they are ready to ship it right away
+
+699
+00:25:30,067 --> 00:25:35,027
+without having any evidence that it's
+
+700
+00:25:32,747 --> 00:25:36,067
+good or solves a problem or that people
+
+701
+00:25:35,027 --> 00:25:38,187
+want it.
+
+702
+00:25:36,067 --> 00:25:39,707
+Uh even sometimes without really using
+
+703
+00:25:38,186 --> 00:25:41,106
+it themselves, and most of the product
+
+704
+00:25:39,707 --> 00:25:43,427
+people or most of the people I see
+
+705
+00:25:41,106 --> 00:25:45,346
+building with AI are building things
+
+706
+00:25:43,426 --> 00:25:47,706
+they wouldn't use themselves, that they
+
+707
+00:25:45,346 --> 00:25:50,547
+don't I'm going to put a star by that.
+
+708
+00:25:47,707 --> 00:25:53,307
+We have to come back to that. Uh they're
+
+709
+00:25:50,547 --> 00:25:55,427
+they're building things in response to
+
+710
+00:25:53,307 --> 00:25:57,586
+what customers have asked for, and they
+
+711
+00:25:55,426 --> 00:25:58,807
+add the thing, but they don't really
+
+712
+00:25:57,586 --> 00:26:00,527
+have their customers problems. They
+
+713
+00:25:58,807 --> 00:26:03,807
+don't really solve the problem or it's
+
+714
+00:26:00,527 --> 00:26:06,447
+really usable. What I worry about is AI
+
+715
+00:26:03,807 --> 00:26:08,166
+allows us to do dumb things faster.
+
+716
+00:26:06,446 --> 00:26:09,806
+>> That hit hard, the uh the dancing bear
+
+717
+00:26:08,166 --> 00:26:11,446
+metaphor. I see that all the time.
+
+718
+00:26:09,807 --> 00:26:13,606
+Everyone's so excited to show you like,
+
+719
+00:26:11,446 --> 00:26:14,246
+look at this thing I built and like, who
+
+720
+00:26:13,606 --> 00:26:16,767
+who needs [laughter] this?
+
+721
+00:26:14,247 --> 00:26:18,606
+>> I know. I had a good friend who walked
+
+722
+00:26:16,767 --> 00:26:21,707
+me through all the cool applications
+
+723
+00:26:18,606 --> 00:26:22,846
+he's vibe coded he's made with AI.
+
+724
+00:26:21,707 --> 00:26:27,207
+And I'm looking at this, I'm going,
+
+725
+00:26:22,846 --> 00:26:28,966
+yeah. Okay.
+
+726
+00:26:27,207 --> 00:26:31,389
+>> Yeah. And there's also this uh I had a
+
+727
+00:26:28,967 --> 00:26:33,349
+recent guest, he called it AI mania.
+
+728
+00:26:31,388 --> 00:26:35,428
+This idea that because you can do so
+
+729
+00:26:33,348 --> 00:26:37,269
+much, you're just like obsessed with
+
+730
+00:26:35,429 --> 00:26:38,669
+continuing to build and iterate, and you
+
+731
+00:26:37,269 --> 00:26:40,269
+never want to stop. You just have more
+
+732
+00:26:38,669 --> 00:26:41,509
+ideas that make it better, but nobody
+
+733
+00:26:40,269 --> 00:26:43,108
+really needs this thing.
+
+734
+00:26:41,509 --> 00:26:46,548
+You're just stuck.
+
+735
+00:26:43,108 --> 00:26:51,108
+>> That's what I did with this freaking
+
+736
+00:26:46,548 --> 00:26:52,949
+story mapping plugin. I just kept uh
+
+737
+00:26:51,108 --> 00:26:55,148
+just kept I could do this and do that. I
+
+738
+00:26:52,949 --> 00:26:56,469
+kept working on it. I kept I'd use it
+
+739
+00:26:55,148 --> 00:26:57,788
+work with it. I'd sit with somebody and
+
+740
+00:26:56,469 --> 00:26:59,068
+we'd go through it together and go, oh,
+
+741
+00:26:57,788 --> 00:27:01,108
+that's got to change and that's got to
+
+742
+00:26:59,068 --> 00:27:02,348
+change. And it just so fast to say,
+
+743
+00:27:01,108 --> 00:27:04,428
+change this little thing, this little
+
+744
+00:27:02,348 --> 00:27:04,848
+thing, cut a new release and get it out
+
+745
+00:27:04,429 --> 00:27:07,048
+there.
+
+746
+00:27:04,848 --> 00:27:07,208
+>> Jeff Patton had AI mania. Who would have
+
+747
+00:27:07,048 --> 00:27:08,408
+guessed?
+
+748
+00:27:07,209 --> 00:27:10,409
+>> I know.
+
+749
+00:27:08,409 --> 00:27:12,528
+>> So to bring this back to product, what
+
+750
+00:27:10,409 --> 00:27:14,649
+are some of the attributes of of a
+
+751
+00:27:12,528 --> 00:27:17,009
+strong product person? What do you look
+
+752
+00:27:14,648 --> 00:27:18,848
+for when you try to help teams find
+
+753
+00:27:17,009 --> 00:27:22,048
+people that will succeed?
+
+754
+00:27:18,848 --> 00:27:25,249
+>> I live in Utah right now and and south
+
+755
+00:27:22,048 --> 00:27:28,568
+of there's lots of mountains out that
+
+756
+00:27:25,249 --> 00:27:31,649
+window. Lots of ski resorts here. And if
+
+757
+00:27:28,568 --> 00:27:33,608
+I was a ski instructor, uh for all the
+
+758
+00:27:31,648 --> 00:27:36,608
+people who know how to ski, I would be
+
+759
+00:27:33,608 --> 00:27:40,528
+teaching people how uh to do the snow
+
+760
+00:27:36,608 --> 00:27:43,728
+plow and ski down the bunny hill. I help
+
+761
+00:27:40,528 --> 00:27:47,449
+people uh ski on those uh green circle
+
+762
+00:27:43,729 --> 00:27:50,848
+runs, but when they move up to blue
+
+763
+00:27:47,449 --> 00:27:53,068
+squares and black diamonds, I don't know
+
+764
+00:27:50,848 --> 00:27:56,028
+how much help I am.
+
+765
+00:27:53,068 --> 00:27:57,588
+Uh so your question is, you know, how
+
+766
+00:27:56,028 --> 00:28:01,588
+what do I look for in a good product
+
+767
+00:27:57,588 --> 00:28:03,788
+person? Um and I've been terrible at
+
+768
+00:28:01,588 --> 00:28:05,708
+hiring people. I've made a lot of bad
+
+769
+00:28:03,788 --> 00:28:08,148
+judgments and I've helped organizations
+
+770
+00:28:05,709 --> 00:28:10,629
+hire a head of product or hire new
+
+771
+00:28:08,148 --> 00:28:13,428
+product managers and been I'm in real
+
+772
+00:28:10,628 --> 00:28:15,068
+life, I was completely wrong about how I
+
+773
+00:28:13,429 --> 00:28:17,749
+judged that person.
+
+774
+00:28:15,068 --> 00:28:19,668
+What I look for, and take it for what
+
+775
+00:28:17,749 --> 00:28:25,629
+it's worth because I don't know if I buy
+
+776
+00:28:19,669 --> 00:28:28,109
+it, I look for someone who is strong,
+
+777
+00:28:25,628 --> 00:28:30,748
+really cares about what they're doing,
+
+778
+00:28:28,108 --> 00:28:33,028
+really cares about doing making
+
+779
+00:28:30,749 --> 00:28:34,250
+something that's valuable to them.
+
+780
+00:28:33,028 --> 00:28:36,049
+Does really care about their
+
+781
+00:28:34,250 --> 00:28:37,890
+organization and their organization
+
+782
+00:28:36,049 --> 00:28:39,690
+being successful and understands that
+
+783
+00:28:37,890 --> 00:28:42,290
+tradeoff. You can't make everybody
+
+784
+00:28:39,690 --> 00:28:43,769
+happy. Uh you have to make people happy
+
+785
+00:28:42,289 --> 00:28:46,690
+that will ultimately benefit your
+
+786
+00:28:43,769 --> 00:28:49,569
+organization. And somebody who can
+
+787
+00:28:46,690 --> 00:28:52,529
+motivate others. A product manager is a
+
+788
+00:28:49,569 --> 00:28:54,609
+leader without Nobody in a product team
+
+789
+00:28:52,529 --> 00:28:56,529
+reports to the product manager, but they
+
+790
+00:28:54,609 --> 00:28:58,529
+have to they're left with leading those
+
+791
+00:28:56,529 --> 00:29:01,930
+people. They're left with getting people
+
+792
+00:28:58,529 --> 00:29:04,730
+inspired and aligned. A product manager
+
+793
+00:29:01,930 --> 00:29:06,730
+is a fabulous collaborator because the
+
+794
+00:29:04,730 --> 00:29:09,250
+one thing I learned uh, you know,
+
+795
+00:29:06,730 --> 00:29:10,710
+post-agile world and pre-agile, I
+
+796
+00:29:09,250 --> 00:29:12,430
+thought I'm super smart. I can do
+
+797
+00:29:10,710 --> 00:29:13,910
+everything by myself. In a post-agile
+
+798
+00:29:12,430 --> 00:29:15,950
+world, I actually learned how to rely on
+
+799
+00:29:13,910 --> 00:29:18,269
+a team and realize what they could do
+
+800
+00:29:15,950 --> 00:29:21,230
+for me. And I realized I sucked in the
+
+801
+00:29:18,269 --> 00:29:22,750
+1990s and now I'm better uh because I
+
+802
+00:29:21,230 --> 00:29:24,589
+know how to leverage and collaborate
+
+803
+00:29:22,750 --> 00:29:27,630
+with other people. So I look for
+
+804
+00:29:24,589 --> 00:29:30,470
+somebody who really can lead. Someone
+
+805
+00:29:27,630 --> 00:29:32,310
+who is uh can really collaborate and
+
+806
+00:29:30,470 --> 00:29:34,670
+inspire others and work well with
+
+807
+00:29:32,309 --> 00:29:36,750
+others. Someone who really cares about
+
+808
+00:29:34,670 --> 00:29:39,750
+what they're doing and someone who
+
+809
+00:29:36,750 --> 00:29:41,190
+really cares about uh making their
+
+810
+00:29:39,750 --> 00:29:44,990
+business successful.
+
+811
+00:29:41,190 --> 00:29:47,549
+Now, if they have all those motivations,
+
+812
+00:29:44,990 --> 00:29:49,750
+they will figure out the technology.
+
+813
+00:29:47,549 --> 00:29:51,230
+They will figure out the tools. And if
+
+814
+00:29:49,750 --> 00:29:52,549
+they really have those motivations, if
+
+815
+00:29:51,230 --> 00:29:55,950
+they really care if they're doing a good
+
+816
+00:29:52,549 --> 00:29:59,230
+job, they will figure out what they need
+
+817
+00:29:55,950 --> 00:30:00,750
+to do to stay ahead or to stay current
+
+818
+00:29:59,230 --> 00:30:03,509
+because they will find that they will
+
+819
+00:30:00,750 --> 00:30:05,430
+slip behind and not help anybody if
+
+820
+00:30:03,509 --> 00:30:07,910
+they're not on top of technology. So no,
+
+821
+00:30:05,430 --> 00:30:12,630
+I don't look for the tech skills. I look
+
+822
+00:30:07,910 --> 00:30:14,830
+for the the motivations that that
+
+823
+00:30:12,630 --> 00:30:16,670
+motivate them getting those tech skills.
+
+824
+00:30:14,829 --> 00:30:18,629
+And maybe a little bit of evidence that
+
+825
+00:30:16,670 --> 00:30:20,390
+uh they've been motivated in the past to
+
+826
+00:30:18,630 --> 00:30:21,330
+actually did upskill, to actually did
+
+827
+00:30:20,390 --> 00:30:24,090
+learn.
+
+828
+00:30:21,329 --> 00:30:25,929
+But nobody's ever current for long.
+
+829
+00:30:24,089 --> 00:30:27,490
+Things change fast.
+
+830
+00:30:25,930 --> 00:30:28,810
+>> That's an awesome answer. Essentially,
+
+831
+00:30:27,490 --> 00:30:31,569
+so I wrote some notes as you were
+
+832
+00:30:28,809 --> 00:30:33,049
+talking. Uh they really care about the
+
+833
+00:30:31,569 --> 00:30:34,970
+product. They really they're body in
+
+834
+00:30:33,049 --> 00:30:37,290
+into what they're doing. They can lead,
+
+835
+00:30:34,970 --> 00:30:38,572
+they can collaborate, they can inspire.
+
+836
+00:30:37,290 --> 00:30:39,811
+They really care about the success of
+
+837
+00:30:38,571 --> 00:30:40,850
+the business.
+
+838
+00:30:39,811 --> 00:30:41,211
+>> Yeah.
+
+839
+00:30:40,851 --> 00:30:42,251
+>> Awesome.
+
+840
+00:30:41,211 --> 00:30:43,610
+>> And that's
+
+841
+00:30:42,250 --> 00:30:44,131
+>> Because they can figure things out if
+
+842
+00:30:43,611 --> 00:30:46,771
+they have those attributes.
+
+843
+00:30:44,131 --> 00:30:48,332
+>> So one of the things, let me give you a
+
+844
+00:30:46,770 --> 00:30:50,890
+side thing. You ever heard of something
+
+845
+00:30:48,332 --> 00:30:52,972
+called the Maker's Manifesto before?
+
+846
+00:30:50,891 --> 00:30:53,572
+>> I think so, but I forget what it is
+
+847
+00:30:52,971 --> 00:30:55,850
+exactly.
+
+848
+00:30:53,571 --> 00:30:57,971
+>> There's a lady named Faith that pulled a
+
+849
+00:30:55,851 --> 00:31:00,251
+whole bunch of people together and it's
+
+850
+00:30:57,971 --> 00:31:02,451
+a little bit of a response to the Agile
+
+851
+00:31:00,250 --> 00:31:06,651
+Manifesto. And if you look it up, it
+
+852
+00:31:02,451 --> 00:31:09,891
+says a lot of nice things. And uh that
+
+853
+00:31:06,651 --> 00:31:12,092
+that uh super cool dude, Martin Erikson
+
+854
+00:31:09,891 --> 00:31:13,351
+was one of the people that helped write
+
+855
+00:31:12,092 --> 00:31:14,592
+it. And then there's a lot of other
+
+856
+00:31:13,351 --> 00:31:16,712
+people there, but I think you might know
+
+857
+00:31:14,592 --> 00:31:18,791
+Martin from Mind the Product. And that's
+
+858
+00:31:16,711 --> 00:31:21,510
+a lot of important people that did this.
+
+859
+00:31:18,790 --> 00:31:23,711
+And they're trying to keep a focus on
+
+860
+00:31:21,510 --> 00:31:24,911
+the consequences about building things
+
+861
+00:31:23,711 --> 00:31:27,311
+that matter.
+
+862
+00:31:24,911 --> 00:31:29,750
+Uh but in after getting drawn a little
+
+863
+00:31:27,311 --> 00:31:32,471
+bit into it, my first reaction to it
+
+864
+00:31:29,750 --> 00:31:36,510
+was, this is all great, but what you're
+
+865
+00:31:32,471 --> 00:31:37,432
+missing is the the real product tension
+
+866
+00:31:36,510 --> 00:31:39,790
+here.
+
+867
+00:31:37,432 --> 00:31:41,230
+Yes, we care about what we build. Yes,
+
+868
+00:31:39,790 --> 00:31:44,110
+we care about building things that
+
+869
+00:31:41,230 --> 00:31:46,711
+matter. Yes, we care about uh
+
+870
+00:31:44,111 --> 00:31:48,671
+foundational principles behind things.
+
+871
+00:31:46,711 --> 00:31:51,711
+There's an Eric Reese's new book about
+
+872
+00:31:48,671 --> 00:31:53,911
+uh uh about the mission and
+
+873
+00:31:51,711 --> 00:31:54,471
+organizations that fall. You got that
+
+874
+00:31:53,911 --> 00:31:55,750
+you're looking back.
+
+875
+00:31:54,471 --> 00:31:56,391
+>> I have it behind me, yeah, the purple
+
+876
+00:31:55,750 --> 00:31:58,311
+book. [laughter]
+
+877
+00:31:56,391 --> 00:31:59,671
+>> Yeah. The organizations that fall off
+
+878
+00:31:58,311 --> 00:32:01,510
+their mission and forget, no
+
+879
+00:31:59,671 --> 00:32:03,312
+organization has a mission to make more
+
+880
+00:32:01,510 --> 00:32:05,311
+money than all their competitors. Their
+
+881
+00:32:03,311 --> 00:32:06,670
+missions are to actually help the world
+
+882
+00:32:05,311 --> 00:32:09,351
+and do those things. And yes, the
+
+883
+00:32:06,671 --> 00:32:12,391
+Maker's Manifesto does this, but the big
+
+884
+00:32:09,352 --> 00:32:14,832
+problem we have is this tension behind
+
+885
+00:32:12,391 --> 00:32:17,031
+doing this, but still earning enough
+
+886
+00:32:14,832 --> 00:32:18,911
+money to sustain your organization and
+
+887
+00:32:17,030 --> 00:32:22,510
+keep doing it.
+
+888
+00:32:18,911 --> 00:32:24,391
+Uh and understanding that we can't help
+
+889
+00:32:22,510 --> 00:32:27,790
+everybody. We can't always make a
+
+890
+00:32:24,391 --> 00:32:30,592
+difference for people. Uh even
+
+891
+00:32:27,790 --> 00:32:32,630
+nonprofits have to demonstrate they're
+
+892
+00:32:30,592 --> 00:32:34,751
+making a difference for people so that
+
+893
+00:32:32,631 --> 00:32:37,192
+people will get behind them and donate
+
+894
+00:32:34,750 --> 00:32:40,772
+money and donate support.
+
+895
+00:32:37,192 --> 00:32:43,212
+But if you're not in company uh that
+
+896
+00:32:40,772 --> 00:32:45,052
+uh where customers are donating money to
+
+897
+00:32:43,212 --> 00:32:48,452
+support you, you've got to make money.
+
+898
+00:32:45,053 --> 00:32:51,533
+You've got to earn money. So what's the
+
+899
+00:32:48,452 --> 00:32:52,333
+the tough thing is understanding that
+
+900
+00:32:51,532 --> 00:32:53,892
+balance.
+
+901
+00:32:52,333 --> 00:32:55,133
+I think I'm repeating myself here, but
+
+902
+00:32:53,893 --> 00:32:57,492
+the tough thing is understanding that
+
+903
+00:32:55,133 --> 00:32:59,972
+balance between making things that are
+
+904
+00:32:57,492 --> 00:33:03,173
+really useful, but still making things
+
+905
+00:32:59,972 --> 00:33:05,012
+that to sustain an organization.
+
+906
+00:33:03,173 --> 00:33:05,452
+>> Tradeoffs.
+
+907
+00:33:05,012 --> 00:33:06,653
+What do you know?
+
+908
+00:33:05,452 --> 00:33:09,572
+>> Yes.
+
+909
+00:33:06,653 --> 00:33:11,653
+>> This season's supporting sponsor is DX.
+
+910
+00:33:09,573 --> 00:33:14,093
+Now that everybody at your company is
+
+911
+00:33:11,653 --> 00:33:16,293
+finally using AI, the question that
+
+912
+00:33:14,093 --> 00:33:19,493
+engineering leaders face is no longer
+
+913
+00:33:16,292 --> 00:33:21,572
+are we using AI, but is it paying off?
+
+914
+00:33:19,492 --> 00:33:24,092
+With DX, you can measure and benchmark
+
+915
+00:33:21,573 --> 00:33:26,733
+the impact of AI adoption across your
+
+916
+00:33:24,093 --> 00:33:28,932
+full product lifecycle. DX shows you
+
+917
+00:33:26,732 --> 00:33:30,893
+where AI is helping developers and where
+
+918
+00:33:28,932 --> 00:33:32,837
+it's creating new bottlenecks. You can
+
+919
+00:33:30,893 --> 00:33:35,293
+also use it to evaluate AI vendors,
+
+920
+00:33:32,837 --> 00:33:38,332
+[music] monitor costs and licenses, and
+
+921
+00:33:35,292 --> 00:33:40,092
+see exactly what's limiting your agents.
+
+922
+00:33:38,333 --> 00:33:43,293
+That's why hundreds of enterprises,
+
+923
+00:33:40,093 --> 00:33:46,173
+including Snowflake, Sony, and BNY, use
+
+924
+00:33:43,292 --> 00:33:47,912
+the DX platform to measure AI's impact
+
+925
+00:33:46,173 --> 00:33:51,413
+on developer productivity.
+
+926
+00:33:47,913 --> 00:33:51,413
+Visit getdx.com/lenny
+
+927
+00:33:51,532 --> 00:33:56,692
+to get a demo of DX. That's
+
+928
+00:33:53,692 --> 00:33:56,692
+getdx.com/lenny.
+
+929
+00:33:57,452 --> 00:34:02,613
+Okay, I want to talk about something a
+
+930
+00:33:58,893 --> 00:34:04,252
+little different. You've been uh harping
+
+931
+00:34:02,613 --> 00:34:07,133
+agile for a long time, since the
+
+932
+00:34:04,252 --> 00:34:08,793
+beginning. It's like very clear, agile
+
+933
+00:34:07,133 --> 00:34:09,632
+good, waterfall bad.
+
+934
+00:34:08,793 --> 00:34:12,193
+Interestingly
+
+935
+00:34:09,632 --> 00:34:14,352
+>> Yeah, is it? Well, let's talk about it.
+
+936
+00:34:12,193 --> 00:34:16,068
+Go ahead. Ask it. I'll let you I won't
+
+937
+00:34:14,353 --> 00:34:17,113
+interrupt you asking the question.
+
+938
+00:34:16,068 --> 00:34:18,513
+[laughter]
+
+939
+00:34:17,112 --> 00:34:19,832
+>> No, so there's um there's this guy,
+
+940
+00:34:18,512 --> 00:34:21,072
+Gerge, who tweeted this really
+
+941
+00:34:19,833 --> 00:34:22,153
+interesting thought nugget that I wanted
+
+942
+00:34:21,072 --> 00:34:24,432
+to get your take on.
+
+943
+00:34:22,152 --> 00:34:26,951
+Um so now that it so historically, it's
+
+944
+00:34:24,432 --> 00:34:29,273
+been very expensive to build and code,
+
+945
+00:34:26,952 --> 00:34:31,793
+and the work of a product team has been
+
+946
+00:34:29,273 --> 00:34:33,033
+de-risk the building because that is
+
+947
+00:34:31,793 --> 00:34:35,231
+very expensive. Let's spend a lot of
+
+948
+00:34:33,032 --> 00:34:37,353
+time uh making sure we're building as
+
+949
+00:34:35,231 --> 00:34:40,192
+little as possible that won't work.
+
+950
+00:34:37,353 --> 00:34:42,153
+Interestingly, now that building is so
+
+951
+00:34:40,193 --> 00:34:43,634
+easy and people build the wrong thing so
+
+952
+00:34:42,152 --> 00:34:44,833
+quickly, and then they kind of iterate
+
+953
+00:34:43,634 --> 00:34:48,474
+off the wrong thing and they're building
+
+954
+00:34:44,833 --> 00:34:51,153
+a thousand prototypes. Uh is the
+
+955
+00:34:48,474 --> 00:34:53,594
+calculus of of waterfall versus agile
+
+956
+00:34:51,153 --> 00:34:55,153
+maybe has shifted because the coding is
+
+957
+00:34:53,594 --> 00:34:57,273
+now the easiest part versus the most
+
+958
+00:34:55,153 --> 00:34:58,673
+expensive part. And there's a case to be
+
+959
+00:34:57,273 --> 00:35:01,233
+made that maybe we should be spending
+
+960
+00:34:58,673 --> 00:35:02,353
+more time upfront thinking and planning
+
+961
+00:35:01,233 --> 00:35:04,793
+and making sure we're heading in the
+
+962
+00:35:02,353 --> 00:35:06,673
+right direction, aka waterfall.
+
+963
+00:35:04,793 --> 00:35:08,833
+>> First off, I'm sitting here in Salt Lake
+
+964
+00:35:06,673 --> 00:35:12,313
+City, Utah. Uh you know that the birth
+
+965
+00:35:08,833 --> 00:35:16,393
+place of agile development is is Utah.
+
+966
+00:35:12,313 --> 00:35:20,074
+Uh the the the the the manifesto was
+
+967
+00:35:16,393 --> 00:35:22,873
+written at a a ski resort uh 20 minutes
+
+968
+00:35:20,074 --> 00:35:26,153
+from here uh because the the people that
+
+969
+00:35:22,873 --> 00:35:27,793
+were holding the the lightweight process
+
+970
+00:35:26,153 --> 00:35:31,153
+or
+
+971
+00:35:27,793 --> 00:35:32,873
+routine workshop chose to hold it in uh
+
+972
+00:35:31,153 --> 00:35:36,213
+well at a ski resort just outside of
+
+973
+00:35:32,873 --> 00:35:38,033
+Salt Lake uh that year in 2001.
+
+974
+00:35:36,213 --> 00:35:40,193
+Now, I live here. I've known those
+
+975
+00:35:38,034 --> 00:35:42,233
+people. I've met every all 17 of the
+
+976
+00:35:40,193 --> 00:35:45,393
+people that were there at the time. I've
+
+977
+00:35:42,233 --> 00:35:48,074
+worked with many of them and I know that
+
+978
+00:35:45,393 --> 00:35:50,553
+what people call agile today isn't what
+
+979
+00:35:48,074 --> 00:35:52,273
+those people meant in 2001.
+
+980
+00:35:50,554 --> 00:35:55,114
+What they were talking about were those
+
+981
+00:35:52,273 --> 00:35:56,713
+foundational values and principles of uh
+
+982
+00:35:55,114 --> 00:35:57,874
+doing things. And the other thing you
+
+983
+00:35:56,713 --> 00:36:00,433
+should know about the people who wrote
+
+984
+00:35:57,873 --> 00:36:02,553
+the agile manifesto is of those 17
+
+985
+00:36:00,434 --> 00:36:03,914
+people, I believe uh somebody check my
+
+986
+00:36:02,554 --> 00:36:07,834
+math on this, 15 of them were
+
+987
+00:36:03,914 --> 00:36:09,954
+consultants, which means that
+
+988
+00:36:07,833 --> 00:36:11,953
+their job was to make their clients
+
+989
+00:36:09,954 --> 00:36:14,514
+happy, not build successful products.
+
+990
+00:36:11,954 --> 00:36:17,834
+Their product was consulting. And the
+
+991
+00:36:14,514 --> 00:36:20,434
+agile manifesto is built around building
+
+992
+00:36:17,833 --> 00:36:21,594
+things fast, not building valuable
+
+993
+00:36:20,434 --> 00:36:23,714
+things. That's what the Maker's
+
+994
+00:36:21,594 --> 00:36:25,213
+Manifesto corrects, is focusing on the
+
+995
+00:36:23,713 --> 00:36:28,913
+value of what they build.
+
+996
+00:36:25,213 --> 00:36:32,673
+Uh and back in the 1990s and early
+
+997
+00:36:28,914 --> 00:36:35,354
+2000s, building good things fast took
+
+998
+00:36:32,673 --> 00:36:36,793
+big teams of people. And so there's a
+
+999
+00:36:35,353 --> 00:36:39,593
+lot in the agile manifesto about
+
+1000
+00:36:36,793 --> 00:36:43,433
+collaborating. Uh uh but the basic
+
+1001
+00:36:39,594 --> 00:36:45,316
+foundation of agile is don't build big
+
+1002
+00:36:43,434 --> 00:36:47,036
+giant things that take forever. build a
+
+1003
+00:36:45,315 --> 00:36:50,515
+little bit and start to learn from what
+
+1004
+00:36:47,036 --> 00:36:52,755
+you built. 20 Scrum has sprints and XP
+
+1005
+00:36:50,516 --> 00:36:53,715
+had iterations and we look for constant
+
+1006
+00:36:52,755 --> 00:36:57,915
+feedback.
+
+1007
+00:36:53,715 --> 00:37:00,235
+Now, uh yes, I I started with uh in 2000
+
+1008
+00:36:57,916 --> 00:37:01,635
+I worked for a startup company. Uh I
+
+1009
+00:37:00,235 --> 00:37:03,235
+quit my job and worked for a startup
+
+1010
+00:37:01,635 --> 00:37:05,395
+company that was trying this new process
+
+1011
+00:37:03,235 --> 00:37:07,516
+called extreme programming.
+
+1012
+00:37:05,394 --> 00:37:10,556
+Uh while I was there, the term agile was
+
+1013
+00:37:07,516 --> 00:37:13,394
+coined. I found out I was using an agile
+
+1014
+00:37:10,556 --> 00:37:15,235
+process because of XP. Uh my job title
+
+1015
+00:37:13,394 --> 00:37:17,235
+at that company was product manager, so
+
+1016
+00:37:15,235 --> 00:37:19,755
+I came into agile from a product
+
+1017
+00:37:17,235 --> 00:37:22,835
+perspective. Yay me. Uh the company was
+
+1018
+00:37:19,755 --> 00:37:25,195
+a startup, it imploded and I left and
+
+1019
+00:37:22,835 --> 00:37:27,435
+went back to the the company I worked
+
+1020
+00:37:25,195 --> 00:37:28,996
+for in Salt Lake City. So I I got a very
+
+1021
+00:37:27,436 --> 00:37:31,436
+early dose of this.
+
+1022
+00:37:28,996 --> 00:37:33,076
+21st century agile, well, I guess it was
+
+1023
+00:37:31,436 --> 00:37:36,276
+21st century from the beginning, but
+
+1024
+00:37:33,076 --> 00:37:38,594
+what people call agile today is
+
+1025
+00:37:36,275 --> 00:37:40,475
+following a process and focusing on
+
+1026
+00:37:38,594 --> 00:37:43,155
+development, but the foundational
+
+1027
+00:37:40,476 --> 00:37:45,394
+principles behind it are still good.
+
+1028
+00:37:43,155 --> 00:37:46,594
+But the foundational principles of agile
+
+1029
+00:37:45,394 --> 00:37:49,195
+development are a lot about
+
+1030
+00:37:46,594 --> 00:37:51,355
+collaboration, a lot about getting uh
+
+1031
+00:37:49,195 --> 00:37:52,956
+learning from what you do, improving the
+
+1032
+00:37:51,355 --> 00:37:54,836
+way you work, improving the product
+
+1033
+00:37:52,956 --> 00:37:56,956
+you're working on, but not an awful lot
+
+1034
+00:37:54,835 --> 00:37:57,915
+about the outcome or the value of what
+
+1035
+00:37:56,956 --> 00:37:59,195
+you build.
+
+1036
+00:37:57,916 --> 00:38:01,676
+What the people behind the makers
+
+1037
+00:37:59,195 --> 00:38:03,435
+manifesto are doing are and I'm probably
+
+1038
+00:38:01,675 --> 00:38:04,875
+going to
+
+1039
+00:38:03,436 --> 00:38:06,716
+say something incorrect about those
+
+1040
+00:38:04,875 --> 00:38:07,894
+folks because I'm just starting to to
+
+1041
+00:38:06,715 --> 00:38:08,855
+learn and understand what they are.
+
+1042
+00:38:07,894 --> 00:38:12,456
+They're going to move the focus to
+
+1043
+00:38:08,855 --> 00:38:14,655
+value. Um we still need those
+
+1044
+00:38:12,456 --> 00:38:16,936
+foundational principles, but you don't
+
+1045
+00:38:14,655 --> 00:38:21,775
+need a two-week sprint and story cards
+
+1046
+00:38:16,936 --> 00:38:23,316
+and story points uh and uh a
+
+1047
+00:38:21,775 --> 00:38:25,415
+a a
+
+1048
+00:38:23,315 --> 00:38:28,695
+a share out or a review at the end of
+
+1049
+00:38:25,416 --> 00:38:31,894
+every two weeks and no, that's none of
+
+1050
+00:38:28,695 --> 00:38:33,855
+that is agile. The agile stuff is the
+
+1051
+00:38:31,894 --> 00:38:35,894
+foundation. So yes, you still need that
+
+1052
+00:38:33,855 --> 00:38:37,135
+foundation uh and
+
+1053
+00:38:35,894 --> 00:38:40,335
+uh
+
+1054
+00:38:37,135 --> 00:38:42,296
+and the agile manifesto was written not
+
+1055
+00:38:40,335 --> 00:38:43,775
+because it was a new thing, it was
+
+1056
+00:38:42,295 --> 00:38:45,695
+written to characterize what smart
+
+1057
+00:38:43,775 --> 00:38:49,556
+people were already doing and had been
+
+1058
+00:38:45,695 --> 00:38:52,116
+doing the previous 20, 30 plus years.
+
+1059
+00:38:49,556 --> 00:38:53,756
+But what Agile didn't focus on out of
+
+1060
+00:38:52,117 --> 00:38:56,557
+the chute, I have been an Agile
+
+1061
+00:38:53,757 --> 00:38:57,637
+proponent and an opponent ever since the
+
+1062
+00:38:56,556 --> 00:39:00,116
+beginning.
+
+1063
+00:38:57,637 --> 00:39:01,876
+Uh is all this stuff is foundational,
+
+1064
+00:39:00,117 --> 00:39:03,597
+it's important, but what's really
+
+1065
+00:39:01,876 --> 00:39:05,157
+important is that what we're building
+
+1066
+00:39:03,597 --> 00:39:07,517
+actually makes a difference. It actually
+
+1067
+00:39:05,157 --> 00:39:08,437
+matters, makes a uh and that's not baked
+
+1068
+00:39:07,516 --> 00:39:09,956
+into Agile.
+
+1069
+00:39:08,436 --> 00:39:11,356
+All right. What was the question that
+
+1070
+00:39:09,956 --> 00:39:13,916
+person asked? Do we still need this? Are
+
+1071
+00:39:11,356 --> 00:39:15,197
+we more agile? Are we less agile? Uh
+
+1072
+00:39:13,916 --> 00:39:17,516
+it's it's it feels like a little bit of
+
+1073
+00:39:15,197 --> 00:39:18,517
+the wrong a wrong question is my my real
+
+1074
+00:39:17,516 --> 00:39:20,516
+answer to this is do you really
+
+1075
+00:39:18,516 --> 00:39:21,427
+understand what Agile means?
+
+1076
+00:39:20,516 --> 00:39:23,529
+>> Yeah. No, it's like
+
+1077
+00:39:21,427 --> 00:39:25,632
+>> And sadly, I'm old enough I'm old enough
+
+1078
+00:39:23,530 --> 00:39:26,474
+to have been around there when it was
+
+1079
+00:39:25,632 --> 00:39:28,715
+being created.
+
+1080
+00:39:26,474 --> 00:39:30,959
+>> I think like the simple for there's like
+
+1081
+00:39:28,715 --> 00:39:33,130
+two versions of the question and uh the
+
+1082
+00:39:30,958 --> 00:39:35,373
+one is just like, should we be spending
+
+1083
+00:39:33,130 --> 00:39:37,266
+more time upfront planning uh because
+
+1084
+00:39:35,373 --> 00:39:38,836
+now that building is easy, has the
+
+1085
+00:39:37,266 --> 00:39:40,476
+calculus shifted?
+
+1086
+00:39:38,836 --> 00:39:42,556
+Uh and like the extreme version is,
+
+1087
+00:39:40,476 --> 00:39:45,516
+should we go back to waterfall now that
+
+1088
+00:39:42,556 --> 00:39:46,116
+now that the building is the cheap part?
+
+1089
+00:39:45,516 --> 00:39:46,676
+>> No.
+
+1090
+00:39:46,117 --> 00:39:49,037
+>> Shaking your head.
+
+1091
+00:39:46,677 --> 00:39:51,037
+>> No, you know, yeah. Okay. First of you
+
+1092
+00:39:49,036 --> 00:39:53,956
+should find a very old article I wrote a
+
+1093
+00:39:51,036 --> 00:39:55,756
+long time ago uh uh
+
+1094
+00:39:53,956 --> 00:39:56,717
+called kicking off the slow software
+
+1095
+00:39:55,757 --> 00:40:00,356
+movement.
+
+1096
+00:39:56,717 --> 00:40:01,757
+Uh I it was published in a magazine
+
+1097
+00:40:00,356 --> 00:40:02,956
+called Better Software or something like
+
+1098
+00:40:01,757 --> 00:40:04,916
+that a long time ago. I think I still
+
+1099
+00:40:02,956 --> 00:40:08,717
+have it. I might I might have to find a
+
+1100
+00:40:04,916 --> 00:40:10,797
+copy of it. And uh, the the company uh,
+
+1101
+00:40:08,717 --> 00:40:13,557
+and I, I wrote the article because my
+
+1102
+00:40:10,797 --> 00:40:14,876
+CEO at the time the the CEO that is now
+
+1103
+00:40:13,556 --> 00:40:16,036
+has hundreds of millions of dollars
+
+1104
+00:40:14,876 --> 00:40:17,836
+because he sold his company to
+
+1105
+00:40:16,036 --> 00:40:19,596
+Salesforce, uh, and he's still a good
+
+1106
+00:40:17,836 --> 00:40:21,597
+friend of mine, uh says, "I like the way
+
+1107
+00:40:19,597 --> 00:40:24,997
+you do things, Jeff." You know, you you
+
+1108
+00:40:21,597 --> 00:40:26,877
+are slow. You focus on understanding the
+
+1109
+00:40:24,996 --> 00:40:28,277
+problem you're solving first. Everybody
+
+1110
+00:40:26,876 --> 00:40:29,476
+else, you just tell give them a bunch of
+
+1111
+00:40:28,277 --> 00:40:31,277
+requirements and they just hit the
+
+1112
+00:40:29,476 --> 00:40:33,476
+keyboard and start slamming.
+
+1113
+00:40:31,277 --> 00:40:37,637
+Uh but you won start until you
+
+1114
+00:40:33,476 --> 00:40:41,196
+understand. Uh it's so I've always been
+
+1115
+00:40:37,637 --> 00:40:44,517
+slow, but waterfall doesn't mean take
+
+1116
+00:40:41,197 --> 00:40:45,916
+six to nine months to understand the
+
+1117
+00:40:44,516 --> 00:40:48,356
+the
+
+1118
+00:40:45,916 --> 00:40:52,817
+understand the problem.
+
+1119
+00:40:48,356 --> 00:40:56,018
+The term waterfall comes an old paper
+
+1120
+00:40:52,818 --> 00:40:57,778
+written by a guy named Winston Royce.
+
+1121
+00:40:56,018 --> 00:40:58,858
+And you should pull up the paper. I was
+
+1122
+00:40:57,777 --> 00:41:00,857
+going to pull it up and hold it in front
+
+1123
+00:40:58,858 --> 00:41:04,338
+of the camera so you could see it. It
+
+1124
+00:41:00,858 --> 00:41:06,258
+shows that waterfall diagram of a
+
+1125
+00:41:04,338 --> 00:41:07,818
+square, arrow down, square, square,
+
+1126
+00:41:06,257 --> 00:41:09,697
+square, square. And it's and it looks
+
+1127
+00:41:07,818 --> 00:41:12,498
+like a waterfall. It goes left to right
+
+1128
+00:41:09,697 --> 00:41:14,538
+or I'm doing this to the right if I uh
+
+1129
+00:41:12,498 --> 00:41:16,137
+depending on how you're how my camera
+
+1130
+00:41:14,538 --> 00:41:17,538
+shows this.
+
+1131
+00:41:16,137 --> 00:41:21,097
+First off, the paper was written long
+
+1132
+00:41:17,538 --> 00:41:23,418
+enough ago uh that there were, you know,
+
+1133
+00:41:21,097 --> 00:41:26,538
+you didn't couldn't create the the
+
+1134
+00:41:23,418 --> 00:41:29,077
+drawing for the waterfall uh without
+
+1135
+00:41:26,538 --> 00:41:30,637
+drawing them actual squares and and and
+
+1136
+00:41:29,077 --> 00:41:33,317
+that's this back when cut and paste
+
+1137
+00:41:30,637 --> 00:41:35,317
+actually meant cut and paste. And people
+
+1138
+00:41:33,318 --> 00:41:38,038
+paste on the board and the all the
+
+1139
+00:41:35,318 --> 00:41:39,918
+squares that combined all the steps uh
+
+1140
+00:41:38,038 --> 00:41:42,637
+were too wide to fit on a page, so they
+
+1141
+00:41:39,918 --> 00:41:43,758
+had to stagger them uh and put the
+
+1142
+00:41:42,637 --> 00:41:45,157
+things behind them. So you've seen a
+
+1143
+00:41:43,757 --> 00:41:47,557
+waterfall drawing. I think everybody
+
+1144
+00:41:45,157 --> 00:41:49,237
+here has. And then immediately
+
+1145
+00:41:47,557 --> 00:41:50,757
+underneath that figure, which is the on
+
+1146
+00:41:49,237 --> 00:41:52,437
+the second page of the paper, it says, I
+
+1147
+00:41:50,757 --> 00:41:54,917
+believe in this concept, but the
+
+1148
+00:41:52,438 --> 00:41:56,918
+application of but but
+
+1149
+00:41:54,918 --> 00:41:58,678
+what I've the application above is I'm
+
+1150
+00:41:56,918 --> 00:42:01,398
+going to paraphrase this incorrectly, is
+
+1151
+00:41:58,677 --> 00:42:03,357
+risky and invites failure. Then you flip
+
+1152
+00:42:01,398 --> 00:42:05,838
+the page and the next one shows feedback
+
+1153
+00:42:03,358 --> 00:42:07,878
+cycles between each stage.
+
+1154
+00:42:05,838 --> 00:42:09,918
+And then you flip it again and the next
+
+1155
+00:42:07,878 --> 00:42:12,478
+cycle shows a feedback cycle between
+
+1156
+00:42:09,918 --> 00:42:13,478
+release and requirements. So you release
+
+1157
+00:42:12,478 --> 00:42:14,838
+it and then you question the
+
+1158
+00:42:13,478 --> 00:42:16,844
+requirements and there's a cycle built
+
+1159
+00:42:14,838 --> 00:42:17,958
+into that. And uh then it
+
+1160
+00:42:16,844 --> 00:42:19,838
+[clears throat] says on the requirements
+
+1161
+00:42:17,958 --> 00:42:22,157
+thing, then it goes into some loops
+
+1162
+00:42:19,838 --> 00:42:24,278
+where we have to go and uh understand
+
+1163
+00:42:22,157 --> 00:42:26,757
+the the the customer's thing.
+
+1164
+00:42:24,277 --> 00:42:30,917
+Uh and by the time you get to the end of
+
+1165
+00:42:26,757 --> 00:42:36,077
+this old Winston Royce paper, uh it says
+
+1166
+00:42:30,918 --> 00:42:37,557
+big awful complex drawing uh that says
+
+1167
+00:42:36,077 --> 00:42:40,038
+this is
+
+1168
+00:42:37,557 --> 00:42:43,838
+this is the way things really work. And
+
+1169
+00:42:40,038 --> 00:42:45,438
+what he was saying way back then was we
+
+1170
+00:42:43,838 --> 00:42:46,878
+need feedback. We need to better
+
+1171
+00:42:45,438 --> 00:42:48,557
+understand what we're doing, why we're
+
+1172
+00:42:46,878 --> 00:42:51,638
+doing, and you don't understand whether
+
+1173
+00:42:48,557 --> 00:42:54,639
+you what you built works uh until you
+
+1174
+00:42:51,637 --> 00:42:56,119
+actually see it work. Uh and I think
+
+1175
+00:42:54,639 --> 00:42:57,279
+there's a heading in one of the sections
+
+1176
+00:42:56,119 --> 00:43:00,599
+that you need to build the system at
+
+1177
+00:42:57,280 --> 00:43:04,019
+least twice or build a system twice. Uh
+
+1178
+00:43:00,599 --> 00:43:06,360
+and so yes.
+
+1179
+00:43:04,019 --> 00:43:07,840
+I just got done with saying that people
+
+1180
+00:43:06,360 --> 00:43:10,720
+don't quite understand the foundation of
+
+1181
+00:43:07,840 --> 00:43:11,880
+agile. People, I spend used to spend a
+
+1182
+00:43:10,719 --> 00:43:13,079
+lot of time explaining why people don't
+
+1183
+00:43:11,880 --> 00:43:14,320
+even understand the foundation of
+
+1184
+00:43:13,079 --> 00:43:18,719
+waterfall.
+
+1185
+00:43:14,320 --> 00:43:20,840
+And the person who was Royce who was
+
+1186
+00:43:18,719 --> 00:43:22,439
+credited for creating it, not because he
+
+1187
+00:43:20,840 --> 00:43:23,360
+said the word waterfall, because he but
+
+1188
+00:43:22,440 --> 00:43:25,360
+because he drew something like a
+
+1189
+00:43:23,360 --> 00:43:28,400
+waterfall, spent most of his career and
+
+1190
+00:43:25,360 --> 00:43:30,920
+his son, Royce is now dead, but his son
+
+1191
+00:43:28,400 --> 00:43:33,039
+is still alive, still spends time trying
+
+1192
+00:43:30,920 --> 00:43:35,579
+to debunk this and saying, that's not
+
+1193
+00:43:33,039 --> 00:43:38,699
+what my dad meant.
+
+1194
+00:43:35,579 --> 00:43:40,619
+So waterfall never worked. And and the
+
+1195
+00:43:38,699 --> 00:43:42,699
+person who coined or the person who
+
+1196
+00:43:40,619 --> 00:43:44,539
+created the drawing that resulted in the
+
+1197
+00:43:42,699 --> 00:43:45,319
+term was trying to explain, it didn't
+
+1198
+00:43:44,539 --> 00:43:47,579
+work.
+
+1199
+00:43:45,320 --> 00:43:49,500
+>> What I'm hearing is waterfall is agile.
+
+1200
+00:43:47,579 --> 00:43:51,619
+Just blowing our minds here. It's all
+
+1201
+00:43:49,500 --> 00:43:53,619
+the same.
+
+1202
+00:43:51,619 --> 00:43:55,460
+>> There's a
+
+1203
+00:43:53,619 --> 00:43:56,980
+there's an old uh saying that if you
+
+1204
+00:43:55,460 --> 00:43:59,460
+tell somebody about a great idea and
+
+1205
+00:43:56,980 --> 00:44:01,340
+they say, wow, that's a great idea, it
+
+1206
+00:43:59,460 --> 00:44:03,220
+might be. But if you tell somebody about
+
+1207
+00:44:01,340 --> 00:44:05,100
+a great idea and they say, oh yeah, we
+
+1208
+00:44:03,219 --> 00:44:07,139
+kind of do something like that too and
+
+1209
+00:44:05,099 --> 00:44:10,539
+we call it this. It's not an idea, it's
+
+1210
+00:44:07,139 --> 00:44:15,219
+a pattern. And what we continuously do
+
+1211
+00:44:10,539 --> 00:44:17,500
+are reharvest patterns. And uh but
+
+1212
+00:44:15,219 --> 00:44:19,779
+here's the the trick here is the one who
+
+1213
+00:44:17,500 --> 00:44:23,719
+finds it, identifies it and names it
+
+1214
+00:44:19,780 --> 00:44:26,280
+first wins. That's how it works. And so
+
+1215
+00:44:23,719 --> 00:44:27,919
+yes, uh agile is just the naming of what
+
+1216
+00:44:26,280 --> 00:44:30,560
+smart people have been doing for a very
+
+1217
+00:44:27,920 --> 00:44:32,360
+long time. It just needed a handle we
+
+1218
+00:44:30,559 --> 00:44:35,239
+could grab it by.
+
+1219
+00:44:32,360 --> 00:44:37,240
+And to a degree, waterfall was a name of
+
+1220
+00:44:35,239 --> 00:44:39,159
+what people have been doing for a long
+
+1221
+00:44:37,239 --> 00:44:41,479
+time and we just needed a handle to grab
+
+1222
+00:44:39,159 --> 00:44:43,519
+it file uh grab it by. And maybe let's
+
+1223
+00:44:41,480 --> 00:44:45,519
+go back to some other things.
+
+1224
+00:44:43,519 --> 00:44:47,159
+We are constantly not trying to install
+
+1225
+00:44:45,519 --> 00:44:48,840
+a new process or help people think of
+
+1226
+00:44:47,159 --> 00:44:51,079
+things right, we're fighting against
+
+1227
+00:44:48,840 --> 00:44:52,920
+human nature. When people saw the
+
+1228
+00:44:51,079 --> 00:44:56,000
+waterfall drawing or they do this, then
+
+1229
+00:44:52,920 --> 00:44:58,280
+this, then this, this, then they their
+
+1230
+00:44:56,001 --> 00:45:01,441
+brains gravitated to it and said, that
+
+1231
+00:44:58,280 --> 00:45:02,440
+looks right. But it but uh even the
+
+1232
+00:45:01,440 --> 00:45:04,680
+author of that paper is trying to
+
+1233
+00:45:02,440 --> 00:45:06,620
+explain why it looks right, but it isn't
+
+1234
+00:45:04,681 --> 00:45:08,161
+right.
+
+1235
+00:45:06,621 --> 00:45:10,240
+Uh that's the hard thing about hard
+
+1236
+00:45:08,161 --> 00:45:12,961
+things. And yeah, you screwed that book
+
+1237
+00:45:10,240 --> 00:45:14,760
+too, but uh the this
+
+1238
+00:45:12,960 --> 00:45:16,721
+>> I've got that book behind me too. Ben
+
+1239
+00:45:14,760 --> 00:45:18,201
+Horowitz. He's been on the podcast.
+
+1240
+00:45:16,721 --> 00:45:19,320
+>> Yep. Yeah, yeah. Uh
+
+1241
+00:45:18,201 --> 00:45:21,280
+>> That's actually the second most
+
+1242
+00:45:19,320 --> 00:45:22,560
+mentioned book We've had them all. Uh
+
+1243
+00:45:21,280 --> 00:45:23,601
+it's actually the second most mentioned
+
+1244
+00:45:22,561 --> 00:45:24,361
+book in the podcast. This is going to
+
+1245
+00:45:23,601 --> 00:45:25,521
+count as another mention.
+
+1246
+00:45:24,360 --> 00:45:26,800
+>> Oh, really? Fantastic.
+
+1247
+00:45:25,521 --> 00:45:29,081
+>> Climb climbing the ranks.
+
+1248
+00:45:26,800 --> 00:45:32,040
+>> Oh my gosh. Yeah, yeah. Somebody's going
+
+1249
+00:45:29,081 --> 00:45:34,081
+to an AI is going to go through this
+
+1250
+00:45:32,041 --> 00:45:35,521
+text and find something to mention. But
+
+1251
+00:45:34,081 --> 00:45:37,361
+I think it's the first time anybody
+
+1252
+00:45:35,521 --> 00:45:38,801
+mentioned Winston Royce in your podcast.
+
+1253
+00:45:37,360 --> 00:45:41,480
+>> It's absolutely the first time someone
+
+1254
+00:45:38,800 --> 00:45:42,800
+has mentioned Winston Royce and uh now
+
+1255
+00:45:41,481 --> 00:45:43,841
+he's going to be climbing the ranks.
+
+1256
+00:45:42,800 --> 00:45:45,360
+>> I [laughter]
+
+1257
+00:45:43,840 --> 00:45:46,880
+might be the oldest person you've talked
+
+1258
+00:45:45,360 --> 00:45:50,080
+to, so.
+
+1259
+00:45:46,880 --> 00:45:52,201
+>> Okay, so speaking of books and noticing
+
+1260
+00:45:50,081 --> 00:45:53,961
+patterns, coining terms, you are very
+
+1261
+00:45:52,201 --> 00:45:55,880
+famous, as I said in the beginning of
+
+1262
+00:45:53,960 --> 00:45:57,280
+this chat, for writing the book User
+
+1263
+00:45:55,880 --> 00:45:58,960
+Story Mapping, coming up with this
+
+1264
+00:45:57,280 --> 00:46:01,121
+process for building software that a lot
+
+1265
+00:45:58,960 --> 00:46:02,240
+of people use and love and has helped so
+
+1266
+00:46:01,121 --> 00:46:03,401
+many people.
+
+1267
+00:46:02,240 --> 00:46:04,800
+Many people have heard of this. Many
+
+1268
+00:46:03,400 --> 00:46:05,920
+people have not. Many people hearing
+
+1269
+00:46:04,800 --> 00:46:08,000
+this are just like, I have no idea what
+
+1270
+00:46:05,920 --> 00:46:09,640
+you're talking about. Uh give us kind of
+
+1271
+00:46:08,001 --> 00:46:11,941
+an overview, just like the high level
+
+1272
+00:46:09,641 --> 00:46:13,740
+overview of this process.
+
+1273
+00:46:11,940 --> 00:46:15,701
+>> First off, the the current the term
+
+1274
+00:46:13,740 --> 00:46:17,420
+stories comes from agile development. I
+
+1275
+00:46:15,701 --> 00:46:19,141
+can tell you where that term comes comes
+
+1276
+00:46:17,420 --> 00:46:21,140
+from and why it was, but let's see if I
+
+1277
+00:46:19,141 --> 00:46:22,581
+can answer the question quickly. Uh if
+
+1278
+00:46:21,141 --> 00:46:23,461
+you want something built in a piece of
+
+1279
+00:46:22,581 --> 00:46:24,861
+software and you're going to have to
+
+1280
+00:46:23,460 --> 00:46:26,780
+work with a team to build it, you'll
+
+1281
+00:46:24,860 --> 00:46:28,540
+say, look, I'd like this feature or I'd
+
+1282
+00:46:26,780 --> 00:46:30,661
+like this capability.
+
+1283
+00:46:28,541 --> 00:46:32,661
+The problem with that idea you've got,
+
+1284
+00:46:30,661 --> 00:46:36,101
+that feature, that capability, is it's
+
+1285
+00:46:32,661 --> 00:46:39,340
+too freaking big. It's going to take a
+
+1286
+00:46:36,101 --> 00:46:40,981
+team uh months to build it. It needs to
+
+1287
+00:46:39,340 --> 00:46:44,260
+be broken up and it needs to be
+
+1288
+00:46:40,981 --> 00:46:45,821
+understood. Uh and agile people would
+
+1289
+00:46:44,260 --> 00:46:47,701
+tell you, you've got to break that big
+
+1290
+00:46:45,820 --> 00:46:49,740
+story or what's now called an epic down
+
+1291
+00:46:47,701 --> 00:46:51,340
+into lots of little stories. They're
+
+1292
+00:46:49,740 --> 00:46:53,460
+little things that we can build in a
+
+1293
+00:46:51,340 --> 00:46:55,300
+couple days each. But how do you get
+
+1294
+00:46:53,460 --> 00:46:59,181
+from that big thing to those little
+
+1295
+00:46:55,300 --> 00:47:01,261
+things? What a story map for is for
+
+1296
+00:46:59,181 --> 00:47:03,421
+taking a big thing and turning it into
+
+1297
+00:47:01,262 --> 00:47:05,222
+lots of little things. And there's a lot
+
+1298
+00:47:03,422 --> 00:47:07,862
+of advantages that come out of that. And
+
+1299
+00:47:05,222 --> 00:47:09,822
+the cool thing about a story map is you
+
+1300
+00:47:07,862 --> 00:47:11,902
+take the big thing and break it down to
+
+1301
+00:47:09,822 --> 00:47:13,322
+lots of little things simply by telling
+
+1302
+00:47:11,902 --> 00:47:15,061
+the story.
+
+1303
+00:47:13,322 --> 00:47:17,021
+If you've got an idea for a feature,
+
+1304
+00:47:15,061 --> 00:47:19,261
+tell me who uses the feature and now
+
+1305
+00:47:17,021 --> 00:47:20,621
+tell me a story. Let's figure out what
+
+1306
+00:47:19,262 --> 00:47:22,662
+the beginning is, what the end is, and
+
+1307
+00:47:20,621 --> 00:47:24,902
+tell me what they do step by step by
+
+1308
+00:47:22,661 --> 00:47:26,621
+step by step. And left to right, it
+
+1309
+00:47:24,902 --> 00:47:28,182
+tells the story. And then once you've
+
+1310
+00:47:26,621 --> 00:47:29,741
+got the big story down, you can start
+
+1311
+00:47:28,181 --> 00:47:32,261
+breaking down each one of those steps,
+
+1312
+00:47:29,742 --> 00:47:34,542
+and we do that vertically. So story map
+
+1313
+00:47:32,262 --> 00:47:36,262
+is a simple idea. Left to right, it
+
+1314
+00:47:34,541 --> 00:47:37,862
+tells the story. Top to bottom, it
+
+1315
+00:47:36,262 --> 00:47:40,262
+starts to decompose it and breaking down
+
+1316
+00:47:37,862 --> 00:47:41,862
+into little things. And once you've got
+
+1317
+00:47:40,262 --> 00:47:44,382
+all those little things, you've got a
+
+1318
+00:47:41,862 --> 00:47:46,142
+what agile people call a backlog. And
+
+1319
+00:47:44,382 --> 00:47:49,021
+once you have lots of little options and
+
+1320
+00:47:46,141 --> 00:47:50,781
+alternatives and we I'll ask people to
+
+1321
+00:47:49,021 --> 00:47:52,261
+play the good, better, best game. What's
+
+1322
+00:47:50,782 --> 00:47:54,343
+the good enough way to do this? What's a
+
+1323
+00:47:52,262 --> 00:47:55,902
+better way? What's the best way? Now we
+
+1324
+00:47:54,342 --> 00:47:57,621
+can start coming up with a release
+
+1325
+00:47:55,902 --> 00:47:59,501
+strategy. And oh my gosh, we have to
+
+1326
+00:47:57,621 --> 00:48:01,721
+talk about it, the term MVP and what it
+
+1327
+00:47:59,501 --> 00:48:04,061
+was supposed to be and how it evolved.
+
+1328
+00:48:01,722 --> 00:48:05,822
+Uh you can actually find what the
+
+1329
+00:48:04,061 --> 00:48:07,382
+smallest successful release is. That's
+
+1330
+00:48:05,822 --> 00:48:09,262
+what we that's the superpower of the
+
+1331
+00:48:07,382 --> 00:48:12,501
+tool.
+
+1332
+00:48:09,262 --> 00:48:13,902
+Now, the reason it's called a story map
+
+1333
+00:48:12,501 --> 00:48:18,762
+is because I was talking with an old
+
+1334
+00:48:13,902 --> 00:48:20,442
+friend years ago and uh I said
+
+1335
+00:48:18,762 --> 00:48:22,442
+I said he said, what is this? And I
+
+1336
+00:48:20,442 --> 00:48:23,402
+said, it's a it's a story. He says,
+
+1337
+00:48:22,442 --> 00:48:25,202
+well, what's the story? I said, those
+
+1338
+00:48:23,402 --> 00:48:26,641
+are all stories. And I said, well, but I
+
+1339
+00:48:25,202 --> 00:48:28,402
+thought this big thing was the story. So
+
+1340
+00:48:26,641 --> 00:48:30,241
+yeah, that is a story. It breaks down to
+
+1341
+00:48:28,402 --> 00:48:31,961
+all these stories.
+
+1342
+00:48:30,242 --> 00:48:34,002
+And I said, this is just a map of
+
+1343
+00:48:31,961 --> 00:48:37,842
+stories. And he said, well, why do you
+
+1344
+00:48:34,001 --> 00:48:39,641
+call it that then? Uh and I said, okay.
+
+1345
+00:48:37,842 --> 00:48:41,481
+And so I didn't even name it name it. I
+
+1346
+00:48:39,641 --> 00:48:43,121
+call it started calling it a story map.
+
+1347
+00:48:41,481 --> 00:48:44,882
+And then I was calling it a story map
+
+1348
+00:48:43,121 --> 00:48:47,321
+one day and and somebody pointed out,
+
+1349
+00:48:44,882 --> 00:48:49,882
+hey, super cool, you use that term story
+
+1350
+00:48:47,322 --> 00:48:51,282
+map uh because [snorts] you uh you know,
+
+1351
+00:48:49,882 --> 00:48:52,362
+cuz it's been around for a while. It's
+
+1352
+00:48:51,282 --> 00:48:53,322
+good you apply it to software
+
+1353
+00:48:52,362 --> 00:48:54,843
+development.
+
+1354
+00:48:53,322 --> 00:48:59,162
+I said, what do you mean? And they said,
+
+1355
+00:48:54,842 --> 00:49:01,163
+well, it's a writer's term. Uh go to
+
+1356
+00:48:59,161 --> 00:49:03,323
+Amazon and type in story map and you're
+
+1357
+00:49:01,164 --> 00:49:06,084
+going to get books on screenplay writing
+
+1358
+00:49:03,324 --> 00:49:08,364
+and what writers do in writer's rooms.
+
+1359
+00:49:06,083 --> 00:49:11,364
+And one of the videos I used to show in
+
+1360
+00:49:08,364 --> 00:49:13,443
+teaching was a was Vince Gilligan
+
+1361
+00:49:11,364 --> 00:49:17,403
+explaining how a writer's room works and
+
+1362
+00:49:13,443 --> 00:49:20,284
+behind him is a left to right flow of
+
+1363
+00:49:17,403 --> 00:49:22,724
+season three of Breaking Bad and plot
+
+1364
+00:49:20,284 --> 00:49:25,164
+points hanging below it. And then uh
+
+1365
+00:49:22,724 --> 00:49:27,684
+over to his right is uh one of the
+
+1366
+00:49:25,164 --> 00:49:31,284
+episodes left to right and then things
+
+1367
+00:49:27,684 --> 00:49:33,164
+broken down. And using cards and
+
+1368
+00:49:31,284 --> 00:49:35,364
+collaboration is what teams of writers
+
+1369
+00:49:33,164 --> 00:49:37,724
+have to do to understand a story.
+
+1370
+00:49:35,364 --> 00:49:39,364
+I used to use an old David Lynch quote
+
+1371
+00:49:37,724 --> 00:49:41,164
+that uh oh you want to write a feature
+
+1372
+00:49:39,364 --> 00:49:43,684
+film, all you need is a stack of index
+
+1373
+00:49:41,164 --> 00:49:47,224
+cards, write 60 index cards and you got
+
+1374
+00:49:43,684 --> 00:49:51,184
+a feature film. That's it. It's story
+
+1375
+00:49:47,224 --> 00:49:52,624
+mapping, again, ain't mine. Uh uh it's a
+
+1376
+00:49:51,184 --> 00:49:56,144
+concept that a lot of other people were
+
+1377
+00:49:52,623 --> 00:49:58,623
+doing. Uh but, you know, I popularized
+
+1378
+00:49:56,143 --> 00:50:00,863
+the term so I win.
+
+1379
+00:49:58,623 --> 00:50:03,223
+That's the way it works. [laughter] But
+
+1380
+00:50:00,864 --> 00:50:05,583
+but it's but it's an old concept. Look,
+
+1381
+00:50:03,224 --> 00:50:08,463
+if you want to if if you want to tell a
+
+1382
+00:50:05,583 --> 00:50:09,903
+story, uh visualize it so you can work
+
+1383
+00:50:08,463 --> 00:50:11,824
+with other people. And again, it's a
+
+1384
+00:50:09,903 --> 00:50:13,503
+concept that's been used by writers for
+
+1385
+00:50:11,824 --> 00:50:16,463
+a long time. And it's got some
+
+1386
+00:50:13,503 --> 00:50:18,344
+superpowers. That that man, that's what
+
+1387
+00:50:16,463 --> 00:50:20,224
+covered in the book and what's uh
+
+1388
+00:50:18,344 --> 00:50:22,224
+there's some things you can do that help
+
+1389
+00:50:20,224 --> 00:50:24,304
+you a lot in software development.
+
+1390
+00:50:22,224 --> 00:50:26,423
+>> Okay, so a couple questions here. One is
+
+1391
+00:50:24,304 --> 00:50:27,983
+people listening to this may feel like,
+
+1392
+00:50:26,423 --> 00:50:29,824
+okay, I have Claude now, I can tell it
+
+1393
+00:50:27,983 --> 00:50:33,023
+go build go build this thing, go build
+
+1394
+00:50:29,824 --> 00:50:34,644
+the CRM for me. Why do we still need
+
+1395
+00:50:33,023 --> 00:50:37,763
+user story mapping?
+
+1396
+00:50:34,643 --> 00:50:39,363
+>> So, uh I wrote this Claude plugin and I
+
+1397
+00:50:37,764 --> 00:50:40,963
+couldn't write a skill because it's
+
+1398
+00:50:39,364 --> 00:50:43,523
+there's too many things. It's a plugin
+
+1399
+00:50:40,963 --> 00:50:45,603
+is a collection of skills in Claude. And
+
+1400
+00:50:43,523 --> 00:50:47,723
+I'll be damned if I didn't write the the
+
+1401
+00:50:45,603 --> 00:50:49,163
+the plugin by just telling it this is
+
+1402
+00:50:47,724 --> 00:50:51,484
+how it works. But you know what? The
+
+1403
+00:50:49,164 --> 00:50:53,964
+only way I could tell uh Claude how to
+
+1404
+00:50:51,483 --> 00:50:56,723
+write the plugin is by telling a story
+
+1405
+00:50:53,963 --> 00:50:58,884
+of how people would use it. And then I
+
+1406
+00:50:56,724 --> 00:51:01,403
+had a good friend of mine who's written,
+
+1407
+00:50:58,884 --> 00:51:03,164
+we've coded several products, went back
+
+1408
+00:51:01,403 --> 00:51:06,164
+and used the story mapping skill and
+
+1409
+00:51:03,164 --> 00:51:08,485
+said, oh my gosh, when I map it, there's
+
+1410
+00:51:06,164 --> 00:51:10,204
+some things that I forgot. There are
+
+1411
+00:51:08,485 --> 00:51:11,525
+some things I didn't think of, and
+
+1412
+00:51:10,204 --> 00:51:13,284
+there's some implications here, and
+
+1413
+00:51:11,525 --> 00:51:15,405
+there were better things I didn't think
+
+1414
+00:51:13,284 --> 00:51:17,164
+of, and there are some things, there are
+
+1415
+00:51:15,405 --> 00:51:21,565
+better ways to do this.
+
+1416
+00:51:17,164 --> 00:51:24,605
+And so why? Uh is because Claude isn't
+
+1417
+00:51:21,565 --> 00:51:27,525
+going to Well, it's it goes back to the
+
+1418
+00:51:24,605 --> 00:51:29,925
+slow software movement. It goes back to
+
+1419
+00:51:27,525 --> 00:51:33,204
+how much should you think things through
+
+1420
+00:51:29,925 --> 00:51:35,925
+before you just build them?
+
+1421
+00:51:33,204 --> 00:51:37,764
+Um and I thinking things through doesn't
+
+1422
+00:51:35,925 --> 00:51:39,965
+need to take six to nine months.
+
+1423
+00:51:37,764 --> 00:51:42,484
+Thinking things through only needs to
+
+1424
+00:51:39,965 --> 00:51:45,525
+take a few minutes. And that's why I
+
+1425
+00:51:42,485 --> 00:51:48,245
+started building story maps with index
+
+1426
+00:51:45,525 --> 00:51:50,405
+cards and sticky notes and whatever.
+
+1427
+00:51:48,244 --> 00:51:53,884
+Just because just getting your head
+
+1428
+00:51:50,405 --> 00:51:56,085
+straight uh is what it's it's all you're
+
+1429
+00:51:53,885 --> 00:51:57,725
+doing. So I think the original question
+
+1430
+00:51:56,085 --> 00:52:00,005
+is, why do you need a story map or why
+
+1431
+00:51:57,724 --> 00:52:02,525
+do you need stories at all? Just
+
+1432
+00:52:00,005 --> 00:52:04,045
+imagine, create a little bit of a vision
+
+1433
+00:52:02,525 --> 00:52:07,644
+in your mind for what you're building
+
+1434
+00:52:04,045 --> 00:52:09,525
+before you build it.
+
+1435
+00:52:07,644 --> 00:52:10,605
+That's all it's for. And do it with
+
+1436
+00:52:09,525 --> 00:52:12,485
+Claude.
+
+1437
+00:52:10,605 --> 00:52:15,324
+Really. Claude knows how to story map.
+
+1438
+00:52:12,485 --> 00:52:19,045
+Claude knows uh Claude quotes me back to
+
+1439
+00:52:15,324 --> 00:52:21,364
+me all the time. Uh so does Chat GPT and
+
+1440
+00:52:19,045 --> 00:52:23,684
+so does freaking Google Gemini.
+
+1441
+00:52:21,364 --> 00:52:25,164
+Uh they all know how to story map. Uh
+
+1442
+00:52:23,684 --> 00:52:26,684
+just just tell them, tell them, this is
+
+1443
+00:52:25,164 --> 00:52:28,925
+what I'm thinking of building. Can you
+
+1444
+00:52:26,684 --> 00:52:31,445
+give this back to me as a story map? And
+
+1445
+00:52:28,925 --> 00:52:33,005
+it will. May not be a great one, but it
+
+1446
+00:52:31,445 --> 00:52:35,045
+will.
+
+1447
+00:52:33,005 --> 00:52:37,125
+>> Okay, so um we could have spent the
+
+1448
+00:52:35,045 --> 00:52:38,644
+entire podcast just talking through this
+
+1449
+00:52:37,125 --> 00:52:39,364
+process, how to implement it with people
+
+1450
+00:52:38,644 --> 00:52:40,045
+drawn.
+
+1451
+00:52:39,364 --> 00:52:41,684
+>> Yeah, I've gone there.
+
+1452
+00:52:40,045 --> 00:52:42,825
+>> You wrote a whole book that walks you
+
+1453
+00:52:41,684 --> 00:52:45,005
+through every step of this process.
+
+1454
+00:52:42,824 --> 00:52:47,044
+>> Oh, it's it's a it's a freaking old book
+
+1455
+00:52:45,005 --> 00:52:49,005
+now and it needs an update, but the
+
+1456
+00:52:47,045 --> 00:52:50,405
+foundation is still good. It's still
+
+1457
+00:52:49,005 --> 00:52:53,405
+there. It needs it needs a bit of an
+
+1458
+00:52:50,405 --> 00:52:55,445
+update to catch up to the tools. Oh, and
+
+1459
+00:52:53,405 --> 00:52:58,245
+you'll see, I just saw your podcast
+
+1460
+00:52:55,445 --> 00:52:59,565
+recently of uh with my friend Sharif
+
+1461
+00:52:58,244 --> 00:53:02,244
+from Atlassian.
+
+1462
+00:52:59,565 --> 00:53:04,925
+You will see multiple pictures of Sharif
+
+1463
+00:53:02,244 --> 00:53:07,007
+in my story mapping book. It was it was
+
+1464
+00:53:04,925 --> 00:53:09,406
+contributing examples for the book 12
+
+1465
+00:53:07,007 --> 00:53:10,927
+plus years ago. So find those old
+
+1466
+00:53:09,405 --> 00:53:12,427
+pictures of Sharif in that book.
+
+1467
+00:53:10,927 --> 00:53:13,687
+>> Oh, wow. Oh my god. That's amazing.
+
+1468
+00:53:12,427 --> 00:53:14,847
+Okay, but let me ask this question. Say
+
+1469
+00:53:13,686 --> 00:53:15,967
+somebody's like, wait, this sounds
+
+1470
+00:53:14,847 --> 00:53:17,447
+really interesting. I should do this.
+
+1471
+00:53:15,967 --> 00:53:19,727
+All my stuff I'm building is failing. No
+
+1472
+00:53:17,447 --> 00:53:21,767
+one wants it. I need a solution. This
+
+1473
+00:53:19,726 --> 00:53:23,405
+might be a solution to helping me build
+
+1474
+00:53:21,766 --> 00:53:24,806
+stuff people actually want. What what
+
+1475
+00:53:23,405 --> 00:53:26,887
+can someone What's kind of the next
+
+1476
+00:53:24,806 --> 00:53:28,366
+action they can take to learn how to use
+
+1477
+00:53:26,887 --> 00:53:30,207
+this process well? Is it buy the book?
+
+1478
+00:53:28,367 --> 00:53:31,447
+Is it try your skill in Claude? Is it
+
+1479
+00:53:30,206 --> 00:53:33,366
+something else?
+
+1480
+00:53:31,447 --> 00:53:34,567
+>> The the next action they they can look
+
+1481
+00:53:33,367 --> 00:53:37,007
+at is just just understand the
+
+1482
+00:53:34,567 --> 00:53:39,527
+essentials of what it means is telling
+
+1483
+00:53:37,007 --> 00:53:41,206
+the story step by step. That's it. Yes,
+
+1484
+00:53:39,527 --> 00:53:43,246
+buy the book because a little bit of
+
+1485
+00:53:41,206 --> 00:53:47,007
+that book helps to get my kids through
+
+1486
+00:53:43,246 --> 00:53:50,047
+college, so I can use that. Uh um that's
+
+1487
+00:53:47,007 --> 00:53:52,427
+great. Uh yes, maybe find a video uh
+
+1488
+00:53:50,047 --> 00:53:55,347
+that that that does it. Yes, definitely
+
+1489
+00:53:52,427 --> 00:53:57,987
+use a claw to do it, but go to chapter
+
+1490
+00:53:55,347 --> 00:54:00,787
+four of the book uh and the the the
+
+1491
+00:53:57,987 --> 00:54:02,706
+quick exercise that I came up with out
+
+1492
+00:54:00,786 --> 00:54:04,746
+of desperation in a class where teaching
+
+1493
+00:54:02,706 --> 00:54:06,826
+it wasn't working was say, just map
+
+1494
+00:54:04,746 --> 00:54:08,946
+something you already understand.
+
+1495
+00:54:06,827 --> 00:54:10,387
+Uh I in the exercise in the book, I tell
+
+1496
+00:54:08,947 --> 00:54:12,106
+people to think back to when you woke up
+
+1497
+00:54:10,387 --> 00:54:13,905
+this morning, write down everything you
+
+1498
+00:54:12,106 --> 00:54:15,106
+did from the moment you woke up until
+
+1499
+00:54:13,905 --> 00:54:17,106
+the moment you sat down to work, and
+
+1500
+00:54:15,106 --> 00:54:20,427
+then organize those left to right.
+
+1501
+00:54:17,106 --> 00:54:22,027
+Uh uh maybe rearrange those. Maybe break
+
+1502
+00:54:20,427 --> 00:54:24,067
+one of those things down. Maybe break
+
+1503
+00:54:22,027 --> 00:54:25,427
+down take a shower to turning on the
+
+1504
+00:54:24,067 --> 00:54:26,786
+water, adjusting the water temperature,
+
+1505
+00:54:25,427 --> 00:54:29,067
+things like that, and organize it left
+
+1506
+00:54:26,786 --> 00:54:31,226
+to right. That's it. That's a story map.
+
+1507
+00:54:29,067 --> 00:54:33,746
+Now go back through and tell me where it
+
+1508
+00:54:31,226 --> 00:54:35,706
+sucked or tell me where it was great.
+
+1509
+00:54:33,746 --> 00:54:39,007
+That's called what we call now a journey
+
+1510
+00:54:35,706 --> 00:54:42,366
+map. And now you've learned to map.
+
+1511
+00:54:39,007 --> 00:54:44,327
+Uh a journey map is is often used by UX
+
+1512
+00:54:42,367 --> 00:54:45,647
+people to show this is people's journeys
+
+1513
+00:54:44,327 --> 00:54:48,927
+today and where the problems are that
+
+1514
+00:54:45,646 --> 00:54:50,286
+we're fixing. But a story map is how we
+
+1515
+00:54:48,927 --> 00:54:51,687
+imagine the future.
+
+1516
+00:54:50,286 --> 00:54:54,405
+So now that you've got all those pieces
+
+1517
+00:54:51,686 --> 00:54:56,886
+there, imagine your best morning and
+
+1518
+00:54:54,405 --> 00:54:59,286
+tell me a story about your best morning
+
+1519
+00:54:56,887 --> 00:55:01,405
+and use those cards and moving around,
+
+1520
+00:54:59,286 --> 00:55:03,446
+channel David Lynch uh because that's
+
+1521
+00:55:01,405 --> 00:55:05,527
+the way David Lynch would uh uh wrote
+
+1522
+00:55:03,447 --> 00:55:06,807
+Blue Velvet was by moving index cards
+
+1523
+00:55:05,527 --> 00:55:08,967
+around a table.
+
+1524
+00:55:06,806 --> 00:55:11,927
+Uh
+
+1525
+00:55:08,967 --> 00:55:14,207
+rethink your morning. That's as much
+
+1526
+00:55:11,927 --> 00:55:15,967
+training as you need, although I do want
+
+1527
+00:55:14,208 --> 00:55:18,407
+you to buy the book because, you know, I
+
+1528
+00:55:15,967 --> 00:55:22,007
+think I get $3 or something like that.
+
+1529
+00:55:18,407 --> 00:55:23,607
+>> Okay. Amazing. So, when I told people in
+
+1530
+00:55:22,007 --> 00:55:25,127
+my newsletter community you were coming
+
+1531
+00:55:23,608 --> 00:55:28,448
+on the podcast, they were extremely
+
+1532
+00:55:25,128 --> 00:55:29,928
+excited. Uh they're advanced users of
+
+1533
+00:55:28,447 --> 00:55:30,728
+your work, and so they had a lot of
+
+1534
+00:55:29,927 --> 00:55:32,167
+questions.
+
+1535
+00:55:30,728 --> 00:55:33,927
+So, as a final segment, I'm going to ask
+
+1536
+00:55:32,168 --> 00:55:37,248
+you some community questions that came
+
+1537
+00:55:33,927 --> 00:55:38,248
+out of my reader community. Okay, so
+
+1538
+00:55:37,248 --> 00:55:40,288
+there's four of them, and this will be
+
+1539
+00:55:38,248 --> 00:55:42,288
+the last part of the conversation. So,
+
+1540
+00:55:40,288 --> 00:55:43,608
+uh Josh Herzig Marx, one of the most
+
+1541
+00:55:42,288 --> 00:55:44,668
+active members in our community, had a
+
+1542
+00:55:43,608 --> 00:55:46,148
+question.
+
+1543
+00:55:44,668 --> 00:55:47,708
+He said, user story mapping taught me
+
+1544
+00:55:46,148 --> 00:55:49,468
+that our written artifacts are just an
+
+1545
+00:55:47,708 --> 00:55:50,228
+affordance for better conversations
+
+1546
+00:55:49,467 --> 00:55:51,467
+earlier.
+
+1547
+00:55:50,228 --> 00:55:54,907
+>> Yes, yes.
+
+1548
+00:55:51,467 --> 00:55:56,268
+>> But in this agentic area, agentic era,
+
+1549
+00:55:54,907 --> 00:55:57,708
+who should be part of these
+
+1550
+00:55:56,268 --> 00:55:59,148
+conversations? Do we include our agents
+
+1551
+00:55:57,708 --> 00:56:01,588
+in these conversations? Who's meant to
+
+1552
+00:55:59,148 --> 00:56:04,228
+be the audience for user story these
+
+1553
+00:56:01,588 --> 00:56:05,668
+days? An engineer? Is it Claude? I know
+
+1554
+00:56:04,228 --> 00:56:07,548
+there's no clean answer, but I'm curious
+
+1555
+00:56:05,668 --> 00:56:09,588
+just what Jeff is hearing and seeing
+
+1556
+00:56:07,547 --> 00:56:11,027
+from practitioners and what he's seeing
+
+1557
+00:56:09,588 --> 00:56:12,868
+working day-to-day.
+
+1558
+00:56:11,027 --> 00:56:14,987
+>> So, one of the concepts that's in the
+
+1559
+00:56:12,867 --> 00:56:18,148
+read this first section of story mapping
+
+1560
+00:56:14,987 --> 00:56:19,827
+is is shared understanding or uh what
+
+1561
+00:56:18,148 --> 00:56:21,728
+people in Atlassian commonly refer to
+
+1562
+00:56:19,827 --> 00:56:23,088
+today as the shared brain.
+
+1563
+00:56:21,728 --> 00:56:26,528
+And more and more, I'm getting
+
+1564
+00:56:23,088 --> 00:56:30,288
+situations where well, one of the core
+
+1565
+00:56:26,527 --> 00:56:32,847
+characteristics of uh of the Claude
+
+1566
+00:56:30,288 --> 00:56:35,527
+plugin that I use is Claude's job is to
+
+1567
+00:56:32,847 --> 00:56:37,567
+build shared understanding with you.
+
+1568
+00:56:35,527 --> 00:56:39,727
+Claude can't build the map unless it
+
+1569
+00:56:37,568 --> 00:56:43,008
+understands and unless you understand.
+
+1570
+00:56:39,728 --> 00:56:45,128
+And the visualization it builds in in
+
+1571
+00:56:43,007 --> 00:56:46,167
+the plugin is is to build shared
+
+1572
+00:56:45,128 --> 00:56:48,088
+understanding.
+
+1573
+00:56:46,168 --> 00:56:50,448
+And so yes, agents need shared
+
+1574
+00:56:48,088 --> 00:56:54,128
+understanding. Engineers need shared
+
+1575
+00:56:50,447 --> 00:56:56,007
+understanding. You need stakeholders or
+
+1576
+00:56:54,128 --> 00:56:58,008
+others, their sponsors to have shared
+
+1577
+00:56:56,007 --> 00:56:59,627
+understanding. We keep focusing on that,
+
+1578
+00:56:58,007 --> 00:57:01,347
+and yes, they're for that.
+
+1579
+00:56:59,628 --> 00:57:03,867
+But
+
+1580
+00:57:01,347 --> 00:57:07,708
+screw the index cards and sticky notes.
+
+1581
+00:57:03,867 --> 00:57:10,528
+Uh screw the the whatever other tools
+
+1582
+00:57:07,708 --> 00:57:12,729
+you're using. Keep adjusting the tools,
+
+1583
+00:57:10,528 --> 00:57:14,889
+don't lose sight of the shared
+
+1584
+00:57:12,728 --> 00:57:16,489
+understanding problem. And I'll be
+
+1585
+00:57:14,889 --> 00:57:18,088
+damned if someone didn't just someone
+
+1586
+00:57:16,489 --> 00:57:20,168
+sent me an article a little while ago
+
+1587
+00:57:18,088 --> 00:57:22,088
+about they're doing lots of agentic uh
+
+1588
+00:57:20,168 --> 00:57:24,088
+development and they have lots of agents
+
+1589
+00:57:22,088 --> 00:57:25,568
+running around, but the agents don't
+
+1590
+00:57:24,088 --> 00:57:26,768
+have shared understanding with each
+
+1591
+00:57:25,568 --> 00:57:29,168
+other.
+
+1592
+00:57:26,768 --> 00:57:31,368
+Agents share the same concept, [snorts]
+
+1593
+00:57:29,168 --> 00:57:33,449
+but they would each define the concept
+
+1594
+00:57:31,369 --> 00:57:35,088
+differently from each other. So we're
+
+1595
+00:57:33,449 --> 00:57:37,128
+starting to run into problems, and this
+
+1596
+00:57:35,088 --> 00:57:38,929
+is why AI is super interesting. It has
+
+1597
+00:57:37,128 --> 00:57:41,969
+the same problems people do.
+
+1598
+00:57:38,929 --> 00:57:43,369
+Uh lots of agents in a pool run around
+
+1599
+00:57:41,969 --> 00:57:44,648
+manipulating the same things but don't
+
+1600
+00:57:43,369 --> 00:57:46,889
+have shared understanding of those
+
+1601
+00:57:44,648 --> 00:57:48,449
+things. So that person is dead right.
+
+1602
+00:57:46,889 --> 00:57:50,128
+That's the foundation. They understand
+
+1603
+00:57:48,449 --> 00:57:52,009
+the foundational principle of why we're
+
+1604
+00:57:50,128 --> 00:57:52,708
+why we use stories and why story mapping
+
+1605
+00:57:52,009 --> 00:57:54,188
+helps.
+
+1606
+00:57:52,708 --> 00:57:56,588
+>> Awesome. So what I'm hearing is it's
+
+1607
+00:57:54,188 --> 00:57:58,308
+both the audience for for user stories,
+
+1608
+00:57:56,588 --> 00:58:00,108
+user story mapping is both your agents
+
+1609
+00:57:58,309 --> 00:58:00,894
+and humans, and it turns out agents have
+
+1610
+00:58:00,108 --> 00:58:02,548
+the same problems humans have.
+
+1611
+00:58:00,894 --> 00:58:03,668
+>> Yes.
+
+1612
+00:58:02,548 --> 00:58:05,668
+Yes. Yes, absolutely.
+
+1613
+00:58:03,668 --> 00:58:07,748
+>> Awesome. Okay, another uh community
+
+1614
+00:58:05,668 --> 00:58:09,868
+member, Ian, I don't have his last name,
+
+1615
+00:58:07,748 --> 00:58:11,948
+asked, building with AI has made the
+
+1616
+00:58:09,869 --> 00:58:13,028
+whole process feel urgent, sometimes
+
+1617
+00:58:11,949 --> 00:58:14,709
+frantic.
+
+1618
+00:58:13,028 --> 00:58:16,188
+Crafting well-written stories sometimes
+
+1619
+00:58:14,708 --> 00:58:18,469
+is a hard pitch to people because it
+
+1620
+00:58:16,188 --> 00:58:19,908
+feels like it's slowing down, like
+
+1621
+00:58:18,469 --> 00:58:22,628
+focusing on process rather than
+
+1622
+00:58:19,909 --> 00:58:23,548
+outcomes. Do you have a counter argument
+
+1623
+00:58:22,628 --> 00:58:26,828
+to that?
+
+1624
+00:58:23,548 --> 00:58:30,188
+>> No, I believe he's right. Uh the the
+
+1625
+00:58:26,829 --> 00:58:31,949
+goal of uh one of the points uh I'll
+
+1626
+00:58:30,188 --> 00:58:33,828
+make when I'm talking about stories is
+
+1627
+00:58:31,949 --> 00:58:35,789
+the problem they were meant to solve was
+
+1628
+00:58:33,829 --> 00:58:38,389
+the the requirements problem, where
+
+1629
+00:58:35,789 --> 00:58:39,949
+people worked for years uh to craft
+
+1630
+00:58:38,389 --> 00:58:41,608
+well-written requirements so they
+
+1631
+00:58:39,949 --> 00:58:43,489
+wouldn't be misunderstood.
+
+1632
+00:58:41,608 --> 00:58:45,688
+And what Kent Beck, the guy who came up
+
+1633
+00:58:43,489 --> 00:58:48,249
+with the idea, said is just give up on
+
+1634
+00:58:45,688 --> 00:58:50,489
+that. That doesn't work. What we need is
+
+1635
+00:58:48,248 --> 00:58:52,808
+collaboration and shared understanding.
+
+1636
+00:58:50,489 --> 00:58:54,769
+And crafting well-written stories is a
+
+1637
+00:58:52,809 --> 00:58:57,329
+little like crafting good requirements
+
+1638
+00:58:54,768 --> 00:58:59,008
+documents back in 1987.
+
+1639
+00:58:57,329 --> 00:59:02,169
+It didn't work then, and well-written
+
+1640
+00:58:59,009 --> 00:59:04,528
+stories don't work well today. Uh one of
+
+1641
+00:59:02,168 --> 00:59:08,408
+the concepts I'm known for is the
+
+1642
+00:59:04,528 --> 00:59:10,829
+vacation photo effect. Uh you just came
+
+1643
+00:59:08,409 --> 00:59:11,369
+back from a trip to uh Japan.
+
+1644
+00:59:10,829 --> 00:59:12,691
+>> Japan. That's right.
+
+1645
+00:59:11,369 --> 00:59:15,171
+>> If you were to show me
+
+1646
+00:59:12,690 --> 00:59:16,610
+>> one of your photos from Japan, I might
+
+1647
+00:59:15,170 --> 00:59:18,769
+say, well, that's an interesting photo.
+
+1648
+00:59:16,610 --> 00:59:21,290
+But when you see the photo, you will
+
+1649
+00:59:18,769 --> 00:59:22,891
+remember where you were, what you did,
+
+1650
+00:59:21,291 --> 00:59:24,970
+the things that led up to that, things
+
+1651
+00:59:22,891 --> 00:59:26,610
+that happened after that, and and how it
+
+1652
+00:59:24,969 --> 00:59:28,570
+smelled, how it looked, how the food you
+
+1653
+00:59:26,610 --> 00:59:30,730
+were eating tasted. That picture
+
+1654
+00:59:28,570 --> 00:59:34,530
+triggers a lot of things. And that's
+
+1655
+00:59:30,730 --> 00:59:36,130
+what a document does for us. Uh there's
+
+1656
+00:59:34,530 --> 00:59:38,291
+no such thing as a well-written document
+
+1657
+00:59:36,130 --> 00:59:40,730
+that can communicate as much as you
+
+1658
+00:59:38,291 --> 00:59:42,931
+recall from collaborating with people.
+
+1659
+00:59:40,730 --> 00:59:45,811
+So, yeah, create that story map. Yeah,
+
+1660
+00:59:42,931 --> 00:59:47,891
+create that Jira ticket. Yeah, create uh
+
+1661
+00:59:45,811 --> 00:59:50,091
+that that well-written story, but don't
+
+1662
+00:59:47,891 --> 00:59:52,050
+fret too much about writing it well,
+
+1663
+00:59:50,090 --> 00:59:54,269
+anymore than you fret about taking a
+
+1664
+00:59:52,050 --> 00:59:56,871
+perfect vacation photo.
+
+1665
+00:59:54,269 --> 00:59:59,150
+Talk to people. Tell them the story and
+
+1666
+00:59:56,871 --> 01:00:00,831
+the picture and whatever you wrote, no
+
+1667
+00:59:59,150 --> 01:00:02,509
+matter how poorly written it is, will
+
+1668
+01:00:00,831 --> 01:00:04,831
+help them remember. That's the
+
+1669
+01:00:02,510 --> 01:00:06,631
+foundation to stories. So yeah, don't
+
+1670
+01:00:04,831 --> 01:00:07,951
+waste too much writing time writing a
+
+1671
+01:00:06,630 --> 01:00:09,431
+well-written story.
+
+1672
+01:00:07,951 --> 01:00:10,951
+Or actually tell Claude to write a
+
+1673
+01:00:09,431 --> 01:00:12,710
+well-written story. It'll do a better
+
+1674
+01:00:10,951 --> 01:00:13,990
+job than you can anyway.
+
+1675
+01:00:12,710 --> 01:00:17,470
+>> That's an amazing answer. So what I'm
+
+1676
+01:00:13,989 --> 01:00:20,870
+hearing is less perfect stories, more
+
+1677
+01:00:17,469 --> 01:00:22,790
+tell the story, have a conversation.
+
+1678
+01:00:20,871 --> 01:00:24,230
+And that's where the value is.
+
+1679
+01:00:22,791 --> 01:00:26,071
+>> Yeah, yeah.
+
+1680
+01:00:24,230 --> 01:00:27,510
+>> Okay, so that's disconnected to the next
+
+1681
+01:00:26,070 --> 01:00:29,110
+question, which I I feel like I know
+
+1682
+01:00:27,510 --> 01:00:30,311
+what you're going to say based on what
+
+1683
+01:00:29,110 --> 01:00:32,509
+you're just said.
+
+1684
+01:00:30,311 --> 01:00:35,470
+So uh James Conway asked, is the user
+
+1685
+01:00:32,510 --> 01:00:37,391
+story still a useful unit of work? My
+
+1686
+01:00:35,469 --> 01:00:39,989
+experience trying to write proper user
+
+1687
+01:00:37,391 --> 01:00:42,151
+stories, as a blank, I want to blank, so
+
+1688
+01:00:39,989 --> 01:00:43,469
+that blank is mixed at best.
+
+1689
+01:00:42,150 --> 01:00:44,710
+Having said that, I'm a big fan of story
+
+1690
+01:00:43,469 --> 01:00:46,350
+maps to communicate how different
+
+1691
+01:00:44,710 --> 01:00:48,191
+capabilities will be delivered over
+
+1692
+01:00:46,351 --> 01:00:49,311
+time. I just don't use the proper
+
+1693
+01:00:48,190 --> 01:00:51,910
+wording.
+
+1694
+01:00:49,311 --> 01:00:54,030
+>> So don't use the proper wording. Never
+
+1695
+01:00:51,911 --> 01:00:57,831
+use the proper wording. It's a stupid
+
+1696
+01:00:54,030 --> 01:01:00,590
+wording. Uh I can ask for a reference on
+
+1697
+01:00:57,831 --> 01:01:02,191
+this. Uh the that used we used to call
+
+1698
+01:01:00,590 --> 01:01:03,951
+that the Connextra format because it
+
+1699
+01:01:02,190 --> 01:01:05,709
+came out of a company in the UK called
+
+1700
+01:01:03,951 --> 01:01:08,311
+Connextra. And the people who created
+
+1701
+01:01:05,710 --> 01:01:10,550
+that format, uh I can show you a an old
+
+1702
+01:01:08,311 --> 01:01:12,269
+Twitter tweet that say, I I came up with
+
+1703
+01:01:10,550 --> 01:01:16,072
+the format and I've stopped using it
+
+1704
+01:01:12,269 --> 01:01:19,112
+years ago. It's not useful. Uh I used an
+
+1705
+01:01:16,072 --> 01:01:20,751
+example earlier in this discussion about
+
+1706
+01:01:19,112 --> 01:01:23,032
+if I was a ski instructor, I would teach
+
+1707
+01:01:20,751 --> 01:01:24,871
+teach people to snow plow or if you you
+
+1708
+01:01:23,032 --> 01:01:25,632
+know how to ski, did you learn how to do
+
+1709
+01:01:24,871 --> 01:01:26,951
+that?
+
+1710
+01:01:25,632 --> 01:01:30,112
+You keep your tips of your skis
+
+1711
+01:01:26,952 --> 01:01:32,552
+together. Uh ditto for me. In fact, I've
+
+1712
+01:01:30,112 --> 01:01:35,392
+got a screwed up shoulder and broke lots
+
+1713
+01:01:32,552 --> 01:01:37,592
+of broken ribs from I had some awesome
+
+1714
+01:01:35,391 --> 01:01:37,911
+falls snowboarding, by the way.
+
+1715
+01:01:37,592 --> 01:01:40,231
+>> Nice.
+
+1716
+01:01:37,911 --> 01:01:42,351
+>> How many you got? Okay. All right, but
+
+1717
+01:01:40,231 --> 01:01:45,831
+uh let's go back to the snow plow thing.
+
+1718
+01:01:42,351 --> 01:01:47,831
+Uh uh that story mapping template is a
+
+1719
+01:01:45,831 --> 01:01:50,031
+little like learning the snow plow.
+
+1720
+01:01:47,831 --> 01:01:52,071
+You use that to keep track of or think
+
+1721
+01:01:50,032 --> 01:01:54,271
+about who is this for? What are they
+
+1722
+01:01:52,072 --> 01:01:55,592
+trying to do? What benefit do they get?
+
+1723
+01:01:54,271 --> 01:01:57,231
+And there's a little bit of product
+
+1724
+01:01:55,592 --> 01:01:59,472
+stuff ingested in that.
+
+1725
+01:01:57,231 --> 01:02:01,711
+That's great. But lots of things don't
+
+1726
+01:01:59,472 --> 01:02:03,112
+fit into that format because you have to
+
+1727
+01:02:01,711 --> 01:02:04,431
+break stories down to they're really
+
+1728
+01:02:03,112 --> 01:02:07,112
+small and then you're trying to write a
+
+1729
+01:02:04,431 --> 01:02:09,351
+story about the default on a drop down.
+
+1730
+01:02:07,112 --> 01:02:12,311
+Uh stuff in that format just feels
+
+1731
+01:02:09,351 --> 01:02:14,231
+stupid. Uh again,
+
+1732
+01:02:12,311 --> 01:02:16,031
+yes, it's a good teaching tool, that
+
+1733
+01:02:14,231 --> 01:02:18,391
+format is, but when you see somebody
+
+1734
+01:02:16,032 --> 01:02:19,711
+skiing down the mountain in a snow plow,
+
+1735
+01:02:18,391 --> 01:02:22,152
+you think, oh, that's great. They're
+
+1736
+01:02:19,711 --> 01:02:24,152
+learning how to ski. But if you see them
+
+1737
+01:02:22,152 --> 01:02:27,112
+doing that two years later, you think,
+
+1738
+01:02:24,152 --> 01:02:29,952
+oh crap, they never learned how to ski.
+
+1739
+01:02:27,112 --> 01:02:32,552
+There is no Olympic snow plow event.
+
+1740
+01:02:29,952 --> 01:02:35,592
+There is no snow plow giant slalom and
+
+1741
+01:02:32,552 --> 01:02:38,472
+writing stories in that format is it's
+
+1742
+01:02:35,592 --> 01:02:41,452
+great, but it kind of means you never
+
+1743
+01:02:38,472 --> 01:02:43,732
+learned how to write stories.
+
+1744
+01:02:41,452 --> 01:02:46,932
+The important part about the story isn't
+
+1745
+01:02:43,731 --> 01:02:49,092
+what you wrote. It's the conversation
+
+1746
+01:02:46,931 --> 01:02:51,531
+and the building of shared understanding
+
+1747
+01:02:49,092 --> 01:02:53,452
+and the focus on why we're doing this,
+
+1748
+01:02:51,532 --> 01:02:55,652
+the benefit you get from that.
+
+1749
+01:02:53,452 --> 01:02:57,132
+And Kent Beck, the original creator
+
+1750
+01:02:55,652 --> 01:02:58,932
+about this says, hey, I call them
+
+1751
+01:02:57,132 --> 01:03:02,052
+stories because I need I want I'd like
+
+1752
+01:02:58,931 --> 01:03:04,771
+to see people tell stories about what
+
+1753
+01:03:02,052 --> 01:03:06,612
+the product they use does. Uh and I'll
+
+1754
+01:03:04,771 --> 01:03:08,211
+quote him because it's in the book is to
+
+1755
+01:03:06,612 --> 01:03:10,372
+generate energy and interest and vision
+
+1756
+01:03:08,211 --> 01:03:12,371
+in your listener's mind. And I promise
+
+1757
+01:03:10,371 --> 01:03:14,371
+you that as a user, I want does not
+
+1758
+01:03:12,371 --> 01:03:16,172
+generate energy, interest and vision in
+
+1759
+01:03:14,371 --> 01:03:18,752
+anyone's mind.
+
+1760
+01:03:16,172 --> 01:03:21,072
+There's a lot more to it than that. the
+
+1761
+01:03:18,753 --> 01:03:23,992
+format. And we were talking about Japan
+
+1762
+01:03:21,072 --> 01:03:26,112
+earlier today. I freaking love teaching
+
+1763
+01:03:23,992 --> 01:03:28,032
+in Japan because if you know anything
+
+1764
+01:03:26,112 --> 01:03:29,992
+about Japanese, their grammar is
+
+1765
+01:03:28,032 --> 01:03:31,732
+completely different from ours, and they
+
+1766
+01:03:29,992 --> 01:03:34,645
+don't use that stupid format.
+
+1767
+01:03:31,733 --> 01:03:37,364
+Uh they just have a nice little thing
+
+1768
+01:03:34,646 --> 01:03:40,083
+that says who, what, and why, and fill
+
+1769
+01:03:37,364 --> 01:03:42,432
+that in. Be Japanese. That's all I can
+
+1770
+01:03:40,083 --> 01:03:44,432
+say. Drop that format.
+
+1771
+01:03:42,432 --> 01:03:46,112
+>> Very refreshing. Oh my god, I did not
+
+1772
+01:03:44,432 --> 01:03:47,193
+expect that. [laughter]
+
+1773
+01:03:46,112 --> 01:03:48,072
+Okay, perfect.
+
+1774
+01:03:47,193 --> 01:03:50,313
+>> Uh
+
+1775
+01:03:48,072 --> 01:03:52,512
+>> Okay, final question. Uh this's kind of
+
+1776
+01:03:50,313 --> 01:03:54,032
+an emerging trend, which is agents using
+
+1777
+01:03:52,512 --> 01:03:56,152
+your products. So the question here is
+
+1778
+01:03:54,032 --> 01:03:58,112
+from Tim Powers. How should user story
+
+1779
+01:03:56,152 --> 01:03:59,832
+user maps take into account personal AI
+
+1780
+01:03:58,112 --> 01:04:02,312
+agents like Rockbot and Muse and
+
+1781
+01:03:59,833 --> 01:04:04,393
+Instinct and Dots and all these guys? Is
+
+1782
+01:04:02,313 --> 01:04:05,532
+it just another user? Is it a specific
+
+1783
+01:04:04,393 --> 01:04:05,653
+characteristic?
+
+1784
+01:04:05,532 --> 01:04:08,612
+Okay.
+
+1785
+01:04:05,652 --> 01:04:10,052
+>> Yes. It is. Uh you should So again, this
+
+1786
+01:04:08,612 --> 01:04:12,972
+is one of the things that actually it's
+
+1787
+01:04:10,052 --> 01:04:16,292
+one of the things Claude found uh and
+
+1788
+01:04:12,972 --> 01:04:17,773
+trapped uh well. And in one of the
+
+1789
+01:04:16,293 --> 01:04:19,093
+things the last people do is, okay,
+
+1790
+01:04:17,773 --> 01:04:20,893
+let's frame the big story. Let's
+
+1791
+01:04:19,092 --> 01:04:22,893
+identify who's in it. And it immediately
+
+1792
+01:04:20,893 --> 01:04:24,333
+and I told it uh again, I've done a lot
+
+1793
+01:04:22,893 --> 01:04:26,693
+of training the agent to make sure it's
+
+1794
+01:04:24,333 --> 01:04:29,853
+using my voice and my thinking. So it is
+
+1795
+01:04:26,693 --> 01:04:31,932
+uh not my agent. I'm sorry. The plugin
+
+1796
+01:04:29,853 --> 01:04:34,893
+and the skills in there.
+
+1797
+01:04:31,932 --> 01:04:38,253
+And it immediately pulls out those
+
+1798
+01:04:34,893 --> 01:04:41,373
+agents as as actors, as users, as types
+
+1799
+01:04:38,253 --> 01:04:44,093
+of users. Uh for a normal profiler
+
+1800
+01:04:41,373 --> 01:04:46,972
+persona, you would use a face, but for
+
+1801
+01:04:44,092 --> 01:04:49,932
+an agent or a system, it uses a cool
+
+1802
+01:04:46,972 --> 01:04:52,253
+robot uh as as the picture. And yes,
+
+1803
+01:04:49,932 --> 01:04:54,612
+they've got steps and concerns and
+
+1804
+01:04:52,253 --> 01:04:58,653
+things they have to do. They're part of
+
+1805
+01:04:54,612 --> 01:05:00,373
+the journey. And uh and I'm surprised. I
+
+1806
+01:04:58,652 --> 01:05:04,012
+was super pleased and surprised at how
+
+1807
+01:05:00,373 --> 01:05:05,972
+well Claude did uh uh showing what their
+
+1808
+01:05:04,012 --> 01:05:08,853
+steps or their worries or their concerns
+
+1809
+01:05:05,972 --> 01:05:11,212
+were. So yes, they are. Now, story maps
+
+1810
+01:05:08,853 --> 01:05:13,333
+are like all visualizations, they're
+
+1811
+01:05:11,213 --> 01:05:14,613
+imperfect. It's it's difficult to figure
+
+1812
+01:05:13,333 --> 01:05:17,333
+out how to merge them in when
+
+1813
+01:05:14,612 --> 01:05:21,654
+everything's happening all at once and
+
+1814
+01:05:17,333 --> 01:05:24,215
+uh but yes, they uh consider users and
+
+1815
+01:05:21,655 --> 01:05:26,055
+yeah contact me if you want to know more
+
+1816
+01:05:24,215 --> 01:05:28,135
+about that or
+
+1817
+01:05:26,054 --> 01:05:29,841
+>> No, that's amazing. And then yeah.
+
+1818
+01:05:28,135 --> 01:05:30,025
+>> Try that darn plugin. It'll do a good
+
+1819
+01:05:29,842 --> 01:05:31,305
+job.
+
+1820
+01:05:30,025 --> 01:05:33,134
+>> Okay, and we'll link [laughter] to this
+
+1821
+01:05:31,304 --> 01:05:34,900
+plugin, by the way. Imagine this is out
+
+1822
+01:05:33,134 --> 01:05:35,266
+there, people can download it, right?
+
+1823
+01:05:34,900 --> 01:05:36,851
+This is
+
+1824
+01:05:35,266 --> 01:05:38,214
+>> Yeah, it is. It's out there. Check it
+
+1825
+01:05:36,851 --> 01:05:38,375
+out.
+
+1826
+01:05:38,215 --> 01:05:39,335
+Yeah.
+
+1827
+01:05:38,375 --> 01:05:41,775
+>> We'll link to it. We'll link to it.
+
+1828
+01:05:39,335 --> 01:05:44,375
+It'll be in the description. Jeff, this
+
+1829
+01:05:41,775 --> 01:05:45,414
+was incredible. We covered so much
+
+1830
+01:05:44,375 --> 01:05:45,574
+ground. I feel like we could talk
+
+1831
+01:05:45,414 --> 01:05:47,534
+another hour.
+
+1832
+01:05:45,574 --> 01:05:50,054
+>> It was all over the place, man. I went
+
+1833
+01:05:47,534 --> 01:05:50,774
+way back into those old guy talking
+
+1834
+01:05:50,054 --> 01:05:52,454
+points.
+
+1835
+01:05:50,775 --> 01:05:55,575
+It was just a hair short of saying, hey
+
+1836
+01:05:52,454 --> 01:05:59,054
+you kids, get off my lawn. [laughter]
+
+1837
+01:05:55,574 --> 01:06:00,855
+>> Get off my agile lawn. Um So before we
+
+1838
+01:05:59,054 --> 01:06:02,054
+get to our very exciting lightning
+
+1839
+01:06:00,855 --> 01:06:03,715
+round, is there anything else that you
+
+1840
+01:06:02,054 --> 01:06:04,914
+wanted to share? Anything you want to
+
+1841
+01:06:03,715 --> 01:06:06,394
+double down on? Anything you want to
+
+1842
+01:06:04,914 --> 01:06:08,154
+leave listeners with to kind of make
+
+1843
+01:06:06,394 --> 01:06:11,994
+sure they take away?
+
+1844
+01:06:08,155 --> 01:06:14,275
+>> Hey, here's what I would like help with.
+
+1845
+01:06:11,994 --> 01:06:16,434
+I really think the biggest problem we
+
+1846
+01:06:14,275 --> 01:06:18,195
+have in the world isn't following a
+
+1847
+01:06:16,434 --> 01:06:18,755
+right process or doing things the right
+
+1848
+01:06:18,195 --> 01:06:22,155
+way.
+
+1849
+01:06:18,755 --> 01:06:24,555
+The biggest problem we have is just
+
+1850
+01:06:22,155 --> 01:06:27,315
+organizing or aligning our values so
+
+1851
+01:06:24,554 --> 01:06:30,554
+that we think and work correctly. If you
+
+1852
+01:06:27,315 --> 01:06:32,954
+work for an organization that has
+
+1853
+01:06:30,554 --> 01:06:35,194
+started to successfully
+
+1854
+01:06:32,954 --> 01:06:38,514
+adopt a product model, started to do
+
+1855
+01:06:35,195 --> 01:06:40,755
+things sanely, please, I'd love to hear
+
+1856
+01:06:38,514 --> 01:06:42,074
+your story because I think you asked a
+
+1857
+01:06:40,755 --> 01:06:43,675
+question earlier in this.
+
+1858
+01:06:42,074 --> 01:06:46,234
+I or I get asked the question all the
+
+1859
+01:06:43,675 --> 01:06:48,435
+time, how can our organization change or
+
+1860
+01:06:46,235 --> 01:06:50,715
+how do we uh
+
+1861
+01:06:48,434 --> 01:06:53,074
+move forward with this stuff? And I just
+
+1862
+01:06:50,715 --> 01:06:56,475
+don't have good answers. I would love to
+
+1863
+01:06:53,074 --> 01:06:58,355
+talk to people that are doing this and
+
+1864
+01:06:56,474 --> 01:07:00,634
+have made it work and have kind of made
+
+1865
+01:06:58,355 --> 01:07:02,474
+this transition and seen it not just the
+
+1866
+01:07:00,635 --> 01:07:05,235
+transition in their own head, but
+
+1867
+01:07:02,474 --> 01:07:07,275
+culturally inside their organization.
+
+1868
+01:07:05,235 --> 01:07:08,635
+Uh uh
+
+1869
+01:07:07,275 --> 01:07:09,035
+please reach out. I'd like to talk to
+
+1870
+01:07:08,635 --> 01:07:10,395
+you.
+
+1871
+01:07:09,034 --> 01:07:11,434
+>> What's the best way for people to reach
+
+1872
+01:07:10,394 --> 01:07:13,675
+out?
+
+1873
+01:07:11,434 --> 01:07:16,074
+>> Oh, find my website, find my email
+
+1874
+01:07:13,675 --> 01:07:17,475
+address. Uh it's easy to do that. Of
+
+1875
+01:07:16,074 --> 01:07:18,794
+course, you can send me a LinkedIn
+
+1876
+01:07:17,474 --> 01:07:20,735
+message. Sometimes a little slow in
+
+1877
+01:07:18,795 --> 01:07:21,534
+getting back to those.
+
+1878
+01:07:20,735 --> 01:07:22,457
+>> Okay.
+
+1879
+01:07:21,534 --> 01:07:24,775
+There we go.
+
+1880
+01:07:22,456 --> 01:07:26,975
+>> But I'm pretty [laughter]
+
+1881
+01:07:24,775 --> 01:07:28,375
+>> Uh based upon my email index being
+
+1882
+01:07:26,976 --> 01:07:29,056
+filled with junk, I'm pretty easy to
+
+1883
+01:07:28,376 --> 01:07:30,856
+find.
+
+1884
+01:07:29,056 --> 01:07:33,056
+>> Somehow it's like those people can find
+
+1885
+01:07:30,856 --> 01:07:34,976
+my email. It's like
+
+1886
+01:07:33,056 --> 01:07:36,496
+those are somehow the people I don't
+
+1887
+01:07:34,976 --> 01:07:37,056
+want to hear from can find it so easily.
+
+1888
+01:07:36,496 --> 01:07:37,215
+>> Yeah.
+
+1889
+01:07:37,056 --> 01:07:39,536
+Yeah.
+
+1890
+01:07:37,215 --> 01:07:41,536
+>> Anyway, Jeff, with that, we have reached
+
+1891
+01:07:39,536 --> 01:07:42,896
+our very exciting lightning round. I've
+
+1892
+01:07:41,536 --> 01:07:44,336
+got five questions for you. Are you
+
+1893
+01:07:42,896 --> 01:07:45,176
+ready?
+
+1894
+01:07:44,335 --> 01:07:46,655
+>> I am.
+
+1895
+01:07:45,175 --> 01:07:49,335
+>> Okay. First question. What are two or
+
+1896
+01:07:46,655 --> 01:07:50,615
+three books you recommend most to other
+
+1897
+01:07:49,335 --> 01:07:51,255
+people? You find yourself recommending
+
+1898
+01:07:50,615 --> 01:07:53,896
+most to other people.
+
+1899
+01:07:51,255 --> 01:07:55,815
+>> I keep wanting to recommend good product
+
+1900
+01:07:53,896 --> 01:07:57,336
+books and things like that. I've got big
+
+1901
+01:07:55,815 --> 01:07:58,855
+stacks. I've got multiple stacks of
+
+1902
+01:07:57,335 --> 01:07:59,975
+books sitting here left for me. I could
+
+1903
+01:07:58,856 --> 01:08:01,356
+pull out everyone and say, what's
+
+1904
+01:07:59,976 --> 01:08:03,276
+important about this book? But there
+
+1905
+01:08:01,356 --> 01:08:05,836
+isn't any one book that's perfect. And
+
+1906
+01:08:03,275 --> 01:08:07,155
+so I hate to say, but the only books I
+
+1907
+01:08:05,835 --> 01:08:08,915
+recommend to people are books that are
+
+1908
+01:08:07,155 --> 01:08:11,036
+just fun to read because that's what's
+
+1909
+01:08:08,916 --> 01:08:13,196
+fun for me lately is not reading more
+
+1910
+01:08:11,036 --> 01:08:14,675
+product books uh where there's some
+
+1911
+01:08:13,195 --> 01:08:17,395
+really great ideas and some bad ideas.
+
+1912
+01:08:14,675 --> 01:08:19,435
+But uh everybody loves the movie uh
+
+1913
+01:08:17,395 --> 01:08:22,675
+Project Hail Mary. Read the freaking
+
+1914
+01:08:19,435 --> 01:08:24,555
+book. It's it's uh 47% better than the
+
+1915
+01:08:22,675 --> 01:08:27,916
+movie. It's it's good.
+
+1916
+01:08:24,555 --> 01:08:30,435
+Uh uh find an author named Edward Ashton
+
+1917
+01:08:27,916 --> 01:08:32,876
+who wrote a book called Mal Goes to War
+
+1918
+01:08:30,435 --> 01:08:35,915
+that's about AI and but he wrote the
+
+1919
+01:08:32,876 --> 01:08:37,175
+book Mickey 7, which became Mickey 17,
+
+1920
+01:08:35,916 --> 01:08:38,895
+that movie. I don't know if you saw that
+
+1921
+01:08:37,175 --> 01:08:40,855
+movie. That's a that was a good movie.
+
+1922
+01:08:38,895 --> 01:08:43,255
+Find Mickey, watch Mickey 17, too.
+
+1923
+01:08:40,855 --> 01:08:45,456
+That's a good movie. And then my one
+
+1924
+01:08:43,255 --> 01:08:48,694
+guilty pleasure book that I'm super
+
+1925
+01:08:45,456 --> 01:08:50,855
+embarrassed to tell people to read,
+
+1926
+01:08:48,694 --> 01:08:53,536
+other than the fact that millions of
+
+1927
+01:08:50,855 --> 01:08:57,095
+other people have found it, is read read
+
+1928
+01:08:53,536 --> 01:09:00,336
+the Dungeon Crawler Carl series. It is
+
+1929
+01:08:57,095 --> 01:09:02,975
+so I just resisted reading that series
+
+1930
+01:09:00,336 --> 01:09:05,735
+for years and years and years. I finally
+
+1931
+01:09:02,975 --> 01:09:07,615
+uh not I actually I listened to it on
+
+1932
+01:09:05,734 --> 01:09:09,855
+Audible and my gosh, it's so good. And
+
+1933
+01:09:07,615 --> 01:09:10,815
+it'll be a TV series in a couple years,
+
+1934
+01:09:09,855 --> 01:09:13,855
+too.
+
+1935
+01:09:10,815 --> 01:09:16,175
+>> Amazing. Favorite recent movie or TV
+
+1936
+01:09:13,855 --> 01:09:17,895
+show you have really enjoyed.
+
+1937
+01:09:16,175 --> 01:09:19,376
+>> Recent? Does it have to be recent?
+
+1938
+01:09:17,895 --> 01:09:21,375
+>> Doesn't have to be. Doesn't have to be.
+
+1939
+01:09:19,376 --> 01:09:23,576
+>> Well, now this it's the my biggest
+
+1940
+01:09:21,376 --> 01:09:25,376
+challenge with uh with TV shows is
+
+1941
+01:09:23,576 --> 01:09:26,775
+finding something that I like to watch
+
+1942
+01:09:25,376 --> 01:09:27,137
+and Heather likes to watch.
+
+1943
+01:09:26,775 --> 01:09:29,376
+>> Yeah.
+
+1944
+01:09:27,136 --> 01:09:31,136
+>> Or my partner likes to watch. That's the
+
+1945
+01:09:29,377 --> 01:09:32,817
+challenge. The stuff I love, she's going
+
+1946
+01:09:31,136 --> 01:09:33,336
+to hate. The stuff she loves
+
+1947
+01:09:32,817 --> 01:09:38,337
+>> Yeah.
+
+1948
+01:09:33,337 --> 01:09:40,696
+>> I can't watch yet another uh BBC period
+
+1949
+01:09:38,337 --> 01:09:42,458
+piece and and stuff like that. But
+
+1950
+01:09:40,695 --> 01:09:43,617
+Widow's Bay, that's pretty cool.
+
+1951
+01:09:42,457 --> 01:09:45,577
+>> I saw that. I saw that.
+
+1952
+01:09:43,617 --> 01:09:48,578
+>> Um but um yeah, that's great. And then
+
+1953
+01:09:45,578 --> 01:09:50,736
+my, old my old go-to movie that I'm
+
+1954
+01:09:48,578 --> 01:09:53,538
+embarrassed to watch: but the the
+
+1955
+01:09:50,735 --> 01:09:57,336
+director is so good, uh and, and there's
+
+1956
+01:09:53,537 --> 01:09:59,336
+so many cool things in it that, uh, are
+
+1957
+01:09:57,337 --> 01:10:01,578
+technical, and the way it transitions
+
+1958
+01:09:59,337 --> 01:10:03,817
+from scene to scene, and, uh, but
+
+1959
+01:10:01,578 --> 01:10:05,617
+everybody hates so many people hate this
+
+1960
+01:10:03,817 --> 01:10:08,896
+movie. It's go back and watch Scott
+
+1961
+01:10:05,617 --> 01:10:11,337
+Pilgrim versus the World. Uh uh and
+
+1962
+01:10:08,896 --> 01:10:13,018
+count the number of actors that movie
+
+1963
+01:10:11,337 --> 01:10:14,437
+that went on to be superheroes, starting
+
+1964
+01:10:13,018 --> 01:10:15,817
+with Captain America.
+
+1965
+01:10:14,436 --> 01:10:17,376
+>> I'll share a tip with you real quick, uh
+
+1966
+01:10:15,817 --> 01:10:17,856
+something I was watching last night that
+
+1967
+01:10:17,377 --> 01:10:18,297
+was
+
+1968
+01:10:17,856 --> 01:10:20,856
+>> Oh.
+
+1969
+01:10:18,296 --> 01:10:23,376
+>> fun for me and my wife. It's uh it's on
+
+1970
+01:10:20,856 --> 01:10:24,777
+Amazon Prime. It's a British reality
+
+1971
+01:10:23,377 --> 01:10:26,217
+sort of show. It's called Laughing Out
+
+1972
+01:10:24,777 --> 01:10:27,581
+Loud or Laugh Out Loud or something like
+
+1973
+01:10:26,216 --> 01:10:28,696
+that, where it's a bunch of comedians.
+
+1974
+01:10:27,581 --> 01:10:30,297
+>> I'm going to write it down.
+
+1975
+01:10:28,697 --> 01:10:31,237
+>> Okay. I have to find the actual name.
+
+1976
+01:10:30,296 --> 01:10:33,312
+We'll put it
+
+1977
+01:10:31,237 --> 01:10:35,018
+we'll put it under my picture and
+
+1978
+01:10:33,313 --> 01:10:36,737
+[laughter] so people actually know. So
+
+1979
+01:10:35,018 --> 01:10:39,936
+the premise is it's a bunch of comedians
+
+1980
+01:10:36,737 --> 01:10:41,538
+get stuck in a room and they have to not
+
+1981
+01:10:39,936 --> 01:10:44,176
+laugh.
+
+1982
+01:10:41,537 --> 01:10:44,896
+And if you laugh, you're out.
+
+1983
+01:10:44,176 --> 01:10:46,777
+And so they're just all
+
+1984
+01:10:44,896 --> 01:10:48,216
+>> And that sounds hilarious.
+
+1985
+01:10:46,777 --> 01:10:48,617
+>> And they're all British, hilarious
+
+1986
+01:10:48,216 --> 01:10:51,336
+comedians.
+
+1987
+01:10:48,617 --> 01:10:51,817
+>> Sounds like uh the Drunk History kind of
+
+1988
+01:10:51,337 --> 01:10:53,737
+a thing.
+
+1989
+01:10:51,817 --> 01:10:54,840
+>> Yeah. [laughter] And there's no yeah.
+
+1990
+01:10:53,737 --> 01:10:54,863
+And yeah, they get a yellow card, a red
+
+1991
+01:10:54,840 --> 01:10:56,458
+card.
+
+1992
+01:10:54,863 --> 01:10:58,498
+>> But but nobody's drunk. Yeah.
+
+1993
+01:10:56,457 --> 01:10:59,136
+>> Nobody's drunk. Yeah, so good.
+
+1994
+01:10:58,497 --> 01:11:01,018
+>> I want to see that. That sounds fun.
+
+1995
+01:10:59,136 --> 01:11:03,657
+>> So it's like painful to watch them not
+
+1996
+01:11:01,018 --> 01:11:05,256
+laugh. Like oh my god, they're having
+
+1997
+01:11:03,657 --> 01:11:06,737
+such a bad time because they love
+
+1998
+01:11:05,256 --> 01:11:07,096
+laughing, you know?
+
+1999
+01:11:06,737 --> 01:11:07,817
+>> Yeah.
+
+2000
+01:11:07,096 --> 01:11:08,216
+>> Okay.
+
+2001
+01:11:07,817 --> 01:11:11,777
+>> Perfect.
+
+2002
+01:11:08,216 --> 01:11:13,936
+>> Move moving on. Uh favorite slash most
+
+2003
+01:11:11,777 --> 01:11:15,377
+interesting AI product you have recently
+
+2004
+01:11:13,936 --> 01:11:17,176
+discovered, used.
+
+2005
+01:11:15,377 --> 01:11:18,737
+>> I that's so I knew that question was
+
+2006
+01:11:17,176 --> 01:11:21,176
+coming and I have no answer to that.
+
+2007
+01:11:18,737 --> 01:11:22,617
+I've been actively avoiding AI for
+
+2008
+01:11:21,176 --> 01:11:24,856
+years. I have
+
+2009
+01:11:22,617 --> 01:11:26,177
+I have 20 something kids in college and
+
+2010
+01:11:24,856 --> 01:11:29,179
+everybody has 20 something kids in
+
+2011
+01:11:26,176 --> 01:11:33,058
+college. They're very against AI and uh
+
+2012
+01:11:29,179 --> 01:11:35,019
+no, not 20, 20 something kids. Well,
+
+2013
+01:11:33,059 --> 01:11:38,059
+yeah, okay, I can understand how you got
+
+2014
+01:11:35,019 --> 01:11:38,814
+that wrong. No. I'm from Utah, but not
+
+2015
+01:11:38,059 --> 01:11:39,939
+that way.
+
+2016
+01:11:38,814 --> 01:11:42,259
+[laughter]
+
+2017
+01:11:39,939 --> 01:11:44,499
+I have two kids in college, but they're
+
+2018
+01:11:42,259 --> 01:11:46,698
+very anti-AI, and I kind of ignore the
+
+2019
+01:11:44,498 --> 01:11:49,179
+AI features that are going to a lot of
+
+2020
+01:11:46,698 --> 01:11:51,338
+products. But, uh, but I'm starting to
+
+2021
+01:11:49,179 --> 01:11:53,179
+notice some of those, uh,
+
+2022
+01:11:51,338 --> 01:11:54,738
+uh,
+
+2023
+01:11:53,179 --> 01:11:57,059
+you know, actually. And I couldn't think
+
+2024
+01:11:54,738 --> 01:11:58,978
+of any AI things, but my security
+
+2025
+01:11:57,059 --> 01:12:00,859
+cameras that have the AI tracker and
+
+2026
+01:11:58,979 --> 01:12:02,619
+they automatically turn I just love
+
+2027
+01:12:00,859 --> 01:12:04,459
+freaking watching security videos
+
+2028
+01:12:02,618 --> 01:12:06,378
+because the the camera starts to turn
+
+2029
+01:12:04,458 --> 01:12:08,458
+and track people, and people notice and
+
+2030
+01:12:06,378 --> 01:12:10,298
+they look and they move and they start
+
+2031
+01:12:08,458 --> 01:12:12,418
+to perform and do things. I love
+
+2032
+01:12:10,298 --> 01:12:15,338
+watching people on the security camera.
+
+2033
+01:12:12,418 --> 01:12:18,298
+That's great. But as I start to work
+
+2034
+01:12:15,338 --> 01:12:20,059
+more with Claude and Chat GPT, what I'm
+
+2035
+01:12:18,298 --> 01:12:22,219
+really pushing it to do and what I'm
+
+2036
+01:12:20,059 --> 01:12:24,538
+really I start messing with Claude. I
+
+2037
+01:12:22,219 --> 01:12:26,739
+start messing with Chat GPT. I start
+
+2038
+01:12:24,538 --> 01:12:29,498
+making good jokes and teaching it
+
+2039
+01:12:26,738 --> 01:12:31,658
+creating this uh creating the plugin. I
+
+2040
+01:12:29,498 --> 01:12:33,418
+start telling it to match my voice, make
+
+2041
+01:12:31,658 --> 01:12:34,538
+a joke every once in a while, be
+
+2042
+01:12:33,418 --> 01:12:36,738
+sarcastic.
+
+2043
+01:12:34,538 --> 01:12:39,338
+And what I love starting to see about
+
+2044
+01:12:36,738 --> 01:12:41,298
+Claude and Chat GPT is a personality
+
+2045
+01:12:39,338 --> 01:12:44,139
+start to emerge and I don't know, that's
+
+2046
+01:12:41,298 --> 01:12:46,979
+what makes that makes me happy is to see
+
+2047
+01:12:44,139 --> 01:12:48,939
+that even though it might be ultimately
+
+2048
+01:12:46,979 --> 01:12:50,139
+based upon most science fiction novels,
+
+2049
+01:12:48,939 --> 01:12:51,119
+it's going to end up being totally
+
+2050
+01:12:50,139 --> 01:12:53,159
+frightening.
+
+2051
+01:12:51,118 --> 01:12:54,478
+>> But until then, we'll have a good time.
+
+2052
+01:12:53,158 --> 01:12:56,238
+Uh [laughter]
+
+2053
+01:12:54,479 --> 01:12:59,380
+Uh sounds like you're getting AI pill,
+
+2054
+01:12:56,238 --> 01:13:00,759
+Jeff Patton. What a what a twist.
+
+2055
+01:12:59,380 --> 01:13:01,798
+[laughter]
+
+2056
+01:13:00,759 --> 01:13:04,918
+Okay, two more questions.
+
+2057
+01:13:01,798 --> 01:13:06,958
+>> Yeah, I I took the red pill. All right.
+
+2058
+01:13:04,918 --> 01:13:08,118
+>> So, coming for us all. Okay, uh two more
+
+2059
+01:13:06,958 --> 01:13:09,479
+questions. Do you have a favorite life
+
+2060
+01:13:08,118 --> 01:13:10,518
+motto that you often come back to in
+
+2061
+01:13:09,479 --> 01:13:13,838
+work or in life?
+
+2062
+01:13:10,519 --> 01:13:16,679
+>> Uh an old uh friend of mine who was the
+
+2063
+01:13:13,838 --> 01:13:18,038
+lead guitar player for a punk band uh
+
+2064
+01:13:16,679 --> 01:13:19,559
+here when I grew up.
+
+2065
+01:13:18,038 --> 01:13:21,038
+He used to just and I couldn't find
+
+2066
+01:13:19,559 --> 01:13:23,279
+where he referenced it or where it came
+
+2067
+01:13:21,038 --> 01:13:25,198
+from. Uh his variation of the golden
+
+2068
+01:13:23,279 --> 01:13:27,559
+rule is don't cause trouble for other
+
+2069
+01:13:25,198 --> 01:13:29,078
+people. Uh and I keep going back to
+
+2070
+01:13:27,559 --> 01:13:30,860
+that. It's just think about people
+
+2071
+01:13:29,078 --> 01:13:32,939
+around you. Are you making life worse
+
+2072
+01:13:30,859 --> 01:13:34,539
+them? Don't just make life worse for
+
+2073
+01:13:32,939 --> 01:13:37,699
+other people. But I wrote down a bunch
+
+2074
+01:13:34,539 --> 01:13:39,739
+of uh things to this and the first thing
+
+2075
+01:13:37,699 --> 01:13:41,059
+I wrote down was the thing I keep
+
+2076
+01:13:39,739 --> 01:13:43,460
+telling people when I'm working with
+
+2077
+01:13:41,060 --> 01:13:44,660
+them, when I'm working with teams, is
+
+2078
+01:13:43,460 --> 01:13:48,100
+this isn't fun.
+
+2079
+01:13:44,659 --> 01:13:50,340
+This should be fun. Uh if we try if this
+
+2080
+01:13:48,100 --> 01:13:53,020
+if we're not having fun doing this, then
+
+2081
+01:13:50,340 --> 01:13:54,699
+we're doing something wrong. Um so,
+
+2082
+01:13:53,020 --> 01:13:56,240
+don't cause trouble for other people and
+
+2083
+01:13:54,699 --> 01:13:57,260
+have fun.
+
+2084
+01:13:56,239 --> 01:13:59,819
+That's all I got.
+
+2085
+01:13:57,260 --> 01:14:01,860
+>> I uh we're of the same mind. I have this
+
+2086
+01:13:59,819 --> 01:14:04,139
+placard that I'll show on on YouTube in
+
+2087
+01:14:01,859 --> 01:14:04,899
+front of me that reminds me as we're
+
+2088
+01:14:04,140 --> 01:14:06,700
+chatting, have fun.
+
+2089
+01:14:04,899 --> 01:14:08,539
+>> Oh. I like the reminder to breathe.
+
+2090
+01:14:06,699 --> 01:14:10,579
+>> To breathe, also very important.
+
+2091
+01:14:08,539 --> 01:14:12,659
+>> By the way, you read that book?
+
+2092
+01:14:10,579 --> 01:14:12,699
+>> I did. I just read it. I have it right
+
+2093
+01:14:12,659 --> 01:14:15,380
+here.
+
+2094
+01:14:12,699 --> 01:14:16,760
+>> I love it. I know. It's frightening. My
+
+2095
+01:14:15,380 --> 01:14:19,480
+gosh.
+
+2096
+01:14:16,760 --> 01:14:21,199
+Yeah, I next time I got on my mountain
+
+2097
+01:14:19,479 --> 01:14:23,220
+bike, I tried to go do a whole ride with
+
+2098
+01:14:21,199 --> 01:14:23,800
+only breathing through my nose.
+
+2099
+01:14:23,220 --> 01:14:24,399
+[laughter]
+
+2100
+01:14:23,800 --> 01:14:25,739
+>> It's a hyperventilation.
+
+2101
+01:14:24,399 --> 01:14:27,021
+>> And it was so hard.
+
+2102
+01:14:25,739 --> 01:14:28,493
+>> Yeah, yeah. Oh my god. That book is so
+
+2103
+01:14:27,021 --> 01:14:29,966
+good. I had a gift guy come out recently
+
+2104
+01:14:28,493 --> 01:14:30,488
+and I recommended it and it's like a few
+
+2105
+01:14:29,966 --> 01:14:30,679
+books rewire.
+
+2106
+01:14:30,488 --> 01:14:31,105
+>> Yeah.
+
+2107
+01:14:30,679 --> 01:14:32,341
+>> It's so good.
+
+2108
+01:14:31,105 --> 01:14:33,622
+>> Yeah, it's a good book. That's a good
+
+2109
+01:14:32,341 --> 01:14:35,070
+book. Go back, put that on my list of
+
+2110
+01:14:33,622 --> 01:14:36,910
+favorite books. That's a good book.
+
+2111
+01:14:35,070 --> 01:14:37,920
+There's a bunch of books like that that
+
+2112
+01:14:36,911 --> 01:14:39,701
+are good, but you know,
+
+2113
+01:14:37,920 --> 01:14:41,600
+>> Amazing. Yeah. There's a few books that
+
+2114
+01:14:39,701 --> 01:14:43,144
+rewire the way you like really operate
+
+2115
+01:14:41,600 --> 01:14:43,500
+in the in day-to-day and that book
+
+2116
+01:14:43,144 --> 01:14:44,923
+really
+
+2117
+01:14:43,500 --> 01:14:47,079
+>> Ditto. Yeah, I like that one too.
+
+2118
+01:14:44,923 --> 01:14:49,760
+>> Amazing. Okay, final question. Uh you
+
+2119
+01:14:47,079 --> 01:14:52,720
+travel you travel This is not scary.
+
+2120
+01:14:49,760 --> 01:14:54,159
+>> It is.
+
+2121
+01:14:52,720 --> 01:14:55,920
+>> The question is just you you travel a
+
+2122
+01:14:54,159 --> 01:14:56,939
+lot. You go visit a lot of different
+
+2123
+01:14:55,920 --> 01:14:59,180
+companies all over the world. Do you
+
+2124
+01:14:56,939 --> 01:15:00,659
+have a favorite city? What's your
+
+2125
+01:14:59,180 --> 01:15:01,539
+favorite place to be other than where
+
+2126
+01:15:00,659 --> 01:15:03,099
+you are?
+
+2127
+01:15:01,539 --> 01:15:04,859
+>> This is a hard question to answer. I
+
+2128
+01:15:03,100 --> 01:15:06,500
+have traveled all around the world so
+
+2129
+01:15:04,859 --> 01:15:08,539
+many times. I can wake up at a Hilton
+
+2130
+01:15:06,500 --> 01:15:10,420
+hotel in Tokyo or a Hilton hotel in
+
+2131
+01:15:08,539 --> 01:15:12,300
+Switzerland and I can wake up and go, I
+
+2132
+01:15:10,420 --> 01:15:14,100
+don't know where I am because this hotel
+
+2133
+01:15:12,300 --> 01:15:15,779
+room looks exactly the same. I don't get
+
+2134
+01:15:14,100 --> 01:15:17,460
+out as a tourist enough. I've got a lot
+
+2135
+01:15:15,779 --> 01:15:19,179
+of fun stories, but the only place I
+
+2136
+01:15:17,460 --> 01:15:21,380
+look forward going back to and where I
+
+2137
+01:15:19,180 --> 01:15:23,340
+now have a home and live is Astoria,
+
+2138
+01:15:21,380 --> 01:15:24,819
+Oregon. Now, if you don't know where
+
+2139
+01:15:23,340 --> 01:15:28,340
+Astoria, Oregon is, you should
+
+2140
+01:15:24,819 --> 01:15:30,819
+immediately uh go re-rent the movie
+
+2141
+01:15:28,340 --> 01:15:33,221
+Goonies. Because it's about them trying,
+
+2142
+01:15:30,819 --> 01:15:36,261
+the kids trying to save Astoria, and it
+
+2143
+01:15:33,221 --> 01:15:39,061
+is a stupid little
+
+2144
+01:15:36,261 --> 01:15:42,020
+fishing town uh, or it used to be a
+
+2145
+01:15:39,061 --> 01:15:43,622
+harbor town on the north, farthest
+
+2146
+01:15:42,020 --> 01:15:46,701
+north, farthest west you can go in
+
+2147
+01:15:43,622 --> 01:15:50,021
+Oregon, where you can always get fresh
+
+2148
+01:15:46,702 --> 01:15:51,940
+seafood. And it's still... I used to
+
+2149
+01:15:50,020 --> 01:15:54,301
+live a long time in Park City, Utah,
+
+2150
+01:15:51,940 --> 01:15:57,541
+which is kind of got a cool small town
+
+2151
+01:15:54,301 --> 01:16:00,381
+culture, but uh the, post Sundance Film
+
+2152
+01:15:57,541 --> 01:16:02,421
+Festival and post big ski resorts, it
+
+2153
+01:16:00,381 --> 01:16:05,940
+was just totally tourist out.
+
+2154
+01:16:02,421 --> 01:16:08,461
+Astoria isn't. Uh it's it makes me happy
+
+2155
+01:16:05,940 --> 01:16:10,900
+every time I'm there and it's always
+
+2156
+01:16:08,461 --> 01:16:11,541
+nice to get oysters that are hours old.
+
+2157
+01:16:10,900 --> 01:16:14,440
+So.
+
+2158
+01:16:11,541 --> 01:16:16,520
+>> I'm sold. I'm on my way.
+
+2159
+01:16:14,440 --> 01:16:18,362
+Jeff, this was amazing. Uh you're
+
+2160
+01:16:16,520 --> 01:16:19,881
+awesome. Thank you so much for being
+
+2161
+01:16:18,362 --> 01:16:21,122
+here. I usually ask what's something
+
+2162
+01:16:19,881 --> 01:16:22,681
+listeners can do for you? You already
+
+2163
+01:16:21,122 --> 01:16:23,961
+answered that earlier. Send you stories
+
+2164
+01:16:22,681 --> 01:16:26,282
+of successful transformation.
+
+2165
+01:16:23,961 --> 01:16:30,122
+>> Yeah, please. I I need I've transitioned
+
+2166
+01:16:26,282 --> 01:16:33,601
+from doing to coaching and consulting
+
+2167
+01:16:30,122 --> 01:16:36,282
+and I live on the fumes from other
+
+2168
+01:16:33,601 --> 01:16:38,641
+people's stories. I need I need your
+
+2169
+01:16:36,282 --> 01:16:41,242
+experiences, your stories help me a lot.
+
+2170
+01:16:38,641 --> 01:16:43,440
+>> Well, we've uh we've all uh benefited
+
+2171
+01:16:41,242 --> 01:16:45,362
+from the fumes of your stories and fumes
+
+2172
+01:16:43,440 --> 01:16:46,041
+sounds like the not a not a nice thing,
+
+2173
+01:16:45,362 --> 01:16:48,001
+so.
+
+2174
+01:16:46,041 --> 01:16:50,322
+>> Not good. [laughter]
+
+2175
+01:16:48,001 --> 01:16:52,400
+Let's let's let's rework that.
+
+2176
+01:16:50,322 --> 01:16:54,202
+>> Let's workshop that.
+
+2177
+01:16:52,400 --> 01:16:55,961
+>> Let's give it another iteration.
+
+2178
+01:16:54,202 --> 01:16:57,722
+>> We've all benefited from your user
+
+2179
+01:16:55,961 --> 01:16:59,802
+stories.
+
+2180
+01:16:57,721 --> 01:17:02,460
+Uh anyway, Jeff, thank you so much for
+
+2181
+01:16:59,801 --> 01:17:03,540
+being here. This was amazing.
+
+2182
+01:17:02,461 --> 01:17:05,981
+>> No worries.
+
+2183
+01:17:03,541 --> 01:17:07,702
+>> Bye everyone. Thank you so much for
+
+2184
+01:17:05,980 --> 01:17:09,420
+listening. If you found this valueable,
+
+2185
+01:17:07,702 --> 01:17:11,702
+you can subscribe to the show on Apple
+
+2186
+01:17:09,421 --> 01:17:13,061
+podcast, Spotify, or your favorite
+
+2187
+01:17:11,702 --> 01:17:15,101
+podcast app.
+
+2188
+01:17:13,061 --> 01:17:17,261
+Also, please consider giving us a rating
+
+2189
+01:17:15,101 --> 01:17:19,301
+or leaving a review as that really helps
+
+2190
+01:17:17,261 --> 01:17:21,420
+other listeners find the podcast. You
+
+2191
+01:17:19,301 --> 01:17:24,641
+can find all past episodes or learn more
+
+2192
+01:17:21,421 --> 01:17:27,622
+about the show at lennyspodcast.com.
+
+2193
+01:17:24,641 --> 01:17:27,621
+See you in the next episode.
