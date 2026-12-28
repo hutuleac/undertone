@@ -1,0 +1,1869 @@
+{
+ "_doc": "AI methods, prompts, tips and tools from briefs written before PLAYBOOK rows carried an `ai` field. Keyed by video id; ignored for a brief that has its own `ai` rows. Quotation marks in name/what = the speaker's own words.",
+ "fsTtKywmWlU": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Turn a good agent run into a reusable skill",
+   "what": "Do the task once with a fully loaded agent, then freeze what worked so it runs again",
+   "steps": [
+    "Run the task with an agent given plenty of context",
+    "Iterate until the result is right",
+    "Convert the successful trace into markdown, code and tests",
+    "Schedule it if it repeats"
+   ],
+   "tool": "Open Claw, Hermes Agent",
+   "who": "Garry Tan",
+   "theme": "markdown-employee"
+  }
+ ],
+ "ekK8urKHPMQ": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Split agents by domain, with one chief of staff on top",
+   "what": "Narrow agents can be tuned and quality-checked; one top agent coordinates them",
+   "who": "Alex Atallah",
+   "theme": "general-vs-specialized"
+  }
+ ],
+ "Zx1Ec8LWFeM": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Bring agents into existing workflows like new hires",
+   "what": "Treating them as people inside the current process has lasted better than building a parallel system",
+   "theme": "agent-as-employee"
+  }
+ ],
+ "rn_afJaPldg": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Redesign the work instead of copying a person's steps",
+   "what": "Agents can try 50 things in parallel, so replaying one person's steps 1 to 5 wastes them",
+   "who": "Matt Garman",
+   "theme": "enterprise-agents-trust"
+  }
+ ],
+ "Z-c11pV_uvU": [
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Build the agent loop yourself",
+   "what": "The model only asks for a tool; your code runs it and feeds the result back",
+   "steps": [
+    "Call the model with the messages",
+    "Read stop_reason",
+    "If it is tool_use, run the tool and append the result",
+    "Call again until the model stops"
+   ],
+   "who": "Frank Coyle",
+   "theme": "stop-reason-loop"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Always check why the model stopped",
+   "what": "Running out of tokens also stops it, leaving a partial answer you must handle",
+   "who": "Frank Coyle",
+   "theme": "stop-reason-loop"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "One agent, one job, one or two tools",
+   "what": "More context costs more and confuses the model; a big window is no reason to fill it",
+   "who": "Frank Coyle",
+   "theme": "specialized-agents"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give a critic agent only the claim and the evidence",
+   "what": "Without the reasoning behind the claim it is less likely to drift into agreement",
+   "who": "Frank Coyle",
+   "theme": "specialized-agents"
+  }
+ ],
+ "04FAVmmLSGc": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Ask agents for small pull requests",
+   "what": "History stays readable and a bad change is easy to undo",
+   "who": "Lauren Tan",
+   "theme": "trust-curve"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Give the agent a feature map",
+   "what": "A file saying where each feature is and how to reach it, so even a thin bug report is usable",
+   "steps": [
+    "List each feature and where it lives",
+    "Say how to reach it, with shortcuts and elements to use",
+    "Let the agent run the app and reproduce the bug"
+   ],
+   "tool": "Cursor",
+   "who": "Lauren Tan",
+   "theme": "verification"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Build trust in agents",
+   "what": "you still check everything by hand",
+   "steps": [
+    "Build a verification skill so the agent can run the app.",
+    "Add a feature map.",
+    "Watch it work on your own machine.",
+    "Turn each failure into a skill or a build check.",
+    "Move to cloud agents that pick up bug reports.",
+    "Allow automatic merges last."
+   ],
+   "who": "Lauren Tan",
+   "theme": "trust-curve"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Test a skill",
+   "what": "every time a skill changes",
+   "steps": [
+    "Have a coordinator agent write a scoring guide.",
+    "Run many sub-agents in separate folders with neutral names.",
+    "Score them with a different model.",
+    "Revise and repeat until the scores hold."
+   ],
+   "who": "Lauren Tan",
+   "theme": "skills-evals"
+  }
+ ],
+ "we5kyHc751I": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Turn your hard-to-explain judgement calls into a skill",
+   "what": "Back-test the agent on your past decisions until it reasons like you",
+   "steps": [
+    "Gather dozens of past decisions with the request, notes and your reply",
+    "Keep your decision and reasons out of the evidence and set some cases aside",
+    "Talk the odd cases through with the agent for a first draft of the skill",
+    "Have it run the old cases with a recommendation, a reason and what it still needs",
+    "Revise where it disagreed with you and rerun the set"
+   ],
+   "who": "Nate B Jones",
+   "theme": "hill-climbing"
+  }
+ ],
+ "y2-O5g-4qzQ": [
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Ask for the pro and con as for a six-year-old",
+   "what": "Explaining both sides simply teaches a child how to think, not just the answer",
+   "who": "Jordi Visser",
+   "theme": "mainstream-adoption"
+  }
+ ],
+ "l4C5rFtBVEU": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Scope an agent's access per person and approve from your phone or watch",
+   "what": "A team assistant with selective access per member, asking permission with a button",
+   "who": "Bill Barhydt",
+   "theme": "agents-at-work"
+  }
+ ],
+ "MbKlEvW9YAQ": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "Ask why two companies attack the same space differently",
+   "what": "Better than show me the next big stock: ask how A and B differ and who has the edge",
+   "who": "Eric Jackson",
+   "theme": "retail-and-ai"
+  }
+ ],
+ "huUoyFrZW08": [
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "Weekly AI life-coach check-in",
+   "what": "A fixed weekly slot where the assistant asks, suggests and follows up",
+   "steps": [
+    "Pick a fixed time each week",
+    "Have it ask 10 questions on life, workouts, diet and work",
+    "Ask for improvements",
+    "Check whether last week's plan got done"
+   ],
+   "tool": "Muse",
+   "who": "Jordi Visser",
+   "theme": "ai-life-coach"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Keep your AI memories in a shared backup",
+   "what": "Have each assistant write new memories to Drive, Notion or Obsidian so new tools can read them",
+   "tool": "Google Drive, Notion, Obsidian",
+   "theme": "ai-life-coach"
+  },
+  {
+   "ai": "business",
+   "kind": "prompt",
+   "name": "Ask for a 45-day plan to sell a stuck asset",
+   "what": "Grok returned comparables and a list of local buyers to call",
+   "tool": "Grok",
+   "who": "Anthony Pompliano",
+   "theme": "ai-smarter-than-you"
+  }
+ ],
+ "TDOyoS4SMrk": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Extract data from charts and merge them",
+   "what": "Feed chart images to the model, correct the numbers, combine into one chart",
+   "steps": [
+    "Save charts from your sources",
+    "Ask the model to extract approximate data",
+    "Correct the values",
+    "Have it merge them into one chart"
+   ],
+   "who": "Jordi Visser",
+   "theme": "ai-use"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Ask several models and merge the answers",
+   "what": "For a practical problem such as a stain, combine ChatGPT, Gemini and Claude",
+   "tool": "ChatGPT, Gemini, Claude",
+   "who": "Jordi Visser",
+   "theme": "ai-use"
+  },
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "Build a personal health coach",
+   "what": "Wearable data, food photos and yearly goals in one place with a dashboard",
+   "steps": [
+    "Connect Garmin and Apple Health data",
+    "Send photos of food",
+    "Set 12-month goals",
+    "Read it on a simple web dashboard"
+   ],
+   "tool": "Grok",
+   "who": "Anthony Pompliano",
+   "theme": "ai-use"
+  }
+ ],
+ "z622mDQCucE": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Let an agent take support tickets to a pull request",
+   "what": "The agent investigates, recreates the bug and writes the fix; a human reviews before release",
+   "steps": [
+    "Route each ticket to the agent",
+    "It investigates and recreates the bug",
+    "It writes the code and opens a pull request",
+    "A person reviews before it goes live"
+   ],
+   "who": "Anthony Pompliano",
+   "theme": "rsi-jobs"
+  }
+ ],
+ "yBpi_wzxrDk": [
+  {
+   "ai": "writing",
+   "kind": "prompt",
+   "name": "Find the keywords your resume is missing",
+   "what": "Paste the job description and resume and ask what important keywords are absent; don't claim skills you lack",
+   "who": "Jeremy Schifeling",
+   "theme": "where-ai-helps-and-hurts"
+  },
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "Ask which roles fit your strengths",
+   "what": "Feed it strengths and interests to surface paths you would not guess",
+   "who": "Jeremy Schifeling",
+   "theme": "where-ai-helps-and-hurts"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Use a learning mode when you want to learn",
+   "what": "Socratic modes guide instead of answering; you have to resist asking for the answer",
+   "who": "Jeremy Schifeling",
+   "theme": "where-ai-helps-and-hurts"
+  }
+ ],
+ "OYx_Ey4edZg": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Audit contracts against the books",
+   "what": "Agents read every signed contract and the accounting ledgers to find underbilling",
+   "steps": [
+    "Give agents the signed contracts",
+    "Have them map the accounting ledgers",
+    "Compare what each contract allows with what was billed"
+   ],
+   "tool": "QuickBooks",
+   "who": "Brad Lea",
+   "theme": "operator-workflows"
+  },
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Spot videos worth reacting to",
+   "what": "A script ranks videos that beat their channel baseline",
+   "steps": [
+    "Pull recent videos from chosen channels through the YouTube API",
+    "Set each channel's baseline",
+    "Rank anything above 1.5 times it"
+   ],
+   "tool": "YouTube API",
+   "who": "Tom Bilyeu",
+   "theme": "operator-workflows"
+  },
+  {
+   "ai": "writing",
+   "kind": "tip",
+   "name": "When the model learns the wrong lesson, reset the context",
+   "what": "Start a new project or reload the data without the off-topic material",
+   "who": "Tom Bilyeu",
+   "theme": "operator-workflows"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Split the job and ask which part AI can do",
+   "what": "Research, writing or pattern detection, one task at a time",
+   "who": "Tom Bilyeu",
+   "theme": "operator-workflows"
+  }
+ ],
+ "DKM94g3Hr_M": [
+  {
+   "ai": "research",
+   "kind": "tip",
+   "name": "Stop models copying each other in a comparison",
+   "what": "Share only totals weekly and full holdings monthly when running several against one another",
+   "who": "Brandon Doyle",
+   "theme": "five-ai-experiment-results"
+  }
+ ],
+ "AabK-NTWK5s": [
+  {
+   "ai": "coding",
+   "kind": "prompt",
+   "name": "Say a brilliant friend found a tenfold speedup",
+   "what": "Then ask the agent to help you find it; on well-tuned code it returned sixfold",
+   "who": "Tobi Lütke, told by David Heinemeier Hansson",
+   "theme": "open-prompts"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Prompt like PDI",
+   "what": "when you want more than you can specify",
+   "steps": [
+    "State the problem or the wish in one plain sentence.",
+    "Leave out tools and methods.",
+    "Set the ambition higher than you think possible.",
+    "Look at what comes back and keep only what you want.",
+    "Push again with a new hunch."
+   ],
+   "who": "David Heinemeier Hansson",
+   "theme": "open-prompts"
+  }
+ ],
+ "YP_3_E5f3SQ": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Build an agent stack layer by layer",
+   "what": "From mission to execution with a governance wrapper",
+   "steps": [
+    "Write the mission and limits in machine-readable form",
+    "Add sensing and analysis of the outside world",
+    "Keep human judgement at the decision layer",
+    "Execute, then close the learning loop",
+    "Wrap it in evals, review queues, logs and rollback"
+   ],
+   "who": "Salim Ismail",
+   "theme": "agent-stack-and-career-advice"
+  }
+ ],
+ "WwGqcY0-_78": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Put client data in one place and query it in plain language",
+   "what": "An advisory firm answered in a day what took six people weeks",
+   "steps": [
+    "Pull the source systems into one data lake",
+    "Connect a model to it",
+    "Ask combined questions across clients"
+   ],
+   "who": "Ritholtz Wealth",
+   "theme": "ai-in-the-practice"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Mine meeting notes for life events",
+   "what": "So the whole team turns up informed about what matters to the client",
+   "theme": "ai-in-the-practice"
+  }
+ ],
+ "b_Gj2Xlerac": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Run the same task on several models at once",
+   "what": "Treat wasted tokens as cheap; judge only your time and the output",
+   "tool": "Codex, Claude, Gemini",
+   "who": "Naval Ravikant",
+   "theme": "waste-tokens-save-time"
+  }
+ ],
+ "Y3irTNjtfxs": [
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Put in 100 hours before judging AI",
+   "what": "Chatting instead of searching doesn't count; aim at agents that work while you sleep",
+   "who": "Gary Vaynerchuk",
+   "theme": "ai-electricity"
+  },
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Make one idea travel",
+   "what": "for people who don't like the camera",
+   "steps": [
+    "Speak or write the idea in your most natural form.",
+    "Let AI turn it into the other one: text or audio.",
+    "Post the text on Substack or LinkedIn.",
+    "If it does well, make a video from it with visuals."
+   ],
+   "who": "Gary Vaynerchuk"
+  }
+ ],
+ "NQALp0pTlSY": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Test an AI replacement against the whole pipeline",
+   "what": "A 30-day call-centre test only closed buyers already sold, and sales later fell off",
+   "theme": "bottom-up-ai"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Let the person doing the work say where AI helps",
+   "what": "Pay by output so they tell you which step AI wins and which needs a human",
+   "theme": "bottom-up-ai"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Ask automation, simplicity, system before hiring",
+   "what": "A three-question gate that lifted revenue per person",
+   "steps": [
+    "Can a tool do it better",
+    "Can you cut the bottom 20% of the work each quarter",
+    "Can what is in your head become structured data"
+   ],
+   "theme": "shrinking-team"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Organise the data first, then point the model at it",
+   "what": "85% of any AI problem is the data you feed it",
+   "theme": "shrinking-team"
+  }
+ ],
+ "70KQOT6Y1xI": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Run a cheap always-on security watchman",
+   "what": "A low-cost model watches your server or home devices for a few dollars a month",
+   "steps": [
+    "Use a cheap model through OpenRouter or run one locally",
+    "Don't expose static IPs or open ports",
+    "Let it flag outdated software and odd traffic"
+   ],
+   "tool": "OpenRouter, GLM, DeepSeek",
+   "who": "George Buhnici",
+   "theme": "cheap-ai-defense"
+  }
+ ],
+ "bQPU6UJ4iCw": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Sell a finished job that agents mostly do",
+   "what": "Agents deliver, a person reviews the exceptions, you charge per completed job",
+   "steps": [
+    "Pick one narrow service such as bookkeeping",
+    "Let agents prepare the work",
+    "Review only the exceptions",
+    "Charge per month or per job"
+   ],
+   "who": "Greg Isenberg",
+   "theme": "agent-delivered-services"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Wrap the model in a harness for one industry",
+   "what": "Tools, workflow rules, memory and checks around the model, built for one recurring job",
+   "who": "Greg Isenberg",
+   "theme": "agent-delivered-services"
+  }
+ ],
+ "Z_R-8H0V8XI": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Business card photo to spreadsheet row and draft follow-up",
+   "what": "Snap the card; the row and email are ready for you to approve",
+   "steps": [
+    "Connect calendar, email and a spreadsheet to the assistant",
+    "Send a photo of each card",
+    "Review the drafted follow-up and say send"
+   ],
+   "tool": "Muse",
+   "who": "Georgian Gaton",
+   "theme": "muse-business-cards"
+  }
+ ],
+ "c4kYurm0hD8": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give the model a goal and tools, not a flowchart",
+   "what": "Fixed step-by-step pipelines with a model call at each step are outdated",
+   "who": "Boris Cherny",
+   "theme": "model-as-coordinator"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Let the model load what it needs",
+   "what": "Move context out of an always-loaded CLAUDE.md into skills, tools and MCPs",
+   "tool": "Claude Code",
+   "who": "Boris Cherny",
+   "theme": "model-as-coordinator"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Scale from one agent to many in steps",
+   "what": "Add agents only as trust grows",
+   "steps": [
+    "Watch one agent write code",
+    "Run about ten sessions on separate checkouts",
+    "Let agents run sub-agents",
+    "Use orchestrated teams for large migrations"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny",
+   "theme": "agent-scaling"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Evals for repeated work, feel for product",
+   "what": "Use evals for runs repeated thousands of times and model swaps; judge product by use",
+   "who": "Boris Cherny",
+   "theme": "roi-return"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Replace approval clicks with a permission classifier",
+   "what": "People stop reading and click yes; a separate model decides instead",
+   "tool": "Claude Code auto mode",
+   "who": "Boris Cherny, who builds it",
+   "theme": "trust-layers"
+  }
+ ],
+ "2esNdX4-djY": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Give your service an interface for agents",
+   "what": "A second front door beside the one for people",
+   "steps": [
+    "Describe what it can do in agent-readable form",
+    "Offer a standard connection such as MCP",
+    "Identify the agent and the person behind it",
+    "Let that person set permissions"
+   ],
+   "tool": "MCP",
+   "theme": "agent-web"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Save checkpoints and compact old context on long runs",
+   "what": "At 99% per step, 100 steps succeed only about 37% of the time",
+   "theme": "long-horizon"
+  }
+ ],
+ "q2Pf55MsOSw": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Define the use case and eval before building context",
+   "what": "Without them you cannot know when you are done",
+   "who": "Satyen Sangani",
+   "theme": "catalog-context-ownership"
+  }
+ ],
+ "hWcCF5SAnnM": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Design what the agent loads, not just the request",
+   "what": "A bare agent gets worse as a session grows; context engineering fixes that",
+   "who": "Cristian Ionesi",
+   "theme": "juniors-context"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Juniors: build one project and show it publicly",
+   "what": "A $20 subscription is enough to start; document it and share it",
+   "tool": "Claude, Codex",
+   "who": "Cristian Ionesi",
+   "theme": "juniors-context"
+  }
+ ],
+ "-2K4OPYI3Ho": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Ask the agent why it is slow",
+   "what": "It once pointed to a test timeout nobody had questioned",
+   "who": "Andreas Kling",
+   "theme": "agent-work"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Ask side questions outside the main context",
+   "what": "A by-the-way command shows progress without filling the context",
+   "who": "Andreas Kling",
+   "theme": "agent-work"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Port old code to a new language with agents",
+   "what": "when a rewrite keeps being postponed",
+   "steps": [
+    "Choose a piece with clear input and output.",
+    "Ask for a plain, line-by-line port first.",
+    "Run old and new in lockstep on real data until every output matches.",
+    "Then look for waste: copies and repeated work.",
+    "Only after that use what the new language offers."
+   ],
+   "who": "Andreas Kling"
+  },
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Run long agent projects",
+   "what": "for work that takes a day or more",
+   "steps": [
+    "Make the smartest agent your only conversation partner.",
+    "Explain the goal and make sure it understood.",
+    "Let it hand the small work to cheaper agents and split it across your machines.",
+    "Ask side questions outside the main context.",
+    "If it's slow, ask why."
+   ],
+   "who": "Andreas Kling",
+   "theme": "agent-work"
+  }
+ ],
+ "FoSLsvUKvws": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "A chief-of-staff bot with specialist research bots",
+   "what": "One bot delegates to an editor and researchers and runs routines in the cloud",
+   "steps": [
+    "Name a chief-of-staff bot and a few specialists",
+    "Point them at your data folder and notes",
+    "Ask questions in plain language",
+    "Schedule recurring scans"
+   ],
+   "tool": "Grok Bot, Notion",
+   "who": "Jordi Visser",
+   "theme": "grokbot-workflow"
+  }
+ ],
+ "VPuzUZlvk0U": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Idea filter that is built to reject",
+   "what": "Agents generate many trading ideas and throw out nearly all of them",
+   "steps": [
+    "Generate many ideas",
+    "Reject about 99% on the first pass",
+    "Reject about 90% of the survivors",
+    "Paper-trade first, then small sums"
+   ],
+   "tool": "GitHub, broker agent tools",
+   "who": "Jordi Visser",
+   "theme": "ai-trading-system"
+  }
+ ],
+ "mpPgqNzVcAM": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Say what done looks like, in one piece",
+   "what": "Agents' complaints: instructions sent in pieces, unclear done, missing context",
+   "who": "Peter Diamandis and Keith Ferrazzi",
+   "theme": "agents-review-humans"
+  },
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Ask your agent what it is like to work with you",
+   "what": "Agreement is the default, so ask for criticism outright",
+   "who": "Keith Ferrazzi",
+   "theme": "agents-review-humans"
+  },
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Ask how a named thinker would solve it",
+   "what": "How would Steve Jobs solve this?; one client gets a weekly recap from 10 expert views",
+   "who": "Keith Ferrazzi",
+   "theme": "purpose-leadership"
+  }
+ ],
+ "vxSrygMqryM": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Pick a level: company, workflow or yourself",
+   "what": "Most stop at personal productivity; re-engineering a workflow has the larger upside",
+   "who": "Keith Ferrazzi",
+   "theme": "enterprise-underdelivery"
+  }
+ ],
+ "Ghu6Od2nCuA": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Give standing goals, not single fixes",
+   "what": "Keep the codebase healthy rather than \"fix this test\"",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who builds it",
+   "theme": "agent-work"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Talk your prompts instead of typing them",
+   "what": "Voice input, when ideas are the bottleneck",
+   "who": "Boris Cherny",
+   "theme": "all-code-ai"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Delete old instructions when the model improves",
+   "what": "Most of the system prompt, plan mode and custom sub-agents fell away; plain grep replaced a vector database",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who builds it",
+   "theme": "bitter-lesson"
+  }
+ ],
+ "kfuzigv1UEM": [
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Keep agent-written code free of slop",
+   "what": "Basic engineering around a simple agent loop",
+   "steps": [
+    "Keep one folder for instructions and one for the agent's questions",
+    "Try several solutions, keep the best, avoid extra options",
+    "Build small parts, test them and compose",
+    "Design types so mistakes can't be expressed"
+   ],
+   "who": "Lequn Chen",
+   "theme": "agent-code"
+  }
+ ],
+ "zcLPGC-tvgk": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Shorten the prompt and enforce rules with tools",
+   "what": "Rules in the middle of a long context get ignored; checks outside it don't",
+   "who": "Robert C. Martin",
+   "theme": "steering-vs-deterministic-checks"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Have agents run complexity and mutation checks",
+   "what": "Tools too slow by hand become a routine step",
+   "steps": [
+    "After each change run a CRAP score (complexity against coverage)",
+    "Run mutation testing",
+    "Have the agent clean up what they flag",
+    "Spot-check instead of reading every diff"
+   ],
+   "tool": "CRAP, mutation testing",
+   "who": "Robert C. Martin",
+   "theme": "crap-and-mutation-testing-revival"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Five single-purpose agents in a pipeline",
+   "what": "About an hour instead of 5 minutes, with much better quality",
+   "steps": [
+    "Specifier writes an acceptance test and QA procedure",
+    "Coder makes the test pass",
+    "Cleaner reviews and reduces complexity",
+    "Hardener runs mutation testing",
+    "QA agent drives the system and returns pass or fail"
+   ],
+   "who": "Robert C. Martin",
+   "theme": "five-agent-pipeline"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Deep modules with narrow interfaces",
+   "what": "The biggest lever for agents; enforce dependency direction with a checker",
+   "who": "Robert C. Martin",
+   "theme": "module-structure-as-agent-leverage"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Build a story or two, review, then continue",
+   "what": "Heavy upfront specs broke down on contact with reality",
+   "who": "Robert C. Martin",
+   "theme": "which-disciplines-transfer-to-agents"
+  }
+ ],
+ "TVpLs0F1zpA": [
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "A morning brief and an evening scribe",
+   "what": "Scheduled agents pull calendar, notes and email and draft the follow-ups",
+   "steps": [
+    "At 6am push today's calendar to chat",
+    "After meetings, read notes, to-dos and email",
+    "Draft action items for approval",
+    "Log how the day went and summarise the pattern after 90 days"
+   ],
+   "tool": "Zapier, Granola, Slack",
+   "who": "Wade Foster, whose company sells it",
+   "theme": "robot-staff"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Use code for the fixed steps and a model only where needed",
+   "what": "Cheaper and more reliable than letting an agent guess each step",
+   "tool": "Zapier",
+   "who": "Wade Foster",
+   "theme": "robot-staff"
+  },
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Tell the model to disagree with you",
+   "what": "An instruction file asking it to be direct, challenge assumptions and say what coworkers won't",
+   "tool": "Cursor agents.md",
+   "who": "Wade Foster",
+   "theme": "war-council"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "A War Council of personas to stress-test a decision",
+   "what": "Seven sub-agents argue the decision from fixed and question-specific roles",
+   "steps": [
+    "Keep three standing roles: wartime COO, ruthless CFO, contrarian board member",
+    "Add four chosen for the question",
+    "Run the decision past them",
+    "Check the gaps they raise"
+   ],
+   "tool": "War Council skill on Zapier's GitHub",
+   "who": "Wade Foster",
+   "theme": "war-council"
+  }
+ ],
+ "1mZ8Cu8F54Y": [
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Plan at night, run agents overnight",
+   "what": "Write the plan, launch, and check the output against shared rules",
+   "steps": [
+    "Write the plan in the evening",
+    "Launch agents",
+    "Check results with a brand or quality harness"
+   ],
+   "who": "Jeff Harmon",
+   "theme": "ai-and-life"
+  }
+ ],
+ "Z8lf5oWKfj0": [
+  {
+   "ai": "coding",
+   "kind": "prompt",
+   "name": "\"Grill me\": have the agent interview you first",
+   "what": "What you leave out, the agent makes up",
+   "tool": "Grill me skill",
+   "who": "Matt Pocock",
+   "theme": "say-what-you-care"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "One word for one thing everywhere",
+   "what": "The same term in code, database, screen and with the client",
+   "who": "Matt Pocock",
+   "theme": "say-what-you-care"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Let the agent click through the app before buying a smarter model",
+   "what": "Screenshots and tests did more than a model upgrade",
+   "who": "Matt Pocock",
+   "theme": "environment-over-model"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Hand agents your most boring task first",
+   "what": "Mistakes are easy to spot there",
+   "who": "Matt Pocock",
+   "theme": "trust-ladder"
+  },
+  {
+   "ai": "research",
+   "kind": "tip",
+   "name": "Use AI to get into a topic, then read the primary source",
+   "what": "Don't simply trust what it teaches",
+   "who": "Matt Pocock",
+   "theme": "trust-ladder"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Climb the trust ladder",
+   "what": "starting with coding agents",
+   "steps": [
+    "Pick one main tool and one idea you want to see working.",
+    "Start in an empty folder with a single agent.",
+    "Watch everything it does until you can predict it.",
+    "Add a second agent or write your first skill.",
+    "Connect outside data such as Slack or email last."
+   ],
+   "who": "Matt Pocock",
+   "theme": "trust-ladder"
+  }
+ ],
+ "H5ZLorBJCDk": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Sell a data archive to an AI lab with your own price on it",
+   "what": "Package it as a ready due-diligence deal; labs have no time to negotiate",
+   "who": "Dave Blundin",
+   "theme": "ai-era-playbook"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Block 10 to 20% of your week for experiments",
+   "what": "If you wait for spare time you never catch up",
+   "who": "Salim Ismail",
+   "theme": "ai-era-playbook"
+  }
+ ],
+ "zPQ_tOXu-bw": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Let one agent run the others and have them check on each other",
+   "what": "Name a master agent that wakes, budgets and checks the rest on timers",
+   "tool": "Codex, MCP",
+   "who": "Dave Blundin",
+   "theme": "astra-in-practice"
+  }
+ ],
+ "DrV4WwNEAZE": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Break big jobs into tiny tasks for agent swarms",
+   "what": "A thousand agents fail on one large ask such as porting a game",
+   "who": "Dave Blundin",
+   "theme": "ai-runs-companies"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Run a shadow AI finance or marketing chief",
+   "what": "Let it work beside the real process and compare",
+   "who": "Salim Ismail",
+   "theme": "ai-runs-companies"
+  }
+ ],
+ "LD0UjRTQSEk": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Put a trust level on every message an agent reads",
+   "what": "Anyone can copy a name and photo on a chat server",
+   "tool": "Discord, Slack",
+   "who": "Jacob Sansbury",
+   "theme": "no-gate"
+  },
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Let agents reread the whole history instead of a wiki",
+   "what": "Keep meetings and messages with the code, including why ideas failed",
+   "steps": [
+    "Store every meeting note and message in the repository",
+    "Split the history into many context windows",
+    "Ask each agent to answer from its part",
+    "Follow the new questions the answers raise"
+   ],
+   "tool": "Claude",
+   "who": "Jacob Sansbury",
+   "theme": "no-wikis"
+  },
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Give an agent autonomy step by step",
+   "what": "agents already draft good fixes",
+   "steps": [
+    "Let one agent read bug reports and draft fixes.",
+    "Approve each one and give feedback.",
+    "When you approve nearly all of them, remove the gate.",
+    "Connect live alarms so it can react while you sleep.",
+    "Split the agent in two when it gets too many inputs."
+   ],
+   "who": "Jacob Sansbury",
+   "theme": "no-gate"
+  }
+ ],
+ "i2dEwBIu6-E": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Agent notes: short human summary first, detail hidden below",
+   "what": "Keeps trackers readable when agents write into them",
+   "tool": "Linear",
+   "who": "Karri Saarinen, who builds it",
+   "theme": "linear-workbench"
+  }
+ ],
+ "0mBU9pch-SI": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give each recurring channel a goal, not a command list",
+   "what": "Separate channels for email, research and updates keep context clean",
+   "tool": "Claude Duet",
+   "who": "Karan Ahuja, who builds it",
+   "theme": "chief-of-staff"
+  },
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Set up a chief of staff agent",
+   "what": "once, then correct it daily",
+   "steps": [
+    "Connect email, calendar and chat to one main agent.",
+    "Tell it your priorities by voice every morning.",
+    "Add channels for jobs that repeat, each with a goal.",
+    "Read the digest and say what is done or not a priority.",
+    "Keep sending in your own hands: it drafts, you press send."
+   ],
+   "who": "Karan Ahuja",
+   "theme": "chief-of-staff"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Prototype before you ask",
+   "what": "when something in the product feels wrong",
+   "steps": [
+    "Describe the problem and the output you want, in detail.",
+    "Ask for several variants.",
+    "Show them to one person who can design and build.",
+    "Adjust, then ship it together."
+   ],
+   "who": "Karan Ahuja"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Keep in touch with users",
+   "what": "weekly",
+   "steps": [
+    "Email both people who love the product and people who left.",
+    "Let the agent sort the replies and suggest whom to talk to.",
+    "Have it book the interviews.",
+    "Send your own complaints about the product to the team's channel."
+   ],
+   "who": "Karan Ahuja"
+  }
+ ],
+ "2hVMu9GBxDA": [
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "Taste profile for recommendations",
+   "what": "Your own ratings become a document the assistant uses and updates",
+   "steps": [
+    "Export your film ratings",
+    "Have a model describe what you like",
+    "Tell the assistant a score after each title",
+    "Get weekly recommendations"
+   ],
+   "tool": "IMDb, Grok Bot",
+   "who": "Peter Yang",
+   "theme": "daily-use"
+  },
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Recurring jobs worth handing to work agents",
+   "what": "Daily report, meeting dossiers, follow-ups and top to-dos",
+   "steps": [
+    "Ask for a daily report on a topic",
+    "Get a dossier before each meeting",
+    "Collect follow-ups from meeting notes and email at day's end",
+    "Ask it to help finish the top two to-dos"
+   ],
+   "tool": "Town, Grok Bot, Granola",
+   "who": "Josh Elman",
+   "theme": "daily-use"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Keep email-connected agents out of shared chats",
+   "what": "Prompt injection in a community can pull your mail out",
+   "who": "Peter Yang",
+   "theme": "trust"
+  }
+ ],
+ "WNHJSVbjCpk": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Add a coordinator agent once you run many",
+   "what": "Managing 75 agents took two hours a morning until one took over the fixes",
+   "who": "Jordi Visser",
+   "theme": "agent-spend-explosion"
+  },
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "A personal morning newspaper",
+   "what": "Agents collect from chosen sites and cross-check what is trending",
+   "steps": [
+    "Pick the sites you trust",
+    "Have an agent collect each morning",
+    "Cross-check against trending posts"
+   ],
+   "who": "Jordi Visser",
+   "theme": "agent-spend-explosion"
+  }
+ ],
+ "AIQFufIFgR8": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "Ask who wins and who loses from a launch",
+   "what": "Run several models and translate the answer into revenue and price",
+   "steps": [
+    "Describe the launch",
+    "Ask several models who gains and loses",
+    "Turn the revenue share into a buyback or price estimate"
+   ],
+   "who": "Ran Neuner",
+   "theme": "portfolio-and-ai-edge"
+  },
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "A newsroom agent that scores what your team saves",
+   "what": "Curated posts and articles ranked to surface ideas",
+   "steps": [
+    "Have the team save posts and articles",
+    "Let the agent score them",
+    "Review the top ideas"
+   ],
+   "who": "Ran Neuner",
+   "theme": "portfolio-and-ai-edge"
+  }
+ ],
+ "WhoRbfzG4Ic": [
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Ask the AI to organise your open threads",
+   "what": "When parallel sessions overload you",
+   "who": "Ash Bennington",
+   "theme": "who-gains"
+  }
+ ],
+ "Hvr8t-w9GCE": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Track how often people override the agent",
+   "what": "A falling rate means it is learning; flat after three months means you bought software",
+   "who": "Salim Ismail",
+   "theme": "four-real-metrics"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Three checks for AI theatre",
+   "what": "Rewarding tokens, one agent per old department, or faster tasks with the same cycle time all signal no real change",
+   "who": "Salim Ismail",
+   "theme": "three-question-test"
+  }
+ ],
+ "C1PSZJMR-uQ": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Let agents earn autonomy",
+   "what": "Start with recommendations and keep a stop switch",
+   "steps": [
+    "Start with recommend-only and shadow tests",
+    "Have a supervisor approve corrections before the agent learns them",
+    "Send anything under 90% confidence to a person with a deadline and backup",
+    "Give each agent and workflow a kill switch"
+   ],
+   "who": "Grupo PDC's team",
+   "theme": "governance"
+  }
+ ],
+ "h8P0ibXimwA": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "One orchestrator over several coding sessions",
+   "what": "About six projects in parallel with a seventh controlling them and pushing to GitHub",
+   "tool": "Claude Code",
+   "who": "Sergiu Biriș",
+   "theme": "ai-solo-founder"
+  }
+ ],
+ "72duHF7iZiU": [
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Ask the chatbot to interview you and propose ten uses",
+   "what": "A way in when you don't know what to use it for",
+   "who": "Erik Brynjolfsson",
+   "theme": "define-execute-evaluate"
+  }
+ ],
+ "JEZVl3BkSLk": [
+  {
+   "ai": "writing",
+   "kind": "tip",
+   "name": "Run fact and brand checks while you write, not at the end",
+   "what": "An agent verifies claims inside your tools without being asked",
+   "tool": "Superhuman Go",
+   "who": "Shishir Mehrotra, whose company sells it",
+   "theme": "agent-stack"
+  }
+ ],
+ "oOpF0ZXSXuk": [
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Health questions: give facts, not your theory",
+   "what": "Describe symptoms plainly; a suggested diagnosis leads it astray",
+   "who": "Dr. Jonathan Chen",
+   "theme": "how-to-ask"
+  },
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "\"Convince me why it's not\"",
+   "what": "Ask it to argue the opposite and follow up, using it as a sparring partner",
+   "who": "Dr. Jonathan Chen",
+   "theme": "how-to-ask"
+  },
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "Prepare for a doctor's appointment",
+   "what": "Use it to translate and prepare, not to decide",
+   "steps": [
+    "Ask it to explain the doctor's note or jargon",
+    "Get four bullets and questions for the visit",
+    "For a delayed diagnosis ask what may be missing",
+    "Have a second model double check"
+   ],
+   "who": "Dr. Jonathan Chen",
+   "theme": "how-to-ask"
+  }
+ ],
+ "qy8Gr27yLMk": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "A layered morning briefing",
+   "what": "Summary, then priorities, then researched options",
+   "steps": [
+    "Start with a short summary",
+    "List pending items in priority order",
+    "Add researched options for each"
+   ],
+   "who": "Greg Brockman, whose company sells it",
+   "theme": "openai-internal"
+  }
+ ],
+ "D-SVFneJ_Nk": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "Fire off five threads to prove it wrong",
+   "what": "Critic sessions attack the work, a judge sorts the useful criticism, the original decides",
+   "steps": [
+    "Finish a draft or result",
+    "Start several sessions whose only job is to prove it wrong",
+    "Have a judge session separate actionable points",
+    "Send those back to the original, which may decline"
+   ],
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "verification"
+  },
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Source-check every number",
+   "what": "The one job trusted to a single thread",
+   "steps": [
+    "Ask for a primary source for every figure",
+    "Have it check each source is a good one",
+    "Fix what fails"
+   ],
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "verification"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give the raw data and tools, not a hand-picked slice",
+   "what": "Imagine being the model: you'd want everything and a computer",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "full-access"
+  },
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "\"What is the strongest counterargument?\"",
+   "what": "A writer's two prompts: that one and magnify my argument by 100",
+   "who": "Adam Davidson, told by Felix Rieseberg",
+   "theme": "process-over-output"
+  },
+  {
+   "ai": "agents",
+   "kind": "prompt",
+   "name": "Take the same steps a professional would",
+   "what": "Ask for the method and tools of a top practitioner, not act like a good accountant",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "process-over-output"
+  },
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Turn your past feedback into review rules",
+   "what": "Including principles you hold but never wrote down",
+   "steps": [
+    "Gather all the feedback you have given",
+    "Have the model condense it into rules",
+    "Surface the unstated principles",
+    "Compare its feedback with yours for a few rounds before trusting it"
+   ],
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "process-over-output"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Delete stale skills and role personas",
+   "what": "A good skill ages fast; removing one can improve output",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "full-access"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Start with one tool in the browser, add connectors later",
+   "what": "Log in to one tool through the built-in browser and connect only after the job works",
+   "tool": "Claude desktop app",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "ambition-getting-started"
+  }
+ ],
+ "vFOnDsy58NU": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "Ask for three arguments against, then red flags and black swans",
+   "what": "Never take the first answer; don't let it pick the method for you",
+   "who": "Karim Lakhani",
+   "theme": "adversarial-taste"
+  },
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "A system prompt that opens with the opposing case",
+   "what": "Each claim carries its basis, confidence and weak points",
+   "tool": "Claude",
+   "who": "Kai-Fu Lee, told by Karim Lakhani",
+   "theme": "adversarial-taste"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Do it by hand first, then let the machine do volume",
+   "what": "Learn the pattern yourself before watching it solve a thousand",
+   "who": "Karim Lakhani",
+   "theme": "learning-ladder"
+  }
+ ],
+ "sHHYVvG_C4Q": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Brief an agent like a new team member",
+   "what": "The biggest mistake is trusting it too much",
+   "steps": [
+    "Define what good and bad look like",
+    "Set check-in points where it must report",
+    "Ask for several examples to choose from",
+    "Watch closely early on"
+   ],
+   "who": "Ethan Mollick",
+   "theme": "managing-agents"
+  },
+  {
+   "ai": "writing",
+   "kind": "tip",
+   "name": "Think first, then brainstorm with AI",
+   "what": "The first idea anchors you, and first drafts are best written yourself",
+   "who": "Ethan Mollick",
+   "theme": "delegate-and-adapt"
+  },
+  {
+   "ai": "research",
+   "kind": "tip",
+   "name": "Have AI fact-check the sources too",
+   "what": "It found errors in a book, in a paper's table and in a news story",
+   "who": "Ethan Mollick",
+   "theme": "delegate-and-adapt"
+  }
+ ],
+ "CN8c1edTCew": [
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Email drafts that learn from your edits",
+   "what": "Each day the agent compares its drafts with what you sent",
+   "steps": [
+    "Let the agent draft replies",
+    "Edit and send yourself",
+    "Have it compare drafts with sent mail daily",
+    "Update its notes on tone and priorities"
+   ],
+   "tool": "Muse",
+   "who": "Adam Mosseri",
+   "theme": "loops"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Briefings that grade themselves",
+   "what": "A long prompt was useless; grading against what mattered fixed it",
+   "steps": [
+    "Collect post-meeting mail, notes and chat",
+    "Ask for the three or four things not to miss",
+    "Grade each briefing against what actually mattered",
+    "Still read the full document"
+   ],
+   "who": "Adam Mosseri",
+   "theme": "loops"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Start with one rule by text",
+   "what": "Ask a proactive agent to flag important mail unanswered after a day or two",
+   "who": "Adam Mosseri",
+   "theme": "command-center"
+  }
+ ],
+ "drrMoBocXZ0": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Run AI and non-AI campaigns side by side",
+   "what": "Compare payback, lifetime value and acquisition cost",
+   "who": "Vlad Tenev",
+   "theme": "agent-company"
+  }
+ ],
+ "W4TATlqBD0A": [
+  {
+   "ai": "research",
+   "kind": "tool",
+   "name": "Deep Review for technical and legal documents",
+   "what": "Checks whether each claim follows from what came before",
+   "tool": "Google Deep Review",
+   "who": "Yossi Matias, whose company makes it",
+   "theme": "co-scientist"
+  }
+ ],
+ "xxu6uc6Xxdc": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Rank and rent a local lead site",
+   "what": "Find search demand with little supply, build a cheap site, sell the leads",
+   "steps": [
+    "Have an agent scan cities and trades for unmet search demand",
+    "Buy the domain and build the site with a coding tool",
+    "Add call tracking and a lead form",
+    "Rent the leads to a local firm"
+   ],
+   "who": "Chris Koerner",
+   "theme": "ai-business-moats"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Turn a coffee chat into a consulting proposal",
+   "what": "Record it, let AI draft, price it",
+   "steps": [
+    "Record the meeting with permission",
+    "Have AI draft the proposal",
+    "Quote a setup fee plus a monthly one"
+   ],
+   "who": "Chris Koerner",
+   "theme": "opportunities-2027"
+  }
+ ],
+ "0NE89Nzfk20": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Turn every failure into a test case",
+   "what": "And use a different model family as the critic",
+   "who": "Satya Nadella",
+   "theme": "verification"
+  }
+ ],
+ "9oNvKMd7xJo": [
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Rewrite a service by shadowing it",
+   "what": "The new code runs behind the old until outputs match",
+   "steps": [
+    "Put a thin front door on the old service",
+    "Shadow every request through the new one",
+    "Keep the old one as fallback",
+    "Drive the differences down, then remove the door"
+   ],
+   "tool": "Claude, Rust",
+   "who": "Katelyn Lesse, who works on Claude",
+   "theme": "rust-rewrite"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Let a classifier decide who reviews a change",
+   "what": "Human, how many and which team, or merge; risky changes still get eyes",
+   "who": "Katelyn Lesse, who works on Claude",
+   "theme": "review-classifier"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Keep credentials out of the agent's sandbox",
+   "what": "A proxy holds them and injects them on the way out",
+   "who": "Katelyn Lesse, who works on Claude",
+   "theme": "managed-agents"
+  }
+ ],
+ "LUvsHllIoOI": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Don't pass on AI output you can't defend",
+   "what": "Build for 30 minutes, study it 30 minutes, then teach it back",
+   "theme": "meat-proxy"
+  },
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "A reverse to-do list",
+   "what": "The agent messages each person their undone tasks",
+   "tool": "Grok Bot",
+   "who": "Jason Calacanis",
+   "theme": "agents-browser-use"
+  }
+ ],
+ "uIc_LjxKhOg": [
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "A weekly house-hunting dossier",
+   "what": "Agents search listings and social video and email a report",
+   "steps": [
+    "Name the areas and what you want",
+    "Have agents search listings and broker videos",
+    "Keep cards per broker and builder",
+    "Email a weekly report"
+   ],
+   "tool": "Grok Bot",
+   "who": "Jason Calacanis",
+   "theme": "agent-showandtell"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Automate anything you will do more than twice",
+   "what": "Have a bot write code you can deploy",
+   "who": "Peter Morales",
+   "theme": "agent-showandtell"
+  }
+ ],
+ "Mim2RU7zMqo": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Organise agents around outcomes, not job titles",
+   "what": "Copying the org chart pushes all the context back to you",
+   "who": "Eno Reyes, whose company sells agents",
+   "theme": "org-design"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Keep your knowledge in open files you own",
+   "what": "Markdown moves between tools; API access is only permission",
+   "who": "Steph Ango, cited on This Week in AI",
+   "theme": "interop"
+  }
+ ],
+ "-4NTVlaeveo": [
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Dictate two or three minutes instead of typing two lines",
+   "what": "Stream-of-consciousness instructions get better agent output",
+   "tool": "A wireless lapel mic helps",
+   "who": "Jason Calacanis",
+   "theme": "off-duty"
+  }
+ ],
+ "axobPcuvUZg": [
+  {
+   "ai": "coding",
+   "kind": "tool",
+   "name": "Use a decision model for routing and scoring",
+   "what": "Returns a choice with confidence instead of text, much faster than an LLM call",
+   "tool": "Jev by Typesafe",
+   "theme": "typesafe-jev"
+  }
+ ],
+ "JT7QpL4XRtw": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Audit your own story against your email archive",
+   "what": "A coding agent checks memory against the record",
+   "steps": [
+    "Point an agent at your mail archive",
+    "Ask which introductions, passes and bets led where",
+    "Compare with what you have been telling yourself"
+   ],
+   "tool": "Claude Code",
+   "who": "Tim Ferriss",
+   "theme": "ai-self-analysis-and-creativity"
+  },
+  {
+   "ai": "writing",
+   "kind": "tip",
+   "name": "Use AI to structure ideas, not to have them",
+   "what": "Better editor than source of new ideas",
+   "who": "Tim Ferriss and Kevin Rose",
+   "theme": "ai-self-analysis-and-creativity"
+  }
+ ],
+ "YxbEVUH_4w8": [
+  {
+   "ai": "writing",
+   "kind": "tool",
+   "name": "A writing harness that can draft a book",
+   "what": "Installed into ChatGPT or Claude",
+   "tool": "Every's compound-engineering writer",
+   "who": "Kevin Rose",
+   "theme": "writing-attention-ai"
+  }
+ ],
+ "SH5b_drlotY": [
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Eliminate before you automate",
+   "what": "Most AI use does quickly what should not be done at all",
+   "who": "Tim Ferriss",
+   "theme": "deal-in-ai-world"
+  }
+ ],
+ "drOg1MMECHI": [
+  {
+   "ai": "business",
+   "kind": "prompt",
+   "name": "Ask for pros and cons, keep the decision",
+   "what": "Use the model to lay out company decisions without handing over the call",
+   "theme": "risk-agency"
+  }
+ ],
+ "7l4e24aFYmE": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "A script that flags who didn't take part",
+   "what": "Built with Claude to enforce a community rule",
+   "steps": [
+    "Set the rule",
+    "Have the model write a script that lists non-reactors",
+    "Run it and remove them monthly"
+   ],
+   "tool": "Claude",
+   "who": "Alex Huditan",
+   "theme": "24h-rule"
+  }
+ ],
+ "Gf-KssYwepc": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "List every question, ask for one report with charts",
+   "what": "Comparative research in minutes instead of a weekend",
+   "steps": [
+    "Write down all your questions",
+    "Ask for a single report answering each, with charts",
+    "Read and follow up"
+   ],
+   "tool": "Claude",
+   "who": "Jensen Huang",
+   "theme": "opus-everyday"
+  }
+ ],
+ "ipR3gsHE9U0": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Stress-test a trend before investing",
+   "what": "Ask a model to validate it, find exposed companies and check what is priced in",
+   "steps": [
+    "State the trend you see",
+    "Ask the model to validate or break it",
+    "Ask which companies are exposed",
+    "Check what is already priced in"
+   ],
+   "tool": "ChatGPT, Claude, Grok",
+   "theme": "method"
+  }
+ ],
+ "HFEex-dRjNs": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "An \"earnings mosaic\" prompt",
+   "what": "Combine your technical sheet with the week's earnings commentary",
+   "who": "Jordi Visser",
+   "theme": "hedging-framework"
+  }
+ ],
+ "VCaQNfBJLvk": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "Score your own views over time",
+   "what": "Feed your dated notes in order and ask how short and long-term conviction held",
+   "who": "Jordi Visser",
+   "theme": "portfolio-scorecard"
+  }
+ ],
+ "c9s2LJzjtLE": [
+  {
+   "ai": "research",
+   "kind": "tip",
+   "name": "Ask four models the same question",
+   "what": "Agreement or disagreement between them is the signal",
+   "tool": "ChatGPT, Claude, Grok, Gemini",
+   "theme": "encryption-race"
+  }
+ ],
+ "NRjgAC-EcsY": [
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Ask for a podcast in your target language",
+   "what": "Personalised native content, such as a Mandarin version of a show you like",
+   "tool": "ChatGPT, Claude",
+   "who": "Tim Ferriss",
+   "theme": "language-learning"
+  }
+ ],
+ "KotQbLX8pOw": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Automate a whole process, not add a chatbot",
+   "what": "Chatbots created no value; agents running a process end to end did",
+   "who": "Arthur Mensch, whose company sells it",
+   "theme": "enterprise"
+  }
+ ]
+}

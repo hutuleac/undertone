@@ -113,6 +113,9 @@ Key things baked into the current skill that aren't obvious from a first read:
   `question.py check` tests quotes and sources. Every rebuild prints `question match:` for new Life/Dev briefs that touch a
   page, until `question.py reviewed <video id>` (`kb/question_reviews.json`, committed); workflow in `ref/question-pages.md`.
   Page updates stay hand-written.
+- **AI Playbook (Dec 2026):** `dossiers/ai-playbook.html` (`scripts/ai_playbook.py`, rebuilt by every run, first link in
+  Topics) lists AI methods, prompts, tips and tools. New briefs: `PLAYBOOK` rows with `ai`/`kind`. Older briefs:
+  `kb/ai_playbook.json`, ignored for a brief that has its own `ai` rows. Test: `test_ai_playbook.py`.
 - **Asking questions:** the `ask-brain` skill (`skill/ask-brain/`, symlinked from `~/.claude/skills`)
   runs `scripts/ask.py --who --entity --topic --text --since --side`.
 - **Coverage is checked mechanically, not from memory:**

@@ -117,6 +117,9 @@ GLOSSARY = [
 PLAYBOOK = [
     # Every method the speaker lays out as steps (expected in dev/life briefs, rare in market ones):
     # {"name": "...", "when": "daily", "steps": ["..."]}
+    # AI use (any category, market too): add "ai" and the row joins the AI Playbook page.
+    # {"name": "...", "ai": "coding|agents|research|writing|business|everyday", "kind": "workflow|prompt|tip|tool",
+    #  "what": "one line", "steps": [] (tips need none), "tool": "...", "who": "Full Name", "theme": "theme-id"}
 ]
 
 # Optional, long-form/masterclass briefs only (omit otherwise):

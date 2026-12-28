@@ -85,6 +85,7 @@ from build_kb import DB_PATH as KB_PATH, build as build_kb
 import dossier
 import enrich
 import memo
+import ai_playbook
 import question
 import signals
 from entities import Registry, split_list as _split_entity_list
@@ -146,6 +147,11 @@ def load_data(path):
     for x in mod.REFERENCES:
         if x.get("kind") not in REF_KINDS:
             print(f"warning: reference '{x.get('name')}' has unknown kind '{x.get('kind')}' (REF_KINDS in generate.py)")
+    for p in mod.PLAYBOOK:
+        if p.get("ai") and (p["ai"] not in ai_playbook.AREAS or p.get("kind", "workflow") not in ai_playbook.KINDS):
+            print(f"warning: playbook '{p.get('name')}' has unknown ai area or kind (AREAS, KINDS in ai_playbook.py)")
+    if any("dev-workflow" in (t.get("tags") or []) for t in mod.THEMES) and not any(p.get("ai") for p in mod.PLAYBOOK):
+        print("ai playbook: a dev-workflow theme but no PLAYBOOK row with `ai`; add rows if the video says how to use AI")
     for r in mod.RELATIONS:
         if r.get("rel") not in REL_VERBS:
             print(f"warning: relation {r.get('from')} -> {r.get('to')} has unknown rel '{r.get('rel')}'")
@@ -725,7 +731,8 @@ def render_playbook(items):
         return ""
     cards = "".join(
         f'<div class="card"><div class="sec-eye">{esc(p.get("when", ""))}</div><h3>{esc(p["name"])}</h3>'
-        f'<ol>{"".join(f"<li>{emph(x, auto=False)}</li>" for x in p["steps"])}</ol></div>'
+        + (f'<p>{esc(p["what"])}</p>' if p.get("what") else "")
+        + f'<ol>{"".join(f"<li>{emph(x, auto=False)}</li>" for x in p.get("steps") or [])}</ol></div>'
         for p in items
     )
     return (f'<section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div>'
@@ -1615,6 +1622,7 @@ def build_index():
     con = dossier.connect()
     cat = dossier.build_all(con)
     questions = question.build_all(con)
+    ai_count, ai_page = ai_playbook.build_all(con)
     question_matches = question.candidates(con)
     con.close()
     memos = [(f'{m.get("week") or m["month"]} · {m.get("title") or "memo"}', p[:-5] + ".html")
@@ -1672,7 +1680,7 @@ def build_index():
     <div id="view-channel" class="view">{_render_channel_view(briefs)}</div>
     <div id="view-entity" class="view">{LEADS_LINK}{entity_html}</div>
     <div id="view-people" class="view">{_render_dossier_links(cat, "People")}</div>
-    <div id="view-topics" class="view">{_render_question_links(questions)}{_render_dossier_links(cat, "Topics")}</div>
+    <div id="view-topics" class="view"><p class="dos-lead"><a href="{esc(ai_page)}">AI Playbook</a> {ai_count} tools, workflows, prompts and tips for using AI.</p>{_render_question_links(questions)}{_render_dossier_links(cat, "Topics")}</div>
     <div id="view-signals" class="view">{signals_html}</div>
     <div id="view-content" class="view"><div id="hits-mount"></div></div>
   </div>

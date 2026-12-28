@@ -251,6 +251,10 @@ sponsor material and continue capturing the surrounding content normally.
   or recommends: `{"kind", "name", "by", "note"}`. `note` is why it came up. Never a sponsor.
 - `PLAYBOOK` — `{"name", "when", "steps"}` for every method a speaker lays out as steps. Expected in
   `dev` and `life` briefs, where the workflow is the main yield; leave it empty when none is given.
+  **AI use goes on the AI Playbook page** (every category, market included): a row with `ai` (`coding`, `agents`,
+  `research`, `writing`, `business`, `everyday`), `kind` (`workflow`, `prompt`, `tip`, `tool`), `what`, `tool`, `who`,
+  `theme`. Include it only if the reader could do it tomorrow; opinions about AI stay in themes. A tip needs no
+  `steps`. Quotation marks in `name`/`what` only around the speaker's own words. Say when the speaker sells the tool.
 - `OTHER_NEWS` — only items that don't fit inside any theme. If everything folds into a theme,
   it's fine for this section to end up short or empty — never pad it.
 - `GLOSSARY` — compact term/definition pairs, tightened to one sentence each.
