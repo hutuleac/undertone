@@ -1,0 +1,438 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "A UGC masterclass from the 22-year-old who built Wispr Flow’s growth machine | Hector Serrano",
+  "channel": "Lenny's Podcast",
+  "speakers": "Hector Serrano, Lenny Rachitsky",
+  "date": "2026-11-01",
+  "video_url": "https://www.youtube.com/watch?v=KzS5Qs7vSMg",
+  "thread_line": "6 threads · Wispr Flow's paid UGC playbook · paying creators a share of ad spend · Meta ads and Andromeda · hiring young marketers · AI in marketing · founder-led YouTube",
+  "category": "dev",
+  "region": ""
+ },
+ "snapshot": [
+  "Wispr Flow grew revenue **30x in a year**, by Lenny's figure, and recently raised at around $2 billion. Hector Serrano, 22, runs its creator ads and founder content.",
+  "The model: about 50 creators make ads freely and earn a **share of the ad spend** behind each video, with a safety net in the first months.",
+  "Top creators make around $13,000 a month, some with only 1,000 to 2,000 followers.",
+  "Variety beats volume of the same thing: Meta groups ads that are more than 60% alike, and an ad is worn out after about $100,000 of spend.",
+  "To hire a marketer, look for someone hungry who has grown an account to about **10,000 followers**, not for grades or a big résumé.",
+  "Use AI behind the scenes, but keep it out of anything the audience will see.",
+  "None of this works without a product that already grows by itself."
+ ],
+ "themes": [
+  {
+   "id": "paid-ugc",
+   "tags": [
+    "career",
+    "consumer",
+    "software"
+   ],
+   "color": "green",
+   "badge": "Validated at Wispr Flow",
+   "status": "50 CREATORS, 500-600 NEW ADS A MONTH",
+   "title": "Wispr Flow pays creators a cut of the ad spend behind their videos",
+   "lead": "Creators film, Wispr runs the videos as ads, and earnings are uncapped: the best make about $13,000 a month.",
+   "bullets": [
+    "Software with a free tier pays a **percent of ad spend**, because sales are hard to trace to one ad. Shops with easy tracking pay a percent of sales (GMV).",
+    "A smart retainer protects beginners: deliver 25 videos and earn at least $1,500. With $500 in commissions, Wispr adds $1,000; with $3,000, it adds nothing.",
+    "After three or four months the good ones live on commission alone, which means the company pays mostly for videos that perform.",
+    "The earlier version failed. Creators posted on their own side accounts for about $2 per thousand views and got some 500 million views in two and a half months, but few paying users. Wispr shut it down.",
+    "It runs on Trybe, which Hector describes as the TikTok Shop method for Meta ads. Software companies can't use TikTok Shop itself.",
+    "Start paid ads early, with a small budget: they show quickly whether a message turns strangers into users. If nothing grows without a push, go back to the product.",
+    "It fits products that people adopt one by one and then bring to work, more than a Workday or a Salesforce."
+   ],
+   "quote": {
+    "text": "there's really no hack besides having a good product",
+    "cite": "— Hector Serrano"
+   },
+   "watch": "Hector works at Wispr Flow and runs this program. Wispr was one of Trybe's first customers.",
+   "names": [
+    {
+     "name": "Wispr Flow",
+     "blurb": "Voice dictation app where Hector works; revenue up 30x in a year and a raise at about $2 billion, per Lenny.",
+     "who": "Hector Serrano",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "recruiting",
+   "tags": [
+    "career",
+    "relationships"
+   ],
+   "color": "green",
+   "badge": "Playbook",
+   "status": "START WITH FIVE, CAP AT 50",
+   "title": "Find the first five creators by hand, then treat them like a team",
+   "lead": "It took 150 to 250 personal messages in a week to find five or six good creators; now over 1,000 apply weekly.",
+   "bullets": [
+    "Don't recruit on a creator platform on day one: with nothing paid out, the best will ignore you. Start with people who already **follow you or wrote to you**.",
+    "Then search Instagram by keyword for your niche and go through the follow lists of creators you like, because good creators know other good ones.",
+    "Keep the first message short: you like their work, would they join your creator group? Explain the pay model later, since many are skeptical of it.",
+    "Close on one call: ask about them, explain product and pay, show example ads, and get them started before you hang up.",
+    "Pay **every seven days**. Wispr also runs weekly meetings, creator coaches, giveaways and a retreat in San Francisco.",
+    "Grow by five or six every few weeks. Wispr has paid out $300,000, gives $100 for a referral that fits and takes only one to three applicants from each week's 1,000 to 1,500.",
+    "Pick each creator for an audience gap: moms, lawyers, engineers, sales reps. A 45-year-old founder with an eight-figure shop makes ads just because he loves the product."
+   ],
+   "quote": {
+    "text": "the companies that will win long term are the companies that have the best relationships with creators",
+    "cite": "— Hector Serrano"
+   },
+   "watch": "Some LinkedIn commenters compared the $100 referral to a pyramid scheme. Hector answers that the group is capped at 50 and he picks who joins.",
+   "names": null
+  },
+  {
+   "id": "creative",
+   "tags": [
+    "career",
+    "consumer"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "NO BRIEFS, NO TWO ADS ALIKE",
+   "title": "Skip the briefs: odd and even ugly ads win, and copies get buried",
+   "lead": "Meta groups ads that are over 60% alike, so 300 copies of a winner count for little; Wispr pushes creators to experiment.",
+   "bullets": [
+    "One of the best ads came from a creator who put a keyboard on a roof in the rain: the drops type random words, then the screen says to download the app. **No brief would have asked for it.**",
+    "A 10-page guideline removes the creativity you hired. Nobody outside engineering would tell engineers how to solve a problem either.",
+    "Meta's Andromeda system reads an ad's transcript, frames and on-screen text, so the same shirt, room and script get lumped together.",
+    "Ads wear out faster: in 2024 one could run for 12 months; now it is dead at about $100,000 of spend, sometimes in two weeks. Wispr has made around 5,000 ads, with 800 to 900 live.",
+    "For older or technical buyers, **boring and ugly wins**: a long screen recording with a line of text is among its best ads.",
+    "UGC means user generated, not college kids. Nobody buys a $3,000 sleep product from an 18-year-old.",
+    "Creators with small followings can be a better investment than influencers, who are often seen as sellouts."
+   ],
+   "quote": {
+    "text": "the more boring and uglier the ads are, the better they will perform",
+    "cite": "— Hector Serrano, on older, more serious audiences"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "young-talent",
+   "tags": [
+    "career",
+    "mindset"
+   ],
+   "color": "green",
+   "badge": "Counterintuitive take",
+   "status": "10,000 FOLLOWERS OVER A 4.0 GPA",
+   "title": "Hire a hungry 19-year-old who has built an audience, and give them months to fail",
+   "lead": "Hector's bar: hard-working, a good person, and an account grown to 10,000 followers, ideally on Instagram.",
+   "bullets": [
+    "He and Tobin, Wispr's earlier intern, both worked out with opposite résumés: a 2.5 GPA and Division 1 soccer against a **4.0 and Waterloo**.",
+    "Growing even a small account shows consistency, a feel for trends, and filming and editing skills. Instagram is a stronger signal than TikTok.",
+    "He joined at 19 after applying to about 200 creator jobs, edited the launch video during calculus class and asked for equity on his second call.",
+    "His first seven months were all over the place, by his own account. The founders let him keep experimenting as long as he kept learning.",
+    "A listing with a $200K to $250K base attracts the wrong people, he says. Wispr hired hungry interns.",
+    "Borrow from soccer academies: scout early, coach, develop over years. His example is Lamine Yamal.",
+    "Founders of 30 or 40 can't match what an 18-year-old sees in Discord chats and feeds. He cites Jimmy Farley, whose TikTok Shop agency was bought by Physician's Choice for about $2 million."
+   ],
+   "quote": {
+    "text": "if you're a person who's going to ask before doing, you're probably not going to succeed",
+    "cite": "— Hector Serrano, on starting as a creator"
+   },
+   "watch": "This is his own story and that of close friends, told by someone the approach worked for.",
+   "names": null
+  },
+  {
+   "id": "ai-allergic",
+   "tags": [
+    "career",
+    "consumer"
+   ],
+   "color": "amber",
+   "badge": "Counterintuitive take",
+   "status": "AI BACKSTAGE, HUMANS ON SCREEN",
+   "title": "An AI company's marketer keeps AI out of everything the audience sees",
+   "lead": "Automate research and internal steps, Hector says, but let people make the final video, design and edit.",
+   "bullets": [
+    "Even the top AI labs put **large teams of humans** on the finished asset, he observes, with AI used in the steps before it.",
+    "The risk is not worth the reward: a typo, a jumbled line or an odd animation can blow back on the brand.",
+    "Wispr's former head of growth has more automations than anyone he has seen, and a human still does the last 10%.",
+    "With everyone shipping huge volume, a few well-made posts with a clear purpose stand out more easily.",
+    "Outreach stays manual too: mass messages bring back poor creators."
+   ],
+   "quote": {
+    "text": "if you actually focus more on the quality and less on the quantity and less on building all these crazy automations and hitting volume for just hitting volume's sake, it gets so easy to cut through the noise",
+    "cite": "— Hector Serrano"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "founder-led",
+   "tags": [
+    "career",
+    "consumer"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "LONG GAME, YOUTUBE FIRST",
+   "title": "Put the founder on camera: trust built on YouTube makes every paid ad cheaper",
+   "lead": "Tanay Kothari's channel passed 20,000 subscribers and millions of views after about five videos in three months.",
+   "bullets": [
+    "Treat it like a series: every episode ties back to one mission. For Wispr that is **one billion daily active users**.",
+    "People buy from people. He would pick George Heaton's clothing brand Represent over a similar one because he knows how its founder works.",
+    "A buyer needs about seven contacts with a brand, he believes, so founder videos make the first ad convert and paid gets the credit.",
+    "Don't sell at first. Give value, overshare, and maybe try a soft offer after a year.",
+    "The team: a head of content, a videographer, a **YouTube packaging team** and short-form editors. Packaging matters most: a masterpiece with a bad title and thumbnail goes unseen.",
+    "Cut the long video first, then hand it clean to the clip editors. If you send them 40 hours of footage, you may not get the best moments.",
+    "YouTube lasts: one of his own videos went from 40,000 to 600,000 views years after posting, while an Instagram post is dead in 48 hours."
+   ],
+   "quote": {
+    "text": "people buy from people, people invest in people",
+    "cite": "— Hector Serrano"
+   },
+   "watch": "Lenny notes that Wispr was already well known when the channel began. Hector thinks unknown founders can still start.",
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "icon": "🎯",
+   "tag": "Marketing",
+   "title": "List the audiences your ads don't speak to, then find one creator for each."
+  },
+  {
+   "icon": "💸",
+   "tag": "Marketing",
+   "title": "Test your message with a small ad budget before you invest in organic content."
+  },
+  {
+   "icon": "🎬",
+   "tag": "Creative",
+   "title": "Replace your next creator brief with product access and a call, and see what comes back."
+  },
+  {
+   "icon": "🧒",
+   "tag": "Hiring",
+   "title": "Ask marketing candidates what audience they have built, then give them a budget and a few months."
+  },
+  {
+   "icon": "✋",
+   "tag": "AI at work",
+   "title": "Decide which outputs your customers see, and keep a person on the last 10% of those."
+  },
+  {
+   "icon": "📺",
+   "tag": "Founders",
+   "title": "Pick one mission and film the road to it before you try to sell on camera."
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "creators with no following end up being better investments for brands",
+   "cite": "— Hector Serrano",
+   "theme": "creative",
+   "why": "against influencer marketing"
+  },
+  {
+   "take": "the more boring and uglier the ads are, the better they will perform",
+   "cite": "— Hector Serrano, on older audiences",
+   "theme": "creative",
+   "why": "contrarian"
+  },
+  {
+   "take": "if you just think that throwing money out there and looking for someone with the best grades or the best school or the best experience is going to get you the best hire to run this for you, you're in for a rude awakening",
+   "cite": "— Hector Serrano",
+   "theme": "young-talent",
+   "why": "against standard hiring"
+  },
+  {
+   "take": "the best advice would be to stop looking for advice",
+   "cite": "— Hector Serrano, to new creators",
+   "theme": "young-talent",
+   "why": "dismissal"
+  }
+ ],
+ "claims": [
+  {
+   "who": "Hector Serrano",
+   "claim": "Wispr Flow is working toward one billion daily active users",
+   "metric": "daily active users",
+   "target": "1 billion",
+   "by": null,
+   "condition": null,
+   "entity": "Wispr Flow",
+   "theme": "founder-led"
+  },
+  {
+   "who": "Hector Serrano",
+   "claim": "Some videos on Tanay Kothari's YouTube channel reach five to six million views",
+   "metric": "views per video",
+   "target": "5-6 million",
+   "by": "a few years",
+   "condition": null,
+   "entity": null,
+   "theme": "founder-led"
+  }
+ ],
+ "relations": [],
+ "other_news": [
+  {
+   "icon": "👥",
+   "title": "Wispr Flow has passed 120 full-time staff, up from about four when Hector joined. Marketing is around 15 people, very flat, with no middle managers. To start a creator program you need two: a creative lead and a media buyer.",
+   "tag": "Startups"
+  },
+  {
+   "icon": "🖊️",
+   "title": "Even seasoned creators struggle: some talk with a pen in the mouth to fix their diction. His viral 15-minute video took about three takes of 30 minutes each.",
+   "tag": "Creators"
+  },
+  {
+   "icon": "📈",
+   "title": "He went from about 500 to 18,000 followers on X in two weeks: post often, keep it short, have your own style and give real value.",
+   "tag": "Creators"
+  },
+  {
+   "icon": "🧭",
+   "title": "A New York finance internship lasted two weeks before he was sneaking out to cafes to work on Wispr. His motto is from Steve Jobs: you can only connect the dots looking backwards.",
+   "tag": "Careers"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "UGC",
+   "def": "User-generated content: videos about a product made by its users or by creators, not by the brand's studio."
+  },
+  {
+   "term": "CPM",
+   "def": "Price per thousand views."
+  },
+  {
+   "term": "GMV",
+   "def": "Gross merchandise value, the total sales that an ad or shop brings in."
+  },
+  {
+   "term": "Smart retainer",
+   "def": "A minimum payment for creators who hit the video quota; it only tops up what commissions don't cover."
+  },
+  {
+   "term": "Andromeda",
+   "def": "Meta's ad system that analyzes each ad and groups those that look alike."
+  },
+  {
+   "term": "Ad fatigue",
+   "def": "The point where an ad stops working because people have seen it, or ads like it, too often."
+  },
+  {
+   "term": "ICP",
+   "def": "Ideal customer profile, the type of buyer you target."
+  }
+ ],
+ "playbook": [
+  {
+   "name": "Start a paid creator program",
+   "when": "once the product grows by itself",
+   "steps": [
+    "Choose the pay model: percent of ad spend for software, percent of sales for shops",
+    "Set up the group on a platform such as Trybe",
+    "Find gaps in your ads and pick creators who speak to those audiences",
+    "Send 150 to 250 personal messages over a week and onboard about five creators",
+    "Build a community: weekly calls, quick payouts, coaching",
+    "Add five or six creators every few weeks",
+    "Keep pushing everyone to experiment instead of copying the top ad"
+   ]
+  },
+  {
+   "name": "Onboard a creator in one call",
+   "when": "for each new creator",
+   "steps": [
+    "Ask how they got into content and get to know them",
+    "Introduce yourself and your media buyer",
+    "Explain the product, the platform and the weekly payout",
+    "Show example ads",
+    "Finish the setup on the call so they can film right away"
+   ]
+  },
+  {
+   "name": "Run founder-led content",
+   "when": "ongoing",
+   "steps": [
+    "Choose one mission that every episode ties back to",
+    "Make one strong long YouTube video with good packaging",
+    "Give the finished cut, without titles or music, to short-form editors",
+    "Post fewer pieces, each with a purpose",
+    "Hold back on selling for about a year"
+   ]
+  },
+  {
+   "name": "Keep a human on the last 10%",
+   "ai": "business",
+   "kind": "tip",
+   "what": "Automate research and internal steps, but let people make and check whatever customers will see.",
+   "tool": "Any AI tool",
+   "who": "Hector Serrano",
+   "theme": "ai-allergic"
+  },
+  {
+   "name": "Text an AI agent to rebook your flight",
+   "ai": "everyday",
+   "kind": "tool",
+   "what": "Hector missed a flight, texted the agent and was on the next one within about two hours at no extra cost; humans step in when it gets stuck.",
+   "tool": "Miso (as heard)",
+   "who": "Hector Serrano",
+   "theme": null
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "Trybe",
+   "by": "Hector Serrano",
+   "note": "Platform that runs creators' videos as Meta ads and pays them by performance; Wispr uses it"
+  },
+  {
+   "kind": "book",
+   "name": "The Almanack of Naval Ravikant",
+   "by": "Hector Serrano",
+   "note": "Media as leverage that needs nobody's permission; he bought it for his little brother"
+  },
+  {
+   "kind": "book",
+   "name": "Ego Is the Enemy",
+   "by": "Hector Serrano",
+   "note": "On his list to read next"
+  },
+  {
+   "kind": "product",
+   "name": "Miso (as heard)",
+   "by": "Hector Serrano",
+   "note": "AI travel agent he has used for about three months"
+  },
+  {
+   "kind": "person",
+   "name": "George Heaton, founder of Represent",
+   "by": "Hector Serrano",
+   "note": "His example of a founder whose content sells the brand"
+  },
+  {
+   "kind": "person",
+   "name": "Jimmy Farley",
+   "by": "Hector Serrano",
+   "note": "TikTok Shop agency founder he learned from"
+  },
+  {
+   "kind": "show",
+   "name": "Tanay Kothari's YouTube channel",
+   "by": "Hector Serrano",
+   "note": "Wispr's founder-led series, from product launches to a week in the life"
+  }
+ ],
+ "leads": [
+  {
+   "name": null,
+   "heard": "Miso",
+   "who": "Hector Serrano",
+   "tie": "knows_of",
+   "sector": "consumer",
+   "what": "AI travel agent you text to book or change flights, with human staff who have direct airline connections; Hector got off the waitlist about three months before.",
+   "quote": "it's the best travel agent I've tried by far",
+   "theme": null
+  }
+ ]
+}

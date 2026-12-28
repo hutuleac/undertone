@@ -6128,6 +6128,22 @@
    ]
   },
   {
+   "html": "lenny-s-podcast_2026-12-13_88-minutes-on-the-basics-of-building-anything-a-necessary-reminder-with-jeff-patton.html",
+   "title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
+   "channel": "Lenny's Podcast",
+   "date": "2026-12-13",
+   "speakers": "Jeff Patton, Lenny Rachitsky",
+   "thread_line": "6 threads · Jeff Patton on user story mapping · AI and vibe coding mistakes · outcome vs impact · talking to customers · what agile and waterfall really meant",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "software"
+   ],
+   "entities": []
+  },
+  {
    "html": "peter-yang_2026-12-13_linear-ceo-on-why-software-factories-miss-the-point-karri-saarinen.html",
    "title": "Linear CEO on Why Software Factories Miss the Point | Karri Saarinen",
    "channel": "Peter Yang",
@@ -15147,6 +15163,34 @@
      "conviction": "None",
      "horizon": null,
      "color": "amber"
+    }
+   ]
+  },
+  {
+   "html": "lenny-s-podcast_2026-11-01_a-ugc-masterclass-from-the-22-year-old-who-built-wispr-flows-growth-machine-hector-serrano.html",
+   "title": "A UGC masterclass from the 22-year-old who built Wispr Flow’s growth machine | Hector Serrano",
+   "channel": "Lenny's Podcast",
+   "date": "2026-11-01",
+   "speakers": "Hector Serrano, Lenny Rachitsky",
+   "thread_line": "6 threads · Wispr Flow's paid UGC playbook · paying creators a share of ad spend · Meta ads and Andromeda · hiring young marketers · AI in marketing · founder-led YouTube",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "consumer",
+    "mindset",
+    "relationships",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "wispr-flow",
+     "ticker": null,
+     "display": "Wispr Flow",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
     }
    ]
   },
