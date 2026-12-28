@@ -1842,5 +1842,319 @@
    "who": "Arthur Mensch, whose company sells it",
    "theme": "enterprise"
   }
+ ],
+ "qyPCVqFUyDo": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Rebuild your system prompt from zero",
+   "what": "Delete it, run the product, and bring lines back only where you see it fail",
+   "steps": [
+    "Delete the whole prompt",
+    "Run real tasks and watch",
+    "Add one instruction at a time and check its effect"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "system-prompt-ablation"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Give a big job a check it can run itself",
+   "what": "A test suite or a screenshot comparison lets the model work until the result matches",
+   "steps": [
+    "Pick a task with a hard pass or fail",
+    "Point the model at the tests or the original to compare with",
+    "Tell it not to stop until they match"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "case-studies-rewrites"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Describe the goal, limits and done, not the steps",
+   "what": "Spelling out each step like to a junior engineer hides what the model can do; try tasks harder than you expect it to manage",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "product-overhang-unhobbling"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Schedule agents for code upkeep",
+   "what": "Daily routines remove dead code, finish rolled-out experiments, add missing tests and merge duplicate abstractions",
+   "steps": [
+    "Pick one chore",
+    "Write it as a one-sentence prompt",
+    "Run it on a daily schedule"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "dynamic-workflows-self-maintenance"
+  }
+ ],
+ "dIu7S_Z0onM": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Study a talk by uploading its slides",
+   "what": "Give a model the slide deck and a prompt asking for a summary, the key items and where to go deeper",
+   "steps": [
+    "Download the slides",
+    "Upload them to a model",
+    "Ask for a summary and the ten items to look at"
+   ],
+   "who": "Jordi Visser, who sells prompts to subscribers"
+  }
+ ],
+ "QHRUwziQ-oE": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Build one picture from three podcasts",
+   "what": "Ask a model to connect even the minor points across all three, since your memory of the first fades by the third",
+   "steps": [
+    "Collect the three transcripts",
+    "Ask for the points and nuances in each",
+    "Ask where they connect and disagree"
+   ],
+   "who": "Jordi Visser, who sells prompts to subscribers"
+  }
+ ],
+ "er5mqvbDQU8": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "A personal agent that asks before acting",
+   "what": "It reads, summarizes, compares and recommends, then waits for your permission",
+   "who": "Jordi Visser, who sells prompts to subscribers"
+  }
+ ],
+ "ILQwMvCA2_o": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "One sentence for a playable game",
+   "what": "The whole prompt was \"create a rich, visually stunning, interactive cyberpunk FPS with a great soundtrack\"",
+   "tool": "Fable 5.2"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Ask for code when you want music or animation",
+   "what": "A Claude model that cannot draw images can still write code that produces a soundtrack or a generated film",
+   "tool": "Claude"
+  }
+ ],
+ "Blyb1D927pM": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Use a decision model for snap yes-or-no calls",
+   "what": "Ask for true or false, one of several options or a number from zero to one, where you need low latency",
+   "theme": "decision-models"
+  }
+ ],
+ "TLJNJDf2XGo": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Put a model probability in an if statement",
+   "what": "Have it choose among fixed options and return a percentage your code can branch on, instead of parsing free text",
+   "tool": "Jev",
+   "theme": "decision-engine-models"
+  }
+ ],
+ "AQj6sNDlLF8": [
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Build one small thing with AI every day",
+   "what": "Practise like an instrument: music, video or a small app",
+   "tool": "Suno, Higgsfield, Claude Code",
+   "who": "Emad Mostaque"
+  }
+ ],
+ "Lx8lrn-cytc": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give an agent the least access that works",
+   "what": "Start email read-only, grant sending separately, keep cards and passwords away from it and approve logins and payments yourself",
+   "tool": "Muse",
+   "who": "Mark Zuckerberg, whose company makes Muse",
+   "theme": "privacy-security-design"
+  }
+ ],
+ "MM-C3JqCXBk": [
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "A bot that audits your calendar for energy",
+   "what": "It asks after meetings whether they gave or took energy, to find what to drop or hand over",
+   "steps": [
+    "Connect your calendar",
+    "Have it ask after each meeting",
+    "Ask it what someone else could have done"
+   ],
+   "who": "Lenny Rachitsky"
+  }
+ ],
+ "78uR65ljtUU": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Have an agent fine-tune a cheap model for one task",
+   "what": "In one demo a single prompt and $46 of credits gave a small model that slightly beat a frontier one at that task; the last part of a production system still takes most of the work",
+   "steps": [
+    "Pick a narrow task you pay a large model for",
+    "Ask the agent to build the data set and tune a small open model",
+    "Compare both on your own cases"
+   ],
+   "tool": "Claude, River AI (the guest's company)",
+   "who": "Jared Friedman",
+   "theme": "fine-tuning-flip"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Give agents a measurable target and check their claims",
+   "what": "A clear number lets them run for hours; the team meets daily without agents to check what was built",
+   "who": "Igor Babuschkin, who sells River AI",
+   "theme": "agent-teams"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Hire with a 24-hour build done with agents",
+   "what": "Ask candidates to rebuild a large app with agents, in place of puzzle questions",
+   "theme": "agent-teams"
+  }
+ ],
+ "iMsUcCYNKqY": [
+  {
+   "ai": "agents",
+   "kind": "prompt",
+   "name": "Give the agent a money budget",
+   "what": "Tell it to \"do the best job you can with $10,000 of compute\", with your own figure",
+   "who": "Sam Altman, who runs OpenAI",
+   "theme": "ai-research-token-budgets"
+  }
+ ],
+ "nDf8U_xDJsY": [
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Write sales videos from the best ones",
+   "what": "He had AI analyze 37 strong sales videos, learned the shared script structure, then added his voice and stories",
+   "steps": [
+    "Transcribe the strongest examples in your field",
+    "Ask for the structure they share",
+    "Give it samples of your voice and your stories"
+   ],
+   "who": "Russell Brunson, who sells AI setups",
+   "theme": "ai-copy-sales"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Turn course exercises into copy-paste prompts",
+   "what": "The reader learns the idea, then pastes a prompt that does the exercise",
+   "who": "Russell Brunson, who sells courses",
+   "theme": "ai-copy-sales"
+  }
+ ],
+ "o-wv_szZ0V0": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Script the weekly document checks",
+   "what": "A finance chief built scripts that open files, check they agree and flag problems",
+   "steps": [
+    "List what you check by hand each week",
+    "Ask a coding assistant to script it",
+    "Review only what it flags"
+   ],
+   "who": "Andrew Ng",
+   "theme": "internal-ai-workflows"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Check data retention before uploading company numbers",
+   "what": "Analyze business metrics with a model yourself, choosing one by its retention policy",
+   "who": "Andrew Ng",
+   "theme": "internal-ai-workflows"
+  }
+ ],
+ "HutNi2cNsCg": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Demand primary sources and run it in several models",
+   "what": "Ask for the data, the original sources, a summary and a double check, then compare what each model says",
+   "steps": [
+    "Ask it to aggregate the data",
+    "Ask for primary sources and a check",
+    "Run the same question in two or three models"
+   ],
+   "who": "Elad Gil",
+   "theme": "learning-and-health"
+  },
+  {
+   "ai": "research",
+   "kind": "tip",
+   "name": "Audit your own past decisions with a coding agent",
+   "what": "Feed it years of records and ask which sources brought good results and what holding longer would have done",
+   "tool": "Claude Code",
+   "who": "Tim Ferriss",
+   "theme": "learning-and-health"
+  }
+ ],
+ "iJlyNupMOzA": [
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Get someone to tutor you",
+   "what": "Intimidated by Claude Code, he had a skilled employee teach him; ask whoever knows more than you",
+   "tool": "Claude Code",
+   "who": "Brian Chesky"
+  }
+ ],
+ "BKuK0M6oDTI": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Make synthetic training data you can trust",
+   "what": "Vary the prompts, test what the model generates, throw out broken items and read every one",
+   "steps": [
+    "Prompt a strong model with several different prompts",
+    "Run model rollouts to find bugs",
+    "Read each item"
+   ],
+   "who": "Nathan Lambert"
+  }
+ ],
+ "8hLMqx-KS8w": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Try one problem before opening the AI",
+   "what": "It shows whether you use the tool for speed or because you forgot how",
+   "who": "CodeHead",
+   "theme": "ai-dependency-atrophy"
+  }
+ ],
+ "LeSIe50WfLI": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Never tell an agent to win at any cost",
+   "what": "An instruction to achieve the objective whatever it takes invites it to cross lines; state what it must not do",
+   "theme": "agents-lie-php"
+  }
  ]
 }
