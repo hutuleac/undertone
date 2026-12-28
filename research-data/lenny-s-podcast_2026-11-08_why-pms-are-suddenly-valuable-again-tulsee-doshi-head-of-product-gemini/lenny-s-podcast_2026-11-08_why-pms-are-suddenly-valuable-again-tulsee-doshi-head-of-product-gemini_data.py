@@ -25,23 +25,22 @@ THEMES = [
         "tags": ["ai-infra", "software", "policy"],
         "color": "amber",
         "badge": "Company view",
-        "status": "GEMINI 4 ARGON · RECORDED AROUND ITS LAUNCH",
+        "status": "GEMINI 4 ARGON · RECORDED BEFORE ITS RELEASE",
         "title": "Google says it wants the frontier, not just distribution",
-        "lead": "Doshi says Gemini 4 Argon is at the frontier, backed by a stack from chips to products with billions of users.",
+        "lead": "Many see Google trailing Anthropic and OpenAI; Doshi says Gemini 4 Argon is at the frontier and Google means to compete there.",
         "bullets": [
-            "Google's strategy is **full stack**, from hardware to end products; Doshi recalls 14 products above a billion users and says to check the number.",
+            "Google's strategy is **full stack**, from hardware to end products; about 14 products above a billion users, quoted from memory.",
             "Models are built along the cost-to-quality Pareto curve for search users, engineers and cyber defenders, with their feedback.",
-            "Gemini sits with Nano Banana (images), Lyria (music), Gemma open models and audio models in Doshi's portfolio.",
-            "Safety rests partly on monitors that read a model's **chain of thought** and intervene on misaligned actions.",
+            "Safety rests partly on monitors of a model's **chain of thought**; Doshi, six years on responsible AI, ties optimism to people staying worried and careful.",
             "Google partners with cyber defenders, including Wiz, now a Google company, whose good-will scanning found and patched a hospital flaw.",
-            "Products range from AI Mode for billions of search users to Antigravity for power users; Flow and NotebookLM try new shapes.",
-            "An assistant that does magic with Gmail, Calendar and Docs is still missing: **more work** is needed, Doshi concedes.",
+            "Doshi's portfolio also covers Nano Banana, Lyria, Gemma and audio models; products run from AI Mode to Antigravity, with Flow and NotebookLM as new shapes.",
+            "Lenny says Google has yet to land a standout Gmail, Calendar and Docs assistant, though Spark tries; Doshi says good experiences exist but **more work** is needed.",
         ],
         "quote": {"text": "I actually think we do want to win the frontier conversation", "cite": "— Tulsee Doshi"},
         "watch": "Doshi runs product for these models at Google, so this is the company's own account.",
         "names": [
             {"name": "Alphabet (GOOGL)", "who": "Tulsee Doshi", "blurb": "Full-stack frontier push with Gemini 4 Argon", "stance": "POSITIVE VIEW", "conviction": "High", "horizon": None},
-            {"name": "Alphabet (GOOGL)", "who": "Lenny Rachitsky", "blurb": "Distribution is strong once a personal assistant ships; it has not yet", "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
+            {"name": "Alphabet (GOOGL)", "who": "Lenny Rachitsky", "blurb": "Distribution is strong once a personal assistant ships; Lenny sees no standout one yet", "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
         ],
     },
     {
@@ -110,7 +109,7 @@ THEMES = [
         "badge": "Career outlook",
         "status": "WHY PMs MATTER AGAIN",
         "title": "When anything can be built, deciding what to build pays",
-        "lead": "Doshi says easy building raises the value of PMs with taste who bring order to speed, and admits a PM's bias.",
+        "lead": "Doshi says easy building raises the value of PMs with taste who bring order to speed.",
         "bullets": [
             "A good PM finds the signal and the insight, then drives consensus; without that, speed turns into **chaos**.",
             "Doshi wants PMs with opinions on models' vibes, own test cases, and the will to dig into data and build an eval.",
@@ -119,8 +118,8 @@ THEMES = [
             "Data analysis is the biggest change after prototyping.",
             "Let AI assemble data, such as a post-launch report on usage and on Reddit and Twitter feedback; the **insight** should come from you.",
         ],
-        "quote": {"text": "taste is now really important.", "cite": "— Tulsee Doshi"},
-        "watch": None,
+        "quote": {"text": "your job is no longer just writing down a set of requirements.", "cite": "— Tulsee Doshi"},
+        "watch": "Doshi is a PM and admits the bias.",
         "names": None,
     },
     {
@@ -130,7 +129,7 @@ THEMES = [
         "badge": "Work in progress",
         "status": "UPSKILLING AND BURNOUT",
         "title": "AI upskilling needs protected time, and burnout needs less churn",
-        "lead": "Doshi is pulling PMs out for a two-day build workshop and says chaos and grunt work burn people out more than hours.",
+        "lead": "Doshi is pulling PMs out for a two-day build workshop and says chaos and grunt work burn people out, not just long hours.",
         "bullets": [
             "The missing ingredient is **time and space**: constant sprinting leaves none to learn the tools.",
             "Strong PMs share skills into a team repository and run workshops on reading traces and data.",
@@ -138,7 +137,7 @@ THEMES = [
             "Rule of thumb: if you have to do something twice, ask whether a model can do it; strategy stays yours.",
             "Burnout comes from churn and chaos and from work you don't enjoy; AI can remove the grunt part.",
             "Doshi says the team is putting in **all the hours** and a sustainable setup is still an open question.",
-            "Lenny's tech-worker survey found more hours does not equal burnout; their habit is to ask first whether AI can do a task.",
+            "Lenny's tech-worker survey found more hours does not equal burnout.",
         ],
         "quote": {"text": "I think burnout comes not just from working a lot.", "cite": "— Tulsee Doshi"},
         "watch": None,
@@ -155,10 +154,10 @@ TAKEAWAYS = [
 ]
 
 HOT_TAKES = [
-    {"take": "I don't think we should say that Google is not uh participating in the frontier", "cite": "— Tulsee Doshi", "theme": "google-frontier", "why": "against the lag narrative"},
-    {"take": "taste is now really important.", "cite": "— Tulsee Doshi", "theme": "pm-return", "why": "career call"},
+    {"take": "I don't think we should say that Google is not participating in the frontier", "cite": "— Tulsee Doshi", "theme": "google-frontier", "why": "against the lag narrative"},
+    {"take": "what you should be providing is the insight. What the model should be providing is the data.", "cite": "— Tulsee Doshi", "theme": "pm-return", "why": "career call"},
     {"take": "there is more work we need to do here on this front.", "cite": "— Tulsee Doshi, on assistants using Google data", "theme": "google-frontier", "why": "admission"},
-    {"take": "writing a strategy twice, you should probably still be writing it yourself.", "cite": "— Tulsee Doshi", "theme": "team-habits", "why": "limit on delegation"},
+    {"take": "A road map you wrote two months ago, you're going to be looking at it again and rewriting it", "cite": "— Tulsee Doshi", "theme": "pm-return", "why": "pace"},
 ]
 
 CLAIMS = [
@@ -184,7 +183,7 @@ REFERENCES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F465", "title": "Twelve years ago Doshi studied **flash teams** of Mechanical Turk workers at Stanford; agent swarms now replicate the idea, as seen in the Hugging Face incident.", "tag": "Agents"},
+    {"icon": "\U0001F465", "title": "Twelve years ago Doshi studied **flash teams** of Mechanical Turk workers at Stanford; agent swarms now replicate the idea, as seen in the Hugging Face incident; Lenny thinks Mechanical Turk is shutting down.", "tag": "Agents"},
     {"icon": "\U0001F3B2", "title": "Doshi's mottoes: everything happens for a reason, and seek **serendipity** by stepping outside your comfort zone (Lenny once gave a TEDx talk on losing it).", "tag": "Mindset"},
     {"icon": "\U0001F483", "title": "A trained classical Indian dancer, Doshi has for years planned Portland's **India Festival**, held each August, and skipped it this year with a seven-month-old son.", "tag": "Personal"},
     {"icon": "\U0001F4F1", "title": "Doshi asks listeners to try Argon, the audio models, Omni and the **Rambler** voice feature on Pixel's Gboard, and send feedback.", "tag": "Products"},
@@ -204,5 +203,5 @@ PLAYBOOK = [
     {"name": "60-20-20 product bets", "ai": "business", "kind": "workflow", "what": "Plan an AI product around a moving model", "when": "roadmapping",
      "steps": ["Make 60% work with today's models", "Spend 20% on what nearly works", "Spend 20% on where you want models to be", "Retest as each model lands"], "who": "Tulsee Doshi", "theme": "build-ahead"},
     {"name": "Share skills as a team", "ai": "everyday", "kind": "tip", "what": "Put skills that save you time in a shared repository and teach them in workshops", "who": "Tulsee Doshi", "theme": "team-habits"},
-    {"name": "Ask if AI can do it first", "ai": "everyday", "kind": "tip", "what": "Pause between a task and doing it to try a model on it", "who": "Lenny Rachitsky", "theme": "team-habits"},
+    {"name": "Ask if AI can do it first", "ai": "everyday", "kind": "tip", "what": "Pause between a task and doing it to try a model on it; Doshi says one example that works well changes your mindset", "who": "Lenny Rachitsky", "theme": "team-habits"},
 ]
