@@ -10785,6 +10785,44 @@
    "entities": []
   },
   {
+   "html": "lenny-s-podcast_2026-11-08_why-pms-are-suddenly-valuable-again-tulsee-doshi-head-of-product-gemini.html",
+   "title": "Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini)",
+   "channel": "Lenny's Podcast",
+   "date": "2026-11-08",
+   "speakers": "Tulsee Doshi, Lenny Rachitsky",
+   "thread_line": "6 threads · Google Gemini 4 Argon strategy · product manager skills · writing evals · the 60-20-20 rule for AI products",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "dev-workflow",
+    "health",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "the-iced-coffee-hour_2026-11-08_the-bitcoin-expert-americas-40-trillion-financial-reset-has-begun-do-this-now.html",
    "title": "The Bitcoin Expert: America’s $40 Trillion Financial Reset Has Begun - Do This Now!",
    "channel": "The Iced Coffee Hour",

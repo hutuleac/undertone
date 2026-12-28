@@ -1,0 +1,6923 @@
+1
+00:00:00,080 --> 00:00:04,000
+The model isn't predictable. It's kind
+
+2
+00:00:01,760 --> 00:00:06,000
+of like Snape's potions class. You can
+
+3
+00:00:04,000 --> 00:00:07,278
+put all the ingredients in, but you also
+
+4
+00:00:06,000 --> 00:00:09,279
+have to expect that there will be a
+
+5
+00:00:07,278 --> 00:00:10,320
+little bit of magic, and that magic is
+
+6
+00:00:09,279 --> 00:00:12,799
+going to be surprising.
+
+7
+00:00:10,320 --> 00:00:14,798
+>> As you're hiring PMs these days, is
+
+8
+00:00:12,800 --> 00:00:15,120
+there anything you look for more and
+
+9
+00:00:14,798 --> 00:00:17,600
+more?
+
+10
+00:00:15,119 --> 00:00:19,759
+>> We are looking for PMs who understand
+
+11
+00:00:17,600 --> 00:00:22,240
+the vibes of our models or other models.
+
+12
+00:00:19,760 --> 00:00:23,840
+I want PMs who [music] have an opinion,
+
+13
+00:00:22,239 --> 00:00:25,759
+who are playing with these models every
+
+14
+00:00:23,839 --> 00:00:28,000
+day. You ideally want to stress test the
+
+15
+00:00:25,760 --> 00:00:30,160
+model on things that you are excited
+
+16
+00:00:28,000 --> 00:00:32,399
+about. A lot of people feel that Google
+
+17
+00:00:30,160 --> 00:00:33,920
+lags behind the top two labs right now.
+
+18
+00:00:32,399 --> 00:00:36,000
+>> I actually [music] think we do want to
+
+19
+00:00:33,920 --> 00:00:37,760
+win the frontier conversation. I don't
+
+20
+00:00:36,000 --> 00:00:39,119
+think we should say that Google is not
+
+21
+00:00:37,759 --> 00:00:41,199
+participating in the frontier.
+
+22
+00:00:39,119 --> 00:00:43,679
+>> You have this framework around how far
+
+23
+00:00:41,200 --> 00:00:44,160
+ahead to build. You call it the 602020
+
+24
+00:00:43,679 --> 00:00:45,439
+rule.
+
+25
+00:00:44,159 --> 00:00:47,119
+>> Traditional startup wisdom. You're just
+
+26
+00:00:45,439 --> 00:00:48,799
+like build an MVP that works. But I
+
+27
+00:00:47,119 --> 00:00:51,439
+think you want to actually build
+
+28
+00:00:48,799 --> 00:00:53,679
+features that aren't necessarily always
+
+29
+00:00:51,439 --> 00:00:55,920
+working today. It feels like every AI
+
+30
+00:00:53,679 --> 00:00:58,799
+assistant launching these days is taking
+
+31
+00:00:55,920 --> 00:01:00,960
+all this juicy Google data like Gmail,
+
+32
+00:00:58,799 --> 00:01:02,718
+Google Calendar, my Docs. I'm curious
+
+33
+00:01:00,960 --> 00:01:03,600
+just why Google hasn't launched
+
+34
+00:01:02,719 --> 00:01:04,960
+something awesome yet.
+
+35
+00:01:03,600 --> 00:01:06,400
+>> The team is working on some amazing
+
+36
+00:01:04,959 --> 00:01:07,839
+things, but I think you are right that
+
+37
+00:01:06,400 --> 00:01:11,000
+there is more work we need to do here on
+
+38
+00:01:07,840 --> 00:01:11,000
+this front.
+
+39
+00:01:12,239 --> 00:01:15,920
+>> Tulsi, thank you so much for being here
+
+40
+00:01:14,560 --> 00:01:18,000
+and welcome to the podcast.
+
+41
+00:01:15,920 --> 00:01:20,320
+>> Thanks. I'm excited to be here. you are
+
+42
+00:01:18,000 --> 00:01:22,879
+head of product for Google's frontier
+
+43
+00:01:20,319 --> 00:01:24,959
+models which includes Gemini which
+
+44
+00:01:22,879 --> 00:01:26,719
+people know but there's also a bunch of
+
+45
+00:01:24,959 --> 00:01:29,039
+other models that people may not be
+
+46
+00:01:26,719 --> 00:01:30,560
+familiar with. Uh share the other models
+
+47
+00:01:29,040 --> 00:01:32,960
+that are under your umbrella.
+
+48
+00:01:30,560 --> 00:01:34,799
+>> Yeah, so we have a set of models we kind
+
+49
+00:01:32,959 --> 00:01:37,359
+of call our gen media models. These are
+
+50
+00:01:34,799 --> 00:01:39,439
+our models that focus on video uh
+
+51
+00:01:37,359 --> 00:01:40,799
+editing and generation, image editing
+
+52
+00:01:39,438 --> 00:01:44,478
+and generation. If you've used Nano
+
+53
+00:01:40,799 --> 00:01:46,159
+Banana, Liria, our music model, um we
+
+54
+00:01:44,478 --> 00:01:48,560
+also have Gemma, our suite of open
+
+55
+00:01:46,159 --> 00:01:49,920
+models. And then one set of models that
+
+56
+00:01:48,560 --> 00:01:51,200
+actually falls under our Gemini
+
+57
+00:01:49,920 --> 00:01:54,000
+umbrella, but I feel like we don't talk
+
+58
+00:01:51,200 --> 00:01:56,640
+about uh as much is our audio models. Um
+
+59
+00:01:54,000 --> 00:01:59,920
+so dialogue, audio understanding,
+
+60
+00:01:56,640 --> 00:02:01,680
+texttospech, uh translation, all a part
+
+61
+00:01:59,920 --> 00:02:03,118
+of the portfolio of how we build uh
+
+62
+00:02:01,680 --> 00:02:04,479
+Frontier models.
+
+63
+00:02:03,118 --> 00:02:07,280
+>> Okay, so I want to spend a little time
+
+64
+00:02:04,478 --> 00:02:08,878
+on models. Everyone sees models launch.
+
+65
+00:02:07,280 --> 00:02:10,959
+There's a like a model launch every
+
+66
+00:02:08,878 --> 00:02:13,359
+week. It feels like you have a really
+
+67
+00:02:10,959 --> 00:02:15,840
+unique lens in being able to see these
+
+68
+00:02:13,360 --> 00:02:18,400
+models from research to pre-training,
+
+69
+00:02:15,840 --> 00:02:20,000
+post- training launch. What's something
+
+70
+00:02:18,400 --> 00:02:21,760
+that you think people maybe
+
+71
+00:02:20,000 --> 00:02:23,439
+misunderstand about how models are
+
+72
+00:02:21,759 --> 00:02:26,239
+created or something that may surprise
+
+73
+00:02:23,439 --> 00:02:29,120
+people about how models are are made?
+
+74
+00:02:26,239 --> 00:02:31,120
+>> Yeah, it's a good question. I mean maybe
+
+75
+00:02:29,120 --> 00:02:33,360
+what I'll say especially coming from a
+
+76
+00:02:31,120 --> 00:02:35,920
+product management lens is one thing
+
+77
+00:02:33,360 --> 00:02:37,519
+that I think you know when you typically
+
+78
+00:02:35,919 --> 00:02:39,598
+talk about product management for
+
+79
+00:02:37,519 --> 00:02:41,439
+anything including a model you talk
+
+80
+00:02:39,598 --> 00:02:42,878
+about what are the goals you have for a
+
+81
+00:02:41,439 --> 00:02:45,039
+model right what are the capabilities
+
+82
+00:02:42,878 --> 00:02:46,799
+you want to set uh what are the outcomes
+
+83
+00:02:45,039 --> 00:02:49,199
+you want to drive what goals do you want
+
+84
+00:02:46,800 --> 00:02:52,400
+to hit on a set of evals and often when
+
+85
+00:02:49,199 --> 00:02:54,318
+I talk to customers or even internal
+
+86
+00:02:52,400 --> 00:02:55,760
+users you know they'll ask me okay what
+
+87
+00:02:54,318 --> 00:02:58,799
+are the goals that you're setting and
+
+88
+00:02:55,759 --> 00:03:00,399
+they'll sort of expect that we can
+
+89
+00:02:58,800 --> 00:03:02,000
+really make sure that the model will
+
+90
+00:03:00,400 --> 00:03:04,239
+deliver on those goals in a very
+
+91
+00:03:02,000 --> 00:03:07,598
+traditional product sense. And I think
+
+92
+00:03:04,239 --> 00:03:10,000
+for me what has often been surprising
+
+93
+00:03:07,598 --> 00:03:12,399
+but also exciting about model
+
+94
+00:03:10,000 --> 00:03:14,239
+development and being a PM for the model
+
+95
+00:03:12,400 --> 00:03:16,480
+is you should do that and you should
+
+96
+00:03:14,239 --> 00:03:18,319
+have an intentional view but the model
+
+97
+00:03:16,479 --> 00:03:22,158
+isn't predictable.
+
+98
+00:03:18,318 --> 00:03:24,158
+Um and so it's kind of like uh like
+
+99
+00:03:22,158 --> 00:03:25,439
+Snape's potions class, right? So you can
+
+100
+00:03:24,158 --> 00:03:26,479
+put all the ingredients in and you
+
+101
+00:03:25,439 --> 00:03:29,199
+should be thoughtful about what you
+
+102
+00:03:26,479 --> 00:03:31,280
+expect, but you also have to expect that
+
+103
+00:03:29,199 --> 00:03:32,958
+there will be a little bit of magic. Um,
+
+104
+00:03:31,280 --> 00:03:35,360
+and that that magic is going to be
+
+105
+00:03:32,959 --> 00:03:38,319
+surprising and that magic is going to be
+
+106
+00:03:35,360 --> 00:03:40,159
+unique. And so your job as a PM is not
+
+107
+00:03:38,318 --> 00:03:42,318
+just to
+
+108
+00:03:40,158 --> 00:03:44,079
+try to shape what goes into the model,
+
+109
+00:03:42,318 --> 00:03:46,560
+but it is also to look at what comes out
+
+110
+00:03:44,080 --> 00:03:48,480
+the other side and really identify where
+
+111
+00:03:46,560 --> 00:03:50,000
+does the model shine, where does it
+
+112
+00:03:48,479 --> 00:03:52,158
+actually look unique in ways that
+
+113
+00:03:50,000 --> 00:03:54,239
+surprise you and then be able to take
+
+114
+00:03:52,158 --> 00:03:55,840
+that and shape that into something that
+
+115
+00:03:54,239 --> 00:03:57,438
+is amazing for users.
+
+116
+00:03:55,840 --> 00:03:58,959
+>> It's so interesting that it's just like
+
+117
+00:03:57,438 --> 00:04:02,079
+this code that we have written that we
+
+118
+00:03:58,959 --> 00:04:04,158
+feed data and we need to like we don't
+
+119
+00:04:02,080 --> 00:04:06,239
+exactly know what's going to happen and
+
+120
+00:04:04,158 --> 00:04:08,158
+how it works. I recently had a had a
+
+121
+00:04:06,239 --> 00:04:09,840
+interpretability research uh person on
+
+122
+00:04:08,158 --> 00:04:11,280
+the podcast from Anthropic and we talked
+
+123
+00:04:09,840 --> 00:04:14,239
+a lot about this this idea that models
+
+124
+00:04:11,280 --> 00:04:15,360
+are grown not build and just to kind of
+
+125
+00:04:14,239 --> 00:04:17,358
+reflect back what you're saying. There's
+
+126
+00:04:15,360 --> 00:04:18,560
+these goals that researchers have for
+
+127
+00:04:17,358 --> 00:04:19,839
+this next model. We're going to get
+
+128
+00:04:18,560 --> 00:04:22,000
+better at writing. We're going to get
+
+129
+00:04:19,839 --> 00:04:24,560
+try to be funnier. We're going to try uh
+
+130
+00:04:22,000 --> 00:04:26,240
+become better engineers. Uh and you're
+
+131
+00:04:24,560 --> 00:04:27,839
+saying it's unpredictable exactly what
+
+132
+00:04:26,240 --> 00:04:30,079
+ends up at the end. They put in these
+
+133
+00:04:27,839 --> 00:04:31,439
+ideas. They change the data that it's
+
+134
+00:04:30,079 --> 00:04:33,519
+trained on. Is there anything more there
+
+135
+00:04:31,439 --> 00:04:36,478
+about just this kind of like unexpected
+
+136
+00:04:33,519 --> 00:04:38,560
+I don't know process of of training?
+
+137
+00:04:36,478 --> 00:04:40,319
+>> You know, of course there's brilliant
+
+138
+00:04:38,560 --> 00:04:42,720
+research that goes into these models and
+
+139
+00:04:40,319 --> 00:04:44,000
+so many aspects of it are predictable in
+
+140
+00:04:42,720 --> 00:04:45,759
+the sense that we are consistently
+
+141
+00:04:44,000 --> 00:04:47,680
+monitoring these runs. We have
+
+142
+00:04:45,759 --> 00:04:49,919
+researchers who are tracking them, who
+
+143
+00:04:47,680 --> 00:04:52,000
+are identifying when to intervene, who
+
+144
+00:04:49,918 --> 00:04:54,319
+are seeing different metrics climb up as
+
+145
+00:04:52,000 --> 00:04:56,000
+the run progresses and so we are you
+
+146
+00:04:54,319 --> 00:04:58,478
+know making it as much of a science as
+
+147
+00:04:56,000 --> 00:05:00,319
+possible. Um but I think for me what is
+
+148
+00:04:58,478 --> 00:05:01,918
+really amazing as a PM is you also need
+
+149
+00:05:00,319 --> 00:05:04,478
+to really understand the vibes of the
+
+150
+00:05:01,918 --> 00:05:06,560
+model on the other side of it too. Uh so
+
+151
+00:05:04,478 --> 00:05:08,399
+yes you can understand that a model has
+
+152
+00:05:06,560 --> 00:05:10,079
+improved on a certain capability but
+
+153
+00:05:08,399 --> 00:05:12,239
+where does that capability really shine
+
+154
+00:05:10,079 --> 00:05:14,560
+through? Um how does that showcase then
+
+155
+00:05:12,240 --> 00:05:16,478
+downstream in a product? How do you feel
+
+156
+00:05:14,560 --> 00:05:18,478
+communicating with the model uh in terms
+
+157
+00:05:16,478 --> 00:05:19,918
+of its behavior and persona? And there's
+
+158
+00:05:18,478 --> 00:05:22,079
+a number of these aspects that we
+
+159
+00:05:19,918 --> 00:05:23,839
+definitely build into training but also
+
+160
+00:05:22,079 --> 00:05:25,758
+as we understand the model and as we
+
+161
+00:05:23,839 --> 00:05:27,198
+evaluate it and as we test it we always
+
+162
+00:05:25,759 --> 00:05:28,800
+learn more. We always learn something
+
+163
+00:05:27,199 --> 00:05:29,600
+new, I think, about what the model can
+
+164
+00:05:28,800 --> 00:05:31,439
+do.
+
+165
+00:05:29,600 --> 00:05:34,400
+>> This episode is brought to you by this
+
+166
+00:05:31,439 --> 00:05:36,800
+season's presenting sponsor, Work OS.
+
+167
+00:05:34,399 --> 00:05:39,120
+What do OpenAI, Enthropic, Cursor,
+
+168
+00:05:36,800 --> 00:05:40,478
+Replet, Sierra, Clay, and hundreds of
+
+169
+00:05:39,120 --> 00:05:43,199
+other winning companies [music] have in
+
+170
+00:05:40,478 --> 00:05:45,120
+common? They're all powered by Work OS.
+
+171
+00:05:43,199 --> 00:05:47,199
+If you're building for enterprises, you
+
+172
+00:05:45,120 --> 00:05:49,840
+have felt the pain of integrating single
+
+173
+00:05:47,199 --> 00:05:52,478
+signon, scam, arbback, [music] and audit
+
+174
+00:05:49,839 --> 00:05:55,918
+logs. Work OS turns those deal blockers
+
+175
+00:05:52,478 --> 00:05:57,599
+into drop-in APIs built for B2B SAS. And
+
+176
+00:05:55,918 --> 00:05:59,918
+now there's a new kind of user that
+
+177
+00:05:57,600 --> 00:06:01,919
+needs access to [music] your app. Agents
+
+178
+00:05:59,918 --> 00:06:04,159
+AI agents need to register,
+
+179
+00:06:01,918 --> 00:06:06,079
+authenticate, and get permissions just
+
+180
+00:06:04,160 --> 00:06:08,479
+like [music] a person. Work OS handles
+
+181
+00:06:06,079 --> 00:06:10,959
+it all. Agent O to give agents scope,
+
+182
+00:06:08,478 --> 00:06:13,599
+revocable identities, agent registration
+
+183
+00:06:10,959 --> 00:06:16,318
+with O MD and airlock [music] to judge
+
+184
+00:06:13,600 --> 00:06:18,560
+every agent action and allow, deny, or
+
+185
+00:06:16,319 --> 00:06:20,080
+escalate to a human. I've noticed that
+
+186
+00:06:18,560 --> 00:06:22,800
+every startup [music] that I am an
+
+187
+00:06:20,079 --> 00:06:25,279
+investor in that expands up market ends
+
+188
+00:06:22,800 --> 00:06:28,478
+up using work OS because they're the
+
+189
+00:06:25,279 --> 00:06:31,038
+best. Go to work os.com to make your app
+
+190
+00:06:28,478 --> 00:06:32,719
+enterprise ready. Today I want to talk a
+
+191
+00:06:31,038 --> 00:06:35,918
+little bit about Google's place in the
+
+192
+00:06:32,720 --> 00:06:39,039
+AI race. It feels like a lot of people
+
+193
+00:06:35,918 --> 00:06:41,359
+feel that Google lags behind the top two
+
+194
+00:06:39,038 --> 00:06:42,879
+labs right now. Enthropic and open AI
+
+195
+00:06:41,360 --> 00:06:44,160
+and Google has these moments of being
+
+196
+00:06:42,879 --> 00:06:46,478
+the best and then it kind of feels like
+
+197
+00:06:44,160 --> 00:06:47,600
+it slows down a bit. I'm curious what
+
+198
+00:06:46,478 --> 00:06:50,399
+you can share about just Google's
+
+199
+00:06:47,600 --> 00:06:52,319
+strategy in the AI race and what maybe
+
+200
+00:06:50,399 --> 00:06:54,079
+people don't understand on the inside of
+
+201
+00:06:52,319 --> 00:06:55,759
+how you all think about this stuff.
+
+202
+00:06:54,079 --> 00:06:57,758
+>> First of all, hopefully by the time this
+
+203
+00:06:55,759 --> 00:07:01,120
+conversation goes out, you will be using
+
+204
+00:06:57,759 --> 00:07:03,199
+Gemini 4 uh Argon uh which is exciting.
+
+205
+00:07:01,120 --> 00:07:06,560
+Um and so I really do hope we're having
+
+206
+00:07:03,199 --> 00:07:10,000
+a conversation about a frontier AI model
+
+207
+00:07:06,560 --> 00:07:12,478
+uh that folks are excited to to use. Um
+
+208
+00:07:10,000 --> 00:07:15,038
+and I think Gemini 4 speaks a little bit
+
+209
+00:07:12,478 --> 00:07:17,598
+to our strategy, right? um because it
+
+210
+00:07:15,038 --> 00:07:19,759
+really is our push uh to continue to
+
+211
+00:07:17,598 --> 00:07:21,439
+build a frontier a frontier lab a
+
+212
+00:07:19,759 --> 00:07:24,639
+frontier set of models a frontier set of
+
+213
+00:07:21,439 --> 00:07:26,959
+capabilities on on our path. I think if
+
+214
+00:07:24,639 --> 00:07:28,478
+you look at Google's strategy it really
+
+215
+00:07:26,959 --> 00:07:29,758
+is full stack, right? So one of the
+
+216
+00:07:28,478 --> 00:07:32,318
+things that I think is powerful about
+
+217
+00:07:29,759 --> 00:07:33,840
+Google is all the way from hardware to
+
+218
+00:07:32,319 --> 00:07:36,479
+end products that serve billions of
+
+219
+00:07:33,839 --> 00:07:38,478
+users. I think the stat is like we have
+
+220
+00:07:36,478 --> 00:07:40,639
+14 products that are above a billion
+
+221
+00:07:38,478 --> 00:07:43,199
+users. I should check that number but I
+
+222
+00:07:40,639 --> 00:07:44,960
+think that's the stat. Uh and so if you
+
+223
+00:07:43,199 --> 00:07:47,439
+think about that, we actually go all the
+
+224
+00:07:44,959 --> 00:07:49,758
+way from you know the hardware to then
+
+225
+00:07:47,439 --> 00:07:52,879
+the modeling to then this this kind of
+
+226
+00:07:49,759 --> 00:07:55,360
+end user application and our goal
+
+227
+00:07:52,879 --> 00:07:57,759
+ultimately is to not just build amazing
+
+228
+00:07:55,360 --> 00:08:00,080
+frontier experiences which is definitely
+
+229
+00:07:57,759 --> 00:08:03,360
+a part of the goal. Um but it is also to
+
+230
+00:08:00,079 --> 00:08:05,598
+build models across this paro curve of
+
+231
+00:08:03,360 --> 00:08:07,199
+cost to quality that can serve different
+
+232
+00:08:05,598 --> 00:08:10,079
+users at different points in their
+
+233
+00:08:07,199 --> 00:08:13,360
+lifestyle. Whether that be a search user
+
+234
+00:08:10,079 --> 00:08:15,120
+who is coming for information, right?
+
+235
+00:08:13,360 --> 00:08:16,879
+Whether it is an engineer who is trying
+
+236
+00:08:15,120 --> 00:08:18,720
+to build the next amazing thing, whether
+
+237
+00:08:16,879 --> 00:08:20,160
+it is for a cyber defender who is trying
+
+238
+00:08:18,720 --> 00:08:22,240
+to protect a critical piece of
+
+239
+00:08:20,160 --> 00:08:25,120
+infrastructure. I think our goal is to
+
+240
+00:08:22,240 --> 00:08:26,879
+make sure that we have models that serve
+
+241
+00:08:25,120 --> 00:08:29,199
+that range of use cases and that we're
+
+242
+00:08:26,879 --> 00:08:30,240
+actually building with feedback from
+
+243
+00:08:29,199 --> 00:08:32,158
+these users.
+
+244
+00:08:30,240 --> 00:08:34,479
+>> So what I'm hearing is there's so many
+
+245
+00:08:32,158 --> 00:08:36,958
+vectors where Google can win. There's
+
+246
+00:08:34,479 --> 00:08:38,959
+the most efficient kind of paro frontier
+
+247
+00:08:36,958 --> 00:08:41,038
+per token cost. There's the smartest
+
+248
+00:08:38,958 --> 00:08:44,158
+model. There's also just making your
+
+249
+00:08:41,038 --> 00:08:47,278
+products better. For example, AI mode,
+
+250
+00:08:44,158 --> 00:08:49,919
+AI overviews. And so, it's not that you
+
+251
+00:08:47,278 --> 00:08:51,519
+need to be the best at the most advanced
+
+252
+00:08:49,919 --> 00:08:53,679
+AI model that people can use like
+
+253
+00:08:51,519 --> 00:08:55,120
+chatbot. Basically, you can win in all
+
+254
+00:08:53,679 --> 00:08:56,879
+these other areas, but it sounds like
+
+255
+00:08:55,120 --> 00:08:58,720
+you're also trying to win and have the
+
+256
+00:08:56,879 --> 00:09:00,879
+most state-of-the-art model.
+
+257
+00:08:58,720 --> 00:09:03,759
+>> I actually think we do want to win the
+
+258
+00:09:00,879 --> 00:09:05,278
+frontier conversation, right? I think I
+
+259
+00:09:03,759 --> 00:09:07,838
+don't think we should say that Google is
+
+260
+00:09:05,278 --> 00:09:09,838
+not uh
+
+261
+00:09:07,839 --> 00:09:12,080
+participating in the frontier and I
+
+262
+00:09:09,839 --> 00:09:14,000
+think we are building uh better and
+
+263
+00:09:12,080 --> 00:09:17,920
+better models and I think Gemini for
+
+264
+00:09:14,000 --> 00:09:21,440
+Argon definitely is at the frontier in
+
+265
+00:09:17,919 --> 00:09:23,439
+um in the place that we are at. But I
+
+266
+00:09:21,440 --> 00:09:25,120
+think one thing that is amazing is being
+
+267
+00:09:23,440 --> 00:09:27,040
+able to build a breath of experiences
+
+268
+00:09:25,120 --> 00:09:29,919
+and build a diversity of experiences for
+
+269
+00:09:27,039 --> 00:09:32,399
+users. And I think for Google, uh, our
+
+270
+00:09:29,919 --> 00:09:34,240
+goal ultimately is to build amazing
+
+271
+00:09:32,399 --> 00:09:37,600
+experiences that people that actually
+
+272
+00:09:34,240 --> 00:09:39,200
+make people's lives better, right? Um,
+
+273
+00:09:37,600 --> 00:09:41,200
+and that is, I think, ultimately the
+
+274
+00:09:39,200 --> 00:09:42,399
+goal, whatever part of the frontier
+
+275
+00:09:41,200 --> 00:09:43,920
+you're building for.
+
+276
+00:09:42,399 --> 00:09:45,600
+>> Google products definitely make my life
+
+277
+00:09:43,919 --> 00:09:47,519
+better. It's just like amazing how much
+
+278
+00:09:45,600 --> 00:09:49,600
+of your life is within a Google
+
+279
+00:09:47,519 --> 00:09:51,278
+ecosystem. Like not even the AI stuff,
+
+280
+00:09:49,600 --> 00:09:52,800
+but just Google Calendar, Gmail, all
+
+281
+00:09:51,278 --> 00:09:55,200
+these things. You're just like Google
+
+282
+00:09:52,799 --> 00:09:58,240
+Docs. Uh, so it's happening.
+
+283
+00:09:55,200 --> 00:10:00,560
+>> There you go. There we go. Um, I want to
+
+284
+00:09:58,240 --> 00:10:01,919
+talk about one other broad AI question,
+
+285
+00:10:00,559 --> 00:10:04,719
+then I'm going to dig into more product
+
+286
+00:10:01,919 --> 00:10:07,199
+specific stuff. A big topic of
+
+287
+00:10:04,720 --> 00:10:09,278
+conversation these days is AI safety and
+
+288
+00:10:07,200 --> 00:10:11,759
+this kind of fear that AI is going to
+
+289
+00:10:09,278 --> 00:10:13,759
+harm humans. It's going to cause damage
+
+290
+00:10:11,759 --> 00:10:15,439
+as it gets smarter and smarter. You have
+
+291
+00:10:13,759 --> 00:10:17,120
+a really interesting lens on this
+
+292
+00:10:15,440 --> 00:10:19,440
+because you led product for the
+
+293
+00:10:17,120 --> 00:10:21,440
+responsible AI team at Google for six
+
+294
+00:10:19,440 --> 00:10:23,519
+years. This is what you did right before
+
+295
+00:10:21,440 --> 00:10:25,120
+this role. And so you've been thinking
+
+296
+00:10:23,519 --> 00:10:27,679
+about this for a long time, a lot longer
+
+297
+00:10:25,120 --> 00:10:30,159
+than most people. I'm curious just to
+
+298
+00:10:27,679 --> 00:10:31,599
+get your take on this debate. Just I
+
+299
+00:10:30,159 --> 00:10:33,199
+don't know, are you optimistic we will
+
+300
+00:10:31,600 --> 00:10:34,800
+figure this out? What do you think
+
+301
+00:10:33,200 --> 00:10:36,480
+people maybe don't understand about this
+
+302
+00:10:34,799 --> 00:10:38,639
+debate around AI safety?
+
+303
+00:10:36,480 --> 00:10:41,440
+>> Our safety teams here are incredible.
+
+304
+00:10:38,639 --> 00:10:42,879
+Um, and it's been incredible to see the
+
+305
+00:10:41,440 --> 00:10:45,920
+intentionality that they've been putting
+
+306
+00:10:42,879 --> 00:10:47,838
+in all the way from, you know, initial
+
+307
+00:10:45,919 --> 00:10:50,159
+trainings of the model to how we deploy
+
+308
+00:10:47,839 --> 00:10:51,920
+them. Um, and I think safety is embedded
+
+309
+00:10:50,159 --> 00:10:54,480
+in that process, right? and and we need
+
+310
+00:10:51,919 --> 00:10:56,719
+to be I think the part that is important
+
+311
+00:10:54,480 --> 00:10:58,879
+actually as we talk about how do you
+
+312
+00:10:56,720 --> 00:11:00,800
+deploy models safely is actually
+
+313
+00:10:58,879 --> 00:11:02,958
+thinking through what are the right sort
+
+314
+00:11:00,799 --> 00:11:04,799
+of mitigations and structures around
+
+315
+00:11:02,958 --> 00:11:06,239
+these models right so for example one of
+
+316
+00:11:04,799 --> 00:11:08,479
+the things that's really important is
+
+317
+00:11:06,240 --> 00:11:10,639
+thinking about monitoring right and so
+
+318
+00:11:08,480 --> 00:11:12,800
+for us actually deploying monitors that
+
+319
+00:11:10,639 --> 00:11:14,720
+can monitor the model's chain of thought
+
+320
+00:11:12,799 --> 00:11:17,278
+um and actually identify whether the
+
+321
+00:11:14,720 --> 00:11:18,879
+model is misaligned with its you know
+
+322
+00:11:17,278 --> 00:11:20,559
+directed actions or whether it is
+
+323
+00:11:18,879 --> 00:11:22,639
+aligned um and then being able to
+
+324
+00:11:20,559 --> 00:11:24,799
+intervene appropriately. That's actually
+
+325
+00:11:22,639 --> 00:11:26,240
+the kind of mitigation that a gives us
+
+326
+00:11:24,799 --> 00:11:28,159
+more confidence in deploying these
+
+327
+00:11:26,240 --> 00:11:29,919
+models, but also allows us to better
+
+328
+00:11:28,159 --> 00:11:31,759
+understand where we might see
+
+329
+00:11:29,919 --> 00:11:34,559
+misalignment and better actually improve
+
+330
+00:11:31,759 --> 00:11:36,399
+the models over time. And so I think
+
+331
+00:11:34,559 --> 00:11:37,838
+things like monitoring give me more
+
+332
+00:11:36,399 --> 00:11:39,919
+confidence in how we're putting our
+
+333
+00:11:37,839 --> 00:11:41,360
+models out. I think the other thing that
+
+334
+00:11:39,919 --> 00:11:43,439
+we don't talk about enough when we talk
+
+335
+00:11:41,360 --> 00:11:46,800
+about this debate is also the role that
+
+336
+00:11:43,440 --> 00:11:48,880
+AI can play in hardening our systems,
+
+337
+00:11:46,799 --> 00:11:50,639
+right? And so one of the things that
+
+338
+00:11:48,879 --> 00:11:52,559
+we're doing with Gemini 4 is like
+
+339
+00:11:50,639 --> 00:11:54,879
+actively partnering with a number of
+
+340
+00:11:52,559 --> 00:11:56,799
+cyber defenders including actually just
+
+341
+00:11:54,879 --> 00:11:59,838
+even partnering with whiz that is now a
+
+342
+00:11:56,799 --> 00:12:02,799
+Google company to really think through
+
+343
+00:11:59,839 --> 00:12:05,200
+how can we actually uh identify and
+
+344
+00:12:02,799 --> 00:12:07,359
+patch vulnerabilities in systems across
+
+345
+00:12:05,200 --> 00:12:09,120
+the globe right we actually have this
+
+346
+00:12:07,360 --> 00:12:11,759
+interesting case study whiz has this
+
+347
+00:12:09,120 --> 00:12:13,120
+scan forgood program where um they're
+
+348
+00:12:11,759 --> 00:12:15,679
+actually like actively working with
+
+349
+00:12:13,120 --> 00:12:17,278
+systems across the world to identify you
+
+350
+00:12:15,679 --> 00:12:18,958
+know potential issues
+
+351
+00:12:17,278 --> 00:12:20,720
+and they worked with a hospital system
+
+352
+00:12:18,958 --> 00:12:23,119
+to identify a vulnerability and then
+
+353
+00:12:20,720 --> 00:12:24,879
+patch it. And it's that kind of thing
+
+354
+00:12:23,120 --> 00:12:26,720
+that I think if we can actually leverage
+
+355
+00:12:24,879 --> 00:12:27,600
+these tools to do more of, we can
+
+356
+00:12:26,720 --> 00:12:29,680
+actually make sure that our
+
+357
+00:12:27,600 --> 00:12:31,680
+infrastructure and our systems are are
+
+358
+00:12:29,679 --> 00:12:33,278
+robust, right? Which is also, I think,
+
+359
+00:12:31,679 --> 00:12:35,120
+really critical as this whole space
+
+360
+00:12:33,278 --> 00:12:38,000
+grows. There's actually a conversation
+
+361
+00:12:35,120 --> 00:12:40,000
+on allin this last week about this whole
+
+362
+00:12:38,000 --> 00:12:42,958
+issue that now that AI is getting really
+
+363
+00:12:40,000 --> 00:12:44,480
+good at cyber. Uh people are going to be
+
+364
+00:12:42,958 --> 00:12:46,638
+investing a lot more in cyber defense
+
+365
+00:12:44,480 --> 00:12:48,480
+and AI for protecting and so there's
+
+366
+00:12:46,639 --> 00:12:50,560
+going to be a lot of money being spent
+
+367
+00:12:48,480 --> 00:12:53,759
+on protecting their systems from this
+
+368
+00:12:50,559 --> 00:12:55,278
+everly ever smarter AI. So it's really
+
+369
+00:12:53,759 --> 00:12:56,799
+cool that you guys are investing there.
+
+370
+00:12:55,278 --> 00:12:57,759
+So I guess just coming back to the
+
+371
+00:12:56,799 --> 00:13:01,039
+question of do you feel like we'll
+
+372
+00:12:57,759 --> 00:13:03,200
+figure out this concern and this issue
+
+373
+00:13:01,039 --> 00:13:05,679
+we feel a lot of people feel that AI is
+
+374
+00:13:03,200 --> 00:13:07,200
+going to take over the world uh cause a
+
+375
+00:13:05,679 --> 00:13:08,879
+lot of damage do you feel like this
+
+376
+00:13:07,200 --> 00:13:10,240
+solvable problem are you optimistic or
+
+377
+00:13:08,879 --> 00:13:12,078
+are you is it something you think a lot
+
+378
+00:13:10,240 --> 00:13:13,440
+about and are kind of worried about
+
+379
+00:13:12,078 --> 00:13:15,919
+>> maybe the answer to your question is
+
+380
+00:13:13,440 --> 00:13:18,000
+both in the sense that I think we need
+
+381
+00:13:15,919 --> 00:13:20,799
+to be consistently thinking about it
+
+382
+00:13:18,000 --> 00:13:22,078
+right I think the way to optimism here
+
+383
+00:13:20,799 --> 00:13:24,078
+uh for lack of a better way of putting
+
+384
+00:13:22,078 --> 00:13:26,239
+it like the path to optimism is through
+
+385
+00:13:24,078 --> 00:13:27,838
+thinking about it um and being like very
+
+386
+00:13:26,240 --> 00:13:29,839
+careful and very thoughtful and very
+
+387
+00:13:27,839 --> 00:13:31,519
+intentional on the path to get there. Um
+
+388
+00:13:29,839 --> 00:13:33,920
+and so that is like my source of
+
+389
+00:13:31,519 --> 00:13:36,240
+optimism comes more from do I feel like
+
+390
+00:13:33,919 --> 00:13:37,759
+we have people who are being intentional
+
+391
+00:13:36,240 --> 00:13:40,480
+and thoughtful about what the safety
+
+392
+00:13:37,759 --> 00:13:42,399
+story looks like. Uh and I think that is
+
+393
+00:13:40,480 --> 00:13:44,240
+the the critical threat is is you need a
+
+394
+00:13:42,399 --> 00:13:46,480
+number of people to be worried and to be
+
+395
+00:13:44,240 --> 00:13:47,759
+having conversations and to be actually
+
+396
+00:13:46,480 --> 00:13:49,360
+interrogating how we're building our
+
+397
+00:13:47,759 --> 00:13:50,639
+models and and that's the step-by-step
+
+398
+00:13:49,360 --> 00:13:52,079
+process we have to take.
+
+399
+00:13:50,639 --> 00:13:53,680
+>> Awesome. And what's interesting is I
+
+400
+00:13:52,078 --> 00:13:56,719
+don't think I've read a story of
+
+401
+00:13:53,679 --> 00:13:58,559
+Google's models hacking into anyone
+
+402
+00:13:56,720 --> 00:13:59,600
+which I think shows that this is
+
+403
+00:13:58,559 --> 00:14:01,518
+something you all have been thinking
+
+404
+00:13:59,600 --> 00:14:03,680
+about for a long time. I don't know like
+
+405
+00:14:01,519 --> 00:14:05,278
+for better or worse but it feels like
+
+406
+00:14:03,679 --> 00:14:06,799
+it's working whatever you all are doing.
+
+407
+00:14:05,278 --> 00:14:08,480
+>> We we like stories about fixing
+
+408
+00:14:06,799 --> 00:14:09,759
+vulnerabilities. That's that's a good
+
+409
+00:14:08,480 --> 00:14:12,240
+place for us to be.
+
+410
+00:14:09,759 --> 00:14:13,919
+>> Okay. So one of the interesting things
+
+411
+00:14:12,240 --> 00:14:16,879
+that's happening kind of from a product
+
+412
+00:14:13,919 --> 00:14:20,159
+perspective with AI is products are
+
+413
+00:14:16,879 --> 00:14:22,399
+getting very complicated. For example,
+
+414
+00:14:20,159 --> 00:14:24,000
+Google gets a lot of flack for it being
+
+415
+00:14:22,399 --> 00:14:25,278
+hard to find all the magical things you
+
+416
+00:14:24,000 --> 00:14:27,440
+all do. Like a lot of people don't know
+
+417
+00:14:25,278 --> 00:14:29,759
+AI studio even exists. A lot of people
+
+418
+00:14:27,440 --> 00:14:33,680
+can find VIA or Genie and all these
+
+419
+00:14:29,759 --> 00:14:35,360
+things. Similarly, codeex chatbt
+
+420
+00:14:33,679 --> 00:14:37,679
+recently launched dots and now you go to
+
+421
+00:14:35,360 --> 00:14:39,839
+the interface of codeex and it's like
+
+422
+00:14:37,679 --> 00:14:42,399
+tabs and drop downs and dots and it's
+
+423
+00:14:39,839 --> 00:14:43,440
+just like out of control. And collod
+
+424
+00:14:42,399 --> 00:14:44,799
+code is the same thing. It's just
+
+425
+00:14:43,440 --> 00:14:46,800
+getting very complicated. that co-work
+
+426
+00:14:44,799 --> 00:14:48,879
+and then they drop co-work and and
+
+427
+00:14:46,799 --> 00:14:50,879
+interestingly I'm in a in this WhatsApp
+
+428
+00:14:48,879 --> 00:14:51,838
+group with a bunch of PMs and there's a
+
+429
+00:14:50,879 --> 00:14:52,958
+PM from one of the labs.
+
+430
+00:14:51,839 --> 00:14:53,519
+>> You want to be in this WhatsApp group?
+
+431
+00:14:52,958 --> 00:14:56,479
+Sorry. [laughter]
+
+432
+00:14:53,519 --> 00:14:58,240
+>> Okay, let's let's let's talk. And he
+
+433
+00:14:56,480 --> 00:15:02,320
+shared that there's this kind of urgency
+
+434
+00:14:58,240 --> 00:15:04,639
+to get frontier power of AI out to users
+
+435
+00:15:02,320 --> 00:15:07,600
+as fast as possible. Partly to stay
+
+436
+00:15:04,639 --> 00:15:08,959
+competitive, partly because they don't
+
+437
+00:15:07,600 --> 00:15:10,079
+know exactly what it's used for yet. So
+
+438
+00:15:08,958 --> 00:15:11,439
+let's get it to people, figure out what
+
+439
+00:15:10,078 --> 00:15:13,039
+they're using for, and then make the UX
+
+440
+00:15:11,440 --> 00:15:14,720
+better. So, there's this kind of
+
+441
+00:15:13,039 --> 00:15:16,159
+intentional, let's just get it out
+
+442
+00:15:14,720 --> 00:15:18,639
+there, figure it out later, how to make
+
+443
+00:15:16,159 --> 00:15:20,639
+it a great UX.
+
+444
+00:15:18,639 --> 00:15:23,120
+Thoughts on this kind of balance of
+
+445
+00:15:20,639 --> 00:15:24,480
+making the product really easy to use
+
+446
+00:15:23,120 --> 00:15:25,839
+versus just getting things out as
+
+447
+00:15:24,480 --> 00:15:26,879
+quickly as possible? And is that
+
+448
+00:15:25,839 --> 00:15:28,959
+something you deal with?
+
+449
+00:15:26,879 --> 00:15:30,879
+>> Two thoughts, maybe maybe three. The
+
+450
+00:15:28,958 --> 00:15:32,399
+first one I'll say is I do think we do
+
+451
+00:15:30,879 --> 00:15:36,078
+need to be playing with new paradigms
+
+452
+00:15:32,399 --> 00:15:37,839
+and new UX uh approaches, if you will,
+
+453
+00:15:36,078 --> 00:15:39,519
+to how people will engage with models,
+
+454
+00:15:37,839 --> 00:15:42,000
+right? So you mentioned for example
+
+455
+00:15:39,519 --> 00:15:45,039
+Genie or or VO which is which we're now
+
+456
+00:15:42,000 --> 00:15:47,919
+building Omni um like if you look at for
+
+457
+00:15:45,039 --> 00:15:50,078
+example flow flow is a product that
+
+458
+00:15:47,919 --> 00:15:52,078
+we've been designing thinking about
+
+459
+00:15:50,078 --> 00:15:54,958
+video editing and generation music
+
+460
+00:15:52,078 --> 00:15:56,958
+editing and generation um and so I think
+
+461
+00:15:54,958 --> 00:15:58,638
+we are trying to play with like notebook
+
+462
+00:15:56,958 --> 00:16:01,359
+LM is a good example of a different form
+
+463
+00:15:58,639 --> 00:16:03,039
+factor I think our labs teams are
+
+464
+00:16:01,360 --> 00:16:04,720
+actively thinking about like how do we
+
+465
+00:16:03,039 --> 00:16:07,278
+try different form factors and different
+
+466
+00:16:04,720 --> 00:16:08,959
+UX for uh different individuals to
+
+467
+00:16:07,278 --> 00:16:10,639
+engage these models and so I do think we
+
+468
+00:16:08,958 --> 00:16:12,879
+need to keep innovating and playing
+
+469
+00:16:10,639 --> 00:16:16,000
+around with what UX looks like. I think
+
+470
+00:16:12,879 --> 00:16:17,439
+at the same time uh your point is also
+
+471
+00:16:16,000 --> 00:16:19,600
+right which is like I think depending on
+
+472
+00:16:17,440 --> 00:16:21,519
+who your user is you want a different
+
+473
+00:16:19,600 --> 00:16:23,680
+form factor too right so like I think
+
+474
+00:16:21,519 --> 00:16:26,000
+for example with AI mode we're talking
+
+475
+00:16:23,679 --> 00:16:28,479
+about billions of users coming to search
+
+476
+00:16:26,000 --> 00:16:30,480
+asking their questions I think you do
+
+477
+00:16:28,480 --> 00:16:33,600
+need to have a certain UX there that is
+
+478
+00:16:30,480 --> 00:16:35,199
+accessible to every user right at the
+
+479
+00:16:33,600 --> 00:16:36,399
+same time on the other end of the
+
+480
+00:16:35,198 --> 00:16:38,319
+spectrum when you have something like
+
+481
+00:16:36,399 --> 00:16:40,159
+anti-gravity you are trying to build for
+
+482
+00:16:38,320 --> 00:16:41,680
+a power user and you are trying to build
+
+483
+00:16:40,159 --> 00:16:44,559
+for users who know how to use slash
+
+484
+00:16:41,679 --> 00:16:46,559
+commands and can like uh actively engage
+
+485
+00:16:44,559 --> 00:16:48,799
+across like both the terminal and the
+
+486
+00:16:46,559 --> 00:16:50,719
+IDE and like you want to be able to like
+
+487
+00:16:48,799 --> 00:16:53,359
+support kind of a wide range of what a
+
+488
+00:16:50,720 --> 00:16:55,680
+user can do and so I think you depending
+
+489
+00:16:53,360 --> 00:16:57,199
+on who your user is you have a certain
+
+490
+00:16:55,679 --> 00:16:58,559
+level of flexibility with how you think
+
+491
+00:16:57,198 --> 00:16:59,758
+about the UX right
+
+492
+00:16:58,559 --> 00:17:01,119
+>> that makes sense basically there's
+
+493
+00:16:59,759 --> 00:17:03,519
+different services for different levels
+
+494
+00:17:01,120 --> 00:17:04,959
+of how radically you can change things
+
+495
+00:17:03,519 --> 00:17:06,240
+>> yeah and I think the other part too is
+
+496
+00:17:04,959 --> 00:17:07,839
+like I think you it's also important to
+
+497
+00:17:06,240 --> 00:17:09,838
+think about the model as having a UX
+
+498
+00:17:07,838 --> 00:17:11,759
+also right so one of the things I think
+
+499
+00:17:09,838 --> 00:17:14,000
+about a lot as like a PM for the model
+
+500
+00:17:11,759 --> 00:17:15,838
+is like what is the UX of of actually
+
+501
+00:17:14,000 --> 00:17:17,519
+using the model right so how transparent
+
+502
+00:17:15,838 --> 00:17:19,438
+is the model how well does it
+
+503
+00:17:17,519 --> 00:17:21,838
+communicate with you what questions does
+
+504
+00:17:19,439 --> 00:17:24,319
+it come back and ask you right these are
+
+505
+00:17:21,838 --> 00:17:26,240
+all actually this is all UX in its own
+
+506
+00:17:24,318 --> 00:17:27,678
+way and so I think it's also really
+
+507
+00:17:26,240 --> 00:17:30,079
+interesting to think about like how do
+
+508
+00:17:27,679 --> 00:17:31,919
+we bring conversations about UX into the
+
+509
+00:17:30,079 --> 00:17:33,279
+actual model development process itself
+
+510
+00:17:31,919 --> 00:17:36,240
+>> that is really interesting basically the
+
+511
+00:17:33,279 --> 00:17:39,279
+personality of the model is the UX of
+
+512
+00:17:36,240 --> 00:17:40,960
+the model how do you as a PM inform that
+
+513
+00:17:39,279 --> 00:17:42,720
+work with the researchers is it like
+
+514
+00:17:40,960 --> 00:17:44,000
+Here's feedback on the way it's talking
+
+515
+00:17:42,720 --> 00:17:45,679
+and it should be a little more verbose
+
+516
+00:17:44,000 --> 00:17:47,359
+here and here's ways it could format
+
+517
+00:17:45,679 --> 00:17:49,280
+things differently. I think the role of
+
+518
+00:17:47,359 --> 00:17:51,678
+the PM here is actually really awesome
+
+519
+00:17:49,279 --> 00:17:53,519
+because you are actually getting to
+
+520
+00:17:51,679 --> 00:17:55,360
+shape what is the direction of where we
+
+521
+00:17:53,519 --> 00:17:57,759
+want to go with the model's behavior,
+
+522
+00:17:55,359 --> 00:18:00,240
+right? And so we have a team that works
+
+523
+00:17:57,759 --> 00:18:02,160
+on model behavior here and a lot of what
+
+524
+00:18:00,240 --> 00:18:03,919
+we've been thinking about together is a
+
+525
+00:18:02,160 --> 00:18:06,400
+looking at customer feedback and user
+
+526
+00:18:03,919 --> 00:18:07,759
+feedback for how they engage, but also
+
+527
+00:18:06,400 --> 00:18:10,240
+thinking through what does good look
+
+528
+00:18:07,759 --> 00:18:12,079
+like for Gemini specifically, right? and
+
+529
+00:18:10,240 --> 00:18:14,480
+how do we develop kind of a spec if you
+
+530
+00:18:12,079 --> 00:18:15,839
+will for what we're what does that look
+
+531
+00:18:14,480 --> 00:18:17,839
+like and then being able to translate
+
+532
+00:18:15,839 --> 00:18:19,359
+that to rubrics right that we can then
+
+533
+00:18:17,839 --> 00:18:20,798
+evaluate the model on to be able to
+
+534
+00:18:19,359 --> 00:18:22,798
+translate that into data that we can
+
+535
+00:18:20,798 --> 00:18:24,240
+actually leverage for the model um to be
+
+536
+00:18:22,798 --> 00:18:26,720
+able to translate that into our you know
+
+537
+00:18:24,240 --> 00:18:27,599
+reward modeling and so it's been
+
+538
+00:18:26,720 --> 00:18:29,120
+actually like a really nice
+
+539
+00:18:27,599 --> 00:18:30,079
+collaboration between PM and the
+
+540
+00:18:29,119 --> 00:18:32,079
+research team
+
+541
+00:18:30,079 --> 00:18:34,000
+>> something I hear a lot is that even if
+
+542
+00:18:32,079 --> 00:18:35,599
+we stopped development on the model
+
+543
+00:18:34,000 --> 00:18:38,640
+there's so much it can do that we are
+
+544
+00:18:35,599 --> 00:18:40,000
+not yet doing there's this overhang um
+
+545
+00:18:38,640 --> 00:18:41,440
+is that something you think a lot about
+
+546
+00:18:40,000 --> 00:18:43,919
+is that it feels like that's a big part
+
+547
+00:18:41,440 --> 00:18:46,640
+of this job is exposing the powers of
+
+548
+00:18:43,919 --> 00:18:48,960
+the AI model to users.
+
+549
+00:18:46,640 --> 00:18:50,960
+>> Yeah. And and figuring out what is new,
+
+550
+00:18:48,960 --> 00:18:52,480
+right? And and where is the next like
+
+551
+00:18:50,960 --> 00:18:53,840
+where is the next set of exciting where
+
+552
+00:18:52,480 --> 00:18:55,679
+is the next frontier? What are the
+
+553
+00:18:53,839 --> 00:18:57,839
+capabilities that we're trying to invest
+
+554
+00:18:55,679 --> 00:19:00,000
+in and build I think is is a fun
+
+555
+00:18:57,839 --> 00:19:03,199
+activity here also. And I think a lot of
+
+556
+00:19:00,000 --> 00:19:05,919
+this actually is really working in
+
+557
+00:19:03,200 --> 00:19:07,200
+handinhand with our internal customers.
+
+558
+00:19:05,919 --> 00:19:10,880
+if you think about like search or the
+
+559
+00:19:07,200 --> 00:19:12,319
+Gemini app or you know YouTube or labs
+
+560
+00:19:10,880 --> 00:19:14,400
+um but also working with external
+
+561
+00:19:12,319 --> 00:19:16,558
+customers to really understand where are
+
+562
+00:19:14,400 --> 00:19:17,759
+they going what are their needs um what
+
+563
+00:19:16,558 --> 00:19:19,839
+would meaningfully change their
+
+564
+00:19:17,759 --> 00:19:21,839
+experience uh and and how do we actually
+
+565
+00:19:19,839 --> 00:19:23,439
+build that flywheel of feedback too
+
+566
+00:19:21,839 --> 00:19:24,639
+>> along these lines one of the other
+
+567
+00:19:23,440 --> 00:19:27,120
+really interesting trends I've been
+
+568
+00:19:24,640 --> 00:19:28,720
+watching on Twitter in particular is
+
+569
+00:19:27,119 --> 00:19:31,279
+people realizing the value of product
+
+570
+00:19:28,720 --> 00:19:32,798
+managers again we went through this
+
+571
+00:19:31,279 --> 00:19:35,038
+phase of just like we don't need PMs
+
+572
+00:19:32,798 --> 00:19:36,319
+anymore yeah exactly it's just like okay
+
+573
+00:19:35,038 --> 00:19:39,279
+we can build anything. We don't need
+
+574
+00:19:36,319 --> 00:19:39,759
+PMs. Let's just build it all. PMS are so
+
+575
+00:19:39,279 --> 00:19:41,359
+bad.
+
+576
+00:19:39,759 --> 00:19:43,200
+>> And the reason just to kind of add a
+
+577
+00:19:41,359 --> 00:19:44,399
+little context there is now that it's so
+
+578
+00:19:43,200 --> 00:19:46,000
+easy to build, people are just building
+
+579
+00:19:44,400 --> 00:19:47,600
+all this nonsense and things that don't
+
+580
+00:19:46,000 --> 00:19:49,519
+work. People things people don't want to
+
+581
+00:19:47,599 --> 00:19:51,759
+use. And people are realizing there's a
+
+582
+00:19:49,519 --> 00:19:54,558
+very specific skill to figure out what
+
+583
+00:19:51,759 --> 00:19:56,319
+is worth building. Uh what people what
+
+584
+00:19:54,558 --> 00:19:58,720
+problems people have that are worth
+
+585
+00:19:56,319 --> 00:20:00,399
+solving. Uh what a great looks like,
+
+586
+00:19:58,720 --> 00:20:02,880
+what good looks like once you're done
+
+587
+00:20:00,400 --> 00:20:04,400
+aligning people behind one's cohesive
+
+588
+00:20:02,880 --> 00:20:06,720
+vision. Is that something you're
+
+589
+00:20:04,400 --> 00:20:08,640
+noticing? thoughts on that kind of PM
+
+590
+00:20:06,720 --> 00:20:08,960
+ascendance that has started to happen
+
+591
+00:20:08,640 --> 00:20:10,960
+again.
+
+592
+00:20:08,960 --> 00:20:12,640
+>> I like the phrase PM ascendance. I'm use
+
+593
+00:20:10,960 --> 00:20:14,798
+that. Um,
+
+594
+00:20:12,640 --> 00:20:16,559
+>> yeah, I think I mean I think you
+
+595
+00:20:14,798 --> 00:20:18,639
+actually said it very well, right? Which
+
+596
+00:20:16,558 --> 00:20:20,879
+is I think look I'm obviously biased
+
+597
+00:20:18,640 --> 00:20:22,880
+because I am a PM so I would I would
+
+598
+00:20:20,880 --> 00:20:25,280
+like to believe that you know PM
+
+599
+00:20:22,880 --> 00:20:26,880
+ascendance is is is here and we're back.
+
+600
+00:20:25,279 --> 00:20:28,079
+But I actually think you know exactly
+
+601
+00:20:26,880 --> 00:20:29,679
+what you said which is when you can
+
+602
+00:20:28,079 --> 00:20:32,240
+build anything and you can build
+
+603
+00:20:29,679 --> 00:20:36,559
+anything so easily,
+
+604
+00:20:32,240 --> 00:20:41,200
+building something great actually is now
+
+605
+00:20:36,558 --> 00:20:43,599
+a a unique value ad, right? Um and taste
+
+606
+00:20:41,200 --> 00:20:45,519
+is now really important. Um someone who
+
+607
+00:20:43,599 --> 00:20:48,399
+can come in and actually really pull in
+
+608
+00:20:45,519 --> 00:20:50,158
+what what is the signal from the noise,
+
+609
+00:20:48,400 --> 00:20:52,640
+right? And and what is that insight that
+
+610
+00:20:50,159 --> 00:20:55,120
+will actually unlock a great experience.
+
+611
+00:20:52,640 --> 00:20:56,799
+uh and that is truly what a good PM does
+
+612
+00:20:55,119 --> 00:20:58,798
+right is bring that insight and help
+
+613
+00:20:56,798 --> 00:21:01,200
+unlock. I think the other part that you
+
+614
+00:20:58,798 --> 00:21:02,639
+noted that I particularly feel in in a
+
+615
+00:21:01,200 --> 00:21:05,360
+place like Google where we are building
+
+616
+00:21:02,640 --> 00:21:07,679
+a number of products is again when this
+
+617
+00:21:05,359 --> 00:21:10,079
+is so easy someone who can bring people
+
+618
+00:21:07,679 --> 00:21:12,798
+together and drive consensus and turn
+
+619
+00:21:10,079 --> 00:21:14,558
+chaos into order um I think becomes
+
+620
+00:21:12,798 --> 00:21:16,319
+actually really important because in the
+
+621
+00:21:14,558 --> 00:21:19,038
+absence of that and the ability to build
+
+622
+00:21:16,319 --> 00:21:21,359
+as quickly as we now can speed can
+
+623
+00:21:19,038 --> 00:21:23,200
+basically introduce chaos uh if you're
+
+624
+00:21:21,359 --> 00:21:24,798
+not actually able to kind of bring
+
+625
+00:21:23,200 --> 00:21:28,319
+clarity to that and bring structure to
+
+626
+00:21:24,798 --> 00:21:31,119
+that. So on that, as you're hiring PMs
+
+627
+00:21:28,319 --> 00:21:33,839
+these days, is there anything you look
+
+628
+00:21:31,119 --> 00:21:35,279
+for more and more uh kind of a skill
+
+629
+00:21:33,839 --> 00:21:36,480
+that might be trending up in the PMs
+
+630
+00:21:35,279 --> 00:21:39,200
+that you hire that you think is really
+
+631
+00:21:36,480 --> 00:21:40,798
+important to be really successful? Um or
+
+632
+00:21:39,200 --> 00:21:42,159
+just broadly skills that you find are
+
+633
+00:21:40,798 --> 00:21:44,639
+really important to be successful in
+
+634
+00:21:42,159 --> 00:21:47,039
+this role of being a research PM. Yeah,
+
+635
+00:21:44,640 --> 00:21:51,038
+I mean I think more and more so we are
+
+636
+00:21:47,038 --> 00:21:52,480
+looking for PMs who um
+
+637
+00:21:51,038 --> 00:21:54,558
+for lack of a better way of putting it
+
+638
+00:21:52,480 --> 00:21:56,960
+like understand the vibes of the of our
+
+639
+00:21:54,558 --> 00:21:59,839
+models or other models like I want PMs
+
+640
+00:21:56,960 --> 00:22:02,240
+who have an opinion um who are playing
+
+641
+00:21:59,839 --> 00:22:04,558
+with these models every day who have
+
+642
+00:22:02,240 --> 00:22:07,359
+their own use cases for how they judge
+
+643
+00:22:04,558 --> 00:22:09,599
+whether a model is really good right um
+
+644
+00:22:07,359 --> 00:22:11,839
+who who play with and stress test these
+
+645
+00:22:09,599 --> 00:22:14,319
+capabilities themselves who are uh
+
+646
+00:22:11,839 --> 00:22:16,079
+capable of you know diving in and
+
+647
+00:22:14,319 --> 00:22:17,678
+looking at data and getting like scrappy
+
+648
+00:22:16,079 --> 00:22:19,519
+and rolling up their sleeves. And so I
+
+649
+00:22:17,679 --> 00:22:21,919
+think it's both PMs who can have who are
+
+650
+00:22:19,519 --> 00:22:24,240
+trying to build that intuition as well
+
+651
+00:22:21,919 --> 00:22:26,080
+as who are
+
+652
+00:22:24,240 --> 00:22:27,839
+technical enough in the sense of being
+
+653
+00:22:26,079 --> 00:22:29,759
+willing to kind of like like I said roll
+
+654
+00:22:27,839 --> 00:22:33,918
+up sleeves go in really understand the
+
+655
+00:22:29,759 --> 00:22:35,759
+data um build an eval right actually sit
+
+656
+00:22:33,919 --> 00:22:38,000
+down and and pull those pieces together.
+
+657
+00:22:35,759 --> 00:22:40,480
+I think that's really important. The
+
+658
+00:22:38,000 --> 00:22:43,119
+other thing I'll say is I think PMs who
+
+659
+00:22:40,480 --> 00:22:44,960
+are agile and adaptive are like also
+
+660
+00:22:43,119 --> 00:22:46,639
+really important. I think the space is
+
+661
+00:22:44,960 --> 00:22:48,480
+changing every two weeks. A road map you
+
+662
+00:22:46,640 --> 00:22:50,240
+wrote two months ago, you're going to be
+
+663
+00:22:48,480 --> 00:22:52,960
+looking at it again and rewriting it,
+
+664
+00:22:50,240 --> 00:22:54,880
+right? Um and so I think PMS who are
+
+665
+00:22:52,960 --> 00:22:57,360
+constantly keeping an eye out on the
+
+666
+00:22:54,880 --> 00:22:59,919
+environment on the market landscape and
+
+667
+00:22:57,359 --> 00:23:01,759
+actually consistently reinterrogating
+
+668
+00:22:59,919 --> 00:23:03,280
+like what are we doing and why are we
+
+669
+00:23:01,759 --> 00:23:05,519
+doing it as opposed to assuming that
+
+670
+00:23:03,279 --> 00:23:07,678
+there's a fixed kind of plan of action.
+
+671
+00:23:05,519 --> 00:23:09,839
+>> This is awesome. Okay, so vibes, eval,
+
+672
+00:23:07,679 --> 00:23:12,159
+uh, adaptive. I want to poke at these a
+
+673
+00:23:09,839 --> 00:23:13,839
+little bit. So with evals, say someone
+
+674
+00:23:12,159 --> 00:23:15,440
+doesn't really know how to write an
+
+675
+00:23:13,839 --> 00:23:17,759
+eval, how to approach writing an eval,
+
+676
+00:23:15,440 --> 00:23:19,279
+their first eval. What are some tips to
+
+677
+00:23:17,759 --> 00:23:20,240
+start getting better at the skill
+
+678
+00:23:19,279 --> 00:23:21,519
+writing evals?
+
+679
+00:23:20,240 --> 00:23:23,279
+>> Yeah, and to be honest, we're still
+
+680
+00:23:21,519 --> 00:23:25,119
+figuring that out internally um with our
+
+681
+00:23:23,279 --> 00:23:26,798
+PMs as well. And I would say like we see
+
+682
+00:23:25,119 --> 00:23:28,639
+some PMs who are who are stronger at
+
+683
+00:23:26,798 --> 00:23:30,319
+this than others. And so we're kind of
+
+684
+00:23:28,640 --> 00:23:32,880
+working to to upskill our whole team
+
+685
+00:23:30,319 --> 00:23:35,279
+here. I think for me a big thing is
+
+686
+00:23:32,880 --> 00:23:37,280
+start with even just five prompts,
+
+687
+00:23:35,279 --> 00:23:38,720
+right? like start you don't have to
+
+688
+00:23:37,279 --> 00:23:40,158
+start large. I think we often think
+
+689
+00:23:38,720 --> 00:23:43,200
+about like oh I need to build some sort
+
+690
+00:23:40,159 --> 00:23:46,400
+of massive largecale
+
+691
+00:23:43,200 --> 00:23:48,558
+evaluation or benchmark. I think often
+
+692
+00:23:46,400 --> 00:23:50,159
+like even just a mini evaluation where
+
+693
+00:23:48,558 --> 00:23:51,918
+you get to like 20 prompts that can
+
+694
+00:23:50,159 --> 00:23:54,720
+really stress test a set of capabilities
+
+695
+00:23:51,919 --> 00:23:56,640
+where you can see signal between you
+
+696
+00:23:54,720 --> 00:23:59,440
+know your model and another model or
+
+697
+00:23:56,640 --> 00:24:01,440
+model A and model B. I think that
+
+698
+00:23:59,440 --> 00:24:04,960
+already is so powerful and that's an
+
+699
+00:24:01,440 --> 00:24:06,720
+unlock because it doesn't require you to
+
+700
+00:24:04,960 --> 00:24:08,640
+think as critically about all of the
+
+701
+00:24:06,720 --> 00:24:10,480
+pieces, right? Like start simple. Start
+
+702
+00:24:08,640 --> 00:24:12,880
+with even just yourself like you as the
+
+703
+00:24:10,480 --> 00:24:14,319
+raider, you looking in a prompt, you
+
+704
+00:24:12,880 --> 00:24:16,320
+trying to decide if the result in the
+
+705
+00:24:14,319 --> 00:24:17,599
+response is good. Um especially when
+
+706
+00:24:16,319 --> 00:24:21,519
+you're talking about these like long
+
+707
+00:24:17,599 --> 00:24:23,439
+multi-step multi-turn trajectories. Um
+
+708
+00:24:21,519 --> 00:24:25,759
+just even being able to identify how
+
+709
+00:24:23,440 --> 00:24:27,679
+you're thinking about good is really
+
+710
+00:24:25,759 --> 00:24:29,919
+hard actually. And so even getting that
+
+711
+00:24:27,679 --> 00:24:31,600
+set of good examples will already give
+
+712
+00:24:29,919 --> 00:24:33,200
+you a sense of oh this is what I'm
+
+713
+00:24:31,599 --> 00:24:35,519
+trying to this is what I'm trying to get
+
+714
+00:24:33,200 --> 00:24:37,759
+to. It'll give you self clarity and then
+
+715
+00:24:35,519 --> 00:24:39,038
+you figure out how to scale that up. I
+
+716
+00:24:37,759 --> 00:24:41,038
+>> awesome. Okay, that is really good
+
+717
+00:24:39,038 --> 00:24:42,798
+advice. Uh there was this debate I don't
+
+718
+00:24:41,038 --> 00:24:45,440
+know six months ago on Twitter around
+
+719
+00:24:42,798 --> 00:24:47,278
+eval versus vibes and it's interesting
+
+720
+00:24:45,440 --> 00:24:49,759
+your advice is both actually really
+
+721
+00:24:47,278 --> 00:24:52,159
+important structured eval rubrics and
+
+722
+00:24:49,759 --> 00:24:54,079
+also getting good at getting the vibes.
+
+723
+00:24:52,159 --> 00:24:55,440
+So on that vibes piece, this something I
+
+724
+00:24:54,079 --> 00:24:57,439
+struggle with to be honest. When I get a
+
+725
+00:24:55,440 --> 00:24:59,278
+new model, I never know exactly what to
+
+726
+00:24:57,440 --> 00:25:00,480
+do with it to understand what it's
+
+727
+00:24:59,278 --> 00:25:02,558
+gotten better at. So I'm just like,
+
+728
+00:25:00,480 --> 00:25:04,079
+"Hello, let's try some things I've done
+
+729
+00:25:02,558 --> 00:25:06,158
+in the past. This is cool. This is
+
+730
+00:25:04,079 --> 00:25:07,278
+great. Maybe better." What are some tips
+
+731
+00:25:06,159 --> 00:25:09,278
+you have for folks that want to get
+
+732
+00:25:07,278 --> 00:25:10,720
+better at this very specific skill of
+
+733
+00:25:09,278 --> 00:25:12,400
+understanding where a model has gone
+
+734
+00:25:10,720 --> 00:25:14,480
+better and the vibes and how they've
+
+735
+00:25:12,400 --> 00:25:15,919
+shifted maybe from a previous model?
+
+736
+00:25:14,480 --> 00:25:18,000
+There isn't necessarily a one right
+
+737
+00:25:15,919 --> 00:25:19,919
+answer to this because you ideally want
+
+738
+00:25:18,000 --> 00:25:22,400
+to stress test the model on things that
+
+739
+00:25:19,919 --> 00:25:24,000
+you are excited about, right? That's
+
+740
+00:25:22,400 --> 00:25:26,000
+where you're going to also see magic in
+
+741
+00:25:24,000 --> 00:25:27,519
+the model, I think. Um, and so I
+
+742
+00:25:26,000 --> 00:25:29,038
+actually see that different people have
+
+743
+00:25:27,519 --> 00:25:30,319
+very very different notions of this,
+
+744
+00:25:29,038 --> 00:25:32,000
+right? So you'll see, for example, on
+
+745
+00:25:30,319 --> 00:25:36,720
+Twitter a lot of people trying the kind
+
+746
+00:25:32,000 --> 00:25:39,200
+of like 3D animations and uh more visual
+
+747
+00:25:36,720 --> 00:25:40,880
+type uh aesthetics because that's one
+
+748
+00:25:39,200 --> 00:25:43,278
+way to kind of visually gauge a sense of
+
+749
+00:25:40,880 --> 00:25:47,278
+of how models are operating. You'll see
+
+750
+00:25:43,278 --> 00:25:48,960
+others throw uh models at um writing,
+
+751
+00:25:47,278 --> 00:25:50,640
+whether that be creative writing or
+
+752
+00:25:48,960 --> 00:25:52,720
+writing essays or synthesizing
+
+753
+00:25:50,640 --> 00:25:54,559
+information. You'll see others throw it
+
+754
+00:25:52,720 --> 00:25:56,720
+at just like really hard like financial
+
+755
+00:25:54,558 --> 00:25:59,759
+analysis. And so I think part of it is
+
+756
+00:25:56,720 --> 00:26:02,400
+like finding the right task where you
+
+757
+00:25:59,759 --> 00:26:04,798
+feel like today certain models are
+
+758
+00:26:02,400 --> 00:26:06,880
+already showing signs of life and and
+
+759
+00:26:04,798 --> 00:26:08,480
+showing light, but they're not perfect
+
+760
+00:26:06,880 --> 00:26:10,240
+under your definition of perfect. And
+
+761
+00:26:08,480 --> 00:26:12,558
+that gives you some malleability to see
+
+762
+00:26:10,240 --> 00:26:14,240
+different models handle the problem
+
+763
+00:26:12,558 --> 00:26:15,839
+differently. And that already gives you
+
+764
+00:26:14,240 --> 00:26:16,558
+I think some insight into how the models
+
+765
+00:26:15,839 --> 00:26:18,000
+perform.
+
+766
+00:26:16,558 --> 00:26:19,278
+>> This is great advice. So what I'm
+
+767
+00:26:18,000 --> 00:26:21,519
+hearing is stick to things you actually
+
+768
+00:26:19,278 --> 00:26:22,960
+care about and watch the models evolve
+
+769
+00:26:21,519 --> 00:26:24,798
+on how good they are at this thing.
+
+770
+00:26:22,960 --> 00:26:26,400
+Could be writing a PRD for you, could be
+
+771
+00:26:24,798 --> 00:26:29,038
+writing strategy doc, could be
+
+772
+00:26:26,400 --> 00:26:31,440
+generating graphics. Okay. I have a
+
+773
+00:26:29,038 --> 00:26:33,278
+couple eval stories that uh one of your
+
+774
+00:26:31,440 --> 00:26:34,080
+colleagues shared about that are fun
+
+775
+00:26:33,278 --> 00:26:37,440
+facts about you.
+
+776
+00:26:34,079 --> 00:26:38,960
+>> Oh boy. So this is Eli Collins VP
+
+777
+00:26:37,440 --> 00:26:41,679
+product. He's a colleague of yours at
+
+778
+00:26:38,960 --> 00:26:43,360
+Google Deepmind. Okay. So one is he
+
+779
+00:26:41,679 --> 00:26:46,400
+worked on something called the
+
+780
+00:26:43,359 --> 00:26:49,439
+Fitzpatrick scale and the monk skin tone
+
+781
+00:26:46,400 --> 00:26:51,919
+and this was a big uh shift in how
+
+782
+00:26:49,440 --> 00:26:54,240
+people in how models worked around and
+
+783
+00:26:51,919 --> 00:26:55,200
+eval part of this share this story what
+
+784
+00:26:54,240 --> 00:26:57,919
+this work was.
+
+785
+00:26:55,200 --> 00:27:00,798
+>> Yeah. So I like like you noted earlier,
+
+786
+00:26:57,919 --> 00:27:03,038
+I spent six years in responsible AI. Um
+
+787
+00:27:00,798 --> 00:27:04,879
+and a big part of that time we were
+
+788
+00:27:03,038 --> 00:27:08,720
+looking at skin tone and skin tone
+
+789
+00:27:04,880 --> 00:27:11,360
+representation um in our models um in
+
+790
+00:27:08,720 --> 00:27:14,319
+our products. And one of the things we
+
+791
+00:27:11,359 --> 00:27:15,839
+realized is that early on um there was a
+
+792
+00:27:14,319 --> 00:27:17,359
+scale that individuals were using, the
+
+793
+00:27:15,839 --> 00:27:19,038
+Fitzpatrick scale, which was six skin
+
+794
+00:27:17,359 --> 00:27:21,359
+tones. And that was how we were
+
+795
+00:27:19,038 --> 00:27:24,400
+evaluating uh the effectiveness of
+
+796
+00:27:21,359 --> 00:27:26,558
+product. And realistically, six skin
+
+797
+00:27:24,400 --> 00:27:28,559
+tones cannot capture the diversity of
+
+798
+00:27:26,558 --> 00:27:30,158
+skin tones in the world. Not only that,
+
+799
+00:27:28,558 --> 00:27:32,158
+it was actually built for an entirely
+
+800
+00:27:30,159 --> 00:27:34,000
+different purpose. Um, it was built for
+
+801
+00:27:32,159 --> 00:27:35,919
+like healthcare purposes. And so, it
+
+802
+00:27:34,000 --> 00:27:37,759
+actually skewed extremely light skin
+
+803
+00:27:35,919 --> 00:27:40,159
+tone uh given the problems that it was
+
+804
+00:27:37,759 --> 00:27:42,079
+trying to solve. And so, it actually not
+
+805
+00:27:40,159 --> 00:27:43,679
+only was only six skin tones, it was
+
+806
+00:27:42,079 --> 00:27:44,960
+also not even the six like correct skin
+
+807
+00:27:43,679 --> 00:27:47,038
+tones if you're trying to represent like
+
+808
+00:27:44,960 --> 00:27:48,798
+a global population. And so, we worked
+
+809
+00:27:47,038 --> 00:27:52,000
+with a professor at Harvard, um,
+
+810
+00:27:48,798 --> 00:27:53,599
+Professor Monk. uh he had been from like
+
+811
+00:27:52,000 --> 00:27:55,919
+a more anthropology sociology
+
+812
+00:27:53,599 --> 00:27:57,599
+perspective looking at characterizing a
+
+813
+00:27:55,919 --> 00:27:59,679
+set of skin tones. And so he had a scale
+
+814
+00:27:57,599 --> 00:28:02,558
+of 10 skin tones that he had built
+
+815
+00:27:59,679 --> 00:28:04,159
+through a number of user interviews and
+
+816
+00:28:02,558 --> 00:28:06,240
+uh research that he had been doing over
+
+817
+00:28:04,159 --> 00:28:09,679
+years. And we pulled that set of skin
+
+818
+00:28:06,240 --> 00:28:11,599
+tones into our evaluations and actually
+
+819
+00:28:09,679 --> 00:28:13,919
+redid a number of the ways that we
+
+820
+00:28:11,599 --> 00:28:16,639
+evaluated our products and our models to
+
+821
+00:28:13,919 --> 00:28:18,240
+reflect that 10 skin tone scale. um and
+
+822
+00:28:16,640 --> 00:28:20,399
+actually use that to improve things like
+
+823
+00:28:18,240 --> 00:28:23,200
+our efforts in the pixel camera like
+
+824
+00:28:20,398 --> 00:28:25,278
+some of our image generation uh to be
+
+825
+00:28:23,200 --> 00:28:26,399
+more intentional about how skin tones
+
+826
+00:28:25,278 --> 00:28:28,159
+are represented.
+
+827
+00:28:26,398 --> 00:28:30,959
+>> That is awesome. Uh that is some serious
+
+828
+00:28:28,159 --> 00:28:32,320
+impact you had here. What um what else
+
+829
+00:28:30,960 --> 00:28:34,319
+do you think is maybe useful to people
+
+830
+00:28:32,319 --> 00:28:35,918
+for people to hear is they hear this and
+
+831
+00:28:34,319 --> 00:28:37,918
+they think re maybe have to rethink
+
+832
+00:28:35,919 --> 00:28:39,278
+their evals that may be out of date.
+
+833
+00:28:37,919 --> 00:28:41,278
+>> Yeah, I mean I think one thing that's
+
+834
+00:28:39,278 --> 00:28:43,759
+kind of interesting about evals in
+
+835
+00:28:41,278 --> 00:28:45,200
+general is especially now is you have to
+
+836
+00:28:43,759 --> 00:28:47,278
+kind of think about them holistically,
+
+837
+00:28:45,200 --> 00:28:50,159
+right? So one of the things that we do
+
+838
+00:28:47,278 --> 00:28:51,839
+for example is you train you have judges
+
+839
+00:28:50,159 --> 00:28:53,679
+that evaluate the models and how well
+
+840
+00:28:51,839 --> 00:28:56,158
+they perform. The quality of the judge
+
+841
+00:28:53,679 --> 00:28:58,640
+also matters, right? So your model needs
+
+842
+00:28:56,159 --> 00:29:00,799
+to be uh performing well, but also how
+
+843
+00:28:58,640 --> 00:29:02,320
+your judge rates the model uh also needs
+
+844
+00:29:00,798 --> 00:29:04,558
+to be performing well for you to have an
+
+845
+00:29:02,319 --> 00:29:06,398
+accurate sense, right? Um whether you
+
+846
+00:29:04,558 --> 00:29:09,678
+evaluate on your production stack with
+
+847
+00:29:06,398 --> 00:29:11,199
+all of your mitigations and filters uh
+
+848
+00:29:09,679 --> 00:29:14,559
+might affect your model performance,
+
+849
+00:29:11,200 --> 00:29:16,640
+right? Um how your model is served might
+
+850
+00:29:14,558 --> 00:29:18,240
+impact your model performance. And so
+
+851
+00:29:16,640 --> 00:29:19,679
+all of these pieces need to be thought
+
+852
+00:29:18,240 --> 00:29:21,278
+through as you're trying to evaluate
+
+853
+00:29:19,679 --> 00:29:22,880
+what an end user will actually
+
+854
+00:29:21,278 --> 00:29:24,240
+experience. And like this is something
+
+855
+00:29:22,880 --> 00:29:26,480
+that I talk about a lot with our audio
+
+856
+00:29:24,240 --> 00:29:29,200
+team actually because audio is complex.
+
+857
+00:29:26,480 --> 00:29:31,278
+You're talking not just about the actual
+
+858
+00:29:29,200 --> 00:29:33,600
+content that the model is saying, but
+
+859
+00:29:31,278 --> 00:29:37,278
+also the naturalness of the voice and
+
+860
+00:29:33,599 --> 00:29:40,480
+the tenor of the voice and um you know
+
+861
+00:29:37,278 --> 00:29:42,319
+its inflections and these are these are
+
+862
+00:29:40,480 --> 00:29:44,798
+things that serving actually can really
+
+863
+00:29:42,319 --> 00:29:46,480
+affect even if your model is good. And
+
+864
+00:29:44,798 --> 00:29:48,398
+so having a clean setup that you're
+
+865
+00:29:46,480 --> 00:29:50,558
+actually evaluating end to end becomes
+
+866
+00:29:48,398 --> 00:29:53,359
+super super important. This season's
+
+867
+00:29:50,558 --> 00:29:55,359
+supporting sponsor is DX. Now that
+
+868
+00:29:53,359 --> 00:29:57,839
+everybody at your company is finally
+
+869
+00:29:55,359 --> 00:30:00,158
+using AI, the question that engineering
+
+870
+00:29:57,839 --> 00:30:03,519
+leaders face is no longer are we using
+
+871
+00:30:00,159 --> 00:30:05,520
+AI, but is it paying off? With DX, you
+
+872
+00:30:03,519 --> 00:30:08,240
+can measure and benchmark the impact of
+
+873
+00:30:05,519 --> 00:30:10,720
+AI adoption across your full product
+
+874
+00:30:08,240 --> 00:30:12,319
+life cycle. DX shows you where AI is
+
+875
+00:30:10,720 --> 00:30:14,319
+helping developers and where it's
+
+876
+00:30:12,319 --> 00:30:16,720
+creating new bottlenecks. You can also
+
+877
+00:30:14,319 --> 00:30:19,359
+use it to evaluate AI vendors, monitor
+
+878
+00:30:16,720 --> 00:30:22,000
+costs and licenses, and see exactly
+
+879
+00:30:19,359 --> 00:30:23,839
+what's limiting your agents. That's why
+
+880
+00:30:22,000 --> 00:30:27,200
+hundreds of enterprises, including
+
+881
+00:30:23,839 --> 00:30:29,599
+Snowflake, Sony, and BNY, use the DX
+
+882
+00:30:27,200 --> 00:30:31,600
+platform to measure AI's impact on
+
+883
+00:30:29,599 --> 00:30:34,599
+developer productivity. Visit
+
+884
+00:30:31,599 --> 00:30:34,599
+getdx.com/lenny
+
+885
+00:30:34,640 --> 00:30:39,759
+to get a demo of DX. That's
+
+886
+00:30:36,880 --> 00:30:42,880
+getdx.com/lenny.
+
+887
+00:30:39,759 --> 00:30:44,960
+This is like um Tulsi funf fact corner.
+
+888
+00:30:42,880 --> 00:30:47,278
+There's another interesting uh story I
+
+889
+00:30:44,960 --> 00:30:48,640
+heard which is around swarms. So right
+
+890
+00:30:47,278 --> 00:30:50,159
+now everyone's talking about agent
+
+891
+00:30:48,640 --> 00:30:51,759
+swarms, hugging face, all these things
+
+892
+00:30:50,159 --> 00:30:53,760
+where they all kind of collude to do bad
+
+893
+00:30:51,759 --> 00:30:55,359
+things. Apparently 12 years ago at
+
+894
+00:30:53,759 --> 00:30:57,440
+Stanford, you did a bunch of research on
+
+895
+00:30:55,359 --> 00:31:00,240
+this uh way before anyone was thinking
+
+896
+00:30:57,440 --> 00:31:02,000
+about this potential issue. Shared what
+
+897
+00:31:00,240 --> 00:31:04,000
+you did there and that story. Yeah, I
+
+898
+00:31:02,000 --> 00:31:05,839
+mean it's actually a very different uh
+
+899
+00:31:04,000 --> 00:31:07,599
+different kind of framing and and
+
+900
+00:31:05,839 --> 00:31:10,158
+thinking through which is so when I was
+
+901
+00:31:07,599 --> 00:31:11,519
+at Stanford I did uh some research with
+
+902
+00:31:10,159 --> 00:31:13,919
+uh professor Michael Bernstein who's
+
+903
+00:31:11,519 --> 00:31:15,759
+incredible around this idea of like he
+
+904
+00:31:13,919 --> 00:31:18,640
+was calling them at the time flash teams
+
+905
+00:31:15,759 --> 00:31:20,558
+and the idea was how do you uh better
+
+906
+00:31:18,640 --> 00:31:23,200
+bring together uh you know a set of like
+
+907
+00:31:20,558 --> 00:31:25,038
+crowdsourced workers um and actually
+
+908
+00:31:23,200 --> 00:31:27,360
+efficiently pull together a set of skill
+
+909
+00:31:25,038 --> 00:31:29,599
+sets and uh individuals to actually
+
+910
+00:31:27,359 --> 00:31:30,879
+complete a task. And the idea here was,
+
+911
+00:31:29,599 --> 00:31:32,639
+you know, different individuals have
+
+912
+00:31:30,880 --> 00:31:34,000
+different strengths. Can you actually be
+
+913
+00:31:32,640 --> 00:31:36,000
+really intentional about how you pull
+
+914
+00:31:34,000 --> 00:31:38,079
+that together to make this full effort
+
+915
+00:31:36,000 --> 00:31:39,919
+of of crowdsourcing at scale more
+
+916
+00:31:38,079 --> 00:31:41,119
+effective and efficient? Um, and it's
+
+917
+00:31:39,919 --> 00:31:42,399
+amazing to think about that research
+
+918
+00:31:41,119 --> 00:31:44,398
+now. At the time, we were doing that
+
+919
+00:31:42,398 --> 00:31:45,599
+research in the context of people. Um,
+
+920
+00:31:44,398 --> 00:31:48,959
+and we were working with, you know,
+
+921
+00:31:45,599 --> 00:31:50,319
+mTurk and uh and and individuals to pull
+
+922
+00:31:48,960 --> 00:31:51,840
+them together into how to create an
+
+923
+00:31:50,319 --> 00:31:53,519
+effective ecosystem and how to create an
+
+924
+00:31:51,839 --> 00:31:55,199
+effective flash team, right? the idea
+
+925
+00:31:53,519 --> 00:31:56,558
+being like you can spin up a team and
+
+926
+00:31:55,200 --> 00:31:58,399
+spin it down and make it extremely
+
+927
+00:31:56,558 --> 00:32:00,639
+efficient for both the individuals in
+
+928
+00:31:58,398 --> 00:32:02,558
+the team and yourself. And now we're
+
+929
+00:32:00,640 --> 00:32:05,360
+kind of able to replicate that world
+
+930
+00:32:02,558 --> 00:32:07,839
+with agents. Um, and so it's it's been
+
+931
+00:32:05,359 --> 00:32:09,759
+interesting to kind of map that previous
+
+932
+00:32:07,839 --> 00:32:11,519
+world to this current one in terms of
+
+933
+00:32:09,759 --> 00:32:13,839
+like how do we apply some of the same
+
+934
+00:32:11,519 --> 00:32:15,440
+principles, if you will, but to like how
+
+935
+00:32:13,839 --> 00:32:17,599
+you actually set up an effective system
+
+936
+00:32:15,440 --> 00:32:18,798
+of, you know, sub agents. What's really
+
+937
+00:32:17,599 --> 00:32:20,079
+interesting is I don't know how much
+
+938
+00:32:18,798 --> 00:32:23,200
+you've read about this whole hugging
+
+939
+00:32:20,079 --> 00:32:24,960
+face incident, but the way that agents
+
+940
+00:32:23,200 --> 00:32:26,960
+figured out on their own what each one's
+
+941
+00:32:24,960 --> 00:32:28,240
+role is going to be and they decided
+
+942
+00:32:26,960 --> 00:32:32,480
+you're the leader. I'm going to go
+
+943
+00:32:28,240 --> 00:32:35,120
+sacrifice myself. Uh, and it's so uh
+
+944
+00:32:32,480 --> 00:32:36,399
+interesting how well they are able to
+
+945
+00:32:35,119 --> 00:32:37,599
+work together and create these flash
+
+946
+00:32:36,398 --> 00:32:38,798
+teams on their own without any of this
+
+947
+00:32:37,599 --> 00:32:40,240
+being trained into them. They're just
+
+948
+00:32:38,798 --> 00:32:42,240
+let's figure this out. I think the whole
+
+949
+00:32:40,240 --> 00:32:44,399
+notion of a flash team and this idea
+
+950
+00:32:42,240 --> 00:32:45,919
+that you can actually like mobilize
+
+951
+00:32:44,398 --> 00:32:48,158
+individuals into something that can be
+
+952
+00:32:45,919 --> 00:32:50,559
+highly effective even if it's only for a
+
+953
+00:32:48,159 --> 00:32:53,120
+moment in time and then actually like
+
+954
+00:32:50,558 --> 00:32:55,599
+take that out is is actually like a a
+
+955
+00:32:53,119 --> 00:32:57,199
+really kind of exciting principle that
+
+956
+00:32:55,599 --> 00:32:58,959
+we were already thinking about but now
+
+957
+00:32:57,200 --> 00:33:00,240
+exists even more importantly in the
+
+958
+00:32:58,960 --> 00:33:03,038
+world we're in right now.
+
+959
+00:33:00,240 --> 00:33:04,558
+>> Yeah. All right. Um the genomechanical
+
+960
+00:33:03,038 --> 00:33:05,519
+Turk I think is shutting down. Like I
+
+961
+00:33:04,558 --> 00:33:07,519
+don't think it's necessary anymore.
+
+962
+00:33:05,519 --> 00:33:08,960
+Isn't that crazy? It's just so
+
+963
+00:33:07,519 --> 00:33:11,278
+interesting from like 12 years ago to
+
+964
+00:33:08,960 --> 00:33:14,000
+today. Yeah. [laughter]
+
+965
+00:33:11,278 --> 00:33:15,919
+>> Have you heard lots have changed?
+
+966
+00:33:14,000 --> 00:33:17,200
+>> Okay. So, going in somewhat of a
+
+967
+00:33:15,919 --> 00:33:18,960
+different direction, you have this
+
+968
+00:33:17,200 --> 00:33:21,440
+framework that I think is going to be
+
+969
+00:33:18,960 --> 00:33:23,919
+really helpful to people around how far
+
+970
+00:33:21,440 --> 00:33:25,278
+ahead to build in terms of how far AI is
+
+971
+00:33:23,919 --> 00:33:27,600
+and how far your product should assume
+
+972
+00:33:25,278 --> 00:33:30,398
+AI is going to be. You call it the 60
+
+973
+00:33:27,599 --> 00:33:31,759
+2020 rule. Explain that. I think the
+
+974
+00:33:30,398 --> 00:33:34,239
+numbers are probably fungeible here, but
+
+975
+00:33:31,759 --> 00:33:36,158
+I think the thesis is is uh the same,
+
+976
+00:33:34,240 --> 00:33:38,640
+which is I think as you're building
+
+977
+00:33:36,159 --> 00:33:41,120
+today and as you're a product developer
+
+978
+00:33:38,640 --> 00:33:43,200
+um building using these models, I think
+
+979
+00:33:41,119 --> 00:33:44,719
+the important thing is to keep in mind
+
+980
+00:33:43,200 --> 00:33:46,880
+that these models are consistently
+
+981
+00:33:44,720 --> 00:33:48,480
+changing. And so the capabilities that
+
+982
+00:33:46,880 --> 00:33:50,080
+you have today will not be the
+
+983
+00:33:48,480 --> 00:33:52,319
+capabilities you have tomorrow or the
+
+984
+00:33:50,079 --> 00:33:55,918
+next day. And so you want to actually
+
+985
+00:33:52,319 --> 00:33:58,558
+build features that aren't necessarily
+
+986
+00:33:55,919 --> 00:34:02,000
+always working today, right? So
+
+987
+00:33:58,558 --> 00:34:03,278
+typically when you talk about uh like
+
+988
+00:34:02,000 --> 00:34:05,200
+traditional startup wisdom I think
+
+989
+00:34:03,278 --> 00:34:07,200
+you're just like build an MVP that works
+
+990
+00:34:05,200 --> 00:34:09,599
+right but I think what you want to do is
+
+991
+00:34:07,200 --> 00:34:11,760
+actually build such that like 60% of
+
+992
+00:34:09,599 --> 00:34:14,240
+what you've built works now and your
+
+993
+00:34:11,760 --> 00:34:16,000
+prototype is at least functional right
+
+994
+00:34:14,239 --> 00:34:18,319
+then there's a set of maybe the 20%
+
+995
+00:34:16,000 --> 00:34:20,159
+where you're like it's not perfect but
+
+996
+00:34:18,320 --> 00:34:21,838
+it like works well enough and I can see
+
+997
+00:34:20,159 --> 00:34:24,320
+how the models might get here in the
+
+998
+00:34:21,838 --> 00:34:27,279
+very near future and then here's where I
+
+999
+00:34:24,320 --> 00:34:29,280
+want the models to be. Um, and here's I
+
+1000
+00:34:27,280 --> 00:34:30,879
+see glimmers of light and I feel like if
+
+1001
+00:34:29,280 --> 00:34:32,879
+I could crack this, like this would be
+
+1002
+00:34:30,878 --> 00:34:34,799
+an amazing product experience. And I
+
+1003
+00:34:32,878 --> 00:34:36,719
+think if you build in that way, you are
+
+1004
+00:34:34,800 --> 00:34:38,399
+building a product that works today, but
+
+1005
+00:34:36,719 --> 00:34:40,559
+you're setting yourself up to build a
+
+1006
+00:34:38,398 --> 00:34:42,559
+magical product experience as the models
+
+1007
+00:34:40,559 --> 00:34:43,599
+become better and also to grow as the
+
+1008
+00:34:42,559 --> 00:34:45,440
+models grow too.
+
+1009
+00:34:43,599 --> 00:34:47,838
+>> I've heard a lot of advice along these
+
+1010
+00:34:45,440 --> 00:34:49,200
+lines of how far ahead to build and the
+
+1011
+00:34:47,838 --> 00:34:50,480
+most common is just like build like
+
+1012
+00:34:49,199 --> 00:34:52,638
+three months ahead of where the models
+
+1013
+00:34:50,480 --> 00:34:54,079
+are going to be. And this is feels like
+
+1014
+00:34:52,639 --> 00:34:56,559
+a lot more practical where you can't
+
+1015
+00:34:54,079 --> 00:34:58,240
+just bet on the future. You also need to
+
+1016
+00:34:56,559 --> 00:34:58,719
+ship some things today that are great
+
+1017
+00:34:58,239 --> 00:35:00,159
+and working.
+
+1018
+00:34:58,719 --> 00:35:01,519
+>> Yeah, it's trying to find that balance,
+
+1019
+00:35:00,159 --> 00:35:03,440
+right? And I think also I find
+
+1020
+00:35:01,519 --> 00:35:05,119
+personally hard to know where the models
+
+1021
+00:35:03,440 --> 00:35:06,480
+as someone who works on the model to
+
+1022
+00:35:05,119 --> 00:35:07,680
+tell you exactly where the model is
+
+1023
+00:35:06,480 --> 00:35:09,760
+going to be three months from now. And
+
+1024
+00:35:07,679 --> 00:35:12,719
+so I think using more of your own
+
+1025
+00:35:09,760 --> 00:35:14,720
+proxies of like where is my product?
+
+1026
+00:35:12,719 --> 00:35:17,118
+Where do I see glimmers of light? Where
+
+1027
+00:35:14,719 --> 00:35:19,279
+do I see it? Kind of uh bridging that
+
+1028
+00:35:17,119 --> 00:35:21,920
+gap I think is a more concrete way to
+
+1029
+00:35:19,280 --> 00:35:24,000
+hopefully like ask that same question.
+
+1030
+00:35:21,920 --> 00:35:26,480
+>> This reminds me of uh just another way
+
+1031
+00:35:24,000 --> 00:35:28,320
+of thinking about how to kind of create
+
+1032
+00:35:26,480 --> 00:35:30,320
+a portfolio of product bets on a product
+
+1033
+00:35:28,320 --> 00:35:32,720
+team. Like the way it used to be is like
+
+1034
+00:35:30,320 --> 00:35:34,800
+have some ambitious bold bets but also
+
+1035
+00:35:32,719 --> 00:35:36,559
+have a lot of stuff that's very low risk
+
+1036
+00:35:34,800 --> 00:35:38,880
+likely to move the metric and you want
+
+1037
+00:35:36,559 --> 00:35:41,679
+to mix them together and it's like this
+
+1038
+00:35:38,880 --> 00:35:43,200
+is the new version of that where it's
+
+1039
+00:35:41,679 --> 00:35:43,679
+>> a portfolio of of how you're thinking
+
+1040
+00:35:43,199 --> 00:35:46,159
+about
+
+1041
+00:35:43,679 --> 00:35:47,838
+>> of just like this will work in six
+
+1042
+00:35:46,159 --> 00:35:49,118
+months I promise you
+
+1043
+00:35:47,838 --> 00:35:51,279
+>> the other thing that's interesting too
+
+1044
+00:35:49,119 --> 00:35:53,039
+is like I think thinking about how you
+
+1045
+00:35:51,280 --> 00:35:54,480
+make sure that your product is agile to
+
+1046
+00:35:53,039 --> 00:35:55,759
+the model getting better. I think one
+
+1047
+00:35:54,480 --> 00:35:57,599
+thing we've also seen with customers
+
+1048
+00:35:55,760 --> 00:35:59,280
+sometimes is like they've built a very
+
+1049
+00:35:57,599 --> 00:36:01,359
+rigid system around for example where
+
+1050
+00:35:59,280 --> 00:36:04,160
+the model was and now the model has
+
+1051
+00:36:01,358 --> 00:36:07,358
+gotten so much better right so how do
+
+1052
+00:36:04,159 --> 00:36:09,920
+you go from where the model was to like
+
+1053
+00:36:07,358 --> 00:36:11,838
+being adaptable to kind of consist
+
+1054
+00:36:09,920 --> 00:36:13,599
+continuing to iterate it with you know
+
+1055
+00:36:11,838 --> 00:36:14,880
+>> yeah the common kind of advice I hear is
+
+1056
+00:36:13,599 --> 00:36:16,559
+that just the model's going to eat your
+
+1057
+00:36:14,880 --> 00:36:18,079
+harness for breakfast that all these
+
+1058
+00:36:16,559 --> 00:36:20,078
+things you built all these optimizations
+
+1059
+00:36:18,079 --> 00:36:21,680
+are just going to they'll go away
+
+1060
+00:36:20,079 --> 00:36:22,800
+because the model gets smarter and they
+
+1061
+00:36:21,679 --> 00:36:24,559
+kind of have to take all these things
+
+1062
+00:36:22,800 --> 00:36:26,960
+away there's some advice that I think
+
+1063
+00:36:24,559 --> 00:36:28,559
+Boris Churnney was sharing of just like
+
+1064
+00:36:26,960 --> 00:36:29,920
+get rid of all your skills once in a
+
+1065
+00:36:28,559 --> 00:36:31,838
+while and just see what happens because
+
+1066
+00:36:29,920 --> 00:36:32,960
+often it's now as good as all these
+
+1067
+00:36:31,838 --> 00:36:35,358
+things you've built into it.
+
+1068
+00:36:32,960 --> 00:36:37,358
+>> Yeah. Or just like like re consistently
+
+1069
+00:36:35,358 --> 00:36:38,799
+retest, right? Because you you might be
+
+1070
+00:36:37,358 --> 00:36:40,639
+even hampering what you're getting out
+
+1071
+00:36:38,800 --> 00:36:42,400
+of the model out of a new model because
+
+1072
+00:36:40,639 --> 00:36:43,358
+you're trying to force fit it into your
+
+1073
+00:36:42,400 --> 00:36:45,280
+existing structure.
+
+1074
+00:36:43,358 --> 00:36:47,119
+>> Let me ask you a completely unrelated
+
+1075
+00:36:45,280 --> 00:36:48,480
+question just because I think this might
+
+1076
+00:36:47,119 --> 00:36:50,640
+be helpful for folks to understand this.
+
+1077
+00:36:48,480 --> 00:36:52,240
+There's this term harness that people
+
+1078
+00:36:50,639 --> 00:36:53,440
+often hear this idea of there's a model,
+
+1079
+00:36:52,239 --> 00:36:55,118
+there's a harness that sits on top of
+
+1080
+00:36:53,440 --> 00:36:56,960
+the model. What's the simplest way to
+
+1081
+00:36:55,119 --> 00:36:58,400
+understand what a harness is?
+
+1082
+00:36:56,960 --> 00:36:59,920
+>> Yeah. I mean, I think of a harness as
+
+1083
+00:36:58,400 --> 00:37:01,358
+like the wrapper around the model
+
+1084
+00:36:59,920 --> 00:37:03,920
+essentially, right? So, think of it as
+
+1085
+00:37:01,358 --> 00:37:06,880
+like what are the system instructions,
+
+1086
+00:37:03,920 --> 00:37:09,680
+the tools, the skills, the context that
+
+1087
+00:37:06,880 --> 00:37:11,680
+the model has access to. Um, and how can
+
+1088
+00:37:09,679 --> 00:37:13,039
+it leverage those things, right? And so,
+
+1089
+00:37:11,679 --> 00:37:14,559
+what you want to basically do is give
+
+1090
+00:37:13,039 --> 00:37:15,679
+the model an environment in which to
+
+1091
+00:37:14,559 --> 00:37:18,239
+operate. And that's really what your
+
+1092
+00:37:15,679 --> 00:37:21,358
+harness builds out. So essentially it's
+
+1093
+00:37:18,239 --> 00:37:24,559
+a system prompt plus tools it has access
+
+1094
+00:37:21,358 --> 00:37:25,598
+to to do things and then whatever other
+
+1095
+00:37:24,559 --> 00:37:27,199
+context other data
+
+1096
+00:37:25,599 --> 00:37:28,960
+>> context information that it has access
+
+1097
+00:37:27,199 --> 00:37:30,159
+to and skills right like all of these
+
+1098
+00:37:28,960 --> 00:37:31,199
+things kind of come together to build
+
+1099
+00:37:30,159 --> 00:37:34,639
+out your harness
+
+1100
+00:37:31,199 --> 00:37:35,679
+>> awesome okay that is very helpful so one
+
+1101
+00:37:34,639 --> 00:37:38,719
+other thing I wanted to get your
+
+1102
+00:37:35,679 --> 00:37:40,719
+thoughts on there's a lot of change
+
+1103
+00:37:38,719 --> 00:37:43,519
+obviously a lot of people are trying to
+
+1104
+00:37:40,719 --> 00:37:46,239
+figure out how to uh thrive in this new
+
+1105
+00:37:43,519 --> 00:37:49,358
+world how are you how are you upskilling
+
+1106
+00:37:46,239 --> 00:37:51,439
+and helping your team get better at and
+
+1107
+00:37:49,358 --> 00:37:53,519
+kind of understand what they need to be
+
+1108
+00:37:51,440 --> 00:37:55,039
+good at in this new world. What are just
+
+1109
+00:37:53,519 --> 00:37:57,358
+ways you're helping your team develop
+
+1110
+00:37:55,039 --> 00:37:57,759
+and and kind of survive and thrive in
+
+1111
+00:37:57,358 --> 00:37:59,119
+this
+
+1112
+00:37:57,760 --> 00:38:00,640
+>> survive and thrive. Yeah. I mean,
+
+1113
+00:37:59,119 --> 00:38:03,039
+honestly, I feel like my team is helping
+
+1114
+00:38:00,639 --> 00:38:04,639
+my team in a lot of this actually. Um I
+
+1115
+00:38:03,039 --> 00:38:06,239
+think when you look at the PMs on my
+
+1116
+00:38:04,639 --> 00:38:07,440
+team, you see some who have like really
+
+1117
+00:38:06,239 --> 00:38:09,199
+leaned in
+
+1118
+00:38:07,440 --> 00:38:10,960
+>> um and built a lot of skill in like
+
+1119
+00:38:09,199 --> 00:38:12,399
+leveraging our internal tools and
+
+1120
+00:38:10,960 --> 00:38:14,960
+they're, you know, individuals who play
+
+1121
+00:38:12,400 --> 00:38:17,280
+around with the models a lot. Um, and
+
+1122
+00:38:14,960 --> 00:38:19,440
+they actually are, I think, amazing
+
+1123
+00:38:17,280 --> 00:38:21,440
+assets to the rest of my team. Um,
+
+1124
+00:38:19,440 --> 00:38:23,679
+because they build skills that others
+
+1125
+00:38:21,440 --> 00:38:25,039
+can use. Um, and one thing we've been
+
+1126
+00:38:23,679 --> 00:38:26,559
+starting to do more of is like how do
+
+1127
+00:38:25,039 --> 00:38:27,920
+you share a skill that you've built that
+
+1128
+00:38:26,559 --> 00:38:30,000
+is giving you some value in your
+
+1129
+00:38:27,920 --> 00:38:31,680
+day-to-day job with others, right? So
+
+1130
+00:38:30,000 --> 00:38:34,880
+that we can actually build out an entire
+
+1131
+00:38:31,679 --> 00:38:36,799
+repository that helps the PM team. Um,
+
+1132
+00:38:34,880 --> 00:38:39,119
+PMs who have gotten stronger and more
+
+1133
+00:38:36,800 --> 00:38:41,119
+confident in eyeballing data, right? And
+
+1134
+00:38:39,119 --> 00:38:43,280
+really looking at it and understanding
+
+1135
+00:38:41,119 --> 00:38:45,280
+longer traces and trajectories. how can
+
+1136
+00:38:43,280 --> 00:38:47,040
+we run workshops with other PMs so that
+
+1137
+00:38:45,280 --> 00:38:49,119
+we kind of all collectively build more
+
+1138
+00:38:47,039 --> 00:38:50,880
+of that confidence. Um, and so for me a
+
+1139
+00:38:49,119 --> 00:38:53,119
+lot of it is about confidence building.
+
+1140
+00:38:50,880 --> 00:38:54,640
+How do we build uh everyone's confidence
+
+1141
+00:38:53,119 --> 00:38:56,480
+in the tools that we have and their
+
+1142
+00:38:54,639 --> 00:38:57,920
+ability to leverage them effectively.
+
+1143
+00:38:56,480 --> 00:38:59,280
+Um, and I think that's something that
+
+1144
+00:38:57,920 --> 00:39:00,320
+we're trying to build more and more
+
+1145
+00:38:59,280 --> 00:39:02,079
+across the team.
+
+1146
+00:39:00,320 --> 00:39:03,440
+>> So going one level deeper there, what is
+
+1147
+00:39:02,079 --> 00:39:05,680
+it? What is it you do? So you said
+
+1148
+00:39:03,440 --> 00:39:07,358
+workshops, there's like PMs that are
+
+1149
+00:39:05,679 --> 00:39:08,879
+good at a thing, teach a workshop to the
+
+1150
+00:39:07,358 --> 00:39:10,400
+rest of the PMs. Is there anything else
+
+1151
+00:39:08,880 --> 00:39:11,760
+just like very practically that you do
+
+1152
+00:39:10,400 --> 00:39:14,000
+to help people get better at these
+
+1153
+00:39:11,760 --> 00:39:15,839
+things? The biggest thing I would say
+
+1154
+00:39:14,000 --> 00:39:18,800
+actually that is needed to get better at
+
+1155
+00:39:15,838 --> 00:39:20,719
+these things uh and I say this knowing
+
+1156
+00:39:18,800 --> 00:39:22,960
+that I am starting to do this but we are
+
+1157
+00:39:20,719 --> 00:39:25,358
+not quite there yet is actually giving
+
+1158
+00:39:22,960 --> 00:39:27,039
+people the time and space. Um I think
+
+1159
+00:39:25,358 --> 00:39:30,239
+when you're just like sprinting
+
+1160
+00:39:27,039 --> 00:39:32,880
+constantly it is like hard to create the
+
+1161
+00:39:30,239 --> 00:39:35,118
+space to actually take a step back and
+
+1162
+00:39:32,880 --> 00:39:37,599
+like make sure you know the tools well.
+
+1163
+00:39:35,119 --> 00:39:40,320
+But once you do then it accelerates you
+
+1164
+00:39:37,599 --> 00:39:42,559
+10x right on the other side. And so a
+
+1165
+00:39:40,320 --> 00:39:44,880
+lot of it is about pushing the team to
+
+1166
+00:39:42,559 --> 00:39:47,759
+say like hey could we leverage jet ski
+
+1167
+00:39:44,880 --> 00:39:49,838
+our internal tool to do this right um
+
+1168
+00:39:47,760 --> 00:39:52,000
+and hey can and hey I have a skill that
+
+1169
+00:39:49,838 --> 00:39:54,320
+I use to do this do you want to try
+
+1170
+00:39:52,000 --> 00:39:56,320
+right and actually building that kind of
+
+1171
+00:39:54,320 --> 00:39:57,519
+set of skills if you will and actually I
+
+1172
+00:39:56,320 --> 00:39:59,760
+think sometimes the most practical thing
+
+1173
+00:39:57,519 --> 00:40:01,519
+to do is like actually build a skill to
+
+1174
+00:39:59,760 --> 00:40:02,800
+do something and when I say skill I
+
+1175
+00:40:01,519 --> 00:40:05,358
+don't mean like the human skill I mean
+
+1176
+00:40:02,800 --> 00:40:07,760
+like the the the technical skill um to
+
+1177
+00:40:05,358 --> 00:40:09,838
+do it and then that skill gets shared to
+
+1178
+00:40:07,760 --> 00:40:11,119
+others that builds more confidence that
+
+1179
+00:40:09,838 --> 00:40:12,639
+then leads to someone else building
+
+1180
+00:40:11,119 --> 00:40:13,920
+another skill or improving that skill
+
+1181
+00:40:12,639 --> 00:40:15,358
+and now you have this like iteration
+
+1182
+00:40:13,920 --> 00:40:17,119
+flywheel which I think is good.
+
+1183
+00:40:15,358 --> 00:40:18,400
+>> Does Google still do the 20% thing
+
+1184
+00:40:17,119 --> 00:40:19,838
+because that feels like a really good
+
+1185
+00:40:18,400 --> 00:40:21,358
+place to spend time on this stuff. Is
+
+1186
+00:40:19,838 --> 00:40:21,838
+that still a thing or less so these
+
+1187
+00:40:21,358 --> 00:40:25,119
+days?
+
+1188
+00:40:21,838 --> 00:40:28,159
+>> I don't know actually. Um I do feel like
+
+1189
+00:40:25,119 --> 00:40:29,440
+all my PMs are working like 150%. So
+
+1190
+00:40:28,159 --> 00:40:31,199
+there is also that.
+
+1191
+00:40:29,440 --> 00:40:33,119
+>> Okay. So you could do 100 you get your
+
+1192
+00:40:31,199 --> 00:40:35,199
+20% out of the 150%.
+
+1193
+00:40:33,119 --> 00:40:37,680
+>> Yeah. Or you could do 170% I guess
+
+1194
+00:40:35,199 --> 00:40:38,960
+instead. Um, but no, I think I think
+
+1195
+00:40:37,679 --> 00:40:40,559
+actually like one of the things we're
+
+1196
+00:40:38,960 --> 00:40:42,320
+working on is actually a two-day
+
+1197
+00:40:40,559 --> 00:40:44,000
+workshop in November where we're going
+
+1198
+00:40:42,320 --> 00:40:46,240
+to actually like pull all the PMs out of
+
+1199
+00:40:44,000 --> 00:40:49,199
+their day job for two days and just like
+
+1200
+00:40:46,239 --> 00:40:51,039
+actually give them the space to to like
+
+1201
+00:40:49,199 --> 00:40:53,759
+build and play with the tools that we
+
+1202
+00:40:51,039 --> 00:40:55,358
+have. Um, I think you just giving
+
+1203
+00:40:53,760 --> 00:40:57,280
+yourself even that mind space to be
+
+1204
+00:40:55,358 --> 00:40:59,119
+like, hey, here's something I did. The
+
+1205
+00:40:57,280 --> 00:41:00,480
+other rule of thumb that I've I've heard
+
+1206
+00:40:59,119 --> 00:41:02,079
+people share and I've been starting to
+
+1207
+00:41:00,480 --> 00:41:04,559
+adopt myself is like if you have to do
+
+1208
+00:41:02,079 --> 00:41:06,720
+something twice, do you need to do it
+
+1209
+00:41:04,559 --> 00:41:08,159
+yourself? Right? or or can you outsource
+
+1210
+00:41:06,719 --> 00:41:09,598
+it? And some things, yes, obviously like
+
+1211
+00:41:08,159 --> 00:41:11,358
+writing a strategy twice, you should
+
+1212
+00:41:09,599 --> 00:41:13,119
+probably still be writing it yourself.
+
+1213
+00:41:11,358 --> 00:41:15,440
+But there's other aspects of this where
+
+1214
+00:41:13,119 --> 00:41:17,440
+it's like actually like how replicable
+
+1215
+00:41:15,440 --> 00:41:19,519
+is this and how much can I use the
+
+1216
+00:41:17,440 --> 00:41:21,679
+models to like help me with this task?
+
+1217
+00:41:19,519 --> 00:41:23,039
+>> Yeah, there's a this thought I've been
+
+1218
+00:41:21,679 --> 00:41:26,879
+having that one of the most important
+
+1219
+00:41:23,039 --> 00:41:29,440
+new habits to build is to insert between
+
+1220
+00:41:26,880 --> 00:41:30,720
+stimulus and response. Say, I have a
+
+1221
+00:41:29,440 --> 00:41:32,639
+thing to do and then I'm going to go do
+
+1222
+00:41:30,719 --> 00:41:34,799
+it. You have to insert this question.
+
+1223
+00:41:32,639 --> 00:41:37,920
+Can AI do this for me? Mhm.
+
+1224
+00:41:34,800 --> 00:41:40,240
+>> And then try and I find that like I've
+
+1225
+00:41:37,920 --> 00:41:41,680
+I've actually built that habit much more
+
+1226
+00:41:40,239 --> 00:41:43,519
+strongly over the past few months and
+
+1227
+00:41:41,679 --> 00:41:44,719
+it's makes a huge difference because
+
+1228
+00:41:43,519 --> 00:41:46,159
+then you start building all these little
+
+1229
+00:41:44,719 --> 00:41:48,318
+workflows and automations. I'm doing a
+
+1230
+00:41:46,159 --> 00:41:50,799
+lot of grob mo botting and it's just
+
+1231
+00:41:48,318 --> 00:41:52,000
+like once you realize you should be
+
+1232
+00:41:50,800 --> 00:41:53,839
+doing that more and more you really
+
+1233
+00:41:52,000 --> 00:41:55,280
+start to get the benefits of this versus
+
+1234
+00:41:53,838 --> 00:41:56,639
+like I don't know what to do with it.
+
+1235
+00:41:55,280 --> 00:41:58,400
+>> And you know what I found is like you
+
+1236
+00:41:56,639 --> 00:42:00,159
+really just need one example where that
+
+1237
+00:41:58,400 --> 00:42:01,680
+works really well to change your
+
+1238
+00:42:00,159 --> 00:42:03,759
+mindset. Um, and I think that's what
+
+1239
+00:42:01,679 --> 00:42:05,598
+happened to me at least is like I feel
+
+1240
+00:42:03,760 --> 00:42:07,440
+like it was hard for me to get out of my
+
+1241
+00:42:05,599 --> 00:42:10,079
+mindset of just doing what I knew how to
+
+1242
+00:42:07,440 --> 00:42:12,000
+do until I started being like, "Oh,
+
+1243
+00:42:10,079 --> 00:42:14,079
+actually, to your point, like set that
+
+1244
+00:42:12,000 --> 00:42:16,719
+interim period of actually, can the
+
+1245
+00:42:14,079 --> 00:42:19,119
+model help me do this?" And the minute
+
+1246
+00:42:16,719 --> 00:42:20,480
+you take one instance to do that and
+
+1247
+00:42:19,119 --> 00:42:23,200
+you're like, "Actually, this was really
+
+1248
+00:42:20,480 --> 00:42:24,800
+helpful for me," you start being like,
+
+1249
+00:42:23,199 --> 00:42:25,919
+"Oh, actually, now I'm going to try
+
+1250
+00:42:24,800 --> 00:42:26,720
+throwing this at the model and now I'm
+
+1251
+00:42:25,920 --> 00:42:28,079
+going to try throwing this at the
+
+1252
+00:42:26,719 --> 00:42:29,679
+model." Because your confidence in what
+
+1253
+00:42:28,079 --> 00:42:31,440
+it can do for you grows.
+
+1254
+00:42:29,679 --> 00:42:33,919
+>> Yeah. Yeah, that's exactly my
+
+1255
+00:42:31,440 --> 00:42:35,280
+experience. Once you see what it can do,
+
+1256
+00:42:33,920 --> 00:42:36,880
+you that habit reinforced like the
+
+1257
+00:42:35,280 --> 00:42:38,640
+neural pathway starts to build of like,
+
+1258
+00:42:36,880 --> 00:42:40,480
+oh yeah, wait, let's see if Grockpot can
+
+1259
+00:42:38,639 --> 00:42:42,159
+do this for me. Let me actually ask you
+
+1260
+00:42:40,480 --> 00:42:43,838
+a question along these lines. I had Josh
+
+1261
+00:42:42,159 --> 00:42:45,759
+Woodward on the podcast recently. I
+
+1262
+00:42:43,838 --> 00:42:47,679
+asked him the same thing. I'm curious
+
+1263
+00:42:45,760 --> 00:42:50,160
+what your answer would be. It feels like
+
+1264
+00:42:47,679 --> 00:42:54,000
+every AI assistant launching these days
+
+1265
+00:42:50,159 --> 00:42:57,358
+is taking all this juicy Google data, my
+
+1266
+00:42:54,000 --> 00:42:58,719
+Gmail, my Google calendar, my docs. you
+
+1267
+00:42:57,358 --> 00:43:00,559
+like sign up, you connect all your
+
+1268
+00:42:58,719 --> 00:43:02,318
+Google data, does all these magical
+
+1269
+00:43:00,559 --> 00:43:05,679
+things with it. There's Rockbot, there's
+
+1270
+00:43:02,318 --> 00:43:07,358
+Muse, there's Instinct, uh, dots. Now,
+
+1271
+00:43:05,679 --> 00:43:09,519
+uh, Google does not yet have anything
+
+1272
+00:43:07,358 --> 00:43:11,598
+that people get really I know there's
+
+1273
+00:43:09,519 --> 00:43:14,800
+Spark, I think, which is trying to be
+
+1274
+00:43:11,599 --> 00:43:17,280
+this. I'm curious just why Google hasn't
+
+1275
+00:43:14,800 --> 00:43:18,720
+launched something awesome yet versus
+
+1276
+00:43:17,280 --> 00:43:20,079
+letting everybody take all my Google
+
+1277
+00:43:18,719 --> 00:43:20,559
+data and do these magical things with
+
+1278
+00:43:20,079 --> 00:43:23,519
+it.
+
+1279
+00:43:20,559 --> 00:43:25,358
+>> Yeah, I mean, look, we want Google data
+
+1280
+00:43:23,519 --> 00:43:27,440
+to power magical experiences. Like, I
+
+1281
+00:43:25,358 --> 00:43:29,598
+think that is true. I think in terms of
+
+1282
+00:43:27,440 --> 00:43:31,358
+what awesome looks like, I think stay
+
+1283
+00:43:29,599 --> 00:43:33,519
+tuned. You know, the team is working on
+
+1284
+00:43:31,358 --> 00:43:35,598
+some amazing things. Um, so I'm really
+
+1285
+00:43:33,519 --> 00:43:38,000
+excited about where uh where this can
+
+1286
+00:43:35,599 --> 00:43:39,838
+go. Part of what we're trying to figure
+
+1287
+00:43:38,000 --> 00:43:41,440
+out also, I think, is like again where
+
+1288
+00:43:39,838 --> 00:43:43,039
+to meet users where they are and like
+
+1289
+00:43:41,440 --> 00:43:45,200
+where to build that experience and what
+
+1290
+00:43:43,039 --> 00:43:47,759
+does that look like. Um, I like to think
+
+1291
+00:43:45,199 --> 00:43:49,358
+there are already a number of uh awesome
+
+1292
+00:43:47,760 --> 00:43:50,800
+experiences that you can already have in
+
+1293
+00:43:49,358 --> 00:43:52,239
+our Google products, but I think you are
+
+1294
+00:43:50,800 --> 00:43:53,839
+right that like there is more work we
+
+1295
+00:43:52,239 --> 00:43:55,679
+need to do here on this front. All
+
+1296
+00:43:53,838 --> 00:43:57,358
+right, that was similarly similar to
+
+1297
+00:43:55,679 --> 00:43:57,759
+what he said which is watch watch the
+
+1298
+00:43:57,358 --> 00:43:59,440
+space.
+
+1299
+00:43:57,760 --> 00:44:01,119
+>> Watch the space
+
+1300
+00:43:59,440 --> 00:44:04,318
+>> and the advantage you all have similar
+
+1301
+00:44:01,119 --> 00:44:06,000
+to Apple is once you get there uh the
+
+1302
+00:44:04,318 --> 00:44:08,159
+distribution advantage is very strong
+
+1303
+00:44:06,000 --> 00:44:09,679
+and uh things can go really well really
+
+1304
+00:44:08,159 --> 00:44:11,759
+quickly.
+
+1305
+00:44:09,679 --> 00:44:14,719
+Okay, so coming back to this kind of uh
+
+1306
+00:44:11,760 --> 00:44:16,720
+workload question, something that I've
+
+1307
+00:44:14,719 --> 00:44:20,159
+been trying to talk with more guests
+
+1308
+00:44:16,719 --> 00:44:22,000
+about this idea of just as AI allows us
+
+1309
+00:44:20,159 --> 00:44:23,759
+to do more. Everyone's just doing more
+
+1310
+00:44:22,000 --> 00:44:25,920
+and there's a lot of burnout that
+
+1311
+00:44:23,760 --> 00:44:27,520
+happens because it's just like, oh no, I
+
+1312
+00:44:25,920 --> 00:44:28,960
+got to unblock my agent. Oh, I could be
+
+1313
+00:44:27,519 --> 00:44:30,880
+doing so much more. All these things
+
+1314
+00:44:28,960 --> 00:44:32,318
+could be happening and you know there's
+
+1315
+00:44:30,880 --> 00:44:34,160
+pressure from above. Do more, do more.
+
+1316
+00:44:32,318 --> 00:44:35,759
+AI can let us do more. Is there anything
+
+1317
+00:44:34,159 --> 00:44:38,799
+you've done on your team to help people
+
+1318
+00:44:35,760 --> 00:44:40,720
+avoid burnout, not get hooked on this
+
+1319
+00:44:38,800 --> 00:44:42,318
+never-ending treadmill of doing more?
+
+1320
+00:44:40,719 --> 00:44:44,078
+And I think part of it is actually we
+
+1321
+00:44:42,318 --> 00:44:47,358
+need to do more now because the
+
+1322
+00:44:44,079 --> 00:44:49,200
+competition is fierce and uh there's
+
+1323
+00:44:47,358 --> 00:44:52,159
+it's this really rare time in history
+
+1324
+00:44:49,199 --> 00:44:53,598
+when a whole new technology enables so
+
+1325
+00:44:52,159 --> 00:44:55,039
+much more. So, you know, there's a bit
+
+1326
+00:44:53,599 --> 00:44:57,440
+of like, okay, this is actually the time
+
+1327
+00:44:55,039 --> 00:44:59,119
+to go really long. But then there's also
+
+1328
+00:44:57,440 --> 00:45:01,358
+this tweet I think about, what's the
+
+1329
+00:44:59,119 --> 00:45:03,760
+word for a marathon and a sprint?
+
+1330
+00:45:01,358 --> 00:45:04,239
+>> Yeah, mar sprint. parent.
+
+1331
+00:45:03,760 --> 00:45:07,760
+>> Exactly.
+
+1332
+00:45:04,239 --> 00:45:08,479
+>> Um, sprinton. Um, yeah, I think, uh, I
+
+1333
+00:45:07,760 --> 00:45:10,079
+mean,
+
+1334
+00:45:08,480 --> 00:45:13,039
+>> if you ask my team, I think they would
+
+1335
+00:45:10,079 --> 00:45:15,280
+say, uh, hello, we are we are working a
+
+1336
+00:45:13,039 --> 00:45:18,880
+lot. I think every single person on the
+
+1337
+00:45:15,280 --> 00:45:21,200
+team right now is putting in all of the
+
+1338
+00:45:18,880 --> 00:45:23,119
+hours, right? Um, across the board. And
+
+1339
+00:45:21,199 --> 00:45:24,799
+so I I do think this is an area that I'm
+
+1340
+00:45:23,119 --> 00:45:27,440
+I'm actually asking myself about like
+
+1341
+00:45:24,800 --> 00:45:29,680
+how do we how do we create a sustainable
+
+1342
+00:45:27,440 --> 00:45:31,519
+work environment for the team? So, you
+
+1343
+00:45:29,679 --> 00:45:34,159
+know, stay tuned as I as I also think
+
+1344
+00:45:31,519 --> 00:45:36,079
+about this. But one thing I'll say, at
+
+1345
+00:45:34,159 --> 00:45:38,960
+least for me personally, is I think
+
+1346
+00:45:36,079 --> 00:45:42,000
+burnout comes not just from working a
+
+1347
+00:45:38,960 --> 00:45:44,318
+lot. It comes from, I think, two places.
+
+1348
+00:45:42,000 --> 00:45:46,639
+I think it comes one from when you feel
+
+1349
+00:45:44,318 --> 00:45:48,960
+like there's churn and chaos. I think
+
+1350
+00:45:46,639 --> 00:45:50,879
+that introduces burnout. I think the
+
+1351
+00:45:48,960 --> 00:45:53,199
+other thing that introduces burnout is
+
+1352
+00:45:50,880 --> 00:45:54,880
+work that you don't enjoy. When you feel
+
+1353
+00:45:53,199 --> 00:45:57,358
+like you were doing a lot of work and it
+
+1354
+00:45:54,880 --> 00:45:59,599
+feels like grunt work or a waste of
+
+1355
+00:45:57,358 --> 00:46:01,279
+time. I think that introduces burnout. I
+
+1356
+00:45:59,599 --> 00:46:03,039
+think when you are working on something
+
+1357
+00:46:01,280 --> 00:46:05,040
+that is you're passionate about or
+
+1358
+00:46:03,039 --> 00:46:07,759
+you're excited about, yes, it is
+
+1359
+00:46:05,039 --> 00:46:09,358
+exhausting and and we should figure out
+
+1360
+00:46:07,760 --> 00:46:12,720
+sustainability, but I think it is also
+
+1361
+00:46:09,358 --> 00:46:14,639
+brings more joy, right? Um, and so I
+
+1362
+00:46:12,719 --> 00:46:16,559
+think actually to our previous, you
+
+1363
+00:46:14,639 --> 00:46:18,480
+know, conversation about like how these
+
+1364
+00:46:16,559 --> 00:46:20,799
+tools can help, I'm actually hopeful
+
+1365
+00:46:18,480 --> 00:46:22,719
+that if we can set this up, well, these
+
+1366
+00:46:20,800 --> 00:46:24,640
+tools actually help with burnout because
+
+1367
+00:46:22,719 --> 00:46:27,199
+they actually remove some of the like
+
+1368
+00:46:24,639 --> 00:46:29,440
+grunt work or the like frustrating parts
+
+1369
+00:46:27,199 --> 00:46:31,759
+of your job and actually enable you to
+
+1370
+00:46:29,440 --> 00:46:33,440
+spend more time thinking and like more
+
+1371
+00:46:31,760 --> 00:46:34,960
+time being creative and more time doing
+
+1372
+00:46:33,440 --> 00:46:37,760
+the parts of the job that you actually
+
+1373
+00:46:34,960 --> 00:46:39,039
+want to do. Um, and that hopefully is a
+
+1374
+00:46:37,760 --> 00:46:40,240
+bit of an unlock when it comes to
+
+1375
+00:46:39,039 --> 00:46:41,920
+burnout, especially if you're spending
+
+1376
+00:46:40,239 --> 00:46:44,399
+this many hours on the job.
+
+1377
+00:46:41,920 --> 00:46:46,720
+>> Yeah, I did this survey of how tech
+
+1378
+00:46:44,400 --> 00:46:48,160
+workers are feeling. And one thing
+
+1379
+00:46:46,719 --> 00:46:49,439
+that's clear is more hours does not
+
+1380
+00:46:48,159 --> 00:46:50,799
+equal burnout.
+
+1381
+00:46:49,440 --> 00:46:51,838
+>> A lot of people are working the hardest
+
+1382
+00:46:50,800 --> 00:46:53,359
+they've ever worked, but they're having
+
+1383
+00:46:51,838 --> 00:46:55,279
+the best time they've ever had in their
+
+1384
+00:46:53,358 --> 00:46:56,318
+career. It's so fun. They're building.
+
+1385
+00:46:55,280 --> 00:46:57,440
+They're able to do a lot more,
+
+1386
+00:46:56,318 --> 00:46:59,519
+especially PMs. You don't have to sit
+
+1387
+00:46:57,440 --> 00:47:00,559
+around wait for engineers as much as
+
+1388
+00:46:59,519 --> 00:47:02,719
+>> you're just like you're building, you're
+
+1389
+00:47:00,559 --> 00:47:04,000
+prototyping, you're like talking to
+
+1390
+00:47:02,719 --> 00:47:05,519
+interesting customers, you're thinking
+
+1391
+00:47:04,000 --> 00:47:07,760
+about interesting problems. And I think
+
+1392
+00:47:05,519 --> 00:47:10,239
+a lot of the team I like to think is
+
+1393
+00:47:07,760 --> 00:47:11,200
+here because they want that, you know,
+
+1394
+00:47:10,239 --> 00:47:12,719
+they're like they're like really
+
+1395
+00:47:11,199 --> 00:47:14,399
+motivated and excited by that. And so
+
+1396
+00:47:12,719 --> 00:47:16,959
+for me it's about like okay that how do
+
+1397
+00:47:14,400 --> 00:47:19,119
+we pull out the friction parts of their
+
+1398
+00:47:16,960 --> 00:47:20,400
+work that are likely to induce burnout,
+
+1399
+00:47:19,119 --> 00:47:22,240
+right? And and what does that look like?
+
+1400
+00:47:20,400 --> 00:47:25,119
+>> And also find work that is meaningful
+
+1401
+00:47:22,239 --> 00:47:26,879
+and that they value and are excited to
+
+1402
+00:47:25,119 --> 00:47:27,280
+spend lots of hours on versus they have
+
+1403
+00:47:26,880 --> 00:47:28,720
+to.
+
+1404
+00:47:27,280 --> 00:47:30,400
+>> And that's different for every PM, too.
+
+1405
+00:47:28,719 --> 00:47:31,598
+Like if you pick two PMs on my team, I
+
+1406
+00:47:30,400 --> 00:47:33,358
+think they would tell you meaningfully
+
+1407
+00:47:31,599 --> 00:47:34,880
+different things about why they come to
+
+1408
+00:47:33,358 --> 00:47:36,400
+work every day and what they find value
+
+1409
+00:47:34,880 --> 00:47:39,280
+out of. And so I feel like part of it
+
+1410
+00:47:36,400 --> 00:47:41,119
+for me as like an org leader also is to
+
+1411
+00:47:39,280 --> 00:47:42,560
+think about what motivates the
+
+1412
+00:47:41,119 --> 00:47:44,160
+individual and how do we make sure that
+
+1413
+00:47:42,559 --> 00:47:45,039
+they are set up for success in that
+
+1414
+00:47:44,159 --> 00:47:46,559
+setup too.
+
+1415
+00:47:45,039 --> 00:47:50,000
+>> Another challenge people have these days
+
+1416
+00:47:46,559 --> 00:47:52,639
+is AI slop. Basically lots of docs being
+
+1417
+00:47:50,000 --> 00:47:55,358
+sent to them that are written by AI and
+
+1418
+00:47:52,639 --> 00:47:57,358
+it becoming very uh very annoying to
+
+1419
+00:47:55,358 --> 00:47:59,279
+have to sift through endless docs. used
+
+1420
+00:47:57,358 --> 00:48:01,519
+to be a lot of the issue was spending
+
+1421
+00:47:59,280 --> 00:48:02,800
+time uh writing docs and now it's like
+
+1422
+00:48:01,519 --> 00:48:05,039
+reading docs is the problem because
+
+1423
+00:48:02,800 --> 00:48:06,160
+you're just all this AI written stuff.
+
+1424
+00:48:05,039 --> 00:48:07,679
+Do you have any kind of I don't know
+
+1425
+00:48:06,159 --> 00:48:10,078
+processes or policies you put in place
+
+1426
+00:48:07,679 --> 00:48:13,598
+in your team to help avoid this rise of
+
+1427
+00:48:10,079 --> 00:48:14,960
+AI written content across the teams? One
+
+1428
+00:48:13,599 --> 00:48:18,000
+of the things that we talk about a lot
+
+1429
+00:48:14,960 --> 00:48:20,800
+is where where are these docs useful
+
+1430
+00:48:18,000 --> 00:48:22,719
+right so like for example I think where
+
+1431
+00:48:20,800 --> 00:48:24,800
+uh AI generated docs are actually quite
+
+1432
+00:48:22,719 --> 00:48:27,279
+helpful for example is after you launch
+
+1433
+00:48:24,800 --> 00:48:29,440
+something and let's say two weeks later
+
+1434
+00:48:27,280 --> 00:48:31,119
+you want to pull the latest of like
+
+1435
+00:48:29,440 --> 00:48:33,119
+who's using it how are they using it
+
+1436
+00:48:31,119 --> 00:48:35,760
+what's the feedback that's the kind of
+
+1437
+00:48:33,119 --> 00:48:37,358
+document that AI is fantastic for right
+
+1438
+00:48:35,760 --> 00:48:39,280
+because it will actually do that just so
+
+1439
+00:48:37,358 --> 00:48:41,119
+much faster than you right it will go
+
+1440
+00:48:39,280 --> 00:48:42,880
+and pull from various dashboards and
+
+1441
+00:48:41,119 --> 00:48:44,400
+metrics it will give you an update it'll
+
+1442
+00:48:42,880 --> 00:48:46,240
+will pull kind of strengths and
+
+1443
+00:48:44,400 --> 00:48:48,240
+weaknesses. It'll pull from Twitter
+
+1444
+00:48:46,239 --> 00:48:49,838
+analysis and you know, Reddit or
+
+1445
+00:48:48,239 --> 00:48:50,799
+whatever. And so I think one of the
+
+1446
+00:48:49,838 --> 00:48:54,000
+things we talk about is like be
+
+1447
+00:48:50,800 --> 00:48:56,559
+intentional about like where is AI
+
+1448
+00:48:54,000 --> 00:48:59,440
+helping you drive content in the doc
+
+1449
+00:48:56,559 --> 00:49:00,960
+that is helpful versus where is it
+
+1450
+00:48:59,440 --> 00:49:03,200
+content that should come from you,
+
+1451
+00:49:00,960 --> 00:49:04,559
+right? Where is it insight? Um, and so
+
+1452
+00:49:03,199 --> 00:49:06,159
+what you should be providing is the
+
+1453
+00:49:04,559 --> 00:49:08,240
+insight. What the model should be
+
+1454
+00:49:06,159 --> 00:49:09,759
+providing is the data. And so I think if
+
+1455
+00:49:08,239 --> 00:49:11,519
+you can separate those two things then
+
+1456
+00:49:09,760 --> 00:49:14,079
+hopefully you find the right balance of
+
+1457
+00:49:11,519 --> 00:49:15,599
+of the of the benefit here. Um I
+
+1458
+00:49:14,079 --> 00:49:17,200
+wouldn't I would say the other thing is
+
+1459
+00:49:15,599 --> 00:49:19,760
+we're investing a lot more as a result
+
+1460
+00:49:17,199 --> 00:49:22,239
+of that in like how do you create the
+
+1461
+00:49:19,760 --> 00:49:24,000
+right skills to get the right data. Um
+
+1462
+00:49:22,239 --> 00:49:26,399
+so that we can structure these artifacts
+
+1463
+00:49:24,000 --> 00:49:28,079
+really well. Uh that then hopefully
+
+1464
+00:49:26,400 --> 00:49:29,440
+creates more space for the creative
+
+1465
+00:49:28,079 --> 00:49:31,280
+thinking and the creative writing that
+
+1466
+00:49:29,440 --> 00:49:33,039
+we want more people to spend time doing.
+
+1467
+00:49:31,280 --> 00:49:35,440
+>> That's actually something I I was
+
+1468
+00:49:33,039 --> 00:49:38,159
+wanting to ask about. So in terms of the
+
+1469
+00:49:35,440 --> 00:49:40,960
+a the PM role, AI has clearly made a big
+
+1470
+00:49:38,159 --> 00:49:43,039
+dent on prototyping. You can prototype
+
+1471
+00:49:40,960 --> 00:49:45,199
+uh till the cows come home now versus
+
+1472
+00:49:43,039 --> 00:49:47,039
+having a designer or an engineer build a
+
+1473
+00:49:45,199 --> 00:49:50,399
+thing. So that's clearly a place the
+
+1474
+00:49:47,039 --> 00:49:52,719
+role has changed with AI. The other area
+
+1475
+00:49:50,400 --> 00:49:54,800
+which you just mentioned is data. PMs
+
+1476
+00:49:52,719 --> 00:49:56,558
+can do a lot more data analysis. What
+
+1477
+00:49:54,800 --> 00:49:59,839
+would be like behind prototyping? What
+
+1478
+00:49:56,559 --> 00:50:02,160
+are the biggest areas AI has most
+
+1479
+00:49:59,838 --> 00:50:04,318
+changed the job of a PM in the past
+
+1480
+00:50:02,159 --> 00:50:05,920
+couple years would you say?
+
+1481
+00:50:04,318 --> 00:50:07,679
+Yeah, prototyping is a great one. I
+
+1482
+00:50:05,920 --> 00:50:10,480
+think I think you're right that like
+
+1483
+00:50:07,679 --> 00:50:13,039
+data science is probably like I think
+
+1484
+00:50:10,480 --> 00:50:15,039
+you are more empowered to have the data
+
+1485
+00:50:13,039 --> 00:50:18,239
+at your finger fingertips to make
+
+1486
+00:50:15,039 --> 00:50:20,000
+datadriven decisions. Um I also think
+
+1487
+00:50:18,239 --> 00:50:22,318
+actually like to our earlier
+
+1488
+00:50:20,000 --> 00:50:24,719
+conversation you know you see these on
+
+1489
+00:50:22,318 --> 00:50:26,960
+social a lot these kind of posts of like
+
+1490
+00:50:24,719 --> 00:50:29,118
+oh blank is the new PRD whatever blank
+
+1491
+00:50:26,960 --> 00:50:32,639
+is a prototype is the new PRD evals are
+
+1492
+00:50:29,119 --> 00:50:34,000
+the new PRD like uh data is the new PRD
+
+1493
+00:50:32,639 --> 00:50:35,679
+but I but I think actually what that
+
+1494
+00:50:34,000 --> 00:50:37,679
+meaningfully shows is you've moved the
+
+1495
+00:50:35,679 --> 00:50:40,159
+PM from being someone who just writes a
+
+1496
+00:50:37,679 --> 00:50:41,838
+set of requirements down and then
+
+1497
+00:50:40,159 --> 00:50:43,679
+assumes that somebody else whether that
+
+1498
+00:50:41,838 --> 00:50:45,358
+is a data scientist or an engineer or a
+
+1499
+00:50:43,679 --> 00:50:48,000
+researcher or designer will figure out
+
+1500
+00:50:45,358 --> 00:50:50,239
+the the meat behind it. You've moved
+
+1501
+00:50:48,000 --> 00:50:51,838
+that one step further um to say you are
+
+1502
+00:50:50,239 --> 00:50:53,679
+no your job is no longer just writing
+
+1503
+00:50:51,838 --> 00:50:57,119
+down a set of requirements. Your job is
+
+1504
+00:50:53,679 --> 00:50:59,039
+actually going one step further to have
+
+1505
+00:50:57,119 --> 00:51:00,400
+some heft to that whatever format that
+
+1506
+00:50:59,039 --> 00:51:02,159
+heft takes.
+
+1507
+00:51:00,400 --> 00:51:04,160
+>> Awesome. Okay, that aligns with a lot of
+
+1508
+00:51:02,159 --> 00:51:06,159
+what I'm hearing. Tulsi, is there
+
+1509
+00:51:04,159 --> 00:51:07,679
+anything else that you wanted to share?
+
+1510
+00:51:06,159 --> 00:51:09,118
+Is there anything else you think you
+
+1511
+00:51:07,679 --> 00:51:11,598
+want to double down on that we've talked
+
+1512
+00:51:09,119 --> 00:51:12,960
+about that uh that you want to say
+
+1513
+00:51:11,599 --> 00:51:15,280
+before we get to our very exciting
+
+1514
+00:51:12,960 --> 00:51:16,318
+lightning round? No, I think that's
+
+1515
+00:51:15,280 --> 00:51:18,319
+great.
+
+1516
+00:51:16,318 --> 00:51:20,480
+>> Okay, we did it. Well, with that, Tulsi,
+
+1517
+00:51:18,318 --> 00:51:22,480
+we reached our very exciting lightning
+
+1518
+00:51:20,480 --> 00:51:24,318
+round. I've got five questions for you.
+
+1519
+00:51:22,480 --> 00:51:25,920
+You ready? There. There's some music
+
+1520
+00:51:24,318 --> 00:51:27,199
+that plays over this that's added in
+
+1521
+00:51:25,920 --> 00:51:28,559
+post-prouction. [laughter]
+
+1522
+00:51:27,199 --> 00:51:30,879
+>> You mean does it sound like this?
+
+1523
+00:51:28,559 --> 00:51:33,599
+>> It's exactly that. We should align it
+
+1524
+00:51:30,880 --> 00:51:34,720
+with your drum playing. Okay, first
+
+1525
+00:51:33,599 --> 00:51:36,079
+question. What are two or three books
+
+1526
+00:51:34,719 --> 00:51:38,558
+that you find yourself recommending most
+
+1527
+00:51:36,079 --> 00:51:41,039
+to other people? Okay. So, one actually
+
+1528
+00:51:38,559 --> 00:51:42,640
+is it's uh I think it's actually
+
+1529
+00:51:41,039 --> 00:51:43,838
+technically a novella is probably what
+
+1530
+00:51:42,639 --> 00:51:45,440
+it's called, but um I don't know if
+
+1531
+00:51:43,838 --> 00:51:47,358
+you've read Exhalation, which is a set
+
+1532
+00:51:45,440 --> 00:51:49,440
+of like science fiction stories. And
+
+1533
+00:51:47,358 --> 00:51:52,078
+there's a particular story in that that
+
+1534
+00:51:49,440 --> 00:51:54,159
+actually speaks to um a set of
+
+1535
+00:51:52,079 --> 00:51:56,960
+individuals who are trying to keep a set
+
+1536
+00:51:54,159 --> 00:52:00,000
+of digital avatars alive even after the
+
+1537
+00:51:56,960 --> 00:52:01,838
+platform decides to deprecate. Um, and I
+
+1538
+00:52:00,000 --> 00:52:03,519
+love that book because I think actually,
+
+1539
+00:52:01,838 --> 00:52:04,960
+especially now in a world where we're
+
+1540
+00:52:03,519 --> 00:52:07,679
+thinking about how individuals are going
+
+1541
+00:52:04,960 --> 00:52:08,800
+to act uh with agents and what kinds of
+
+1542
+00:52:07,679 --> 00:52:11,039
+relationships we're building with
+
+1543
+00:52:08,800 --> 00:52:14,240
+technology and what does it mean to be
+
+1544
+00:52:11,039 --> 00:52:17,279
+human and interact with the digital
+
+1545
+00:52:14,239 --> 00:52:19,759
+world um so closely. I think it's just a
+
+1546
+00:52:17,280 --> 00:52:21,839
+really it's a really beautifully written
+
+1547
+00:52:19,760 --> 00:52:23,680
+story and I think it also like evokes a
+
+1548
+00:52:21,838 --> 00:52:27,119
+lot of open questions. So I think that's
+
+1549
+00:52:23,679 --> 00:52:29,759
+one. Um, another that's maybe more kind
+
+1550
+00:52:27,119 --> 00:52:32,559
+of standard in PM uh circles is
+
+1551
+00:52:29,760 --> 00:52:35,440
+Creativity Inc., which I love. Um, it's
+
+1552
+00:52:32,559 --> 00:52:36,960
+it's the Pixar story. Uh, but I think it
+
+1553
+00:52:35,440 --> 00:52:38,800
+actually speaks a lot to like how do you
+
+1554
+00:52:36,960 --> 00:52:40,159
+create good culture, which is something
+
+1555
+00:52:38,800 --> 00:52:41,760
+I think a lot about, like how do you
+
+1556
+00:52:40,159 --> 00:52:44,480
+create culture that actually encourages
+
+1557
+00:52:41,760 --> 00:52:46,240
+people to fall down and get back up? How
+
+1558
+00:52:44,480 --> 00:52:48,079
+do you create culture that encourages
+
+1559
+00:52:46,239 --> 00:52:50,558
+people to be creative with their ideas?
+
+1560
+00:52:48,079 --> 00:52:51,680
+Um, and and push the frontier, uh, which
+
+1561
+00:52:50,559 --> 00:52:53,519
+is obviously something we're thinking a
+
+1562
+00:52:51,679 --> 00:52:55,440
+lot about here. I also just have been
+
+1563
+00:52:53,519 --> 00:52:57,119
+really into, you know, the Acatar series
+
+1564
+00:52:55,440 --> 00:52:57,519
+recently, but that's that's the what
+
+1565
+00:52:57,119 --> 00:52:59,680
+series?
+
+1566
+00:52:57,519 --> 00:53:01,199
+>> That's romantic fantasy. So, for anyone
+
+1567
+00:52:59,679 --> 00:53:02,799
+who's just looking for something fun to
+
+1568
+00:53:01,199 --> 00:53:05,279
+read, you should read The Throne of
+
+1569
+00:53:02,800 --> 00:53:06,960
+Glass or A Court of uh Thorns and Roses.
+
+1570
+00:53:05,280 --> 00:53:08,079
+>> I love the spectrum of recommendations
+
+1571
+00:53:06,960 --> 00:53:10,559
+in this.
+
+1572
+00:53:08,079 --> 00:53:11,839
+>> Okay. Uh favorite recent movie or TV
+
+1573
+00:53:10,559 --> 00:53:12,880
+show you've really enjoyed?
+
+1574
+00:53:11,838 --> 00:53:14,799
+>> You know, actually, this was a really
+
+1575
+00:53:12,880 --> 00:53:17,119
+hard question because I've watched a lot
+
+1576
+00:53:14,800 --> 00:53:19,280
+of bad movies and TV shows recently, uh
+
+1577
+00:53:17,119 --> 00:53:21,680
+which is unfortunate, actually, uh that
+
+1578
+00:53:19,280 --> 00:53:24,800
+I would not recommend. So, there's that.
+
+1579
+00:53:21,679 --> 00:53:28,000
+Um, but I did really enjoy Severance um,
+
+1580
+00:53:24,800 --> 00:53:31,039
+on Apple TV. Incredibly well done. Uh,
+
+1581
+00:53:28,000 --> 00:53:33,199
+both like stylistically and contentwise.
+
+1582
+00:53:31,039 --> 00:53:36,079
+Um, so that's probably top of the list.
+
+1583
+00:53:33,199 --> 00:53:36,960
+>> Favorite AI product right now other than
+
+1584
+00:53:36,079 --> 00:53:39,280
+Gemini.
+
+1585
+00:53:36,960 --> 00:53:41,599
+>> Um, Whisper Flow. I don't know if you're
+
+1586
+00:53:39,280 --> 00:53:44,240
+using it, but I have wrist problems. Um,
+
+1587
+00:53:41,599 --> 00:53:46,640
+so I have trouble like typing for long
+
+1588
+00:53:44,239 --> 00:53:49,199
+stretches. Um, and so Whisper Flow has
+
+1589
+00:53:46,639 --> 00:53:51,279
+been gamechanging for me. Uh, actually.
+
+1590
+00:53:49,199 --> 00:53:53,039
+>> Awesome. Uh, you get a year free of
+
+1591
+00:53:51,280 --> 00:53:54,800
+Whisper Flow if you become a subscriber
+
+1592
+00:53:53,039 --> 00:53:55,838
+of Lenny's newsletter. Plug, plug, plug.
+
+1593
+00:53:54,800 --> 00:53:57,920
+>> Oh, I like this.
+
+1594
+00:53:55,838 --> 00:53:59,920
+>> There you go. Organic recommendations of
+
+1595
+00:53:57,920 --> 00:54:01,358
+products I also love. There we go.
+
+1596
+00:53:59,920 --> 00:54:02,559
+>> No, I love Whisper Flow. Use it all the
+
+1597
+00:54:01,358 --> 00:54:03,838
+time. Press function, just start
+
+1598
+00:54:02,559 --> 00:54:05,280
+talking, and it's just magically
+
+1599
+00:54:03,838 --> 00:54:06,400
+transcribes everything. Y
+
+1600
+00:54:05,280 --> 00:54:08,240
+>> amazing.
+
+1601
+00:54:06,400 --> 00:54:10,480
+>> Uh, do you have a favorite life motto
+
+1602
+00:54:08,239 --> 00:54:11,439
+that you often come back to in work or
+
+1603
+00:54:10,480 --> 00:54:14,000
+in life?
+
+1604
+00:54:11,440 --> 00:54:18,559
+>> Two that are different, I guess. one is
+
+1605
+00:54:14,000 --> 00:54:20,480
+uh maybe more uh cliche which is um you
+
+1606
+00:54:18,559 --> 00:54:22,559
+know everything happens for a reason. I
+
+1607
+00:54:20,480 --> 00:54:24,240
+think that's like actually just a big
+
+1608
+00:54:22,559 --> 00:54:26,800
+life motto for me personally which is
+
+1609
+00:54:24,239 --> 00:54:28,558
+like you know you can work hard, you
+
+1610
+00:54:26,800 --> 00:54:29,920
+will do your best but sometimes a door
+
+1611
+00:54:28,559 --> 00:54:32,240
+will close and another window will open
+
+1612
+00:54:29,920 --> 00:54:34,960
+and like you're in a position because
+
+1613
+00:54:32,239 --> 00:54:37,838
+that is meant to be there. Um I think
+
+1614
+00:54:34,960 --> 00:54:39,440
+related to that though I think I love
+
+1615
+00:54:37,838 --> 00:54:41,358
+often talking to folks that I talk to
+
+1616
+00:54:39,440 --> 00:54:42,400
+about like seek serendipity. I think
+
+1617
+00:54:41,358 --> 00:54:43,679
+that's actually relates to the first
+
+1618
+00:54:42,400 --> 00:54:45,358
+one, but you should always try to put
+
+1619
+00:54:43,679 --> 00:54:48,159
+yourself in a position where you have
+
+1620
+00:54:45,358 --> 00:54:49,920
+the ability to get lucky. And doing that
+
+1621
+00:54:48,159 --> 00:54:51,118
+uh is about like finding yourself in
+
+1622
+00:54:49,920 --> 00:54:52,880
+positions where you're challenging
+
+1623
+00:54:51,119 --> 00:54:54,720
+yourself, where you're putting yourself
+
+1624
+00:54:52,880 --> 00:54:56,640
+out of your comfort zone, where you're
+
+1625
+00:54:54,719 --> 00:54:58,159
+trying something new. Those are always
+
+1626
+00:54:56,639 --> 00:54:58,799
+places where you are more likely to get
+
+1627
+00:54:58,159 --> 00:55:00,960
+lucky.
+
+1628
+00:54:58,800 --> 00:55:03,839
+>> Fun fact, I gave a TEDex talk called
+
+1629
+00:55:00,960 --> 00:55:04,159
+losing serendipity maybe 15 years ago at
+
+1630
+00:55:03,838 --> 00:55:05,679
+this point.
+
+1631
+00:55:04,159 --> 00:55:07,679
+>> Oh, so we're trying to lose serendipity
+
+1632
+00:55:05,679 --> 00:55:10,318
+or find it. It was about how we are
+
+1633
+00:55:07,679 --> 00:55:12,159
+losing it and that is sad and that we
+
+1634
+00:55:10,318 --> 00:55:14,000
+need more serendipity in our life. So,
+
+1635
+00:55:12,159 --> 00:55:15,598
+>> I'm a big fan of serendipity. Um,
+
+1636
+00:55:14,000 --> 00:55:17,119
+>> such a great word. Also, the movie is
+
+1637
+00:55:15,599 --> 00:55:18,720
+pretty good.
+
+1638
+00:55:17,119 --> 00:55:20,000
+>> You've seen it. Okay. It's like a
+
+1639
+00:55:18,719 --> 00:55:21,519
+romcom.
+
+1640
+00:55:20,000 --> 00:55:23,119
+>> But I think like that's how I've like
+
+1641
+00:55:21,519 --> 00:55:25,039
+looked at my whole career so far and I
+
+1642
+00:55:23,119 --> 00:55:27,200
+think how I'll continue to and actually
+
+1643
+00:55:25,039 --> 00:55:28,880
+like it's it's fun because even with
+
+1644
+00:55:27,199 --> 00:55:30,960
+like using these AI tools, I think
+
+1645
+00:55:28,880 --> 00:55:33,280
+that's like another thing that I Yeah.
+
+1646
+00:55:30,960 --> 00:55:35,119
+>> So much serendipity with AI. Final
+
+1647
+00:55:33,280 --> 00:55:36,800
+question. One of your colleagues told me
+
+1648
+00:55:35,119 --> 00:55:38,800
+another fun fact about you that you're a
+
+1649
+00:55:36,800 --> 00:55:39,359
+trained classical Indian dancer.
+
+1650
+00:55:38,800 --> 00:55:41,359
+>> Damn.
+
+1651
+00:55:39,358 --> 00:55:44,239
+>> And you've directed cultural festivals
+
+1652
+00:55:41,358 --> 00:55:45,598
+for 10,000 plus people.
+
+1653
+00:55:44,239 --> 00:55:47,199
+>> And I don't know how he knows that, but
+
+1654
+00:55:45,599 --> 00:55:50,160
+yeah, I probably told him that.
+
+1655
+00:55:47,199 --> 00:55:52,480
+>> Okay. And this person said that they may
+
+1656
+00:55:50,159 --> 00:55:54,639
+explain how you stay so calm amidst the
+
+1657
+00:55:52,480 --> 00:55:55,760
+chaos of frontier model development. Uh
+
+1658
+00:55:54,639 --> 00:55:58,000
+I don't know, maybe share some about
+
+1659
+00:55:55,760 --> 00:55:58,480
+this dance uh this dance part of your
+
+1660
+00:55:58,000 --> 00:56:00,159
+life.
+
+1661
+00:55:58,480 --> 00:56:02,798
+>> Yeah, I mean I love dance. I think it's
+
+1662
+00:56:00,159 --> 00:56:04,318
+one of those rare moments where you
+
+1663
+00:56:02,798 --> 00:56:05,759
+really can't think about anything else.
+
+1664
+00:56:04,318 --> 00:56:08,000
+You have to focus on the movement and
+
+1665
+00:56:05,760 --> 00:56:09,839
+your and the music. And so for me, it's
+
+1666
+00:56:08,000 --> 00:56:13,280
+an opportunity for my brain to actually
+
+1667
+00:56:09,838 --> 00:56:15,920
+just have a different direction of
+
+1668
+00:56:13,280 --> 00:56:18,319
+travel for the for a period of time. Um,
+
+1669
+00:56:15,920 --> 00:56:21,119
+and so I love it. And I think for me
+
+1670
+00:56:18,318 --> 00:56:22,719
+also it is a cultural connection point.
+
+1671
+00:56:21,119 --> 00:56:25,280
+Um, dance is how I've met some of my
+
+1672
+00:56:22,719 --> 00:56:26,879
+best friends. Uh, it's how I continue to
+
+1673
+00:56:25,280 --> 00:56:29,280
+engage socially with so many of my
+
+1674
+00:56:26,880 --> 00:56:31,119
+friends. I plan this festival. I've
+
+1675
+00:56:29,280 --> 00:56:32,960
+planned it for years uh in Portland,
+
+1676
+00:56:31,119 --> 00:56:34,400
+Oregon, which is where I'm from.
+
+1677
+00:56:32,960 --> 00:56:38,559
+>> Uh it's called the India Cultural
+
+1678
+00:56:34,400 --> 00:56:40,240
+Festival. Um India Festival, we uh it
+
+1679
+00:56:38,559 --> 00:56:41,920
+happens every August. And in fact, this
+
+1680
+00:56:40,239 --> 00:56:43,519
+was the first year I did not participate
+
+1681
+00:56:41,920 --> 00:56:46,798
+in the festival because I have a
+
+1682
+00:56:43,519 --> 00:56:49,039
+seven-month-old son. Uh so, thank you.
+
+1683
+00:56:46,798 --> 00:56:51,599
+So, it was a little bit more distracted
+
+1684
+00:56:49,039 --> 00:56:53,358
+this year than normal, but it's for
+
+1685
+00:56:51,599 --> 00:56:56,079
+since I I've been performing at that
+
+1686
+00:56:53,358 --> 00:56:58,318
+festival since I was three. um and then
+
+1687
+00:56:56,079 --> 00:57:00,079
+organizing it and it's just been a big
+
+1688
+00:56:58,318 --> 00:57:02,079
+part of my life of you know how do you
+
+1689
+00:57:00,079 --> 00:57:02,720
+bring dance and culture and community
+
+1690
+00:57:02,079 --> 00:57:04,880
+together?
+
+1691
+00:57:02,719 --> 00:57:06,480
+>> Tulsa, you're so full of fun facts that
+
+1692
+00:57:04,880 --> 00:57:07,599
+I feel like there's much more I don't
+
+1693
+00:57:06,480 --> 00:57:09,599
+even know that
+
+1694
+00:57:07,599 --> 00:57:11,200
+>> I'm here for the fun facts.
+
+1695
+00:57:09,599 --> 00:57:12,880
+>> Uh final question. How can listeners be
+
+1696
+00:57:11,199 --> 00:57:14,399
+useful to you?
+
+1697
+00:57:12,880 --> 00:57:16,720
+>> Um
+
+1698
+00:57:14,400 --> 00:57:21,760
+wow. Uh great question. I mean a use
+
+1699
+00:57:16,719 --> 00:57:23,279
+Gemini uh and use Argon um but also use
+
+1700
+00:57:21,760 --> 00:57:24,880
+use our smattering of products. You
+
+1701
+00:57:23,280 --> 00:57:27,760
+know, actually I was talking about audio
+
+1702
+00:57:24,880 --> 00:57:30,160
+just now. If you are a pixel user on
+
+1703
+00:57:27,760 --> 00:57:32,319
+Gboard, like try using our rambler
+
+1704
+00:57:30,159 --> 00:57:35,358
+feature. It's awesome. You know, typing
+
+1705
+00:57:32,318 --> 00:57:38,079
+on the phone is great. If you are um
+
+1706
+00:57:35,358 --> 00:57:40,400
+using uh texttospech models, if you're
+
+1707
+00:57:38,079 --> 00:57:43,039
+using dialogue, if you're using our omni
+
+1708
+00:57:40,400 --> 00:57:45,599
+models, so so try them. Give us our your
+
+1709
+00:57:43,039 --> 00:57:46,960
+feedback, right? Um we're constantly
+
+1710
+00:57:45,599 --> 00:57:49,920
+looking for it. whether you're giving
+
+1711
+00:57:46,960 --> 00:57:52,000
+that feedback uh via a company that you
+
+1712
+00:57:49,920 --> 00:57:53,599
+are you know sharing feedback via why
+
+1713
+00:57:52,000 --> 00:57:56,318
+whether it's you're sending us you know
+
+1714
+00:57:53,599 --> 00:57:59,280
+a DM um whether you're posting it
+
+1715
+00:57:56,318 --> 00:58:01,119
+publicly I think we want more people uh
+
+1716
+00:57:59,280 --> 00:58:03,280
+giving us giving us the right feedback
+
+1717
+00:58:01,119 --> 00:58:04,640
+>> uh Tulsi that was awesome you're awesome
+
+1718
+00:58:03,280 --> 00:58:06,000
+thank you so much for being here
+
+1719
+00:58:04,639 --> 00:58:06,879
+>> no thank you for having me this was
+
+1720
+00:58:06,000 --> 00:58:10,079
+great
+
+1721
+00:58:06,880 --> 00:58:11,760
+>> it was my pleasure bye everyone thank
+
+1722
+00:58:10,079 --> 00:58:13,440
+you so much for listening if you found
+
+1723
+00:58:11,760 --> 00:58:16,160
+this valuable you can subscribe to the
+
+1724
+00:58:13,440 --> 00:58:18,400
+show on Apple Podcasts Spotify or your
+
+1725
+00:58:16,159 --> 00:58:20,480
+favorite podcast app. Also, please
+
+1726
+00:58:18,400 --> 00:58:22,240
+consider giving us a rating or leaving a
+
+1727
+00:58:20,480 --> 00:58:24,400
+review as that really helps other
+
+1728
+00:58:22,239 --> 00:58:26,399
+listeners find the podcast. You can find
+
+1729
+00:58:24,400 --> 00:58:29,358
+all past episodes or learn more about
+
+1730
+00:58:26,400 --> 00:58:33,079
+the show at lennispodcast.com.
+
+1731
+00:58:29,358 --> 00:58:33,078
+See you in the next episode.
