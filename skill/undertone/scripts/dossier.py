@@ -12,6 +12,7 @@ page changes only when its own subject gets a new brief; calls already past are 
 """
 import datetime as dt
 import os
+import re
 import sqlite3
 import sys
 from collections import defaultdict
@@ -136,6 +137,13 @@ def ahead(db, where, args, now, esc):
     return "".join(f'<li data-due="{r["due_date"]}"><span class="by">{esc(r["by_when"])}</span><div>{esc(r["claim"])}'
                    + (f' <i>If {esc(r["condition"].removeprefix("if ").rstrip("."))}.</i>' if r["condition"] else "")
                    + f'<small>{esc(r["who"])}, <a href="{esc(link(r))}">{esc(r["date"])}</a></small></div></li>' for r in rows)
+
+
+def says(text, name, listed):
+    """Does a quote say this name? Whole words only ("exciting" is not Citi). Captions drop capitals, so a
+    lowercase match counts only when the brief lists the company ("nowhere near" is not NEAR)."""
+    hits = re.findall(rf"(?<!\w){re.escape(name)}s?(?!\w)", text, re.I)
+    return any(listed or h[0] == name[0] for h in hits)
 
 
 def quotes(db, where, args, esc):
@@ -279,7 +287,9 @@ def page(db, arg):
             rows = load(db, "m.entity_key = ?", args)
             claim_w = "c.claim_id IN (SELECT claim_id FROM claim_entities WHERE entity_key = ?)"
             # quotes that say the name, not every quote from a theme that lists it
-            quote_w = "' ' || lower(q.q) || ' ' LIKE '%' || lower(?) || '%'"
+            db.create_function("says", 3, says)
+            quote_w = ("says(q.q, ?, ? OR EXISTS (SELECT 1 FROM mentions m WHERE m.brief_id = q.brief_id "
+                       "AND m.entity_key = ?))")
             thread_w = ("(t.brief_id, t.theme_id) IN (SELECT brief_id, theme_id FROM mentions WHERE entity_key = ? "
                         "AND stance_norm != 'CASUAL MENTION')")
             n, now = db.execute("""SELECT COUNT(DISTINCT brief_id), MAX(date) FROM mentions
@@ -308,7 +318,7 @@ def page(db, arg):
     nx = ahead(db, claim_w, args, now, esc)
     if nx:
         secs.append(("From the newest briefs, by deadline", "Calls with a date ahead", dl(nx, "next")))
-    qs = quotes(db, quote_w, (title,) if kind == "Company" else args, esc)
+    qs = quotes(db, quote_w, (title, name["kind"] == "commodity", key) if kind == "Company" else args, esc)
     if qs:
         secs.append(("Play opens the video at that second", "In their words", dl(qs)))
     t = ties(db, key, esc) if kind == "Company" else ""
@@ -411,6 +421,11 @@ def _selftest():
     a, b = change(pts[:3])
     assert (a["date"], b["date"]) == ("2026-01-01", "2026-02-01"), "the change, not the latest repeat"
     assert change(pts[:1]) is None
+    for text, name, listed, want in [
+            ("highly volatile options are exciting", "Citi", True, False), ("Citi's traders", "Citi", False, True),
+            ("nowhere near the final product", "NEAR", False, False), ("I work at anthropic", "Anthropic", True, True),
+            ("Anthropics models", "Anthropic", False, True), ("own some gold", "Gold", True, True)]:
+        assert says(text, name, listed) == want, (text, name)
     print("dossier selftest ok")
 
 
