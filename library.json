@@ -22,7 +22,7 @@
      "key": "bitcoin",
      "ticker": "BTC",
      "display": "Bitcoin",
-     "stance": "BUYING-ADDING",
+     "stance": "POSITIVE VIEW",
      "conviction": "High",
      "horizon": "2027",
      "color": "green"
@@ -58,16 +58,16 @@
      "key": "smh",
      "ticker": null,
      "display": "SMH",
-     "stance": "CASUAL MENTION",
-     "conviction": "None",
-     "horizon": "first 13 weeks",
-     "color": "amber"
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "first 13 weeks after a low",
+     "color": "green"
     },
     {
      "key": "bitcoin",
      "ticker": "BTC",
      "display": "Bitcoin",
-     "stance": "BUYING-ADDING",
+     "stance": "POSITIVE VIEW",
      "conviction": "High",
      "horizon": "2027",
      "color": "green"
