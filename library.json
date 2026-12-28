@@ -2,6 +2,78 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "peter-yang_2026-12-27_personal-agents-clearly-explained-for-2027-grok-bot-muse-dots-duet-instinct-josh-elman.html",
+   "title": "Personal Agents, Clearly Explained for 2027: Grok Bot, Muse, Dots, Duet, Instinct | Josh Elman",
+   "channel": "Peter Yang",
+   "date": "2026-12-27",
+   "speakers": "Josh Elman (a16z, ex-Apple Siri), Peter Yang",
+   "thread_line": "5 threads · Instinct, Muse, Grok Bot and Town personal agents · a $30B Instinct round · Apple's Siri AI reset · agent trust · AI games",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "consumer",
+    "dev-workflow",
+    "finance",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "instinct-ai",
+     "ticker": null,
+     "display": "Instinct",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "town",
+     "ticker": null,
+     "display": "Town",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "instinct-ai",
+     "ticker": null,
+     "display": "Instinct",
+     "stance": "UNCERTAIN",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "george-buhnici_2026-12-26_ce-ne-asteapta-in-2027-ai-la-munca-taxiuri-autonome-si-pretul-energiei-curiosity-358.html",
    "title": "Ce ne așteaptă în 2027? AI la muncă, taxiuri autonome și prețul energiei #CURIOSITY 358",
    "channel": "George Buhnici",

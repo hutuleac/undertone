@@ -1,0 +1,2391 @@
+1
+00:00:00,000 --> 00:00:05,679
+If agents become that new front door, that is a multiple trillions of dollars of value, in my opinion.
+
+2
+00:00:05,679 --> 00:00:08,400
+They're all competing to be that first moment of intent.
+
+3
+00:00:08,400 --> 00:00:10,960
+It's kind of like an employee, right? You kind of build trust over time.
+
+4
+00:00:10,960 --> 00:00:14,960
+It's easy to lose trust very quickly. You do something bad or really bad,
+
+5
+00:00:14,960 --> 00:00:19,679
+trust can be gone overnight. If we all just sit at home talking to our agents, that's very dystopian.
+
+6
+00:00:19,679 --> 00:00:21,600
+Personally, which one is your favorite? I'm just curious.
+
+7
+00:00:24,719 --> 00:00:27,839
+Hey, everyone. Today, my guest is the one and only Josh Elman from
+
+8
+00:00:27,839 --> 00:00:32,000
+a16z. Josh has been investing in some of the best consumer companies out there,
+
+9
+00:00:32,000 --> 00:00:36,560
+like Musical.ly, that turn your TikTok, Discord, and so on. And he also previously worked on Siri
+
+10
+00:00:36,560 --> 00:00:41,440
+at Apple. So really excited to have a deep dive with him on the personal agent space and who he
+
+11
+00:00:41,439 --> 00:00:44,799
+thinks will actually win. Welcome, Josh. Thanks, Peter, for having me.
+
+12
+00:00:44,799 --> 00:00:49,280
+All right, man. So you and your partner, Anish, shared a slide. Let me share it right here so we
+
+13
+00:00:49,280 --> 00:00:53,520
+can all see it. Okay, so this is the slide. And maybe you can kind of walk us through the slide
+
+14
+00:00:53,520 --> 00:00:55,760
+and how you guys think about the personal agent space.
+
+15
+00:00:55,759 --> 00:01:00,159
+Yeah. I mean, look, I think we've been in this world for many years now, starting with Google
+
+16
+00:01:00,159 --> 00:01:04,399
+and search. Google was like the most open-ended text box in the world. And you type something in,
+
+17
+00:01:04,400 --> 00:01:09,440
+it would give you all the web pages that might actually help you with whatever you typed in and
+
+18
+00:01:09,439 --> 00:01:14,079
+take you on these journeys. And ChatGPT came out a few years ago and was like, you can not just
+
+19
+00:01:14,079 --> 00:01:18,640
+type in a few keywords to try to find a bunch of web pages, but actually have a whole conversation
+
+20
+00:01:18,640 --> 00:01:23,040
+and go back and forth and get this incredible information, brainstorming and everything else.
+
+21
+00:01:23,040 --> 00:01:26,640
+But still, you're like, how do I actually get something done? And that was always on you.
+
+22
+00:01:26,640 --> 00:01:31,280
+And what's been amazing with this wave of agents in the past year is you type something in,
+
+23
+00:01:31,280 --> 00:01:34,960
+you type in what you need or what you want done. And all of a sudden the agent is like,
+
+24
+00:01:34,959 --> 00:01:38,079
+I got it. I have enough context on you because you've probably given it your email or your
+
+25
+00:01:38,079 --> 00:01:42,560
+calendar or something else. You've given it maybe a credit card or other tools. It's like, hey,
+
+26
+00:01:42,560 --> 00:01:46,480
+if you're shopping for something, here's a couple of options. Which would you like to buy? Or you
+
+27
+00:01:46,480 --> 00:01:50,320
+want to get tickets for a flight? It can like show you the options and then just say a great,
+
+28
+00:01:50,319 --> 00:01:55,199
+done, buy it. And you can go all the way from that idea you're typing into this open-ended text box
+
+29
+00:01:55,200 --> 00:01:59,680
+into actually getting something done. And so we've seen this massive wave in the past year,
+
+30
+00:01:59,680 --> 00:02:05,200
+now that the capabilities are there both between browser use, better models that they've been
+
+31
+00:02:05,200 --> 00:02:10,400
+exploding both for work and for home. And so we kind of tried to put together here with sort of
+
+32
+00:02:10,400 --> 00:02:14,960
+just one framework of like, how are we thinking about these different categories? And there's
+
+33
+00:02:14,960 --> 00:02:19,760
+really been three big buckets. One have been the consumer categories that really help people with
+
+34
+00:02:19,759 --> 00:02:25,120
+their lives, whether that's Instinct and Muse is a couple of the bigger players now. They want you
+
+35
+00:02:25,120 --> 00:02:29,520
+to have this ongoing relationship. And they've been like the simplest UI possible, almost down
+
+36
+00:02:29,520 --> 00:02:34,480
+to like one back and forth text thread. But what's really cool is it can actually go and finish those
+
+37
+00:02:34,479 --> 00:02:39,359
+jobs for you, the shopping, booking something, making a reservation, et cetera, as long as the
+
+38
+00:02:39,360 --> 00:02:42,960
+websites allow them to actually navigate, which has been a different thing we could talk about.
+
+39
+00:02:42,960 --> 00:02:48,159
+Separately, we've been looking a lot at more of the work or the productivity category. Those are
+
+40
+00:02:48,159 --> 00:02:52,960
+things like Grok Bots or Town. And what those really do is help you create this incredible team
+
+41
+00:02:52,960 --> 00:02:56,960
+of agents and you kind of create separate identities for the different things you want
+
+42
+00:02:56,960 --> 00:03:01,439
+to get done. But things like Town, you can collaborate with your coworkers and share agents
+
+43
+00:03:01,439 --> 00:03:05,199
+and get things done. And so we think of that more like, it's not really for like the individual
+
+44
+00:03:05,199 --> 00:03:08,879
+person just to get stuff in their life, but more for like a chief of staff for like all the things
+
+45
+00:03:08,879 --> 00:03:14,240
+you might be doing. And you have to be pretty thoughtful and organized to be able to do this
+
+46
+00:03:14,240 --> 00:03:18,159
+for your life. I found it's like why Instinct and Muse really, I think are great for that personal
+
+47
+00:03:18,159 --> 00:03:22,240
+stuff. But what's amazing with Grok Bots and Town is they coordinate all this recurring work. And
+
+48
+00:03:22,240 --> 00:03:26,080
+you basically can say, hey, every day, give me your report on this or ahead of every meeting,
+
+49
+00:03:26,080 --> 00:03:30,400
+give me the dossier I need to know, or at the end of the day, capture any followups from granola
+
+50
+00:03:30,400 --> 00:03:34,240
+meetings that I've recorded or emails or things that I've actually sent people to do and make sure
+
+51
+00:03:34,240 --> 00:03:38,159
+those are on my to-do list or every day, go through the top two things on my to-do list and see if you
+
+52
+00:03:38,159 --> 00:03:42,159
+can help me get those done. You can really break those up into different areas. And then we're
+
+53
+00:03:42,159 --> 00:03:46,639
+seeing this new innovation coming back from the biggest labs, you know, OpenAI and ChatGPT, which
+
+54
+00:03:46,639 --> 00:03:50,559
+is, you know, how do they take these, the interfaces they've been building and build things like Dots
+
+55
+00:03:50,560 --> 00:03:55,680
+and Duet that really become this kind of next level workspace for everything I'm doing, the
+
+56
+00:03:55,680 --> 00:04:00,400
+projects I might already be doing in Codex or Claude Code, and then help me get all these things
+
+57
+00:04:00,400 --> 00:04:06,879
+done across my life. And I find those to be even this other level of both power and complexity and
+
+58
+00:04:06,879 --> 00:04:10,319
+how they fit into everything else you're doing to kind of try to balance, you know, how much do you
+
+59
+00:04:10,319 --> 00:04:13,919
+want them just to take care of for you and just get things done, understanding, "Hey, you said
+
+60
+00:04:13,919 --> 00:04:18,240
+this thing yesterday. I just took care of it for you," versus having sort of more oversight and
+
+61
+00:04:18,240 --> 00:04:23,439
+control. So basically it's kind of like from the simplest to the most complex from a user experience
+
+62
+00:04:23,439 --> 00:04:27,759
+point of view, right? That's right. And also I think some shift from personal to like really work
+
+63
+00:04:27,759 --> 00:04:32,319
+in productivity situations. Got it. And what is the strategic question? Like who owns the customer's
+
+64
+00:04:32,319 --> 00:04:36,800
+intent? Like what does that mean? You know, I think at the end of the day, which from a user
+
+65
+00:04:36,800 --> 00:04:41,280
+perspective, where are you most expressing the things you want done in the world? That's where
+
+66
+00:04:41,279 --> 00:04:45,439
+the value starts. For so many years on the internet, that was Google. And Google has become
+
+67
+00:04:45,439 --> 00:04:50,160
+this single place where when we have some moment of intent, we go to Google and we start that journey.
+
+68
+00:04:50,160 --> 00:04:53,760
+And that's why they've commanded so much power over making sure your pages are ranked and
+
+69
+00:04:53,759 --> 00:04:58,560
+discoverable and available there. And as Google has built some features like flights or other
+
+70
+00:04:58,560 --> 00:05:03,360
+things kind of natively in there, whether that has massive power to shift the ecosystem. And for the
+
+71
+00:05:03,360 --> 00:05:08,240
+first time now we're seeing that shift of what is the first open-ended text box you go to, to be all
+
+72
+00:05:08,240 --> 00:05:12,879
+these different products. And each one of these products wants to be that first place you go own
+
+73
+00:05:12,879 --> 00:05:19,040
+your intent. Whenever you have a need or a journey, whether you express it in an email and Claude Duet
+
+74
+00:05:19,040 --> 00:05:23,520
+picks that up and was like, I could take care of that for you. Or whether you go to, you know,
+
+75
+00:05:23,519 --> 00:05:28,000
+Apple messages and you text your instinct to get something done, or you open up the Muse app to do
+
+76
+00:05:28,000 --> 00:05:33,680
+it. They're all competing to be that first moment of intent. Got it. This episode is brought to you
+
+77
+00:05:33,680 --> 00:05:40,879
+by Riverside. I record all my podcasts in Riverside and they just launched four AI agents to help with
+
+78
+00:05:40,879 --> 00:05:46,079
+video production from start to finish. You can direct them to prep questions for your guests,
+
+79
+00:05:46,079 --> 00:05:51,519
+tighten the edit, pull out clips, and get your posts ready to publish on social media,
+
+80
+00:05:51,519 --> 00:05:56,959
+all without leaving the platform. Each agent has its own specialty and the more you use them,
+
+81
+00:05:56,959 --> 00:06:01,359
+the more they remember how you'd like to get things done. You still get the final say on what
+
+82
+00:06:01,360 --> 00:06:08,240
+goes out. Try all four agents using the link in the description and my code, Peter Yang, to get
+
+83
+00:06:08,240 --> 00:06:13,120
+one month free. Now back to our episode. Yeah. So this is obviously like a massive opportunity,
+
+84
+00:06:13,120 --> 00:06:17,360
+right? So that's probably why there's like so many players in this space. I think you
+
+85
+00:06:17,360 --> 00:06:20,960
+interviewed the guy who made this thing. I was looking at this. Yes. Like David Pawlan. Yeah.
+
+86
+00:06:20,959 --> 00:06:24,959
+He's great. Yeah. There is like, we talked about a few, but there's, if I scroll down here, there's
+
+87
+00:06:24,959 --> 00:06:29,839
+like maybe 50 of them. I don't know. I've heard other numbers in the, like, we're in like the
+
+88
+00:06:29,839 --> 00:06:34,639
+hundreds now. Somebody was showing me yesterday, they were going through their Instagram stories
+
+89
+00:06:34,639 --> 00:06:39,199
+and somehow Instagram has figured out that they absolutely love agents. And they were literally
+
+90
+00:06:39,199 --> 00:06:43,519
+seeing an agent ad between like every three stories. And it was a different agent every
+
+91
+00:06:43,519 --> 00:06:46,799
+time. And it was offering a different thing. You know, I can help you save money. I can help you
+
+92
+00:06:46,800 --> 00:06:52,079
+book travel. I can help you, you know, work through, you know, getting the best reservations.
+
+93
+00:06:52,079 --> 00:06:55,839
+It's kind of amazing to see all these different ads. And that's pretty insane. Like personally,
+
+94
+00:06:55,839 --> 00:07:00,239
+like wait, which one is your favorite? I'm just curious. You know, I personally have been using
+
+95
+00:07:00,240 --> 00:07:05,840
+town a lot for work. So what's been really cool is we've got town set up and it knows kind of my
+
+96
+00:07:05,839 --> 00:07:09,359
+patterns are a little bit different than like when I was working at a company, I'm meeting a lot of
+
+97
+00:07:09,360 --> 00:07:14,160
+different people every time. And so it knows to help me prepare a little dossier on the person
+
+98
+00:07:14,160 --> 00:07:17,920
+that I'm meeting at the end of the day, it gives me a little wrap up and a chance to kind of follow
+
+99
+00:07:17,920 --> 00:07:22,480
+up with action items. And so my town is really, my townie is really in my loop just to like help
+
+100
+00:07:22,480 --> 00:07:26,319
+me get through my day and understand it. It gives me, you know, Hey, at the end of the week, here's
+
+101
+00:07:26,319 --> 00:07:29,519
+a couple of people you might want to reconnect with. So I've been kind of coming up with these
+
+102
+00:07:29,519 --> 00:07:34,319
+use cases that I can give Town and have it do that for me. And that's been incredibly impactful
+
+103
+00:07:34,319 --> 00:07:38,800
+for work on the personal side. You have to admit I'm still going back and forth between lots of
+
+104
+00:07:38,800 --> 00:07:43,920
+different things. I just keep trying different ones. I use Muse when I'm trying to book like
+
+105
+00:07:43,920 --> 00:07:48,160
+theater tickets. That's been a good partner for me in that, which I don't do that often, but I've
+
+106
+00:07:48,160 --> 00:07:53,120
+done that a few times already. I use instinct sometimes to help me kind of plan a trip and get
+
+107
+00:07:53,120 --> 00:07:57,120
+a restaurant reservation. They got this new deal with open table, but I've just been kind of going
+
+108
+00:07:57,120 --> 00:08:02,000
+back and forth. None have kind of become the, my single go-to yet. I have a couple in testing that
+
+109
+00:08:02,000 --> 00:08:06,560
+I realized like there's one called quest. I really like that is more proactive. It hasn't launched
+
+110
+00:08:06,560 --> 00:08:10,480
+quite yet. It might launch by the time this podcast is out and it kind of gives me sort of,
+
+111
+00:08:10,480 --> 00:08:14,160
+it understands me and some of my goals around sort of learning about what's going on in the
+
+112
+00:08:14,160 --> 00:08:18,560
+consumer market, trying to go out to more shows. And so every day it's kind of giving
+
+113
+00:08:18,560 --> 00:08:23,040
+me some updates on stuff that it's discovering for me that I really like. And it's very personal
+
+114
+00:08:23,040 --> 00:08:26,960
+and it really, it also like follows my Twitter and it comments to me on ways that could have framed
+
+115
+00:08:26,959 --> 00:08:30,959
+by Twitter, a tweet better, or could reply to certain people who are actually doing it.
+
+116
+00:08:30,959 --> 00:08:35,439
+And so it kind of is like this good advisor in my life, but it doesn't really take action for me. It
+
+117
+00:08:35,440 --> 00:08:39,040
+actually is, you know, lets me delegate to other things to take action. I think it's like pro
+
+118
+00:08:39,039 --> 00:08:44,000
+activity. Like you want it to be proactive, but like not too proactive. Yeah. Right. I think Anish
+
+119
+00:08:44,000 --> 00:08:48,399
+gave an example of, I don't know if it's Instinct or a similar app that basically like try to log into
+
+120
+00:08:48,399 --> 00:08:51,679
+a website for him and it couldn't find the password. So it just reset the password for him.
+
+121
+00:08:52,879 --> 00:08:56,399
+That's less about proactive. And that's about how aggressive these are to get the job done.
+
+122
+00:08:56,399 --> 00:09:00,240
+That's true. Yeah. If I want to get a reservation at a fancy restaurant and it's like,
+
+123
+00:09:00,240 --> 00:09:04,720
+I have your credit card and it turns out I can buy one secondhand for a thousand dollars and it just
+
+124
+00:09:04,720 --> 00:09:09,519
+does that like, Whoa, did I actually authorize it to spend that amount of money for me? You're not
+
+125
+00:09:09,519 --> 00:09:13,360
+sure. Or I couldn't get to the website, but I have your email. So I'll reset the password and then
+
+126
+00:09:13,360 --> 00:09:17,519
+just be able to go there. But that's on aggression to get something done versus how much it checks in
+
+127
+00:09:17,519 --> 00:09:21,279
+with you. You know, and I think these are things we have to learn as humans and as agents, what are
+
+128
+00:09:21,279 --> 00:09:25,759
+the norms? When do I check in? But that's very different than proactivity, which is, Hey, how
+
+129
+00:09:25,759 --> 00:09:29,360
+much is it like, Hey, I want to share with you something that's interesting in the world that
+
+130
+00:09:29,360 --> 00:09:33,919
+you might care about versus, Hey, you kind of said you want to buy this thing a few weeks ago. Now's
+
+131
+00:09:33,919 --> 00:09:38,719
+the time. Do you want me to go buy it? And I'm like, slow your roll. Okay. Yeah. So just like
+
+132
+00:09:38,720 --> 00:09:43,519
+proactivity and how relentless they are in kind of a chat task. Yeah. My personal favorite and I've
+
+133
+00:09:43,519 --> 00:09:48,079
+made a secret on this is Grok Bot, because I feel like, you know, we all be using ChatGPT and cloud
+
+134
+00:09:48,080 --> 00:09:52,160
+and we'd be using all these chat threads. Right. And I feel like employees and bots are next layer
+
+135
+00:09:52,159 --> 00:09:56,159
+up where I can like assign tasks to the, to the bot or to the employee, and then they can figure
+
+136
+00:09:56,159 --> 00:10:00,559
+it out how to do it. And then give me updates. So it's like easier for me to Grok, like, how do you
+
+137
+00:10:00,559 --> 00:10:04,639
+use it? Then like, like I should talk chat threats, you know? Well, I think what's powerful with that
+
+138
+00:10:04,639 --> 00:10:09,039
+is we are humans and we're very good at compartmentalizing information and context from
+
+139
+00:10:09,039 --> 00:10:12,559
+person to person to person. We're actually pretty good at remembering what conversations we've had
+
+140
+00:10:12,559 --> 00:10:17,359
+with the specific person in the past, what kinds of things we've asked them to do. And so when these
+
+141
+00:10:17,360 --> 00:10:22,399
+agents allow them to kind of be these more discreet types that you can kind of have this specific
+
+142
+00:10:22,399 --> 00:10:27,120
+specialty and specific intent, it actually maps to how we treat ourselves as humans very well.
+
+143
+00:10:27,120 --> 00:10:30,480
+The other piece that we haven't talked about yet is kind of UI. You know, so much of these are just
+
+144
+00:10:30,480 --> 00:10:34,159
+like chat threads, back and forth text. And I'm finding the ones that now start to present more
+
+145
+00:10:34,159 --> 00:10:38,959
+dynamic UI actually to get a lot more interesting. One that I've been playing with a lot is Wabi.
+
+146
+00:10:38,960 --> 00:10:43,040
+I don't know if you've tried Wabi yet. It does sort of, it isn't multiple agents,
+
+147
+00:10:43,039 --> 00:10:46,639
+but it actually takes my life and splits it into multiple threads. So it has one for my family,
+
+148
+00:10:46,639 --> 00:10:54,000
+one for my theater interests, one for some of my, um, like books and TV shows that I want to watch.
+
+149
+00:10:54,000 --> 00:10:58,480
+And then what actually does is creates UI elements for each of these that are really useful. So I've
+
+150
+00:10:58,480 --> 00:11:03,440
+got like all the books and TV shows I want to watch in one of these widget cards. That is
+
+151
+00:11:03,440 --> 00:11:07,280
+actually a great list for me. You know, we're actually planning a trip and it took the trip
+
+152
+00:11:07,279 --> 00:11:11,919
+and it made it a nice visual itinerary just from what started as a discussion and giving
+
+153
+00:11:11,919 --> 00:11:18,159
+it details about the trip. So it's going from just chat threads to this UI and organization.
+
+154
+00:11:18,159 --> 00:11:23,919
+As I said, like harboring a whole itinerary in one place that's visual that I can explore and share
+
+155
+00:11:23,919 --> 00:11:27,519
+my daughter even wanted a countdown clock for some of the big events and things she's going
+
+156
+00:11:27,519 --> 00:11:31,759
+to this fall. And so it actually made a little fun countdown clock widget that, um, you know,
+
+157
+00:11:31,759 --> 00:11:36,000
+kind of now every day shows how many days are left until the next big event. And so this kind of idea
+
+158
+00:11:36,000 --> 00:11:40,559
+of dynamic UI, I think is going to be really, really interesting and emergent from our agents
+
+159
+00:11:40,559 --> 00:11:45,919
+too. Yeah. I remember, um, Wabi started with that you can build your personal apps and you can build
+
+160
+00:11:45,919 --> 00:11:48,879
+your personal apps, but I don't think people are sitting around like wondering what personal apps
+
+161
+00:11:48,879 --> 00:11:52,320
+they can build, but it sounds like the latest iteration is just like whatever task I have,
+
+162
+00:11:52,320 --> 00:11:56,000
+it just kind of builds an app for me. Like I want to get a task and I just thought that's it for me.
+
+163
+00:11:56,000 --> 00:11:59,679
+Right. That's a good way to think about it is you get this sort of mini app, this experience,
+
+164
+00:11:59,679 --> 00:12:04,319
+this actual visual experience. It isn't just conversational around whatever this task and
+
+165
+00:12:04,320 --> 00:12:07,680
+this thing that's going on in your life. And I find that to be really, really powerful.
+
+166
+00:12:07,679 --> 00:12:12,719
+And then you can talk to the app. So like, what's cool with this, I told you I have my TV and, um,
+
+167
+00:12:12,720 --> 00:12:17,759
+you know, books and, and movies that I want to watch. And then it's actually a very visual list.
+
+168
+00:12:17,759 --> 00:12:21,360
+So I can go and organize and see what channel it's on and scroll up and down to see what I
+
+169
+00:12:21,360 --> 00:12:25,360
+want to watch next, if I'm inspired, but I can also just text it. I can be like, Hey,
+
+170
+00:12:25,360 --> 00:12:29,200
+I heard there's a new John Grisham book. I want to read that, throw that on my list. I was like, Hey,
+
+171
+00:12:29,200 --> 00:12:34,240
+my friend lent me dungeon crawler, Carl. I loved it. I want to read all the other books in the
+
+172
+00:12:34,240 --> 00:12:39,279
+series, add those to my list and just by texting it, it now adds them. And then sometimes I'm like,
+
+173
+00:12:39,279 --> 00:12:43,839
+what's a really good TV show that I want to watch that will be kind of funny. Cause we want to laugh
+
+174
+00:12:43,840 --> 00:12:48,720
+and it'll actually go through my list and give me that answer. So being able to both have this data
+
+175
+00:12:48,720 --> 00:12:53,360
+in a nice visual format, but also be able to chat with it is really different. And then also
+
+176
+00:12:53,360 --> 00:12:57,600
+to have that and kind of one thread about that, that isn't mixed with all the other stuff I have
+
+177
+00:12:57,600 --> 00:13:01,519
+going on in my life. Yeah. That's pretty cool. Okay. I wasn't sure just later, but let me show
+
+178
+00:13:01,519 --> 00:13:06,399
+it to now. So yeah, I have something very similar in my Grok Bot. I have a taste profile. Unfortunately,
+
+179
+00:13:06,399 --> 00:13:10,879
+it's not as fancy as a Wabi app. It's basically like a document. I'm really excited to see what
+
+180
+00:13:10,879 --> 00:13:18,000
+you've got going on. Okay. So how I built this was I download all my IMDb ratings. Right. And like,
+
+181
+00:13:18,000 --> 00:13:21,759
+I had like Claude or something analyze everything and be like, what does Peter actually like?
+
+182
+00:13:21,759 --> 00:13:26,000
+So what Peter like strong characters, narrative, momentum, clear stakes, blah, blah, blah.
+
+183
+00:13:26,000 --> 00:13:33,600
+And then yeah. So it has my ratings for books. Oh, cool. And then it has my ratings for movies,
+
+184
+00:13:33,600 --> 00:13:37,519
+like all my 10 out of 10 movies. Even more organized than me to actually rate stuff,
+
+185
+00:13:37,519 --> 00:13:40,720
+but this is really cool. Yeah. So after I watched the thing, I just tell Grok Bot, Hey,
+
+186
+00:13:40,720 --> 00:13:44,480
+I feel like this one's like seven out of 10. Like for example, I rated last Jedi one out of 10
+
+187
+00:13:44,480 --> 00:13:51,920
+because, Oh, cause I really didn't like it. So, but based on this, it basically sends me
+
+188
+00:13:51,919 --> 00:13:55,279
+recommendations. It's like, you know, this is what you should think about watching.
+
+189
+00:13:55,840 --> 00:13:59,200
+It's great every week. Oh, but, but I think I can be inspired by you. I think I can make that
+
+190
+00:13:59,200 --> 00:14:02,879
+document a lot more visual to be more interesting to parse.
+
+191
+00:14:02,879 --> 00:14:07,759
+I mean, there's a couple of really cool things you just showed and this is all why it's all still so
+
+192
+00:14:07,759 --> 00:14:12,960
+new, you know, going into that taste profile and understanding what the agents actually understand
+
+193
+00:14:12,960 --> 00:14:18,400
+about us and how they learn about us and how they then recraft their understanding of us into words
+
+194
+00:14:18,399 --> 00:14:22,399
+is fascinating. And I haven't seen that really emerge into a product. Sometimes you'll, you know,
+
+195
+00:14:22,399 --> 00:14:26,559
+see something go viral, ask ChatGPT, what do you know about me? Or what do you think about me or
+
+196
+00:14:26,559 --> 00:14:30,879
+what are interesting facets of my life? And it's always amazing what the model kind of spits back,
+
+197
+00:14:30,879 --> 00:14:34,240
+but that's not, we haven't really figured out how to featurize that. And then the other thing is,
+
+198
+00:14:34,240 --> 00:14:38,480
+you know, that's a great feature that you've had to build yourself. The hard part is most people
+
+199
+00:14:38,480 --> 00:14:44,240
+aren't as active on rating everything or aren't as active on knowing what they want and how to
+
+200
+00:14:44,240 --> 00:14:48,560
+ask for a weekend planner. And so, so much more of this needs to just be discovered through other
+
+201
+00:14:48,559 --> 00:14:53,519
+people. You know, I would love to take that Wabi experience that I've made and be able to just
+
+202
+00:14:53,519 --> 00:14:57,679
+share that with everybody. You know, we're seeing people do that with like Claude artifacts or
+
+203
+00:14:57,679 --> 00:15:02,079
+ChatGPT sites where you make something and then people are like, that's so cool. I want to make my
+
+204
+00:15:02,080 --> 00:15:06,800
+own and be able to just learn from that and borrow that code. And I think there's so much better,
+
+205
+00:15:06,799 --> 00:15:09,759
+more room for like social learning and social distribution.
+
+206
+00:15:09,759 --> 00:15:13,279
+- Yeah, I totally agree. Like right now, everything's like a single player experience,
+
+207
+00:15:13,279 --> 00:15:16,799
+right? But like, but I think real quick on a taste profile thing, like I actually, before I built
+
+208
+00:15:16,799 --> 00:15:21,599
+that thing, I built a site called Tastemaker. It's just like a random site, but like, it's actually
+
+209
+00:15:21,600 --> 00:15:26,720
+like a full UI that has like, you know, all my ratings and stuff kind of like letterbox and
+
+210
+00:15:26,720 --> 00:15:32,160
+stuff. But I found that these days, like I just, AI native people like me, like I don't actually
+
+211
+00:15:32,159 --> 00:15:36,399
+want to browse the site, dude. Like I just want the AI to tell me, like, here's all the information
+
+212
+00:15:36,399 --> 00:15:40,480
+I have. And you tell me which movies are good to watch, right? Cause I don't actually, like,
+
+213
+00:15:40,480 --> 00:15:44,159
+I don't actually want to use this pretty UI to do anything. Like I just want the recommendations.
+
+214
+00:15:44,159 --> 00:15:47,919
+- Well, that's, that's what I was saying is I think there's some version of this that is
+
+215
+00:15:47,919 --> 00:15:52,079
+some experiential in some chat. Cause sometimes I am still in the mood to go, what are all the
+
+216
+00:15:52,080 --> 00:15:56,000
+things I've been interested to watch and like help me figure it out and let me kind of scroll around
+
+217
+00:15:56,000 --> 00:15:59,919
+and be inspired. It reminds me of those days, you know, shows you how old I am. We used to walk
+
+218
+00:15:59,919 --> 00:16:03,439
+around the Blockbuster store and you'd do like four laps before you'd actually figure out what
+
+219
+00:16:03,440 --> 00:16:07,920
+video you want to go rent that night. And it was kind of the art of exploration is sort of what
+
+220
+00:16:07,919 --> 00:16:11,519
+inspired you to finally pick something. But on the other times you just want to be able to chat with
+
+221
+00:16:11,519 --> 00:16:14,799
+it. And you're like, based on all that you know about me, I just need something great to watch
+
+222
+00:16:14,799 --> 00:16:19,679
+right now and inspire me. And, and I think you want both of those experiences. - Yeah. That makes
+
+223
+00:16:19,679 --> 00:16:23,519
+a lot of sense. Yeah. Yeah. I feel like if it's like, if you can like emotionally connect to this
+
+224
+00:16:23,519 --> 00:16:28,240
+stuff or like, if it's like entertaining or like has some sort of appeal to you, just like, you
+
+225
+00:16:28,240 --> 00:16:32,720
+know, like it's like tactilely, then maybe you want to use a UI or maybe otherwise just tell the
+
+226
+00:16:32,720 --> 00:16:36,320
+agent to do it. If it's like something that's annoying that you'd want to do, tell the agent
+
+227
+00:16:36,320 --> 00:16:42,640
+to do it. Yeah. - Totally. And, and, and I love this line that Eugenia is a founder of Wabi said,
+
+228
+00:16:42,639 --> 00:16:47,519
+which is people don't really want to use AI to save time. Like maybe you do when you're working,
+
+229
+00:16:47,519 --> 00:16:51,519
+but what you really want to do is be able to figure out how you spend time. And so how do you
+
+230
+00:16:51,519 --> 00:16:56,480
+actually use AI to help you spend time better, get better recommendations, do better things,
+
+231
+00:16:56,480 --> 00:17:01,600
+have more fun, be more entertained. So how do we live a world where we are spending our time more
+
+232
+00:17:01,600 --> 00:17:07,519
+wisely and how's the, I uplift us to that versus look at how productive I was. - Yeah. I think,
+
+233
+00:17:07,519 --> 00:17:12,079
+I think productive and saving time is kind of like a privileged kind of Silicon Valley thing.
+
+234
+00:17:12,720 --> 00:17:15,839
+Yeah. You know, like most people want to like actually save money or like, like I said,
+
+235
+00:17:15,839 --> 00:17:20,959
+spend their time more wisely. - Yeah. Yeah. Like one other agent that I've been having a lot of
+
+236
+00:17:20,960 --> 00:17:27,440
+fun with this is one called Hue, H-U-E and it's kind of gossipy, chatty, curious, and you know,
+
+237
+00:17:27,440 --> 00:17:31,920
+it doesn't really have a purpose to help me get something done, but it's like, Hey, what's going
+
+238
+00:17:31,920 --> 00:17:36,160
+on in your life? And then it like asked me questions about it and it pokes me and it makes
+
+239
+00:17:36,160 --> 00:17:41,279
+little jokes. And then it invites a friend and invited my friend. And then the friend told it,
+
+240
+00:17:41,279 --> 00:17:45,440
+my power went out and I got a little message. Hey, did you know that your friend's power was out?
+
+241
+00:17:45,440 --> 00:17:49,519
+You should check in with him. And all of a sudden it went from something that's kind of fun and
+
+242
+00:17:49,519 --> 00:17:54,240
+curious and jokey to like connecting us and actually making us more connected. And my friend
+
+243
+00:17:54,240 --> 00:17:58,799
+might've never texted me my power's out, but he told his agent and his agent then told my agent
+
+244
+00:17:58,799 --> 00:18:04,079
+and my agent then told me. And that process actually is amazing to make us more connected.
+
+245
+00:18:04,079 --> 00:18:09,519
+I was bummed the Seattle Seahawks are my favorite sports team and they lost on Monday night.
+
+246
+00:18:09,519 --> 00:18:12,960
+And it was just like, Oh, how the Seahawks do? Cause it knew I liked the Seahawks and it had
+
+247
+00:18:12,960 --> 00:18:16,000
+a game. And I was like, Oh, they lost. And then my friend was like texted me, you know,
+
+248
+00:18:16,000 --> 00:18:19,839
+a little while later, dude, sorry about the loss. And I was like, how'd you know? And he was like,
+
+249
+00:18:19,839 --> 00:18:23,519
+your agent told me. And like the fact that it was kind of creating these little moments of
+
+250
+00:18:23,519 --> 00:18:27,920
+connection. I mean, that's incredible. I don't know what that's going to spark, but it's really
+
+251
+00:18:27,920 --> 00:18:33,920
+fun. And so your friend lost their power also had a hue in install. Yeah. Yeah. So I had invited him
+
+252
+00:18:33,920 --> 00:18:37,600
+to Hue and then it was like, how'd you guys know each other? And it did a funny little thing back
+
+253
+00:18:37,599 --> 00:18:41,919
+and forth as we were both describing how we met in slightly different ways and which one of you is
+
+254
+00:18:41,920 --> 00:18:46,560
+right. Which one of you is better friends with the people whose house you met at and like, you know,
+
+255
+00:18:46,559 --> 00:18:51,359
+and it was like a really fun little just exercise and back and forth being gossipy and curious. And
+
+256
+00:18:51,359 --> 00:18:55,679
+then it's just kind of kept a surprise of each other over time. Yeah. That's, that's very
+
+257
+00:18:55,680 --> 00:18:58,160
+interesting. I don't think I've tried a product like that before. Maybe I should try it out,
+
+258
+00:18:58,160 --> 00:19:01,440
+but I also think it's kind of like a fine line because you don't want your agent to share
+
+259
+00:19:01,440 --> 00:19:05,840
+something with that agent that you don't actually want to share. I mean, it's a really important
+
+260
+00:19:05,839 --> 00:19:09,199
+problem that's happening right now in agents is how do we learn to trust them and give them
+
+261
+00:19:09,200 --> 00:19:13,600
+boundaries and build the right fences around them. Shane Mack is working on something called picnic,
+
+262
+00:19:13,599 --> 00:19:16,879
+where he's been thinking a lot about how do you give your agent the right set of permissions
+
+263
+00:19:16,880 --> 00:19:21,440
+and everything's kind of managed that way. But on the other hand, with this gossipy fun one, you
+
+264
+00:19:21,440 --> 00:19:25,360
+kind of know that there's a point. And so you are a little bit careful about exactly what you tell
+
+265
+00:19:25,359 --> 00:19:29,439
+it to just that idea of having lots of different bots. You're good at compartmentalizing what you
+
+266
+00:19:29,440 --> 00:19:33,279
+share, and then you trust that's how the system works. And then it makes it kind of more fun.
+
+267
+00:19:33,920 --> 00:19:37,120
+It's kind of like an employee, right? You kind of build trust over time. All the agents that have
+
+268
+00:19:37,119 --> 00:19:41,279
+access to my email, I probably don't want to add to like my Slack community, just in case someone
+
+269
+00:19:41,279 --> 00:19:46,160
+tries to prompt inject them to share my email information, you know? So that's exactly right.
+
+270
+00:19:46,160 --> 00:19:50,320
+And you know, we still we still don't have all the boundaries and permissions and guardrails there
+
+271
+00:19:50,319 --> 00:19:55,119
+too. But that's obviously going to be a huge area of innovation. And then trust matters so much. I
+
+272
+00:19:55,119 --> 00:19:59,759
+mean, you know, having gotten to work at Apple, you know, building that trust and earning trust
+
+273
+00:19:59,759 --> 00:20:04,960
+and continuing to reinforce trust is so paramount when it's the device you use every day in your
+
+274
+00:20:04,960 --> 00:20:09,120
+life with your most important information, your location, your connection, your contacts with
+
+275
+00:20:09,119 --> 00:20:15,199
+everybody, like it has to be about trust. And the hardest part with trust is it's easy to lose trust
+
+276
+00:20:15,200 --> 00:20:21,519
+very quickly. You do something bad or really bad. Trust can be gone overnight. And so, you know,
+
+277
+00:20:21,519 --> 00:20:26,240
+trust is something that's earned over time and you actually have to keep investing in it very,
+
+278
+00:20:26,240 --> 00:20:29,759
+very seriously. That's actually a good point. I'm glad you bring up Apple. So why don't we
+
+279
+00:20:29,759 --> 00:20:32,700
+do some spicy takes and talk about Siri.
+
+280
+00:20:32,707 --> 00:20:37,107
+But I think, you know, most people's opinions about Siri are a little bit mixed, but like, I would love to
+
+281
+00:20:37,106 --> 00:20:42,307
+hear your point of view on this. Yeah. Yeah. I mean, I think Siri is, has the blessing
+
+282
+00:20:42,307 --> 00:20:48,626
+and curse of having been such a great innovation 15, 16 years ago. Was it? Yeah. 15 years ago in
+
+283
+00:20:48,626 --> 00:20:55,027
+2011. And it's kind of amazing that Siri promised the, you just say something and you get it done
+
+284
+00:20:55,027 --> 00:20:59,907
+in 2011. Cause it wasn't anywhere close to that then. And over time, everybody has always wanted
+
+285
+00:20:59,906 --> 00:21:05,346
+that promise. And then realized Siri worked. If you spoke Siri, if you literally learned how to
+
+286
+00:21:05,346 --> 00:21:11,826
+say, send text to person or navigate me to X, like you actually could get a ton of value out of Siri.
+
+287
+00:21:11,826 --> 00:21:17,906
+A lot of people use it for timers and music and maps and, you know, messaging and placing phone
+
+288
+00:21:17,906 --> 00:21:22,626
+calls. Like it actually does very good at those things for all this time. As long as you knew the
+
+289
+00:21:22,626 --> 00:21:27,826
+commands and obviously with ChatGPT and the innovation or it was like, why can't you just have Siri can
+
+290
+00:21:27,826 --> 00:21:32,146
+do all those things, but then it's just as easy as talking to it. Like you talked to ChatGPT,
+
+291
+00:21:32,146 --> 00:21:35,666
+you don't have to learn the commands anymore. And it turns out technologically, those things
+
+292
+00:21:35,666 --> 00:21:39,986
+did not intersect for quite a while. And even now they're still very imperfect, although they're
+
+293
+00:21:39,987 --> 00:21:43,346
+getting a lot better with, you know, Grok Bots, the agents and stuff we've been talking about,
+
+294
+00:21:43,346 --> 00:21:49,027
+but LLMs are not good at deterministically making function calls. And so much of what we wanted was
+
+295
+00:21:49,027 --> 00:21:53,507
+I say something, it deterministically makes the exact function call that I asked for. And so we've
+
+296
+00:21:53,507 --> 00:21:59,267
+been in this rapid cycle of innovation and at Apple, you know, the first version of Apple
+
+297
+00:21:59,267 --> 00:22:03,027
+intelligence announcement that was announced in 2024 was all about, here's going to be this
+
+298
+00:22:03,027 --> 00:22:08,307
+incredible new Siri. It's private, it's personal. It's understands you. It sits there right on your
+
+299
+00:22:08,307 --> 00:22:15,426
+device. It's deeply integrated. Like this whole idea of something that was so powerful and private
+
+300
+00:22:15,426 --> 00:22:19,346
+and everybody got really excited by that message. And then Apple didn't deliver it. And it's one
+
+301
+00:22:19,346 --> 00:22:23,666
+of those rare times that Apple didn't actually deliver something that had been talked about.
+
+302
+00:22:23,666 --> 00:22:28,067
+And I think, you know, other people at Apple have told that story, but essentially, you know,
+
+303
+00:22:28,067 --> 00:22:31,906
+had two versions of the architecture, believe version one could deliver on a lot of the initial
+
+304
+00:22:31,906 --> 00:22:35,906
+promise and then get to version two of the architecture over time. And it didn't never
+
+305
+00:22:35,906 --> 00:22:40,386
+got to the promise of the quality bar that was really necessary to even give people a good enough
+
+306
+00:22:40,386 --> 00:22:44,626
+experience. You know, it might work amazingly a couple of times and you have something different
+
+307
+00:22:44,626 --> 00:22:48,626
+and it completely fails. You can't trust it and learn to rely on it, even though it was
+
+308
+00:22:48,626 --> 00:22:54,146
+very private and very personal. And so that led to a lot of rework that was the big Siri AI
+
+309
+00:22:54,146 --> 00:22:59,106
+announcement earlier this year in June. That was actually my last week at Apple was getting to land
+
+310
+00:22:59,106 --> 00:23:02,307
+that incredible announcement and all the work that the team had been doing over the previous
+
+311
+00:23:02,307 --> 00:23:07,027
+couple of years. And I think created a new foundation for what Siri can be. And like,
+
+312
+00:23:07,027 --> 00:23:10,386
+there's so many things it does really well. One of my favorite things to do with Siri is like,
+
+313
+00:23:10,386 --> 00:23:14,067
+you know, I'm texting a lot of new people, you know, now that I'm back in venture capital and
+
+314
+00:23:14,067 --> 00:23:17,426
+they'll like send me their email address and we'll have met over text. We'll have like bumped our
+
+315
+00:23:17,426 --> 00:23:22,226
+phones together and, you know, shared each other's contact info and then they'll text me. And then
+
+316
+00:23:22,227 --> 00:23:25,747
+I'm like, Oh, I need to send them an email invite. What's your email? And my contacts, they never
+
+317
+00:23:25,747 --> 00:23:30,387
+used to get updated on my phone. But now I just say, Siri, add this to his contact or add this
+
+318
+00:23:30,386 --> 00:23:35,666
+to her contact. And Siri just understands exactly what is going on. It sees that I'm talking to
+
+319
+00:23:35,666 --> 00:23:40,307
+somebody in messages, sees an email address, knows which contact it actually is. It's just like,
+
+320
+00:23:40,307 --> 00:23:45,507
+cool. Do you want me to update the contact? And like, it seems like obvious that that should just
+
+321
+00:23:45,507 --> 00:23:50,547
+work. There's actually a lot of code and a lot of technology going on to understand what's on
+
+322
+00:23:50,547 --> 00:23:55,106
+the screen, understand what's going on, figure out how to do that, call the update contact function
+
+323
+00:23:55,106 --> 00:23:59,426
+with the right contact and the exact right information. And yet it's great when it works.
+
+324
+00:23:59,426 --> 00:24:04,706
+And so there's so much that Siri can do. And I see you've gone to this page about Siri opening
+
+325
+00:24:04,707 --> 00:24:09,427
+up to developers that is just this incredible new wave of how all apps can play into that.
+
+326
+00:24:09,426 --> 00:24:13,026
+- Well, what do you think, maybe you can't show this, but what do you think is some of
+
+327
+00:24:13,027 --> 00:24:17,987
+the friction points to get Siri to be as good as it can be that maybe random people are not aware
+
+328
+00:24:17,987 --> 00:24:22,547
+of? Like, is it like the model needs to be upgraded? Is it like the OS is complicated to
+
+329
+00:24:22,547 --> 00:24:28,547
+do all the function calls? Like what do you think? - I think it really is that we're in this world
+
+330
+00:24:28,547 --> 00:24:33,666
+where models just aren't great at parsing the hundreds of specific actions they can do yet.
+
+331
+00:24:33,666 --> 00:24:38,626
+That's getting better and better. And it's been getting better every year. And so it took Apple
+
+332
+00:24:38,626 --> 00:24:43,826
+partnering with Google to have access to a real frontier model in Gemini Pro and the way that
+
+333
+00:24:43,826 --> 00:24:48,067
+that's been kind of customized for Apple. And I think that was one big part of the gap. I think
+
+334
+00:24:48,067 --> 00:24:52,547
+the second one is we still expect perfection and yet we're comfortable right now with a lot of
+
+335
+00:24:52,547 --> 00:24:57,427
+these agents, buy this thing for me. Sorry, I can't access that website. Hey, I'm stuck here. I need
+
+336
+00:24:57,426 --> 00:25:02,226
+you to unblock me. I can't get past this CAPTCHA. Like we're tolerant of a lot of things that we're
+
+337
+00:25:02,227 --> 00:25:06,627
+doing when we're testing these new agents that we aren't always tolerant of when we expect an Apple
+
+338
+00:25:06,626 --> 00:25:11,906
+product to work to perfection. And yet it's just as non-deterministic. It's still just as hard.
+
+339
+00:25:11,906 --> 00:25:16,866
+So even what we're looking at here, like this Siri AI is now open to all developers. It's an
+
+340
+00:25:16,866 --> 00:25:21,507
+incredible new thing that's going to let every app advertise more features and functionality back to
+
+341
+00:25:21,507 --> 00:25:26,866
+Siri if they choose to implement it. And now Siri will be able to do so much more across those apps
+
+342
+00:25:26,866 --> 00:25:31,027
+and do complex things within the app by understanding that app's capabilities.
+
+343
+00:25:31,027 --> 00:25:35,106
+And I think that's going to help open up much more of that expectations.
+
+344
+00:25:35,106 --> 00:25:39,747
+Yeah, that makes sense. I think third-party developers advocate the data and add the use
+
+345
+00:25:39,747 --> 00:25:42,787
+cases. It's a good strategy, especially given how popular the app store is.
+
+346
+00:25:43,666 --> 00:25:48,146
+Yeah. And look, we all use so many apps to get through our lives. And there's a lot of people
+
+347
+00:25:48,146 --> 00:25:52,067
+who are like, "Oh, why don't we just use one agent and we'll never need all those apps." And I'm much
+
+348
+00:25:52,067 --> 00:25:55,987
+more of a believer. No, there's still a lot of apps that have our data, have our context, have
+
+349
+00:25:55,987 --> 00:26:01,187
+these great experiences. We're going to use Siri through them. And then that'll amplify the apps
+
+350
+00:26:01,186 --> 00:26:04,786
+themselves if they choose to integrate. So I'm really excited. This was one of the last things
+
+351
+00:26:04,787 --> 00:26:09,906
+that I was working on before I left and they've obviously continued and done incredible work here
+
+352
+00:26:09,906 --> 00:26:13,186
+to get this to everybody. Yeah. I think it's very interesting
+
+353
+00:26:13,186 --> 00:26:19,026
+because I think Apple is used to polishing a stone until it's perfect. It's very good and then ship
+
+354
+00:26:19,027 --> 00:26:25,106
+it. But I think with all these AI products, it's super non-deterministic. So the perfect path is
+
+355
+00:26:25,106 --> 00:26:31,267
+usually... Most people don't go through the perfect path. So maybe it's something that Apple is still
+
+356
+00:26:31,267 --> 00:26:36,386
+learning. No, I think that's very much right. I joke sometimes. Apple is a company that knows
+
+357
+00:26:36,386 --> 00:26:41,506
+how to bend metal every single time to make a perfect device and get that out into the world.
+
+358
+00:26:41,507 --> 00:26:46,547
+And they're incredible at that. I mean, you buy these devices, you use them for years and years
+
+359
+00:26:46,547 --> 00:26:50,547
+and years, and they're made perfectly and everything holds together. And then you have AI,
+
+360
+00:26:50,547 --> 00:26:55,027
+which is like, "I don't know. Sometimes I just made up something that totally doesn't match
+
+361
+00:26:55,027 --> 00:26:59,987
+what you're actually asking me to do." And blending those and setting user expectations
+
+362
+00:26:59,987 --> 00:27:05,427
+and being able to actually bring people on that journey. And I think it's fair to say,
+
+363
+00:27:05,426 --> 00:27:09,506
+Apple's been working hard just to get back to where it needed to be with Siri from things
+
+364
+00:27:09,507 --> 00:27:13,586
+that were announced a couple of years ago. So now that it's kind of got this new foundation,
+
+365
+00:27:14,467 --> 00:27:17,826
+I'm really excited for what can come. Awesome. So do you think Siri is going to replace all
+
+366
+00:27:17,826 --> 00:27:21,106
+these personal assistants or it's going to coexist with these personal assistants?
+
+367
+00:27:21,106 --> 00:27:24,626
+I think it's very much a coexist. I mean, by the way, I don't know if we're going to have all of
+
+368
+00:27:24,626 --> 00:27:29,746
+these in the future too, but I think there will be some that we will all use a ton. And I think
+
+369
+00:27:29,747 --> 00:27:33,667
+Siri is going to be very much a part of that with what it can do out of the box on your device.
+
+370
+00:27:34,307 --> 00:27:38,787
+Again, for a lot of people who don't need extra powerful tools, I think it'll do great for them.
+
+371
+00:27:38,787 --> 00:27:42,707
+And then if people want extra tools for, maybe there's something that's better at getting
+
+372
+00:27:42,707 --> 00:27:46,707
+the hottest reservation. Maybe there's something that's better at figuring out flights. Maybe
+
+373
+00:27:46,707 --> 00:27:52,147
+there's something that specializes for work and productivity and making you websites and coding
+
+374
+00:27:52,146 --> 00:27:57,106
+for you and making you app experiences. You'll still use different things, but that's the beauty
+
+375
+00:27:57,106 --> 00:28:02,146
+is, from an Apple perspective, if you've chosen to buy an Apple product and you're happy enough
+
+376
+00:28:02,146 --> 00:28:06,226
+with what you get out of the box, and then you layer on more services and more products,
+
+377
+00:28:06,227 --> 00:28:09,107
+win, win, win. Interesting. Yeah. That's interesting.
+
+378
+00:28:09,106 --> 00:28:13,987
+Because right now with my Grok Bots, each one has a different job, but maybe in the Apple world,
+
+379
+00:28:13,987 --> 00:28:18,067
+each app will have a different job. Each of these will be a different app or agent, right?
+
+380
+00:28:18,067 --> 00:28:20,067
+Yeah. That kind of exists as a separate company.
+
+381
+00:28:20,067 --> 00:28:24,547
+Well, and it could. And so then it'll have this combination of you're able to talk to it through
+
+382
+00:28:24,547 --> 00:28:30,067
+your main agent or your main input box. You're able to go specifically and interact with it,
+
+383
+00:28:30,067 --> 00:28:33,826
+but you're always able to use it conversationally. I think that's the biggest thing that's going to
+
+384
+00:28:33,826 --> 00:28:37,826
+change is everything will be not just a conversation in our head when we're like tap,
+
+385
+00:28:37,826 --> 00:28:42,067
+tap, tapping, but actually conversational that we'll be able to have with pretty much every
+
+386
+00:28:42,067 --> 00:28:46,307
+product and experience. Okay. And I got two more questions on this.
+
+387
+00:28:46,307 --> 00:28:50,787
+So we talk about moving from single player to multiplayer. What do you think the multiplayer
+
+388
+00:28:50,787 --> 00:28:55,747
+experience should look like? When I talk to people at Anthropic and some of these labs,
+
+389
+00:28:55,747 --> 00:28:59,507
+they're all actually just using these agents in Slack. Slack is their multiplayer interface.
+
+390
+00:29:00,146 --> 00:29:04,307
+And some of the... I saw some of the Slack channels that these people have, it's freaking
+
+391
+00:29:04,307 --> 00:29:08,787
+insane, man. They have hundreds of channels and they're all paying them. And they have to just
+
+392
+00:29:08,787 --> 00:29:12,067
+use their agent because otherwise there's no way to know what the hell is going on. So they have
+
+393
+00:29:12,067 --> 00:29:17,507
+to use their agent to summarize stuff. And at the same time, when I get some feedback, then their
+
+394
+00:29:17,507 --> 00:29:21,187
+agent respond to me kind of felt bad. I was like, "Hey, why can't the human respond to me? Why is
+
+395
+00:29:21,186 --> 00:29:27,826
+your agent responding to me?" So there must be a better interface than Slack for human and
+
+396
+00:29:27,826 --> 00:29:34,946
+agent multiplayer. Yeah. I mean, I think Slack is both amazing and complicated for even human to
+
+397
+00:29:34,946 --> 00:29:38,946
+human interaction before we even introduced agents, just because it got so much noisier
+
+398
+00:29:38,946 --> 00:29:42,706
+and you have channels and you had things that were inputting information into some channels
+
+399
+00:29:42,707 --> 00:29:48,227
+over time. And you had many people and fewer people, but email threads are equally complicated.
+
+400
+00:29:48,227 --> 00:29:52,707
+So is texting. I think at the end of the day, we as humans are just messy people in how we
+
+401
+00:29:52,707 --> 00:29:56,947
+communicate. And I think we have learned to adapt to that and manage that very well. I think we're
+
+402
+00:29:56,946 --> 00:30:01,506
+going to be natural at bringing agents into some conversations, but not all. The thing that I get
+
+403
+00:30:01,507 --> 00:30:04,626
+worried about when I'm like, "Oh, just add it to my group chat thread." I'm like, "I have a group chat.
+
+404
+00:30:04,626 --> 00:30:08,386
+If I have a chat thread with you, I don't necessarily always want an agent there present.
+
+405
+00:30:08,386 --> 00:30:12,307
+It's a little bit weird. It feels still a little bit invasive. And if I make a separate one with
+
+406
+00:30:12,307 --> 00:30:17,507
+me, you and an agent, that's also weird because how do I know which one to use?" I like much more
+
+407
+00:30:17,507 --> 00:30:21,427
+of, "Hey, I either talk to people or I talk to my agent. And if I'm talking to my agent,
+
+408
+00:30:21,426 --> 00:30:25,826
+my agent is talking to other agents, is figuring things out. Those might be fanning back out to the
+
+409
+00:30:25,826 --> 00:30:29,747
+people. We're trying to plan a meeting and I'm like, "Hey, I need to meet with Peter.
+
+410
+00:30:30,307 --> 00:30:34,787
+When do you think he's available?" And that my agent can go out and go and reach out to you or
+
+411
+00:30:34,787 --> 00:30:38,947
+your agent, figure out when you're available, say Josh is available at these times. And actually,
+
+412
+00:30:38,946 --> 00:30:42,546
+then it makes the match. And then it comes back to both of us and says, "We found a good time.
+
+413
+00:30:42,547 --> 00:30:46,227
+How's two o'clock on Wednesday?" Or whatever the time that you actually end up meeting is.
+
+414
+00:30:46,227 --> 00:30:51,187
+And so I believe that that's kind of this world of agents that we're going to end up in.
+
+415
+00:30:51,186 --> 00:30:55,026
+But then are we all going to have to be on the same platform? Is there going to be
+
+416
+00:30:55,027 --> 00:30:59,667
+agent to agent protocols? When you're dealing with a business, are you talking to their agent
+
+417
+00:30:59,666 --> 00:31:05,506
+or their APIs directly? So much of this is open. Okay. So basically your thesis is that my agent,
+
+418
+00:31:05,507 --> 00:31:09,507
+your agent will sort out the mundane stuff and then they'll bring us in when they actually need
+
+419
+00:31:09,507 --> 00:31:14,307
+us. When they need clarification or anything else. But we'll express intent that we want to connect,
+
+420
+00:31:14,307 --> 00:31:19,106
+that we know each other, that it's trusted, et cetera. Okay. Yeah. That makes sense. That makes
+
+421
+00:31:19,106 --> 00:31:24,307
+sense. I think in this new world, human attention is going to be scarce. Right? And I think people
+
+422
+00:31:24,307 --> 00:31:27,747
+are going to pay for human attention too. I don't think people are going to pay necessarily to use
+
+423
+00:31:27,747 --> 00:31:31,826
+some piece of software just for software's sake, but to actually get to the human, I think I'm
+
+424
+00:31:31,826 --> 00:31:36,866
+going to pay for that. Well, and I think you're going to want to figure out when to pay because
+
+425
+00:31:36,866 --> 00:31:41,267
+there's a lot of times where working with an agent that has power over the tools and general
+
+426
+00:31:41,267 --> 00:31:47,427
+information is actually more effective, friendlier, gives you better answers, et cetera. It's only at
+
+427
+00:31:47,426 --> 00:31:52,946
+those times where you truly are doing something bespoke, custom, unique out of the norms.
+
+428
+00:31:52,946 --> 00:31:58,226
+And that's when you do want a human because we still, I think as humans will be exception
+
+429
+00:31:58,227 --> 00:32:02,787
+breakers. And I think that's going to be the pattern that you still will want a human to be
+
+430
+00:32:02,787 --> 00:32:07,346
+able to do that. Got it. I got one more spicy question because you're a VC. And I think I
+
+431
+00:32:07,346 --> 00:32:11,586
+asked you this before. Some of these startups have pretty wild valuations. Like for example,
+
+432
+00:32:11,586 --> 00:32:17,027
+Instinct is raising at $30 billion or something. And I didn't even know what billion dollar means
+
+433
+00:32:17,027 --> 00:32:20,707
+anymore. And I think you have a really good answer for this because for a normal person like me,
+
+434
+00:32:20,707 --> 00:32:24,227
+it seems kind of crazy that this is happening. But do you think the market is super frothy or
+
+435
+00:32:24,227 --> 00:32:29,346
+do you think there's actually a reason that people are investing at these valuations?
+
+436
+00:32:29,346 --> 00:32:33,507
+I mean, look, I think when we look at public companies, we look at the valuation as some
+
+437
+00:32:33,507 --> 00:32:38,787
+version of future expected cashflow. And we think of that as sort of a good, healthy,
+
+438
+00:32:38,787 --> 00:32:43,267
+market-driven valuation on a company. They still have crazy swings though, by the way. They go up
+
+439
+00:32:43,267 --> 00:32:48,467
+and down. Company has great earnings. It goes way up. The company has bad earnings. It goes way down,
+
+440
+00:32:48,467 --> 00:32:51,987
+even though the company intrinsic value may or may not have changed. But that's on the public.
+
+441
+00:32:51,987 --> 00:32:56,067
+On the private markets, it's much more of like shots at expected value. And if we think about
+
+442
+00:32:56,067 --> 00:32:59,826
+what we've been talking about here with agents, I started with, this is like Google, the biggest
+
+443
+00:32:59,826 --> 00:33:05,346
+open-ended text box on the internet that is a multi-trillion dollar value of search and searches
+
+444
+00:33:05,346 --> 00:33:09,826
+a much larger ecosystem than just Google captures. Everybody captures value out of search. And now
+
+445
+00:33:09,826 --> 00:33:14,946
+we're talking about these agents as that new front door. And if agents become that new front door,
+
+446
+00:33:14,946 --> 00:33:20,146
+that is a multiple trillions of dollars of value, in my opinion, of what those companies
+
+447
+00:33:20,146 --> 00:33:24,307
+could end up becoming worth. And whether that's the existing companies that move over, whether
+
+448
+00:33:24,307 --> 00:33:28,146
+that's new companies that come up. So that when you look at a startup and you say, is it worth
+
+449
+00:33:28,146 --> 00:33:30,726
+10 billion or 30 billion or whatever.
+
+450
+00:33:30,743 --> 00:33:34,493
+So I look at this category as so big and fundamental to how people
+
+451
+00:33:34,493 --> 00:33:40,894
+navigate their lives and the whole economy that follows off from that. That's how you can at least
+
+452
+00:33:40,894 --> 00:33:44,413
+think about those valuations. - Okay. Got it. That makes a lot of sense.
+
+453
+00:33:44,413 --> 00:33:48,013
+Yeah. Yeah. If you think about this at the front door and any of these guys can potentially be the
+
+454
+00:33:48,013 --> 00:33:51,533
+front door, maybe not for everybody, but it's for like a good portion of people, then maybe those
+
+455
+00:33:51,534 --> 00:33:56,254
+values make sense. Yeah. - And by the way, I don't know that they ever need to quote, "make sense."
+
+456
+00:33:57,054 --> 00:34:02,974
+And like, "Oh, the company is worth that." But is the opportunity so big that it's worth investing
+
+457
+00:34:02,973 --> 00:34:08,333
+at those valuations to still have a shot at something much bigger? Yes. That's where it
+
+458
+00:34:08,333 --> 00:34:12,413
+comes down to for whoever's choosing to make that investment. - Got it. Okay. That makes sense. All
+
+459
+00:34:12,414 --> 00:34:16,653
+right. Well, I think other than personal agents, which is obviously a massive market for the
+
+460
+00:34:16,653 --> 00:34:22,253
+consumer, what are some other consumer markets that you're excited about? - I mean, look,
+
+461
+00:34:22,253 --> 00:34:26,893
+I got to invest in Musical.ly in the early days that became TikTok. And what I now get excited
+
+462
+00:34:26,893 --> 00:34:32,413
+about is like gaming, entertainment. You know, it can be radically changed with AI too. We can
+
+463
+00:34:32,414 --> 00:34:36,414
+invent games out of our head and play them immediately. People who grew up with Minecraft
+
+464
+00:34:36,414 --> 00:34:40,734
+and Roblox are used to being able to just like play games and get in with their friends and build
+
+465
+00:34:40,733 --> 00:34:45,293
+and tinker. And AI is making this 10 times, a hundred times easier. In terms of entertainment,
+
+466
+00:34:45,293 --> 00:34:49,054
+you see a story and you're like, "I kind of like that story, but now what happened if they,
+
+467
+00:34:49,054 --> 00:34:53,293
+what happened if they went here and, you know, took a trip to Paris?" All of a sudden you can
+
+468
+00:34:53,293 --> 00:34:58,893
+imagine AI can create that story for you. So I'm really excited about these ideas of user generated
+
+469
+00:34:58,893 --> 00:35:04,093
+content around gaming, around entertainment, around storytelling, and they can become brand
+
+470
+00:35:04,094 --> 00:35:08,094
+new massive marketplaces of their own. - Yeah. I think it's kind of like the old choose your own
+
+471
+00:35:08,094 --> 00:35:12,894
+adventure books that we kind of get with, but now you can do it through AI. - I think one part is
+
+472
+00:35:12,893 --> 00:35:17,213
+that is making all entertainment interactive. But even if we want to lean back, I might just like
+
+473
+00:35:17,213 --> 00:35:20,494
+that somebody else in the world is great at telling stories and has come up with something
+
+474
+00:35:20,494 --> 00:35:24,254
+really fun and wants to share that with other people. And they can actually tell that story
+
+475
+00:35:24,253 --> 00:35:29,213
+in a way that they never would have through the previous Hollywood video, et cetera, regime.
+
+476
+00:35:29,213 --> 00:35:33,373
+- Yeah. I'm most excited about how, let me talk about gaming. I think unfortunately from what I've
+
+477
+00:35:33,373 --> 00:35:37,933
+seen, a lot of gamers and game developers are like pretty anti AI for some reason. I think they kind
+
+478
+00:35:37,934 --> 00:35:42,414
+of feel threatened with their craft. But what I'm really excited about is it can democratize game
+
+479
+00:35:42,414 --> 00:35:46,334
+creation. Cause like right now, like these triple A games are costing like so much money that it's
+
+480
+00:35:46,333 --> 00:35:49,693
+like really unsustainable, right? You have these like studios, like by the way, shutting down and
+
+481
+00:35:49,693 --> 00:35:54,413
+stuff. So hopefully like with all these new tools, like people can make much better games. And I
+
+482
+00:35:54,414 --> 00:35:59,774
+think you made a game here. We can talk about it. - Yes. I mean, you started talking about Steam and
+
+483
+00:35:59,773 --> 00:36:03,933
+highest level games. This is much more what I call in the kind of micro game category, there's an app
+
+484
+00:36:03,934 --> 00:36:10,414
+called Sekai, S E K A I, and you can just go in and you, if you have a little fun idea, you can
+
+485
+00:36:10,414 --> 00:36:15,214
+literally just ask Sekai to make this little mini app or mini game. And it's fun. And I was just
+
+486
+00:36:15,213 --> 00:36:19,933
+like, I literally wanted to make Hot or Not for Highland cows. And I made a really cute thing that
+
+487
+00:36:19,934 --> 00:36:23,534
+my daughter is really into Highland cows. And so I just made a little thing. And so we can just like
+
+488
+00:36:23,534 --> 00:36:27,693
+swipe right and swipe left. And there's kind of fun interactions. If you swipe right and swipe
+
+489
+00:36:27,693 --> 00:36:32,413
+left and get to the end, go through it quickly. There's 10 of them. You can make them all hot if
+
+490
+00:36:32,414 --> 00:36:40,414
+you'd like, if you don't like one swipe left and you can say not up for let's see. There you go.
+
+491
+00:36:40,414 --> 00:36:47,614
+Okay. We're like, Ooh. Yeah. Okay. I like this one. There we go. Oh, the tongue. You got to go hot.
+
+492
+00:36:47,614 --> 00:36:50,733
+You got to go hot with the time. No, this one's kind of weird. This is like pretty slow,
+
+493
+00:36:50,733 --> 00:36:55,134
+sloppish. I think the nose. Oh no, I love that one. It's super cute. Well, it's up to you. You're
+
+494
+00:36:55,134 --> 00:37:00,574
+in charge. This one has a horn come out his butt. So probably not. Yeah, maybe. Well, that's a little
+
+495
+00:37:00,574 --> 00:37:06,653
+AI. Maybe we can, we can not that one. All right. And then, you know, kind of gives you a big move
+
+496
+00:37:06,653 --> 00:37:10,974
+at the end and then it gives you your little roster. And so I kind of just, I literally like,
+
+497
+00:37:10,974 --> 00:37:16,494
+I almost one-shotted this with just, you know, hot or not for Highland cows, big celebration
+
+498
+00:37:16,494 --> 00:37:22,014
+at the end, you then see your roster of, of cows that you've liked. And, you know, it went one
+
+499
+00:37:22,014 --> 00:37:25,534
+shot and then it was really fun as you just publish it immediately. It's available in this
+
+500
+00:37:25,534 --> 00:37:30,094
+network. It's kind of like TikTok for games. We just swipe up and up and, you know, it was just
+
+501
+00:37:30,094 --> 00:37:34,574
+really fun. There's another great app. And by the way, that's also mini games that just announced
+
+502
+00:37:34,574 --> 00:37:38,173
+this week called Oboe. I don't know if you've gotten to play with Oboe yet, you know, Oboe it
+
+503
+00:37:38,173 --> 00:37:43,614
+started as a company focused around kind of making things more educational. Yeah, that's good. I
+
+504
+00:37:43,614 --> 00:37:49,054
+think it's that one. And, and they've kind of come out and they said they created, they've used AI to
+
+505
+00:37:49,054 --> 00:37:53,213
+actually generate a lot of games sort of in this style, but they're all really kind of like brain
+
+506
+00:37:53,213 --> 00:37:58,333
+games and brain puzzlers. And I'm just having a blast kind of swiping up through the cards and
+
+507
+00:37:58,333 --> 00:38:03,213
+they're using AI to make all these games, but it feels like going through like, you know, New York
+
+508
+00:38:03,213 --> 00:38:08,893
+Times style games and puzzles. And every time I finished kind of swiping through Oboe, it's less
+
+509
+00:38:08,893 --> 00:38:14,173
+brain rot and it's much more like my brain has actually kind of been exercised and had a good
+
+510
+00:38:14,173 --> 00:38:19,773
+time. And this is less UGC, but it's still the power of AI to go invent all these puzzles. And
+
+511
+00:38:19,773 --> 00:38:24,253
+there are so many different puzzle types in there that would take a lot more programming in the past
+
+512
+00:38:24,253 --> 00:38:29,293
+with each individual game. Oh, that's really cool. So this is kind of like you solve individual
+
+513
+00:38:29,293 --> 00:38:33,134
+puzzle and you can swipe for more. Yep. You solve each puzzle. And then if you want to play other
+
+514
+00:38:33,134 --> 00:38:37,773
+ones that get like progressively harder, you can kind of do next round, next round of the same one,
+
+515
+00:38:37,773 --> 00:38:41,853
+or you just swipe up and you go like to the next puzzle. And it kind of has a little thing. It's
+
+516
+00:38:41,853 --> 00:38:46,973
+like try to finish 15 every day to kind of, you know, be the brain, the brain, you know,
+
+517
+00:38:46,974 --> 00:38:52,494
+exercise. And so I'm kind of doing it every day now to, to get up to my 15. And I really just,
+
+518
+00:38:52,494 --> 00:38:57,534
+I like actually when I close this app, I think a lot about like the feeling when you close an app,
+
+519
+00:38:57,534 --> 00:39:01,534
+like sometimes you stay on like social media for too long and you're like, I need to stop. I need
+
+520
+00:39:01,534 --> 00:39:05,934
+to stop. And you close the app and you're like, I don't actually feel that good about social media.
+
+521
+00:39:05,934 --> 00:39:11,214
+I went way too long with Oboe. Every time I'm like, Oh, I feel better. I've like solved some
+
+522
+00:39:11,213 --> 00:39:16,574
+puzzles. I've they've been in interesting brain teasers. And so I really like that idea of like
+
+523
+00:39:16,574 --> 00:39:19,454
+closing an app and feeling great about it. Oh, that's super cool. I'm definitely gonna
+
+524
+00:39:19,454 --> 00:39:24,173
+check this out. I think, I think my big worry about all this stuff is like, you know, like my
+
+525
+00:39:24,173 --> 00:39:28,733
+four-year-old she was his YouTube and, you know, obviously I love YouTube, but like the algo just
+
+526
+00:39:28,733 --> 00:39:33,853
+pumps a bunch of like AI slop to her and I had to, I had to take away from her. So my big worry
+
+527
+00:39:33,853 --> 00:39:38,653
+of even gaming is like pump a bunch of personalized slop to each of us and we kind of become brain
+
+528
+00:39:38,653 --> 00:39:44,173
+dead, but I think like this makes me more encouraged. Yeah. This is one that I'm definitely
+
+529
+00:39:44,173 --> 00:39:50,413
+been having fun with. Cool. So I also want to talk about what you call the white whale of consumer
+
+530
+00:39:50,414 --> 00:39:54,734
+apps. Can you talk about what that is? Yeah. So in the early days of social networking and
+
+531
+00:39:54,733 --> 00:39:57,693
+social media, you know, I always thought about, Hey, we're going to have games. We're gonna have
+
+532
+00:39:57,693 --> 00:40:02,413
+ways to share videos with each other. We're gonna have ways to share photos. Like all those apps
+
+533
+00:40:02,414 --> 00:40:07,374
+over the years ended up getting built, but the one that never did that I always believed in was,
+
+534
+00:40:07,373 --> 00:40:11,693
+you know, where should I go? Where can we go this weekend? What should we do? You know, there were
+
+535
+00:40:11,693 --> 00:40:16,813
+things like Foursquare that were amazing about social location discovery, but they never quite
+
+536
+00:40:16,813 --> 00:40:21,213
+found, you know, a breakout hit that became, you know, a dominant internet company. In fact,
+
+537
+00:40:21,213 --> 00:40:25,773
+they actually recently just, you know, we're kind of finally sold and, and wound down. Right. And so
+
+538
+00:40:25,773 --> 00:40:30,813
+it's kind of amazing to think about sort of these journeys and yet there's never been that app that
+
+539
+00:40:30,813 --> 00:40:35,373
+is like, what are my friends doing this weekend? What am I doing? Who's free? Who's available?
+
+540
+00:40:35,373 --> 00:40:39,293
+Let's go do something fun. And there've been a lot of attempts at this over the years and they've
+
+541
+00:40:39,293 --> 00:40:44,094
+been different from things like, Hey, who's up to get together. Well, it's a very vulnerable thing
+
+542
+00:40:44,094 --> 00:40:48,333
+to say, who's up to get together. There's always been things like I'm going to this,
+
+543
+00:40:48,333 --> 00:40:51,773
+but then other people are like, well, if they're going, I don't want to go, you know? And so I
+
+544
+00:40:51,773 --> 00:40:56,973
+think it's always been this, this weird challenge of finding the right product mix, but I just have
+
+545
+00:40:56,974 --> 00:41:01,374
+this dream that maybe with AI, it'll have better access to all the inventory. Maybe it'll say, Hey,
+
+546
+00:41:01,373 --> 00:41:06,013
+all of you are chatting. None of you have something to do Friday night. Why don't you all go to this board
+
+547
+00:41:06,014 --> 00:41:11,054
+game cafe and go play board games. So I know you all like board games or Hey, did you know that
+
+548
+00:41:11,054 --> 00:41:16,094
+this new theater show is in town? And five of you had recently been talking about your interest in
+
+549
+00:41:16,094 --> 00:41:20,733
+Roman history. This is an amazing play about this part of Roman history, or it's an amazing,
+
+550
+00:41:20,733 --> 00:41:26,893
+you know, Shakespeare from that era. You should go see it. And maybe the AI will finally put us
+
+551
+00:41:26,893 --> 00:41:31,933
+together to actually get us to do things because I think the joy of humanity is being together,
+
+552
+00:41:31,934 --> 00:41:37,774
+experiencing things in the world, adventure, you know, travel, you know, going out. And if we all
+
+553
+00:41:37,773 --> 00:41:41,933
+just sit at home talking to our agents, that's very dystopian. But I think if the agents are like,
+
+554
+00:41:41,934 --> 00:41:46,334
+I found something great, all of you go and maybe you'll meet new people. I think that can be so
+
+555
+00:41:46,333 --> 00:41:52,013
+empowering. So I've always wanted this to exist. It's never quite happened for a million reasons,
+
+556
+00:41:52,014 --> 00:41:56,494
+but maybe AI can be the catalyst. Yeah, that's, that's really, I love that, man. I was going to
+
+557
+00:41:56,494 --> 00:42:00,733
+show you this, we can plan anything again, where like it just searches the mom blogs and the local
+
+558
+00:42:00,733 --> 00:42:04,413
+blogs to find stuff for me and my family to do. But I think the missing piece is the human
+
+559
+00:42:04,414 --> 00:42:08,014
+connection part. Like especially in the Bay area, like we all pretend to be busier than we actually
+
+560
+00:42:08,014 --> 00:42:14,414
+are. Yeah. It's like, it's like, it's a lot of performative busyness. Yeah. It's like, it's like,
+
+561
+00:42:14,414 --> 00:42:17,774
+if you want to hang on to Saturday, you almost kind of feel bad. You almost feel like I should
+
+562
+00:42:17,773 --> 00:42:21,534
+be more important than randomly hanging out with someone on Saturday. No, it's like, why don't we,
+
+563
+00:42:21,534 --> 00:42:25,773
+but I think two weeks from now. Yeah. But I think what's amazing with something like this is you
+
+564
+00:42:25,773 --> 00:42:30,574
+could put this out there and then, you know, if you said you're going and another family said they
+
+565
+00:42:30,574 --> 00:42:34,014
+were going, then all of a sudden it's like, Hey, you guys are both going, you should say hi there.
+
+566
+00:42:34,733 --> 00:42:38,413
+And, and again, if you put this out to your community and your groups and everybody sees
+
+567
+00:42:38,414 --> 00:42:42,574
+the same things and it's kind of a shared thing, but it matches you up when you say you're
+
+568
+00:42:42,574 --> 00:42:47,773
+interested. Like there's so much power in that. And, and, and I love that you've started to figure
+
+569
+00:42:47,773 --> 00:42:52,094
+out how to aggregate what is otherwise pretty hard to find information because that's the beginning
+
+570
+00:42:52,094 --> 00:42:55,454
+of getting people out more. Yeah. I think there's like, I think the hard part of this thing is like
+
+571
+00:42:55,454 --> 00:42:59,294
+the social dynamics. Like, like my daughter has just like a lot of drama for girlfriends
+
+572
+00:42:59,293 --> 00:43:02,574
+for some reason. I don't know why. Yeah. So like, you know, she wants to call her friend
+
+573
+00:43:02,574 --> 00:43:06,173
+a, but not friend B and like, you know, so maybe it has to be like a double opt in process. It's
+
+574
+00:43:06,173 --> 00:43:12,653
+like, you know, I opt in to go out with Josh and Josh opt in to go with me. I think there's a lot
+
+575
+00:43:12,653 --> 00:43:16,974
+of nuance that has to be captured here. And as I said, the most awkward thing is to go, who wants
+
+576
+00:43:16,974 --> 00:43:21,374
+to go out Friday night? And when you get crickets on like a text thread or something, you're like
+
+577
+00:43:21,373 --> 00:43:24,893
+super kind of embarrassed because you feel like everybody else has having more fun than you.
+
+578
+00:43:24,893 --> 00:43:29,773
+And so like, there's so much social nuance. And so maybe we can never capture this in software,
+
+579
+00:43:29,773 --> 00:43:34,413
+but I'm optimistic that we can finally build products that fundamentally succeed in the goal
+
+580
+00:43:34,414 --> 00:43:38,974
+of getting us to do more together. Yeah. I think, Josh, maybe I'll just build it for you. What do
+
+581
+00:43:38,974 --> 00:43:46,494
+you think? I'll do this. But yeah, I love it, Peter. I'll try my best. Cool. All right. Well,
+
+582
+00:43:46,494 --> 00:43:49,854
+I think, I think we covered some pretty awesome topics from personal agents to our types of
+
+583
+00:43:49,853 --> 00:43:54,893
+consumer apps and markets. And like, I'm really excited for a new job, man, because if there's
+
+584
+00:43:54,893 --> 00:44:00,413
+one person to be an investing consumer, it's got to be you. Oh, thanks. It is such an incredible
+
+585
+00:44:00,414 --> 00:44:04,734
+time to be building things. And it's so wonderful to get to see so many people really trying to
+
+586
+00:44:04,733 --> 00:44:09,853
+invent the future. And I think with all these new capabilities of AI, with all these new ways of,
+
+587
+00:44:09,853 --> 00:44:14,653
+you know, we can imagine things and prototype them and feel them quickly. We can build them
+
+588
+00:44:14,653 --> 00:44:18,733
+into our agents and then realize that should be a whole product experience itself. Like,
+
+589
+00:44:18,733 --> 00:44:23,213
+I think we're going to have this massive explosion and wave a new consumer stuff. And in a few years,
+
+590
+00:44:23,213 --> 00:44:26,173
+we're going to look back and we're going to be like, I'm so glad we have this new set of
+
+591
+00:44:26,173 --> 00:44:30,014
+products that we use every day. What can people reach out to you or maybe like try to get some
+
+592
+00:44:30,014 --> 00:44:35,134
+investment from you and the team? Like where can people reach out to? The best way to reach out to
+
+593
+00:44:35,134 --> 00:44:40,813
+me is find me on Twitter or LinkedIn, reach out to me there. You can always, or X, not Twitter.
+
+594
+00:44:41,373 --> 00:44:48,813
+You can always email me. I'm jelman@a16z.com. I'm trying to be out there more. And I just love
+
+595
+00:44:48,813 --> 00:44:53,134
+meeting and jamming with consumer founders. It's a great time. Yeah. And I can highly recommend
+
+596
+00:44:53,134 --> 00:44:56,894
+Josh. I think you're one of the nicest investors I've ever met. So kudos to you.
+
+597
+00:44:56,893 --> 00:45:00,333
+Thank you. Awesome. Thank you so much, Peter. This is really fun.
+
+598
+00:45:00,333 --> 00:45:00,733
+Awesome.
