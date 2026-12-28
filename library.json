@@ -2,6 +2,106 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "jordi-visser_2026-12-27_trust-is-the-new-liquidity-inside-the-cross-asset-risk-monitor.html",
+   "title": "Trust Is the New Liquidity: Inside the Cross-Asset Risk Monitor",
+   "channel": "Jordi Visser",
+   "date": "2026-12-27",
+   "speakers": "Jordi Visser",
+   "thread_line": "6 threads · Jordi Visser on Bitcoin in 2027 · banks and AI agent hacks · V-bottom signals · cross-asset risk monitor",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "crypto",
+    "dev-workflow",
+    "finance",
+    "macro-rates"
+   ],
+   "entities": [
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "BUYING-ADDING",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "ethereum",
+     "ticker": "ETH",
+     "display": "Ethereum",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "gold",
+     "ticker": null,
+     "display": "Gold",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "silver",
+     "ticker": "SLV",
+     "display": "Silver",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "smh",
+     "ticker": null,
+     "display": "SMH",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": "first 13 weeks",
+     "color": "amber"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "BUYING-ADDING",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "eli-lilly",
+     "ticker": "LLY",
+     "display": "Eli Lilly",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "dell",
+     "ticker": "DELL",
+     "display": "Dell",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "binance",
+     "ticker": null,
+     "display": "Binance",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "peter-yang_2026-12-27_personal-agents-clearly-explained-for-2027-grok-bot-muse-dots-duet-instinct-josh-elman.html",
    "title": "Personal Agents, Clearly Explained for 2027: Grok Bot, Muse, Dots, Duet, Instinct | Josh Elman",
    "channel": "Peter Yang",

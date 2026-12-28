@@ -1119,6 +1119,7 @@
   "skydio": {"name": "Skydio", "ticker": null, "kind": "company", "aliases": []},
   "slack": {"name": "Slack", "ticker": null, "kind": "product", "aliases": []},
   "slb": {"name": "SLB", "ticker": "SLB", "kind": "company", "aliases": ["slb (slb)"]},
+  "smh": {"name": "SMH", "ticker": null, "kind": "fund", "aliases": []},
   "smic": {"name": "SMIC", "ticker": "0981.HK", "kind": "company", "aliases": ["smic (0981.hk)"]},
   "snap": {"name": "Snap", "ticker": "SNAP", "kind": "company", "aliases": ["snap (snap)", "snapchat"]},
   "snapple": {"name": "Snapple", "ticker": null, "kind": "company", "aliases": []},
