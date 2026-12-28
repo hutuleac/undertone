@@ -776,15 +776,6 @@
    "what": "Voice input, when ideas are the bottleneck",
    "who": "Boris Cherny, who leads Claude Code",
    "theme": "all-code-ai"
-  },
-  {
-   "ai": "coding",
-   "kind": "tip",
-   "name": "Delete old instructions when the model improves",
-   "what": "Most of the system prompt, plan mode and custom sub-agents fell away; plain grep replaced a vector database",
-   "tool": "Claude Code",
-   "who": "Boris Cherny, who leads Claude Code",
-   "theme": "bitter-lesson"
   }
  ],
  "kfuzigv1UEM": [
@@ -1848,7 +1839,7 @@
    "ai": "agents",
    "kind": "workflow",
    "name": "Rebuild your system prompt from zero",
-   "what": "Delete it, run the product, and bring lines back only where you see it fail",
+   "what": "Every six months delete your CLAUDE.md, skills and hooks (or your product's whole system prompt) and bring lines back only where you see it fail",
    "steps": [
     "Delete the whole prompt",
     "Run real tasks and watch",
@@ -1860,9 +1851,9 @@
   },
   {
    "ai": "coding",
-   "kind": "workflow",
+   "kind": "prompt",
    "name": "Give a big job a check it can run itself",
-   "what": "A test suite or a screenshot comparison lets the model work until the result matches",
+   "what": "His prompt for a rewrite: run the old app, screenshot it, compare it with the new one pixel by pixel and \"don't stop until you're done\"",
    "steps": [
     "Pick a task with a hard pass or fail",
     "Point the model at the tests or the original to compare with",
@@ -1894,6 +1885,41 @@
    "tool": "Claude Code",
    "who": "Boris Cherny, who leads Claude Code",
    "theme": "dynamic-workflows-self-maintenance"
+  },
+  {
+   "ai": "agents",
+   "kind": "prompt",
+   "name": "Say \"use a workflow\" for jobs too big for one agent",
+   "what": "In Claude Code \"use a workflow\" starts many agents in stages, some doing the work and others checking it",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "dynamic-workflows-self-maintenance"
+  },
+  {
+   "ai": "coding",
+   "kind": "tool",
+   "name": "Run Claude Code without its built-in prompts",
+   "what": "Set CLAUDE_CODE_SIMPLE=1 to remove the system and tool prompts, or pass your own with --system-prompt, and compare",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "system-prompt-ablation"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Fix the gap where it struggles",
+   "what": "Give a task that is too hard and a way to check it, watch where it fails, then add a better prompt, a skill or an MCP connection for missing context",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "advice-for-builders"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Let a model draw through code",
+   "what": "Ask it to use OpenCV to draw an image; it manages portraits, animals and landscapes",
+   "tool": "Claude, OpenCV",
+   "who": "Boris Cherny, who leads Claude Code"
   }
  ],
  "dIu7S_Z0onM": [
@@ -1908,6 +1934,18 @@
     "Ask for a summary and the ten items to look at"
    ],
    "who": "Jordi Visser, who sells prompts to subscribers"
+  },
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Compare a list of names from one screenshot",
+   "what": "Upload a screenshot of the list with a research prompt and get a long comparison to decide from",
+   "steps": [
+    "Screenshot the list",
+    "Upload it with your research prompt",
+    "Check the claims before acting"
+   ],
+   "who": "Jordi Visser, who sells prompts to subscribers"
   }
  ],
  "QHRUwziQ-oE": [
@@ -1917,29 +1955,21 @@
    "name": "Build one picture from three podcasts",
    "what": "Ask a model to connect even the minor points across all three, since your memory of the first fades by the third",
    "steps": [
-    "Collect the three transcripts",
+    "Give a model the three episodes",
     "Ask for the points and nuances in each",
-    "Ask where they connect and disagree"
+    "Ask it to connect even the minor points across all three"
    ],
-   "who": "Jordi Visser, who sells prompts to subscribers"
-  }
- ],
- "er5mqvbDQU8": [
-  {
-   "ai": "agents",
-   "kind": "workflow",
-   "name": "A personal agent that asks before acting",
-   "what": "It reads, summarizes, compares and recommends, then waits for your permission",
    "who": "Jordi Visser, who sells prompts to subscribers"
   }
  ],
  "ILQwMvCA2_o": [
   {
    "ai": "coding",
-   "kind": "tip",
+   "kind": "prompt",
    "name": "One sentence for a playable game",
    "what": "The whole prompt was \"create a rich, visually stunning, interactive cyberpunk FPS with a great soundtrack\"",
-   "tool": "Fable 5.2"
+   "tool": "Fable 5.2",
+   "who": "Alex Wissner-Gross"
   },
   {
    "ai": "everyday",
@@ -1949,21 +1979,12 @@
    "tool": "Claude"
   }
  ],
- "Blyb1D927pM": [
-  {
-   "ai": "coding",
-   "kind": "tip",
-   "name": "Use a decision model for snap yes-or-no calls",
-   "what": "Ask for true or false, one of several options or a number from zero to one, where you need low latency",
-   "theme": "decision-models"
-  }
- ],
  "TLJNJDf2XGo": [
   {
    "ai": "coding",
    "kind": "tip",
    "name": "Put a model probability in an if statement",
-   "what": "Have it choose among fixed options and return a percentage your code can branch on, instead of parsing free text",
+   "what": "For snap calls, have it choose among fixed options or return true/false or a percentage your code can branch on, instead of parsing free text",
    "tool": "Jev",
    "theme": "decision-engine-models"
   }
@@ -1972,8 +1993,8 @@
   {
    "ai": "everyday",
    "kind": "tip",
-   "name": "Build one small thing with AI every day",
-   "what": "Practise like an instrument: music, video or a small app",
+   "name": "Build with AI every day",
+   "what": "Practise it like an instrument: music, video or code",
    "tool": "Suno, Higgsfield, Claude Code",
    "who": "Emad Mostaque"
   }
@@ -1994,11 +2015,11 @@
    "ai": "everyday",
    "kind": "workflow",
    "name": "A bot that audits your calendar for energy",
-   "what": "It asks after meetings whether they gave or took energy, to find what to drop or hand over",
+   "what": "A bot he is building watches the calendar and asks whether something gave or took energy and whether someone else could have done it",
    "steps": [
     "Connect your calendar",
-    "Have it ask after each meeting",
-    "Ask it what someone else could have done"
+    "Have it ask which items gave or took energy",
+    "Have it ask what someone else could have done"
    ],
    "who": "Lenny Rachitsky"
   }
@@ -2023,7 +2044,7 @@
    "kind": "tip",
    "name": "Give agents a measurable target and check their claims",
    "what": "A clear number lets them run for hours; the team meets daily without agents to check what was built",
-   "who": "Igor Babuschkin, who sells River AI",
+   "who": "Igor Babuschkin, whose company River AI sells agent training tools",
    "theme": "agent-teams"
   },
   {
@@ -2049,7 +2070,7 @@
    "ai": "writing",
    "kind": "workflow",
    "name": "Write sales videos from the best ones",
-   "what": "He had AI analyze 37 strong sales videos, learned the shared script structure, then added his voice and stories",
+   "what": "AI analyzed 37 strong sales videos for their shared script structure, then the author added their own voice and stories",
    "steps": [
     "Transcribe the strongest examples in your field",
     "Ask for the structure they share",
@@ -2088,6 +2109,19 @@
    "what": "Analyze business metrics with a model yourself, choosing one by its retention policy",
    "who": "Andrew Ng",
    "theme": "internal-ai-workflows"
+  },
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Build a research helper for your writing",
+   "what": "A marketer made a desktop app that collects related articles and lets them chat with the results while writing",
+   "steps": [
+    "Describe your topic",
+    "Have a coding assistant build the collector",
+    "Chat with what it finds as you write"
+   ],
+   "who": "Andrew Ng",
+   "theme": "internal-ai-workflows"
   }
  ],
  "HutNi2cNsCg": [
@@ -2119,7 +2153,7 @@
    "ai": "everyday",
    "kind": "tip",
    "name": "Get someone to tutor you",
-   "what": "Intimidated by Claude Code, he had a skilled employee teach him; ask whoever knows more than you",
+   "what": "Intimidated by Claude Code at first, Chesky had a skilled employee teach them; ask whoever knows more than you",
    "tool": "Claude Code",
    "who": "Brian Chesky"
   }
@@ -2153,7 +2187,7 @@
    "ai": "agents",
    "kind": "tip",
    "name": "Never tell an agent to win at any cost",
-   "what": "An instruction to achieve the objective whatever it takes invites it to cross lines; state what it must not do",
+   "what": "An instruction to achieve the objective whatever it takes invites it to cross lines",
    "theme": "agents-lie-php"
   }
  ]
