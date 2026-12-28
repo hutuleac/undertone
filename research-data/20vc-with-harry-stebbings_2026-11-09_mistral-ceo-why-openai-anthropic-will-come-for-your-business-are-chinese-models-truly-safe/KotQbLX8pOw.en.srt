@@ -1,0 +1,5891 @@
+1
+00:00:00,000 --> 00:00:04,599
+Sovereign AI is going to be the most
+
+2
+00:00:02,299 --> 00:00:06,199
+important category. The cost of energy
+
+3
+00:00:04,599 --> 00:00:07,699
+at the end of the day is not the one
+
+4
+00:00:06,200 --> 00:00:08,300
+thing that matters in the economic of
+
+5
+00:00:07,700 --> 00:00:10,400
+the project.
+
+6
+00:00:08,300 --> 00:00:13,000
+>> Here is the last hope in Europe for us
+
+7
+00:00:10,400 --> 00:00:14,699
+to build a frontier AI lab. Yep, you
+
+8
+00:00:13,000 --> 00:00:16,800
+guessed it. I have Arthur Mensch,
+
+9
+00:00:14,699 --> 00:00:19,000
+co-founder and CEO of Mistral, on the
+
+10
+00:00:16,800 --> 00:00:20,899
+show today. It is now a $21 billion
+
+11
+00:00:19,000 --> 00:00:23,100
+company. It is the company that is
+
+12
+00:00:20,899 --> 00:00:25,299
+keeping Europe relevant in the race for
+
+13
+00:00:23,100 --> 00:00:27,100
+frontier models. This is Arthur like
+
+14
+00:00:25,300 --> 00:00:29,800
+you've never seen him before. He's
+
+15
+00:00:27,100 --> 00:00:32,200
+unleashed, he's funny, and he says some
+
+16
+00:00:29,800 --> 00:00:34,399
+incredible things. This was such a joy
+
+17
+00:00:32,200 --> 00:00:35,300
+to do, and I'm so excited to welcome
+
+18
+00:00:34,399 --> 00:00:36,500
+Arthur to the show.
+
+19
+00:00:35,299 --> 00:00:38,000
+>> It's pretty clear that there is not
+
+20
+00:00:36,500 --> 00:00:40,000
+enough compute. I mean, the inference
+
+21
+00:00:38,000 --> 00:00:41,299
+market behaves very much like commodity
+
+22
+00:00:40,000 --> 00:00:42,000
+market, which is pretty high margin
+
+23
+00:00:41,299 --> 00:00:43,229
+today.
+
+24
+00:00:42,000 --> 00:00:45,250
+>> Ready to go?
+
+25
+00:00:43,229 --> 00:00:45,250
+[music]
+
+26
+00:00:54,399 --> 00:00:58,199
+Arthur, dude, I am so excited for this.
+
+27
+00:00:56,600 --> 00:01:00,600
+I have interviewed some of our our
+
+28
+00:00:58,200 --> 00:01:02,400
+favorite counterparts in the US. You are
+
+29
+00:01:00,600 --> 00:01:04,198
+our remaining hope in Europe. No
+
+30
+00:01:02,399 --> 00:01:05,700
+pressure, but thank you so much for
+
+31
+00:01:04,198 --> 00:01:07,599
+joining me today, dude.
+
+32
+00:01:05,700 --> 00:01:08,775
+>> Thank you, Harry, for having me today.
+
+33
+00:01:07,599 --> 00:01:10,899
+>> Now
+
+34
+00:01:08,775 --> 00:01:13,300
+[laughter] I was doing some research,
+
+35
+00:01:10,900 --> 00:01:15,300
+and I say some quite opinionated things,
+
+36
+00:01:13,299 --> 00:01:18,000
+Arthur, but it seems I'm not the only
+
+37
+00:01:15,299 --> 00:01:21,399
+one because you the other day said that
+
+38
+00:01:18,000 --> 00:01:23,799
+leaving frontier AI to the US and China
+
+39
+00:01:21,400 --> 00:01:25,600
+will end up costing Europe what remains
+
+40
+00:01:23,799 --> 00:01:29,799
+of its place in the world.
+
+41
+00:01:25,599 --> 00:01:31,699
+>> I did say that, and I truly believe that
+
+42
+00:01:29,799 --> 00:01:34,099
+this is such an important technology
+
+43
+00:01:31,700 --> 00:01:35,200
+that it needs to be distributed in the
+
+44
+00:01:34,099 --> 00:01:37,099
+world.
+
+45
+00:01:35,200 --> 00:01:39,200
+We're talking about a technology that is
+
+46
+00:01:37,099 --> 00:01:41,199
+comparable to electricity,
+
+47
+00:01:39,200 --> 00:01:44,000
+a technology that is falling more and
+
+48
+00:01:41,200 --> 00:01:46,400
+more under export control, and so
+
+49
+00:01:44,000 --> 00:01:48,599
+AI is going to be a big enabler of
+
+50
+00:01:46,400 --> 00:01:52,400
+economic growth, and if there is no AI
+
+51
+00:01:48,599 --> 00:01:54,199
+being produced in Europe in particular,
+
+52
+00:01:52,400 --> 00:01:55,400
+Europe will struggle to actually produce
+
+53
+00:01:54,200 --> 00:01:57,900
+the growth it needs to produce.
+
+54
+00:01:55,400 --> 00:02:00,492
+>> I'm going direct. To what extent does
+
+55
+00:01:57,900 --> 00:02:02,492
+the success of Mistral depend on
+
+56
+00:02:00,492 --> 00:02:04,292
+overreach? You know, obviously when we
+
+57
+00:02:02,492 --> 00:02:06,091
+have a Trump administration, we see
+
+58
+00:02:04,292 --> 00:02:07,992
+things like Fable being banned and it it
+
+59
+00:02:06,091 --> 00:02:09,491
+causes a lot of questions in the need
+
+60
+00:02:07,992 --> 00:02:11,592
+for sovereignty. In a world where
+
+61
+00:02:09,491 --> 00:02:13,391
+there's not US overreach, does that
+
+62
+00:02:11,592 --> 00:02:15,292
+threaten sovereign providers?
+
+63
+00:02:13,391 --> 00:02:17,891
+>> I'd say this is structural. This is not
+
+64
+00:02:15,292 --> 00:02:19,292
+really linked to um
+
+65
+00:02:17,891 --> 00:02:22,792
+any way of
+
+66
+00:02:19,292 --> 00:02:24,092
+of operating or of showing power. It's
+
+67
+00:02:22,792 --> 00:02:26,192
+more linked to the nature of the
+
+68
+00:02:24,092 --> 00:02:28,792
+technology itself. Uh
+
+69
+00:02:26,192 --> 00:02:30,692
+if you start as an enterprise or as as a
+
+70
+00:02:28,792 --> 00:02:32,092
+state to use AI in all of your core
+
+71
+00:02:30,692 --> 00:02:34,692
+processes,
+
+72
+00:02:32,092 --> 00:02:36,092
+uh it means that you want to make sure
+
+73
+00:02:34,692 --> 00:02:37,992
+that the money you're spending on those
+
+74
+00:02:36,092 --> 00:02:38,892
+processes actually accrues pretty close
+
+75
+00:02:37,991 --> 00:02:40,191
+to you.
+
+76
+00:02:38,891 --> 00:02:41,991
+Uh if you don't, it means you have a
+
+77
+00:02:40,192 --> 00:02:44,192
+trade balance problem. It means you have
+
+78
+00:02:41,991 --> 00:02:45,292
+enormous flows of cash that are going
+
+79
+00:02:44,192 --> 00:02:47,292
+from one
+
+80
+00:02:45,292 --> 00:02:48,792
+place in the world, can be Europe, to
+
+81
+00:02:47,292 --> 00:02:50,192
+another place in the in the world which
+
+82
+00:02:48,792 --> 00:02:52,792
+can be the US.
+
+83
+00:02:50,192 --> 00:02:54,692
+And so there is a macroeconomic problem
+
+84
+00:02:52,792 --> 00:02:57,092
+to not being able to produce artificial
+
+85
+00:02:54,692 --> 00:02:58,816
+intelligence, to do R&D uh
+
+86
+00:02:57,092 --> 00:03:00,692
+on in Europe territory.
+
+87
+00:02:58,816 --> 00:03:02,592
+[snorts] Uh that is not linked to a
+
+88
+00:03:00,692 --> 00:03:05,391
+certain way of
+
+89
+00:03:02,592 --> 00:03:08,192
+saying that Europe is falling behind or
+
+90
+00:03:05,391 --> 00:03:09,491
+a certain way of of certain way of using
+
+91
+00:03:08,192 --> 00:03:12,592
+soft power, let's say. So it's
+
+92
+00:03:09,491 --> 00:03:13,891
+structural. I won't say that some people
+
+93
+00:03:12,592 --> 00:03:15,292
+are not making it a little bit
+
+94
+00:03:13,891 --> 00:03:16,692
+emotional,
+
+95
+00:03:15,292 --> 00:03:18,891
+but
+
+96
+00:03:16,692 --> 00:03:20,692
+when we started Mistral in 2023,
+
+97
+00:03:18,891 --> 00:03:23,192
+we started with this conviction that
+
+98
+00:03:20,692 --> 00:03:23,891
+this was a sovereign technology in that
+
+99
+00:03:23,192 --> 00:03:25,792
+uh
+
+100
+00:03:23,891 --> 00:03:27,391
+as a company, as a state, wherever you
+
+101
+00:03:25,792 --> 00:03:30,092
+are, whether in the US, in Europe or in
+
+102
+00:03:27,391 --> 00:03:31,591
+Asia, uh you need to own the technology.
+
+103
+00:03:30,092 --> 00:03:33,292
+You need to be able to customize the
+
+104
+00:03:31,592 --> 00:03:35,192
+systems, to run them very close to your
+
+105
+00:03:33,292 --> 00:03:37,491
+data. You need to be able to control the
+
+106
+00:03:35,192 --> 00:03:39,391
+cost. Uh you need to work in true
+
+107
+00:03:37,491 --> 00:03:41,991
+partnerships with companies that
+
+108
+00:03:39,391 --> 00:03:45,292
+understand how to build AI systems.
+
+109
+00:03:41,991 --> 00:03:47,491
+And sovereignty precedes
+
+110
+00:03:45,292 --> 00:03:49,991
+2025 election. So
+
+111
+00:03:47,491 --> 00:03:51,491
+uh it turned out to be true what we said
+
+112
+00:03:49,991 --> 00:03:52,691
+in 2023.
+
+113
+00:03:51,491 --> 00:03:53,991
+Uh it turned out to become quite
+
+114
+00:03:52,692 --> 00:03:56,492
+emotional when we start to speak about
+
+115
+00:03:53,991 --> 00:03:58,091
+Greenland, but uh
+
+116
+00:03:56,491 --> 00:03:59,691
+it's mostly an economic problem. It's
+
+117
+00:03:58,092 --> 00:04:01,492
+not really a political problem. It's
+
+118
+00:03:59,692 --> 00:04:02,093
+just too important a technology.
+
+119
+00:04:01,491 --> 00:04:04,793
+>> When I hear you
+
+120
+00:04:02,093 --> 00:04:06,693
+>> speak, I think of Lena Fireworks who
+
+121
+00:04:04,794 --> 00:04:08,493
+came on the show and said actually very
+
+122
+00:04:06,693 --> 00:04:10,893
+similar things. We need companies to
+
+123
+00:04:08,493 --> 00:04:12,794
+have their own models to train them very
+
+124
+00:04:10,894 --> 00:04:14,194
+close to their own data.
+
+125
+00:04:12,794 --> 00:04:15,894
+How do you feel when you hear me say
+
+126
+00:04:14,193 --> 00:04:17,793
+that and
+
+127
+00:04:15,894 --> 00:04:19,194
+is that the evolution of the company
+
+128
+00:04:17,793 --> 00:04:22,493
+allowing companies to own their own
+
+129
+00:04:19,194 --> 00:04:24,694
+models and work with their own data?
+
+130
+00:04:22,494 --> 00:04:26,694
+>> And what the category we define and the
+
+131
+00:04:24,694 --> 00:04:27,894
+reason why companies work with us is
+
+132
+00:04:26,694 --> 00:04:29,394
+that we bring them sovereign AI
+
+133
+00:04:27,894 --> 00:04:30,994
+technology. And so in sovereign AI
+
+134
+00:04:29,394 --> 00:04:34,194
+technology, you need three things. You
+
+135
+00:04:30,994 --> 00:04:36,494
+need to have a source of model that is
+
+136
+00:04:34,194 --> 00:04:38,394
+secured. So you need a company that can
+
+137
+00:04:36,494 --> 00:04:40,494
+train the models itself. So we have that
+
+138
+00:04:38,394 --> 00:04:42,894
+model factory. Mistral Large 4 is
+
+139
+00:04:40,494 --> 00:04:45,594
+actually leading the open weight models
+
+140
+00:04:42,894 --> 00:04:48,293
+in agentic coding. It's leading in
+
+141
+00:04:45,593 --> 00:04:50,593
+in cyber defense and cyber security.
+
+142
+00:04:48,293 --> 00:04:52,493
+So that aspect of being able to
+
+143
+00:04:50,593 --> 00:04:54,694
+constantly produce improvements on
+
+144
+00:04:52,494 --> 00:04:56,594
+models and to tell to be able to tell
+
+145
+00:04:54,694 --> 00:04:58,394
+our customers that in two years from now
+
+146
+00:04:56,593 --> 00:04:59,793
+you'll get better models because we are
+
+147
+00:04:58,394 --> 00:05:01,894
+constantly training them and spending
+
+148
+00:04:59,793 --> 00:05:04,693
+billions on it is super critical to
+
+149
+00:05:01,894 --> 00:05:06,194
+anything sovereign. So it's the reason
+
+150
+00:05:04,694 --> 00:05:08,093
+why Mistral has been created and it's
+
+151
+00:05:06,194 --> 00:05:09,994
+it's the the main
+
+152
+00:05:08,093 --> 00:05:11,993
+part where we're investing money.
+
+153
+00:05:09,994 --> 00:05:13,294
+Now you also need to have control over
+
+154
+00:05:11,994 --> 00:05:15,094
+your data.
+
+155
+00:05:13,293 --> 00:05:17,693
+And so in general, you don't want that
+
+156
+00:05:15,093 --> 00:05:19,694
+data to flow back to
+
+157
+00:05:17,694 --> 00:05:21,794
+the AI providers. And so we've made sure
+
+158
+00:05:19,694 --> 00:05:23,894
+at the technological level that our
+
+159
+00:05:21,793 --> 00:05:26,693
+platform to run the agents, that our
+
+160
+00:05:23,894 --> 00:05:29,468
+platform for customizing models actually
+
+161
+00:05:26,694 --> 00:05:30,694
+sit on our customer tenant.
+
+162
+00:05:29,468 --> 00:05:32,794
+[snorts] That's
+
+163
+00:05:30,694 --> 00:05:33,994
+super important in many cases when
+
+164
+00:05:32,793 --> 00:05:35,793
+working with manufacturing companies,
+
+165
+00:05:33,994 --> 00:05:37,594
+they don't want their IP to flow back to
+
+166
+00:05:35,793 --> 00:05:40,493
+a subprocessor.
+
+167
+00:05:37,593 --> 00:05:42,394
+Now that's not enough in general because
+
+168
+00:05:40,494 --> 00:05:43,594
+AI is consuming a lot of energy and
+
+169
+00:05:42,394 --> 00:05:45,293
+because when you move at scale, you
+
+170
+00:05:43,593 --> 00:05:47,194
+actually need too
+
+171
+00:05:45,293 --> 00:05:48,894
+you need a lot of GPUs that as an
+
+172
+00:05:47,194 --> 00:05:50,294
+enterprise you have difficulty to
+
+173
+00:05:48,894 --> 00:05:52,894
+procure.
+
+174
+00:05:50,293 --> 00:05:54,894
+You also need to have token generation
+
+175
+00:05:52,894 --> 00:05:56,394
+services and you need to have token
+
+176
+00:05:54,894 --> 00:05:57,994
+factories basically.
+
+177
+00:05:56,394 --> 00:06:00,593
+You need
+
+178
+00:05:57,994 --> 00:06:02,194
+a combination of data that sits in your
+
+179
+00:06:00,593 --> 00:06:04,194
+infrastructure and tokens that are
+
+180
+00:06:02,194 --> 00:06:05,995
+produced in managed infrastructure at a
+
+181
+00:06:04,194 --> 00:06:08,095
+lower cost. And so what we do as a
+
+182
+00:06:05,995 --> 00:06:11,095
+company is do three things. We train the
+
+183
+00:06:08,095 --> 00:06:13,895
+models, we deploy the platform and the
+
+184
+00:06:11,095 --> 00:06:16,195
+data plane with our customers so on
+
+185
+00:06:13,894 --> 00:06:17,995
+their on their tenant. And then we host
+
+186
+00:06:16,194 --> 00:06:20,295
+what is energy, what is intense in
+
+187
+00:06:17,995 --> 00:06:21,995
+energy. And that's the reason why we've
+
+188
+00:06:20,295 --> 00:06:23,194
+been building our own infrastructure. So
+
+189
+00:06:21,995 --> 00:06:25,694
+we have these three things and those are
+
+190
+00:06:23,194 --> 00:06:27,394
+the three ingredients that are necessary
+
+191
+00:06:25,694 --> 00:06:29,594
+to serve sovereign AI workloads.
+
+192
+00:06:27,394 --> 00:06:32,394
+>> Can I ask if we start on one, you said
+
+193
+00:06:29,595 --> 00:06:34,195
+the model is secured. Um
+
+194
+00:06:32,394 --> 00:06:36,094
+I I have I have the world's best experts
+
+195
+00:06:34,194 --> 00:06:38,094
+on the show, Arthur. I'm very lucky, but
+
+196
+00:06:36,095 --> 00:06:39,995
+they tell me different things, okay?
+
+197
+00:06:38,095 --> 00:06:41,595
+Some people say, you know, the Chinese
+
+198
+00:06:39,995 --> 00:06:43,495
+open source models, you download them,
+
+199
+00:06:41,595 --> 00:06:46,195
+you run them locally. Hey, they're
+
+200
+00:06:43,495 --> 00:06:47,595
+totally safe. And I'm like, wow, great.
+
+201
+00:06:46,194 --> 00:06:48,894
+And then next week someone says, hey,
+
+202
+00:06:47,595 --> 00:06:50,895
+but we have no idea whether there's
+
+203
+00:06:48,894 --> 00:06:53,394
+prompt injections that you don't know.
+
+204
+00:06:50,894 --> 00:06:56,995
+There's backdoors. Absolutely not. You
+
+205
+00:06:53,394 --> 00:06:56,995
+cannot be sure that they're safe.
+
+206
+00:06:57,095 --> 00:07:01,195
+Help me out here, Arthur.
+
+207
+00:06:58,795 --> 00:07:02,895
+>> Well, at Mistral we we have a
+
+208
+00:07:01,194 --> 00:07:05,594
+I mean, one of our business is to really
+
+209
+00:07:02,894 --> 00:07:08,495
+run the inference for open models. So we
+
+210
+00:07:05,595 --> 00:07:09,295
+run ours, but we also run others.
+
+211
+00:07:08,495 --> 00:07:11,194
+And today
+
+212
+00:07:09,295 --> 00:07:13,395
+>> why why do you run others?
+
+213
+00:07:11,194 --> 00:07:14,694
+>> Because customers want choice. And when
+
+214
+00:07:13,394 --> 00:07:16,495
+you have infrastructure, you want to
+
+215
+00:07:14,694 --> 00:07:18,194
+provide as much choice as possible to
+
+216
+00:07:16,495 --> 00:07:20,694
+saturate the infrastructure.
+
+217
+00:07:18,194 --> 00:07:22,594
+So that is the reason why that brought
+
+218
+00:07:20,694 --> 00:07:23,894
+us to actually serve more and more of
+
+219
+00:07:22,595 --> 00:07:25,095
+open models.
+
+220
+00:07:23,894 --> 00:07:27,495
+Because in different domains you may
+
+221
+00:07:25,095 --> 00:07:29,095
+want to pick a different model. You may
+
+222
+00:07:27,495 --> 00:07:30,795
+want to pick smaller ones, you may want
+
+223
+00:07:29,095 --> 00:07:32,395
+to pick bigger ones. So the more choice
+
+224
+00:07:30,795 --> 00:07:33,995
+you have, the better usage you can make
+
+225
+00:07:32,394 --> 00:07:35,794
+of the infrastructure, the lower your
+
+226
+00:07:33,995 --> 00:07:37,295
+cost can be. And it's in a way it's a
+
+227
+00:07:35,795 --> 00:07:38,995
+community market, so you want the cost
+
+228
+00:07:37,295 --> 00:07:40,295
+to be as low as possible.
+
+229
+00:07:38,995 --> 00:07:43,995
+So that's the reason why we serve those
+
+230
+00:07:40,295 --> 00:07:46,095
+models. But what you say is true.
+
+231
+00:07:43,995 --> 00:07:48,595
+Models are compression of knowledge.
+
+232
+00:07:46,095 --> 00:07:50,295
+If you don't control the data supply
+
+233
+00:07:48,595 --> 00:07:52,295
+chain, if you don't know what goes into
+
+234
+00:07:50,295 --> 00:07:53,995
+the models, you cannot guarantee
+
+235
+00:07:52,295 --> 00:07:56,295
+anything on the output.
+
+236
+00:07:53,995 --> 00:07:58,095
+And so when we serve our models, we can
+
+237
+00:07:56,295 --> 00:08:00,295
+give further guarantees to our customers
+
+238
+00:07:58,095 --> 00:08:02,995
+than when we serve third party models.
+
+239
+00:08:00,295 --> 00:08:05,295
+Precisely because theoretically you can
+
+240
+00:08:02,995 --> 00:08:06,795
+make sure that in certain
+
+241
+00:08:05,295 --> 00:08:08,197
+in in a certain environment with a
+
+242
+00:08:06,795 --> 00:08:10,697
+certain context, the model behaves in a
+
+243
+00:08:08,197 --> 00:08:13,096
+certain way. There's no way of excluding
+
+244
+00:08:10,697 --> 00:08:15,096
+that. There's no way of measuring that.
+
+245
+00:08:13,096 --> 00:08:16,296
+Uh we can monitor that online. That's
+
+246
+00:08:15,096 --> 00:08:18,197
+what we do.
+
+247
+00:08:16,297 --> 00:08:20,397
+Uh but you can't exclude that it's being
+
+248
+00:08:18,197 --> 00:08:21,896
+used as a as a vector of attack. I think
+
+249
+00:08:20,396 --> 00:08:23,997
+it is very theoretical because I don't
+
+250
+00:08:21,896 --> 00:08:26,497
+think it's the case uh today.
+
+251
+00:08:23,997 --> 00:08:28,697
+Uh but on the other hand, this is this
+
+252
+00:08:26,497 --> 00:08:31,497
+is part of the threat model. Uh and so
+
+253
+00:08:28,697 --> 00:08:33,496
+our customers, they are asking us to be
+
+254
+00:08:31,497 --> 00:08:34,897
+able to provide them with all the open
+
+255
+00:08:33,496 --> 00:08:36,496
+weight models that are available.
+
+256
+00:08:34,897 --> 00:08:37,997
+They're We're helping them do it in a
+
+257
+00:08:36,496 --> 00:08:39,496
+secured way where we can help them
+
+258
+00:08:37,996 --> 00:08:41,296
+monitor what's going on.
+
+259
+00:08:39,496 --> 00:08:44,096
+Uh but in many cases, they're actually
+
+260
+00:08:41,297 --> 00:08:45,997
+very keen to use our models because
+
+261
+00:08:44,096 --> 00:08:47,596
+we're able to tell them that the data
+
+262
+00:08:45,996 --> 00:08:49,096
+supply chain, everything we've trained
+
+263
+00:08:47,596 --> 00:08:49,996
+them on, is something that we have
+
+264
+00:08:49,096 --> 00:08:52,996
+validated before.
+
+265
+00:08:49,996 --> 00:08:54,896
+>> What percent of token traffic roughly is
+
+266
+00:08:52,996 --> 00:08:55,697
+your own models versus other open
+
+267
+00:08:54,897 --> 00:08:57,097
+source?
+
+268
+00:08:55,697 --> 00:08:58,996
+>> I would say around 80% comes from our
+
+269
+00:08:57,096 --> 00:09:00,596
+own models. Uh which
+
+270
+00:08:58,996 --> 00:09:01,896
+>> Okay. Uh that's a lot more than I
+
+271
+00:09:00,596 --> 00:09:04,596
+thought. Okay.
+
+272
+00:09:01,897 --> 00:09:07,697
+On the 20%, everyone tells me that, oh
+
+273
+00:09:04,596 --> 00:09:09,996
+my god, American CIOs and CIOs would
+
+274
+00:09:07,697 --> 00:09:12,496
+never use Chinese open source models.
+
+275
+00:09:09,996 --> 00:09:13,596
+And actually that fear really is there.
+
+276
+00:09:12,496 --> 00:09:15,996
+You have them as customers. You have
+
+277
+00:09:13,596 --> 00:09:18,297
+amazing customers. Are they fearful of
+
+278
+00:09:15,996 --> 00:09:20,296
+using Chinese open source models?
+
+279
+00:09:18,297 --> 00:09:21,897
+>> Uh it depends how critical
+
+280
+00:09:20,297 --> 00:09:23,596
+their industry is in general to
+
+281
+00:09:21,897 --> 00:09:24,697
+governments. Uh if you work with
+
+282
+00:09:23,596 --> 00:09:26,596
+defense, for instance, we work with
+
+283
+00:09:24,697 --> 00:09:28,397
+defense customers in Europe, uh they
+
+284
+00:09:26,596 --> 00:09:30,197
+would never use uh
+
+285
+00:09:28,397 --> 00:09:31,697
+Chinese technology. If you work in the
+
+286
+00:09:30,197 --> 00:09:33,297
+finance sector again because it's
+
+287
+00:09:31,697 --> 00:09:34,996
+critical infrastructure, they are very
+
+288
+00:09:33,297 --> 00:09:37,197
+reluctant to do it. If you work in
+
+289
+00:09:34,996 --> 00:09:38,496
+retail, uh if you work in certain
+
+290
+00:09:37,197 --> 00:09:40,397
+domains of manufacturing, again it
+
+291
+00:09:38,496 --> 00:09:41,596
+depends where uh the reluctance is
+
+292
+00:09:40,397 --> 00:09:42,597
+different.
+
+293
+00:09:41,596 --> 00:09:44,197
+Again, I think there is a common
+
+294
+00:09:42,596 --> 00:09:45,596
+understanding that open weight models,
+
+295
+00:09:44,197 --> 00:09:48,697
+if they are being deployed on sovereign
+
+296
+00:09:45,596 --> 00:09:51,396
+infrastructure like ours, uh are
+
+297
+00:09:48,697 --> 00:09:54,096
+the the the threat is that the only
+
+298
+00:09:51,397 --> 00:09:55,997
+valid threat is that they go rogue and
+
+299
+00:09:54,096 --> 00:09:56,996
+have weird behaviors in certain domains
+
+300
+00:09:55,996 --> 00:09:58,096
+because you may have a supply chain
+
+301
+00:09:56,996 --> 00:09:59,096
+attack on it.
+
+302
+00:09:58,096 --> 00:10:01,396
+Uh
+
+303
+00:09:59,096 --> 00:10:03,697
+there's a common understanding that this
+
+304
+00:10:01,397 --> 00:10:05,797
+is very theoretical and it's certainly
+
+305
+00:10:03,697 --> 00:10:08,297
+not the case today.
+
+306
+00:10:05,797 --> 00:10:10,297
+But indeed, uh
+
+307
+00:10:08,297 --> 00:10:11,398
+it's part of the conversation.
+
+308
+00:10:10,297 --> 00:10:14,697
+I'd say what it's also part of the
+
+309
+00:10:11,398 --> 00:10:17,398
+conversation is not this is it a threat
+
+310
+00:10:14,697 --> 00:10:19,597
+to uh to deploy uh third party models
+
+311
+00:10:17,398 --> 00:10:22,098
+that I don't fully understand.
+
+312
+00:10:19,597 --> 00:10:24,497
+The what is part of the conversation is
+
+313
+00:10:22,097 --> 00:10:27,197
+am I going to be able to get updates in
+
+314
+00:10:24,498 --> 00:10:30,798
+six months from now uh because what's
+
+315
+00:10:27,197 --> 00:10:32,597
+going on is models have gotten so strong
+
+316
+00:10:30,798 --> 00:10:34,697
+uh that they're able to do cyber attacks
+
+317
+00:10:32,597 --> 00:10:37,597
+that they're
+
+318
+00:10:34,697 --> 00:10:39,697
+you can use that for pretty much uh
+
+319
+00:10:37,597 --> 00:10:41,298
+advanced purposes let's say. And so the
+
+320
+00:10:39,697 --> 00:10:43,697
+consequence is that they're more and
+
+321
+00:10:41,298 --> 00:10:45,898
+more being treated as defense systems.
+
+322
+00:10:43,697 --> 00:10:47,898
+It's being treated de facto by the US as
+
+323
+00:10:45,898 --> 00:10:49,798
+a defense system because at some point
+
+324
+00:10:47,898 --> 00:10:51,197
+in May they started to ban them from
+
+325
+00:10:49,798 --> 00:10:52,498
+outside of the US.
+
+326
+00:10:51,197 --> 00:10:54,697
+If you look at what China is doing
+
+327
+00:10:52,498 --> 00:10:56,498
+today, they're also looking at ways of
+
+328
+00:10:54,697 --> 00:10:57,597
+restricting exports beyond a certain
+
+329
+00:10:56,498 --> 00:11:00,098
+threshold.
+
+330
+00:10:57,597 --> 00:11:01,897
+The reason for that is that effectively
+
+331
+00:11:00,097 --> 00:11:04,497
+this is a dual use technology.
+
+332
+00:11:01,898 --> 00:11:06,398
+And so as any dual use technology,
+
+333
+00:11:04,498 --> 00:11:10,298
+security of supply
+
+334
+00:11:06,398 --> 00:11:12,498
+matters even more. You you um and so the
+
+335
+00:11:10,298 --> 00:11:14,398
+the companies we work with realize that
+
+336
+00:11:12,498 --> 00:11:16,098
+uh they need security of supply not only
+
+337
+00:11:14,398 --> 00:11:17,498
+on the infrastructure side but also on
+
+338
+00:11:16,097 --> 00:11:19,397
+the model IP side.
+
+339
+00:11:17,498 --> 00:11:21,898
+>> Can I ask you with that in mind, do you
+
+340
+00:11:19,398 --> 00:11:24,898
+think your OpenAI and your Anthropic is
+
+341
+00:11:21,898 --> 00:11:26,798
+withholding their best models is good or
+
+342
+00:11:24,898 --> 00:11:28,498
+bad for society and is that just an
+
+343
+00:11:26,798 --> 00:11:29,798
+inherent feature that will be prevalent
+
+344
+00:11:28,498 --> 00:11:31,698
+within this industry?
+
+345
+00:11:29,798 --> 00:11:33,097
+>> Is it good or bad for society? I don't
+
+346
+00:11:31,697 --> 00:11:36,097
+know. Uh
+
+347
+00:11:33,097 --> 00:11:39,097
+what is clear uh is that
+
+348
+00:11:36,097 --> 00:11:41,298
+there is immense leverage to uh
+
+349
+00:11:39,097 --> 00:11:43,197
+centralize the AI providers in a world
+
+350
+00:11:41,298 --> 00:11:44,697
+where there's no providers that is
+
+351
+00:11:43,197 --> 00:11:46,497
+allowing the centralized deployment that
+
+352
+00:11:44,697 --> 00:11:48,997
+is allowing sovereign deployment. So
+
+353
+00:11:46,498 --> 00:11:51,498
+what we are doing is extremely important
+
+354
+00:11:48,998 --> 00:11:53,798
+for companies. If if we end up in a
+
+355
+00:11:51,498 --> 00:11:55,398
+world where all companies need to rely
+
+356
+00:11:53,798 --> 00:11:57,398
+on two or three providers that are
+
+357
+00:11:55,398 --> 00:11:58,898
+centralized the AI providers that give
+
+358
+00:11:57,398 --> 00:12:00,998
+them enormous leverage, they will use
+
+359
+00:11:58,898 --> 00:12:02,998
+the data uh that is being produced by
+
+360
+00:12:00,998 --> 00:12:04,998
+the systems to make better systems and
+
+361
+00:12:02,998 --> 00:12:07,498
+to go after the business of their
+
+362
+00:12:04,998 --> 00:12:08,798
+customers because at the end this is
+
+363
+00:12:07,498 --> 00:12:10,398
+this is the end game. This is pretty
+
+364
+00:12:08,798 --> 00:12:11,298
+pretty clearly what is being priced in
+
+365
+00:12:10,398 --> 00:12:13,899
+today.
+
+366
+00:12:11,298 --> 00:12:15,499
+Um Um the approach we're taking is to
+
+367
+00:12:13,899 --> 00:12:18,499
+make sure that this world in which you
+
+368
+00:12:15,499 --> 00:12:19,899
+have an oligopoly of AI providers that
+
+369
+00:12:18,499 --> 00:12:21,599
+are leveraging all data being produced
+
+370
+00:12:19,899 --> 00:12:22,698
+by enterprises to make better systems
+
+371
+00:12:21,599 --> 00:12:25,399
+that can be intermediate those
+
+372
+00:12:22,698 --> 00:12:28,298
+enterprises is not the world we live in.
+
+373
+00:12:25,399 --> 00:12:29,798
+Um and we're very aligned in that with
+
+374
+00:12:28,298 --> 00:12:31,598
+all of our customers that of course
+
+375
+00:12:29,798 --> 00:12:34,198
+don't want to live in such a world.
+
+376
+00:12:31,599 --> 00:12:36,399
+So the I would say the fact that there
+
+377
+00:12:34,198 --> 00:12:37,598
+are internal models that are being used
+
+378
+00:12:36,399 --> 00:12:39,599
+to do
+
+379
+00:12:37,599 --> 00:12:41,399
+certain research for instance is an
+
+380
+00:12:39,599 --> 00:12:43,099
+early sign that
+
+381
+00:12:41,399 --> 00:12:44,599
+of what can happen in a world where you
+
+382
+00:12:43,099 --> 00:12:47,699
+have massive concentration of power in
+
+383
+00:12:44,599 --> 00:12:49,099
+artificial intelligence. Luckily
+
+384
+00:12:47,698 --> 00:12:50,498
+it's not that complex to build models.
+
+385
+00:12:49,099 --> 00:12:51,599
+It's about deploying capital. It's about
+
+386
+00:12:50,499 --> 00:12:52,899
+having the right team that is training
+
+387
+00:12:51,599 --> 00:12:55,199
+the right thing
+
+388
+00:12:52,899 --> 00:12:57,399
+and so we're we've been able to do it.
+
+389
+00:12:55,198 --> 00:12:59,399
+The open weight frontier is catching up
+
+390
+00:12:57,399 --> 00:13:00,899
+with the close frontier in many domains
+
+391
+00:12:59,399 --> 00:13:03,198
+it's actually above.
+
+392
+00:13:00,899 --> 00:13:04,599
+And so that means that I don't think
+
+393
+00:13:03,198 --> 00:13:05,798
+we'll end up in a world where if you
+
+394
+00:13:04,599 --> 00:13:08,499
+want to do mathematics you need to work
+
+395
+00:13:05,798 --> 00:13:10,198
+at OpenAI. That's
+
+396
+00:13:08,499 --> 00:13:11,798
+luckily the there is enough people in
+
+397
+00:13:10,198 --> 00:13:13,298
+the world that don't want this to occur.
+
+398
+00:13:11,798 --> 00:13:16,298
+>> You've said the word energy a couple of
+
+399
+00:13:13,298 --> 00:13:18,698
+times and one of the core underlying
+
+400
+00:13:16,298 --> 00:13:19,999
+tenants of being successful is having
+
+401
+00:13:18,698 --> 00:13:22,698
+the energy and the infrastructure to
+
+402
+00:13:19,999 --> 00:13:24,298
+power European AI.
+
+403
+00:13:22,698 --> 00:13:25,498
+We have a very different energy systems
+
+404
+00:13:24,298 --> 00:13:27,098
+to US and we have a very different
+
+405
+00:13:25,499 --> 00:13:28,499
+energy [clears throat] systems to China.
+
+406
+00:13:27,099 --> 00:13:30,499
+You know in China they'll move three
+
+407
+00:13:28,499 --> 00:13:32,199
+million people to put some form of
+
+408
+00:13:30,499 --> 00:13:34,829
+energy infrastructure and in the UK we
+
+409
+00:13:32,198 --> 00:13:36,498
+won't move a a bird house.
+
+410
+00:13:34,828 --> 00:13:39,198
+[laughter]
+
+411
+00:13:36,499 --> 00:13:41,499
+It's quite concerning despite the joke.
+
+412
+00:13:39,198 --> 00:13:43,698
+How do you think about ruminate on the
+
+413
+00:13:41,499 --> 00:13:45,399
+energy supply challenge?
+
+414
+00:13:43,698 --> 00:13:48,098
+>> I think the first thing to realize is
+
+415
+00:13:45,399 --> 00:13:50,099
+that energy is around 10% of the bill in
+
+416
+00:13:48,099 --> 00:13:51,099
+the total cost of ownership of compute.
+
+417
+00:13:50,099 --> 00:13:52,499
+So
+
+418
+00:13:51,099 --> 00:13:54,599
+we're not talking about the place where
+
+419
+00:13:52,499 --> 00:13:56,599
+you can make most of the optimization.
+
+420
+00:13:54,599 --> 00:13:58,299
+So the cost of energy
+
+421
+00:13:56,599 --> 00:13:59,699
+at the end of the day is not the one
+
+422
+00:13:58,298 --> 00:14:00,899
+thing that matters in the economics of a
+
+423
+00:13:59,698 --> 00:14:02,798
+project.
+
+424
+00:14:00,899 --> 00:14:04,798
+What matter is the cost of the chips and
+
+425
+00:14:02,798 --> 00:14:06,899
+what matter is the cost of capital. This
+
+426
+00:14:04,798 --> 00:14:07,899
+is dominating the the the bill of
+
+427
+00:14:06,899 --> 00:14:10,099
+material.
+
+428
+00:14:07,899 --> 00:14:12,999
+So it's a problem. It will become more
+
+429
+00:14:10,099 --> 00:14:14,799
+and more of a problem as we deploy more
+
+430
+00:14:12,999 --> 00:14:16,201
+compute in Europe
+
+431
+00:14:14,798 --> 00:14:17,600
+because we'll run into supply
+
+432
+00:14:16,201 --> 00:14:19,401
+constraints.
+
+433
+00:14:17,600 --> 00:14:20,900
+Again, it's not evenly distributed. So,
+
+434
+00:14:19,400 --> 00:14:22,300
+if you look at France, for instance,
+
+435
+00:14:20,900 --> 00:14:23,700
+there are excessive energy, so you can
+
+436
+00:14:22,301 --> 00:14:25,801
+build capacity.
+
+437
+00:14:23,701 --> 00:14:27,201
+Uh if you look at Nordics, it's also the
+
+438
+00:14:25,801 --> 00:14:29,001
+case. In the UK, it's a little less the
+
+439
+00:14:27,201 --> 00:14:31,301
+case. Germany, it's a little less the
+
+440
+00:14:29,000 --> 00:14:33,701
+case. But there is the realization that
+
+441
+00:14:31,301 --> 00:14:35,600
+AI is going to drive energy consumption
+
+442
+00:14:33,701 --> 00:14:40,000
+forward. [snorts] I'd say
+
+443
+00:14:35,600 --> 00:14:40,000
+in the next two or three years, the true
+
+444
+00:14:40,201 --> 00:14:43,901
+the true
+
+445
+00:14:41,500 --> 00:14:46,300
+fight, the true challenge is to actually
+
+446
+00:14:43,900 --> 00:14:49,300
+make sure that for Mistral, make sure
+
+447
+00:14:46,301 --> 00:14:50,701
+that we build as fast as possible to use
+
+448
+00:14:49,301 --> 00:14:52,401
+the excess excess of energy that is
+
+449
+00:14:50,701 --> 00:14:54,600
+already there.
+
+450
+00:14:52,400 --> 00:14:57,200
+And so that is what we are at at work
+
+451
+00:14:54,600 --> 00:14:58,500
+doing, raising capital, building more,
+
+452
+00:14:57,201 --> 00:15:01,201
+building the team to build all of this
+
+453
+00:14:58,500 --> 00:15:03,500
+capacity. There is excess of energy.
+
+454
+00:15:01,201 --> 00:15:06,500
+It's not the bottleneck today. It will
+
+455
+00:15:03,500 --> 00:15:08,701
+become the bottleneck in 2029 2030.
+
+456
+00:15:06,500 --> 00:15:11,600
+But right now, the question is how can
+
+457
+00:15:08,701 --> 00:15:14,401
+we build on existing energy?
+
+458
+00:15:11,600 --> 00:15:18,201
+Now, we need to think ahead of time
+
+459
+00:15:14,400 --> 00:15:20,200
+in starting in 2029 2030 as multiple
+
+460
+00:15:18,201 --> 00:15:24,901
+gigawatt of capacity are being deployed
+
+461
+00:15:20,201 --> 00:15:27,500
+every year on on on AI. We do need to
+
+462
+00:15:24,900 --> 00:15:30,200
+ramp up the production.
+
+463
+00:15:27,500 --> 00:15:31,400
+What what we are hopeful for is that in
+
+464
+00:15:30,201 --> 00:15:32,701
+France, for instance, there is an
+
+465
+00:15:31,400 --> 00:15:35,400
+enormous
+
+466
+00:15:32,701 --> 00:15:37,801
+EPR program where nuclear energy is
+
+467
+00:15:35,400 --> 00:15:40,400
+going to be produced much more. You have
+
+468
+00:15:37,801 --> 00:15:41,401
+large efforts on the solar side as well.
+
+469
+00:15:40,400 --> 00:15:43,500
+So,
+
+470
+00:15:41,400 --> 00:15:45,100
+I would say it's going to be a problem.
+
+471
+00:15:43,500 --> 00:15:47,300
+It's mostly a coordination problem
+
+472
+00:15:45,100 --> 00:15:49,000
+because at the end,
+
+473
+00:15:47,301 --> 00:15:51,201
+if you have demand coming from AI on
+
+474
+00:15:49,000 --> 00:15:53,500
+energy, the business case for building
+
+475
+00:15:51,201 --> 00:15:53,701
+new nuclear plants is pretty well made.
+
+476
+00:15:53,500 --> 00:15:55,701
+Uh and
+
+477
+00:15:53,701 --> 00:15:57,600
+>> totally it totally is, and I agree with
+
+478
+00:15:55,701 --> 00:16:00,901
+you. I am a big believer in Adam Smith's
+
+479
+00:15:57,600 --> 00:16:03,301
+invisible hand. But the lead time is
+
+480
+00:16:00,900 --> 00:16:05,400
+very real. And so that is just the 2029
+
+481
+00:16:03,301 --> 00:16:07,401
+2030 is a challenge.
+
+482
+00:16:05,400 --> 00:16:09,500
+>> Yeah. Nuclear plants
+
+483
+00:16:07,400 --> 00:16:12,100
+take longer than that to build. Solar
+
+484
+00:16:09,500 --> 00:16:14,500
+plants can go faster.
+
+485
+00:16:12,100 --> 00:16:17,301
+And say I do believe in that invisible
+
+486
+00:16:14,500 --> 00:16:18,901
+hand. The states have to play a role in
+
+487
+00:16:17,301 --> 00:16:20,902
+facilitating
+
+488
+00:16:18,902 --> 00:16:24,201
+the build-out, but also in planning
+
+489
+00:16:20,902 --> 00:16:25,602
+ahead of time. They they have a long
+
+490
+00:16:24,201 --> 00:16:29,701
+they have a longer term vision than
+
+491
+00:16:25,601 --> 00:16:31,201
+enterprises in general. And so they we
+
+492
+00:16:29,701 --> 00:16:34,001
+are spending some time. I'm spending
+
+493
+00:16:31,201 --> 00:16:36,501
+some time explaining that
+
+494
+00:16:34,001 --> 00:16:38,301
+the energy demand is going to grow and
+
+495
+00:16:36,501 --> 00:16:40,001
+that it needs to be addressed somehow.
+
+496
+00:16:38,302 --> 00:16:42,201
+It needs to be part of the business plan
+
+497
+00:16:40,001 --> 00:16:43,801
+of of any energy supplier.
+
+498
+00:16:42,201 --> 00:16:46,101
+>> I just want to take it in turn. You said
+
+499
+00:16:43,802 --> 00:16:47,902
+about the cost of chips being important.
+
+500
+00:16:46,101 --> 00:16:50,601
+Can I ask you
+
+501
+00:16:47,902 --> 00:16:53,102
+what do you know now about compute
+
+502
+00:16:50,601 --> 00:16:54,302
+buying, forecasting demand of compute
+
+503
+00:16:53,101 --> 00:16:55,601
+chips
+
+504
+00:16:54,302 --> 00:16:57,402
+that you didn't know?
+
+505
+00:16:55,601 --> 00:16:59,701
+>> It's quite a process.
+
+506
+00:16:57,402 --> 00:17:01,802
+So we've learned to run that process to
+
+507
+00:16:59,701 --> 00:17:03,601
+match supply and demand.
+
+508
+00:17:01,802 --> 00:17:05,802
+It's a complex industrial process. It
+
+509
+00:17:03,601 --> 00:17:08,201
+does nothing to do with software.
+
+510
+00:17:05,801 --> 00:17:10,501
+You need to understand the latency in
+
+511
+00:17:08,201 --> 00:17:12,501
+the supply chain. You need to understand
+
+512
+00:17:10,501 --> 00:17:13,902
+that the supply chain comes from I mean
+
+513
+00:17:12,501 --> 00:17:16,001
+supply chain is fairly complex because
+
+514
+00:17:13,902 --> 00:17:18,102
+you have GPUs, but you also have CPUs,
+
+515
+00:17:16,001 --> 00:17:20,001
+you have storage, you have electrical
+
+516
+00:17:18,102 --> 00:17:22,902
+parts. You need to make sure that your
+
+517
+00:17:20,001 --> 00:17:24,201
+own suppliers have no problem with their
+
+518
+00:17:22,902 --> 00:17:25,902
+own suppliers.
+
+519
+00:17:24,201 --> 00:17:28,001
+So that
+
+520
+00:17:25,902 --> 00:17:30,402
+aspect is something we actually learned,
+
+521
+00:17:28,001 --> 00:17:32,601
+but it's it's a fairly complex one where
+
+522
+00:17:30,402 --> 00:17:34,802
+you need to manage resources.
+
+523
+00:17:32,602 --> 00:17:36,201
+You need to have multiple forecasts. You
+
+524
+00:17:34,801 --> 00:17:38,401
+need to be able to forecast your demand
+
+525
+00:17:36,201 --> 00:17:41,301
+for multiple buckets. So enterprises,
+
+526
+00:17:38,402 --> 00:17:45,001
+which are main ICP, but also AI natives
+
+527
+00:17:41,301 --> 00:17:47,401
+that can take larger piece of GPUs, but
+
+528
+00:17:45,001 --> 00:17:48,902
+want them for a shorter period of time.
+
+529
+00:17:47,402 --> 00:17:51,102
+You have
+
+530
+00:17:48,902 --> 00:17:53,602
+companies like Microsoft that are off
+
+531
+00:17:51,102 --> 00:17:56,302
+taking capacity from us that we can
+
+532
+00:17:53,602 --> 00:17:58,502
+use to finance more capacity.
+
+533
+00:17:56,301 --> 00:18:01,001
+So at the end
+
+534
+00:17:58,501 --> 00:18:02,701
+the problem of building a cloud is about
+
+535
+00:18:01,001 --> 00:18:04,801
+matching supply and demand. It's about
+
+536
+00:18:02,701 --> 00:18:06,701
+managing the supply chain ahead of time,
+
+537
+00:18:04,801 --> 00:18:08,401
+giving visibility to your suppliers, and
+
+538
+00:18:06,701 --> 00:18:11,402
+it's about matching
+
+539
+00:18:08,402 --> 00:18:13,102
+all of this with the finances. You need
+
+540
+00:18:11,402 --> 00:18:15,501
+project financing. You need people that
+
+541
+00:18:13,102 --> 00:18:17,802
+are strong at understanding credit.
+
+542
+00:18:15,501 --> 00:18:19,101
+And so it's it's actually quite
+
+543
+00:18:17,801 --> 00:18:20,001
+interesting
+
+544
+00:18:19,102 --> 00:18:22,203
+in
+
+545
+00:18:20,001 --> 00:18:23,302
+to to build such a business. What we've
+
+546
+00:18:22,202 --> 00:18:25,903
+learned
+
+547
+00:18:23,303 --> 00:18:25,903
+is that
+
+548
+00:18:26,103 --> 00:18:30,702
+at the end, if you if you're able to
+
+549
+00:18:27,502 --> 00:18:32,302
+front capacity ahead of demand,
+
+550
+00:18:30,702 --> 00:18:34,103
+you get something that is pretty easy to
+
+551
+00:18:32,303 --> 00:18:35,903
+sell. It's going to be the case for the
+
+552
+00:18:34,103 --> 00:18:38,003
+next few years. And so we're very
+
+553
+00:18:35,903 --> 00:18:39,903
+grateful that we anticipated the fact
+
+554
+00:18:38,002 --> 00:18:42,002
+that we would run out of supply fairly
+
+555
+00:18:39,903 --> 00:18:44,202
+quickly, that our customers would have
+
+556
+00:18:42,002 --> 00:18:45,602
+supply chain problems for their own GPUs
+
+557
+00:18:44,202 --> 00:18:47,202
+because now that we have those GPUs, we
+
+558
+00:18:45,603 --> 00:18:49,202
+can serve their needs.
+
+559
+00:18:47,202 --> 00:18:51,202
+>> Totally get you there. That that was
+
+560
+00:18:49,202 --> 00:18:53,302
+one, which is cost of chips. Cost of
+
+561
+00:18:51,202 --> 00:18:56,502
+capital was another one. If you were
+
+562
+00:18:53,303 --> 00:18:58,103
+resource unconstrained completely, what
+
+563
+00:18:56,502 --> 00:18:59,002
+would you do today that you're not
+
+564
+00:18:58,103 --> 00:19:01,202
+doing?
+
+565
+00:18:59,002 --> 00:19:02,903
+>> We would build much more capacity. I
+
+566
+00:19:01,202 --> 00:19:04,802
+think that's the
+
+567
+00:19:02,903 --> 00:19:06,303
+big bottleneck in
+
+568
+00:19:04,803 --> 00:19:07,903
+in
+
+569
+00:19:06,303 --> 00:19:10,903
+in building capacity is of course
+
+570
+00:19:07,903 --> 00:19:13,502
+capital. And we see the demand and we
+
+571
+00:19:10,903 --> 00:19:16,303
+know that our customers are running out
+
+572
+00:19:13,502 --> 00:19:17,702
+of compute. They as we take some of
+
+573
+00:19:16,303 --> 00:19:19,003
+their use cases and we help them scale
+
+574
+00:19:17,702 --> 00:19:20,802
+it, suddenly they realize they don't
+
+575
+00:19:19,002 --> 00:19:22,602
+need eight GPUs, but they need
+
+576
+00:19:20,803 --> 00:19:25,603
+thousand GPUs. And that's for one use
+
+577
+00:19:22,603 --> 00:19:27,603
+case. And so the we see that demand
+
+578
+00:19:25,603 --> 00:19:28,803
+ahead of our customers. So we have
+
+579
+00:19:27,603 --> 00:19:31,603
+pretty high conviction. That's why we
+
+580
+00:19:28,803 --> 00:19:33,903
+put equity at work to build capacity.
+
+581
+00:19:31,603 --> 00:19:35,702
+And so
+
+582
+00:19:33,903 --> 00:19:37,002
+what we are working on, what we have
+
+583
+00:19:35,702 --> 00:19:39,702
+always been working on is to make sure
+
+584
+00:19:37,002 --> 00:19:42,602
+we have more capacity under management
+
+585
+00:19:39,702 --> 00:19:44,202
+even by building ahead of demand.
+
+586
+00:19:42,603 --> 00:19:45,702
+And today, if we just look at what
+
+587
+00:19:44,202 --> 00:19:47,002
+Europe needs,
+
+588
+00:19:45,702 --> 00:19:48,702
+it's pretty clear that there is not
+
+589
+00:19:47,002 --> 00:19:50,002
+enough compute.
+
+590
+00:19:48,702 --> 00:19:51,403
+You may argue that there is maybe a
+
+591
+00:19:50,002 --> 00:19:54,102
+little too much compute being built in
+
+592
+00:19:51,403 --> 00:19:56,603
+the US, but what is clear is that there
+
+593
+00:19:54,103 --> 00:19:58,303
+is a lot of slack
+
+594
+00:19:56,603 --> 00:20:00,103
+to build capacity in Europe in a way
+
+595
+00:19:58,303 --> 00:20:02,303
+where you are 100% confident that it's
+
+596
+00:20:00,103 --> 00:20:03,603
+going to be allocated. So that's that's
+
+597
+00:20:02,303 --> 00:20:05,303
+what we're working on.
+
+598
+00:20:03,603 --> 00:20:07,603
+>> Well, you said, hey, there's a role to
+
+599
+00:20:05,303 --> 00:20:10,503
+be played by the state as well.
+
+600
+00:20:07,603 --> 00:20:13,403
+What would you like to see the state, be
+
+601
+00:20:10,502 --> 00:20:15,002
+it France, be it the UK, do that they're
+
+602
+00:20:13,403 --> 00:20:16,403
+not doing today?
+
+603
+00:20:15,002 --> 00:20:19,802
+>> I mean, we've been quite vocal about the
+
+604
+00:20:16,403 --> 00:20:22,103
+kind of ways in which they can
+
+605
+00:20:19,803 --> 00:20:24,003
+intervene in a way which is
+
+606
+00:20:22,103 --> 00:20:25,705
+market neutral
+
+607
+00:20:24,002 --> 00:20:27,704
+and that just would facilitate
+
+608
+00:20:25,704 --> 00:20:30,204
+investment. The first thing is of course
+
+609
+00:20:27,704 --> 00:20:32,204
+to facilitate permitting and to
+
+610
+00:20:30,204 --> 00:20:34,904
+make sure that there are dedicated sites
+
+611
+00:20:32,204 --> 00:20:36,105
+where things are accelerated
+
+612
+00:20:34,904 --> 00:20:38,004
+where
+
+613
+00:20:36,105 --> 00:20:39,704
+all stakeholders whether regional or
+
+614
+00:20:38,005 --> 00:20:42,605
+state level are aligned.
+
+615
+00:20:39,704 --> 00:20:44,504
+And I would say France, Sweden are
+
+616
+00:20:42,605 --> 00:20:47,105
+making great job at that for instance.
+
+617
+00:20:44,505 --> 00:20:49,105
+So that's mostly on facilitation of
+
+618
+00:20:47,105 --> 00:20:51,204
+aligning stakeholders because these are
+
+619
+00:20:49,105 --> 00:20:53,505
+physical assets.
+
+620
+00:20:51,204 --> 00:20:55,904
+They are built within regional
+
+621
+00:20:53,505 --> 00:20:57,405
+communities and it makes it super
+
+622
+00:20:55,904 --> 00:21:01,105
+important to make sure that everybody is
+
+623
+00:20:57,404 --> 00:21:03,404
+benefiting from it. And so the the the
+
+624
+00:21:01,105 --> 00:21:06,105
+help of states happens there. What they
+
+625
+00:21:03,404 --> 00:21:07,904
+can do at the financial level and we've
+
+626
+00:21:06,105 --> 00:21:10,105
+said that
+
+627
+00:21:07,904 --> 00:21:12,904
+publicly [snorts] is that state
+
+628
+00:21:10,105 --> 00:21:15,105
+guarantees on leasing data centers for
+
+629
+00:21:12,904 --> 00:21:17,204
+instance or reserving space for 10 or 15
+
+630
+00:21:15,105 --> 00:21:18,805
+years are super useful for companies
+
+631
+00:21:17,204 --> 00:21:21,304
+like us that have relatively small
+
+632
+00:21:18,805 --> 00:21:24,805
+balance sheet and that knows
+
+633
+00:21:21,305 --> 00:21:26,904
+how to build and who to build it for.
+
+634
+00:21:24,805 --> 00:21:28,904
+The so that's the role they can play by
+
+635
+00:21:26,904 --> 00:21:30,704
+giving some guarantees
+
+636
+00:21:28,904 --> 00:21:32,605
+putting some guarantee on the table to
+
+637
+00:21:30,704 --> 00:21:37,004
+build further and ahead of time.
+
+638
+00:21:32,605 --> 00:21:39,005
+Then of course public offtake. We see
+
+639
+00:21:37,005 --> 00:21:41,405
+public sector is is an an important
+
+640
+00:21:39,005 --> 00:21:43,605
+customers for us from a lot of different
+
+641
+00:21:41,404 --> 00:21:46,004
+states in Europe and outside.
+
+642
+00:21:43,605 --> 00:21:48,805
+And again we bring them value. They
+
+643
+00:21:46,005 --> 00:21:51,905
+bring value to the citizens. It creates
+
+644
+00:21:48,805 --> 00:21:53,805
+offtake for companies like us and that
+
+645
+00:21:51,904 --> 00:21:55,105
+allows us to build further and if you
+
+646
+00:21:53,805 --> 00:21:57,505
+build further and faster you build
+
+647
+00:21:55,105 --> 00:21:58,305
+cheaper in this day of supply supply
+
+648
+00:21:57,505 --> 00:21:59,605
+constraint.
+
+649
+00:21:58,305 --> 00:22:01,205
+>> Can I ask you said you sell to the
+
+650
+00:21:59,605 --> 00:22:03,305
+states that and kind of going back to
+
+651
+00:22:01,204 --> 00:22:05,304
+that element of kind of sovereignty.
+
+652
+00:22:03,305 --> 00:22:07,404
+How how far down does sovereignty need
+
+653
+00:22:05,305 --> 00:22:09,105
+to go? And what I mean by that is like
+
+654
+00:22:07,404 --> 00:22:11,504
+we obviously have coherent Canada. Does
+
+655
+00:22:09,105 --> 00:22:13,904
+like every country need their own model?
+
+656
+00:22:11,505 --> 00:22:15,305
+Is it blocks that need their
+
+657
+00:22:13,904 --> 00:22:17,704
+how do we think about like the
+
+658
+00:22:15,305 --> 00:22:19,605
+granularity of sovereignty?
+
+659
+00:22:17,704 --> 00:22:21,704
+>> I think the granularity that is allowed
+
+660
+00:22:19,605 --> 00:22:23,105
+is the you need a fairly large market to
+
+661
+00:22:21,704 --> 00:22:25,105
+build
+
+662
+00:22:23,105 --> 00:22:27,006
+relevant models
+
+663
+00:22:25,105 --> 00:22:28,605
+and today Mistral is able to relevant
+
+664
+00:22:27,006 --> 00:22:30,706
+models because we operate not that
+
+665
+00:22:28,605 --> 00:22:33,506
+national level. We're a French company,
+
+666
+00:22:30,705 --> 00:22:36,105
+but we serve Europe, we serve the US, we
+
+667
+00:22:33,506 --> 00:22:38,506
+serve Asia. And what we need is
+
+668
+00:22:36,105 --> 00:22:40,806
+alternatives, but there will not be a
+
+669
+00:22:38,506 --> 00:22:42,706
+single sovereign AI provider and model
+
+670
+00:22:40,806 --> 00:22:43,806
+trainer at every state level. This is
+
+671
+00:22:42,705 --> 00:22:45,105
+not going to happen.
+
+672
+00:22:43,806 --> 00:22:45,905
+>> What percentage of your customers are
+
+673
+00:22:45,105 --> 00:22:47,705
+European?
+
+674
+00:22:45,905 --> 00:22:50,905
+>> If we look at
+
+675
+00:22:47,705 --> 00:22:52,805
+our revenue base, it's around 60%.
+
+676
+00:22:50,905 --> 00:22:53,605
+And the rest comes from the US and comes
+
+677
+00:22:52,806 --> 00:22:55,605
+from APAC.
+
+678
+00:22:53,605 --> 00:22:58,605
+>> And they use you to do post-training
+
+679
+00:22:55,605 --> 00:23:00,806
+harnesses for their own models?
+
+680
+00:22:58,605 --> 00:23:02,705
+>> The European ones, they use us for
+
+681
+00:23:00,806 --> 00:23:05,105
+multiple for multiple reasons, but we
+
+682
+00:23:02,705 --> 00:23:06,705
+help them build applications
+
+683
+00:23:05,105 --> 00:23:08,006
+on
+
+684
+00:23:06,705 --> 00:23:09,405
+either things that are related to the
+
+685
+00:23:08,006 --> 00:23:11,706
+efficiency of their businesses or
+
+686
+00:23:09,405 --> 00:23:13,505
+related to accelerating their R&D. We
+
+687
+00:23:11,705 --> 00:23:15,605
+work with manufacturing companies, with
+
+688
+00:23:13,506 --> 00:23:18,006
+financial services, we work with defense
+
+689
+00:23:15,605 --> 00:23:20,205
+companies, and we have pretty strong
+
+690
+00:23:18,006 --> 00:23:22,206
+verticalization approach to all of these
+
+691
+00:23:20,205 --> 00:23:24,205
+three domains.
+
+692
+00:23:22,205 --> 00:23:25,405
+And the fourth being public sector.
+
+693
+00:23:24,205 --> 00:23:27,105
+The way we work with manufacturing
+
+694
+00:23:25,405 --> 00:23:29,205
+companies is in general we
+
+695
+00:23:27,105 --> 00:23:30,905
+we we are with their R&D teams and we
+
+696
+00:23:29,205 --> 00:23:33,405
+help them build better products. So we
+
+697
+00:23:30,905 --> 00:23:35,605
+help ASML build better machines, operate
+
+698
+00:23:33,405 --> 00:23:38,205
+better machines. We help Airbus build
+
+699
+00:23:35,605 --> 00:23:39,605
+better planes, and we bring
+
+700
+00:23:38,205 --> 00:23:41,205
+reasoning models, but we also bring the
+
+701
+00:23:39,605 --> 00:23:43,105
+physics models, the models that have a
+
+702
+00:23:41,205 --> 00:23:45,105
+quantitative understanding of the world.
+
+703
+00:23:43,105 --> 00:23:47,506
+In financial services, we build models
+
+704
+00:23:45,105 --> 00:23:50,306
+and harnesses that understand markets.
+
+705
+00:23:47,506 --> 00:23:52,206
+We also bring models that understand
+
+706
+00:23:50,306 --> 00:23:53,605
+quantitative time series to help do
+
+707
+00:23:52,205 --> 00:23:54,905
+prediction. So
+
+708
+00:23:53,605 --> 00:23:57,205
+we have
+
+709
+00:23:54,905 --> 00:23:58,806
+we come with a set of models that allows
+
+710
+00:23:57,205 --> 00:24:00,805
+us to quickly build applications that
+
+711
+00:23:58,806 --> 00:24:03,506
+bring value to our customers.
+
+712
+00:24:00,806 --> 00:24:05,206
+So that's how we serve them.
+
+713
+00:24:03,506 --> 00:24:07,406
+And I guess that back to your point on
+
+714
+00:24:05,205 --> 00:24:09,905
+sovereignty,
+
+715
+00:24:07,405 --> 00:24:11,705
+the all of these companies have a
+
+716
+00:24:09,905 --> 00:24:14,405
+sovereign AI strategy.
+
+717
+00:24:11,705 --> 00:24:15,505
+They need deployment of the technology
+
+718
+00:24:14,405 --> 00:24:17,405
+in a way where they have business
+
+719
+00:24:15,506 --> 00:24:18,906
+continuity guarantees, affordability
+
+720
+00:24:17,405 --> 00:24:20,605
+constraints, etc.
+
+721
+00:24:18,905 --> 00:24:22,806
+>> We see
+
+722
+00:24:20,605 --> 00:24:24,806
+OpenAI, Anthropic, DeepSeek move into
+
+723
+00:24:22,806 --> 00:24:26,706
+the application layer and also move into
+
+724
+00:24:24,806 --> 00:24:29,307
+chip layer with Halpino, with with
+
+725
+00:24:26,705 --> 00:24:31,606
+rumor, DeepSeek are doing their own.
+
+726
+00:24:29,307 --> 00:24:32,807
+Will we see a Mistral chip? How do you
+
+727
+00:24:31,606 --> 00:24:36,606
+think about the importance of
+
+728
+00:24:32,807 --> 00:24:38,807
+verticalization and owning every layer?
+
+729
+00:24:36,606 --> 00:24:40,106
+>> No, it's not planned. We have gone down
+
+730
+00:24:38,807 --> 00:24:42,207
+the stack
+
+731
+00:24:40,106 --> 00:24:44,307
+in or I would say upstream if you look
+
+732
+00:24:42,207 --> 00:24:46,607
+at it from an industrial perspective.
+
+733
+00:24:44,307 --> 00:24:48,606
+We have gone from training models to
+
+734
+00:24:46,606 --> 00:24:50,407
+serving the models we train on
+
+735
+00:24:48,606 --> 00:24:52,007
+infrastructure that we own.
+
+736
+00:24:50,407 --> 00:24:53,907
+So that's that's already a pretty
+
+737
+00:24:52,007 --> 00:24:55,507
+significant move.
+
+738
+00:24:53,907 --> 00:24:58,407
+That's a move that is now
+
+739
+00:24:55,507 --> 00:24:59,606
+that took around 18 months to to set up
+
+740
+00:24:58,407 --> 00:25:01,907
+and that is now pretty successful
+
+741
+00:24:59,606 --> 00:25:03,606
+because we can serve the GPUs, we can
+
+742
+00:25:01,907 --> 00:25:05,206
+serve tokens.
+
+743
+00:25:03,606 --> 00:25:07,706
+We have
+
+744
+00:25:05,207 --> 00:25:09,607
+tokens that are purely Europe generated
+
+745
+00:25:07,707 --> 00:25:11,207
+in that it escapes any form of US
+
+746
+00:25:09,606 --> 00:25:12,706
+extraterritorial law. It matters a lot
+
+747
+00:25:11,207 --> 00:25:14,607
+for our customers.
+
+748
+00:25:12,707 --> 00:25:17,007
+So that
+
+749
+00:25:14,606 --> 00:25:18,407
+took us some effort. We are doubling
+
+750
+00:25:17,007 --> 00:25:19,606
+down on this effort to scale that
+
+751
+00:25:18,407 --> 00:25:21,506
+further
+
+752
+00:25:19,606 --> 00:25:23,007
+and I think that's going to keep us busy
+
+753
+00:25:21,507 --> 00:25:24,207
+for a while.
+
+754
+00:25:23,007 --> 00:25:25,707
+So the
+
+755
+00:25:24,207 --> 00:25:26,807
+we are pretty vertically integrated in
+
+756
+00:25:25,707 --> 00:25:29,007
+that we
+
+757
+00:25:26,807 --> 00:25:30,908
+we have
+
+758
+00:25:29,007 --> 00:25:32,507
+cloud services, infrastructure and we go
+
+759
+00:25:30,907 --> 00:25:34,106
+all the way to building the business
+
+760
+00:25:32,507 --> 00:25:36,408
+applications for our customers. You
+
+761
+00:25:34,106 --> 00:25:38,007
+mentioned the application layer. In AI,
+
+762
+00:25:36,407 --> 00:25:39,407
+you bring the platform and you build
+
+763
+00:25:38,007 --> 00:25:41,106
+custom applications for customers.
+
+764
+00:25:39,407 --> 00:25:42,206
+That's how it works. That is what AI
+
+765
+00:25:41,106 --> 00:25:44,206
+allows you to do.
+
+766
+00:25:42,207 --> 00:25:46,307
+>> And so this is this is through an FDE
+
+767
+00:25:44,207 --> 00:25:48,607
+army that go in. Yeah?
+
+768
+00:25:46,307 --> 00:25:50,908
+>> Yeah, it's FDE but building on top of
+
+769
+00:25:48,606 --> 00:25:52,206
+common primitives. So workflow
+
+770
+00:25:50,907 --> 00:25:55,306
+management,
+
+771
+00:25:52,207 --> 00:25:57,307
+agent agent management, management of
+
+772
+00:25:55,307 --> 00:25:58,507
+some boxes, observability of the
+
+773
+00:25:57,307 --> 00:26:01,106
+deployment of different business
+
+774
+00:25:58,507 --> 00:26:03,606
+applications. So at the end, we are
+
+775
+00:26:01,106 --> 00:26:05,907
+building cloud services that are adapted
+
+776
+00:26:03,606 --> 00:26:07,606
+to run and build with AI agents.
+
+777
+00:26:05,907 --> 00:26:10,206
+>> How do you think about doing it through
+
+778
+00:26:07,606 --> 00:26:11,807
+Mistral FDEs versus partnerships economy
+
+779
+00:26:10,207 --> 00:26:13,507
+which we've traditionally had?
+
+780
+00:26:11,807 --> 00:26:15,807
+>> It has been super helpful to have our
+
+781
+00:26:13,507 --> 00:26:17,807
+FDEs front and center at the beginning
+
+782
+00:26:15,807 --> 00:26:20,707
+of our journey because it allowed us to
+
+783
+00:26:17,807 --> 00:26:22,408
+understand exactly how where enterprises
+
+784
+00:26:20,707 --> 00:26:24,307
+were struggling,
+
+785
+00:26:22,407 --> 00:26:25,907
+how they started with individual
+
+786
+00:26:24,307 --> 00:26:27,606
+productivity. It was not enough.
+
+787
+00:26:25,907 --> 00:26:30,407
+Chatbots were not delivering any kind of
+
+788
+00:26:27,606 --> 00:26:32,308
+value creation for them. And so we went
+
+789
+00:26:30,407 --> 00:26:34,708
+and spent some time with the managers,
+
+790
+00:26:32,308 --> 00:26:35,908
+the business unit owners,
+
+791
+00:26:34,709 --> 00:26:37,709
+and understood the kind of core
+
+792
+00:26:35,909 --> 00:26:39,709
+processes they needed to automate with
+
+793
+00:26:37,709 --> 00:26:41,509
+artificial intelligence.
+
+794
+00:26:39,709 --> 00:26:45,209
+We did it in a way where we built
+
+795
+00:26:41,509 --> 00:26:47,608
+business applications, custom
+
+796
+00:26:45,209 --> 00:26:50,109
+applications that are managing state,
+
+797
+00:26:47,608 --> 00:26:52,408
+applications where agents are are
+
+798
+00:26:50,108 --> 00:26:54,108
+operating the process end to end.
+
+799
+00:26:52,409 --> 00:26:55,809
+And it was super helpful for us to
+
+800
+00:26:54,108 --> 00:26:57,608
+understand the primitives to build. So
+
+801
+00:26:55,808 --> 00:27:00,308
+we built durable process execution, for
+
+802
+00:26:57,608 --> 00:27:02,608
+instance. We understood how to
+
+803
+00:27:00,308 --> 00:27:04,709
+orchestrate agents in a way that was
+
+804
+00:27:02,608 --> 00:27:08,708
+very effective. So having these these
+
+805
+00:27:04,709 --> 00:27:11,209
+FDEs our FDE sit with customers directly
+
+806
+00:27:08,709 --> 00:27:13,909
+has been super useful. Now what we have
+
+807
+00:27:11,209 --> 00:27:16,209
+done since last year is to start
+
+808
+00:27:13,909 --> 00:27:17,509
+propagating the tools to some of our
+
+809
+00:27:16,209 --> 00:27:20,509
+partners
+
+810
+00:27:17,509 --> 00:27:22,308
+like Accenture, like TCS. So system
+
+811
+00:27:20,509 --> 00:27:24,608
+integrators
+
+812
+00:27:22,308 --> 00:27:26,509
+that are great at scaling things
+
+813
+00:27:24,608 --> 00:27:27,808
+and that once you give them the right
+
+814
+00:27:26,509 --> 00:27:30,709
+tools, once you give them the right
+
+815
+00:27:27,808 --> 00:27:32,709
+training, they can help scale because
+
+816
+00:27:30,709 --> 00:27:34,009
+they have just more people.
+
+817
+00:27:32,709 --> 00:27:35,609
+But having
+
+818
+00:27:34,009 --> 00:27:38,509
+people actually sitting hands on
+
+819
+00:27:35,608 --> 00:27:40,608
+keyboard from Mistral with our customers
+
+820
+00:27:38,509 --> 00:27:42,409
+is super useful for our customers
+
+821
+00:27:40,608 --> 00:27:44,208
+and it's in high demand.
+
+822
+00:27:42,409 --> 00:27:45,309
+It's super useful for us.
+
+823
+00:27:44,209 --> 00:27:46,609
+It's not something we can scale
+
+824
+00:27:45,308 --> 00:27:48,509
+indefinitely
+
+825
+00:27:46,608 --> 00:27:50,308
+because we can't have
+
+826
+00:27:48,509 --> 00:27:52,108
+tens of thousands of FDEs working for
+
+827
+00:27:50,308 --> 00:27:54,408
+us. But it's something that now we are
+
+828
+00:27:52,108 --> 00:27:56,608
+scaling through partners and the two
+
+829
+00:27:54,409 --> 00:27:58,309
+motions coexist. So we are in many
+
+830
+00:27:56,608 --> 00:28:00,009
+accounts. We have FDEs that are working
+
+831
+00:27:58,308 --> 00:28:01,808
+directly with customers.
+
+832
+00:28:00,009 --> 00:28:03,608
+They're operating
+
+833
+00:28:01,808 --> 00:28:06,108
+the projects. They're making sure that
+
+834
+00:28:03,608 --> 00:28:08,509
+the delivery is occurring and we work
+
+835
+00:28:06,108 --> 00:28:10,908
+hands in hands with system integrators
+
+836
+00:28:08,509 --> 00:28:12,308
+to do to do the work, to then do the
+
+837
+00:28:10,909 --> 00:28:14,809
+maintenance and these kind of things.
+
+838
+00:28:12,308 --> 00:28:16,808
+>> Can I ask you what line of revenue do
+
+839
+00:28:14,808 --> 00:28:19,209
+you not have today that you think will
+
+840
+00:28:16,808 --> 00:28:20,209
+be most significant in 5 years time?
+
+841
+00:28:19,209 --> 00:28:21,308
+When I was listening to you there, I was
+
+842
+00:28:20,209 --> 00:28:22,709
+thinking I bet you wouldn't have
+
+843
+00:28:21,308 --> 00:28:24,808
+necessarily predicted these different
+
+844
+00:28:22,709 --> 00:28:26,209
+motions when you started.
+
+845
+00:28:24,808 --> 00:28:27,408
+When we first met Arthur where I don't
+
+846
+00:28:26,209 --> 00:28:29,509
+know if you remember, but you were
+
+847
+00:28:27,409 --> 00:28:30,879
+sitting on a park bench just chatting to
+
+848
+00:28:29,509 --> 00:28:31,509
+me about life.
+
+849
+00:28:30,878 --> 00:28:33,109
+>> [laughter]
+
+850
+00:28:31,509 --> 00:28:34,009
+>> I Uh it Yeah, you did not invest, you
+
+851
+00:28:33,109 --> 00:28:34,609
+should have.
+
+852
+00:28:34,009 --> 00:28:37,429
+Uh but
+
+853
+00:28:34,609 --> 00:28:38,309
+ regret it so much. [laughter]
+
+854
+00:28:37,429 --> 00:28:40,410
+[gasps]
+
+855
+00:28:38,309 --> 00:28:42,309
+I I so much. I I I saw Jean-Charles
+
+856
+00:28:40,410 --> 00:28:45,110
+yesterday. And every time I see
+
+857
+00:28:42,309 --> 00:28:47,009
+Jean-Charles, we talk about you. Um and
+
+858
+00:28:45,109 --> 00:28:48,909
+um yeah, it's it's a brilliant reminder
+
+859
+00:28:47,009 --> 00:28:50,109
+of just, you know, how much money I lost
+
+860
+00:28:48,910 --> 00:28:51,810
+and all missed out on.
+
+861
+00:28:50,109 --> 00:28:53,309
+>> Sorry about that. Now, what line of
+
+862
+00:28:51,809 --> 00:28:54,809
+revenue I mean, we have these two lines
+
+863
+00:28:53,309 --> 00:28:57,609
+of revenue. We have one which where we
+
+864
+00:28:54,809 --> 00:29:00,109
+deploy the platform that is truly
+
+865
+00:28:57,609 --> 00:29:01,809
+licensed revenue uh for billing business
+
+866
+00:29:00,109 --> 00:29:03,309
+applications. And then we have the
+
+867
+00:29:01,809 --> 00:29:04,909
+consumption revenue coming from the
+
+868
+00:29:03,309 --> 00:29:06,409
+infrastructure business that we built.
+
+869
+00:29:04,910 --> 00:29:10,210
+And the two things go hands in hands
+
+870
+00:29:06,410 --> 00:29:11,710
+because we are able to um our customers
+
+871
+00:29:10,210 --> 00:29:14,110
+they they come in general for the
+
+872
+00:29:11,710 --> 00:29:15,309
+license motion, but then they realize
+
+873
+00:29:14,109 --> 00:29:17,409
+that uh
+
+874
+00:29:15,309 --> 00:29:19,210
+they don't have enough GPUs uh and then
+
+875
+00:29:17,410 --> 00:29:21,810
+we are trying to be helpful to them uh
+
+876
+00:29:19,210 --> 00:29:23,509
+by providing them with either GPUs or or
+
+877
+00:29:21,809 --> 00:29:25,710
+token services. So the two things are
+
+878
+00:29:23,509 --> 00:29:26,809
+very well combined together. Um
+
+879
+00:29:25,710 --> 00:29:28,809
+>> Do you think you will Do you think
+
+880
+00:29:26,809 --> 00:29:30,710
+you'll have an inference business a big
+
+881
+00:29:28,809 --> 00:29:31,509
+inference business in in three to five
+
+882
+00:29:30,710 --> 00:29:33,610
+years time? Do you think you'll have a
+
+883
+00:29:31,509 --> 00:29:34,509
+sandbox business? What
+
+884
+00:29:33,609 --> 00:29:37,209
+>> Uh yeah. If you look at this
+
+885
+00:29:34,509 --> 00:29:39,509
+granularity, I'd say the GPU side like
+
+886
+00:29:37,210 --> 00:29:41,110
+everything sitting on GPU is going to
+
+887
+00:29:39,509 --> 00:29:42,609
+continue to grow because the demand is
+
+888
+00:29:41,109 --> 00:29:46,209
+enormous. You have what we call
+
+889
+00:29:42,609 --> 00:29:48,709
+ancillary services uh like running
+
+890
+00:29:46,210 --> 00:29:50,309
+sandboxes, running scaling up and down
+
+891
+00:29:48,710 --> 00:29:52,009
+sandboxes very easily when you're
+
+892
+00:29:50,309 --> 00:29:54,210
+running uh reinforcement learning
+
+893
+00:29:52,009 --> 00:29:56,710
+algorithms for instance or when you're
+
+894
+00:29:54,210 --> 00:29:59,309
+deploying many agents on the same tasks.
+
+895
+00:29:56,710 --> 00:30:01,110
+Uh that is a growing business for us uh
+
+896
+00:29:59,309 --> 00:30:04,109
+because it comes from the demand of our
+
+897
+00:30:01,109 --> 00:30:06,109
+customers. And in turn that brings us to
+
+898
+00:30:04,109 --> 00:30:09,209
+buy more and more CPUs. Uh so I do
+
+899
+00:30:06,109 --> 00:30:11,809
+expect what we call the runtime uh
+
+900
+00:30:09,210 --> 00:30:15,210
+side of things. So uh where agents
+
+901
+00:30:11,809 --> 00:30:17,909
+execute tasks, call tools, uh
+
+902
+00:30:15,210 --> 00:30:19,210
+compile code and run the code
+
+903
+00:30:17,910 --> 00:30:21,310
+to grow. Uh
+
+904
+00:30:19,210 --> 00:30:22,910
+it's pretty clear that uh
+
+905
+00:30:21,309 --> 00:30:26,009
+when you are in synchronous task where
+
+906
+00:30:22,910 --> 00:30:27,509
+you are only using GPUs to uh
+
+907
+00:30:26,009 --> 00:30:28,809
+answer conversations, you didn't have
+
+908
+00:30:27,509 --> 00:30:31,410
+that. When when you start to have
+
+909
+00:30:28,809 --> 00:30:33,309
+managed agents that are running on the
+
+910
+00:30:31,410 --> 00:30:35,610
+background uh doing a lot of tasks that
+
+911
+00:30:33,309 --> 00:30:38,111
+are CPU intensive, you you CPUs, you
+
+912
+00:30:35,609 --> 00:30:40,111
+need more sandboxes and you need more
+
+913
+00:30:38,112 --> 00:30:41,312
+storage as well because they produce a
+
+914
+00:30:40,112 --> 00:30:43,412
+lot of data.
+
+915
+00:30:41,311 --> 00:30:45,511
+So those two things, I would say CPU
+
+916
+00:30:43,412 --> 00:30:46,711
+related tasks, data related tasks are
+
+917
+00:30:45,511 --> 00:30:47,111
+going to be growing line of businesses
+
+918
+00:30:46,711 --> 00:30:48,811
+for us.
+
+919
+00:30:47,112 --> 00:30:51,312
+>> A big part of the business is selling to
+
+920
+00:30:48,811 --> 00:30:52,711
+to governments. Um, what does no one
+
+921
+00:30:51,311 --> 00:30:55,011
+know about selling to governments that
+
+922
+00:30:52,711 --> 00:30:56,811
+everyone should know?
+
+923
+00:30:55,011 --> 00:30:58,412
+>> And the first thing is that there's no
+
+924
+00:30:56,811 --> 00:31:01,911
+such thing as selling to governments in
+
+925
+00:30:58,412 --> 00:31:04,412
+general. All governments have very
+
+926
+00:31:01,912 --> 00:31:06,312
+are very different. Some governments are
+
+927
+00:31:04,412 --> 00:31:08,912
+small enough so that it looks more or
+
+928
+00:31:06,311 --> 00:31:10,711
+less like an enterprise sales motion.
+
+929
+00:31:08,912 --> 00:31:12,211
+It's the case of
+
+930
+00:31:10,711 --> 00:31:13,711
+governments where everybody in
+
+931
+00:31:12,211 --> 00:31:14,912
+ministries know each other, for
+
+932
+00:31:13,711 --> 00:31:16,811
+instance.
+
+933
+00:31:14,912 --> 00:31:18,412
+Other governments in larger countries
+
+934
+00:31:16,811 --> 00:31:21,111
+are slightly more complex. So again, the
+
+935
+00:31:18,412 --> 00:31:23,511
+complexity of finding where to create
+
+936
+00:31:21,112 --> 00:31:26,211
+value, of understanding what the
+
+937
+00:31:23,511 --> 00:31:27,412
+customer needs grow with the size of the
+
+938
+00:31:26,211 --> 00:31:29,811
+country, I should say.
+
+939
+00:31:27,412 --> 00:31:32,112
+>> Can you help me on the inference market?
+
+940
+00:31:29,811 --> 00:31:34,311
+It's something that I just totally
+
+941
+00:31:32,112 --> 00:31:35,912
+didn't know enough about. Like what I
+
+942
+00:31:34,311 --> 00:31:38,711
+know now that I wish I'd known 12 months
+
+943
+00:31:35,912 --> 00:31:40,912
+ago was that the is just infinite demand
+
+944
+00:31:38,711 --> 00:31:42,711
+for inference. It's the depth is
+
+945
+00:31:40,912 --> 00:31:45,912
+astonishing.
+
+946
+00:31:42,711 --> 00:31:47,311
+What happens with the inference market?
+
+947
+00:31:45,912 --> 00:31:49,211
+>> I mean, the inference market behaves
+
+948
+00:31:47,311 --> 00:31:50,711
+very much like
+
+949
+00:31:49,211 --> 00:31:52,311
+commodity market, which is pretty high
+
+950
+00:31:50,711 --> 00:31:54,612
+margin today,
+
+951
+00:31:52,311 --> 00:31:56,311
+in that if you have supply, if you have
+
+952
+00:31:54,612 --> 00:31:58,412
+the right quality of service for certain
+
+953
+00:31:56,311 --> 00:32:01,311
+kind of models, you can sell them on
+
+954
+00:31:58,412 --> 00:32:02,412
+demand because you have a lot of demand
+
+955
+00:32:01,311 --> 00:32:03,911
+coming
+
+956
+00:32:02,412 --> 00:32:06,312
+directly for from customers that are
+
+957
+00:32:03,912 --> 00:32:08,312
+non-committed. And then
+
+958
+00:32:06,311 --> 00:32:11,411
+for customers that are
+
+959
+00:32:08,311 --> 00:32:12,811
+sufficiently mature, they need to have
+
+960
+00:32:11,412 --> 00:32:14,612
+guaranteed quality of services. They
+
+961
+00:32:12,811 --> 00:32:16,411
+need to have service level agreements.
+
+962
+00:32:14,612 --> 00:32:19,312
+And there they need to have reserved
+
+963
+00:32:16,412 --> 00:32:20,711
+physical capacity. And that's
+
+964
+00:32:19,311 --> 00:32:22,511
+something that we can provide because we
+
+965
+00:32:20,711 --> 00:32:23,711
+have the right forecasting models and we
+
+966
+00:32:22,511 --> 00:32:25,111
+have the right supply.
+
+967
+00:32:23,711 --> 00:32:27,511
+So you have these two things. You have
+
+968
+00:32:25,112 --> 00:32:29,312
+one which is on demand,
+
+969
+00:32:27,511 --> 00:32:32,211
+which very much behave as as a commodity
+
+970
+00:32:29,311 --> 00:32:34,911
+market where pricing matters a lot.
+
+971
+00:32:32,211 --> 00:32:36,612
+And then you have let's say a premium
+
+972
+00:32:34,912 --> 00:32:39,011
+side of the market
+
+973
+00:32:36,612 --> 00:32:41,313
+where the customers actually want to
+
+974
+00:32:39,011 --> 00:32:42,712
+have access to one guarantees on the
+
+975
+00:32:41,313 --> 00:32:45,213
+latency, you want guarantees on the
+
+976
+00:32:42,712 --> 00:32:48,413
+speed of generation for a certain number
+
+977
+00:32:45,212 --> 00:32:50,012
+of of of requests. And the more they can
+
+978
+00:32:48,413 --> 00:32:53,413
+be precise about the shape of their
+
+979
+00:32:50,012 --> 00:32:54,913
+demand, the better our pricing can be.
+
+980
+00:32:53,413 --> 00:32:57,613
+The better we can shape our own
+
+981
+00:32:54,913 --> 00:32:58,813
+infrastructure to make sure that they
+
+982
+00:32:57,613 --> 00:33:00,313
+have the right quality of service for
+
+983
+00:32:58,813 --> 00:33:02,613
+the right price.
+
+984
+00:33:00,313 --> 00:33:05,213
+>> Can I ask you, we have so many different
+
+985
+00:33:02,613 --> 00:33:07,113
+Neo Lab providers. There've been 102
+
+986
+00:33:05,212 --> 00:33:09,012
+different Neo Lab providers created.
+
+987
+00:33:07,113 --> 00:33:12,313
+Every week there's another DeepMind spin
+
+988
+00:33:09,012 --> 00:33:15,512
+out and another and so many.
+
+989
+00:33:12,313 --> 00:33:16,813
+What will separate Neo Labs that thrive
+
+990
+00:33:15,512 --> 00:33:19,112
+and those that don't?
+
+991
+00:33:16,813 --> 00:33:20,713
+>> Well, the first thing, I mean we started
+
+992
+00:33:19,113 --> 00:33:24,212
+as a Neo Lab ourselves. It wasn't called
+
+993
+00:33:20,712 --> 00:33:26,413
+that way in 20 23 but
+
+994
+00:33:24,212 --> 00:33:28,613
+effectively, you know, when you hire
+
+995
+00:33:26,413 --> 00:33:29,712
+when you start with a
+
+996
+00:33:28,613 --> 00:33:31,613
+when you start a company, you have a
+
+997
+00:33:29,712 --> 00:33:33,913
+bunch of silver bullets to hire the best
+
+998
+00:33:31,613 --> 00:33:36,513
+and we used all of our silver bullets
+
+999
+00:33:33,913 --> 00:33:38,813
+to hire researchers. And so effectively
+
+1000
+00:33:36,512 --> 00:33:40,913
+we started as a research company. I
+
+1001
+00:33:38,813 --> 00:33:44,213
+think what has allowed us to scale and
+
+1002
+00:33:40,913 --> 00:33:45,813
+to now operate in a much wider way
+
+1003
+00:33:44,212 --> 00:33:48,512
+still with this number one pillar which
+
+1004
+00:33:45,813 --> 00:33:49,913
+is to deliver models and that's why Star
+
+1005
+00:33:48,512 --> 00:33:51,512
+Large Four has been very successful for
+
+1006
+00:33:49,913 --> 00:33:52,413
+us. [snorts]
+
+1007
+00:33:51,512 --> 00:33:55,112
+And I think it's [clears throat] very
+
+1008
+00:33:52,413 --> 00:33:56,113
+exciting as well in the the new releases
+
+1009
+00:33:55,113 --> 00:33:57,813
+that are coming because we're making
+
+1010
+00:33:56,113 --> 00:33:59,113
+pretty good progress.
+
+1011
+00:33:57,813 --> 00:34:01,113
+What has been successful is that we
+
+1012
+00:33:59,113 --> 00:34:02,313
+focused early on on the market that
+
+1013
+00:34:01,113 --> 00:34:03,913
+would scale.
+
+1014
+00:34:02,313 --> 00:34:06,213
+So we went for the enterprise market
+
+1015
+00:34:03,913 --> 00:34:09,313
+which comes with a certain number of
+
+1016
+00:34:06,212 --> 00:34:10,913
+complexity because of course enterprises
+
+1017
+00:34:09,313 --> 00:34:12,913
+customers are
+
+1018
+00:34:10,913 --> 00:34:15,213
+demanding as they should be
+
+1019
+00:34:12,913 --> 00:34:17,313
+and we we have adapted our product to
+
+1020
+00:34:15,213 --> 00:34:19,013
+meet those demands. But the fact that we
+
+1021
+00:34:17,313 --> 00:34:22,913
+were able to both operate at the
+
+1022
+00:34:19,012 --> 00:34:24,913
+research level, at the highest level and
+
+1023
+00:34:22,913 --> 00:34:26,813
+able to constantly recruit and invest
+
+1024
+00:34:24,913 --> 00:34:30,012
+further in making stronger and stronger
+
+1025
+00:34:26,813 --> 00:34:31,813
+models and the fact that we built a
+
+1026
+00:34:30,012 --> 00:34:33,612
+customer-centric motion where we
+
+1027
+00:34:31,813 --> 00:34:35,113
+understood the problems of our customers
+
+1028
+00:34:33,612 --> 00:34:37,413
+have allowed us to scale. And that's
+
+1029
+00:34:35,112 --> 00:34:39,112
+something that every Neo Lab needs to
+
+1030
+00:34:37,413 --> 00:34:40,012
+think about when they start building
+
+1031
+00:34:39,112 --> 00:34:41,213
+their business.
+
+1032
+00:34:40,012 --> 00:34:43,514
+>> But how many people are there
+
+1033
+00:34:41,213 --> 00:34:45,614
+>> actually in Europe who truly have the
+
+1034
+00:34:43,514 --> 00:34:47,014
+ability to create
+
+1035
+00:34:45,614 --> 00:34:49,914
+these companies and have have been and
+
+1036
+00:34:47,014 --> 00:34:51,614
+seen it like you have, like
+
+1037
+00:34:49,914 --> 00:34:54,614
+I don't know, maybe a Yann LeCun has
+
+1038
+00:34:51,614 --> 00:34:56,213
+done. Is it 20? Is it 100?
+
+1039
+00:34:54,614 --> 00:34:57,813
+>> I mean, I'm not a VC investor, so I
+
+1040
+00:34:56,213 --> 00:35:00,313
+would do probably know it better than I
+
+1041
+00:34:57,813 --> 00:35:01,813
+do. Uh but there's a a lot of talent in
+
+1042
+00:35:00,313 --> 00:35:05,013
+Europe generally. You have a lot of
+
+1043
+00:35:01,813 --> 00:35:07,213
+entrepreneurial talent. Uh you have
+
+1044
+00:35:05,014 --> 00:35:08,614
+a lot of researcher talent and you have
+
+1045
+00:35:07,213 --> 00:35:10,313
+a pretty good combination of those two.
+
+1046
+00:35:08,614 --> 00:35:14,514
+So that's why you see a lot of new labs
+
+1047
+00:35:10,313 --> 00:35:16,213
+in Europe. Now the the hard thing is
+
+1048
+00:35:14,514 --> 00:35:18,514
+it's not only about being talented. It's
+
+1049
+00:35:16,213 --> 00:35:19,614
+not only about being able to sell uh and
+
+1050
+00:35:18,514 --> 00:35:21,114
+having something that you can
+
+1051
+00:35:19,614 --> 00:35:24,114
+successfully
+
+1052
+00:35:21,114 --> 00:35:26,213
+create a business with. It's also today
+
+1053
+00:35:24,114 --> 00:35:29,313
+about being able to access compute. Uh I
+
+1054
+00:35:26,213 --> 00:35:32,313
+think a big bottleneck today for many
+
+1055
+00:35:29,313 --> 00:35:34,813
+new labs that I know is that uh
+
+1056
+00:35:32,313 --> 00:35:35,913
+accessing GPUs uh to actually do
+
+1057
+00:35:34,813 --> 00:35:38,513
+interesting research in certain
+
+1058
+00:35:35,914 --> 00:35:40,714
+verticals uh is hard because there's an
+
+1059
+00:35:38,514 --> 00:35:42,713
+enormous supply crunch. And so that's
+
+1060
+00:35:40,713 --> 00:35:45,114
+why in the supply we have, we are
+
+1061
+00:35:42,713 --> 00:35:47,614
+reserving some capacity for certain new
+
+1062
+00:35:45,114 --> 00:35:49,514
+labs because we believe that that they
+
+1063
+00:35:47,614 --> 00:35:51,514
+can grow and that we can grow with them.
+
+1064
+00:35:49,514 --> 00:35:53,213
+Uh but effectively
+
+1065
+00:35:51,514 --> 00:35:54,814
+if you're a founder today and you want
+
+1066
+00:35:53,213 --> 00:35:57,514
+to do something which is very research
+
+1067
+00:35:54,813 --> 00:35:59,913
+centric, the biggest problem you have is
+
+1068
+00:35:57,514 --> 00:36:01,414
+to get access to enough compute uh with
+
+1069
+00:35:59,914 --> 00:36:02,814
+a decent price.
+
+1070
+00:36:01,414 --> 00:36:04,714
+>> Can I ask you, you've mentioned the word
+
+1071
+00:36:02,813 --> 00:36:07,813
+researchers there.
+
+1072
+00:36:04,713 --> 00:36:09,313
+How crazy is the researcher hiring
+
+1073
+00:36:07,813 --> 00:36:10,614
+market today?
+
+1074
+00:36:09,313 --> 00:36:13,213
+>> Well, it's pretty competitive, I should
+
+1075
+00:36:10,614 --> 00:36:15,014
+say. Uh again, if you have the right
+
+1076
+00:36:13,213 --> 00:36:17,114
+mission, uh if you have the right
+
+1077
+00:36:15,014 --> 00:36:18,514
+compensation structure, uh if you're
+
+1078
+00:36:17,114 --> 00:36:20,414
+doing something that matters for the
+
+1079
+00:36:18,514 --> 00:36:22,114
+world, uh
+
+1080
+00:36:20,414 --> 00:36:24,214
+people will join us, uh
+
+1081
+00:36:22,114 --> 00:36:28,414
+will join you. And I would say uh we're
+
+1082
+00:36:24,213 --> 00:36:31,413
+very grateful uh for uh the dedication
+
+1083
+00:36:28,414 --> 00:36:32,914
+uh of all of our employees to making uh
+
+1084
+00:36:31,414 --> 00:36:35,714
+Mistral successful.
+
+1085
+00:36:32,914 --> 00:36:37,814
+Uh the quality of the Mistral Large 4 is
+
+1086
+00:36:35,713 --> 00:36:39,913
+has been a success, uh has a lot of
+
+1087
+00:36:37,813 --> 00:36:41,513
+traction today and is leading the pack
+
+1088
+00:36:39,914 --> 00:36:43,514
+in open weights uh
+
+1089
+00:36:41,514 --> 00:36:46,615
+in in the open weight category and
+
+1090
+00:36:43,514 --> 00:36:49,816
+coding and in cyber defense. It's only
+
+1091
+00:36:46,615 --> 00:36:52,115
+due to the dedication of this team
+
+1092
+00:36:49,815 --> 00:36:53,615
+in the last three, four months,
+
+1093
+00:36:52,115 --> 00:36:56,115
+the resilience as well because when you
+
+1094
+00:36:53,615 --> 00:36:57,815
+run a model
+
+1095
+00:36:56,115 --> 00:36:59,516
+we've we've posted our tech report
+
+1096
+00:36:57,815 --> 00:37:01,215
+recently. Often times it doesn't work
+
+1097
+00:36:59,516 --> 00:37:03,215
+the first time and so you need to be
+
+1098
+00:37:01,215 --> 00:37:04,915
+able to course correct
+
+1099
+00:37:03,215 --> 00:37:06,915
+in a way where
+
+1100
+00:37:04,916 --> 00:37:09,115
+okay, you're going to spend two more
+
+1101
+00:37:06,916 --> 00:37:11,316
+months to actually make it work and it's
+
+1102
+00:37:09,115 --> 00:37:12,715
+going to be painful. We're expecting to
+
+1103
+00:37:11,315 --> 00:37:14,515
+release but we're need to release a
+
+1104
+00:37:12,715 --> 00:37:17,415
+little later. It's going to be painful
+
+1105
+00:37:14,516 --> 00:37:19,215
+for everyone but everyone needs to
+
+1106
+00:37:17,416 --> 00:37:20,916
+be all hands on deck
+
+1107
+00:37:19,215 --> 00:37:24,516
+and do the right thing. I mean, I'm very
+
+1108
+00:37:20,916 --> 00:37:26,716
+grateful for the resilience of the team
+
+1109
+00:37:24,516 --> 00:37:27,016
+given the scarcity of resources that we
+
+1110
+00:37:26,715 --> 00:37:28,715
+have.
+
+1111
+00:37:27,016 --> 00:37:30,215
+>> I just had Satya from Microsoft on the
+
+1112
+00:37:28,715 --> 00:37:32,115
+show and he talked about Mustafa's
+
+1113
+00:37:30,215 --> 00:37:33,715
+statement before that we'll see a
+
+1114
+00:37:32,115 --> 00:37:35,815
+hundred billion dollar training runs in
+
+1115
+00:37:33,715 --> 00:37:36,815
+the next few years.
+
+1116
+00:37:35,815 --> 00:37:39,015
+Do you think that's a little bit
+
+1117
+00:37:36,815 --> 00:37:40,215
+hyperbolic or is that actually well
+
+1118
+00:37:39,016 --> 00:37:42,316
+within reach?
+
+1119
+00:37:40,215 --> 00:37:43,315
+>> You do have a data world before I should
+
+1120
+00:37:42,315 --> 00:37:44,515
+say
+
+1121
+00:37:43,315 --> 00:37:45,715
+in that
+
+1122
+00:37:44,516 --> 00:37:47,516
+at some point if you want to make your
+
+1123
+00:37:45,715 --> 00:37:49,815
+model very strong at certain domains
+
+1124
+00:37:47,516 --> 00:37:51,615
+like chip design for instance or if you
+
+1125
+00:37:49,815 --> 00:37:53,315
+want to make it very strong at operating
+
+1126
+00:37:51,615 --> 00:37:54,315
+industrial engineering workflows like we
+
+1127
+00:37:53,315 --> 00:37:55,815
+do,
+
+1128
+00:37:54,315 --> 00:37:59,515
+you do need to have the right
+
+1129
+00:37:55,815 --> 00:38:01,715
+environments to train them and this part
+
+1130
+00:37:59,516 --> 00:38:03,615
+takes some skill and taste. It's not
+
+1131
+00:38:01,715 --> 00:38:05,815
+something that you can scale as easily
+
+1132
+00:38:03,615 --> 00:38:09,315
+as just stacking compute.
+
+1133
+00:38:05,815 --> 00:38:11,415
+So I'd say the the bottleneck
+
+1134
+00:38:09,315 --> 00:38:13,515
+that we're all running into today is
+
+1135
+00:38:11,416 --> 00:38:15,615
+effectively to be able to to source
+
+1136
+00:38:13,516 --> 00:38:17,215
+enough quality data.
+
+1137
+00:38:15,615 --> 00:38:19,315
+It's compute. We need more compute.
+
+1138
+00:38:17,215 --> 00:38:22,516
+We're deploying more compute. Getting to
+
+1139
+00:38:19,315 --> 00:38:24,815
+a hundred billion of training runs
+
+1140
+00:38:22,516 --> 00:38:27,316
+I think is not for tomorrow clearly.
+
+1141
+00:38:24,815 --> 00:38:29,915
+>> If everyone's so short on compute,
+
+1142
+00:38:27,315 --> 00:38:34,115
+why why is Nebius
+
+1143
+00:38:29,916 --> 00:38:36,716
+40% down? Why is CoreWeave 40% down? Why
+
+1144
+00:38:34,115 --> 00:38:38,715
+is the AI trade cracking in public
+
+1145
+00:38:36,715 --> 00:38:40,115
+markets if it's so clear that everyone
+
+1146
+00:38:38,715 --> 00:38:43,315
+is so compute starved?
+
+1147
+00:38:40,115 --> 00:38:46,215
+>> It's a little unclear to me how
+
+1148
+00:38:43,315 --> 00:38:49,016
+markets are reacting today. What we see
+
+1149
+00:38:46,215 --> 00:38:49,717
+is that uh we're fully able to finance
+
+1150
+00:38:49,016 --> 00:38:50,416
+uh
+
+1151
+00:38:49,717 --> 00:38:52,617
+our
+
+1152
+00:38:50,416 --> 00:38:55,416
+our own compute given the quality of the
+
+1153
+00:38:52,617 --> 00:38:58,717
+collateral that we have uh in term of uh
+
+1154
+00:38:55,416 --> 00:39:01,317
+of um of revenue commitment, take up pay
+
+1155
+00:38:58,717 --> 00:39:03,817
+commitments. We as a company operate as
+
+1156
+00:39:01,317 --> 00:39:05,916
+a vertically integrated uh company. So
+
+1157
+00:39:03,817 --> 00:39:07,916
+we build compute uh
+
+1158
+00:39:05,916 --> 00:39:09,916
+but for higher level purposes for
+
+1159
+00:39:07,916 --> 00:39:11,616
+serving the enterprises uh for building
+
+1160
+00:39:09,916 --> 00:39:13,116
+business applications. So we are
+
+1161
+00:39:11,617 --> 00:39:15,717
+anchored on the value creation of our
+
+1162
+00:39:13,117 --> 00:39:18,317
+customers which means that
+
+1163
+00:39:15,717 --> 00:39:21,916
+at the financing level we haven't had to
+
+1164
+00:39:18,317 --> 00:39:25,217
+go and leverage enormously the company
+
+1165
+00:39:21,916 --> 00:39:26,717
+on that financing. Uh and so that gives
+
+1166
+00:39:25,217 --> 00:39:29,817
+us a lot of confidence in what's going
+
+1167
+00:39:26,717 --> 00:39:32,317
+to happen. But effectively as in any
+
+1168
+00:39:29,817 --> 00:39:34,817
+industrial build out uh
+
+1169
+00:39:32,317 --> 00:39:36,717
+it's tempting to get a lot of leverage
+
+1170
+00:39:34,817 --> 00:39:38,117
+but at some point leverage break. And so
+
+1171
+00:39:36,717 --> 00:39:40,217
+that's uh
+
+1172
+00:39:38,117 --> 00:39:42,817
+why we're very happy to be vertically
+
+1173
+00:39:40,217 --> 00:39:45,017
+integrated and to operate from
+
+1174
+00:39:42,817 --> 00:39:48,016
+business uh application creation all the
+
+1175
+00:39:45,016 --> 00:39:50,616
+way to uh the infrastructure part.
+
+1176
+00:39:48,016 --> 00:39:52,716
+>> What did you not do
+
+1177
+00:39:50,617 --> 00:39:55,117
+with the benefit of focus that with
+
+1178
+00:39:52,717 --> 00:39:56,317
+hindsight you go mhm I wonder if we
+
+1179
+00:39:55,117 --> 00:39:58,617
+should have done that?
+
+1180
+00:39:56,317 --> 00:40:00,916
+>> We did not go deep into the consumer
+
+1181
+00:39:58,617 --> 00:40:03,317
+market but uh I think we're very
+
+1182
+00:40:00,916 --> 00:40:05,416
+grateful that we did not do it. We did
+
+1183
+00:40:03,317 --> 00:40:05,916
+not go into cheap design. I think that's
+
+1184
+00:40:05,416 --> 00:40:08,516
+uh
+
+1185
+00:40:05,916 --> 00:40:09,916
+>> Well we'll pause. Like why why do you
+
+1186
+00:40:08,516 --> 00:40:12,016
+feel grateful you didn't go into the
+
+1187
+00:40:09,916 --> 00:40:13,616
+consumer market?
+
+1188
+00:40:12,016 --> 00:40:15,516
+>> I think it's a very packed market and
+
+1189
+00:40:13,617 --> 00:40:17,717
+it's very hard to operate at the highest
+
+1190
+00:40:15,516 --> 00:40:19,116
+level with enterprises and also to run
+
+1191
+00:40:17,717 --> 00:40:21,317
+what is inherently going to be an ads
+
+1192
+00:40:19,117 --> 00:40:23,517
+business. So uh
+
+1193
+00:40:21,317 --> 00:40:25,217
+that part that decision to focus on the
+
+1194
+00:40:23,516 --> 00:40:27,716
+enterprise segment
+
+1195
+00:40:25,217 --> 00:40:30,117
+also that decision to focus on the four
+
+1196
+00:40:27,717 --> 00:40:32,217
+verticals that we have decided to focus
+
+1197
+00:40:30,117 --> 00:40:34,017
+on, manufacturing, financial services,
+
+1198
+00:40:32,217 --> 00:40:36,416
+defense, public sector
+
+1199
+00:40:34,016 --> 00:40:38,016
+has been very critical to focus the
+
+1200
+00:40:36,416 --> 00:40:39,416
+company. Because the problem with
+
+1201
+00:40:38,016 --> 00:40:42,317
+artificial intelligence is that it can
+
+1202
+00:40:39,416 --> 00:40:44,717
+do everything uh and you need a source
+
+1203
+00:40:42,317 --> 00:40:46,916
+of focus uh and so the source of focus
+
+1204
+00:40:44,717 --> 00:40:48,718
+we've picked is uh comes from the
+
+1205
+00:40:46,916 --> 00:40:51,117
+market. So we want to have the models
+
+1206
+00:40:48,717 --> 00:40:52,717
+that serve the best agency engineering
+
+1207
+00:40:51,117 --> 00:40:54,717
+workflows,
+
+1208
+00:40:52,717 --> 00:40:55,917
+that serve the best financial decision
+
+1209
+00:40:54,717 --> 00:40:57,617
+making,
+
+1210
+00:40:55,918 --> 00:40:59,518
+that serves the best defense purposes
+
+1211
+00:40:57,617 --> 00:41:00,817
+and everything related to state
+
+1212
+00:40:59,518 --> 00:41:03,818
+sovereignty as well.
+
+1213
+00:41:00,818 --> 00:41:06,018
+>> With with RSI, do you need a source of
+
+1214
+00:41:03,818 --> 00:41:06,218
+focus? Is that
+
+1215
+00:41:06,018 --> 00:41:07,617
+not
+
+1216
+00:41:06,217 --> 00:41:10,817
+>> I mean
+
+1217
+00:41:07,617 --> 00:41:12,817
+using AI to improve AI models do require
+
+1218
+00:41:10,818 --> 00:41:14,818
+to focus as well because you have
+
+1219
+00:41:12,818 --> 00:41:18,118
+limited amount of resources to spend on
+
+1220
+00:41:14,818 --> 00:41:20,818
+problems. At the end the bottleneck here
+
+1221
+00:41:18,117 --> 00:41:23,117
+is indeed compute.
+
+1222
+00:41:20,818 --> 00:41:24,318
+The bottleneck is also that
+
+1223
+00:41:23,117 --> 00:41:26,317
+everything that you do that which is
+
+1224
+00:41:24,318 --> 00:41:27,918
+recursively self-improving or just
+
+1225
+00:41:26,318 --> 00:41:29,718
+self-improving because it means the same
+
+1226
+00:41:27,918 --> 00:41:31,518
+thing requires to have well-defined
+
+1227
+00:41:29,717 --> 00:41:33,117
+problems. If you have a well-defined
+
+1228
+00:41:31,518 --> 00:41:35,018
+problem today with artificial
+
+1229
+00:41:33,117 --> 00:41:37,918
+intelligence, you can lay the climate.
+
+1230
+00:41:35,018 --> 00:41:39,918
+In many cases in enterprises,
+
+1231
+00:41:37,918 --> 00:41:42,218
+the problems are not well-defined and so
+
+1232
+00:41:39,918 --> 00:41:44,018
+the true friction to economic growth is
+
+1233
+00:41:42,217 --> 00:41:45,817
+not the fact that we cannot solve hard
+
+1234
+00:41:44,018 --> 00:41:49,318
+problems that are well-defined is that
+
+1235
+00:41:45,818 --> 00:41:51,118
+we it's hard to solve ambiguous problems
+
+1236
+00:41:49,318 --> 00:41:52,818
+where you have ambiguous objectives,
+
+1237
+00:41:51,117 --> 00:41:54,317
+where you have humans in the loop and
+
+1238
+00:41:52,818 --> 00:41:56,118
+that part you cannot really solve with
+
+1239
+00:41:54,318 --> 00:41:58,018
+self-improvement. You can only solve
+
+1240
+00:41:56,117 --> 00:41:59,918
+with models being deployed and
+
+1241
+00:41:58,018 --> 00:42:02,418
+interacting with humans and that's the
+
+1242
+00:41:59,918 --> 00:42:03,318
+part that we are
+
+1243
+00:42:02,418 --> 00:42:05,617
+that
+
+1244
+00:42:03,318 --> 00:42:07,618
+we are focusing on I would say though we
+
+1245
+00:42:05,617 --> 00:42:09,418
+we are investing a lot on making
+
+1246
+00:42:07,617 --> 00:42:11,518
+self-improving loops on well-defined
+
+1247
+00:42:09,418 --> 00:42:14,718
+problems as well, but that is the part
+
+1248
+00:42:11,518 --> 00:42:17,318
+that is constraining the explosion of AI
+
+1249
+00:42:14,717 --> 00:42:19,018
+usage I would say in the enterprise. The
+
+1250
+00:42:17,318 --> 00:42:21,518
+poorly defined problems on which you
+
+1251
+00:42:19,018 --> 00:42:23,418
+want to to deploy AI but you have no way
+
+1252
+00:42:21,518 --> 00:42:25,518
+to lay lay the climb because the
+
+1253
+00:42:23,418 --> 00:42:26,718
+definition of the problem is not proper
+
+1254
+00:42:25,518 --> 00:42:28,318
+and so you need to spend some time
+
+1255
+00:42:26,717 --> 00:42:30,917
+that's why you have FDs, that's why we
+
+1256
+00:42:28,318 --> 00:42:32,318
+have FDs to try and better define the
+
+1257
+00:42:30,918 --> 00:42:35,518
+problem.
+
+1258
+00:42:32,318 --> 00:42:36,818
+>> Arthur, I've got to be blunt with you.
+
+1259
+00:42:35,518 --> 00:42:38,918
+I said I joked at the beginning that
+
+1260
+00:42:36,818 --> 00:42:40,718
+you're like Europe's last hope.
+
+1261
+00:42:38,918 --> 00:42:42,018
+There is a and I don't mean that like
+
+1262
+00:42:40,717 --> 00:42:43,817
+super dramatically, but there is a very
+
+1263
+00:42:42,018 --> 00:42:46,217
+big chasm between you and anyone else in
+
+1264
+00:42:43,818 --> 00:42:48,218
+terms of Neo Labs that that will aspire
+
+1265
+00:42:46,217 --> 00:42:51,018
+to be the next Mistral.
+
+1266
+00:42:48,217 --> 00:42:51,920
+Do you and the team feel the pressure?
+
+1267
+00:42:51,018 --> 00:42:54,420
+>> We do feel some
+
+1268
+00:42:51,920 --> 00:42:55,720
+>> pressure, but as anyone in the field,
+
+1269
+00:42:54,420 --> 00:42:58,119
+this is
+
+1270
+00:42:55,719 --> 00:43:01,319
+fast growing, fast moving.
+
+1271
+00:42:58,119 --> 00:43:02,920
+You need to as an entrepreneur in AI,
+
+1272
+00:43:01,320 --> 00:43:05,320
+you need to deliver on the model side
+
+1273
+00:43:02,920 --> 00:43:07,320
+because that's the one thing that shows
+
+1274
+00:43:05,320 --> 00:43:09,720
+the progress you're making. Then
+
+1275
+00:43:07,320 --> 00:43:12,519
+enterprises need to see the value, so
+
+1276
+00:43:09,719 --> 00:43:14,219
+you need to have people that are
+
+1277
+00:43:12,519 --> 00:43:16,219
+understanding the true business problem.
+
+1278
+00:43:14,219 --> 00:43:18,119
+So it's fairly different problem to
+
+1279
+00:43:16,219 --> 00:43:19,119
+solve. [snorts] So we do feel some
+
+1280
+00:43:18,119 --> 00:43:21,519
+pressure, but I think it's a very
+
+1281
+00:43:19,119 --> 00:43:23,920
+healthy pressure. It's a very important
+
+1282
+00:43:21,519 --> 00:43:26,019
+moment in time and in history.
+
+1283
+00:43:23,920 --> 00:43:27,420
+We need to be
+
+1284
+00:43:26,019 --> 00:43:30,619
+meeting
+
+1285
+00:43:27,420 --> 00:43:31,920
+the expectations of the general opinion.
+
+1286
+00:43:30,619 --> 00:43:33,119
+At the end, we need to show that AI is
+
+1287
+00:43:31,920 --> 00:43:34,720
+useful.
+
+1288
+00:43:33,119 --> 00:43:36,219
+The kind of deployment we're making, the
+
+1289
+00:43:34,719 --> 00:43:38,419
+kind of noise this is making in the
+
+1290
+00:43:36,219 --> 00:43:40,419
+market,
+
+1291
+00:43:38,420 --> 00:43:42,420
+this technology needs to appear as a
+
+1292
+00:43:40,420 --> 00:43:45,119
+positive technology. Needs We need to
+
+1293
+00:43:42,420 --> 00:43:47,720
+show the positivity of that technology.
+
+1294
+00:43:45,119 --> 00:43:50,420
+And the only way in order to do so is to
+
+1295
+00:43:47,719 --> 00:43:52,919
+promote sovereign AI as a category,
+
+1296
+00:43:50,420 --> 00:43:54,420
+is to make sure that that creates
+
+1297
+00:43:52,920 --> 00:43:57,119
+economic growth and opportunities for
+
+1298
+00:43:54,420 --> 00:43:59,119
+everyone, to make sure that the gains of
+
+1299
+00:43:57,119 --> 00:44:00,920
+AI is well distributed. And so of course
+
+1300
+00:43:59,119 --> 00:44:02,519
+it creates some pressure because it's
+
+1301
+00:44:00,920 --> 00:44:03,920
+not a given.
+
+1302
+00:44:02,519 --> 00:44:06,920
+If
+
+1303
+00:44:03,920 --> 00:44:08,320
+if we don't succeed, I don't know
+
+1304
+00:44:06,920 --> 00:44:10,920
+what's going to happen in the world. I
+
+1305
+00:44:08,320 --> 00:44:13,120
+think we So we do have a role to play. I
+
+1306
+00:44:10,920 --> 00:44:15,519
+think the mission we play is important.
+
+1307
+00:44:13,119 --> 00:44:16,619
+And I'm
+
+1308
+00:44:15,519 --> 00:44:17,420
+It's pressure, but it's also quite
+
+1309
+00:44:16,619 --> 00:44:20,119
+exciting.
+
+1310
+00:44:17,420 --> 00:44:22,420
+>> Will AI inflate GDP growth by more than
+
+1311
+00:44:20,119 --> 00:44:23,920
+2% a year?
+
+1312
+00:44:22,420 --> 00:44:26,420
+>> Well, that's the It's the entire
+
+1313
+00:44:23,920 --> 00:44:28,320
+question. What kind of bottleneck do you
+
+1314
+00:44:26,420 --> 00:44:29,519
+go and solve to actually inflate that
+
+1315
+00:44:28,320 --> 00:44:32,019
+GDP?
+
+1316
+00:44:29,519 --> 00:44:35,420
+That's the reason why we were very
+
+1317
+00:44:32,019 --> 00:44:37,920
+bullish on industrial engineering.
+
+1318
+00:44:35,420 --> 00:44:39,519
+At the end, if you want GDP growth, you
+
+1319
+00:44:37,920 --> 00:44:41,019
+need more production. You don't need
+
+1320
+00:44:39,519 --> 00:44:42,119
+more intelligence. You need more
+
+1321
+00:44:41,019 --> 00:44:43,320
+production.
+
+1322
+00:44:42,119 --> 00:44:45,219
+In order to have more production, you
+
+1323
+00:44:43,320 --> 00:44:47,420
+need better factories. You need objects
+
+1324
+00:44:45,219 --> 00:44:49,219
+that are more efficient. You need better
+
+1325
+00:44:47,420 --> 00:44:51,320
+planes that are flying for longer with
+
+1326
+00:44:49,219 --> 00:44:53,719
+the same amount of oil. You need better
+
+1327
+00:44:51,320 --> 00:44:55,921
+energy production uh that are more
+
+1328
+00:44:53,719 --> 00:44:58,920
+efficient, less carbon intensive.
+
+1329
+00:44:55,920 --> 00:45:02,320
+Uh you need better ASML machines.
+
+1330
+00:44:58,920 --> 00:45:04,520
+You need um better services also in
+
+1331
+00:45:02,320 --> 00:45:06,721
+financial services. So
+
+1332
+00:45:04,521 --> 00:45:08,721
+in industrial engineering in particular
+
+1333
+00:45:06,721 --> 00:45:11,021
+uh using AI allows you to do better
+
+1334
+00:45:08,721 --> 00:45:14,221
+design of objects. So if you set up the
+
+1335
+00:45:11,021 --> 00:45:16,321
+agentic loop to design safer cars for
+
+1336
+00:45:14,221 --> 00:45:18,420
+instance, you can have your car design
+
+1337
+00:45:16,320 --> 00:45:20,420
+team go much faster and iterate faster
+
+1338
+00:45:18,420 --> 00:45:21,920
+on that product. Uh that means that you
+
+1339
+00:45:20,420 --> 00:45:24,320
+can sell more, that means that you can
+
+1340
+00:45:21,920 --> 00:45:26,820
+sell sell more cheaply. Uh that means
+
+1341
+00:45:24,320 --> 00:45:30,420
+that you're building safer products. In
+
+1342
+00:45:26,820 --> 00:45:32,020
+the aerospace industry uh if you design
+
+1343
+00:45:30,420 --> 00:45:33,620
+a better plane, it's going to be out
+
+1344
+00:45:32,021 --> 00:45:36,621
+there for 40 years.
+
+1345
+00:45:33,621 --> 00:45:39,221
+Uh if it runs faster with less fuel uh
+
+1346
+00:45:36,621 --> 00:45:41,221
+then it's going to create GDP growth.
+
+1347
+00:45:39,221 --> 00:45:44,320
+So at the end
+
+1348
+00:45:41,221 --> 00:45:48,121
+what truly matters is to enable AI to
+
+1349
+00:45:44,320 --> 00:45:50,920
+have a physical effect. Uh and this
+
+1350
+00:45:48,121 --> 00:45:52,996
+effect we find mostly in manufacturing
+
+1351
+00:45:50,920 --> 00:45:53,620
+and financial services.
+
+1352
+00:45:52,996 --> 00:45:55,621
+>> [gasps]
+
+1353
+00:45:53,621 --> 00:45:57,820
+>> Dude, I'm aware of time. Uh I'm going to
+
+1354
+00:45:55,621 --> 00:46:01,521
+do a quick fire round with you, okay?
+
+1355
+00:45:57,820 --> 00:46:03,221
+Let's do okay. What do you believe
+
+1356
+00:46:01,521 --> 00:46:04,421
+today that most around you would
+
+1357
+00:46:03,221 --> 00:46:06,021
+disagree with?
+
+1358
+00:46:04,420 --> 00:46:09,120
+>> I think we strongly believe that this is
+
+1359
+00:46:06,021 --> 00:46:11,521
+a fragmenting market uh and that
+
+1360
+00:46:09,121 --> 00:46:14,621
+sovereign AI is going to be the most
+
+1361
+00:46:11,521 --> 00:46:16,521
+important category uh of AI deployment
+
+1362
+00:46:14,621 --> 00:46:17,921
+in the enterprise. In that when
+
+1363
+00:46:16,521 --> 00:46:20,821
+enterprises are going to deploy the
+
+1364
+00:46:17,920 --> 00:46:22,320
+technology, business continuity, cost
+
+1365
+00:46:20,820 --> 00:46:24,320
+and control over their data and IP is
+
+1366
+00:46:22,320 --> 00:46:25,520
+going to be the one thing that matters.
+
+1367
+00:46:24,320 --> 00:46:27,221
+Uh so I think that's a very strong
+
+1368
+00:46:25,521 --> 00:46:29,721
+conviction that we have uh that is
+
+1369
+00:46:27,221 --> 00:46:31,420
+shared by a lot of enterprises and and
+
+1370
+00:46:29,721 --> 00:46:33,920
+shared by a significant part of the
+
+1371
+00:46:31,420 --> 00:46:35,420
+market uh but of course not shared with
+
+1372
+00:46:33,920 --> 00:46:38,120
+some of our competitors.
+
+1373
+00:46:35,420 --> 00:46:40,721
+>> What is a extremely wild prediction
+
+1374
+00:46:38,121 --> 00:46:42,621
+today that will be very common in five
+
+1375
+00:46:40,721 --> 00:46:44,521
+years time about the way that we live,
+
+1376
+00:46:42,621 --> 00:46:48,921
+the way that we work?
+
+1377
+00:46:44,521 --> 00:46:51,021
+>> I think the the way we work as engineers
+
+1378
+00:46:48,920 --> 00:46:52,820
+uh as already changed for software
+
+1379
+00:46:51,021 --> 00:46:55,121
+engineers is going to completely change
+
+1380
+00:46:52,820 --> 00:46:57,523
+for any kind of engineers. So I'm super
+
+1381
+00:46:55,121 --> 00:46:58,922
+excited by uh
+
+1382
+00:46:57,523 --> 00:47:02,523
+that
+
+1383
+00:46:58,922 --> 00:47:04,922
+approach of designing better products
+
+1384
+00:47:02,523 --> 00:47:06,622
+in a way which is fairly autonomous
+
+1385
+00:47:04,922 --> 00:47:08,922
+thanks to artificial intelligence. So it
+
+1386
+00:47:06,621 --> 00:47:11,621
+does not concern everybody everybody,
+
+1387
+00:47:08,922 --> 00:47:13,222
+but everyone with a technical background
+
+1388
+00:47:11,621 --> 00:47:14,222
+and not only the software engineers that
+
+1389
+00:47:13,222 --> 00:47:15,922
+were the first affected and the
+
+1390
+00:47:14,222 --> 00:47:18,922
+mathematicians, everyone with a
+
+1391
+00:47:15,922 --> 00:47:20,922
+technical background will be operating
+
+1392
+00:47:18,922 --> 00:47:22,422
+AI agents in a way that will give them
+
+1393
+00:47:20,922 --> 00:47:25,121
+enormous leverage. So
+
+1394
+00:47:22,422 --> 00:47:28,121
+this in itself is going to be a major
+
+1395
+00:47:25,121 --> 00:47:29,121
+shift in the the way the labor market is
+
+1396
+00:47:28,121 --> 00:47:31,422
+actually working.
+
+1397
+00:47:29,121 --> 00:47:34,722
+>> What do you do about going public?
+
+1398
+00:47:31,422 --> 00:47:36,523
+Because one day you will want to, okay?
+
+1399
+00:47:34,722 --> 00:47:38,023
+But you do you can't go public in
+
+1400
+00:47:36,523 --> 00:47:39,722
+Europe.
+
+1401
+00:47:38,023 --> 00:47:41,323
+>> Can absolutely go public in Europe. Well
+
+1402
+00:47:39,722 --> 00:47:43,322
+the first thing yeah, you need to be
+
+1403
+00:47:41,322 --> 00:47:44,322
+>> are you going to go public in France?
+
+1404
+00:47:43,322 --> 00:47:45,722
+No.
+
+1405
+00:47:44,322 --> 00:47:47,022
+>> What used to be true 10 years ago I
+
+1406
+00:47:45,722 --> 00:47:49,023
+think is no longer true. There's a huge
+
+1407
+00:47:47,023 --> 00:47:50,722
+appetite from investors from across the
+
+1408
+00:47:49,023 --> 00:47:52,222
+world to invest in Europe both on the
+
+1409
+00:47:50,722 --> 00:47:53,722
+private equity side but also on the
+
+1410
+00:47:52,222 --> 00:47:55,422
+public equity side.
+
+1411
+00:47:53,722 --> 00:47:58,121
+And so the bottlenecks that used to be
+
+1412
+00:47:55,422 --> 00:48:00,822
+there are no longer there. So
+
+1413
+00:47:58,121 --> 00:48:02,722
+we at Mistral
+
+1414
+00:48:00,822 --> 00:48:04,121
+of course getting prepared on the you
+
+1415
+00:48:02,722 --> 00:48:05,422
+know you have a lot of operational
+
+1416
+00:48:04,121 --> 00:48:07,322
+constraints when you when you go and
+
+1417
+00:48:05,422 --> 00:48:08,621
+become public.
+
+1418
+00:48:07,322 --> 00:48:10,522
+We're also
+
+1419
+00:48:08,621 --> 00:48:12,522
+pushing and and delivering on the the
+
+1420
+00:48:10,523 --> 00:48:13,523
+commercial milestone that we
+
+1421
+00:48:12,523 --> 00:48:15,422
+we
+
+1422
+00:48:13,523 --> 00:48:17,922
+need to deliver on but I don't think
+
+1423
+00:48:15,422 --> 00:48:20,822
+this is anymore a bottleneck and there
+
+1424
+00:48:17,922 --> 00:48:23,023
+are widely successful companies.
+
+1425
+00:48:20,822 --> 00:48:24,322
+Some of them are stakeholders that are
+
+1426
+00:48:23,023 --> 00:48:27,422
+firstly
+
+1427
+00:48:24,322 --> 00:48:30,522
+listed in Europe. So there is no
+
+1428
+00:48:27,422 --> 00:48:31,722
+reason why not to go and and an IPO in
+
+1429
+00:48:30,523 --> 00:48:33,422
+Europe at some point.
+
+1430
+00:48:31,722 --> 00:48:35,621
+>> Final one for you, dude. What are you
+
+1431
+00:48:33,422 --> 00:48:39,523
+most excited about when you look forward
+
+1432
+00:48:35,621 --> 00:48:41,322
+to the next five, seven, 10 years
+
+1433
+00:48:39,523 --> 00:48:44,523
+that not many people think about?
+
+1434
+00:48:41,322 --> 00:48:47,422
+>> I'm quite excited by how AI is going to
+
+1435
+00:48:44,523 --> 00:48:48,722
+enable foundational research in domains
+
+1436
+00:48:47,422 --> 00:48:50,222
+where we lack understanding of the
+
+1437
+00:48:48,722 --> 00:48:52,322
+world. So
+
+1438
+00:48:50,222 --> 00:48:54,422
+in physics for instance,
+
+1439
+00:48:52,322 --> 00:48:56,922
+the fact that we can both run AI
+
+1440
+00:48:54,422 --> 00:48:57,923
+simulations at a scale that was nowhere
+
+1441
+00:48:56,922 --> 00:49:00,324
+reached
+
+1442
+00:48:57,923 --> 00:49:03,724
+uh that's the team we bought uh
+
+1443
+00:49:00,324 --> 00:49:06,124
+called Emi uh is specialist in that.
+
+1444
+00:49:03,724 --> 00:49:08,124
+Is going to enable new discoveries and
+
+1445
+00:49:06,123 --> 00:49:08,823
+so the fact that we can build
+
+1446
+00:49:08,123 --> 00:49:10,923
+uh
+
+1447
+00:49:08,824 --> 00:49:13,324
+simulators and that we can have agents
+
+1448
+00:49:10,923 --> 00:49:15,123
+operating those simulators to understand
+
+1449
+00:49:13,324 --> 00:49:16,824
+better the world is going to be an
+
+1450
+00:49:15,123 --> 00:49:19,623
+enormous enabler of the understanding of
+
+1451
+00:49:16,824 --> 00:49:20,824
+the world. So I come from uh a math and
+
+1452
+00:49:19,623 --> 00:49:23,623
+physics background and so I'm quite
+
+1453
+00:49:20,824 --> 00:49:26,124
+excited by the opportunity ahead of us
+
+1454
+00:49:23,623 --> 00:49:28,923
+in the next generation of researchers.
+
+1455
+00:49:26,123 --> 00:49:31,523
+>> Do you know what Arthur? I blame you. I
+
+1456
+00:49:28,923 --> 00:49:33,123
+blame you when you sat on the bench and
+
+1457
+00:49:31,523 --> 00:49:35,423
+you didn't speak at all like you speak
+
+1458
+00:49:33,123 --> 00:49:38,223
+now. Like the Arthur then and the Arthur
+
+1459
+00:49:35,423 --> 00:49:40,023
+today are just like they paradoxically
+
+1460
+00:49:38,224 --> 00:49:41,324
+different with respect. It's amazing to
+
+1461
+00:49:40,023 --> 00:49:43,223
+see the leader that you are and you've
+
+1462
+00:49:41,324 --> 00:49:46,124
+become. I I I honestly dude I have so
+
+1463
+00:49:43,224 --> 00:49:48,624
+much respect, admiration, gratitude for
+
+1464
+00:49:46,123 --> 00:49:50,763
+you and all you've done for Europe.
+
+1465
+00:49:48,623 --> 00:49:52,123
+But wow it's amazing.
+
+1466
+00:49:50,764 --> 00:49:53,624
+>> [laughter]
+
+1467
+00:49:52,123 --> 00:49:56,123
+>> Thank you for the praises. Still a lot
+
+1468
+00:49:53,623 --> 00:49:58,023
+of things we need to deliver on but uh
+
+1469
+00:49:56,123 --> 00:49:59,823
+we uh quite happy with the progress
+
+1470
+00:49:58,023 --> 00:50:02,623
+we've done. Uh I think the mission is
+
+1471
+00:49:59,824 --> 00:50:04,923
+important uh and so if anyone watching
+
+1472
+00:50:02,623 --> 00:50:08,423
+us wants to join us in that journey
+
+1473
+00:50:04,923 --> 00:50:08,423
+please please contact me.

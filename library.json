@@ -10514,6 +10514,100 @@
    "entities": []
   },
   {
+   "html": "20vc-with-harry-stebbings_2026-11-09_mistral-ceo-why-openai-anthropic-will-come-for-your-business-are-chinese-models-truly-safe.html",
+   "title": "Mistral CEO: Why OpenAI & Anthropic Will Come for Your Business | Are Chinese Models Truly Safe?",
+   "channel": "20VC with Harry Stebbings",
+   "date": "2026-11-09",
+   "speakers": "Arthur Mensch (Mistral co-founder and CEO), Harry Stebbings",
+   "thread_line": "6 threads · Mistral and sovereign AI · Mistral Large 4 · Chinese open models · compute and energy supply in Europe · ASML, Airbus, Microsoft · inference market",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "energy",
+    "finance",
+    "geopolitics",
+    "macro-rates",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "mistral-ai",
+     "ticker": null,
+     "display": "Mistral AI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "nebius",
+     "ticker": "NBIS",
+     "display": "Nebius",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "coreweave",
+     "ticker": "CRWV",
+     "display": "CoreWeave",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "asml",
+     "ticker": "ASML",
+     "display": "ASML",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "airbus",
+     "ticker": null,
+     "display": "Airbus",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "accenture",
+     "ticker": "ACN",
+     "display": "Accenture",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tcs",
+     "ticker": null,
+     "display": "TCS",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "the-diary-of-a-ceo-clips_2026-11-09_multi-millionaire-reveals-easy-way-to-start-a-business.html",
    "title": "Multi-Millionaire Reveals EASY Way To Start A Business",
    "channel": "The Diary Of A CEO Clips",
