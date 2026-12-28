@@ -125,6 +125,7 @@ THEMES = [
 ]
 
 HOT_TAKES = [
+    {"take": "I think people are going to pay for human attention too.", "cite": "— Peter Yang", "theme": "trust", "why": "prediction"},
     {"take": "if agents become that new front door, that is a multiple trillions of dollars of value", "cite": "— Josh Elman", "theme": "front-door", "why": "size call"},
     {"take": "I don't know that they ever need to quote, \"make sense.\"", "cite": "— Josh Elman", "theme": "valuations-consumer", "why": "valuation defence"},
     {"take": "I'm much more of a believer. No, there's still a lot of apps that have our data", "cite": "— Josh Elman", "theme": "siri", "why": "against one-agent-kills-apps"},
@@ -156,7 +157,9 @@ REFERENCES = [
     {"kind": "product", "name": "Tastemaker", "by": "Peter Yang", "note": "own ratings site, since replaced by just asking the agent"},
 ]
 
-OTHER_NEWS = []
+OTHER_NEWS = [
+    {"icon": "\U0001F9D1", "title": "Human attention gets scarce: Yang expects people to pay to reach a person; Elman says agents often answer better and humans are still wanted for the exceptions", "tag": "AI agents"},
+]
 
 GLOSSARY = [
     {"term": "Personal agent", "def": "Software that holds your context and tools and completes tasks for you, not only answers."},

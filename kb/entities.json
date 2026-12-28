@@ -426,6 +426,7 @@
   "emc": {"name": "EMC", "ticker": null, "kind": "company", "aliases": []},
   "emerald-ai": {"name": "Emerald AI", "ticker": null, "kind": "company", "aliases": []},
   "emerson": {"name": "Emerson", "ticker": "EMR", "kind": "company", "aliases": ["emerson (emr)"]},
+  "emmi-ai": {"name": "Emmi AI", "ticker": null, "kind": "company", "aliases": []},
   "energy-select-etf": {"name": "Energy Select ETF", "ticker": "XLE", "kind": "fund", "aliases": ["energy select etf (xle)"]},
   "enersys": {"name": "EnerSys", "ticker": "ENS", "kind": "company", "aliases": ["enersys (ens)"]},
   "engineers-gate": {"name": "Engineers Gate", "ticker": null, "kind": "fund", "aliases": []},

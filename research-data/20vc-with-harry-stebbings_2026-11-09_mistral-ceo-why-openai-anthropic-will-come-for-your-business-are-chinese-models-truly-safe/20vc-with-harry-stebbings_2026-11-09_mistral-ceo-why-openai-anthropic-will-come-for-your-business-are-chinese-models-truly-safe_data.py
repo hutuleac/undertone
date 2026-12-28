@@ -40,7 +40,7 @@ THEMES = [
             "Sovereignty needs a large market to fund models, so it will not be one trainer per state",
             "His contrarian belief: the market is fragmenting and sovereign AI will be the top enterprise category, driven by continuity, cost and control of IP",
         ],
-        "quote": {"text": "leveraging all data being produced by enterprises to make better systems that can be intermediate those enterprises is not the world we live in", "cite": "— Arthur Mensch, on what Mistral works to prevent"},
+        "quote": {"text": "they will use the data uh that is being produced by the systems to make better systems and to go after the business of their customers", "cite": "— Arthur Mensch, on a world with two or three providers"},
         "watch": "He sells sovereign AI, so this is his own category's case. The episode title names OpenAI and Anthropic; his answer speaks of centralised providers.",
         "names": [
             {"name": "Mistral AI", "blurb": "Stebbings puts it at $21 billion; trains models, deploys on customer tenants and hosts compute.", "who": "Arthur Mensch", "stance": "POSITIVE VIEW", "conviction": "High", "horizon": None},
@@ -92,9 +92,9 @@ THEMES = [
         "lead": "Energy is about 10% of compute cost and in surplus today, Mensch says; chips and cost of capital decide the economics.",
         "bullets": [
             "France and the Nordics have excess energy to build on; the UK and Germany somewhat less",
-            "The race for the next two or three years is to build on existing power before rivals",
+            "The task for the next two or three years is to build as fast as possible on the spare power already there",
             "From 2029–2030, with multiple gigawatts added each year, production must rise; France's EPR nuclear programme and solar help",
-            "Stebbings notes the lead time: nuclear plants take longer to build than that, solar is faster",
+            "Stebbings raises the lead time; Mensch agrees nuclear plants take longer, while solar can go faster",
             "States should speed permitting, designate sites and align local and national bodies; France and Sweden do well",
             "State guarantees or 10–15 year reservations on data centres would help firms with small balance sheets, plus public-sector purchases",
         ],
@@ -159,6 +159,7 @@ CLAIMS = [
 ]
 
 RELATIONS = [
+    {"from": "Mistral AI", "rel": "acquires", "to": "Emmi AI", "note": "physics simulation team"},
     {"from": "ASML (ASML)", "rel": "customer_of", "to": "Mistral AI", "note": "R&D and machine operation"},
     {"from": "Airbus", "rel": "customer_of", "to": "Mistral AI", "note": "aircraft design"},
     {"from": "Microsoft (MSFT)", "rel": "customer_of", "to": "Mistral AI", "note": "takes compute capacity"},

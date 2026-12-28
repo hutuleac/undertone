@@ -233,6 +233,12 @@
  ],
  "hot_takes": [
   {
+   "take": "I think people are going to pay for human attention too.",
+   "cite": "— Peter Yang",
+   "theme": "trust",
+   "why": "prediction"
+  },
+  {
    "take": "if agents become that new front door, that is a multiple trillions of dollars of value",
    "cite": "— Josh Elman",
    "theme": "front-door",
@@ -293,7 +299,13 @@
    "note": "new reservation deal"
   }
  ],
- "other_news": [],
+ "other_news": [
+  {
+   "icon": "🧑",
+   "title": "Human attention gets scarce: Yang expects people to pay to reach a person; Elman says agents often answer better and humans are still wanted for the exceptions",
+   "tag": "AI agents"
+  }
+ ],
  "glossary": [
   {
    "term": "Personal agent",

@@ -14,7 +14,7 @@ SNAPSHOT = [
     "Confidence comes from **proof, not positive thinking**: act first, keep small promises, let the evidence pile up",
     "Discipline beats motivation, and one missed day is fine while **two in a row** starts a new habit",
     "Regrets are built into every choice, so pick the one you could live with",
-    "Waiting has its own price, which they call **anxiety cost**",
+    "Waiting has its own price, which Williamson calls **anxiety cost**",
     "Success while playing a role brings praise but not the feeling of being loved",
 ]
 
@@ -35,8 +35,8 @@ THEMES = [
         "bullets": [
             "If you succeed at every challenge you were sure you would fail, the problem is not competence but an **addiction to feeling like an imposter**",
             "Joe Rogan's image: a mountain built from incredibly thin layers of paint",
-            "Alex Hormozi's line they lean on: confidence comes from undeniable proof, not from shouting affirmations",
-            "Growth can look flat for years: the show was nothing for a long time, then everything, which they call latent leverage",
+            "Alex Hormozi's line he leans on: confidence comes from undeniable proof, not from shouting affirmations",
+            "Growth can look flat for years: the show was nothing for a long time, then everything, which he calls latent leverage",
             "The voice still returns a few times a week, getting quieter",
             "A childhood of not being accepted left the logic: something must be wrong with me, or I would have friends",
         ],
@@ -49,12 +49,12 @@ THEMES = [
         "title": "Most high performers run from a fear; curiosity is the better engine",
         "lead": "From talks with 600 high performers, Williamson says most are driven by fear of not being enough, not calm ambition.",
         "bullets": [
-            "A study they cite gives three traits of hyper-successful people: a crippling sense of insufficiency, a superiority complex and maniacal focus",
-            "Rat study in a story they link to Jordan Peterson: hungry rats pulled harder toward cheese when they could also smell a cat behind",
+            "A study Williamson cites gives three traits of hyper-successful people: a crippling sense of insufficiency, a superiority complex and maniacal focus",
+            "Rat study in a story he links to Jordan Peterson: hungry rats pulled harder toward cheese when they could also smell a cat behind",
             "Lesson: you need something to run toward and something to run from",
             "Praise for winning and criticism for failing in childhood can turn into fearing losing more than wanting to win",
             "We often give up happiness to chase the success meant to bring it; remove success from both sides and happiness is left",
-            "Their fix: swap a toxic drive for curiosity, which they call personal, scalable and stronger than the fear ever was",
+            "Their fix: swap a toxic drive for curiosity, which he calls personal, scalable and stronger than the fear ever was",
         ],
         "quote": {"text": "The thing that drives me is curiosity.", "cite": "— Chris Williamson"},
         "watch": "The study is mentioned without authors or a name.",
@@ -68,11 +68,11 @@ THEMES = [
         "bullets": [
             "Self-doubt discounts positive thoughts, so **action leads** and identity follows; Mark Manson's version is that identity lags by one to two years",
             "A friend who keeps standing you up loses your trust; breaking your own promises does the same to you",
-            "Ask what would have to happen this week for you to look back with pride, a point they take from David Goggins",
+            "Ask what would have to happen this week for you to look back with pride, a point he takes from David Goggins",
             "James Clear's rule: missing once is a mistake, missing twice starts a new habit",
             "The aim is not a perfect routine tomorrow but still winning at it in 50 years, so start too small to refuse",
             "Missing days does not change your worth; restart and go again",
-            "They had no stable sleep pattern as an adult until COVID; 1,500 meditation sessions came one step at a time",
+            "Williamson had no stable sleep pattern as an adult until COVID; 1,500 meditation sessions came one step at a time",
         ],
         "quote": {"text": "Discipline eats motivation for breakfast. You don't need motivation.", "cite": "— Chris Williamson"},
         "watch": None, "names": None,
@@ -84,12 +84,12 @@ THEMES = [
         "lead": "Every choice leaves a regret, so pick the one you can live with, and remember that not choosing is also a choice.",
         "bullets": [
             "The line is Christopher Hitchens' to Douglas Murray: in life we must choose our regrets; opportunity cost makes them unavoidable",
-            "**Anxiety cost**, their own term: every minute spent thinking about an undone task could have been removed by doing it",
-            "They moved to America at about 33 because not trying the podcast was the regret they could not bear",
-            "At about 21 they spent seven weeks in Ibiza instead of saving, and are glad",
-            "Pick in advance what you will be bad at: this was a year of book and live shows, so they accepted getting smaller, fatter and slower",
+            "**Anxiety cost**, his own term: every minute spent thinking about an undone task could have been removed by doing it",
+            "He moved to America at about 33 because not trying the podcast was the regret he could not bear",
+            "At about 21 he spent seven weeks in Ibiza instead of saving, and is glad",
+            "Pick in advance what you will be bad at: this was a year of book and live shows, so he accepted getting smaller, fatter and slower",
             "Ask what you regret from 10 years ago; it is probably the same now, because you are the common denominator",
-            "Theirs is fearing less: slow decisions mean few business errors but a lot left on the table",
+            "His own is fearing less: slow decisions mean few business errors but a lot left on the table",
         ],
         "quote": {"text": "you can have anything you want, but not everything you want", "cite": "— Chris Williamson"},
         "watch": "The book, live shows and fitness plans belong to the year of the original interview.",
@@ -102,12 +102,12 @@ THEMES = [
         "lead": "As a club promoter Williamson had success and few friends: people applauded the role, not them.",
         "bullets": [
             "Nightlife business, Love Island, Take Me Out and a blue tick, yet something was missing",
-            "They met about a million people and had a handful of friends, and puts that mostly on not being themself",
-            "They lacked confidence that others would care about human nature or Will Storr's book on status",
-            "Their podcast became a self-designed degree: top lecturers three times a week on the questions they pick",
-            "They want to pass on what the change taught them, so others get there with less loneliness and pain",
-            "Their old episodes stay up, single cheap microphone included, so people can see the start and find hope",
-            "To the lonely boy they were at school they would say he is worthy of love without offering anything in return",
+            "He met about a million people but had only a handful of friends, mostly, he says, because he was not being himself",
+            "He lacked confidence that others would care about human nature or Will Storr's book on status",
+            "His podcast became a self-designed degree: top lecturers three times a week on the questions he picks",
+            "He wants to pass on what the change taught him, so others get there with less loneliness and pain",
+            "His old episodes stay up, single cheap microphone included, so people can see the start and find hope",
+            "He would tell the lonely boy he was at school that he is worthy of love without offering anything in return",
         ],
         "quote": {"text": "You'll feel praise, but you won't feel love because they're not in love with you.", "cite": "— Chris Williamson"},
         "watch": None, "names": None,
@@ -115,11 +115,11 @@ THEMES = [
 ]
 
 HOT_TAKES = [
-    {"take": "anybody that believes that they're driven by a pure love uh and positive reinforcement is uh usually confused", "cite": "— Chris Williamson", "theme": "drive", "why": "contrarian"},
-    {"take": "You have to lead with action because if you are someone that deals with a crippling sense of insufficiency", "cite": "— Chris Williamson", "theme": "promises", "why": "against positive thinking"},
+    {"take": "anybody that believes that they're driven by a pure love and positive reinforcement is usually confused", "cite": "— Chris Williamson", "theme": "drive", "why": "contrarian"},
+    {"take": "You have to lead with action", "cite": "— Chris Williamson", "theme": "promises", "why": "against positive thinking"},
     {"take": "Regrets aren't a bug, they're a feature.", "cite": "— Chris Williamson", "theme": "regrets", "why": "reframe"},
     {"take": "You don't get to not make a choice. Not making a choice is still making a choice.", "cite": "— Chris Williamson", "theme": "regrets", "why": "dismissal of inaction"},
-    {"take": "I think that the addiction to technology is primary", "cite": "— Chris Williamson", "theme": "promises", "why": "ranking of problems"},
+    {"take": "the addiction to technology is primary, I think, to a lot of people's challenges in their day", "cite": "— Chris Williamson", "theme": "promises", "why": "ranking of problems"},
 ]
 
 CLAIMS = []
@@ -134,9 +134,9 @@ REFERENCES = [
     {"kind": "person", "name": "Mark Manson", "by": "Chris Williamson", "note": "identity lags behind by one to two years"},
     {"kind": "person", "name": "Douglas Murray on Christopher Hitchens", "by": "Chris Williamson", "note": "in life we must choose our regrets"},
     {"kind": "person", "name": "Jocko Willink and Sam Harris", "by": "Chris Williamson", "note": "bravery cannot be faked, and neither can discipline"},
-    {"kind": "person", "name": "Andrew Huberman", "by": "Chris Williamson", "note": "morning light, which Williamson says they did before hearing Huberman on it"},
-    {"kind": "book", "name": "Will Storr's book on status", "by": "Chris Williamson", "note": "a subject they could not discuss in nightclubs"},
-    {"kind": "show", "name": "Modern Wisdom", "by": "Chris Williamson", "note": "their own podcast"},
+    {"kind": "person", "name": "Andrew Huberman", "by": "Chris Williamson", "note": "morning light, which Williamson says he did before hearing Huberman on it"},
+    {"kind": "book", "name": "Will Storr's book on status", "by": "Chris Williamson", "note": "a subject he could not discuss in nightclubs"},
+    {"kind": "show", "name": "Modern Wisdom", "by": "Chris Williamson", "note": "his own podcast"},
 ]
 
 OTHER_NEWS = []

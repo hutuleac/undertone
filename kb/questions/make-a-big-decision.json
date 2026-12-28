@@ -105,7 +105,7 @@
    "q": "Fast or slow?",
    "a": {
     "h": "Fast",
-    "text": "Sanchez says a wrong answer today beats a right one later. Robbins calls not deciding the worst decision, and wants a first action within minutes. Williamson says every minute spent on an undone decision is a cost of its own.",
+    "text": "Sanchez says a wrong answer today beats a right one later. Robbins calls not deciding the worst decision, and wants a first action within minutes. Williamson says waiting costs too, though he calls himself a slow mover who makes few business errors.",
     "who": {
      "Codie Sanchez": "MkP37sMi4KY#speed-and-a-players",
      "Tony Robbins": "SycmADdXbt4#decide-commit-resolve",
@@ -211,15 +211,15 @@
    }
   },
   {
-   "name": "Feel the loss first",
-   "when": "You know the answer but can't act",
+   "name": "Pick your regret",
+   "when": "Both options cost you something",
    "steps": [
-    "Name the thing you're afraid of losing.",
-    "Sit down, slowly picture it gone, and let yourself feel it.",
-    "Look at the options again."
+    "Accept that either choice leaves a \"what if\".",
+    "Ask which regret you could live with.",
+    "Choose the other one, and act."
    ],
    "who": {
-    "Joe Hudson": "xNwYaTf7Zn8#fear-tricks"
+    "Chris Williamson": "_NDXRVAB9ZM#regrets"
    }
   },
   {
