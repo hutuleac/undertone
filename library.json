@@ -37,6 +37,85 @@
    "entities": []
   },
   {
+   "html": "peter-h-diamandis_2026-12-28_moonshots-hot-seat-our-hardest-questions-on-p-doom-aliens-cryo-the-meaning-of-life-ep-324.html",
+   "title": "Moonshots Hot Seat: Our Hardest Questions on P(Doom), Aliens, Cryo & the Meaning of Life | EP #324",
+   "channel": "Peter H. Diamandis",
+   "date": "2026-12-28",
+   "speakers": "Peter H. Diamandis, Alex Wissner-Gross, Dave Blundin, Salim Ismail, Emad Mostaque",
+   "thread_line": "6 threads · Emad Mostaque's 20% P(doom) · seed venture vs options · photonics and post-silicon computing · why the UK and Europe lag · carmakers and robotaxis · the $10M UAP XPRIZE",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "energy",
+    "finance",
+    "geopolitics",
+    "policy",
+    "robotics",
+    "semis",
+    "software",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "siemens-energy",
+     "ticker": "ENR",
+     "display": "Siemens Energy",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "procter-gamble",
+     "ticker": "PG",
+     "display": "Procter & Gamble",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "hp",
+     "ticker": "HPQ",
+     "display": "HP",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "lockheed-martin",
+     "ticker": "LMT",
+     "display": "Lockheed Martin",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "jordi-visser_2026-12-27_trust-is-the-new-liquidity-inside-the-cross-asset-risk-monitor.html",
    "title": "Trust Is the New Liquidity: Inside the Cross-Asset Risk Monitor",
    "channel": "Jordi Visser",
