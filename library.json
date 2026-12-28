@@ -3056,6 +3056,108 @@
    "entities": []
   },
   {
+   "html": "dave-blundin_2026-12-19_army-ranger-to-ai-ceo-3x-headcount-in-6-months-w-dave-blundin-brian-elliott-of-blitzy.html",
+   "title": "Army Ranger to AI CEO: 3x Headcount in 6 Months | w/ Dave Blundin & Brian Elliott of Blitzy",
+   "channel": "Dave Blundin",
+   "date": "2026-12-19",
+   "speakers": "Brian Elliott, Dave Blundin",
+   "thread_line": "6 threads · Blitzy and legacy code · Cursor and Cognition valuations · AI security fixes · managing agents like an army",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "dev-workflow",
+    "finance",
+    "mindset",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "blitzy",
+     "ticker": null,
+     "display": "Blitzy",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "enduring company",
+     "color": "green"
+    },
+    {
+     "key": "blitzy",
+     "ticker": null,
+     "display": "Blitzy",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "long term",
+     "color": "green"
+    },
+    {
+     "key": "ibm",
+     "ticker": "IBM",
+     "display": "IBM",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "cursor",
+     "ticker": null,
+     "display": "Cursor",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "cognition",
+     "ticker": null,
+     "display": "Cognition",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "cursor",
+     "ticker": null,
+     "display": "Cursor",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "long term",
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "long term",
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "grow-your-wealth-valentin-dragu-si-alex-marian_2026-12-19_membrii-gyw.html",
    "title": "Membrii GYW",
    "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
