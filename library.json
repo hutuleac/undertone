@@ -2,6 +2,25 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "silicon-valley-girl_2026-12-30_carnegie-mellon-professor-ai-will-create-a-tsunami-of-jobs-here-s-who-gets-them-po-shen-loh.html",
+   "title": "Carnegie Mellon Professor: AI Will Create a Tsunami of Jobs. Here's Who Gets Them | Po-Shen Loh",
+   "channel": "Silicon Valley Girl",
+   "date": "2026-12-30",
+   "speakers": "Po-Shen Loh (guest, Carnegie Mellon math professor, former US Math Olympiad coach), host (Silicon Valley Girl)",
+   "thread_line": "6 threads · Po-Shen Loh on jobs and AI in 2027 · hiring people who can't be bought · couch number and trust networks · running Claude Code and Codex agents overnight · what to build · raising curious, kind kids",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "career",
+    "dev-workflow",
+    "family",
+    "mindset",
+    "parenting",
+    "relationships"
+   ],
+   "entities": []
+  },
+  {
    "html": "dumb-money-live_2026-12-29_teslas-cybercab-is-going-exponential.html",
    "title": "Tesla’s Cybercab Is Going Exponential",
    "channel": "Dumb Money Live",
