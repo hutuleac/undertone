@@ -134,7 +134,7 @@ THEMES = [
             "Both start from the assumption that the world doesn't end: if that is wrong, the portfolio doesn't matter.",
             "Dave is playing it safe too, staying in stocks he likes that should survive if the world does.",
             "Dave jokes that Zoox gives Chris his autonomous-vehicle exposure. Zoox cars are all over their Dallas neighborhood as well.",
-            "They call the last six months rough and expect a better 2027, unless AI-driven hacks take down the banks.",
+            "After a rough last six months, Chris thinks 2027 will be better. Dave's version: either a big rebound or the banks get deleted.",
         ],
         "quote": {"text": "almost every scenario has Amazon as a winner in that world.", "cite": "— Chris Camillo"},
         "watch": None,
