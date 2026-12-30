@@ -2,6 +2,74 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "my-first-million_2026-12-30_the-2026-milly-awards-best-and-worst-of-the-year.html",
+   "title": "The 2026 Milly Awards: Best and worst of the year",
+   "channel": "My First Million",
+   "date": "2026-12-30",
+   "speakers": "Shaan Puri, Sam Parr",
+   "thread_line": "6 threads · Sam Parr on VTI and HubSpot stock, Shaan Puri on Bitcoin · IShowSpeed and xQc building games with AI · $13,000 a month on coaches · why consistency won · Nick Mowbray and choosing your game · Al Doan and Lloyd Blankfein on a full life",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "career",
+    "consumer",
+    "crypto",
+    "family",
+    "finance",
+    "health",
+    "mindset",
+    "relationships",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "vti",
+     "ticker": "VTI",
+     "display": "VTI",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "hubspot",
+     "ticker": "HUBS",
+     "display": "HubSpot",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "hampton",
+     "ticker": null,
+     "display": "Hampton",
+     "stance": "OWNS",
+     "conviction": "High",
+     "horizon": "3-5 years",
+     "color": "green"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ethereum",
+     "ticker": "ETH",
+     "display": "Ethereum",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "silicon-valley-girl_2026-12-30_carnegie-mellon-professor-ai-will-create-a-tsunami-of-jobs-here-s-who-gets-them-po-shen-loh.html",
    "title": "Carnegie Mellon Professor: AI Will Create a Tsunami of Jobs. Here's Who Gets Them | Po-Shen Loh",
    "channel": "Silicon Valley Girl",

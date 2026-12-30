@@ -1321,6 +1321,7 @@
   "volkswagen": {"name": "Volkswagen", "ticker": null, "kind": "company", "aliases": []},
   "voo": {"name": "VOO", "ticker": null, "kind": "fund", "aliases": []},
   "voomly": {"name": "Voomly", "ticker": null, "kind": "company", "aliases": []},
+  "vti": {"name": "VTI", "ticker": "VTI", "kind": "fund", "aliases": []},
   "wafer": {"name": "Wafer", "ticker": null, "kind": "company", "aliases": []},
   "walleye": {"name": "Walleye", "ticker": null, "kind": "fund", "aliases": []},
   "walmart": {"name": "Walmart", "ticker": "WMT", "kind": "company", "aliases": ["walmart (wmt)"]},
