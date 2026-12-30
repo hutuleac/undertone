@@ -2,6 +2,23 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "garyvee_2026-12-30_how-to-build-an-audience-before-youre-an-expert.html",
+   "title": "How to Build an Audience Before You’re an Expert",
+   "channel": "GaryVee",
+   "date": "2026-12-30",
+   "speakers": "Gary Vaynerchuk",
+   "thread_line": "5 threads · Gary Vaynerchuk on building an audience as a beginner · Substack, Threads and Snapchat Spotlight · AI and jobs by 2030 · why free social reach will end · public speaking",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "consumer",
+    "mindset"
+   ],
+   "entities": []
+  },
+  {
    "html": "jordi-visser_2026-12-30_the-bitcoin-models-and-the-cross-asset-risk-monitor.html",
    "title": "The Bitcoin Models and the Cross-Asset Risk Monitor",
    "channel": "Jordi Visser",
