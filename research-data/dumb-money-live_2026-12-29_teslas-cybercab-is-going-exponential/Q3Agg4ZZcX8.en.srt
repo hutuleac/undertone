@@ -1,0 +1,8923 @@
+1
+00:00:01,308 --> 00:00:05,618
+[music]
+
+2
+00:00:03,220 --> 00:00:08,099
+Just 90 days ago, Tesla's entire
+
+3
+00:00:05,618 --> 00:00:11,739
+robotaxi fleet was estimated to be just
+
+4
+00:00:08,099 --> 00:00:13,698
+15% the size of Waymo's. And today,
+
+5
+00:00:11,739 --> 00:00:15,778
+that's closer to half. And at this pace,
+
+6
+00:00:13,698 --> 00:00:17,699
+Tesla could have more robotaxis than
+
+7
+00:00:15,778 --> 00:00:20,059
+Waymo operating in the United States
+
+8
+00:00:17,699 --> 00:00:21,539
+sometime in the first half of 2027,
+
+9
+00:00:20,059 --> 00:00:23,458
+which is pretty remarkable when you
+
+10
+00:00:21,539 --> 00:00:26,378
+consider that Waymo has been working on
+
+11
+00:00:23,458 --> 00:00:28,539
+self-driving cars for more than 17 years
+
+12
+00:00:26,379 --> 00:00:31,020
+and Tesla only launched its first
+
+13
+00:00:28,539 --> 00:00:33,179
+Cybercab in September. In Texas alone,
+
+14
+00:00:31,019 --> 00:00:35,418
+the number of Cybercabs authorized to
+
+15
+00:00:33,179 --> 00:00:38,138
+operate without a driver went from 45 in
+
+16
+00:00:35,418 --> 00:00:40,859
+September to more than 2,000 last week.
+
+17
+00:00:38,139 --> 00:00:43,060
+They recently added 416 more in a single
+
+18
+00:00:40,859 --> 00:00:45,019
+day. And remember, Tesla designed the
+
+19
+00:00:43,060 --> 00:00:47,060
+Cybercab to cost a fraction of what it
+
+20
+00:00:45,020 --> 00:00:49,540
+cost Waymo to build and equip one of
+
+21
+00:00:47,060 --> 00:00:51,298
+their robotaxis. So what happens when
+
+22
+00:00:49,539 --> 00:00:53,399
+Tesla starts cranking these things out
+
+23
+00:00:51,298 --> 00:00:54,939
+by the hundreds of thousands?
+
+24
+00:00:53,399 --> 00:00:56,618
+And at what point does the biggest
+
+25
+00:00:54,939 --> 00:00:58,740
+challenge for Tesla go from figuring out
+
+26
+00:00:56,618 --> 00:01:00,579
+how to get a car to drive itself to
+
+27
+00:00:58,740 --> 00:01:02,459
+finding enough people to actually ride
+
+28
+00:01:00,579 --> 00:01:05,058
+in them? Today on Dumb Money, Tesla's
+
+29
+00:01:02,459 --> 00:01:08,120
+Cybercab is going exponential and what
+
+30
+00:01:05,058 --> 00:01:12,980
+we think that means for Tesla's stock.
+
+31
+00:01:08,120 --> 00:01:12,980
+[music] This is Dumb Money live.
+
+32
+00:01:13,019 --> 00:01:16,199
+Hey there, Dave here along with Chris
+
+33
+00:01:14,338 --> 00:01:18,558
+and Jordan. We are Dumb Money. Welcome
+
+34
+00:01:16,198 --> 00:01:21,638
+to Dumb Money live. Chris just took his
+
+35
+00:01:18,558 --> 00:01:24,039
+first uh ride in a Cybercab this week.
+
+36
+00:01:21,638 --> 00:01:27,198
+I'm here in Florida where uh Tesla's
+
+37
+00:01:24,040 --> 00:01:28,480
+robotaxis are also now live and Jordan,
+
+38
+00:01:27,198 --> 00:01:30,439
+if you can see in the background there,
+
+39
+00:01:28,480 --> 00:01:32,198
+he is joining us from Maui where he's
+
+40
+00:01:30,439 --> 00:01:34,278
+doing some very important research on
+
+41
+00:01:32,198 --> 00:01:36,039
+the future of transportation as well.
+
+42
+00:01:34,278 --> 00:01:37,959
+Before we get into any of it, uh we do
+
+43
+00:01:36,040 --> 00:01:40,400
+want to give a little bit of a
+
+44
+00:01:37,959 --> 00:01:42,000
+exponential boost to the uh number of
+
+45
+00:01:40,400 --> 00:01:44,160
+people who like this video. So go ahead
+
+46
+00:01:42,000 --> 00:01:46,918
+and smash that like button. Chris,
+
+47
+00:01:44,159 --> 00:01:50,679
+Jordan, uh you know that a couple of
+
+48
+00:01:46,918 --> 00:01:53,439
+months ago, I did a demo of Tesla's full
+
+49
+00:01:50,680 --> 00:01:55,959
+self-driving and then immediately, like
+
+50
+00:01:53,439 --> 00:01:58,878
+the same day, ordered two Model Ys.
+
+51
+00:01:55,959 --> 00:02:01,171
+Those cars have driven 98% of the time
+
+52
+00:01:58,879 --> 00:02:03,492
+on full self-drive according to the app.
+
+53
+00:02:01,171 --> 00:02:06,371
+Uh and Chris, you did that Cybercab
+
+54
+00:02:03,492 --> 00:02:08,412
+ride, the little two-seater car in
+
+55
+00:02:06,371 --> 00:02:09,692
+Dallas with uh no steering wheel, no
+
+56
+00:02:08,412 --> 00:02:11,412
+pedals.
+
+57
+00:02:09,692 --> 00:02:14,852
+Let's start with your experience there
+
+58
+00:02:11,412 --> 00:02:16,812
+because you called me from the car and I
+
+59
+00:02:14,852 --> 00:02:19,212
+think you were impressed.
+
+60
+00:02:16,812 --> 00:02:21,692
+>> Yeah, I'll tell you this, man. First of
+
+61
+00:02:19,211 --> 00:02:23,851
+all, for all the Tesla fanboys out
+
+62
+00:02:21,692 --> 00:02:26,812
+there,
+
+63
+00:02:23,852 --> 00:02:28,292
+buckle up because I'm about to take you
+
+64
+00:02:26,812 --> 00:02:29,731
+on a roller coaster. I think you're
+
+65
+00:02:28,292 --> 00:02:32,152
+going to love me, then you're going to
+
+66
+00:02:29,731 --> 00:02:34,752
+hate me. And you might love me again by
+
+67
+00:02:32,151 --> 00:02:36,671
+the end of the episode. So just give me
+
+68
+00:02:34,752 --> 00:02:41,272
+some patience. I I've been trying to
+
+69
+00:02:36,671 --> 00:02:43,671
+like dude, I I I've been prepping myself
+
+70
+00:02:41,271 --> 00:02:46,551
+all morning not to be intimidated by the
+
+71
+00:02:43,671 --> 00:02:48,352
+fanboys and just to let myself speak the
+
+72
+00:02:46,551 --> 00:02:50,632
+truth, okay? Cuz like they're not going
+
+73
+00:02:48,352 --> 00:02:53,872
+to love everything I have to say. But
+
+74
+00:02:50,632 --> 00:02:57,152
+let's start with the car, okay?
+
+75
+00:02:53,872 --> 00:02:59,592
+Cybercab. Holy crap, guys. First of all,
+
+76
+00:02:57,151 --> 00:03:01,111
+Dave, those Model Y's, I've said this
+
+77
+00:02:59,592 --> 00:03:02,592
+before,
+
+78
+00:03:01,111 --> 00:03:05,792
+effing insane, [clears throat] dude.
+
+79
+00:03:02,592 --> 00:03:08,832
+That That is What What Tesla has done
+
+80
+00:03:05,792 --> 00:03:13,711
+with the newest Model Y combined with
+
+81
+00:03:08,831 --> 00:03:15,692
+the latest in FSD is, dude, they are It
+
+82
+00:03:13,711 --> 00:03:17,451
+It's all coming together, man. I got I
+
+83
+00:03:15,692 --> 00:03:19,572
+got to give them props on that. And And
+
+84
+00:03:17,451 --> 00:03:20,731
+you know, Patrick's had one for a bit.
+
+85
+00:03:19,572 --> 00:03:21,092
+You just bought two.
+
+86
+00:03:20,731 --> 00:03:23,092
+>> Yeah.
+
+87
+00:03:21,092 --> 00:03:24,731
+>> I've spoken to like half a dozen other
+
+88
+00:03:23,092 --> 00:03:27,731
+people in the last few weeks that are
+
+89
+00:03:24,731 --> 00:03:29,412
+all potentially going to buy one. So
+
+90
+00:03:27,731 --> 00:03:33,051
+that's looking about as good as it can
+
+91
+00:03:29,412 --> 00:03:35,692
+look. But you know I live and work and
+
+92
+00:03:33,051 --> 00:03:39,852
+hang around the Knox Street district in
+
+93
+00:03:35,692 --> 00:03:43,812
+Dallas, which right now is the biggest
+
+94
+00:03:39,852 --> 00:03:46,891
+cluster of traffic and construction and
+
+95
+00:03:43,812 --> 00:03:48,372
+chaos anywhere in the state of Texas.
+
+96
+00:03:46,891 --> 00:03:49,771
+Like this one street
+
+97
+00:03:48,372 --> 00:03:50,292
+>> It's It's a total mess. Yeah, it's it's
+
+98
+00:03:49,771 --> 00:03:53,891
+a disaster.
+
+99
+00:03:50,292 --> 00:03:56,572
+>> It is the messiest street in the state
+
+100
+00:03:53,891 --> 00:04:01,371
+of Texas right now. And [gasps]
+
+101
+00:03:56,572 --> 00:04:04,533
+it is on that street that Tesla decided
+
+102
+00:04:01,372 --> 00:04:05,974
+to essentially open up a Cybercab store.
+
+103
+00:04:04,533 --> 00:04:07,853
+I mean, I know it's a Tesla store. They
+
+104
+00:04:05,973 --> 00:04:10,573
+just opened it up this week, but right
+
+105
+00:04:07,854 --> 00:04:12,894
+now the entire focus is on Cybercab and
+
+106
+00:04:10,574 --> 00:04:15,654
+they actually are taking their
+
+107
+00:04:12,894 --> 00:04:17,973
+designated parking spots on this chaotic
+
+108
+00:04:15,653 --> 00:04:20,574
+street. They have like five of them and
+
+109
+00:04:17,973 --> 00:04:23,533
+they just have a Cybercab parked there
+
+110
+00:04:20,574 --> 00:04:25,774
+horizontally across the spots with its
+
+111
+00:04:23,533 --> 00:04:27,813
+doors open and people can come and sit
+
+112
+00:04:25,774 --> 00:04:30,574
+in it and they can get their little $10
+
+113
+00:04:27,814 --> 00:04:33,254
+voucher to download the app.
+
+114
+00:04:30,574 --> 00:04:36,774
+Dude, let me tell you, Dave, when I
+
+115
+00:04:33,254 --> 00:04:38,814
+started seeing Cybercabs rolling around
+
+116
+00:04:36,774 --> 00:04:40,473
+Knox Street, I was like, dude, this this
+
+117
+00:04:38,814 --> 00:04:43,234
+this is going to be the ultimate test.
+
+118
+00:04:40,473 --> 00:04:46,074
+If a if a Cybercab can survive Knox
+
+119
+00:04:43,233 --> 00:04:46,713
+Street and the [gasps] chaos. And it
+
+120
+00:04:46,074 --> 00:04:48,234
+does, dude.
+
+121
+00:04:46,713 --> 00:04:50,353
+>> And the thing is, they've been driving
+
+122
+00:04:48,233 --> 00:04:52,954
+around that neighborhood for weeks, for
+
+123
+00:04:50,353 --> 00:04:56,074
+for months now. It It's been They've
+
+124
+00:04:52,954 --> 00:04:58,674
+been all over Dallas. And so I did a
+
+125
+00:04:56,074 --> 00:05:02,674
+road trip from Dallas. I took one of the
+
+126
+00:04:58,673 --> 00:05:06,033
+Model Ys here. Did not drive at all. It
+
+127
+00:05:02,673 --> 00:05:07,753
+just drove me point to point and right
+
+128
+00:05:06,033 --> 00:05:10,313
+it it backed itself into every
+
+129
+00:05:07,754 --> 00:05:11,834
+recharging station. It just it it was it
+
+130
+00:05:10,314 --> 00:05:12,274
+was flawless [snorts]
+
+131
+00:05:11,834 --> 00:05:13,793
+the entire time.
+
+132
+00:05:12,274 --> 00:05:15,074
+>> But it's a fixed area, right? So it's a
+
+133
+00:05:13,793 --> 00:05:16,353
+certain number of streets, it's a
+
+134
+00:05:15,074 --> 00:05:17,913
+certain it's a certain
+
+135
+00:05:16,353 --> 00:05:18,514
+>> The Cybercab is, yes.
+
+136
+00:05:17,913 --> 00:05:21,074
+>> Yeah.
+
+137
+00:05:18,514 --> 00:05:22,774
+>> But my full self drive didn't wasn't a
+
+138
+00:05:21,074 --> 00:05:24,774
+fixed area. It took me from Texas to
+
+139
+00:05:22,774 --> 00:05:25,973
+Florida without without even a
+
+140
+00:05:24,774 --> 00:05:27,894
+hesitation.
+
+141
+00:05:25,973 --> 00:05:29,853
+>> No no interventions at all on that. But
+
+142
+00:05:27,894 --> 00:05:31,413
+that's mostly freeway, right? Um you get
+
+143
+00:05:29,853 --> 00:05:32,993
+into back roads and maybe it maybe it
+
+144
+00:05:31,413 --> 00:05:35,053
+changes a little bit.
+
+145
+00:05:32,994 --> 00:05:38,094
+>> It was It's been flawless the entire
+
+146
+00:05:35,053 --> 00:05:40,213
+time. The only time I ever even touched
+
+147
+00:05:38,093 --> 00:05:41,694
+the steering wheel was to choose a
+
+148
+00:05:40,213 --> 00:05:44,213
+different parking place than the one
+
+149
+00:05:41,694 --> 00:05:46,533
+that it was about to park in. And with
+
+150
+00:05:44,213 --> 00:05:47,774
+the 15.2 software that's coming soon,
+
+151
+00:05:46,533 --> 00:05:49,853
+you'll be able to tap on the screen to
+
+152
+00:05:47,774 --> 00:05:52,293
+pick your exact parking spot.
+
+153
+00:05:49,853 --> 00:05:54,813
+>> I have a conspiracy theory on Tesla
+
+154
+00:05:52,293 --> 00:05:56,933
+right now and it's it's a bit mad
+
+155
+00:05:54,814 --> 00:05:58,734
+genius. I don't know who they're came up
+
+156
+00:05:56,934 --> 00:06:03,134
+is actually executing this, whether it's
+
+157
+00:05:58,733 --> 00:06:05,974
+the CFO or the IR person, but I think
+
+158
+00:06:03,134 --> 00:06:09,814
+that someone at the company made a
+
+159
+00:06:05,975 --> 00:06:12,655
+decision and said, hey, where is the
+
+160
+00:06:09,814 --> 00:06:14,535
+highest net worth area in the entire
+
+161
+00:06:12,654 --> 00:06:16,134
+state that we're allowed to operate it
+
+162
+00:06:14,535 --> 00:06:19,535
+in? It's obviously our neighborhood of
+
+163
+00:06:16,134 --> 00:06:21,774
+Highland Park. Let's open up a test not
+
+164
+00:06:19,535 --> 00:06:24,415
+just open up a Tesla store and a
+
+165
+00:06:21,774 --> 00:06:27,814
+Cybercab store in Highland Park, but
+
+166
+00:06:24,415 --> 00:06:31,335
+let's flood the entire neighborhood of
+
+167
+00:06:27,814 --> 00:06:33,814
+Highland Park with an infinite number of
+
+168
+00:06:31,334 --> 00:06:35,694
+Cybercabs so that every one of these
+
+169
+00:06:33,814 --> 00:06:37,214
+investors, okay? Cuz everybody that
+
+170
+00:06:35,694 --> 00:06:38,615
+lives in Highland Park, we know this,
+
+171
+00:06:37,214 --> 00:06:41,054
+right? Like half the people in our
+
+172
+00:06:38,615 --> 00:06:42,215
+neighborhood are gajillionaires, right?
+
+173
+00:06:41,055 --> 00:06:44,615
+Let's
+
+174
+00:06:42,214 --> 00:06:47,174
+let's get the entire investor base of
+
+175
+00:06:44,615 --> 00:06:50,375
+the wealthiest people in Dallas so that
+
+176
+00:06:47,175 --> 00:06:53,454
+they see a Cybercab roughly every 30
+
+177
+00:06:50,375 --> 00:06:56,654
+seconds. And over the last 2 weeks, we
+
+178
+00:06:53,454 --> 00:06:58,615
+went from seeing a Cybercab every couple
+
+179
+00:06:56,654 --> 00:07:01,134
+hours to every 30 seconds in our
+
+180
+00:06:58,615 --> 00:07:03,454
+neighborhood. You cannot stand on a
+
+181
+00:07:01,134 --> 00:07:06,735
+street in Highland Park for more than 2
+
+182
+00:07:03,454 --> 00:07:07,654
+minutes without the Cybercab coming down
+
+183
+00:07:06,735 --> 00:07:10,175
+the street, dude. It's
+
+184
+00:07:07,654 --> 00:07:12,174
+>> They they drive down my block at least
+
+185
+00:07:10,175 --> 00:07:14,335
+once every 10 minutes. There's one, and
+
+186
+00:07:12,175 --> 00:07:16,775
+it's usually empty, just driving past.
+
+187
+00:07:14,334 --> 00:07:17,774
+It's a billboard for the for the
+
+188
+00:07:16,774 --> 00:07:20,634
+service.
+
+189
+00:07:17,774 --> 00:07:22,034
+>> Dave, I walk outside my front yard.
+
+190
+00:07:20,634 --> 00:07:23,795
+>> is that what it's doing? Is it just is
+
+191
+00:07:22,035 --> 00:07:24,795
+it just being present or is it on its
+
+192
+00:07:23,795 --> 00:07:25,995
+way to pick us somebody up?
+
+193
+00:07:24,795 --> 00:07:27,634
+>> No, they're picking people up, dude.
+
+194
+00:07:25,995 --> 00:07:29,355
+>> They're picking people up. I've seen
+
+195
+00:07:27,634 --> 00:07:31,115
+people in them, but but I think they
+
+196
+00:07:29,355 --> 00:07:33,555
+just roam when they're not when they're
+
+197
+00:07:31,115 --> 00:07:35,179
+not in service and it it's just
+
+198
+00:07:33,555 --> 00:07:36,795
+basically free advertising for
+
+199
+00:07:35,178 --> 00:07:38,554
+>> Oh, so they they purposely make
+
+200
+00:07:36,795 --> 00:07:38,675
+themselves a billboard and just clog up
+
+201
+00:07:38,555 --> 00:07:41,754
+traffic.
+
+202
+00:07:38,675 --> 00:07:44,915
+>> No, no, I Jordan, I think they have them
+
+203
+00:07:41,754 --> 00:07:47,954
+coded to roam the highest net worth
+
+204
+00:07:44,915 --> 00:07:50,075
+streets in the city on purpose so that
+
+205
+00:07:47,954 --> 00:07:51,834
+the guys that are worth tens to hundreds
+
+206
+00:07:50,074 --> 00:07:54,274
+of millions are just seeing them
+
+207
+00:07:51,834 --> 00:07:56,274
+constantly. So I walk outside my house
+
+208
+00:07:54,274 --> 00:08:00,074
+and if I wait more than 5 minutes, I
+
+209
+00:07:56,274 --> 00:08:01,394
+could hear that noise of the Cybercab.
+
+210
+00:08:00,074 --> 00:08:02,594
+You know I'm talking about, right? The
+
+211
+00:08:01,394 --> 00:08:04,834
+noise? Like it's like that.
+
+212
+00:08:02,595 --> 00:08:07,675
+>> yeah, the spaceship sound.
+
+213
+00:08:04,834 --> 00:08:08,936
+>> By the way, love it. It's just like I, I
+
+214
+00:08:07,675 --> 00:08:10,576
+don't know what I to think of that
+
+215
+00:08:08,937 --> 00:08:13,576
+noise, but now it's just like maybe
+
+216
+00:08:10,576 --> 00:08:15,937
+after I've done the actual ride and have
+
+217
+00:08:13,576 --> 00:08:18,497
+become obsessed with the experience, I
+
+218
+00:08:15,937 --> 00:08:20,937
+hear that and it's like when you watch
+
+219
+00:08:18,497 --> 00:08:23,697
+um a show that you love and you hear the
+
+220
+00:08:20,937 --> 00:08:26,657
+theme song that starts in the beginning,
+
+221
+00:08:23,697 --> 00:08:29,737
+you're like hell yeah. Like I hear the
+
+222
+00:08:26,656 --> 00:08:31,536
+noise of that Cybertruck anywhere and
+
+223
+00:08:29,737 --> 00:08:31,697
+it's just like boom like I'm like hell
+
+224
+00:08:31,536 --> 00:08:33,256
+yeah, let's go.
+
+225
+00:08:31,697 --> 00:08:34,856
+>> You hear it and you're like, "A-team's
+
+226
+00:08:33,256 --> 00:08:37,455
+about to start. Let's go."
+
+227
+00:08:34,856 --> 00:08:39,736
+>> Yeah, it's like the future. I love it,
+
+228
+00:08:37,456 --> 00:08:42,937
+man. It's So it's These are the little
+
+229
+00:08:39,736 --> 00:08:45,216
+things that quite honestly These are
+
+230
+00:08:42,937 --> 00:08:47,317
+like Steve Jobs moves from back in the
+
+231
+00:08:45,216 --> 00:08:50,116
+day, right? Like these are Apple moves
+
+232
+00:08:47,317 --> 00:08:54,037
+that I never thought Tesla was capable
+
+233
+00:08:50,116 --> 00:08:56,916
+of because Tesla, while, you know, Tesla
+
+234
+00:08:54,037 --> 00:08:59,117
+has been 10 of 10 when it comes to tech,
+
+235
+00:08:56,917 --> 00:09:01,157
+right? Obviously since day one,
+
+236
+00:08:59,116 --> 00:09:03,396
+mind-blowing tech, but where they've
+
+237
+00:09:01,157 --> 00:09:04,917
+really missed the boat back in the day,
+
+238
+00:09:03,397 --> 00:09:06,637
+especially when they had these cars
+
+239
+00:09:04,917 --> 00:09:09,716
+where they didn't do the refresh on
+
+240
+00:09:06,636 --> 00:09:11,796
+interior forever, right? Is they and
+
+241
+00:09:09,716 --> 00:09:13,917
+they had some knocks against them with
+
+242
+00:09:11,797 --> 00:09:17,317
+like quality and craftsmanship and just
+
+243
+00:09:13,917 --> 00:09:19,357
+vibe and feel. I think I think that has
+
+244
+00:09:17,317 --> 00:09:23,116
+come a long way with Tesla from the
+
+245
+00:09:19,356 --> 00:09:25,836
+Model Y uh refurb to just some of the
+
+246
+00:09:23,116 --> 00:09:27,516
+nuances that they're putting into these
+
+247
+00:09:25,836 --> 00:09:29,016
+latest models and the Cybertruck
+
+248
+00:09:27,517 --> 00:09:30,777
+specifically. By the way, I have so much
+
+249
+00:09:29,017 --> 00:09:34,537
+to say about the Cybertruck. You just
+
+250
+00:09:30,777 --> 00:09:37,497
+wait guys, like so much to say. But uh
+
+251
+00:09:34,537 --> 00:09:39,937
+that just that noise like those things
+
+252
+00:09:37,496 --> 00:09:41,256
+actually matter so much. Like I would
+
+253
+00:09:39,937 --> 00:09:41,336
+say those things are some of the most
+
+254
+00:09:41,256 --> 00:09:42,576
+important.
+
+255
+00:09:41,336 --> 00:09:44,616
+>> Yeah. What about What about fit and
+
+256
+00:09:42,576 --> 00:09:45,856
+finish on the inside? Does it feel good
+
+257
+00:09:44,616 --> 00:09:47,216
+on the inside?
+
+258
+00:09:45,856 --> 00:09:48,297
+>> Okay, let me just start. So so let's
+
+259
+00:09:47,216 --> 00:09:49,817
+just say this.
+
+260
+00:09:48,297 --> 00:09:52,417
+Cybertruck. I, I'm going to tell you
+
+261
+00:09:49,817 --> 00:09:55,376
+what I thought about Cybertruck before I
+
+262
+00:09:52,417 --> 00:09:58,096
+ever got in one and then what I thought
+
+263
+00:09:55,376 --> 00:09:59,336
+after experiencing it cuz, it's This is
+
+264
+00:09:58,096 --> 00:10:01,616
+where,
+
+265
+00:09:59,336 --> 00:10:03,896
+this is where I was most surprised
+
+266
+00:10:01,616 --> 00:10:05,937
+because when you first see the videos
+
+267
+00:10:03,897 --> 00:10:08,576
+and pictures, and you even see them
+
+268
+00:10:05,937 --> 00:10:12,337
+coming down the street, my thought is:
+
+269
+00:10:08,576 --> 00:10:14,898
+"That car is so ugly." It doesn't look
+
+270
+00:10:12,337 --> 00:10:17,137
+comfortable at all. That front seat
+
+271
+00:10:14,898 --> 00:10:21,457
+bench setup looks like the most
+
+272
+00:10:17,138 --> 00:10:25,098
+uncomfortable, weirdest thing to put in
+
+273
+00:10:21,457 --> 00:10:28,457
+a, you know, a taxi essentially.
+
+274
+00:10:25,097 --> 00:10:32,697
+I to be quite honest, I hated everything
+
+275
+00:10:28,457 --> 00:10:33,497
+about Cybercab before I took the ride,
+
+276
+00:10:32,697 --> 00:10:35,197
+okay? So
+
+277
+00:10:33,498 --> 00:10:37,538
+>> Well, cuz you didn't like the exterior.
+
+278
+00:10:35,197 --> 00:10:39,457
+I I think it looks cool.
+
+279
+00:10:37,538 --> 00:10:42,097
+>> Dude, I thought it was the dumbest
+
+280
+00:10:39,457 --> 00:10:45,658
+color. I thought it was the dumbest like
+
+281
+00:10:42,097 --> 00:10:48,097
+like just the whole the whole like
+
+282
+00:10:45,658 --> 00:10:49,217
+aesthetic of a Cybercab I thought was
+
+283
+00:10:48,097 --> 00:10:52,057
+horrible.
+
+284
+00:10:49,217 --> 00:10:53,497
+Now, having lived with them for a few
+
+285
+00:10:52,057 --> 00:10:56,697
+weeks in our neighborhood and then
+
+286
+00:10:53,498 --> 00:10:58,282
+experienced it firsthand, when you get
+
+287
+00:10:56,697 --> 00:10:59,937
+in when you get
+
+288
+00:10:58,282 --> 00:11:01,618
+[laughter] when you get in First of all,
+
+289
+00:10:59,937 --> 00:11:03,898
+the app. I will say this, Dave, I
+
+290
+00:11:01,618 --> 00:11:06,618
+finally got the app fixed and I was able
+
+291
+00:11:03,898 --> 00:11:09,398
+to get it downloaded and get logged in.
+
+292
+00:11:06,618 --> 00:11:11,538
+And I did get my No, I didn't get it.
+
+293
+00:11:09,398 --> 00:11:13,418
+They weren't able to get me my $10 cert.
+
+294
+00:11:11,538 --> 00:11:17,097
+If you go to the store, they will give
+
+295
+00:11:13,418 --> 00:11:19,138
+you a $10 like coupon basically that you
+
+296
+00:11:17,097 --> 00:11:19,538
+can use for your first ride if you show
+
+297
+00:11:19,138 --> 00:11:21,018
+them [clears throat] that you're
+
+298
+00:11:19,538 --> 00:11:22,937
+downloading the app.
+
+299
+00:11:21,018 --> 00:11:24,218
+For whatever reason, my phone is jacked
+
+300
+00:11:22,937 --> 00:11:28,298
+and they couldn't get it to work on my
+
+301
+00:11:24,217 --> 00:11:32,597
+phone. But I will say this, the app is
+
+302
+00:11:28,298 --> 00:11:35,477
+flawless. It's actually 10 of 10 UI on
+
+303
+00:11:32,597 --> 00:11:37,798
+the app. It's clean. It's beautiful.
+
+304
+00:11:35,477 --> 00:11:41,077
+They they did a knock-up job on that app
+
+305
+00:11:37,798 --> 00:11:43,758
+for Cybercab, which just shows you that
+
+306
+00:11:41,077 --> 00:11:46,997
+the I think the moat that companies like
+
+307
+00:11:43,758 --> 00:11:48,998
+Uber and Lyft have is very thin. Once
+
+308
+00:11:46,998 --> 00:11:50,358
+you can get people downloading this app,
+
+309
+00:11:48,998 --> 00:11:53,398
+you will go to that app almost
+
+310
+00:11:50,357 --> 00:11:55,957
+instantaneously every single time. Now,
+
+311
+00:11:53,398 --> 00:11:58,077
+you get in a Cybercab, right?
+
+312
+00:11:55,957 --> 00:12:01,477
+Dude, instantaneously
+
+313
+00:11:58,077 --> 00:12:03,957
+every preconceived negative thought I
+
+314
+00:12:01,477 --> 00:12:05,517
+had on Cybercab disappeared in a
+
+315
+00:12:03,957 --> 00:12:08,957
+millisecond.
+
+316
+00:12:05,518 --> 00:12:11,638
+That front seat is so comfortable.
+
+317
+00:12:08,957 --> 00:12:14,298
+That aesthetic, the vibe in that
+
+318
+00:12:11,638 --> 00:12:16,939
+Cybercab I loved a Waymo the first time
+
+319
+00:12:14,298 --> 00:12:20,818
+I got in one in the back seat. This is
+
+320
+00:12:16,938 --> 00:12:23,019
+like 10X the Waymo experience. Something
+
+321
+00:12:20,818 --> 00:12:24,538
+about being in the front as opposed to
+
+322
+00:12:23,019 --> 00:12:26,938
+being in the back. Of course, there is
+
+323
+00:12:24,538 --> 00:12:28,298
+no back in a Cybertruck. Something about
+
+324
+00:12:26,938 --> 00:12:29,498
+being in the front
+
+325
+00:12:28,298 --> 00:12:32,019
+>> Right. Yeah.
+
+326
+00:12:29,499 --> 00:12:34,379
+>> the whole no steering wheel thing I
+
+327
+00:12:32,019 --> 00:12:36,538
+thought was so dumb. I was like, why
+
+328
+00:12:34,379 --> 00:12:39,379
+would you not want a steering wheel just
+
+329
+00:12:36,538 --> 00:12:41,938
+to give you that extra layer of security
+
+330
+00:12:39,379 --> 00:12:43,259
+and convenience if someone needs to, you
+
+331
+00:12:41,938 --> 00:12:46,738
+know, move the car?
+
+332
+00:12:43,259 --> 00:12:50,219
+Guys, that's a Steve Jobs move. Removing
+
+333
+00:12:46,739 --> 00:12:53,859
+that steering wheel is such a baller
+
+334
+00:12:50,219 --> 00:12:57,579
+move that Tesla and Elon made. It seems
+
+335
+00:12:53,859 --> 00:13:01,219
+so dumb on the surface. It seems as dumb
+
+336
+00:12:57,578 --> 00:13:03,899
+as when Steve Jobs took the keyboard off
+
+337
+00:13:01,219 --> 00:13:05,219
+of this phone. Nobody understood it
+
+338
+00:13:03,899 --> 00:13:07,178
+except for Steve Jobs.
+
+339
+00:13:05,219 --> 00:13:10,739
+>> Yeah, or or the headphone jack. Like all
+
+340
+00:13:07,178 --> 00:13:13,218
+the things that you expect to have Yeah.
+
+341
+00:13:10,739 --> 00:13:16,139
+>> Dude, I'm telling you, being in that
+
+342
+00:13:13,219 --> 00:13:17,459
+front seat with no steering wheel,
+
+343
+00:13:16,139 --> 00:13:18,938
+obviously with the big screen, you're
+
+344
+00:13:17,458 --> 00:13:21,338
+used to that. Any Tesla driver is used
+
+345
+00:13:18,938 --> 00:13:24,858
+to the big screen, but no steering
+
+346
+00:13:21,339 --> 00:13:27,699
+wheel, that is the move, dude. That is
+
+347
+00:13:24,859 --> 00:13:30,259
+the thing that puts Cybertruck on such
+
+348
+00:13:27,698 --> 00:13:31,899
+another level. I don't I can't really
+
+349
+00:13:30,259 --> 00:13:32,899
+explain it, guys. It's like
+
+350
+00:13:31,899 --> 00:13:34,178
+psychologically
+
+351
+00:13:32,899 --> 00:13:36,778
+>> Yeah, I think that it's weird that like
+
+352
+00:13:34,178 --> 00:13:38,178
+Waymo has a steering wheel and that if
+
+353
+00:13:36,778 --> 00:13:39,879
+you touch it, then they freak out on
+
+354
+00:13:38,178 --> 00:13:40,918
+you. It's like it's it's a weird
+
+355
+00:13:39,879 --> 00:13:42,079
+situation, right?
+
+356
+00:13:40,918 --> 00:13:43,519
+>> I Jordan, I thought it was weird.
+
+357
+00:13:42,078 --> 00:13:45,158
+>> It takes it takes the it takes the
+
+358
+00:13:43,519 --> 00:13:47,959
+driving experience completely out of
+
+359
+00:13:45,158 --> 00:13:50,239
+your hands and it it just shows how much
+
+360
+00:13:47,958 --> 00:13:51,538
+Tesla believes in their full self-drive
+
+361
+00:13:50,239 --> 00:13:53,139
+technology
+
+362
+00:13:51,538 --> 00:13:55,019
+that it's it's on them. If anything goes
+
+363
+00:13:53,139 --> 00:13:56,698
+wrong, you don't have you're not
+
+364
+00:13:55,019 --> 00:13:59,178
+expected to do anything. Much like in an
+
+365
+00:13:56,698 --> 00:14:01,098
+Uber, you're not supposed to like jump
+
+366
+00:13:59,178 --> 00:14:02,698
+over and and take the wheel away from
+
+367
+00:14:01,099 --> 00:14:04,199
+the driver if he's doing something dumb.
+
+368
+00:14:02,698 --> 00:14:05,317
+You're not supposed to do that.
+
+369
+00:14:04,198 --> 00:14:06,774
+I I just think it's an amazing
+
+370
+00:14:05,317 --> 00:14:08,524
+experience. Yeah, they can't they can't
+
+371
+00:14:06,774 --> 00:14:09,885
+guarantee that everybody every passenger
+
+372
+00:14:08,524 --> 00:14:11,343
+that gets in the car is going to be a
+
+373
+00:14:09,885 --> 00:14:12,802
+licensed driver with insurance and
+
+374
+00:14:11,344 --> 00:14:15,419
+things like that, right? So It's just it
+
+375
+00:14:12,802 --> 00:14:18,100
+it it makes the experience feel more
+
+376
+00:14:15,418 --> 00:14:20,740
+like an amusement park ride, and it it
+
+377
+00:14:18,100 --> 00:14:23,100
+just adds a level of excitement to it to
+
+378
+00:14:20,740 --> 00:14:26,181
+me that it I I love it.
+
+379
+00:14:23,100 --> 00:14:29,061
+>> Dude, it is so fun. It's an emotional
+
+380
+00:14:26,181 --> 00:14:30,941
+reaction that you have, a psychological
+
+381
+00:14:29,061 --> 00:14:32,901
+It's a feeling you get when you're
+
+382
+00:14:30,941 --> 00:14:35,141
+sitting in a Cybertruck that is
+
+383
+00:14:32,900 --> 00:14:37,100
+unmatched, and it is different than
+
+384
+00:14:35,140 --> 00:14:39,620
+anything you would ever anticipate. It
+
+385
+00:14:37,100 --> 00:14:42,020
+is so much better than you think it's
+
+386
+00:14:39,620 --> 00:14:44,341
+going to be. And the second Let me
+
+387
+00:14:42,020 --> 00:14:46,060
+Here's what really blew my mind. The
+
+388
+00:14:44,341 --> 00:14:47,941
+second that car started driving, cuz
+
+389
+00:14:46,061 --> 00:14:49,661
+when you look at a Cybertruck from the
+
+390
+00:14:47,941 --> 00:14:51,500
+outside, it doesn't look that
+
+391
+00:14:49,660 --> 00:14:55,580
+comfortable. It doesn't look like that
+
+392
+00:14:51,500 --> 00:14:58,020
+good of a ride. But guys, the quality of
+
+393
+00:14:55,581 --> 00:15:00,461
+ride [laughter] in a Cybertruck,
+
+394
+00:14:58,020 --> 00:15:02,160
+I'm just telling you right now, it is
+
+395
+00:15:00,461 --> 00:15:04,640
+unmatched.
+
+396
+00:15:02,160 --> 00:15:07,000
+There is nothing that comes anywhere
+
+397
+00:15:04,640 --> 00:15:10,600
+close. Dave, you just nailed it. It's
+
+398
+00:15:07,000 --> 00:15:13,081
+like being in an amusement park ride on
+
+399
+00:15:10,600 --> 00:15:14,520
+the streets of your neighborhood. And
+
+400
+00:15:13,081 --> 00:15:15,961
+you don't even realize that you're
+
+401
+00:15:14,520 --> 00:15:18,721
+driving. You don't even realize you're
+
+402
+00:15:15,961 --> 00:15:21,360
+in a car. Dude, it is next level
+
+403
+00:15:18,721 --> 00:15:25,120
+stepping into the future. And dude,
+
+404
+00:15:21,360 --> 00:15:30,201
+there's something about just joy and fun
+
+405
+00:15:25,120 --> 00:15:31,360
+and dude, I cannot say enough.
+
+406
+00:15:30,201 --> 00:15:32,841
+Oh, we're going to talk about the
+
+407
+00:15:31,360 --> 00:15:35,240
+company and the stock in a few minutes.
+
+408
+00:15:32,841 --> 00:15:36,760
+>> Yeah, yeah. Did did the experience of
+
+409
+00:15:35,240 --> 00:15:38,841
+riding in the Cybertruck make you want
+
+410
+00:15:36,760 --> 00:15:40,400
+to go out and buy more Tesla stock?
+
+411
+00:15:38,841 --> 00:15:40,860
+That's the That's the million dollar
+
+412
+00:15:40,400 --> 00:15:42,500
+question. [laughter]
+
+413
+00:15:40,860 --> 00:15:44,900
+>> Hold on. Hold on. Let's not get there
+
+414
+00:15:42,500 --> 00:15:46,900
+yet because here's the thing. You see,
+
+415
+00:15:44,900 --> 00:15:51,100
+most people that are watching us right
+
+416
+00:15:46,900 --> 00:15:54,341
+now are too young to really appreciate
+
+417
+00:15:51,100 --> 00:15:58,821
+what we got to experience with Day One
+
+418
+00:15:54,341 --> 00:16:01,740
+Steve Jobs, early Apple, iPhone 1.
+
+419
+00:15:58,821 --> 00:16:05,021
+Okay, the events, the anticipation, the
+
+420
+00:16:01,740 --> 00:16:09,140
+experience. What Steve Jobs brought to
+
+421
+00:16:05,020 --> 00:16:10,060
+the world was magical. It was next level
+
+422
+00:16:09,140 --> 00:16:13,140
+magic.
+
+423
+00:16:10,061 --> 00:16:16,100
+And of course he's gone. I just got to
+
+424
+00:16:13,140 --> 00:16:19,741
+say this, company aside, stock aside,
+
+425
+00:16:16,100 --> 00:16:23,621
+all that stuff, man, I am just so happy
+
+426
+00:16:19,741 --> 00:16:25,942
+that we have Tesla in our world to push
+
+427
+00:16:23,621 --> 00:16:28,261
+the boundaries, to push the limits. A
+
+428
+00:16:25,942 --> 00:16:30,422
+company that has the balls to do things
+
+429
+00:16:28,261 --> 00:16:33,701
+like rip that damn steering wheel off,
+
+430
+00:16:30,422 --> 00:16:36,022
+to give us something that is so
+
+431
+00:16:33,701 --> 00:16:37,381
+unexpectedly magical like the
+
+432
+00:16:36,022 --> 00:16:39,542
+Cybertruck.
+
+433
+00:16:37,381 --> 00:16:41,861
+That is something that we need in our
+
+434
+00:16:39,542 --> 00:16:44,302
+world. That is something that like not
+
+435
+00:16:41,861 --> 00:16:47,182
+one other company would have the balls
+
+436
+00:16:44,302 --> 00:16:50,081
+to do. And I just cannot say enough, and
+
+437
+00:16:47,182 --> 00:16:53,162
+I do understand all the fanboys today.
+
+438
+00:16:50,081 --> 00:16:55,042
+Why? Listen, I never had a knock against
+
+439
+00:16:53,162 --> 00:16:57,002
+Tesla the company, right? Like like like
+
+440
+00:16:55,042 --> 00:17:00,002
+the product. The product has always been
+
+441
+00:16:57,001 --> 00:17:03,561
+unreal. But this is just a whole another
+
+442
+00:17:00,001 --> 00:17:05,561
+level in what they're delivering to the
+
+443
+00:17:03,562 --> 00:17:08,000
+world and what they're giving us. And I
+
+444
+00:17:05,561 --> 00:17:09,841
+said this before. I'm friends with so
+
+445
+00:17:08,000 --> 00:17:10,961
+many people, especially down in Austin.
+
+446
+00:17:09,842 --> 00:17:12,802
+You know, I'm working on that big
+
+447
+00:17:10,961 --> 00:17:17,641
+project. I'm working with a lot of
+
+448
+00:17:12,801 --> 00:17:20,721
+younger people, um a lot of younger uh
+
+449
+00:17:17,641 --> 00:17:23,922
+women that are generally left-leaning.
+
+450
+00:17:20,721 --> 00:17:26,801
+Dude, they mostly hate Elon. They kind
+
+451
+00:17:23,922 --> 00:17:28,922
+of historically hate Tesla. But like
+
+452
+00:17:26,801 --> 00:17:30,442
+they they got in a Cybertruck and
+
+453
+00:17:28,922 --> 00:17:32,020
+they're just like they love it. They
+
+454
+00:17:30,442 --> 00:17:34,878
+they won't take anything but. I think
+
+455
+00:17:32,020 --> 00:17:37,215
+one for the safety, obviously not having
+
+456
+00:17:34,878 --> 00:17:39,986
+a driver, but you can get that with
+
+457
+00:17:37,215 --> 00:17:42,756
+Waymo, right? But there's just something
+
+458
+00:17:39,987 --> 00:17:45,471
+about a Cybertruck that once you get in
+
+459
+00:17:42,757 --> 00:17:48,284
+it one time, you are sold. Like that is
+
+460
+00:17:45,471 --> 00:17:51,192
+your ride for life as long as you can
+
+461
+00:17:48,284 --> 00:17:56,035
+get one. So you got to give the company
+
+462
+00:17:51,192 --> 00:17:56,035
+huge props. The ride was spectacular.
+
+463
+00:17:56,402 --> 00:18:00,201
+It's better than 10 of 10, quite
+
+464
+00:17:58,001 --> 00:18:02,269
+honestly. It is something that everyone
+
+465
+00:18:00,201 --> 00:18:04,469
+needs to experience. The same way that
+
+466
+00:18:02,269 --> 00:18:06,721
+everyone just needed to hold an iPhone 1
+
+467
+00:18:04,469 --> 00:18:09,682
+in their hand and experience it. The
+
+468
+00:18:06,721 --> 00:18:12,281
+same way that when Tesla first came out,
+
+469
+00:18:09,682 --> 00:18:14,521
+until you got in one and drove one, you
+
+470
+00:18:12,281 --> 00:18:18,561
+didn't really understand what was so
+
+471
+00:18:14,521 --> 00:18:21,942
+special about an EV. Um even if you've
+
+472
+00:18:18,561 --> 00:18:23,822
+been in a Waymo, you just got get in a
+
+473
+00:18:21,942 --> 00:18:26,502
+Cybertruck when it hits your city or if
+
+474
+00:18:23,823 --> 00:18:28,783
+you're in a city that has one. This is
+
+475
+00:18:26,502 --> 00:18:30,822
+kind of like at it's almost like a
+
+476
+00:18:28,782 --> 00:18:32,942
+tourist thing. It's almost like an
+
+477
+00:18:30,823 --> 00:18:35,343
+experience that why would you not do
+
+478
+00:18:32,942 --> 00:18:36,182
+this? It's like could be the best hour
+
+479
+00:18:35,343 --> 00:18:38,303
+of your week.
+
+480
+00:18:36,182 --> 00:18:40,583
+>> Yeah. And it really is. It's it's in so
+
+481
+00:18:38,303 --> 00:18:42,603
+few cities right now that it still is
+
+482
+00:18:40,583 --> 00:18:44,463
+this kind of a destination.
+
+483
+00:18:42,603 --> 00:18:45,983
+You know, if you're in Dallas or Fort
+
+484
+00:18:44,462 --> 00:18:48,302
+Worth or Austin or Houston, you've got
+
+485
+00:18:45,982 --> 00:18:50,462
+it. If you're in Miami or Tampa or the
+
+486
+00:18:48,303 --> 00:18:53,183
+cities there, you've got it. But other
+
+487
+00:18:50,462 --> 00:18:54,863
+than that, like most of the world still
+
+488
+00:18:53,182 --> 00:18:55,063
+hasn't experienced this other than
+
+489
+00:18:54,863 --> 00:18:56,383
+watching videos.
+
+490
+00:18:55,063 --> 00:18:58,223
+>> Yeah, I think I saw somebody on the chat
+
+491
+00:18:56,383 --> 00:19:00,143
+said that they traveled like several
+
+492
+00:18:58,222 --> 00:19:00,782
+hours just to go try it out.
+
+493
+00:19:00,143 --> 00:19:02,103
+>> Yeah.
+
+494
+00:19:00,782 --> 00:19:03,663
+>> Well, have either of you guys been in
+
+495
+00:19:02,103 --> 00:19:04,883
+one, an actual Cybertruck?
+
+496
+00:19:03,663 --> 00:19:05,883
+>> Yeah, I have.
+
+497
+00:19:04,883 --> 00:19:08,202
+>> Okay, so Dave, let me ask you a
+
+498
+00:19:05,883 --> 00:19:11,403
+question. Like the Model Y is awesome. I
+
+499
+00:19:08,202 --> 00:19:12,923
+mean, it's ridiculously nice. Don't you
+
+500
+00:19:11,403 --> 00:19:15,242
+think that there's something about the
+
+501
+00:19:12,923 --> 00:19:18,502
+Cybertruck ride that's even, I think,
+
+502
+00:19:15,242 --> 00:19:18,722
+weirdly superior to even the Model Y?
+
+503
+00:19:18,502 --> 00:19:20,762
+Or no?
+
+504
+00:19:18,722 --> 00:19:23,682
+>> I feel like the ride in the Model Y is
+
+505
+00:19:20,762 --> 00:19:26,562
+slightly smoother, but maybe that's just
+
+506
+00:19:23,682 --> 00:19:29,002
+me because the the the smaller car you
+
+507
+00:19:26,563 --> 00:19:31,363
+just maybe feel a little bit more, but
+
+508
+00:19:29,002 --> 00:19:35,202
+they've done an incredible job making a
+
+509
+00:19:31,363 --> 00:19:37,283
+tiny car feel big and spacious and like
+
+510
+00:19:35,202 --> 00:19:40,682
+you're floating. And I think it has more
+
+511
+00:19:37,282 --> 00:19:42,362
+to do with the with the driving. It it
+
+512
+00:19:40,682 --> 00:19:45,603
+it doesn't drive like a human. It drives
+
+513
+00:19:42,363 --> 00:19:47,923
+like a superhuman. It is so good that
+
+514
+00:19:45,603 --> 00:19:49,863
+that changing lanes is so smooth and
+
+515
+00:19:47,923 --> 00:19:51,663
+like every acceleration is smooth.
+
+516
+00:19:49,863 --> 00:19:53,263
+>> right now or the Cybertruck?
+
+517
+00:19:51,663 --> 00:19:56,982
+>> Both, both of them. And I feel like the
+
+518
+00:19:53,262 --> 00:19:59,022
+way that the car drives is so good that
+
+519
+00:19:56,982 --> 00:20:02,542
+it it it slows down for bumps in the
+
+520
+00:19:59,022 --> 00:20:05,903
+road. It it it just drives so well that
+
+521
+00:20:02,542 --> 00:20:07,262
+even in a small car, it feels like
+
+522
+00:20:05,903 --> 00:20:09,863
+you're floating.
+
+523
+00:20:07,262 --> 00:20:11,302
+>> It you are you really are floating. And
+
+524
+00:20:09,863 --> 00:20:13,823
+again, I think it's the the
+
+525
+00:20:11,303 --> 00:20:15,823
+psychological part about that steering
+
+526
+00:20:13,823 --> 00:20:16,063
+wheel not being there
+
+527
+00:20:15,823 --> 00:20:20,182
+>> Yeah.
+
+528
+00:20:16,063 --> 00:20:20,303
+>> um that kind of relieves you of of a
+
+529
+00:20:20,182 --> 00:20:22,823
+stress.
+
+530
+00:20:20,303 --> 00:20:24,545
+>> You have no you have nu- to worry about.
+
+531
+00:20:22,823 --> 00:20:25,745
+Everything is taken care of for you. But
+
+532
+00:20:24,545 --> 00:20:27,985
+I feel the same way with the steering
+
+533
+00:20:25,744 --> 00:20:29,344
+wheel. I I push my steering wheel back
+
+534
+00:20:27,984 --> 00:20:32,104
+so I have more legroom in my car. I
+
+535
+00:20:29,345 --> 00:20:34,704
+don't I don't like literally need that
+
+536
+00:20:32,105 --> 00:20:37,204
+steering wheel except for to maybe have
+
+537
+00:20:34,704 --> 00:20:38,944
+to pick a different parking place today.
+
+538
+00:20:37,204 --> 00:20:41,024
+>> But don't you have to look? You have to
+
+539
+00:20:38,944 --> 00:20:41,944
+like look at a certain way a certain
+
+540
+00:20:41,025 --> 00:20:43,585
+number of times or something?
+
+541
+00:20:41,944 --> 00:20:45,944
+>> No. I mean, eventually the screen
+
+542
+00:20:43,585 --> 00:20:47,225
+flashes blue if you are completely not
+
+543
+00:20:45,944 --> 00:20:49,144
+paying attention. Like if you're looking
+
+544
+00:20:47,224 --> 00:20:51,144
+at the back seat, like your dog in the
+
+545
+00:20:49,144 --> 00:20:52,944
+floorboard of the back seat, which I I
+
+546
+00:20:51,144 --> 00:20:54,065
+did for like a minute and a half. And
+
+547
+00:20:52,944 --> 00:20:55,904
+then [gasps] finally I heard a beep and
+
+548
+00:20:54,065 --> 00:20:58,265
+I had to look around and you know. But
+
+549
+00:20:55,904 --> 00:21:00,184
+you don't actually It's It's gotten so
+
+550
+00:20:58,265 --> 00:21:01,825
+good. You're not You know, you're you're
+
+551
+00:21:00,184 --> 00:21:04,504
+supposed to be supervising it, but
+
+552
+00:21:01,825 --> 00:21:06,725
+there's really very little need to do
+
+553
+00:21:04,505 --> 00:21:08,845
+any supervision at all.
+
+554
+00:21:06,724 --> 00:21:11,004
+>> Yeah, so I think I called you, Dave,
+
+555
+00:21:08,845 --> 00:21:13,805
+right after I got out of my ride. I took
+
+556
+00:21:11,005 --> 00:21:15,965
+it to the gym and I was on the phone
+
+557
+00:21:13,805 --> 00:21:18,404
+with you for like 20 minutes. And what I
+
+558
+00:21:15,964 --> 00:21:20,605
+told you was that that was the first of
+
+559
+00:21:18,404 --> 00:21:22,964
+like a hundred conversations I'm going
+
+560
+00:21:20,605 --> 00:21:24,765
+to have about my Cybercab experience
+
+561
+00:21:22,964 --> 00:21:27,084
+over the next month with people.
+
+562
+00:21:24,765 --> 00:21:29,965
+And I think the next person I called
+
+563
+00:21:27,085 --> 00:21:32,325
+was, you know, my wife. And I was like,
+
+564
+00:21:29,964 --> 00:21:34,484
+dude, you got to get You got to get it.
+
+565
+00:21:32,325 --> 00:21:36,605
+I tried to have her take one with me
+
+566
+00:21:34,484 --> 00:21:38,444
+that night and she wouldn't do it.
+
+567
+00:21:36,605 --> 00:21:40,085
+And like I think I'm going to Either
+
+568
+00:21:38,444 --> 00:21:42,605
+today or tomorrow, I'm going to force
+
+569
+00:21:40,085 --> 00:21:45,565
+her to get in one with me cuz I just
+
+570
+00:21:42,605 --> 00:21:47,305
+want to see other people experience it,
+
+571
+00:21:45,565 --> 00:21:49,585
+right? Like I just want to see other
+
+572
+00:21:47,305 --> 00:21:51,105
+people other people's reactions. It's
+
+573
+00:21:49,585 --> 00:21:53,025
+one of those fun things. It's like
+
+574
+00:21:51,105 --> 00:21:55,345
+imagine having an amusement park ride in
+
+575
+00:21:53,025 --> 00:21:58,225
+your neighborhood that you can call up
+
+576
+00:21:55,345 --> 00:21:59,865
+for $7 and it comes to your house.
+
+577
+00:21:58,224 --> 00:22:03,464
+>> It takes you wherever you need to go.
+
+578
+00:21:59,865 --> 00:22:05,904
+And okay, so how like for you at what
+
+579
+00:22:03,464 --> 00:22:07,865
+point were you just like completely
+
+580
+00:22:05,904 --> 00:22:09,345
+relaxed? Like for me, it was such a
+
+581
+00:22:07,865 --> 00:22:10,785
+quick learning curve. It's not like
+
+582
+00:22:09,345 --> 00:22:13,384
+you're doing something weird. It's like
+
+583
+00:22:10,785 --> 00:22:14,665
+you're just doing something that is so
+
+584
+00:22:13,384 --> 00:22:16,984
+natural.
+
+585
+00:22:14,664 --> 00:22:18,865
+>> Instantaneously. And then on my ride
+
+586
+00:22:16,984 --> 00:22:19,865
+home, it was dark cuz I was at the gym
+
+587
+00:22:18,865 --> 00:22:22,505
+forever.
+
+588
+00:22:19,865 --> 00:22:24,184
+And you know, I got I I hooked up my uh
+
+589
+00:22:22,505 --> 00:22:24,825
+Apple Music, right, to the app.
+
+590
+00:22:24,184 --> 00:22:29,225
+>> Yep.
+
+591
+00:22:24,825 --> 00:22:30,946
+>> And you know, I put on uh what club
+
+592
+00:22:29,226 --> 00:22:33,266
+can't handle me or whatever, you know,
+
+593
+00:22:30,945 --> 00:22:35,425
+David Guetta. And I was like and it was
+
+594
+00:22:33,266 --> 00:22:37,066
+like and I posted that pick on my ex
+
+595
+00:22:35,425 --> 00:22:39,945
+account.
+
+596
+00:22:37,066 --> 00:22:40,865
+And man, it was just
+
+597
+00:22:39,945 --> 00:22:44,225
+>> Pull it up.
+
+598
+00:22:40,865 --> 00:22:46,865
+>> so cool, dude. It's It's instantaneously
+
+599
+00:22:44,226 --> 00:22:49,026
+you're relaxed. And like I said, it's
+
+600
+00:22:46,865 --> 00:22:50,786
+like having an amusement park ride that
+
+601
+00:22:49,026 --> 00:22:52,105
+will come to your house and the cost is
+
+602
+00:22:50,786 --> 00:22:52,666
+seven bucks, right?
+
+603
+00:22:52,105 --> 00:22:54,986
+>> Yep.
+
+604
+00:22:52,665 --> 00:22:56,826
+>> It's so ridiculous. Was that me with
+
+605
+00:22:54,986 --> 00:22:57,866
+>> That's That's your uh that's your ride
+
+606
+00:22:56,826 --> 00:22:59,706
+home.
+
+607
+00:22:57,865 --> 00:23:01,586
+>> You You know when like you get you get
+
+608
+00:22:59,705 --> 00:23:03,305
+out and you're like you're almost upset
+
+609
+00:23:01,586 --> 00:23:06,306
+that the ride is over. And by the way,
+
+610
+00:23:03,306 --> 00:23:08,986
+another little nuanced uh thing that
+
+611
+00:23:06,306 --> 00:23:10,826
+Tesla just knocked it out of the park. I
+
+612
+00:23:08,986 --> 00:23:13,105
+thought the doors opening up were a
+
+613
+00:23:10,826 --> 00:23:15,706
+gimmick and so I was like, come on guys,
+
+614
+00:23:13,105 --> 00:23:18,705
+that's so dumb. No, it's so great. Guys,
+
+615
+00:23:15,705 --> 00:23:20,586
+when you get out of that cyber cab and I
+
+616
+00:23:18,705 --> 00:23:22,705
+also posted this on my ex account. Like
+
+617
+00:23:20,586 --> 00:23:25,145
+I get out of my house and that door
+
+618
+00:23:22,705 --> 00:23:28,985
+opened up at night and you have the
+
+619
+00:23:25,145 --> 00:23:30,705
+cyber cab like light like light uh logo
+
+620
+00:23:28,986 --> 00:23:34,746
+on the ground.
+
+621
+00:23:30,705 --> 00:23:37,025
+Dude, it was maybe the coolest thing
+
+622
+00:23:34,746 --> 00:23:38,346
+ever, okay? Like the coolest thing.
+
+623
+00:23:37,026 --> 00:23:42,385
+>> That's That your house.
+
+624
+00:23:38,346 --> 00:23:45,145
+>> Yeah. It It was the coolest branding
+
+625
+00:23:42,385 --> 00:23:47,985
+moment that I had ever witnessed on a
+
+626
+00:23:45,145 --> 00:23:52,586
+consumer product in my entire life,
+
+627
+00:23:47,986 --> 00:23:55,786
+okay? Like just genius move by Tesla. So
+
+628
+00:23:52,586 --> 00:23:59,026
+give props to every single person at
+
+629
+00:23:55,786 --> 00:24:02,186
+Tesla over the past decade who's been
+
+630
+00:23:59,026 --> 00:24:05,105
+working on this project with the goal of
+
+631
+00:24:02,185 --> 00:24:06,505
+having a cyber cab one day doing exactly
+
+632
+00:24:05,105 --> 00:24:08,465
+what it's doing.
+
+633
+00:24:06,506 --> 00:24:11,706
+Like guys, everyone that's worked on
+
+634
+00:24:08,465 --> 00:24:13,745
+that, you did it. Uh it took about an
+
+635
+00:24:11,705 --> 00:24:14,825
+extra 10 years longer than you
+
+636
+00:24:13,746 --> 00:24:16,586
+anticipated, [laughter]
+
+637
+00:24:14,826 --> 00:24:20,145
+but you know what?
+
+638
+00:24:16,586 --> 00:24:22,905
+It's here, man. It's here. It's great.
+
+639
+00:24:20,145 --> 00:24:25,625
+It's magical. And you got to give full
+
+640
+00:24:22,905 --> 00:24:26,246
+props. I cannot say enough about that
+
+641
+00:24:25,625 --> 00:24:27,567
+product, dude.
+
+642
+00:24:26,247 --> 00:24:29,247
+>> dude. Oh, we we have to now talk
+
+643
+00:24:27,567 --> 00:24:33,086
+>> about like the business case though,
+
+644
+00:24:29,247 --> 00:24:35,366
+because while Tesla is slower than
+
+645
+00:24:33,086 --> 00:24:37,247
+expected, they now have, you know, a lot
+
+646
+00:24:35,366 --> 00:24:39,326
+of these on the road. Eventually they're
+
+647
+00:24:37,247 --> 00:24:42,167
+going to have more of them than Waymo.
+
+648
+00:24:39,326 --> 00:24:44,926
+But Waymo just had a single week where
+
+649
+00:24:42,166 --> 00:24:48,206
+they had a 925,000
+
+650
+00:24:44,926 --> 00:24:50,166
+rides in a single week. Tesla's nowhere
+
+651
+00:24:48,207 --> 00:24:52,567
+near that yet. They're operating in
+
+652
+00:24:50,166 --> 00:24:54,246
+fewer locations with fewer vehicles.
+
+653
+00:24:52,567 --> 00:24:57,366
+They will eventually have more vehicles
+
+654
+00:24:54,247 --> 00:25:00,326
+than Waymo. The rollout will eventually
+
+655
+00:24:57,366 --> 00:25:03,366
+make, I think, Tesla have a serious
+
+656
+00:25:00,326 --> 00:25:08,527
+advantage. But how big of a piece of
+
+657
+00:25:03,366 --> 00:25:11,067
+their overall business is robo taxi
+
+658
+00:25:08,527 --> 00:25:12,826
+all all in? Like is it even does it even
+
+659
+00:25:11,067 --> 00:25:14,426
+matter for Tesla stock? This is the this
+
+660
+00:25:12,826 --> 00:25:15,946
+is the debate that we've been having
+
+661
+00:25:14,426 --> 00:25:19,226
+every time we talk about it. It's like
+
+662
+00:25:15,946 --> 00:25:22,226
+it's cool. We love it. I want to be a
+
+663
+00:25:19,227 --> 00:25:24,547
+part of it, but does it actually add
+
+664
+00:25:22,227 --> 00:25:26,787
+dollars to the stock price?
+
+665
+00:25:24,547 --> 00:25:29,267
+>> Okay, now here's the part I've been
+
+666
+00:25:26,787 --> 00:25:31,507
+revving myself up over the last couple
+
+667
+00:25:29,267 --> 00:25:33,187
+days to kind of say out loud because I
+
+668
+00:25:31,507 --> 00:25:35,707
+know what's going to happen here. I'm
+
+669
+00:25:33,186 --> 00:25:39,386
+going to get so much backlash for this.
+
+670
+00:25:35,707 --> 00:25:41,107
+And I I love my Tesla fanboys. You know
+
+671
+00:25:39,386 --> 00:25:45,027
+so many of these guys are my close
+
+672
+00:25:41,106 --> 00:25:47,466
+friends. I just love them to death. But
+
+673
+00:25:45,027 --> 00:25:50,267
+for the past eight years, I've been at
+
+674
+00:25:47,467 --> 00:25:53,627
+odds with almost all of them as it
+
+675
+00:25:50,267 --> 00:25:56,126
+relates to not just their timelines, but
+
+676
+00:25:53,626 --> 00:25:58,886
+their financial projections.
+
+677
+00:25:56,126 --> 00:26:03,047
+Uh I just think they're mostly
+
+678
+00:25:58,886 --> 00:26:08,006
+delusional when it comes to the company
+
+679
+00:26:03,047 --> 00:26:09,447
+and the stock. And listen, I know why.
+
+680
+00:26:08,007 --> 00:26:11,807
+When you have a product that this
+
+681
+00:26:09,446 --> 00:26:14,246
+special, by the way, Dave, we
+
+682
+00:26:11,807 --> 00:26:15,926
+we were never we never had to deal with
+
+683
+00:26:14,247 --> 00:26:18,807
+this as Apple fanboys. You know, me and
+
+684
+00:26:15,926 --> 00:26:19,606
+you, Jordan, to lesser extent you, but
+
+685
+00:26:18,807 --> 00:26:20,007
+me and Dave
+
+686
+00:26:19,606 --> 00:26:23,126
+>> Yeah.
+
+687
+00:26:20,007 --> 00:26:25,207
+>> were true Apple fanboys. We were Steve
+
+688
+00:26:23,126 --> 00:26:29,086
+Jobs fanboys
+
+689
+00:26:25,207 --> 00:26:31,949
+at a level that is as high as any Elon
+
+690
+00:26:29,086 --> 00:26:36,148
+Tesla fanboy today, okay? The difference
+
+691
+00:26:31,949 --> 00:26:41,829
+between us and you guys is that Apple
+
+692
+00:26:36,148 --> 00:26:45,068
+generally always traded at a reasonable
+
+693
+00:26:41,828 --> 00:26:48,948
+valuation. Expectations were generally
+
+694
+00:26:45,068 --> 00:26:51,188
+always lower than what was delivered by
+
+695
+00:26:48,949 --> 00:26:52,829
+the company. So we got to
+
+696
+00:26:51,189 --> 00:26:55,469
+>> Well, and for a long time, right? I
+
+697
+00:26:52,828 --> 00:26:57,148
+mean, now is really it's only in like
+
+698
+00:26:55,469 --> 00:26:59,588
+the last what, five years or so that
+
+699
+00:26:57,148 --> 00:27:02,228
+Apple's stock price has really fully
+
+700
+00:26:59,588 --> 00:27:04,308
+baked in all that they're offering. But
+
+701
+00:27:02,229 --> 00:27:05,949
+I mean a decade ago, two decades ago,
+
+702
+00:27:04,308 --> 00:27:09,469
+you could just sit and ride Apple
+
+703
+00:27:05,949 --> 00:27:09,469
+because it was valued so well.
+
+704
+00:27:09,489 --> 00:27:14,209
+>> Yeah, and it was so cool to be an Apple
+
+705
+00:27:11,729 --> 00:27:17,209
+fanboy and also be an equal
+
+706
+00:27:14,209 --> 00:27:17,209
+>> I
+
+707
+00:27:21,969 --> 00:27:25,509
+don't know if it's my hotel internet,
+
+708
+00:27:23,848 --> 00:27:27,288
+but Jordan, you still are moving.
+
+709
+00:27:25,509 --> 00:27:28,848
+>> I mean, I'm the one on an island in the
+
+710
+00:27:27,288 --> 00:27:29,249
+Pacific and Chris is having internet
+
+711
+00:27:28,848 --> 00:27:31,088
+problems.
+
+712
+00:27:29,249 --> 00:27:33,048
+>> I think [laughter]
+
+713
+00:27:31,088 --> 00:27:34,769
+He's plugged in to Ethernet in his
+
+714
+00:27:33,048 --> 00:27:36,288
+closet and he's frozen.
+
+715
+00:27:34,769 --> 00:27:38,249
+>> And I'm sitting here like literally in
+
+716
+00:27:36,288 --> 00:27:39,169
+a, you know, [laughter]
+
+717
+00:27:38,249 --> 00:27:41,449
+I don't even [snorts] know what they
+
+718
+00:27:39,169 --> 00:27:43,309
+have here, just some random
+
+719
+00:27:41,449 --> 00:27:44,849
+AT&T uh cable.
+
+720
+00:27:43,308 --> 00:27:47,368
+>> Well, Chris is going to need to uh
+
+721
+00:27:44,848 --> 00:27:49,088
+reboot the mainframe, I guess.
+
+722
+00:27:47,368 --> 00:27:52,528
+>> Yeah.
+
+723
+00:27:49,088 --> 00:27:53,208
+>> Oh, there he goes.
+
+724
+00:27:52,528 --> 00:27:55,128
+You're muted.
+
+725
+00:27:53,209 --> 00:27:56,489
+>> No sound.
+
+726
+00:27:55,128 --> 00:27:57,288
+No sound.
+
+727
+00:27:56,489 --> 00:28:00,288
+No sound, Chris.
+
+728
+00:27:57,288 --> 00:28:00,288
+>> And
+
+729
+00:28:02,128 --> 00:28:07,848
+I can't unmute you manually. It's not
+
+730
+00:28:04,528 --> 00:28:07,848
+letting me.
+
+731
+00:28:11,409 --> 00:28:17,709
+Your most Your most controversial takes
+
+732
+00:28:14,009 --> 00:28:18,709
+have just been overtaken by uh the
+
+733
+00:28:17,709 --> 00:28:21,169
+the
+
+734
+00:28:18,709 --> 00:28:22,249
+the broadband in your closet.
+
+735
+00:28:21,169 --> 00:28:23,569
+>> Yep, that's how it goes.
+
+736
+00:28:22,249 --> 00:28:25,368
+>> All right, he's he's going to dial back
+
+737
+00:28:23,568 --> 00:28:27,288
+in in a minute. But in the meantime, do
+
+738
+00:28:25,368 --> 00:28:29,769
+you do you have thoughts on like this as
+
+739
+00:28:27,288 --> 00:28:31,729
+an investment opportunity?
+
+740
+00:28:29,769 --> 00:28:34,430
+Pro or con Tesla? What do you think it
+
+741
+00:28:31,729 --> 00:28:36,590
+does the competition? Uber, Lyft,
+
+742
+00:28:34,430 --> 00:28:39,430
+Alphabet.
+
+743
+00:28:36,589 --> 00:28:42,470
+>> I just don't think that this is what
+
+744
+00:28:39,430 --> 00:28:44,230
+you're investing for, right? So like are
+
+745
+00:28:42,470 --> 00:28:46,829
+we really investing in cab companies
+
+746
+00:28:44,230 --> 00:28:48,230
+now? I I don't um you know, I don't see
+
+747
+00:28:46,829 --> 00:28:50,829
+the point in putting my money to work
+
+748
+00:28:48,230 --> 00:28:53,069
+for a cab company that I mean what what
+
+749
+00:28:50,829 --> 00:28:53,669
+are they going to get? A couple bucks a
+
+750
+00:28:53,069 --> 00:28:55,629
+mile.
+
+751
+00:28:53,670 --> 00:28:57,310
+I
+
+752
+00:28:55,630 --> 00:28:59,590
+At the at the valuation that Tesla
+
+753
+00:28:57,309 --> 00:29:01,669
+already sits at, I
+
+754
+00:28:59,589 --> 00:29:03,309
+don't see the incremental uh the
+
+755
+00:29:01,670 --> 00:29:05,070
+incremental value for putting my money
+
+756
+00:29:03,309 --> 00:29:05,789
+to work in Tesla here.
+
+757
+00:29:05,069 --> 00:29:07,789
+>> Yeah, and I think
+
+758
+00:29:05,789 --> 00:29:10,069
+>> If you run it up from wherever, then
+
+759
+00:29:07,789 --> 00:29:11,990
+great, you know, good job. But um from
+
+760
+00:29:10,069 --> 00:29:14,950
+here, where the where the stock sits at
+
+761
+00:29:11,990 --> 00:29:16,630
+now, I'm I'm not I'm not buying Tesla.
+
+762
+00:29:14,950 --> 00:29:19,029
+>> Well, and that's kind of always been my
+
+763
+00:29:16,630 --> 00:29:20,870
+thing. I think that it from a product
+
+764
+00:29:19,029 --> 00:29:23,430
+standpoint, from a coolness standpoint,
+
+765
+00:29:20,869 --> 00:29:25,869
+from something that I'm I I so much
+
+766
+00:29:23,430 --> 00:29:27,670
+would rather be in a Cybercab than in an
+
+767
+00:29:25,869 --> 00:29:28,189
+Uber with a driver.
+
+768
+00:29:27,670 --> 00:29:29,110
+An autonomous
+
+769
+00:29:28,190 --> 00:29:30,950
+>> Oh yeah, for sure. I would agree with
+
+770
+00:29:29,109 --> 00:29:31,349
+>> And I know that Uber will be autonomous,
+
+771
+00:29:30,950 --> 00:29:33,950
+too.
+
+772
+00:29:31,349 --> 00:29:36,429
+>> about the product.
+
+773
+00:29:33,950 --> 00:29:40,910
+>> But I mean, for me, it's it really is
+
+774
+00:29:36,430 --> 00:29:42,950
+like it's a preferred way of traveling.
+
+775
+00:29:40,910 --> 00:29:45,790
+And, you know, they have 105,000
+
+776
+00:29:42,950 --> 00:29:48,350
+cybercabs right now. Uh they're doing 12
+
+777
+00:29:45,789 --> 00:29:51,549
+million miles a week by 2031. There's
+
+778
+00:29:48,349 --> 00:29:54,309
+scenario. This this is all in uh we we
+
+779
+00:29:51,549 --> 00:29:56,629
+attached a research report to the uh
+
+780
+00:29:54,309 --> 00:29:59,669
+description of the YouTube video.
+
+781
+00:29:56,630 --> 00:30:01,310
+Uh and Chris, I don't Chris is back now.
+
+782
+00:29:59,670 --> 00:30:02,070
+I I want to see if we can hear you.
+
+783
+00:30:01,309 --> 00:30:03,349
+>> Can you hear me?
+
+784
+00:30:02,069 --> 00:30:03,990
+>> Yes, we do.
+
+785
+00:30:03,349 --> 00:30:06,309
+>> Oh, awesome.
+
+786
+00:30:03,990 --> 00:30:07,630
+>> Whatever you did, worked.
+
+787
+00:30:06,309 --> 00:30:10,190
+>> No, I was just saying, dude, we we we
+
+788
+00:30:07,630 --> 00:30:14,350
+got to be Apple fanboys and also Apple
+
+789
+00:30:10,190 --> 00:30:16,309
+investors at the same time that we were
+
+790
+00:30:14,349 --> 00:30:19,909
+in a reasonable
+
+791
+00:30:16,309 --> 00:30:21,230
+in a reasonable market, right? Where
+
+792
+00:30:19,910 --> 00:30:24,190
+>> And there was there was no there was no
+
+793
+00:30:21,230 --> 00:30:26,630
+stigma attached to being a fan of Steve
+
+794
+00:30:24,190 --> 00:30:26,630
+Jobs.
+
+795
+00:30:26,710 --> 00:30:28,110
+>> No.
+
+796
+00:30:26,769 --> 00:30:30,389
+>> Uh I don't know. There I think there
+
+797
+00:30:28,109 --> 00:30:32,029
+was. Yeah, I mean, I look, you had
+
+798
+00:30:30,390 --> 00:30:33,830
+people that didn't agree with him, that
+
+799
+00:30:32,029 --> 00:30:37,270
+didn't like him, just like you had
+
+800
+00:30:33,829 --> 00:30:38,990
+people that didn't agree with or like
+
+801
+00:30:37,270 --> 00:30:41,432
+Elon Musk.
+
+802
+00:30:38,990 --> 00:30:44,871
+>> Yeah, but what's so what was so great is
+
+803
+00:30:41,432 --> 00:30:46,230
+like we didn't have to like pay a, you
+
+804
+00:30:44,871 --> 00:30:49,031
+know,
+
+805
+00:30:46,230 --> 00:30:51,071
+100 PE, you know what I'm saying, for
+
+806
+00:30:49,030 --> 00:30:53,551
+the company that we love. But I what I
+
+807
+00:30:51,071 --> 00:30:54,831
+wanted to say was I understand why the
+
+808
+00:30:53,551 --> 00:30:55,630
+Tesla fanboys
+
+809
+00:30:54,832 --> 00:30:58,671
+>> Yeah.
+
+810
+00:30:55,631 --> 00:31:01,552
+>> also get caught up in the company and
+
+811
+00:30:58,671 --> 00:31:03,790
+the stock, unfortunately, because when
+
+812
+00:31:01,551 --> 00:31:06,071
+you love a company so much and a company
+
+813
+00:31:03,790 --> 00:31:09,030
+is as special as Tesla is, because they
+
+814
+00:31:06,071 --> 00:31:11,110
+are that special. Like Tesla is as
+
+815
+00:31:09,030 --> 00:31:13,671
+special to the world, if not even more
+
+816
+00:31:11,111 --> 00:31:15,271
+special in some ways, than Apple was
+
+817
+00:31:13,671 --> 00:31:16,790
+during our day. I'm not even going to
+
+818
+00:31:15,270 --> 00:31:19,030
+say more, but it's it's on the same
+
+819
+00:31:16,790 --> 00:31:20,591
+level, right? And so you really want to
+
+820
+00:31:19,030 --> 00:31:23,192
+invest in the company if you're an
+
+821
+00:31:20,592 --> 00:31:25,631
+investor. And it's hard not to invest in
+
+822
+00:31:23,192 --> 00:31:29,990
+the company. It's hard to separate those
+
+823
+00:31:25,631 --> 00:31:33,230
+two worlds. But if you pragmatically
+
+824
+00:31:29,990 --> 00:31:34,871
+look at the company and you look at
+
+825
+00:31:33,230 --> 00:31:38,111
+expectations
+
+826
+00:31:34,871 --> 00:31:40,951
+and you look at how the world is viewing
+
+827
+00:31:38,111 --> 00:31:45,230
+the company and what the future looks
+
+828
+00:31:40,951 --> 00:31:48,030
+like just realistically, um, we can sit
+
+829
+00:31:45,230 --> 00:31:49,871
+here and talk for 5 hours about the
+
+830
+00:31:48,030 --> 00:31:51,831
+analysis on Cybercab.
+
+831
+00:31:49,871 --> 00:31:53,791
+>> Yeah. But everybody's done it, right? So
+
+832
+00:31:51,832 --> 00:31:56,352
+like we can look at anybody's analysis
+
+833
+00:31:53,790 --> 00:31:58,630
+on all the numbers and no matter what, I
+
+834
+00:31:56,352 --> 00:32:00,750
+mean, I I no matter whose analysis it
+
+835
+00:31:58,631 --> 00:32:02,711
+is, I still go back to the valuation of
+
+836
+00:32:00,750 --> 00:32:04,831
+the company. If you hang a 20 or 30 PE
+
+837
+00:32:02,711 --> 00:32:07,750
+on this thing at current, you know,
+
+838
+00:32:04,832 --> 00:32:10,391
+current PE, um, maybe I'm a buyer, but
+
+839
+00:32:07,750 --> 00:32:12,671
+I'm I I just can't put my money to work
+
+840
+00:32:10,391 --> 00:32:14,871
+in Tesla where it sits right now.
+
+841
+00:32:12,671 --> 00:32:17,151
+>> No, guys, all I'm going to say is rather
+
+842
+00:32:14,871 --> 00:32:20,432
+than us, you know, going over all the
+
+843
+00:32:17,151 --> 00:32:23,510
+boring projections and all the inputs of
+
+844
+00:32:20,432 --> 00:32:25,030
+like, you know, the cost of a cybercab.
+
+845
+00:32:23,510 --> 00:32:26,630
+And by the way, the cost like people
+
+846
+00:32:25,030 --> 00:32:29,390
+don't even understand there there's
+
+847
+00:32:26,631 --> 00:32:31,871
+maintenance, there's cleaning, there's
+
+848
+00:32:29,391 --> 00:32:35,031
+insurance, there's
+
+849
+00:32:31,871 --> 00:32:37,511
+recharging, there's storage. There's
+
+850
+00:32:35,030 --> 00:32:41,512
+just so much that goes into this
+
+851
+00:32:37,510 --> 00:32:44,832
+business than what see, which is just a
+
+852
+00:32:41,512 --> 00:32:47,312
+really cool hyper efficient car on the
+
+853
+00:32:44,833 --> 00:32:49,192
+road driving people around. But
+
+854
+00:32:47,313 --> 00:32:50,113
+but we can talk about it for hours, but
+
+855
+00:32:49,192 --> 00:32:52,272
+here's what I'm going to tell you to do
+
+856
+00:32:50,113 --> 00:32:55,073
+instead. Everyone has access to AI,
+
+857
+00:32:52,272 --> 00:32:56,992
+right? Uh everyone has access to every
+
+858
+00:32:55,073 --> 00:32:58,953
+report that's ever been written on
+
+859
+00:32:56,992 --> 00:33:00,232
+Cybercab. What I would suggest doing is
+
+860
+00:32:58,952 --> 00:33:01,673
+the same thing that I did that we're
+
+861
+00:33:00,232 --> 00:33:03,393
+going to post in the comments, not
+
+862
+00:33:01,673 --> 00:33:05,040
+comments, in the description, Dave.
+
+863
+00:33:03,393 --> 00:33:05,113
+>> It's in there now. You can download it
+
+864
+00:33:05,040 --> 00:33:07,712
+now.
+
+865
+00:33:05,113 --> 00:33:11,313
+>> Go to your favorite AI. I did this with
+
+866
+00:33:07,712 --> 00:33:13,472
+um my, you know, my AI, uh my pro
+
+867
+00:33:11,313 --> 00:33:17,353
+account, and I said, I want you to do a
+
+868
+00:33:13,472 --> 00:33:19,752
+hyper objective, extraordinarily deep
+
+869
+00:33:17,353 --> 00:33:21,673
+analysis of Cybercab. I want you to look
+
+870
+00:33:19,752 --> 00:33:23,792
+at every report that's been written. I
+
+871
+00:33:21,673 --> 00:33:27,353
+want you to look at every input. I want
+
+872
+00:33:23,792 --> 00:33:32,952
+you to run every theoretical scenario uh
+
+873
+00:33:27,353 --> 00:33:36,192
+from baseline to optimistic to grand
+
+874
+00:33:32,952 --> 00:33:38,913
+slam to almost unrealistic.
+
+875
+00:33:36,192 --> 00:33:43,552
+And I want you to run those numbers and
+
+876
+00:33:38,913 --> 00:33:46,073
+then assess the value uh in Tesla stock
+
+877
+00:33:43,553 --> 00:33:48,233
+even running out five years, uh five
+
+878
+00:33:46,073 --> 00:33:50,873
+years from now for Cybercab.
+
+879
+00:33:48,232 --> 00:33:52,992
+And guys, no matter what AI you use, no
+
+880
+00:33:50,873 --> 00:33:55,033
+matter what numbers you crunch, if
+
+881
+00:33:52,992 --> 00:33:58,312
+you're looking at anything that's even
+
+882
+00:33:55,032 --> 00:34:00,872
+remotely feasible in any way, you will
+
+883
+00:33:58,313 --> 00:34:04,153
+come to the same conclusion that I came
+
+884
+00:34:00,873 --> 00:34:06,673
+to, which is the same conclusion likely
+
+885
+00:34:04,153 --> 00:34:09,952
+that the SpaceX board of directors came
+
+886
+00:34:06,673 --> 00:34:11,913
+to, which is the product is insane, as
+
+887
+00:34:09,952 --> 00:34:14,273
+good as it could possibly ever be.
+
+888
+00:34:11,913 --> 00:34:18,393
+The product is going to be a huge global
+
+889
+00:34:14,273 --> 00:34:20,992
+success, okay? And even with that,
+
+890
+00:34:18,393 --> 00:34:22,952
+there's the it's fully priced in plus
+
+891
+00:34:20,992 --> 00:34:25,333
+some, plus, plus, plus, plus, plus,
+
+892
+00:34:22,952 --> 00:34:27,693
+plus, right? So there's almost no
+
+893
+00:34:25,333 --> 00:34:31,773
+scenario that I can look at as it
+
+894
+00:34:27,693 --> 00:34:34,492
+relates to Cybercab and FSD
+
+895
+00:34:31,773 --> 00:34:38,053
+and the automotive business, no matter
+
+896
+00:34:34,492 --> 00:34:41,653
+what part of the economy it touches,
+
+897
+00:34:38,052 --> 00:34:44,554
+that would rationally make one think
+
+898
+00:34:41,652 --> 00:34:46,752
+that not fully priced in the best case
+
+899
+00:34:44,554 --> 00:34:50,114
+scenario right now. And that's that's
+
+900
+00:34:46,753 --> 00:34:52,434
+what the SpaceX board appears to have
+
+901
+00:34:50,114 --> 00:34:54,594
+come to the conclusion of. And you know
+
+902
+00:34:52,434 --> 00:34:56,714
+how much pressure there was for them to
+
+903
+00:34:54,594 --> 00:34:58,954
+merge those companies. So much pressure
+
+904
+00:34:56,713 --> 00:35:01,393
+to merge those companies. Elon
+
+905
+00:34:58,954 --> 00:35:03,834
+desperately wanted it. Everybody wanted
+
+906
+00:35:01,393 --> 00:35:06,353
+it. The board of SpaceX wants it. Tesla
+
+907
+00:35:03,833 --> 00:35:07,873
+wants it. Everybody wants it. But the
+
+908
+00:35:06,353 --> 00:35:08,513
+reality is the stock
+
+909
+00:35:07,873 --> 00:35:13,193
+>> Yeah.
+
+910
+00:35:08,514 --> 00:35:15,474
+>> is priced too high based on the
+
+911
+00:35:13,193 --> 00:35:17,554
+automotive business and what we can see
+
+912
+00:35:15,474 --> 00:35:18,794
+today. Now, minus the robots. We're not
+
+913
+00:35:17,554 --> 00:35:19,753
+going to talk about robots yet, okay?
+
+914
+00:35:18,793 --> 00:35:21,114
+That's later on.
+
+915
+00:35:19,753 --> 00:35:23,673
+>> Yeah. Look, and that's fine for the
+
+916
+00:35:21,114 --> 00:35:25,273
+price to be high. I'm not I'm not going
+
+917
+00:35:23,673 --> 00:35:27,833
+to go short the thing, but I don't have
+
+918
+00:35:25,273 --> 00:35:29,233
+to buy it either, right? So
+
+919
+00:35:27,833 --> 00:35:30,753
+>> Yeah, I mean, I would never short it cuz
+
+920
+00:35:29,233 --> 00:35:33,554
+like the price could remain high and go
+
+921
+00:35:30,753 --> 00:35:35,993
+higher. But but if you if you're really
+
+922
+00:35:33,554 --> 00:35:37,673
+looking for like an obvious cuz
+
+923
+00:35:35,994 --> 00:35:39,274
+everyone's been asking me since I took
+
+924
+00:35:37,673 --> 00:35:41,193
+that ride and I've been talking about
+
+925
+00:35:39,273 --> 00:35:42,873
+how insanely good it was, are you
+
+926
+00:35:41,193 --> 00:35:45,074
+finally getting in Tesla? Are you
+
+927
+00:35:42,873 --> 00:35:46,993
+getting in Tesla? How much do you get it
+
+928
+00:35:45,074 --> 00:35:49,313
+now? Like no, no, I've always gotten it,
+
+929
+00:35:46,994 --> 00:35:51,394
+guys. I've always gotten the product. I
+
+930
+00:35:49,313 --> 00:35:55,353
+listen, I now fully understand the
+
+931
+00:35:51,393 --> 00:35:58,593
+Cybertruck product for how unreal it is.
+
+932
+00:35:55,353 --> 00:35:58,953
+But I've always loved the Tesla product.
+
+933
+00:35:58,594 --> 00:36:00,273
+Guys
+
+934
+00:35:58,954 --> 00:36:01,834
+>> Hey guys, I hate to do this, but I've
+
+935
+00:36:00,273 --> 00:36:03,153
+got my family staring at me. They're
+
+936
+00:36:01,833 --> 00:36:05,333
+wanting to they're wanting to get of
+
+937
+00:36:03,153 --> 00:36:06,893
+this uh
+
+938
+00:36:05,333 --> 00:36:07,973
+>> What are you doing today there? Just
+
+939
+00:36:06,893 --> 00:36:08,813
+tell us real quick. What you got?
+
+940
+00:36:07,974 --> 00:36:11,494
+>> You're literally on vacation.
+
+941
+00:36:08,813 --> 00:36:13,773
+>> Yeah, yesterday we did the road to Hana
+
+942
+00:36:11,494 --> 00:36:15,173
+um and classic, you have to do it in
+
+943
+00:36:13,773 --> 00:36:19,173
+Maui. And then today we're just going to
+
+944
+00:36:15,173 --> 00:36:20,614
+go uh uh bum around, you know, the beach
+
+945
+00:36:19,173 --> 00:36:23,054
+and hang out.
+
+946
+00:36:20,614 --> 00:36:25,173
+>> Okay, I want to give you the last last
+
+947
+00:36:23,054 --> 00:36:26,253
+words cuz I talk too much and I'm sorry
+
+948
+00:36:25,173 --> 00:36:28,213
+for that. I forgot you had to leave
+
+949
+00:36:26,253 --> 00:36:31,054
+early. What what are your last words on
+
+950
+00:36:28,213 --> 00:36:32,693
+this, Jordan?
+
+951
+00:36:31,054 --> 00:36:34,614
+>> I I mean, I think we said it all, right?
+
+952
+00:36:32,693 --> 00:36:36,933
+I mean, I agree with your opinions on
+
+953
+00:36:34,614 --> 00:36:40,693
+this and that the product is great. Um
+
+954
+00:36:36,934 --> 00:36:42,653
+they've done a bang up job. Um I would
+
+955
+00:36:40,693 --> 00:36:44,835
+potentially be an investor, but I I
+
+956
+00:36:42,653 --> 00:36:48,235
+can't I just can't bring myself to do it
+
+957
+00:36:44,835 --> 00:36:50,155
+at today's valuations, and that's it.
+
+958
+00:36:48,235 --> 00:36:51,795
+>> Yeah, regardless of what this does for
+
+959
+00:36:50,155 --> 00:36:53,755
+the changing the future of
+
+960
+00:36:51,795 --> 00:36:55,875
+transportation, the future of
+
+961
+00:36:53,755 --> 00:36:58,315
+transportation isn't big enough to move
+
+962
+00:36:55,875 --> 00:36:59,835
+a stock, move Tesla's stock in
+
+963
+00:36:58,315 --> 00:37:00,475
+particular.
+
+964
+00:36:59,835 --> 00:37:02,114
+>> Yeah.
+
+965
+00:37:00,476 --> 00:37:03,836
+>> Like, if if there was a different
+
+966
+00:37:02,114 --> 00:37:05,354
+smaller company that was doing something
+
+967
+00:37:03,835 --> 00:37:08,515
+this revolutionary, it would move the
+
+968
+00:37:05,355 --> 00:37:11,476
+stock, but for Tesla, although I am a
+
+969
+00:37:08,516 --> 00:37:14,635
+heavy Tesla investor, I am not in it
+
+970
+00:37:11,476 --> 00:37:16,215
+because of robo taxi, Cybercab, that
+
+971
+00:37:14,635 --> 00:37:18,556
+side of their business.
+
+972
+00:37:16,215 --> 00:37:19,715
+>> Yeah. Jordan, have fun with the fam.
+
+973
+00:37:18,556 --> 00:37:21,036
+Have a great New Year's. You got
+
+974
+00:37:19,715 --> 00:37:21,435
+anything planned for New Year's in Maui
+
+975
+00:37:21,036 --> 00:37:22,796
+or what?
+
+976
+00:37:21,436 --> 00:37:24,875
+>> Yeah. Uh yeah, we're doing we're just
+
+977
+00:37:22,795 --> 00:37:26,735
+doing a a luau.
+
+978
+00:37:24,875 --> 00:37:27,375
+>> All right. Dude, that's that's fun, man.
+
+979
+00:37:26,735 --> 00:37:28,855
+>> Yeah. It's going to be great.
+
+980
+00:37:27,375 --> 00:37:30,496
+>> Dude, we have a big show planned for
+
+981
+00:37:28,855 --> 00:37:31,496
+after New Year's, so we'll talk about
+
+982
+00:37:30,496 --> 00:37:32,175
+that later.
+
+983
+00:37:31,496 --> 00:37:33,776
+>> Yeah.
+
+984
+00:37:32,175 --> 00:37:35,496
+>> But dude, thanks for joining us. I know
+
+985
+00:37:33,775 --> 00:37:36,295
+it's early as hell. What time is it
+
+986
+00:37:35,496 --> 00:37:38,375
+where you are?
+
+987
+00:37:36,295 --> 00:37:40,094
+>> So it so the show started at 7:00 a.m. I
+
+988
+00:37:38,375 --> 00:37:42,016
+woke up at 6:30 and I'm like groggy. I'm
+
+989
+00:37:40,094 --> 00:37:43,735
+like, oh no, I got to get my
+
+990
+00:37:42,016 --> 00:37:45,695
+>> It's like
+
+991
+00:37:43,735 --> 00:37:47,516
+>> And your whole family's up and raring to
+
+992
+00:37:45,695 --> 00:37:47,894
+go already. Dude, dude, that's not how
+
+993
+00:37:47,516 --> 00:37:49,296
+how it
+
+994
+00:37:47,894 --> 00:37:51,255
+>> Yeah, I see my wife's in her swimsuit
+
+995
+00:37:49,295 --> 00:37:52,655
+and cover up and like they're doing
+
+996
+00:37:51,255 --> 00:37:53,495
+stuff and I'm like, oh no, I got to I
+
+997
+00:37:52,655 --> 00:37:54,134
+got to get moving.
+
+998
+00:37:53,496 --> 00:37:56,256
+>> Dude, thank
+
+999
+00:37:54,135 --> 00:37:57,916
+>> As they say in Hawaii, aloha and thanks
+
+1000
+00:37:56,255 --> 00:37:58,576
+for watching or thanks for joining us.
+
+1001
+00:37:57,916 --> 00:37:59,375
+>> Aloha.
+
+1002
+00:37:58,576 --> 00:38:00,815
+>> Stay on though.
+
+1003
+00:37:59,375 --> 00:38:01,416
+>> Yeah, I'll stay on. I'll stay on. See
+
+1004
+00:38:00,815 --> 00:38:03,695
+you, Jordan.
+
+1005
+00:38:01,416 --> 00:38:07,855
+>> Happy New Year, Jordan.
+
+1006
+00:38:03,695 --> 00:38:09,996
+Uh Dude Dude, so
+
+1007
+00:38:07,855 --> 00:38:11,956
+what was I what was I just saying?
+
+1008
+00:38:09,996 --> 00:38:13,796
+Yeah, the numbers, they just I can't
+
+1009
+00:38:11,956 --> 00:38:17,916
+>> I mean, yeah, the number is if it's a
+
+1010
+00:38:13,795 --> 00:38:20,755
+$1.55 a mile, a $1.35 like the the price
+
+1011
+00:38:17,916 --> 00:38:24,155
+cut, like none of that really matters
+
+1012
+00:38:20,755 --> 00:38:27,275
+because we're talking maybe $4 to Tesla
+
+1013
+00:38:24,155 --> 00:38:31,315
+stock price, maybe $8 to Tesla. No,
+
+1014
+00:38:27,275 --> 00:38:34,155
+Tesla moves $8 on no news, right?
+
+1015
+00:38:31,315 --> 00:38:36,035
+>> I will say this, like the only the only
+
+1016
+00:38:34,155 --> 00:38:38,476
+projections that would make someone get
+
+1017
+00:38:36,036 --> 00:38:40,235
+excited about Tesla based on Cybercab
+
+1018
+00:38:38,476 --> 00:38:41,195
+right now is you have some people out
+
+1019
+00:38:40,235 --> 00:38:43,715
+there that are like, oh, there's going
+
+1020
+00:38:41,195 --> 00:38:46,677
+to be 10 million Cybercabs out there.
+
+1021
+00:38:43,715 --> 00:38:49,836
+And again, this goes back to the uh
+
+1022
+00:38:46,677 --> 00:38:53,437
+delusions that some of the Tesla fanboys
+
+1023
+00:38:49,836 --> 00:38:56,956
+have. Guys, there will not be 10 million
+
+1024
+00:38:53,436 --> 00:38:58,996
+cybercabs out there anytime in the near
+
+1025
+00:38:56,956 --> 00:39:00,436
+to intermediate future. Theoretically
+
+1026
+00:38:58,996 --> 00:39:02,196
+someday, yes, absolutely. There's
+
+1027
+00:39:00,436 --> 00:39:04,556
+someday there could be, but no one's
+
+1028
+00:39:02,197 --> 00:39:06,356
+valuing a company like this based on 15
+
+1029
+00:39:04,556 --> 00:39:07,396
+years. What could theoretically because
+
+1030
+00:39:06,356 --> 00:39:09,916
+you don't know what the world's going to
+
+1031
+00:39:07,396 --> 00:39:11,516
+even look like. You don't even know. And
+
+1032
+00:39:09,916 --> 00:39:13,636
+the amount of opportunity you'll miss
+
+1033
+00:39:11,516 --> 00:39:15,756
+between now and then based on something
+
+1034
+00:39:13,637 --> 00:39:18,197
+that you think is going to happen 10 to
+
+1035
+00:39:15,757 --> 00:39:19,277
+15 years out.
+
+1036
+00:39:18,197 --> 00:39:20,717
+You've been you've missed every
+
+1037
+00:39:19,277 --> 00:39:22,297
+timeline, guys, and you haven't missed
+
+1038
+00:39:20,717 --> 00:39:24,137
+it by one year. You've missed it like by
+
+1039
+00:39:22,297 --> 00:39:25,177
+like five to 10 years. So like whatever
+
+1040
+00:39:24,137 --> 00:39:26,977
+you think in your head, if you're a
+
+1041
+00:39:25,177 --> 00:39:29,376
+Tesla fanboy, let's just admit you're
+
+1042
+00:39:26,976 --> 00:39:32,257
+off by like five to 10 X, okay? So
+
+1043
+00:39:29,376 --> 00:39:35,496
+>> Yeah. No, and I and as a Tesla fanboy,
+
+1044
+00:39:32,257 --> 00:39:37,336
+I'm not in Tesla for this particular
+
+1045
+00:39:35,496 --> 00:39:38,896
+segment of their business, but I think
+
+1046
+00:39:37,336 --> 00:39:40,217
+there might be something more
+
+1047
+00:39:38,896 --> 00:39:44,177
+interesting to talk about if we talk
+
+1048
+00:39:40,217 --> 00:39:47,217
+about Uber stock or Lyft stock or, I
+
+1049
+00:39:44,177 --> 00:39:50,657
+mean, to a very small degree, Google
+
+1050
+00:39:47,217 --> 00:39:53,097
+Alphabet stock. But like is is this
+
+1051
+00:39:50,657 --> 00:39:56,177
+revolution that could like best case
+
+1052
+00:39:53,097 --> 00:39:59,377
+scenario for a best case scenario for
+
+1053
+00:39:56,177 --> 00:40:01,416
+Tesla and their robo taxi business, does
+
+1054
+00:39:59,376 --> 00:40:02,536
+that meaningfully impact these other
+
+1055
+00:40:01,416 --> 00:40:04,076
+companies?
+
+1056
+00:40:02,536 --> 00:40:06,276
+>> You know, there's some really smart
+
+1057
+00:40:04,077 --> 00:40:09,157
+There's some really smart people, Dave,
+
+1058
+00:40:06,277 --> 00:40:11,157
+that have gone all in on Uber lately.
+
+1059
+00:40:09,157 --> 00:40:13,677
+You know, we have Uber insiders that
+
+1060
+00:40:11,157 --> 00:40:16,957
+purchased a whole bunch of shares 10 to
+
+1061
+00:40:13,677 --> 00:40:20,876
+$15 higher than they are today.
+
+1062
+00:40:16,956 --> 00:40:24,196
+Uh there's a case to be made that Uber
+
+1063
+00:40:20,876 --> 00:40:26,876
+is profitable enough
+
+1064
+00:40:24,197 --> 00:40:29,317
+and has potential to have a window of
+
+1065
+00:40:26,876 --> 00:40:31,516
+time here when they could generate
+
+1066
+00:40:29,317 --> 00:40:33,556
+enough profits to where even if
+
+1067
+00:40:31,516 --> 00:40:36,636
+eventually this is a massive risk for
+
+1068
+00:40:33,556 --> 00:40:38,317
+them, it might not actually matter. They
+
+1069
+00:40:36,637 --> 00:40:41,197
+might be able to generate enough cash
+
+1070
+00:40:38,317 --> 00:40:44,677
+flow and do stock buybacks and generate
+
+1071
+00:40:41,197 --> 00:40:46,836
+earnings to to have some sort of a floor
+
+1072
+00:40:44,677 --> 00:40:48,957
+on that stock.
+
+1073
+00:40:46,836 --> 00:40:50,797
+I'm not so short because you know,
+
+1074
+00:40:48,956 --> 00:40:52,877
+remember they also Uber Eats, they have
+
+1075
+00:40:50,797 --> 00:40:54,797
+other things they do. There is a
+
+1076
+00:40:52,878 --> 00:40:58,557
+regulatory
+
+1077
+00:40:54,797 --> 00:41:02,597
+moat here that will slow down the
+
+1078
+00:40:58,557 --> 00:41:05,918
+adoption of Cybercab on a global level
+
+1079
+00:41:02,597 --> 00:41:08,438
+and meaning that we're not going to grow
+
+1080
+00:41:05,918 --> 00:41:11,798
+Cybercab from here to infinity
+
+1081
+00:41:08,438 --> 00:41:14,597
+overnight. If you look at the reasonable
+
+1082
+00:41:11,797 --> 00:41:17,877
+pragmatic projections for Cybercab
+
+1083
+00:41:14,597 --> 00:41:21,077
+growth, it will happen more slowly over
+
+1084
+00:41:17,878 --> 00:41:26,038
+time and there could be opportunities
+
+1085
+00:41:21,077 --> 00:41:30,358
+for Uber to play in the driverless
+
+1086
+00:41:26,038 --> 00:41:33,518
+delivery market not through Cybercab and
+
+1087
+00:41:30,358 --> 00:41:35,638
+increase their efficiency and their
+
+1088
+00:41:33,518 --> 00:41:38,358
+margins before
+
+1089
+00:41:35,637 --> 00:41:40,877
+Cybercab maybe takes over the entire
+
+1090
+00:41:38,358 --> 00:41:41,878
+sector and eventually destroys Uber
+
+1091
+00:41:40,878 --> 00:41:44,838
+theoretically one day.
+
+1092
+00:41:41,878 --> 00:41:47,158
+>> Yeah, but even even Uber, their their
+
+1093
+00:41:44,838 --> 00:41:49,557
+Uber Eats, their delivery, their, you
+
+1094
+00:41:47,157 --> 00:41:51,397
+know, final mile, there's so many other
+
+1095
+00:41:49,557 --> 00:41:53,878
+businesses that they're in. They're more
+
+1096
+00:41:51,398 --> 00:41:55,718
+than just, you know, human
+
+1097
+00:41:53,878 --> 00:41:58,198
+transportation.
+
+1098
+00:41:55,717 --> 00:42:00,757
+>> Yeah, you know for sure. So like I know
+
+1099
+00:41:58,197 --> 00:42:02,877
+everybody wants a trade here and I I I
+
+1100
+00:42:00,757 --> 00:42:05,157
+do have a trade working in my head. It's
+
+1101
+00:42:02,878 --> 00:42:07,038
+not a trade that I put on today. I think
+
+1102
+00:42:05,157 --> 00:42:08,958
+the biggest takeaway from what I
+
+1103
+00:42:07,038 --> 00:42:13,798
+experienced the last week and by the
+
+1104
+00:42:08,958 --> 00:42:18,097
+way, it looks like I've heard from some
+
+1105
+00:42:13,797 --> 00:42:22,217
+people that I that I trust that they
+
+1106
+00:42:18,097 --> 00:42:26,978
+will try to get over 2,000 Cybercabs in
+
+1107
+00:42:22,217 --> 00:42:29,978
+Dallas by the end of Q1, which is a lot.
+
+1108
+00:42:26,978 --> 00:42:32,217
+Uh what that means is that we have a
+
+1109
+00:42:29,978 --> 00:42:33,338
+highly populated area
+
+1110
+00:42:32,217 --> 00:42:35,577
+>> Yeah.
+
+1111
+00:42:33,338 --> 00:42:39,378
+>> that you're going to see just this
+
+1112
+00:42:35,577 --> 00:42:41,697
+enormous shift towards Cybercab and just
+
+1113
+00:42:39,378 --> 00:42:44,858
+the the number of people that will
+
+1114
+00:42:41,697 --> 00:42:48,937
+experience a Cybercab in the next 90
+
+1115
+00:42:44,858 --> 00:42:51,097
+days in Miami, Dallas, Austin, and
+
+1116
+00:42:48,938 --> 00:42:54,920
+whatever other markets they're in in any
+
+1117
+00:42:51,097 --> 00:42:57,239
+meaningful way is going to explode. So,
+
+1118
+00:42:54,920 --> 00:42:59,840
+kind of like when Tesla first came out
+
+1119
+00:42:57,239 --> 00:43:01,879
+and a lot of people experienced an EV
+
+1120
+00:42:59,840 --> 00:43:05,960
+for the first time, you're going to see
+
+1121
+00:43:01,880 --> 00:43:08,720
+an exponential explosion of investors
+
+1122
+00:43:05,960 --> 00:43:11,480
+who experience a cyber cab for the first
+
+1123
+00:43:08,719 --> 00:43:13,039
+time in the next 90 days, okay?
+
+1124
+00:43:11,480 --> 00:43:16,639
+Now,
+
+1125
+00:43:13,039 --> 00:43:19,400
+that could be a huge tailwind for Tesla
+
+1126
+00:43:16,639 --> 00:43:21,400
+stock as people just informed or
+
+1127
+00:43:19,400 --> 00:43:23,160
+uninformed say, I need to own this
+
+1128
+00:43:21,400 --> 00:43:25,240
+company because this is magic. They
+
+1129
+00:43:23,159 --> 00:43:26,679
+basically they are on another level and
+
+1130
+00:43:25,239 --> 00:43:29,919
+I just want to own a piece of this
+
+1131
+00:43:26,679 --> 00:43:32,919
+company without doing all the math.
+
+1132
+00:43:29,920 --> 00:43:34,920
+Bigger than that, I think is the moment
+
+1133
+00:43:32,920 --> 00:43:36,039
+that I've been talking about for four
+
+1134
+00:43:34,920 --> 00:43:37,039
+years, Dave.
+
+1135
+00:43:36,039 --> 00:43:41,320
+Now, [laughter]
+
+1136
+00:43:37,039 --> 00:43:45,039
+uh the moment when we finally get
+
+1137
+00:43:41,320 --> 00:43:47,039
+something real on the Optimus robot from
+
+1138
+00:43:45,039 --> 00:43:48,719
+Tesla. It's taking them a lot longer
+
+1139
+00:43:47,039 --> 00:43:51,000
+than I anticipated.
+
+1140
+00:43:48,719 --> 00:43:54,459
+I, you know what? I want to say that I
+
+1141
+00:43:51,000 --> 00:43:56,119
+might be the most neutral, unbiased uh
+
+1142
+00:43:54,460 --> 00:43:58,440
+[clears throat] investor as it relates
+
+1143
+00:43:56,119 --> 00:44:01,480
+to Tesla as you've seen over the past 10
+
+1144
+00:43:58,440 --> 00:44:04,599
+years, 5 years, 4 years specifically.
+
+1145
+00:44:01,480 --> 00:44:07,159
+I just tell you what I see, bullish,
+
+1146
+00:44:04,599 --> 00:44:09,920
+bearish. Sometimes I'm long Tesla,
+
+1147
+00:44:07,159 --> 00:44:11,960
+sometimes I'm out of Tesla. If I am
+
+1148
+00:44:09,920 --> 00:44:14,000
+bullish on Optimus, I will tell you I'm
+
+1149
+00:44:11,960 --> 00:44:16,119
+bull I was the first person, I think,
+
+1150
+00:44:14,000 --> 00:44:19,440
+more or less in the world to come out
+
+1151
+00:44:16,119 --> 00:44:20,880
+with an extensive analysis on Optimus 4
+
+1152
+00:44:19,440 --> 00:44:23,840
+years ago, 4 and a half years ago,
+
+1153
+00:44:20,880 --> 00:44:26,119
+right? And then I tweeted it uh hyper
+
+1154
+00:44:23,840 --> 00:44:28,160
+bullish on the future of Optimus at
+
+1155
+00:44:26,119 --> 00:44:31,119
+Tesla and then I've been really bearish
+
+1156
+00:44:28,159 --> 00:44:32,519
+on Optimus when I heard about things
+
+1157
+00:44:31,119 --> 00:44:34,000
+from the inside that were going wrong
+
+1158
+00:44:32,519 --> 00:44:36,480
+with the program.
+
+1159
+00:44:34,000 --> 00:44:40,320
+Uh I've been bearish for most of the
+
+1160
+00:44:36,480 --> 00:44:42,800
+last 18 months on Optimus. I'm starting
+
+1161
+00:44:40,320 --> 00:44:45,039
+to get a little more bullish on Optimus
+
+1162
+00:44:42,800 --> 00:44:47,200
+and I'm looking forward to seeing what
+
+1163
+00:44:45,039 --> 00:44:50,800
+they've done over the past 6 months.
+
+1164
+00:44:47,199 --> 00:44:53,559
+But here's here's here's the alpha.
+
+1165
+00:44:50,800 --> 00:44:56,681
+When they finally come out with an
+
+1166
+00:44:53,559 --> 00:45:00,440
+Optimus unveiling of Optimus 3, and it
+
+1167
+00:44:56,681 --> 00:45:03,441
+should be relatively soon, I think. I
+
+1168
+00:45:00,440 --> 00:45:04,721
+think the market will be primed to say,
+
+1169
+00:45:03,440 --> 00:45:06,800
+you know what?
+
+1170
+00:45:04,721 --> 00:45:10,161
+This is a company that can do it. This
+
+1171
+00:45:06,800 --> 00:45:13,240
+is a If there's one company on earth
+
+1172
+00:45:10,161 --> 00:45:16,721
+that can eventually
+
+1173
+00:45:13,240 --> 00:45:19,400
+be a leader in this world of robots with
+
+1174
+00:45:16,721 --> 00:45:22,240
+high a high level of confidence,
+
+1175
+00:45:19,400 --> 00:45:26,201
+it could take 10x longer than we think.
+
+1176
+00:45:22,240 --> 00:45:29,081
+It could be 15 years from now. Tesla
+
+1177
+00:45:26,201 --> 00:45:33,721
+has to be in the pole position to be the
+
+1178
+00:45:29,081 --> 00:45:35,841
+company to win the biggest tam on earth,
+
+1179
+00:45:33,721 --> 00:45:38,721
+which is generalized robotics,
+
+1180
+00:45:35,840 --> 00:45:41,681
+humanoids, robots. Yes, we're talking
+
+1181
+00:45:38,721 --> 00:45:43,201
+tens and tens of millions of robots,
+
+1182
+00:45:41,681 --> 00:45:46,161
+eventually hundreds of millions
+
+1183
+00:45:43,201 --> 00:45:48,840
+globally, touching every industry sector
+
+1184
+00:45:46,161 --> 00:45:50,521
+on earth, touching every home on earth.
+
+1185
+00:45:48,840 --> 00:45:52,040
+This will be the biggest industry that
+
+1186
+00:45:50,521 --> 00:45:53,921
+humans have ever witnessed. We're
+
+1187
+00:45:52,041 --> 00:45:55,521
+talking about infinite labor. We're
+
+1188
+00:45:53,920 --> 00:45:58,120
+talking about the one industry that has
+
+1189
+00:45:55,521 --> 00:45:59,521
+the capacity to completely rewrite the
+
+1190
+00:45:58,121 --> 00:46:01,760
+global economy.
+
+1191
+00:45:59,521 --> 00:46:06,041
+We're talking about an industry that
+
+1192
+00:46:01,760 --> 00:46:08,400
+should a fuel multiple trillion to 10
+
+1193
+00:46:06,041 --> 00:46:10,321
+plus trillion dollar companies at some
+
+1194
+00:46:08,400 --> 00:46:13,721
+point in the future.
+
+1195
+00:46:10,320 --> 00:46:16,280
+And what we've witnessed with Tesla now
+
+1196
+00:46:13,721 --> 00:46:19,360
+finally giving us the product we've been
+
+1197
+00:46:16,280 --> 00:46:22,041
+talking for 10 years in Cybertruck, and
+
+1198
+00:46:19,360 --> 00:46:24,560
+quite honestly, giving us a product that
+
+1199
+00:46:22,041 --> 00:46:27,881
+is exactly what was in our imagination,
+
+1200
+00:46:24,561 --> 00:46:31,161
+if not better, I think is what is going
+
+1201
+00:46:27,880 --> 00:46:32,880
+to allow both institutional and retail
+
+1202
+00:46:31,161 --> 00:46:36,561
+investors
+
+1203
+00:46:32,880 --> 00:46:40,040
+to have the confidence to say that when
+
+1204
+00:46:36,561 --> 00:46:44,401
+the robotic age finally arrives, that
+
+1205
+00:46:40,041 --> 00:46:46,721
+this company that Tesla is the company
+
+1206
+00:46:44,400 --> 00:46:48,960
+that is in the pole position to be the
+
+1207
+00:46:46,721 --> 00:46:51,161
+number one winner, okay?
+
+1208
+00:46:48,960 --> 00:46:55,360
+Not just because they could manufacture
+
+1209
+00:46:51,161 --> 00:46:56,961
+more cheaper, but because they actually
+
+1210
+00:46:55,360 --> 00:47:00,382
+have
+
+1211
+00:46:56,960 --> 00:47:03,311
+the the that company and the balls to do
+
+1212
+00:47:00,382 --> 00:47:06,140
+the hard things, to take the risk even
+
+1213
+00:47:03,311 --> 00:47:08,199
+when it doesn't make sense, to say, you
+
+1214
+00:47:06,141 --> 00:47:10,219
+know what? We know that no one else
+
+1215
+00:47:08,199 --> 00:47:12,438
+believes that there's going to be 100
+
+1216
+00:47:10,219 --> 00:47:14,391
+million robots, a billion robots at some
+
+1217
+00:47:12,438 --> 00:47:16,273
+point in the next few decades. We get
+
+1218
+00:47:14,391 --> 00:47:18,614
+it. We know you think we're crazy, but
+
+1219
+00:47:16,273 --> 00:47:21,551
+we know it. Okay? Elon knows it. Okay?
+
+1220
+00:47:18,614 --> 00:47:24,489
+He knows it. And the team at Tesla, they
+
+1221
+00:47:21,552 --> 00:47:27,327
+know it. They believe it, and they don't
+
+1222
+00:47:24,489 --> 00:47:30,070
+give a damn if you don't believe them.
+
+1223
+00:47:27,327 --> 00:47:32,641
+They don't care if it takes 10 times
+
+1224
+00:47:30,070 --> 00:47:33,042
+longer because eventually
+
+1225
+00:47:32,641 --> 00:47:35,361
+>> Yeah.
+
+1226
+00:47:33,041 --> 00:47:39,882
+>> eventually that will become our reality.
+
+1227
+00:47:35,362 --> 00:47:43,322
+And unlike Cybercab, unlike the
+
+1228
+00:47:39,882 --> 00:47:45,601
+automotive business, okay, the TAM on
+
+1229
+00:47:43,322 --> 00:47:48,083
+this is somewhere between 100 and a
+
+1230
+00:47:45,601 --> 00:47:52,121
+1,000 X cars, okay?
+
+1231
+00:47:48,083 --> 00:47:54,202
+Even Cybercab, okay? Even cars that fly
+
+1232
+00:47:52,121 --> 00:47:57,161
+and [gasps] drive you without drivers,
+
+1233
+00:47:54,202 --> 00:48:00,122
+the TAM is that big because the TAM of
+
+1234
+00:47:57,161 --> 00:48:02,521
+infinite labor throughout the universe
+
+1235
+00:48:00,121 --> 00:48:03,681
+is so big, it's not even worthy of a
+
+1236
+00:48:02,521 --> 00:48:03,842
+conversation.
+
+1237
+00:48:03,681 --> 00:48:06,561
+And
+
+1238
+00:48:03,842 --> 00:48:08,402
+>> and really only one company, only one
+
+1239
+00:48:06,561 --> 00:48:11,442
+company in the world that has that
+
+1240
+00:48:08,402 --> 00:48:14,242
+vision and the conviction and the
+
+1241
+00:48:11,442 --> 00:48:16,021
+technical capabilities and the balls to
+
+1242
+00:48:14,242 --> 00:48:17,806
+actually pull it off.
+
+1243
+00:48:16,021 --> 00:48:19,717
+So there's an excitement trade for
+
+1244
+00:48:17,806 --> 00:48:21,501
+potentially more investors seeing
+
+1245
+00:48:19,717 --> 00:48:23,474
+Cybercab, but really it's wait, wait
+
+1246
+00:48:21,501 --> 00:48:24,982
+until you see something with Optimus.
+
+1247
+00:48:23,474 --> 00:48:26,981
+That's that's your play.
+
+1248
+00:48:24,981 --> 00:48:28,621
+>> Tesla trade coming up. I've been talking
+
+1249
+00:48:26,981 --> 00:48:30,862
+about it for years. I'm still talking
+
+1250
+00:48:28,621 --> 00:48:32,422
+about it. And by the way, no, I haven't
+
+1251
+00:48:30,862 --> 00:48:34,541
+put it on yet. I was in it for a little
+
+1252
+00:48:32,422 --> 00:48:36,661
+bit, pulled out. And by the way, I'm so
+
+1253
+00:48:34,541 --> 00:48:38,302
+happy I didn't put it on and stay with
+
+1254
+00:48:36,661 --> 00:48:40,501
+it three years ago, guys, cuz it would
+
+1255
+00:48:38,302 --> 00:48:43,782
+have cost me a fortune. The money that I
+
+1256
+00:48:40,501 --> 00:48:47,021
+made in the last three and a half years
+
+1257
+00:48:43,782 --> 00:48:49,542
+levered up in companies like Nvidia and
+
+1258
+00:48:47,021 --> 00:48:50,981
+Bloom and all the others, I wouldn't
+
+1259
+00:48:49,541 --> 00:48:53,862
+have made that money if my money was
+
+1260
+00:48:50,981 --> 00:48:56,742
+just sitting in Tesla. So for anyone
+
+1261
+00:48:53,862 --> 00:48:58,622
+that wants to knock me for not having
+
+1262
+00:48:56,742 --> 00:49:01,004
+all my cash in Tesla the last three and
+
+1263
+00:48:58,621 --> 00:49:02,643
+a half years, you even understand the
+
+1264
+00:49:01,003 --> 00:49:04,804
+returns that it would have cost me,
+
+1265
+00:49:02,643 --> 00:49:06,523
+okay? That would have been dead money
+
+1266
+00:49:04,804 --> 00:49:08,364
+for me. I made some of the biggest
+
+1267
+00:49:06,523 --> 00:49:10,563
+returns of my life the last three and a
+
+1268
+00:49:08,364 --> 00:49:12,684
+half years by not being in Tesla and by
+
+1269
+00:49:10,563 --> 00:49:15,603
+having my money ultra levered in all the
+
+1270
+00:49:12,684 --> 00:49:17,004
+AI stocks and not in Tesla. But there
+
+1271
+00:49:15,603 --> 00:49:17,483
+will be a moment in time
+
+1272
+00:49:17,003 --> 00:49:19,403
+>> Yeah.
+
+1273
+00:49:17,483 --> 00:49:20,764
+>> when I'm going to put on a big Tesla
+
+1274
+00:49:19,403 --> 00:49:23,324
+move and I don't know if I'm going to
+
+1275
+00:49:20,764 --> 00:49:26,963
+nail the timing. Uh I think I'm going to
+
+1276
+00:49:23,324 --> 00:49:30,604
+probably put on a some leverage trade
+
+1277
+00:49:26,963 --> 00:49:32,683
+around the Optimus unveiling because in
+
+1278
+00:49:30,603 --> 00:49:34,364
+addition to what they show us on Optimus
+
+1279
+00:49:32,684 --> 00:49:37,604
+that I hope is great.
+
+1280
+00:49:34,364 --> 00:49:39,884
+I hope it's great. Uh the market is
+
+1281
+00:49:37,603 --> 00:49:43,483
+primed to believe Tesla again. The
+
+1282
+00:49:39,884 --> 00:49:46,884
+market is primed to believe that they
+
+1283
+00:49:43,483 --> 00:49:47,804
+can pull off the robotics age like no
+
+1284
+00:49:46,884 --> 00:49:48,563
+one else.
+
+1285
+00:49:47,804 --> 00:49:49,923
+And by the way, you know
+
+1286
+00:49:48,563 --> 00:49:52,603
+>> So do you think the stock price though
+
+1287
+00:49:49,923 --> 00:49:54,603
+jumps the the moment they put a date out
+
+1288
+00:49:52,603 --> 00:49:57,323
+there or a teaser out there with a date
+
+1289
+00:49:54,603 --> 00:49:59,423
+on it that might have a robot silhouette
+
+1290
+00:49:57,324 --> 00:50:00,604
+in the graphic, you know, like
+
+1291
+00:49:59,423 --> 00:50:03,884
+>> I think it might.
+
+1292
+00:50:00,603 --> 00:50:05,923
+>> And and is is that jump a jump you're
+
+1293
+00:50:03,884 --> 00:50:08,324
+willing to miss?
+
+1294
+00:50:05,923 --> 00:50:10,443
+>> Yeah, I I I'm willing to miss the first
+
+1295
+00:50:08,324 --> 00:50:12,043
+part of that trade because I'll just
+
+1296
+00:50:10,443 --> 00:50:15,603
+lever into it.
+
+1297
+00:50:12,043 --> 00:50:18,723
+I will be in that trade, I think.
+
+1298
+00:50:15,603 --> 00:50:22,203
+And I'm if listen, if Tesla jumps
+
+1299
+00:50:18,724 --> 00:50:24,084
+between now and then, uh it is you know,
+
+1300
+00:50:22,204 --> 00:50:27,164
+it is what it is, man. It's a risk I'm
+
+1301
+00:50:24,083 --> 00:50:28,683
+willing to take. Uh it's a risk I'm
+
+1302
+00:50:27,164 --> 00:50:31,524
+willing to take. When I start to hear
+
+1303
+00:50:28,684 --> 00:50:34,284
+rumors from my sources that there might
+
+1304
+00:50:31,523 --> 00:50:36,163
+be a Tesla an Optimus event, maybe I'll
+
+1305
+00:50:34,284 --> 00:50:38,443
+start getting into it at that point in
+
+1306
+00:50:36,164 --> 00:50:40,524
+time. Hopefully I get some word before
+
+1307
+00:50:38,443 --> 00:50:44,603
+it hits the street.
+
+1308
+00:50:40,523 --> 00:50:46,603
+But that will be my Tesla trade and I
+
+1309
+00:50:44,603 --> 00:50:49,523
+just don't care. I don't care about
+
+1310
+00:50:46,603 --> 00:50:51,763
+Cybercab except for the fact that it is
+
+1311
+00:50:49,523 --> 00:50:54,923
+a proof point. And damn is it a good
+
+1312
+00:50:51,764 --> 00:50:55,204
+one, guys. Damn is it a good one.
+
+1313
+00:50:54,923 --> 00:50:56,844
+Cybercab.
+
+1314
+00:50:55,204 --> 00:50:59,284
+>> It shows you what autonomy can do. It
+
+1315
+00:50:56,844 --> 00:51:02,485
+shows you the the future and the vision
+
+1316
+00:50:59,284 --> 00:51:04,365
+of of Tesla being able to pull off the
+
+1317
+00:51:02,485 --> 00:51:06,644
+the seemingly impossible.
+
+1318
+00:51:04,364 --> 00:51:09,524
+>> Yeah, I think Tesla owns they own
+
+1319
+00:51:06,644 --> 00:51:10,965
+autonomy here uh going forward. And by
+
+1320
+00:51:09,525 --> 00:51:12,525
+the way, it doesn't mean there won't be
+
+1321
+00:51:10,965 --> 00:51:16,605
+other winners.
+
+1322
+00:51:12,525 --> 00:51:19,644
+For anyone that knows me, they know that
+
+1323
+00:51:16,605 --> 00:51:21,724
+you know, my Austin company, Aptronic,
+
+1324
+00:51:19,644 --> 00:51:22,605
+is one of my favorite companies in the
+
+1325
+00:51:21,724 --> 00:51:24,684
+world.
+
+1326
+00:51:22,605 --> 00:51:27,324
+Um not only heavily invested in
+
+1327
+00:51:24,684 --> 00:51:30,125
+Aptronic, I'm close to the company. What
+
+1328
+00:51:27,324 --> 00:51:32,564
+they are doing in Austin is magical. Uh
+
+1329
+00:51:30,125 --> 00:51:34,684
+I know what they're doing with robots
+
+1330
+00:51:32,565 --> 00:51:38,244
+and it's effing insane.
+
+1331
+00:51:34,684 --> 00:51:39,924
+Uh they're fairly secretive, but I think
+
+1332
+00:51:38,244 --> 00:51:42,404
+we'll learn we'll see a lot more out of
+
+1333
+00:51:39,925 --> 00:51:44,365
+Aptronic the next year. But again,
+
+1334
+00:51:42,405 --> 00:51:47,325
+that's a company that was most recently
+
+1335
+00:51:44,364 --> 00:51:49,564
+valued at $5 billion. You know, so we're
+
+1336
+00:51:47,324 --> 00:51:51,884
+talking about we're talking about a 1.5
+
+1337
+00:51:49,565 --> 00:51:55,684
+trillion dollar company versus a five
+
+1338
+00:51:51,885 --> 00:51:58,565
+There are there's room for, you know, a
+
+1339
+00:51:55,684 --> 00:52:00,884
+top three company in the world in that
+
+1340
+00:51:58,565 --> 00:52:02,325
+space, which I think Aptronic is, at 5
+
+1341
+00:52:00,885 --> 00:52:04,805
+billion, right?
+
+1342
+00:52:02,324 --> 00:52:08,364
+And and for a company like even if Tesla
+
+1343
+00:52:04,804 --> 00:52:12,244
+ultimately wins with higher throughput,
+
+1344
+00:52:08,364 --> 00:52:14,804
+manufacturing, distribution, whatever,
+
+1345
+00:52:12,244 --> 00:52:16,404
+uh they're two entirely different
+
+1346
+00:52:14,804 --> 00:52:18,964
+worlds. You know, I'm a private
+
+1347
+00:52:16,405 --> 00:52:22,925
+investor. I invest in early stage deep
+
+1348
+00:52:18,965 --> 00:52:25,405
+tech. But this this is going to be a
+
+1349
+00:52:22,925 --> 00:52:27,525
+moment for Tesla, I hope. And it's the
+
+1350
+00:52:25,405 --> 00:52:29,085
+moment I've been waiting for for years.
+
+1351
+00:52:27,525 --> 00:52:32,684
+And even though I'm a little
+
+1352
+00:52:29,085 --> 00:52:34,684
+disappointed in Optimus traction, and I
+
+1353
+00:52:32,684 --> 00:52:35,684
+don't want to hear any of you guys tell
+
+1354
+00:52:34,684 --> 00:52:37,284
+me I don't know what I'm talking about
+
+1355
+00:52:35,684 --> 00:52:39,525
+when it comes to Optimus, because I will
+
+1356
+00:52:37,284 --> 00:52:41,444
+assure you that I know more about the
+
+1357
+00:52:39,525 --> 00:52:43,085
+Optimus program than just about any
+
+1358
+00:52:41,445 --> 00:52:45,445
+human on Earth that's watching this show
+
+1359
+00:52:43,085 --> 00:52:47,045
+right now. Can't talk about it, but like
+
+1360
+00:52:45,445 --> 00:52:49,164
+everything I've said about Optimus the
+
+1361
+00:52:47,045 --> 00:52:50,644
+last two and a half years has come true.
+
+1362
+00:52:49,164 --> 00:52:51,804
+Every time that someone has said
+
+1363
+00:52:50,644 --> 00:52:52,884
+something about Optimus and I'm
+
+1364
+00:52:51,804 --> 00:52:54,844
+laughing, like that's just not
+
+1365
+00:52:52,885 --> 00:52:56,805
+happening. It didn't happen.
+
+1366
+00:52:54,844 --> 00:53:00,684
+Okay? Like so I don't want to hear it
+
+1367
+00:52:56,804 --> 00:53:03,164
+from you. Like I want Optimus to be
+
+1368
+00:53:00,684 --> 00:53:05,487
+massive, like for humanity, not even for
+
+1369
+00:53:03,164 --> 00:53:08,206
+me as an investor. Like I want Optimus
+
+1370
+00:53:05,487 --> 00:53:11,287
+to win. I think Optimus is maybe one of
+
+1371
+00:53:08,206 --> 00:53:14,726
+the most amazing things that a company
+
+1372
+00:53:11,286 --> 00:53:17,326
+can do for humanity globally. Uh, and I
+
+1373
+00:53:14,726 --> 00:53:19,567
+won't get into that here, but
+
+1374
+00:53:17,327 --> 00:53:21,207
+uh, I want them to win. I'm pissed off
+
+1375
+00:53:19,567 --> 00:53:23,367
+that it's been slow, but it's not just
+
+1376
+00:53:21,206 --> 00:53:25,686
+Optimus. It's every humanoid company,
+
+1377
+00:53:23,367 --> 00:53:29,287
+every robotics company on Earth has been
+
+1378
+00:53:25,686 --> 00:53:31,246
+a little slow the last 18 months to to
+
+1379
+00:53:29,286 --> 00:53:33,806
+get to where they want to be.
+
+1380
+00:53:31,246 --> 00:53:35,486
+But it's because there has been I'll
+
+1381
+00:53:33,806 --> 00:53:36,646
+just talk at a very high level here for
+
+1382
+00:53:35,487 --> 00:53:39,126
+those of you all that don't understand
+
+1383
+00:53:36,646 --> 00:53:41,286
+this world of robotics. There have been
+
+1384
+00:53:39,126 --> 00:53:45,047
+some new innovations in robotics the
+
+1385
+00:53:41,286 --> 00:53:48,486
+last 18 months, a lot of new learning
+
+1386
+00:53:45,047 --> 00:53:50,007
+that has enabled a lot of the leading
+
+1387
+00:53:48,487 --> 00:53:51,447
+humanoid and robotics companies, at
+
+1388
+00:53:50,007 --> 00:53:53,726
+least the ones that have money and
+
+1389
+00:53:51,447 --> 00:53:55,367
+talent, obviously Tesla is one of those
+
+1390
+00:53:53,726 --> 00:53:57,286
+companies,
+
+1391
+00:53:55,367 --> 00:53:59,927
+to say, you know what? We were going
+
+1392
+00:53:57,286 --> 00:54:02,286
+down this path, but it makes more sense
+
+1393
+00:53:59,927 --> 00:54:05,007
+for us to kind of pivot and and
+
+1394
+00:54:02,286 --> 00:54:07,567
+re-engineer our robot in a slightly
+
+1395
+00:54:05,007 --> 00:54:11,847
+different way to be meaningfully more
+
+1396
+00:54:07,567 --> 00:54:14,047
+efficient and to have a better chance at
+
+1397
+00:54:11,847 --> 00:54:16,307
+hitting the KPIs, meaning that the robot
+
+1398
+00:54:14,047 --> 00:54:16,507
+will be able to do more things better
+
+1399
+00:54:16,306 --> 00:54:20,186
+>> Yeah.
+
+1400
+00:54:16,507 --> 00:54:22,387
+>> at a at a lower cost if we were to like
+
+1401
+00:54:20,186 --> 00:54:25,426
+toss the existing engineering out the
+
+1402
+00:54:22,387 --> 00:54:27,347
+window and start over from scratch. And
+
+1403
+00:54:25,427 --> 00:54:29,187
+>> Yeah, almost having to just like get rid
+
+1404
+00:54:27,347 --> 00:54:31,027
+of their version one and move right to
+
+1405
+00:54:29,186 --> 00:54:33,746
+version two or version three, you know,
+
+1406
+00:54:31,027 --> 00:54:36,106
+just skipping entire generation so that
+
+1407
+00:54:33,746 --> 00:54:38,106
+they're not not wasting their time
+
+1408
+00:54:36,106 --> 00:54:38,987
+iterating on a technology that's going
+
+1409
+00:54:38,106 --> 00:54:41,226
+to change.
+
+1410
+00:54:38,987 --> 00:54:44,027
+>> So that is what has been happening
+
+1411
+00:54:41,226 --> 00:54:46,866
+behind the scenes of a small number of
+
+1412
+00:54:44,027 --> 00:54:49,427
+these leading robotics companies is it's
+
+1413
+00:54:46,867 --> 00:54:52,307
+not that it's taking longer, it's that
+
+1414
+00:54:49,427 --> 00:54:55,707
+they have this huge opportunity both on
+
+1415
+00:54:52,306 --> 00:54:59,146
+the hardware side, the actuation side,
+
+1416
+00:54:55,706 --> 00:55:01,586
+the motors, the chips, the architecture.
+
+1417
+00:54:59,146 --> 00:55:04,427
+We now have artificial intelligence that
+
+1418
+00:55:01,586 --> 00:55:06,905
+is aiding in the kinematics, in the
+
+1419
+00:55:04,427 --> 00:55:09,748
+design work for these humanoids that's
+
+1420
+00:55:06,905 --> 00:55:11,748
+allowing us to like restructure a lot of
+
+1421
+00:55:09,748 --> 00:55:15,108
+the hardware components and how they
+
+1422
+00:55:11,748 --> 00:55:17,068
+work. At the same time, uh the robotics
+
+1423
+00:55:15,108 --> 00:55:19,428
+industry thought that the training of
+
+1424
+00:55:17,068 --> 00:55:22,068
+the robots, the neural network, right,
+
+1425
+00:55:19,427 --> 00:55:25,627
+the foundation models, the reinforcement
+
+1426
+00:55:22,068 --> 00:55:27,788
+learning, uh they have evolved in how
+
+1427
+00:55:25,628 --> 00:55:30,347
+they think about that training. And even
+
+1428
+00:55:27,788 --> 00:55:31,987
+as recently as the last couple months,
+
+1429
+00:55:30,347 --> 00:55:34,148
+we're now realizing that some of the
+
+1430
+00:55:31,987 --> 00:55:36,307
+frontier models, right? Like we've seen
+
+1431
+00:55:34,148 --> 00:55:39,748
+this with Anthropic and OAI and the
+
+1432
+00:55:36,307 --> 00:55:42,907
+LLMs, that those frontier generalized
+
+1433
+00:55:39,748 --> 00:55:45,208
+models might actually be the optimal
+
+1434
+00:55:42,907 --> 00:55:47,967
+brain for these robots. And that's new
+
+1435
+00:55:45,208 --> 00:55:51,488
+thinking just as of the last few months,
+
+1436
+00:55:47,967 --> 00:55:54,687
+okay? So this is all positive
+
+1437
+00:55:51,487 --> 00:55:57,167
+information for robotics and humanoids,
+
+1438
+00:55:54,688 --> 00:56:00,248
+but it does force these companies to
+
+1439
+00:55:57,168 --> 00:56:01,728
+step back and go, wow, this is now even
+
+1440
+00:56:00,248 --> 00:56:04,728
+better than what we thought we had a few
+
+1441
+00:56:01,728 --> 00:56:06,887
+months ago. We need to pivot again. So
+
+1442
+00:56:04,728 --> 00:56:08,208
+the industry might be looking or or
+
+1443
+00:56:06,887 --> 00:56:10,648
+investors might be looking at the
+
+1444
+00:56:08,208 --> 00:56:13,088
+humanoid industry and thinking, God, why
+
+1445
+00:56:10,648 --> 00:56:14,728
+is it taking so long? It's not because
+
+1446
+00:56:13,088 --> 00:56:17,048
+things are going bad.
+
+1447
+00:56:14,728 --> 00:56:19,248
+It's because things are going so well
+
+1448
+00:56:17,047 --> 00:56:23,287
+that they are constantly giving getting
+
+1449
+00:56:19,248 --> 00:56:25,168
+opportunities to pivot in a positive way
+
+1450
+00:56:23,288 --> 00:56:27,447
+and accelerate where they're going to be
+
+1451
+00:56:25,168 --> 00:56:30,728
+two to three years from now with a much
+
+1452
+00:56:27,447 --> 00:56:33,047
+cheaper robot that is way more durable,
+
+1453
+00:56:30,728 --> 00:56:35,648
+way more scalable, by the way. And also
+
+1454
+00:56:33,047 --> 00:56:37,487
+at the same time, at least the leading
+
+1455
+00:56:35,648 --> 00:56:40,847
+companies, the ones that I work with and
+
+1456
+00:56:37,487 --> 00:56:43,647
+talk to and I'm and Tesla as well, they
+
+1457
+00:56:40,847 --> 00:56:46,168
+are so heavily focused on supply chain
+
+1458
+00:56:43,648 --> 00:56:49,288
+right now for these robots. And supply
+
+1459
+00:56:46,168 --> 00:56:50,407
+chain takes a really long time to work
+
+1460
+00:56:49,288 --> 00:56:52,768
+out if you're trying to figure out how
+
+1461
+00:56:50,407 --> 00:56:54,127
+do I generate enough supply chain for
+
+1462
+00:56:52,768 --> 00:56:56,088
+hundreds of thousands of robots,
+
+1463
+00:56:54,128 --> 00:56:58,608
+eventually millions, obviously.
+
+1464
+00:56:56,088 --> 00:57:01,288
+But there's so much that goes into the
+
+1465
+00:56:58,608 --> 00:57:03,847
+supply chain of these robots, right? And
+
+1466
+00:57:01,288 --> 00:57:06,768
+there's so much pressure to to to to
+
+1467
+00:57:03,847 --> 00:57:08,087
+onshore a lot of that supply chain and
+
+1468
+00:57:06,768 --> 00:57:10,728
+they're trying to figure out how much of
+
+1469
+00:57:08,088 --> 00:57:12,649
+it can we onshore? How do we onshore it?
+
+1470
+00:57:10,728 --> 00:57:14,928
+So like there's just a lot happening
+
+1471
+00:57:12,648 --> 00:57:17,929
+behind the scenes that I think investors
+
+1472
+00:57:14,929 --> 00:57:19,648
+don't fully appreciate when it comes to
+
+1473
+00:57:17,929 --> 00:57:21,249
+at least the humanoid companies that I
+
+1474
+00:57:19,648 --> 00:57:23,848
+know of.
+
+1475
+00:57:21,248 --> 00:57:24,168
+So it's all positive, guys. All
+
+1476
+00:57:23,849 --> 00:57:26,729
+positive.
+
+1477
+00:57:24,168 --> 00:57:29,929
+>> So can we can we put you on the spot and
+
+1478
+00:57:26,728 --> 00:57:34,928
+have you give your best educated guess
+
+1479
+00:57:29,929 --> 00:57:36,168
+on when we will see V3 Optimus? Is it
+
+1480
+00:57:34,929 --> 00:57:38,048
+first half of '27?
+
+1481
+00:57:36,168 --> 00:57:40,929
+>> I think it's definitely. First half of
+
+1482
+00:57:38,048 --> 00:57:44,088
+'27, I think is when we see it and I'm
+
+1483
+00:57:40,929 --> 00:57:46,789
+really hoping that we see it in the
+
+1484
+00:57:44,088 --> 00:57:50,628
+first quarter. But I think first half of
+
+1485
+00:57:46,789 --> 00:57:55,509
+'27 is when we see a really meaningful
+
+1486
+00:57:50,628 --> 00:57:59,108
+demo of V3. And unlike other investors,
+
+1487
+00:57:55,509 --> 00:58:01,228
+I actually have [gasps]
+
+1488
+00:57:59,108 --> 00:58:02,668
+reasonable expectations for what we're
+
+1489
+00:58:01,228 --> 00:58:03,588
+going to see.
+
+1490
+00:58:02,668 --> 00:58:06,068
+And
+
+1491
+00:58:03,588 --> 00:58:08,469
+>> And then we, depending on what we see,
+
+1492
+00:58:06,068 --> 00:58:12,668
+what what level of uh conviction do you
+
+1493
+00:58:08,469 --> 00:58:16,229
+have that Tesla specifically will be
+
+1494
+00:58:12,668 --> 00:58:18,469
+going into some kind of mass production
+
+1495
+00:58:16,228 --> 00:58:20,108
+of what we see
+
+1496
+00:58:18,469 --> 00:58:22,869
+in in a certain time frame? What what
+
+1497
+00:58:20,108 --> 00:58:25,068
+what is that time frame for you?
+
+1498
+00:58:22,869 --> 00:58:27,789
+>> Okay, that that that's where I diverge
+
+1499
+00:58:25,068 --> 00:58:29,748
+from all the other Tesla fanboys. Uh
+
+1500
+00:58:27,789 --> 00:58:32,749
+everyone has been talking about this
+
+1501
+00:58:29,748 --> 00:58:36,288
+manufacturing ramp up of robots at
+
+1502
+00:58:32,748 --> 00:58:38,848
+Tesla. It's BS. Is it real? Technically,
+
+1503
+00:58:36,289 --> 00:58:41,329
+yes, it's real. But it's really mostly
+
+1504
+00:58:38,849 --> 00:58:44,489
+about them preparing for the future as
+
+1505
+00:58:41,329 --> 00:58:48,048
+opposed to the company mass producing
+
+1506
+00:58:44,489 --> 00:58:48,809
+Optimus today for actual real work,
+
+1507
+00:58:48,048 --> 00:58:51,969
+okay?
+
+1508
+00:58:48,809 --> 00:58:55,809
+Anything that the company mass produces
+
+1509
+00:58:51,969 --> 00:58:58,088
+today is internally to to show
+
+1510
+00:58:55,809 --> 00:59:01,689
+themselves that they can actually build
+
+1511
+00:58:58,088 --> 00:59:04,009
+these robots out. But also, they need to
+
+1512
+00:59:01,688 --> 00:59:05,648
+produce a lot of robots and just have
+
+1513
+00:59:04,009 --> 00:59:08,449
+them doing stuff, even if it's
+
+1514
+00:59:05,648 --> 00:59:11,088
+internally at Tesla, even if it's not
+
+1515
+00:59:08,449 --> 00:59:14,110
+optimal or cost efficient, because the
+
+1516
+00:59:11,088 --> 00:59:17,070
+only way that going to assess the
+
+1517
+00:59:14,110 --> 00:59:20,469
+deficiencies in hardware is through
+
+1518
+00:59:17,070 --> 00:59:23,190
+scaling. So you could have 20 robots
+
+1519
+00:59:20,469 --> 00:59:26,750
+doing things 24 hours a day, but until
+
+1520
+00:59:23,190 --> 00:59:30,590
+you have 200 robots or 2,000 robots
+
+1521
+00:59:26,750 --> 00:59:33,791
+doing those same things 20 hours a day,
+
+1522
+00:59:30,590 --> 00:59:36,509
+you're not going to be able to decipher
+
+1523
+00:59:33,791 --> 00:59:39,351
+where the deficiencies are in that
+
+1524
+00:59:36,510 --> 00:59:42,871
+design because at scale, you will
+
+1525
+00:59:39,351 --> 00:59:45,631
+discover new problems. Elon knows this,
+
+1526
+00:59:42,871 --> 00:59:48,269
+Tesla knows this. So anything that they
+
+1527
+00:59:45,630 --> 00:59:50,989
+are going to mass produce over the next
+
+1528
+00:59:48,269 --> 00:59:53,931
+6 months is really just for testing
+
+1529
+00:59:50,989 --> 00:59:57,170
+purposes. They want a lot of robots out
+
+1530
+00:59:53,931 --> 01:00:01,851
+there doing stuff so they can figure out
+
+1531
+00:59:57,170 --> 01:00:03,769
+uh the like like the the the the um the
+
+1532
+01:00:01,851 --> 01:00:05,530
+edge case issues that they're going to
+
+1533
+01:00:03,769 --> 01:00:07,090
+have with these robots. And you only
+
+1534
+01:00:05,530 --> 01:00:09,570
+know that by having a lot of robots,
+
+1535
+01:00:07,090 --> 01:00:11,610
+okay? So so don't get too excited when
+
+1536
+01:00:09,570 --> 01:00:13,290
+you learn that they're producing a
+
+1537
+01:00:11,610 --> 01:00:15,570
+thousand a week or whatever the number
+
+1538
+01:00:13,291 --> 01:00:18,131
+it is. It's not for some client that's
+
+1539
+01:00:15,570 --> 01:00:23,489
+going to going to actually use them. We
+
+1540
+01:00:18,130 --> 01:00:27,050
+have not yet seen a single generalized
+
+1541
+01:00:23,489 --> 01:00:30,050
+robotics humanoid platform anywhere in
+
+1542
+01:00:27,050 --> 01:00:34,690
+the world from any company
+
+1543
+01:00:30,050 --> 01:00:35,831
+that is worthy of commercial scaling,
+
+1544
+01:00:34,690 --> 01:00:39,709
+okay?
+
+1545
+01:00:35,831 --> 01:00:42,510
+I think by the end of 2027,
+
+1546
+01:00:39,710 --> 01:00:47,311
+one, two, or three companies globally,
+
+1547
+01:00:42,510 --> 01:00:51,551
+maybe more, will have a humanoid
+
+1548
+01:00:47,311 --> 01:00:53,230
+hardware platform that is worthy of
+
+1549
+01:00:51,550 --> 01:00:54,989
+scaling. It doesn't mean it's going to
+
+1550
+01:00:53,230 --> 01:00:57,630
+scale next year, but it's worthy of
+
+1551
+01:00:54,989 --> 01:01:00,350
+scaling. I think 2028
+
+1552
+01:00:57,630 --> 01:01:04,550
+is when we will see the first humanoid
+
+1553
+01:01:00,351 --> 01:01:06,710
+robots doing meaningful work at anything
+
+1554
+01:01:04,550 --> 01:01:09,750
+that can be considered
+
+1555
+01:01:06,710 --> 01:01:11,871
+even small scaling at third party
+
+1556
+01:01:09,750 --> 01:01:13,269
+companies, meaning not internally at the
+
+1557
+01:01:11,871 --> 01:01:14,972
+company that makes them. Because Tesla
+
+1558
+01:01:13,269 --> 01:01:18,891
+will be doing a lot of stuff at Tesla
+
+1559
+01:01:14,972 --> 01:01:21,172
+year with the robots, but I think 2028
+
+1560
+01:01:18,891 --> 01:01:23,811
+is the year for that. And I think even
+
+1561
+01:01:21,172 --> 01:01:25,891
+then, it's it's like not meaningful
+
+1562
+01:01:23,811 --> 01:01:27,331
+scale. I think the meaningful scale as
+
+1563
+01:01:25,891 --> 01:01:30,051
+I've always talked about will kind of
+
+1564
+01:01:27,331 --> 01:01:32,092
+come in the 2030s. So the next few years
+
+1565
+01:01:30,052 --> 01:01:34,692
+is all about kind of reasonably small
+
+1566
+01:01:32,092 --> 01:01:36,172
+batch robots around the world doing real
+
+1567
+01:01:34,692 --> 01:01:39,331
+work at companies. We're going to learn
+
+1568
+01:01:36,172 --> 01:01:42,012
+a lot. Um whatever robot you see out of
+
+1569
+01:01:39,331 --> 01:01:44,851
+Tesla, Optimus 3 is going to be a joke
+
+1570
+01:01:42,012 --> 01:01:47,292
+in 3 years. Like you're going to look
+
+1571
+01:01:44,851 --> 01:01:49,571
+back in 2030 at Optimus 3, which we
+
+1572
+01:01:47,291 --> 01:01:51,971
+haven't seen yet, and think there's so
+
+1573
+01:01:49,572 --> 01:01:55,992
+many pieces of that robot that we're
+
+1574
+01:01:51,972 --> 01:01:58,872
+just not it, right? From actuation to
+
+1575
+01:01:55,992 --> 01:02:00,552
+chips to kinematics, like everything is
+
+1576
+01:01:58,871 --> 01:02:03,791
+going to radically change over the next
+
+1577
+01:02:00,552 --> 01:02:05,632
+3 to 5 years with these robots. We we're
+
+1578
+01:02:03,791 --> 01:02:09,112
+basically producing the equivalent of
+
+1579
+01:02:05,632 --> 01:02:10,231
+like an Apple computer in 1987 right now
+
+1580
+01:02:09,112 --> 01:02:11,432
+with these robots. Like
+
+1581
+01:02:10,231 --> 01:02:14,072
+>> Yeah. Well, and you could almost compare
+
+1582
+01:02:11,431 --> 01:02:16,551
+it to the rollout for for Tesla, like
+
+1583
+01:02:14,072 --> 01:02:19,112
+their original Roadster and Model S,
+
+1584
+01:02:16,552 --> 01:02:21,632
+those kind of laid the groundwork for
+
+1585
+01:02:19,112 --> 01:02:23,872
+future mass scale production, right?
+
+1586
+01:02:21,632 --> 01:02:26,871
+Like smaller smaller production that
+
+1587
+01:02:23,871 --> 01:02:28,831
+then leads to a completely different
+
+1588
+01:02:26,871 --> 01:02:30,431
+product that actually can scale better.
+
+1589
+01:02:28,831 --> 01:02:33,751
+>> But Dave, I don't even think that's a
+
+1590
+01:02:30,431 --> 01:02:37,192
+good analogy because we have like 100
+
+1591
+01:02:33,751 --> 01:02:40,291
+years of automotive engineering that
+
+1592
+01:02:37,192 --> 01:02:43,411
+came before. Yes, there were EVs. Yes,
+
+1593
+01:02:40,291 --> 01:02:45,491
+simplified architecture, batteries as
+
+1594
+01:02:43,411 --> 01:02:47,051
+opposed to combustion engines,
+
+1595
+01:02:45,492 --> 01:02:51,692
+absolutely.
+
+1596
+01:02:47,052 --> 01:02:54,731
+But um there's still a century worth of
+
+1597
+01:02:51,692 --> 01:02:57,652
+innovation and a roadmap for what an
+
+1598
+01:02:54,731 --> 01:02:59,692
+automotive, what a vehicle does, what it
+
+1599
+01:02:57,652 --> 01:03:02,291
+looks like, wheels, tires, like all the
+
+1600
+01:02:59,692 --> 01:03:04,771
+stuff, right? Like humanoid robots, it's
+
+1601
+01:03:02,291 --> 01:03:05,172
+it's ground zero. Like like we're
+
+1602
+01:03:04,771 --> 01:03:06,331
+starting.
+
+1603
+01:03:05,172 --> 01:03:07,851
+>> Yeah, it's it's like when a bicycle
+
+1604
+01:03:06,331 --> 01:03:09,851
+company became a car company for the
+
+1605
+01:03:07,851 --> 01:03:11,652
+first time and they were start starting
+
+1606
+01:03:09,851 --> 01:03:13,851
+to develop a car.
+
+1607
+01:03:11,652 --> 01:03:16,452
+>> Yeah. So like all the conversations that
+
+1608
+01:03:13,851 --> 01:03:19,333
+I have with institutional investors as
+
+1609
+01:03:16,452 --> 01:03:21,733
+it relates to the robotics space is just
+
+1610
+01:03:19,333 --> 01:03:23,653
+getting their expectations set
+
+1611
+01:03:21,733 --> 01:03:27,293
+appropriately. And once your
+
+1612
+01:03:23,652 --> 01:03:29,372
+expectations are set, um this world
+
+1613
+01:03:27,293 --> 01:03:31,093
+makes a lot more sense because otherwise
+
+1614
+01:03:29,373 --> 01:03:34,173
+you're just going to be continually
+
+1615
+01:03:31,092 --> 01:03:36,292
+disappointed by the traction that we're
+
+1616
+01:03:34,172 --> 01:03:38,532
+seeing in generalized robotics.
+
+1617
+01:03:36,293 --> 01:03:40,213
+We're not there yet,
+
+1618
+01:03:38,532 --> 01:03:43,413
+but when we get there, it's going to be
+
+1619
+01:03:40,213 --> 01:03:45,293
+one of these things that, oh, it took
+
+1620
+01:03:43,413 --> 01:03:47,253
+way longer than anyone anticipated to
+
+1621
+01:03:45,293 --> 01:03:48,333
+see scaled deployment of robots in the
+
+1622
+01:03:47,253 --> 01:03:50,653
+world.
+
+1623
+01:03:48,333 --> 01:03:52,293
+But when we get there, watch out because
+
+1624
+01:03:50,652 --> 01:03:53,892
+the world is not going to look anything
+
+1625
+01:03:52,293 --> 01:03:56,573
+like the world that you've been
+
+1626
+01:03:53,893 --> 01:03:59,052
+accustomed to in our lifetime. You move
+
+1627
+01:03:56,572 --> 01:04:02,252
+forward 20 years, 25 years, we're
+
+1628
+01:03:59,052 --> 01:04:05,212
+talking about a robotic world. That's
+
+1629
+01:04:02,253 --> 01:04:06,932
+that's just the way it is. So it will be
+
+1630
+01:04:05,213 --> 01:04:10,133
+one of the biggest opportunities that we
+
+1631
+01:04:06,932 --> 01:04:13,132
+have, I think as investors, to play in
+
+1632
+01:04:10,132 --> 01:04:14,932
+this world of embodied AI and robotics.
+
+1633
+01:04:13,132 --> 01:04:17,292
+Like this is the move. This is the big
+
+1634
+01:04:14,932 --> 01:04:20,012
+one that we've been waiting for, but you
+
+1635
+01:04:17,293 --> 01:04:22,813
+have to have realistic expectations on
+
+1636
+01:04:20,012 --> 01:04:25,212
+timing. And like so few do. And like
+
+1637
+01:04:22,813 --> 01:04:29,012
+anyone that wants to snap back at me,
+
+1638
+01:04:25,213 --> 01:04:31,573
+guys, you don't understand. I have spent
+
+1639
+01:04:29,012 --> 01:04:33,732
+over a thousand hours. I've visited so
+
+1640
+01:04:31,572 --> 01:04:35,972
+many of these companies. I spend
+
+1641
+01:04:33,733 --> 01:04:38,773
+meaningful amounts engaging with their
+
+1642
+01:04:35,972 --> 01:04:42,032
+C-level teams, with the CEOs of the top
+
+1643
+01:04:38,773 --> 01:04:44,673
+robot companies. I'm there. I have I see
+
+1644
+01:04:42,032 --> 01:04:48,632
+it all, guys. So like it's not this is
+
+1645
+01:04:44,672 --> 01:04:51,232
+not me like reading X and reports coming
+
+1646
+01:04:48,632 --> 01:04:52,913
+out. Like this is just the truth. This
+
+1647
+01:04:51,233 --> 01:04:56,713
+will be the biggest industry we've ever
+
+1648
+01:04:52,913 --> 01:04:59,833
+witnessed. It's just going to take time.
+
+1649
+01:04:56,713 --> 01:05:01,833
+Um as simple as that.
+
+1650
+01:04:59,833 --> 01:05:05,393
+>> And I'm sure we will be talking about it
+
+1651
+01:05:01,833 --> 01:05:08,793
+a lot over the next year plus.
+
+1652
+01:05:05,393 --> 01:05:10,472
+Uh and definitely uh definitely stay
+
+1653
+01:05:08,793 --> 01:05:14,753
+tuned in 2020. This is probably our last
+
+1654
+01:05:10,472 --> 01:05:16,532
+show of 2026 as as you uh as you might
+
+1655
+01:05:14,753 --> 01:05:19,033
+imagine. Um
+
+1656
+01:05:16,532 --> 01:05:20,934
+>> It is. Can I talk about I just got a
+
+1657
+01:05:19,032 --> 01:05:23,134
+text from my wife actually. Can can I
+
+1658
+01:05:20,934 --> 01:05:24,815
+can I talk about a a crazy trend? This
+
+1659
+01:05:23,135 --> 01:05:26,895
+Greek yogurt trend, have you Oh, you're
+
+1660
+01:05:24,815 --> 01:05:29,175
+not in Dallas right now. They [gasps]
+
+1661
+01:05:26,894 --> 01:05:32,295
+open up This is a random thing. They
+
+1662
+01:05:29,175 --> 01:05:33,894
+open up this Greek yogurt shop on uh
+
+1663
+01:05:32,295 --> 01:05:35,335
+Hillcrest across from SMU.
+
+1664
+01:05:33,894 --> 01:05:37,655
+>> Yeah. Yeah.
+
+1665
+01:05:35,335 --> 01:05:39,775
+>> There was a line of like 60 people there
+
+1666
+01:05:37,655 --> 01:05:42,295
+last night. It was the craziest thing. I
+
+1667
+01:05:39,775 --> 01:05:43,144
+think mostly middle school girls, but
+
+1668
+01:05:42,295 --> 01:05:44,934
+like [laughter]
+
+1669
+01:05:43,144 --> 01:05:46,614
+[gasps] the
+
+1670
+01:05:44,934 --> 01:05:49,054
+did
+
+1671
+01:05:46,614 --> 01:05:52,974
+You know, I I'm always getting asked
+
+1672
+01:05:49,054 --> 01:05:56,214
+like in in this age of AI, it's so
+
+1673
+01:05:52,974 --> 01:05:58,114
+intimidating like where what what
+
+1674
+01:05:56,215 --> 01:05:59,595
+businesses will be protected? And by the
+
+1675
+01:05:58,114 --> 01:06:00,954
+way, I'm not saying that it's Greek
+
+1676
+01:05:59,594 --> 01:06:05,314
+yogurt because these things tend to come
+
+1677
+01:06:00,954 --> 01:06:08,154
+and go pretty quickly. But I I got
+
+1678
+01:06:05,315 --> 01:06:12,795
+another uh in one of my text groups,
+
+1679
+01:06:08,155 --> 01:06:16,435
+they were floating around this video of
+
+1680
+01:06:12,795 --> 01:06:18,434
+a bakery in China where you have like 30
+
+1681
+01:06:16,434 --> 01:06:21,074
+seconds to get your bread when it's
+
+1682
+01:06:18,434 --> 01:06:23,634
+ready and you can't miss the window cuz
+
+1683
+01:06:21,074 --> 01:06:25,634
+everything is literally baked so fresh
+
+1684
+01:06:23,635 --> 01:06:27,275
+at this bakery.
+
+1685
+01:06:25,635 --> 01:06:31,595
+And of course, again, lines and
+
+1686
+01:06:27,275 --> 01:06:34,355
+craziness. Like I think that's the world
+
+1687
+01:06:31,594 --> 01:06:35,994
+that we're going to have the next 25
+
+1688
+01:06:34,355 --> 01:06:37,510
+years. And when people say an age of
+
+1689
+01:06:35,994 --> 01:06:39,194
+abundance,
+
+1690
+01:06:37,510 --> 01:06:40,594
+[gasps] people get carried away with no
+
+1691
+01:06:39,195 --> 01:06:41,394
+one's going to work and all that. I
+
+1692
+01:06:40,594 --> 01:06:43,314
+think
+
+1693
+01:06:41,394 --> 01:06:45,835
+I think it's an age where like a lot
+
+1694
+01:06:43,315 --> 01:06:49,115
+more people will be focused on
+
+1695
+01:06:45,835 --> 01:06:52,994
+experiences that are fun and interesting
+
+1696
+01:06:49,114 --> 01:06:54,514
+and novel, like food oriented.
+
+1697
+01:06:52,994 --> 01:06:56,755
+You know what I'm saying? Like just
+
+1698
+01:06:54,514 --> 01:06:58,355
+stuff like that. Have you not seen like
+
+1699
+01:06:56,755 --> 01:07:00,675
+that's what everyone's focused on right
+
+1700
+01:06:58,355 --> 01:07:02,534
+now. Like every the amount of attention
+
+1701
+01:07:00,675 --> 01:07:05,235
+that these things get because
+
+1702
+01:07:02,534 --> 01:07:08,194
+we just want something tangible, that's
+
+1703
+01:07:05,235 --> 01:07:09,515
+experiential, that's physical. You know
+
+1704
+01:07:08,195 --> 01:07:13,475
+what I'm saying? That's not like a
+
+1705
+01:07:09,514 --> 01:07:15,275
+dopamine hit we get through, you know,
+
+1706
+01:07:13,474 --> 01:07:16,674
+>> Scrolling on your phone. Yeah.
+
+1707
+01:07:15,275 --> 01:07:18,835
+>> Yeah. Yeah. That's it.
+
+1708
+01:07:16,675 --> 01:07:20,115
+>> Then we we want what's next, something
+
+1709
+01:07:18,835 --> 01:07:22,434
+real.
+
+1710
+01:07:20,114 --> 01:07:23,855
+>> We we desperately want something real.
+
+1711
+01:07:22,434 --> 01:07:25,056
+Are you doing anything fun for New
+
+1712
+01:07:23,856 --> 01:07:28,096
+Year's, by the way?
+
+1713
+01:07:25,056 --> 01:07:32,135
+>> No, I I hope to be a, you know, in bed
+
+1714
+01:07:28,096 --> 01:07:32,456
+by 10:00. New Year's is amateur hour.
+
+1715
+01:07:32,135 --> 01:07:33,815
+>> So amateur.
+
+1716
+01:07:32,456 --> 01:07:36,776
+>> What about you? What are you are you
+
+1717
+01:07:33,815 --> 01:07:39,015
+going to a concert like you usually do?
+
+1718
+01:07:36,775 --> 01:07:41,615
+>> We can't we canceled our Vegas New
+
+1719
+01:07:39,016 --> 01:07:44,856
+Year's trip that we do every year. It's
+
+1720
+01:07:41,615 --> 01:07:47,335
+like the kids are at an age where like,
+
+1721
+01:07:44,856 --> 01:07:50,016
+you know, one of them wanted to go with
+
+1722
+01:07:47,335 --> 01:07:50,575
+her friends on a trip. We're like, okay,
+
+1723
+01:07:50,016 --> 01:07:52,056
+fine.
+
+1724
+01:07:50,576 --> 01:07:53,815
+>> The last thing they want to do is be
+
+1725
+01:07:52,056 --> 01:07:56,096
+with you on New Year's.
+
+1726
+01:07:53,815 --> 01:07:58,615
+>> The other one wanted to hang with his
+
+1727
+01:07:56,096 --> 01:08:01,295
+friends and they're almost 17. I'm like,
+
+1728
+01:07:58,615 --> 01:08:01,936
+you know what? We get it. We get it.
+
+1729
+01:08:01,295 --> 01:08:02,655
+It's fine.
+
+1730
+01:08:01,936 --> 01:08:04,175
+>> Hit the age.
+
+1731
+01:08:02,655 --> 01:08:06,255
+>> Uh [laughter]
+
+1732
+01:08:04,175 --> 01:08:10,456
+you know, we got like one more we got
+
+1733
+01:08:06,255 --> 01:08:13,855
+like one more year of the kids dictating
+
+1734
+01:08:10,456 --> 01:08:15,336
+what we do and where we are at every
+
+1735
+01:08:13,856 --> 01:08:18,255
+moment
+
+1736
+01:08:15,335 --> 01:08:19,255
+of the year. So like we'll let them do
+
+1737
+01:08:18,255 --> 01:08:21,136
+what they want to do and we're just
+
+1738
+01:08:19,255 --> 01:08:22,775
+we'll just chill. Yeah, we won't be
+
+1739
+01:08:21,136 --> 01:08:23,376
+doing much.
+
+1740
+01:08:22,775 --> 01:08:25,055
+>> It's a good plan.
+
+1741
+01:08:23,376 --> 01:08:26,896
+>> But uh we're going to be doing a number
+
+1742
+01:08:25,055 --> 01:08:29,254
+of shows in January.
+
+1743
+01:08:26,896 --> 01:08:29,255
+[gasps] I
+
+1744
+01:08:29,536 --> 01:08:32,376
+I
+
+1745
+01:08:30,175 --> 01:08:34,136
+Dave, have you been down and out really
+
+1746
+01:08:32,376 --> 01:08:36,215
+as an investor the past few months
+
+1747
+01:08:34,136 --> 01:08:38,296
+because you just can't how do you get
+
+1748
+01:08:36,215 --> 01:08:41,815
+conviction around anything in a world
+
+1749
+01:08:38,296 --> 01:08:45,136
+that's changing every day? And like we
+
+1750
+01:08:41,815 --> 01:08:48,135
+don't know what AI is going to do to any
+
+1751
+01:08:45,136 --> 01:08:49,195
+aspect of the economy 3 to 12 months
+
+1752
+01:08:48,136 --> 01:08:49,796
+from now, right? Like
+
+1753
+01:08:49,194 --> 01:08:52,435
+>> No.
+
+1754
+01:08:49,796 --> 01:08:54,436
+>> It it could wreck a sector, it could
+
+1755
+01:08:52,435 --> 01:08:56,475
+accelerate a sector. Who the [gasps]
+
+1756
+01:08:54,435 --> 01:09:00,355
+hell knows? The smartest people on earth
+
+1757
+01:08:56,475 --> 01:09:01,955
+are debating amongst themselves 24/7
+
+1758
+01:09:00,355 --> 01:09:05,234
+over whether we're even going to be
+
+1759
+01:09:01,956 --> 01:09:06,076
+alive in 6 months, right? Like it's just
+
+1760
+01:09:05,234 --> 01:09:08,076
+how do you invest in a world
+
+1761
+01:09:06,076 --> 01:09:10,234
+>> Yeah, how to put guardrails on, yeah,
+
+1762
+01:09:08,076 --> 01:09:12,836
+keeping us all alive. Yeah.
+
+1763
+01:09:10,234 --> 01:09:15,755
+>> Dude. What do we do? What do we do as
+
+1764
+01:09:12,836 --> 01:09:17,996
+investors when the smartest people on
+
+1765
+01:09:15,755 --> 01:09:20,154
+earth don't even know if we're going to
+
+1766
+01:09:17,996 --> 01:09:20,636
+be alive, if humanity's going to exist
+
+1767
+01:09:20,154 --> 01:09:22,115
+in 20
+
+1768
+01:09:20,636 --> 01:09:23,755
+>> Oh, I'm just I'm just playing it safe.
+
+1769
+01:09:22,115 --> 01:09:25,936
+I'm playing it safe. I'm staying in the
+
+1770
+01:09:23,755 --> 01:09:27,735
+stocks that I like that if world
+
+1771
+01:09:25,936 --> 01:09:29,896
+survives, these stocks will survive.
+
+1772
+01:09:27,735 --> 01:09:31,817
+It's that's it.
+
+1773
+01:09:29,896 --> 01:09:33,577
+>> I agree. I think you have to start with
+
+1774
+01:09:31,817 --> 01:09:35,377
+an assumption that the world's not going
+
+1775
+01:09:33,578 --> 01:09:37,216
+to end. So like as an investor, you have
+
+1776
+01:09:35,377 --> 01:09:39,216
+to start there. And you might be wrong,
+
+1777
+01:09:37,216 --> 01:09:39,896
+but if you're wrong, does it really even
+
+1778
+01:09:39,216 --> 01:09:41,256
+matter, right? So
+
+1779
+01:09:39,896 --> 01:09:43,216
+>> Yeah. yeah, at that point that that's
+
+1780
+01:09:41,256 --> 01:09:44,458
+the one decision that, you know, you you
+
+1781
+01:09:43,216 --> 01:09:46,256
+either assume the world's going to
+
+1782
+01:09:44,457 --> 01:09:47,376
+continue or you have nothing to worry
+
+1783
+01:09:46,256 --> 01:09:47,978
+about.
+
+1784
+01:09:47,377 --> 01:09:50,097
+>> I
+
+1785
+01:09:47,978 --> 01:09:52,498
+I I talked to a guy at the coffee shop
+
+1786
+01:09:50,096 --> 01:09:54,777
+yesterday and we're talking about Amazon
+
+1787
+01:09:52,497 --> 01:09:58,977
+and we're had this conversation like the
+
+1788
+01:09:54,777 --> 01:10:01,737
+world's not going to end. Uh and it will
+
+1789
+01:09:58,978 --> 01:10:04,856
+be disruptive though.
+
+1790
+01:10:01,737 --> 01:10:06,896
+Risk reward, you run all the scenarios.
+
+1791
+01:10:04,856 --> 01:10:10,856
+This is why over half my portfolio is in
+
+1792
+01:10:06,896 --> 01:10:11,296
+Amazon because no company's safe, right?
+
+1793
+01:10:10,856 --> 01:10:12,377
+But if the world
+
+1794
+01:10:11,296 --> 01:10:15,296
+>> Yeah.
+
+1795
+01:10:12,377 --> 01:10:18,297
+>> if the world somehow manages to survive
+
+1796
+01:10:15,296 --> 01:10:18,296
+this,
+
+1797
+01:10:18,337 --> 01:10:25,097
+almost every scenario has Amazon as a
+
+1798
+01:10:22,978 --> 01:10:27,657
+winner in that world. There are some
+
+1799
+01:10:25,096 --> 01:10:30,936
+scenarios where they're not. It can't be
+
+1800
+01:10:27,657 --> 01:10:32,896
+perfect. But the company that has the
+
+1801
+01:10:30,936 --> 01:10:36,497
+most number of scenarios where they are
+
+1802
+01:10:32,896 --> 01:10:38,697
+a true winner in that world that doesn't
+
+1803
+01:10:36,497 --> 01:10:40,936
+implode is Amazon, which is why it's
+
+1804
+01:10:38,697 --> 01:10:43,217
+over half of my portfolio.
+
+1805
+01:10:40,936 --> 01:10:44,336
+It sounds boring as hell, but that's
+
+1806
+01:10:43,216 --> 01:10:45,896
+just the truth.
+
+1807
+01:10:44,337 --> 01:10:48,177
+>> This is I feel like this is the time to
+
+1808
+01:10:45,896 --> 01:10:49,457
+be boring.
+
+1809
+01:10:48,176 --> 01:10:51,616
+And you've got your you got your
+
+1810
+01:10:49,457 --> 01:10:53,317
+autonomous vehicle exposure with Zoox
+
+1811
+01:10:51,617 --> 01:10:55,637
+now.
+
+1812
+01:10:53,317 --> 01:10:57,117
+You're a big you're a big Zoox investor.
+
+1813
+01:10:55,636 --> 01:10:59,237
+>> Dude, the Zoox are all over our
+
+1814
+01:10:57,117 --> 01:11:01,277
+neighborhood, too. I think everyone has
+
+1815
+01:10:59,237 --> 01:11:03,478
+the same exact strategy.
+
+1816
+01:11:01,277 --> 01:11:05,636
+>> Our our zip code is very attractive to
+
+1817
+01:11:03,478 --> 01:11:07,557
+autonomous vehicle testing because we
+
+1818
+01:11:05,636 --> 01:11:09,396
+have we have some traffic scenarios that
+
+1819
+01:11:07,557 --> 01:11:12,518
+are a little bit challenging.
+
+1820
+01:11:09,396 --> 01:11:15,478
+We have, you know, wealthier people
+
+1821
+01:11:12,518 --> 01:11:18,038
+condensed into a small area. Although
+
+1822
+01:11:15,478 --> 01:11:21,596
+the um the what I was I just checked the
+
+1823
+01:11:18,037 --> 01:11:24,116
+uh robo taxi, Tesla's robo taxi service.
+
+1824
+01:11:21,596 --> 01:11:25,557
+It goes all the way past 635 now up to
+
+1825
+01:11:24,117 --> 01:11:27,877
+like Richardson.
+
+1826
+01:11:25,557 --> 01:11:27,957
+>> Oh, dude, that's way outside the bubble,
+
+1827
+01:11:27,877 --> 01:11:28,819
+man.
+
+1828
+01:11:27,957 --> 01:11:30,259
+>> They've expanded. Way outside
+
+1829
+01:11:28,819 --> 01:11:31,539
+>> the bubble. But it started in the
+
+1830
+01:11:30,259 --> 01:11:32,458
+bubble, and everyone starts in the
+
+1831
+01:11:31,538 --> 01:11:34,578
+bubble.
+
+1832
+01:11:32,458 --> 01:11:36,738
+>> We have the Zoox. We have all the new
+
+1833
+01:11:34,578 --> 01:11:38,058
+Waymos. You know, the larger Waymos?
+
+1834
+01:11:36,738 --> 01:11:39,818
+Which by the way,
+
+1835
+01:11:38,059 --> 01:11:40,579
+>> Yeah. The little mini bus?
+
+1836
+01:11:39,819 --> 01:11:44,379
+>> After
+
+1837
+01:11:40,578 --> 01:11:46,698
+after the Cybercab experience, when
+
+1838
+01:11:44,378 --> 01:11:49,418
+you're behind one of those new Waymos
+
+1839
+01:11:46,698 --> 01:11:51,338
+and all the thing all the lidars and the
+
+1840
+01:11:49,418 --> 01:11:54,498
+stuff, it's so
+
+1841
+01:11:51,338 --> 01:11:55,259
+so ridiculous. It's so ridiculous. Now
+
+1842
+01:11:54,498 --> 01:11:57,259
+>> Uh-huh. Yeah.
+
+1843
+01:11:55,259 --> 01:12:01,418
+>> we'll see how it plays out, right? Like
+
+1844
+01:11:57,259 --> 01:12:03,939
+we'll see. But it's so ridiculous.
+
+1845
+01:12:01,418 --> 01:12:05,458
+>> Yeah. And we have we have AV. We also
+
+1846
+01:12:03,939 --> 01:12:06,579
+have like we have all of them like
+
+1847
+01:12:05,458 --> 01:12:07,818
+floating around the neighborhood
+
+1848
+01:12:06,578 --> 01:12:09,738
+constantly.
+
+1849
+01:12:07,819 --> 01:12:11,779
+>> Do you know what I think is actually a
+
+1850
+01:12:09,738 --> 01:12:14,218
+really cool service? I'm surprised it
+
+1851
+01:12:11,779 --> 01:12:17,179
+took them so long. Uh they have it in
+
+1852
+01:12:14,219 --> 01:12:19,658
+Austin. There is a company that does
+
+1853
+01:12:17,179 --> 01:12:21,699
+like 18 passenger vans. I forget what
+
+1854
+01:12:19,658 --> 01:12:23,818
+it's called. And they're in Austin. So
+
+1855
+01:12:21,698 --> 01:12:26,418
+if you're with a large group of people,
+
+1856
+01:12:23,819 --> 01:12:28,659
+18 of you compile into this thing. Well,
+
+1857
+01:12:26,418 --> 01:12:31,259
+Uber quickly picked up on that. And so
+
+1858
+01:12:28,658 --> 01:12:33,778
+Uber has their equivalent, at least in
+
+1859
+01:12:31,259 --> 01:12:35,819
+Austin. They have all of these vans, and
+
+1860
+01:12:33,779 --> 01:12:36,979
+you could fit 18 people in an Uber now
+
+1861
+01:12:35,819 --> 01:12:39,739
+in Austin.
+
+1862
+01:12:36,979 --> 01:12:42,739
+A lot of times I I've been getting an
+
+1863
+01:12:39,738 --> 01:12:45,098
+Uber XL just for myself because it's the
+
+1864
+01:12:42,738 --> 01:12:45,259
+thing that can pick me up the quickest.
+
+1865
+01:12:45,099 --> 01:12:46,899
+>> Yeah.
+
+1866
+01:12:45,259 --> 01:12:49,555
+>> And one of these things shows up, and
+
+1867
+01:12:46,899 --> 01:12:51,878
+it's just me solo in an 18 passenger van
+
+1868
+01:12:49,555 --> 01:12:55,798
+[laughter] in Austin. And it happens all
+
+1869
+01:12:51,878 --> 01:12:58,479
+the time now. But I love that we're
+
+1870
+01:12:55,798 --> 01:13:00,359
+living in a world where and of course
+
+1871
+01:12:58,479 --> 01:13:02,199
+they still have a driver, which now just
+
+1872
+01:13:00,359 --> 01:13:05,319
+seems like a dinosaur thing to have.
+
+1873
+01:13:02,198 --> 01:13:07,518
+>> So yeah, you you I I really do not see
+
+1874
+01:13:05,319 --> 01:13:10,759
+you using the Uber app other than
+
+1875
+01:13:07,519 --> 01:13:12,479
+ordering food, you know, ever again. As
+
+1876
+01:13:10,759 --> 01:13:14,679
+long as you're in an area where where
+
+1877
+01:13:12,479 --> 01:13:17,338
+your your destination is within the
+
+1878
+01:13:14,679 --> 01:13:18,998
+zone, you're going to be using
+
+1879
+01:13:17,338 --> 01:13:21,838
+you're going to be using Cybercab.
+
+1880
+01:13:18,998 --> 01:13:23,878
+>> I will say this. I'm such a last minute
+
+1881
+01:13:21,838 --> 01:13:26,198
+person when I'm trying to get someplace
+
+1882
+01:13:23,878 --> 01:13:28,158
+that every minute matters, and I do have
+
+1883
+01:13:26,198 --> 01:13:30,759
+this preconceived notion in my head that
+
+1884
+01:13:28,158 --> 01:13:33,699
+the driverless, whether it's Waymo or
+
+1885
+01:13:30,759 --> 01:13:36,020
+Uber Zoox, whatever, is going to take
+
+1886
+01:13:33,699 --> 01:13:37,699
+longer because they avoid certain
+
+1887
+01:13:36,020 --> 01:13:39,580
+intersections like or maybe Tesla
+
+1888
+01:13:37,699 --> 01:13:41,939
+doesn't. I don't know. I know I know
+
+1889
+01:13:39,579 --> 01:13:42,140
+Waymo does avoid certain intersections
+
+1890
+01:13:41,939 --> 01:13:43,739
+for
+
+1891
+01:13:42,140 --> 01:13:46,020
+>> Yeah. And I think Tesla used to. It's
+
+1892
+01:13:43,739 --> 01:13:49,579
+it's gotten they they've gotten so much
+
+1893
+01:13:46,020 --> 01:13:53,700
+better. Like even even in the month that
+
+1894
+01:13:49,579 --> 01:13:55,579
+I've had my Model Y, like it used to go
+
+1895
+01:13:53,699 --> 01:13:57,539
+strange ways. Like the navigation was
+
+1896
+01:13:55,579 --> 01:13:58,739
+kind of weird. It it would just take me
+
+1897
+01:13:57,539 --> 01:14:01,060
+ways that I would have never gone
+
+1898
+01:13:58,739 --> 01:14:02,500
+myself. Now it it just goes naturally
+
+1899
+01:14:01,060 --> 01:14:04,580
+the way you would actually want to drive
+
+1900
+01:14:02,500 --> 01:14:07,319
+as a human. And it drives fast. You go
+
+1901
+01:14:04,579 --> 01:14:09,760
+in hurry up mode and it's it's
+
+1902
+01:14:07,319 --> 01:14:11,840
+it is so smooth and so fast. It still it
+
+1903
+01:14:09,760 --> 01:14:15,720
+still stops at stop signs a little
+
+1904
+01:14:11,840 --> 01:14:18,360
+longer than a human would, but I feel
+
+1905
+01:14:15,720 --> 01:14:21,039
+like it makes up for it in the way it
+
+1906
+01:14:18,359 --> 01:14:22,799
+takes off from a stop.
+
+1907
+01:14:21,039 --> 01:14:24,600
+>> I will say this, and it still doesn't
+
+1908
+01:14:22,800 --> 01:14:28,480
+account for the ridiculous price of
+
+1909
+01:14:24,600 --> 01:14:31,920
+Tesla stock, but a pivotal moment for
+
+1910
+01:14:28,479 --> 01:14:35,239
+driverless is going to be where we have
+
+1911
+01:14:31,920 --> 01:14:39,600
+a five passenger-ish
+
+1912
+01:14:35,239 --> 01:14:43,519
+driverless vehicle um that you can
+
+1913
+01:14:39,600 --> 01:14:45,480
+operate like a cybercab privately, okay?
+
+1914
+01:14:43,520 --> 01:14:47,360
+So like we kind of have all the pieces
+
+1915
+01:14:45,479 --> 01:14:49,079
+already. It's just then putting all
+
+1916
+01:14:47,359 --> 01:14:50,599
+those pieces together and the
+
+1917
+01:14:49,079 --> 01:14:53,079
+>> Yeah. Elon's been promising this for the
+
+1918
+01:14:50,600 --> 01:14:54,280
+longest time. Yeah, he's been promising
+
+1919
+01:14:53,079 --> 01:14:57,760
+that you'll be able to put your own
+
+1920
+01:14:54,279 --> 01:14:59,199
+privately owned Model Y into the fleet
+
+1921
+01:14:57,760 --> 01:15:01,680
+on demand.
+
+1922
+01:14:59,199 --> 01:15:05,880
+>> Because then all of a sudden you have
+
+1923
+01:15:01,680 --> 01:15:08,680
+like a family that you can just have the
+
+1924
+01:15:05,880 --> 01:15:10,359
+car working for your family with all
+
+1925
+01:15:08,680 --> 01:15:12,840
+your stuff in it. And if you have young
+
+1926
+01:15:10,359 --> 01:15:15,359
+kids, you know, you have the car seats
+
+1927
+01:15:12,840 --> 01:15:18,440
+in the back. You have the kids stuff and
+
+1928
+01:15:15,359 --> 01:15:20,199
+the toys and with all the stuff the mom
+
+1929
+01:15:18,439 --> 01:15:21,319
+needs to have in the car for whatever
+
+1930
+01:15:20,199 --> 01:15:23,760
+reason.
+
+1931
+01:15:21,319 --> 01:15:25,639
+Uh and then you could have a couple of
+
+1932
+01:15:23,760 --> 01:15:27,880
+those, right? And they're just kind of
+
+1933
+01:15:25,640 --> 01:15:29,960
+like always going around dropping people
+
+1934
+01:15:27,880 --> 01:15:32,079
+off and dropping kids off and you off at
+
+1935
+01:15:29,960 --> 01:15:34,141
+work, taking you shopping. You're
+
+1936
+01:15:32,079 --> 01:15:35,782
+leaving your shopping bags and stuff in
+
+1937
+01:15:34,141 --> 01:15:38,061
+car, you're taking it to the airport
+
+1938
+01:15:35,782 --> 01:15:42,862
+when you go on trips. And all of a
+
+1939
+01:15:38,061 --> 01:15:45,101
+sudden that that is a huge shift in
+
+1940
+01:15:42,862 --> 01:15:47,582
+lifestyle to where you can really start
+
+1941
+01:15:45,101 --> 01:15:49,622
+to say, yeah, we're not driving anymore.
+
+1942
+01:15:47,582 --> 01:15:51,782
+And we're going to own a couple. We're
+
+1943
+01:15:49,622 --> 01:15:53,941
+going to own one of these maybe. And
+
+1944
+01:15:51,782 --> 01:15:55,662
+then maybe we'll so we'll own one
+
+1945
+01:15:53,940 --> 01:15:57,742
+because we need to have the car seats
+
+1946
+01:15:55,662 --> 01:15:57,822
+and the stuff for mom and the kids.
+
+1947
+01:15:57,742 --> 01:16:00,302
+>> Yeah.
+
+1948
+01:15:57,822 --> 01:16:02,020
+>> And then we'll also just leverage the
+
+1949
+01:16:00,301 --> 01:16:02,621
+Cybercab network for the rest of the
+
+1950
+01:16:02,020 --> 01:16:04,261
+stuff. So maybe
+
+1951
+01:16:02,622 --> 01:16:06,021
+>> On demand where when you happen to be
+
+1952
+01:16:04,261 --> 01:16:06,741
+somewhere and you need to go somewhere.
+
+1953
+01:16:06,020 --> 01:16:08,822
+Yeah.
+
+1954
+01:16:06,742 --> 01:16:10,541
+>> Yeah, maybe you own two per household.
+
+1955
+01:16:08,822 --> 01:16:12,622
+Maybe you have a house with four or five
+
+1956
+01:16:10,541 --> 01:16:14,662
+or six people where you own two of these
+
+1957
+01:16:12,622 --> 01:16:16,302
+things and they're just taking you
+
+1958
+01:16:14,662 --> 01:16:17,362
+everywhere.
+
+1959
+01:16:16,301 --> 01:16:21,081
+That's
+
+1960
+01:16:17,362 --> 01:16:23,001
+That's pretty cool. I think there is a I
+
+1961
+01:16:21,082 --> 01:16:25,242
+mean, Dave, are you doing stuff when
+
+1962
+01:16:23,001 --> 01:16:27,122
+you're in your Y? Like are you actually
+
+1963
+01:16:25,242 --> 01:16:27,802
+like working and stuff or are you just
+
+1964
+01:16:27,122 --> 01:16:29,642
+kind of like
+
+1965
+01:16:27,801 --> 01:16:31,601
+>> I mean, I don't really work, but yeah,
+
+1966
+01:16:29,641 --> 01:16:34,400
+I'm scrolling the internet the entire
+
+1967
+01:16:31,601 --> 01:16:36,242
+time. I I'm scrolling the internet the
+
+1968
+01:16:34,400 --> 01:16:38,400
+entire time I'm driving. And I found
+
+1969
+01:16:36,242 --> 01:16:40,082
+that if you hold your phone just like
+
+1970
+01:16:38,400 --> 01:16:42,041
+this,
+
+1971
+01:16:40,082 --> 01:16:44,521
+your eye contact looks like you're
+
+1972
+01:16:42,041 --> 01:16:47,802
+looking ahead enough that the it doesn't
+
+1973
+01:16:44,520 --> 01:16:49,440
+even it doesn't even uh blue flash you
+
+1974
+01:16:47,801 --> 01:16:51,400
+or ding you.
+
+1975
+01:16:49,440 --> 01:16:52,520
+>> I noticed when I was in that cyber
+
+1976
+01:16:51,400 --> 01:16:54,961
+>> Probably shouldn't admit that that's
+
+1977
+01:16:52,520 --> 01:16:57,081
+what I do, but that's what I do.
+
+1978
+01:16:54,961 --> 01:16:58,641
+>> When I was in and by the way, people
+
+1979
+01:16:57,082 --> 01:17:00,262
+gave me crap for putting my legs up on
+
+1980
+01:16:58,641 --> 01:17:01,621
+the dash. Dude, I wasn't driving. That
+
+1981
+01:17:00,261 --> 01:17:03,261
+was when I first got in, I took a
+
+1982
+01:17:01,622 --> 01:17:05,742
+photograph, right? Like I'm not driving
+
+1983
+01:17:03,261 --> 01:17:07,500
+with my legs in the dash. Um or or
+
+1984
+01:17:05,742 --> 01:17:08,421
+allowing it to drive me with my legs on
+
+1985
+01:17:07,501 --> 01:17:09,980
+the dash.
+
+1986
+01:17:08,421 --> 01:17:11,141
+>> It's it's the internet. People are going
+
+1987
+01:17:09,980 --> 01:17:12,221
+to give you a hard time regardless of
+
+1988
+01:17:11,141 --> 01:17:16,061
+what you do.
+
+1989
+01:17:12,221 --> 01:17:16,701
+>> I I know. And and I was I found myself
+
+1990
+01:17:16,061 --> 01:17:18,622
+>> You posted to X.
+
+1991
+01:17:16,702 --> 01:17:20,501
+>> I felt the second I got in, and this is
+
+1992
+01:17:18,622 --> 01:17:22,782
+probably saying terrible things about my
+
+1993
+01:17:20,501 --> 01:17:24,541
+habits, but like I got in, I was on my
+
+1994
+01:17:22,782 --> 01:17:25,782
+phone the whole time. Like I didn't even
+
+1995
+01:17:24,541 --> 01:17:28,181
+look up. Like at some point I was like,
+
+1996
+01:17:25,782 --> 01:17:29,862
+oh, I need to like experience this. Like
+
+1997
+01:17:28,181 --> 01:17:32,301
+look around. Like look around. Like and
+
+1998
+01:17:29,862 --> 01:17:35,143
+that was cool for a few blocks. But I
+
+1999
+01:17:32,301 --> 01:17:37,782
+immediately got in talking on my phone,
+
+2000
+01:17:35,143 --> 01:17:38,262
+texting people, checking text,
+
+2001
+01:17:37,783 --> 01:17:40,863
+>> Yeah.
+
+2002
+01:17:38,262 --> 01:17:43,103
+>> uh whatever.
+
+2003
+01:17:40,863 --> 01:17:45,262
+Like I don't even recall really the
+
+2004
+01:17:43,103 --> 01:17:47,663
+transport piece of it, the fact that I
+
+2005
+01:17:45,262 --> 01:17:50,103
+that it took me from here to here, cuz I
+
+2006
+01:17:47,662 --> 01:17:50,382
+was so in the dark that I was even in a
+
+2007
+01:17:50,103 --> 01:17:51,061
+car.
+
+2008
+01:17:50,382 --> 01:17:54,143
+>> Yep.
+
+2009
+01:17:51,061 --> 01:17:56,943
+>> And that's special, by the way. Like
+
+2010
+01:17:54,143 --> 01:17:59,382
+that's cuz even when you're in an Uber,
+
+2011
+01:17:56,943 --> 01:18:00,863
+you're somehow sometimes acknowledging
+
+2012
+01:17:59,382 --> 01:18:02,943
+the fact that there's a person, should
+
+2013
+01:18:00,863 --> 01:18:03,423
+you talk to them or not? Or like
+
+2014
+01:18:02,943 --> 01:18:05,143
+>> Yeah.
+
+2015
+01:18:03,422 --> 01:18:06,782
+>> you're pissed off about something in the
+
+2016
+01:18:05,143 --> 01:18:08,502
+car, the odor, like it just there's
+
+2017
+01:18:06,783 --> 01:18:12,562
+always something, dude. Like it's nasty.
+
+2018
+01:18:08,502 --> 01:18:14,763
+Like honestly, I have to say, it it
+
+2019
+01:18:12,561 --> 01:18:16,643
+you don't want to go back. And I feel
+
+2020
+01:18:14,762 --> 01:18:18,082
+bad for all these drivers. At least
+
+2021
+01:18:16,643 --> 01:18:20,163
+they'll still be able to deliver stuff
+
+2022
+01:18:18,082 --> 01:18:23,082
+until the robots get here. And then we
+
+2023
+01:18:20,162 --> 01:18:25,922
+have to figure out a solution for all
+
+2024
+01:18:23,082 --> 01:18:27,521
+the people. By the way, Dave, the number
+
+2025
+01:18:25,922 --> 01:18:29,561
+of people that have hit me up, I
+
+2026
+01:18:27,521 --> 01:18:32,082
+actually have so many texts I got to go
+
+2027
+01:18:29,561 --> 01:18:34,603
+through from this week. The number of
+
+2028
+01:18:32,082 --> 01:18:37,682
+people that are hitting me up right now,
+
+2029
+01:18:34,603 --> 01:18:40,082
+um because their kids are looking for
+
+2030
+01:18:37,682 --> 01:18:42,122
+jobs or they're looking for new jobs.
+
+2031
+01:18:40,082 --> 01:18:44,282
+It's scary. It's starting to a little
+
+2032
+01:18:42,122 --> 01:18:47,041
+scary here. We always said there's going
+
+2033
+01:18:44,283 --> 01:18:51,103
+to be this this transitional
+
+2034
+01:18:47,042 --> 01:18:54,863
+period of a few years.
+
+2035
+01:18:51,103 --> 01:18:58,222
+Uh I think we're starting it pretty
+
+2036
+01:18:54,863 --> 01:19:00,182
+soon. Uh and I don't have an answer, but
+
+2037
+01:18:58,222 --> 01:19:01,903
+it's really hard to be a young person
+
+2038
+01:19:00,182 --> 01:19:04,382
+right now if you're not hyper
+
+2039
+01:19:01,903 --> 01:19:06,583
+resourceful enough to do all the things
+
+2040
+01:19:04,382 --> 01:19:09,443
+that we tell you to do with AI to get
+
+2041
+01:19:06,582 --> 01:19:12,782
+yourself networking and engage.
+
+2042
+01:19:09,443 --> 01:19:14,222
+Um if you're not capable of doing that,
+
+2043
+01:19:12,783 --> 01:19:16,983
+you have to be a really independent
+
+2044
+01:19:14,222 --> 01:19:19,103
+person to do that and super ambitious.
+
+2045
+01:19:16,983 --> 01:19:20,703
+If you're not one of those grinders that
+
+2046
+01:19:19,103 --> 01:19:22,863
+can take advantage of this moment in
+
+2047
+01:19:20,703 --> 01:19:25,223
+history,
+
+2048
+01:19:22,863 --> 01:19:26,663
+you're kind of lost. Like dude, it's
+
+2049
+01:19:25,222 --> 01:19:28,903
+hard out there. Do you know how many
+
+2050
+01:19:26,662 --> 01:19:30,662
+kids we have from SMU that all of a
+
+2051
+01:19:28,903 --> 01:19:32,521
+sudden want to work at our restaurant?
+
+2052
+01:19:30,662 --> 01:19:33,001
+That's new. That hasn't happened in a
+
+2053
+01:19:32,521 --> 01:19:33,363
+long time.
+
+2054
+01:19:33,002 --> 01:19:36,522
+>> Yeah.
+
+2055
+01:19:33,363 --> 01:19:38,483
+>> These kids from SMU are from generally
+
+2056
+01:19:36,521 --> 01:19:40,384
+like wealthy families, well-to-do
+
+2057
+01:19:38,483 --> 01:19:42,503
+families. They they a few hundred
+
+2058
+01:19:40,384 --> 01:19:45,344
+thousand dollars on college. They have
+
+2059
+01:19:42,503 --> 01:19:47,463
+these good degrees and they're like,
+
+2060
+01:19:45,344 --> 01:19:50,344
+dude, they legit just want to work at
+
+2061
+01:19:47,463 --> 01:19:52,384
+the restaurant, one of my restaurants.
+
+2062
+01:19:50,344 --> 01:19:52,904
+That's not a good sign at all.
+
+2063
+01:19:52,384 --> 01:19:53,984
+>> No.
+
+2064
+01:19:52,904 --> 01:19:56,344
+>> Like that's not a good sign.
+
+2065
+01:19:53,984 --> 01:19:59,704
+>> No, that's... And that's kind of scary
+
+2066
+01:19:56,344 --> 01:20:01,823
+for the overall, uh, economy and the
+
+2067
+01:19:59,703 --> 01:20:04,703
+consumer economy that we've built, that
+
+2068
+01:20:01,823 --> 01:20:07,183
+there may while there is abundance there
+
+2069
+01:20:04,703 --> 01:20:10,823
+may not be the disposable income from
+
+2070
+01:20:07,184 --> 01:20:12,623
+the, uh, next wave of, of young people,
+
+2071
+01:20:10,823 --> 01:20:14,103
+other than the rotation of old people's
+
+2072
+01:20:12,623 --> 01:20:15,304
+money going to young people, which we
+
+2073
+01:20:14,104 --> 01:20:17,304
+also talk about. So
+
+2074
+01:20:15,304 --> 01:20:18,663
+>> Okay, but but that's big, right? Like
+
+2075
+01:20:17,304 --> 01:20:19,271
+and that's what's funding
+
+2076
+01:20:18,663 --> 01:20:21,184
+>> Yeah.
+
+2077
+01:20:19,271 --> 01:20:22,743
+>> a lot of the stuff, a lot of the
+
+2078
+01:20:21,184 --> 01:20:25,064
+purchases, a lot of the high-end
+
+2079
+01:20:22,743 --> 01:20:27,903
+purchases, a lot of the purchases of
+
+2080
+01:20:25,064 --> 01:20:30,503
+houses and cars and goods and trips and
+
+2081
+01:20:27,904 --> 01:20:34,264
+travel and clothing.
+
+2082
+01:20:30,503 --> 01:20:37,983
+A lot of that is being financed through
+
+2083
+01:20:34,264 --> 01:20:41,184
+inheritance slash just family money
+
+2084
+01:20:37,984 --> 01:20:41,624
+getting informally passed down. Uh
+
+2085
+01:20:41,184 --> 01:20:44,824
+>> Yep.
+
+2086
+01:20:41,623 --> 01:20:46,703
+>> That is $120 trillion is a lot of money,
+
+2087
+01:20:44,823 --> 01:20:50,143
+guys. That's the money that's moving the
+
+2088
+01:20:46,703 --> 01:20:53,863
+next 25 years. So even if no one has a
+
+2089
+01:20:50,144 --> 01:20:56,423
+job, still 100 20 trillion dollars
+
+2090
+01:20:53,863 --> 01:20:58,263
+that's going to get moved around and
+
+2091
+01:20:56,423 --> 01:21:00,024
+shifted. There's the new haves and
+
+2092
+01:20:58,264 --> 01:21:02,144
+have-nots are the people that are
+
+2093
+01:21:00,024 --> 01:21:03,824
+getting a piece of that 120 million
+
+2094
+01:21:02,144 --> 01:21:03,984
+trillion, excuse me.
+
+2095
+01:21:03,823 --> 01:21:07,384
+>> Yep.
+
+2096
+01:21:03,984 --> 01:21:11,463
+>> Right? 120 trillion from their family
+
+2097
+01:21:07,384 --> 01:21:12,583
+and those that are not. And that is
+
+2098
+01:21:11,463 --> 01:21:15,503
+going to be I think the biggest
+
+2099
+01:21:12,583 --> 01:21:17,743
+political debate for the next 20 years
+
+2100
+01:21:15,503 --> 01:21:19,663
+is going to be
+
+2101
+01:21:17,743 --> 01:21:22,043
+the pissed off people that are not
+
+2102
+01:21:19,663 --> 01:21:23,463
+getting that 120 trillion.
+
+2103
+01:21:22,043 --> 01:21:26,184
+There's going to be so much conversation
+
+2104
+01:21:23,463 --> 01:21:30,344
+around that. As there should be, you
+
+2105
+01:21:26,184 --> 01:21:32,264
+know. It's not a great situation for
+
+2106
+01:21:30,344 --> 01:21:32,823
+those have-nots.
+
+2107
+01:21:32,264 --> 01:21:33,423
+So
+
+2108
+01:21:32,823 --> 01:21:35,623
+>> Yep.
+
+2109
+01:21:33,423 --> 01:21:38,543
+>> we got we got stuff to figure out the
+
+2110
+01:21:35,623 --> 01:21:40,384
+next few years. But I do I do know this.
+
+2111
+01:21:38,543 --> 01:21:43,704
+Push forward, I would say push forward
+
+2112
+01:21:40,384 --> 01:21:46,625
+five years. Push forward five years, and
+
+2113
+01:21:43,704 --> 01:21:48,824
+I think we start to see like the growth
+
+2114
+01:21:46,625 --> 01:21:51,185
+of new industry sectors and massive
+
+2115
+01:21:48,824 --> 01:21:53,744
+expansion of existing sectors.
+
+2116
+01:21:51,185 --> 01:21:57,185
+And I think we're going to see such
+
+2117
+01:21:53,744 --> 01:21:59,185
+demand for human jobs that are not
+
+2118
+01:21:57,185 --> 01:22:03,384
+repetitive, that are actually high
+
+2119
+01:21:59,185 --> 01:22:07,104
+quality jobs that anyone who is at all
+
+2120
+01:22:03,385 --> 01:22:09,025
+capable of leveraging tool sets and
+
+2121
+01:22:07,104 --> 01:22:11,665
+being resourceful
+
+2122
+01:22:09,024 --> 01:22:13,104
+for a company is going to have massive
+
+2123
+01:22:11,666 --> 01:22:14,744
+opportunity. So if you're young and
+
+2124
+01:22:13,104 --> 01:22:17,984
+you're pissed off and you're scared as
+
+2125
+01:22:14,744 --> 01:22:19,425
+hell, just wait. Just wait, okay? Just
+
+2126
+01:22:17,984 --> 01:22:21,264
+like I think it's going to be okay.
+
+2127
+01:22:19,425 --> 01:22:22,465
+>> Wait five years because everything's
+
+2128
+01:22:21,265 --> 01:22:24,945
+changing. It's going to be a very
+
+2129
+01:22:22,465 --> 01:22:27,145
+interesting transition.
+
+2130
+01:22:24,944 --> 01:22:29,585
+>> I think Just trust me, guys, you're
+
+2131
+01:22:27,145 --> 01:22:32,245
+going to be okay. You It's going to be
+
+2132
+01:22:29,585 --> 01:22:34,744
+hard before it gets better.
+
+2133
+01:22:32,244 --> 01:22:40,185
+If it makes you feel any better, when I
+
+2134
+01:22:34,744 --> 01:22:42,824
+was in my early to mid 20s, I had less
+
+2135
+01:22:40,185 --> 01:22:46,144
+than hundreds of dollars to my name and
+
+2136
+01:22:42,824 --> 01:22:48,064
+I was about 70,000 in debt and had a car
+
+2137
+01:22:46,145 --> 01:22:51,065
+that did not run.
+
+2138
+01:22:48,064 --> 01:22:53,384
+Uh and essentially
+
+2139
+01:22:51,064 --> 01:22:57,144
+was about to be living on the streets.
+
+2140
+01:22:53,385 --> 01:22:59,666
+So I've been there. We a lot of us have
+
+2141
+01:22:57,145 --> 01:23:02,025
+been there. Dave has never been there.
+
+2142
+01:22:59,666 --> 01:23:02,465
+Like Dave, I I would hang out at Dave's
+
+2143
+01:23:02,024 --> 01:23:04,185
+apartment.
+
+2144
+01:23:02,465 --> 01:23:05,824
+>> When When you were about to be on the
+
+2145
+01:23:04,185 --> 01:23:07,824
+streets, you literally lived in the
+
+2146
+01:23:05,824 --> 01:23:09,505
+building next door to me. So I'm pretty
+
+2147
+01:23:07,824 --> 01:23:11,685
+sure that you're exaggerating a little
+
+2148
+01:23:09,505 --> 01:23:13,605
+bit. Although you you're your furniture
+
+2149
+01:23:11,685 --> 01:23:16,125
+situation was a little different than
+
+2150
+01:23:13,604 --> 01:23:19,524
+mine and your uh lack of a kitchen in
+
+2151
+01:23:16,125 --> 01:23:21,744
+that rat trap apartment you lived in was
+
+2152
+01:23:19,524 --> 01:23:23,604
+uh was different than mine.
+
+2153
+01:23:21,744 --> 01:23:25,845
+>> For For any of y'all that want to know
+
+2154
+01:23:23,604 --> 01:23:28,564
+what that apartment was, it is still
+
+2155
+01:23:25,845 --> 01:23:31,805
+there. It is the building that is on
+
+2156
+01:23:28,564 --> 01:23:32,604
+Veteran Park in Los Angeles in Westwood.
+
+2157
+01:23:31,805 --> 01:23:33,045
+It is
+
+2158
+01:23:32,604 --> 01:23:37,244
+>> Yeah.
+
+2159
+01:23:33,045 --> 01:23:41,204
+>> a nasty, nasty old building and I lived
+
+2160
+01:23:37,244 --> 01:23:42,644
+in the smallest unit in that building.
+
+2161
+01:23:41,204 --> 01:23:42,925
+No kitchen,
+
+2162
+01:23:42,645 --> 01:23:46,867
+>> Yeah.
+
+2163
+01:23:42,925 --> 01:23:50,306
+>> one hot plate, one bathroom sink that
+
+2164
+01:23:46,867 --> 01:23:52,387
+was my kitchen sink with a hot plate.
+
+2165
+01:23:50,306 --> 01:23:53,827
+>> It It barely qualified as an actual
+
+2166
+01:23:52,386 --> 01:23:56,146
+apartment. I'm pretty sure it was just a
+
+2167
+01:23:53,827 --> 01:23:58,266
+leftover room that that you somehow got
+
+2168
+01:23:56,146 --> 01:24:01,827
+them to rent to you.
+
+2169
+01:23:58,266 --> 01:24:04,886
+>> But I could open my window and look
+
+2170
+01:24:01,827 --> 01:24:07,186
+through the alleyway at Dave and
+
+2171
+01:24:04,886 --> 01:24:09,226
+[laughter] my buddy Lynn's luxury
+
+2172
+01:24:07,186 --> 01:24:10,926
+apartment building next door where I
+
+2173
+01:24:09,226 --> 01:24:12,907
+would hang out all the time. And this
+
+2174
+01:24:10,926 --> 01:24:14,866
+this is all by design because if you
+
+2175
+01:24:12,907 --> 01:24:16,146
+can't afford something nice for
+
+2176
+01:24:14,867 --> 01:24:16,306
+yourself,
+
+2177
+01:24:16,146 --> 01:24:19,667
+>> Yeah.
+
+2178
+01:24:16,306 --> 01:24:22,067
+>> get something as close as possible to
+
+2179
+01:24:19,667 --> 01:24:25,267
+friends that can afford nice things so
+
+2180
+01:24:22,067 --> 01:24:27,127
+you can just, you know,
+
+2181
+01:24:25,266 --> 01:24:28,886
+just just use their stuff, which is
+
+2182
+01:24:27,127 --> 01:24:31,487
+>> I'm pretty sure you used our pool way
+
+2183
+01:24:28,886 --> 01:24:33,567
+more than you uh than we did.
+
+2184
+01:24:31,487 --> 01:24:34,966
+>> Dude, you had the nicest sofa. Remember
+
+2185
+01:24:33,567 --> 01:24:36,287
+that sofa, dude? [laughter]
+
+2186
+01:24:34,966 --> 01:24:38,527
+It was just like, I just want to go sit
+
+2187
+01:24:36,287 --> 01:24:39,606
+on Dave's sofa and just be in a nice
+
+2188
+01:24:38,527 --> 01:24:41,287
+place.
+
+2189
+01:24:39,606 --> 01:24:42,726
+Like
+
+2190
+01:24:41,287 --> 01:24:44,287
+the best. [laughter]
+
+2191
+01:24:42,726 --> 01:24:47,806
+>> All right. Well, that that little walk
+
+2192
+01:24:44,287 --> 01:24:49,726
+down memory lane uh I think brings this
+
+2193
+01:24:47,806 --> 01:24:52,166
+episode to a close.
+
+2194
+01:24:49,726 --> 01:24:53,966
+>> Yeah. All right, dude. But it's it it
+
+2195
+01:24:52,167 --> 01:24:55,807
+it's New Year, man. So I'm always going
+
+2196
+01:24:53,966 --> 01:24:57,926
+to be a little nostalgic around the New
+
+2197
+01:24:55,806 --> 01:24:59,606
+Year. Uh so Dave, I won't see you back
+
+2198
+01:24:57,926 --> 01:25:00,646
+in Dallas for the New Year, but I'll see
+
+2199
+01:24:59,606 --> 01:25:02,127
+you shortly after I
+
+2200
+01:25:00,646 --> 01:25:03,567
+>> No, I'll be back. Yeah, I'll be back
+
+2201
+01:25:02,127 --> 01:25:05,727
+shortly after.
+
+2202
+01:25:03,567 --> 01:25:09,407
+>> Okay. Guys, we have some good episodes
+
+2203
+01:25:05,726 --> 01:25:11,947
+cooking for January. So stick with us.
+
+2204
+01:25:09,407 --> 01:25:15,027
+It's been a weird year.
+
+2205
+01:25:11,947 --> 01:25:18,266
+Uh we survived. [laughter] It hasn't
+
+2206
+01:25:15,027 --> 01:25:20,466
+been the greatest last six months, but
+
+2207
+01:25:18,266 --> 01:25:22,666
+we if you survived it, just know we're
+
+2208
+01:25:20,466 --> 01:25:25,626
+in this together, okay? We're all in
+
+2209
+01:25:22,667 --> 01:25:28,227
+this together. And
+
+2210
+01:25:25,627 --> 01:25:30,587
+I I think 27's going to be better,
+
+2211
+01:25:28,226 --> 01:25:32,787
+right? Like we put in our time. Like the
+
+2212
+01:25:30,587 --> 01:25:33,947
+sentiment has been crappy the last few
+
+2213
+01:25:32,787 --> 01:25:36,587
+months.
+
+2214
+01:25:33,947 --> 01:25:40,498
+Until they start taking down the banks
+
+2215
+01:25:36,587 --> 01:25:42,587
+and all that stuff happens.
+
+2216
+01:25:40,498 --> 01:25:45,586
+[laughter] Okay. I don't know.
+
+2217
+01:25:42,587 --> 01:25:47,588
+>> Either we have a big rebound in 27 or
+
+2218
+01:25:45,587 --> 01:25:49,628
+banks get deleted. So there that's
+
+2219
+01:25:47,587 --> 01:25:52,027
+something we have to look forward to.
+
+2220
+01:25:49,627 --> 01:25:54,748
+>> Dude, stay positive. Just get enough
+
+2221
+01:25:52,028 --> 01:25:57,148
+positive vibes going that [gasps] the
+
+2222
+01:25:54,748 --> 01:25:59,389
+hacks don't happen in 27. Let let
+
+2223
+01:25:57,148 --> 01:26:01,668
+humanity give us one more year to enjoy
+
+2224
+01:25:59,389 --> 01:26:03,627
+life, okay?
+
+2225
+01:26:01,667 --> 01:26:05,707
+>> That seems like a good way to ring in
+
+2226
+01:26:03,627 --> 01:26:07,268
+the new year. Thanks for watching. We're
+
+2227
+01:26:05,707 --> 01:26:08,647
+Dumb Money. We'll see you next We'll see
+
+2228
+01:26:07,269 --> 01:26:11,708
+you next year.
+
+2229
+01:26:08,648 --> 01:26:11,708
+>> Hopefully. Hopefully.
+
+2230
+01:26:12,594 --> 01:26:14,614
+[music]
+
+2231
+01:26:19,798 --> 01:26:21,819
+[music]

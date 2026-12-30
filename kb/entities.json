@@ -106,6 +106,7 @@
   "applied-optoelectronics": {"name": "Applied Optoelectronics", "ticker": "AAOI", "kind": "company", "aliases": ["applied optoelectronics (aaoi)", "applied optoelectronics (aoi)"], "heard": ["aoi"]},
   "applovin": {"name": "AppLovin", "ticker": "APP", "kind": "company", "aliases": ["applovin (app)"]},
   "applyboard": {"name": "Applyboard", "ticker": null, "kind": "company", "aliases": []},
+  "apptronik": {"name": "Apptronik", "ticker": null, "kind": "company", "aliases": [], "heard": ["aptronic"]},
   "aragon": {"name": "Aragon", "ticker": null, "kind": "company", "aliases": []},
   "arbitrum": {"name": "Arbitrum", "ticker": "ARB", "kind": "crypto", "aliases": ["arbitrum (arb)"]},
   "arc-analyst": {"name": "ARC analyst", "ticker": null, "kind": "person", "aliases": []},
