@@ -2,6 +2,96 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "jordi-visser_2026-12-30_the-bitcoin-models-and-the-cross-asset-risk-monitor.html",
+   "title": "The Bitcoin Models and the Cross-Asset Risk Monitor",
+   "channel": "Jordi Visser",
+   "date": "2026-12-30",
+   "speakers": "Jordi Visser",
+   "thread_line": "5 threads · Bitcoin trading models built with AI · crypto bull market · bank hacks and trust · self-custody and speed of money · liquidity vs M2",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "crypto",
+    "finance",
+    "macro-rates",
+    "policy"
+   ],
+   "entities": [
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "ethereum",
+     "ticker": "ETH",
+     "display": "Ethereum",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "solana",
+     "ticker": "SOL",
+     "display": "Solana",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "near",
+     "ticker": "NEAR",
+     "display": "Near",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "zcash",
+     "ticker": "ZEC",
+     "display": "Zcash",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "jpmorgan",
+     "ticker": "JPM",
+     "display": "JPMorgan",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "coinbase",
+     "ticker": "COIN",
+     "display": "Coinbase",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "binance",
+     "ticker": null,
+     "display": "Binance",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "my-first-million_2026-12-30_the-2026-milly-awards-best-and-worst-of-the-year.html",
    "title": "The 2026 Milly Awards: Best and worst of the year",
    "channel": "My First Million",

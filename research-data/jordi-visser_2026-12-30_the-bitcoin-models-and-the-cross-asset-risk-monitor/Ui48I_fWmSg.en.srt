@@ -1,0 +1,3027 @@
+1
+00:00:00,654 --> 00:00:07,698
+[sighs] not the last video
+
+2
+00:00:04,459 --> 00:00:09,899
+of the year. Um I wasn't planning on on
+
+3
+00:00:07,698 --> 00:00:13,754
+doing well, I was planning on doing this
+
+4
+00:00:09,898 --> 00:00:16,419
+video uh just for the subscribers, but
+
+5
+00:00:13,755 --> 00:00:18,500
+[gasps] because of how topical right now
+
+6
+00:00:16,420 --> 00:00:21,600
+and how much of an outreach I received
+
+7
+00:00:18,500 --> 00:00:24,818
+from people um on both sides.
+
+8
+00:00:21,600 --> 00:00:28,579
+Let's say uh people that are deep in the
+
+9
+00:00:24,818 --> 00:00:32,219
+weeds of crypto and Bitcoin, but also uh
+
+10
+00:00:28,579 --> 00:00:36,219
+a lot of outreach from uh people on Wall
+
+11
+00:00:32,219 --> 00:00:38,658
+Street and also uh friends and family
+
+12
+00:00:36,219 --> 00:00:41,519
+members who seem to be a little
+
+13
+00:00:38,658 --> 00:00:43,439
+concerned with uh the banking system.
+
+14
+00:00:41,520 --> 00:00:46,478
+So,
+
+15
+00:00:43,439 --> 00:00:48,240
+the title of this is "How I built and
+
+16
+00:00:46,478 --> 00:00:49,439
+tested Bitcoin signals," and I talked
+
+17
+00:00:48,240 --> 00:00:51,079
+about the fact that I was going to go
+
+18
+00:00:49,439 --> 00:00:54,158
+through this with the cross asset risk
+
+19
+00:00:51,079 --> 00:00:55,638
+monitor. But because of where we are on
+
+20
+00:00:54,158 --> 00:00:57,560
+the banking side, and because there's an
+
+21
+00:00:55,639 --> 00:00:59,359
+element of education that comes with
+
+22
+00:00:57,560 --> 00:01:03,319
+people to try and understand Bitcoin
+
+23
+00:00:59,359 --> 00:01:05,719
+since very, very few people understand
+
+24
+00:01:03,319 --> 00:01:07,079
+Bitcoin, but then also the crypto
+
+25
+00:01:05,719 --> 00:01:10,359
+ecosystem.
+
+26
+00:01:07,079 --> 00:01:12,959
+I wanted to just do this uh for everyone
+
+27
+00:01:10,359 --> 00:01:15,400
+so that everyone could again, maybe
+
+28
+00:01:12,959 --> 00:01:17,278
+learn something. Uh there's really two
+
+29
+00:01:15,400 --> 00:01:20,599
+parts to this. The very beginning, I'm
+
+30
+00:01:17,278 --> 00:01:23,039
+just going to lay out a a slide that I
+
+31
+00:01:20,599 --> 00:01:25,239
+did in the video from Sunday to just
+
+32
+00:01:23,040 --> 00:01:28,000
+give people an understanding of how I
+
+33
+00:01:25,239 --> 00:01:30,800
+see the difference of the financial
+
+34
+00:01:28,000 --> 00:01:33,400
+system versus Bitcoin, because many,
+
+35
+00:01:30,799 --> 00:01:37,278
+many professionals on Wall Street are
+
+36
+00:01:33,400 --> 00:01:40,359
+trying to convince me that the financial
+
+37
+00:01:37,278 --> 00:01:43,439
+system, almost because of how slow it
+
+38
+00:01:40,359 --> 00:01:44,418
+is, is safer than what is happening in
+
+39
+00:01:43,439 --> 00:01:46,378
+crypto.
+
+40
+00:01:44,418 --> 00:01:47,859
+And they keep pointing to the incidents
+
+41
+00:01:46,379 --> 00:01:50,819
+that happened at Binance and the
+
+42
+00:01:47,859 --> 00:01:52,698
+incidents uh that happened at Coinbase.
+
+43
+00:01:50,819 --> 00:01:54,698
+So I just want to make sure that people
+
+44
+00:01:52,698 --> 00:01:57,418
+realize going into this, you have to
+
+45
+00:01:54,698 --> 00:02:01,292
+understand the difference between
+
+46
+00:01:57,418 --> 00:02:04,971
+uh Bitcoin, cryptocurrencies tokens
+
+47
+00:02:01,292 --> 00:02:07,332
+versus applications, meaning the
+
+48
+00:02:04,971 --> 00:02:09,412
+difference between let's say JPMorgan
+
+49
+00:02:07,331 --> 00:02:11,651
+and Coinbase is very different than
+
+50
+00:02:09,412 --> 00:02:12,412
+JPMorgan and Bitcoin or Coinbase and
+
+51
+00:02:11,651 --> 00:02:13,731
+Bitcoin.
+
+52
+00:02:12,412 --> 00:02:15,772
+I'm not going to go through all of that
+
+53
+00:02:13,731 --> 00:02:20,012
+today, but I think if you're getting
+
+54
+00:02:15,771 --> 00:02:23,391
+stuck on, oh, Coinbase was hacked, that
+
+55
+00:02:20,012 --> 00:02:25,572
+means crypto is not as safe as JPMorgan.
+
+56
+00:02:23,391 --> 00:02:27,211
+That's not the case. They're all moving
+
+57
+00:02:25,572 --> 00:02:29,211
+to having stable coins. They're all
+
+58
+00:02:27,211 --> 00:02:32,572
+moving to have things. You have to think
+
+59
+00:02:29,211 --> 00:02:35,891
+about the speed associated with Bitcoin
+
+60
+00:02:32,572 --> 00:02:37,731
+or any tokens. They can move quickly and
+
+61
+00:02:35,891 --> 00:02:40,731
+part of the reason that the financial
+
+62
+00:02:37,731 --> 00:02:43,852
+system is a little safer in that regard
+
+63
+00:02:40,731 --> 00:02:45,731
+is because you can't move money fast.
+
+64
+00:02:43,852 --> 00:02:48,532
+And that is part of the issue, which
+
+65
+00:02:45,731 --> 00:02:50,771
+I'll go through. So part one is just to
+
+66
+00:02:48,532 --> 00:02:53,731
+expand a little bit. And then part two
+
+67
+00:02:50,771 --> 00:02:55,491
+is really an AI lesson. It's an
+
+68
+00:02:53,731 --> 00:02:57,972
+understanding of liquidity based on the
+
+69
+00:02:55,491 --> 00:02:59,411
+cross asset risk monitor. I've had many,
+
+70
+00:02:57,972 --> 00:03:01,332
+many people reach out wanting to
+
+71
+00:02:59,412 --> 00:03:03,652
+understand more about it. And like I
+
+72
+00:03:01,331 --> 00:03:06,012
+said last week, it's a liquidity measure
+
+73
+00:03:03,651 --> 00:03:08,691
+for me. There's been a mistake, I think
+
+74
+00:03:06,012 --> 00:03:10,412
+over the time that with QE, with money
+
+75
+00:03:08,692 --> 00:03:13,252
+supply, that people assume that you just
+
+76
+00:03:10,412 --> 00:03:15,212
+pump money in and assets go higher,
+
+77
+00:03:13,252 --> 00:03:16,731
+which is not the case because most
+
+78
+00:03:15,211 --> 00:03:18,411
+assets around the world did not go
+
+79
+00:03:16,731 --> 00:03:20,171
+higher and they were having money supply
+
+80
+00:03:18,412 --> 00:03:21,372
+grow as well. Just go to China where
+
+81
+00:03:20,171 --> 00:03:22,811
+their money supply has been growing
+
+82
+00:03:21,372 --> 00:03:26,452
+rapidly and their stock market has done
+
+83
+00:03:22,812 --> 00:03:28,372
+nothing. So it comes down to investor
+
+84
+00:03:26,451 --> 00:03:30,972
+taking risk and that's part of it. If
+
+85
+00:03:28,372 --> 00:03:32,292
+investors don't take risk, the money
+
+86
+00:03:30,972 --> 00:03:33,352
+that's going into the system does
+
+87
+00:03:32,292 --> 00:03:35,231
+nothing. That's what the Great
+
+88
+00:03:33,352 --> 00:03:38,192
+Depression was all about. That's why we
+
+89
+00:03:35,231 --> 00:03:39,831
+started having new gauges of sentiment
+
+90
+00:03:38,192 --> 00:03:41,352
+put in like consumer confidence,
+
+91
+00:03:39,831 --> 00:03:43,151
+University of Michigan consumer
+
+92
+00:03:41,352 --> 00:03:44,712
+confidence. If you guys go look at when
+
+93
+00:03:43,151 --> 00:03:47,271
+the history of those is from when they
+
+94
+00:03:44,711 --> 00:03:50,512
+were created, they were created to try
+
+95
+00:03:47,271 --> 00:03:51,591
+and find why the economy was in a
+
+96
+00:03:50,512 --> 00:03:54,431
+depression.
+
+97
+00:03:51,592 --> 00:03:56,152
+The literal definition of a depression,
+
+98
+00:03:54,431 --> 00:03:57,551
+meaning people had no hope for the
+
+99
+00:03:56,151 --> 00:03:59,871
+future, so they weren't taking any
+
+100
+00:03:57,551 --> 00:04:02,733
+risks. So at the end of the day, the
+
+101
+00:03:59,872 --> 00:04:04,694
+cross asset risk monitor is across all
+
+102
+00:04:02,734 --> 00:04:06,774
+assets including correlation,
+
+103
+00:04:04,693 --> 00:04:08,733
+dispersion, factors, breath. You guys
+
+104
+00:04:06,774 --> 00:04:11,854
+have seen it by now. And what it's meant
+
+105
+00:04:08,734 --> 00:04:13,694
+to represent is investor expectations on
+
+106
+00:04:11,854 --> 00:04:17,093
+liquidity. Do I think things are going
+
+107
+00:04:13,693 --> 00:04:19,613
+to get worse? Do I think it's going to
+
+108
+00:04:17,093 --> 00:04:22,213
+get better? And so this year has been
+
+109
+00:04:19,613 --> 00:04:25,493
+about investors not being comfortable
+
+110
+00:04:22,213 --> 00:04:27,454
+beginning in around June uh and just
+
+111
+00:04:25,494 --> 00:04:29,854
+feeling like liquidity was being drained
+
+112
+00:04:27,454 --> 00:04:31,973
+on top of what the Fed is doing and on
+
+113
+00:04:29,853 --> 00:04:34,413
+top of the uncertainty AI is. Those two
+
+114
+00:04:31,973 --> 00:04:35,694
+components have been the major factors.
+
+115
+00:04:34,413 --> 00:04:38,053
+So I'm going to go through the cross
+
+116
+00:04:35,694 --> 00:04:40,934
+asset risk model from a liquidity basis
+
+117
+00:04:38,053 --> 00:04:43,693
+and I'm going to tie that into using AI
+
+118
+00:04:40,934 --> 00:04:45,374
+to back test models for Bitcoin, things
+
+119
+00:04:43,694 --> 00:04:46,894
+that I will be showing all of this stuff
+
+120
+00:04:45,374 --> 00:04:47,713
+for the subscribers that are watching
+
+121
+00:04:46,894 --> 00:04:50,353
+this.
+
+122
+00:04:47,713 --> 00:04:53,153
+Um if you're a subscriber, you will get
+
+123
+00:04:50,353 --> 00:04:54,633
+access to these things. So I just want
+
+124
+00:04:53,153 --> 00:04:57,153
+to highlight this before because there's
+
+125
+00:04:54,634 --> 00:04:59,713
+a lot of people watching that don't. Uh
+
+126
+00:04:57,153 --> 00:05:01,314
+so again, just like every day, I'm doing
+
+127
+00:04:59,713 --> 00:05:03,274
+this for information and for
+
+128
+00:05:01,314 --> 00:05:05,794
+educational. The fact that I'm doing
+
+129
+00:05:03,274 --> 00:05:08,434
+another video before the end of the year
+
+130
+00:05:05,793 --> 00:05:11,233
+uh is the fact that I'm here. I have
+
+131
+00:05:08,434 --> 00:05:13,154
+time to do this stuff and like I said, I
+
+132
+00:05:11,233 --> 00:05:14,193
+like building stuff during these two
+
+133
+00:05:13,153 --> 00:05:16,634
+weeks.
+
+134
+00:05:14,194 --> 00:05:18,954
+Um so I put a chart up that kind of look
+
+135
+00:05:16,634 --> 00:05:21,153
+like this. I added something in because
+
+136
+00:05:18,954 --> 00:05:23,634
+of the comment that people made that
+
+137
+00:05:21,153 --> 00:05:25,254
+this system is safer because of what
+
+138
+00:05:23,634 --> 00:05:27,854
+happened with Coinbase. And I just want
+
+139
+00:05:25,254 --> 00:05:29,774
+to make sure you understand
+
+140
+00:05:27,853 --> 00:05:32,454
+this here
+
+141
+00:05:29,774 --> 00:05:34,934
+and this, these are still
+
+142
+00:05:32,454 --> 00:05:36,814
+the same as this. See this bank? So the
+
+143
+00:05:34,934 --> 00:05:38,934
+vision that I have is that the banks are
+
+144
+00:05:36,814 --> 00:05:40,934
+here, but there's one vault.
+
+145
+00:05:38,934 --> 00:05:44,094
+This, in my opinion, cannot work. There
+
+146
+00:05:40,934 --> 00:05:45,974
+is no chance that this can work.
+
+147
+00:05:44,093 --> 00:05:48,413
+Eventually, this will just break and
+
+148
+00:05:45,973 --> 00:05:49,933
+succumb to the pressure of AI. You can
+
+149
+00:05:48,413 --> 00:05:53,014
+doubt it, you can go through it, but
+
+150
+00:05:49,934 --> 00:05:55,334
+there is no way when leverage is so big
+
+151
+00:05:53,014 --> 00:05:58,334
+inside this, like I showed, in the US
+
+152
+00:05:55,334 --> 00:06:00,334
+alone, 200 trillion dollars of assets
+
+153
+00:05:58,334 --> 00:06:02,413
+versus 20 trillion of deposits, it's all
+
+154
+00:06:00,334 --> 00:06:04,173
+based on trust. And if all of a sudden
+
+155
+00:06:02,413 --> 00:06:06,974
+people lose trust in this and they start
+
+156
+00:06:04,173 --> 00:06:09,054
+moving money into their under their
+
+157
+00:06:06,975 --> 00:06:11,215
+mattress or into money market funds or
+
+158
+00:06:09,055 --> 00:06:13,495
+places where leverage can happen, you
+
+159
+00:06:11,214 --> 00:06:15,774
+are deleveraging the economy slowly.
+
+160
+00:06:13,495 --> 00:06:17,935
+That's what happens during recessions
+
+161
+00:06:15,774 --> 00:06:19,935
+and that's when historically the Fed has
+
+162
+00:06:17,935 --> 00:06:21,535
+had to come to the rescue. So if trust
+
+163
+00:06:19,935 --> 00:06:23,415
+is broken here, which I believe it will
+
+164
+00:06:21,535 --> 00:06:25,295
+just continue to be broken here day by
+
+165
+00:06:23,415 --> 00:06:26,495
+day, there's been more. I won't go
+
+166
+00:06:25,295 --> 00:06:28,175
+through this now. I'll go through it
+
+167
+00:06:26,495 --> 00:06:29,935
+over the weekend, but the hackings
+
+168
+00:06:28,175 --> 00:06:32,055
+around the world continue in the banking
+
+169
+00:06:29,935 --> 00:06:34,095
+system and it's through glitches in
+
+170
+00:06:32,055 --> 00:06:36,694
+software through banks itself. Data has
+
+171
+00:06:34,095 --> 00:06:38,815
+been taken from millions of customers
+
+172
+00:06:36,694 --> 00:06:41,175
+around the globe. And so I don't see
+
+173
+00:06:38,814 --> 00:06:43,295
+this problem stopping because they can't
+
+174
+00:06:41,175 --> 00:06:45,095
+stop the interconnectedness and the
+
+175
+00:06:43,295 --> 00:06:47,035
+amount of softwares and how connected
+
+176
+00:06:45,095 --> 00:06:48,795
+that all is. So eventually they're going
+
+177
+00:06:47,035 --> 00:06:50,875
+to have to go to a different system. Is
+
+178
+00:06:48,795 --> 00:06:53,035
+this system going to be 100% safe? Of
+
+179
+00:06:50,875 --> 00:06:55,115
+course not. Nothing will be 100% safe
+
+180
+00:06:53,035 --> 00:06:57,275
+ever. But
+
+181
+00:06:55,115 --> 00:07:00,194
+you can certainly reduce risk
+
+182
+00:06:57,274 --> 00:07:03,074
+significantly through having to only
+
+183
+00:07:00,194 --> 00:07:04,154
+upgrade this once and then each of these
+
+184
+00:07:03,074 --> 00:07:05,754
+once. So I think there'll be
+
+185
+00:07:04,154 --> 00:07:07,875
+consolidation. There won't be as many
+
+186
+00:07:05,754 --> 00:07:09,954
+banks, but if all of them are in here,
+
+187
+00:07:07,875 --> 00:07:11,834
+then you don't have the domino effect of
+
+188
+00:07:09,954 --> 00:07:13,115
+this one is hacked, so that one gets
+
+189
+00:07:11,834 --> 00:07:15,314
+hacked, that one gets hacked, that one
+
+190
+00:07:13,115 --> 00:07:18,035
+gets hacked. In this one, once this one
+
+191
+00:07:15,314 --> 00:07:19,555
+gets hit, in a lot of cases, all of them
+
+192
+00:07:18,035 --> 00:07:22,075
+can get hit if they're using the same
+
+193
+00:07:19,555 --> 00:07:23,954
+software provider. But more importantly,
+
+194
+00:07:22,074 --> 00:07:26,134
+the leverage and the dominoes can start
+
+195
+00:07:23,954 --> 00:07:28,454
+to filter through. So one global ledger
+
+196
+00:07:26,134 --> 00:07:31,495
+is still what I believe. Now, let's
+
+197
+00:07:28,454 --> 00:07:34,375
+assume you had $50,000 in a bank. One
+
+198
+00:07:31,495 --> 00:07:36,175
+bank. If the bank fails, you lose it.
+
+199
+00:07:34,375 --> 00:07:37,855
+You got FDIC, great. If there's a
+
+200
+00:07:36,175 --> 00:07:39,655
+hacking risk and it goes through, we
+
+201
+00:07:37,855 --> 00:07:41,975
+don't know what happens if AI agents
+
+202
+00:07:39,654 --> 00:07:44,614
+hack that. Now, let's assume you wanted
+
+203
+00:07:41,975 --> 00:07:46,335
+to protect $50,000 a different way. This
+
+204
+00:07:44,615 --> 00:07:48,134
+is where you have to start to understand
+
+205
+00:07:46,334 --> 00:07:50,174
+the variety of ways that you can have
+
+206
+00:07:48,134 --> 00:07:53,615
+your money. So you can still have it at
+
+207
+00:07:50,175 --> 00:07:55,375
+your JPMorgan bank app connected here.
+
+208
+00:07:53,615 --> 00:07:57,254
+You can have it at a multi-sig wallet.
+
+209
+00:07:55,375 --> 00:07:59,735
+You can have some in a cold storage,
+
+210
+00:07:57,254 --> 00:08:01,375
+25,000. This will be the safest place.
+
+211
+00:07:59,735 --> 00:08:04,375
+Spending wallet where you're using it on
+
+212
+00:08:01,375 --> 00:08:07,214
+your iPhone. Whatever it is here, you
+
+213
+00:08:04,375 --> 00:08:09,497
+can have multiple keys, one wallet
+
+214
+00:08:07,214 --> 00:08:11,176
+broken up to 15,000. So think of that as
+
+215
+00:08:09,497 --> 00:08:14,456
+like multiple banks, but with multiple
+
+216
+00:08:11,177 --> 00:08:16,817
+different identifications or keys. All
+
+217
+00:08:14,456 --> 00:08:18,257
+of these are going to be split the same
+
+218
+00:08:16,817 --> 00:08:21,977
+way that during the great financial
+
+219
+00:08:18,257 --> 00:08:24,297
+crisis, if you had more than $250,000 in
+
+220
+00:08:21,976 --> 00:08:27,456
+a bank, you probably moved it to 10
+
+221
+00:08:24,297 --> 00:08:29,017
+banks to get the FDIC insurance for the
+
+222
+00:08:27,456 --> 00:08:31,296
+two and a half million dollars broken up
+
+223
+00:08:29,016 --> 00:08:34,937
+by 10 banks of 250,000.
+
+224
+00:08:31,297 --> 00:08:37,856
+So just think this is electronic, this
+
+225
+00:08:34,937 --> 00:08:40,017
+is digital, and most importantly
+
+226
+00:08:37,856 --> 00:08:41,177
+is the speed. This is something people
+
+227
+00:08:40,017 --> 00:08:43,097
+don't talk about, and I want to make
+
+228
+00:08:41,177 --> 00:08:44,937
+sure in particular, people that are
+
+229
+00:08:43,096 --> 00:08:46,456
+specializing in banks on Wall Street
+
+230
+00:08:44,937 --> 00:08:49,537
+understand.
+
+231
+00:08:46,456 --> 00:08:52,736
+Speed of money is a defense, and that is
+
+232
+00:08:49,537 --> 00:08:55,096
+the thing. Speed of adaptation of
+
+233
+00:08:52,736 --> 00:08:58,536
+quantum resistance or anything you want,
+
+234
+00:08:55,096 --> 00:09:00,537
+the ability of patching things quickly
+
+235
+00:08:58,537 --> 00:09:02,297
+if there's an issue. And this is where
+
+236
+00:09:00,537 --> 00:09:04,096
+again, if it's interconnected, you may
+
+237
+00:09:02,297 --> 00:09:06,096
+not know what's going on. So there's two
+
+238
+00:09:04,096 --> 00:09:09,576
+things I wanted to to make sure came
+
+239
+00:09:06,096 --> 00:09:11,256
+across. One of them is that the reason
+
+240
+00:09:09,576 --> 00:09:12,697
+that this is important for tokenized
+
+241
+00:09:11,256 --> 00:09:16,816
+stocks, right now, if you want to
+
+242
+00:09:12,697 --> 00:09:18,336
+transfer stock into a coffee, you can't
+
+243
+00:09:16,817 --> 00:09:19,897
+do it.
+
+244
+00:09:18,336 --> 00:09:22,456
+All of these, this is how long they'll
+
+245
+00:09:19,897 --> 00:09:24,497
+take from cold storage as little as 5 to
+
+246
+00:09:22,456 --> 00:09:28,057
+10 seconds, you can have your money to
+
+247
+00:09:24,496 --> 00:09:30,296
+be able to spend it at a coffee shop.
+
+248
+00:09:28,057 --> 00:09:32,417
+With a two-tier multi-sig wallet, it
+
+249
+00:09:30,297 --> 00:09:34,777
+could take 15 to 30 seconds. Now again,
+
+250
+00:09:32,417 --> 00:09:36,456
+this assumes that you're near a
+
+251
+00:09:34,777 --> 00:09:38,097
+computer, all types of different things.
+
+252
+00:09:36,456 --> 00:09:40,537
+I understand that. If it's in your
+
+253
+00:09:38,096 --> 00:09:42,697
+spending wallet, less than a second. And
+
+254
+00:09:40,537 --> 00:09:45,216
+if it's in a bank, one to two seconds.
+
+255
+00:09:42,697 --> 00:09:47,616
+But you can take tokenized assets, and
+
+256
+00:09:45,216 --> 00:09:49,697
+again, long term and stocks, turn them
+
+257
+00:09:47,616 --> 00:09:54,096
+into instant liquidity. So you're
+
+258
+00:09:49,697 --> 00:09:56,096
+turning the assets into cash and then
+
+259
+00:09:54,096 --> 00:09:58,736
+you're spending them just like anything
+
+260
+00:09:56,096 --> 00:10:01,976
+else. So defense in action, why the
+
+261
+00:09:58,736 --> 00:10:04,776
+speed of money defends
+
+262
+00:10:01,976 --> 00:10:06,656
+cold storage, 100% untouchable. So this
+
+263
+00:10:04,777 --> 00:10:08,857
+is why I said, think of this as
+
+264
+00:10:06,657 --> 00:10:11,098
+literally money under your mattress, or
+
+265
+00:10:08,856 --> 00:10:13,337
+in this case, a thumbnail your mattress.
+
+266
+00:10:11,097 --> 00:10:15,937
+Uh thumbnail is just easier to hopefully
+
+267
+00:10:13,337 --> 00:10:17,217
+hide, easier to lose as well. Uh then
+
+268
+00:10:15,937 --> 00:10:19,778
+you can go through on all these
+
+269
+00:10:17,217 --> 00:10:22,217
+different cases. In legacy banking,
+
+270
+00:10:19,778 --> 00:10:24,577
+contagion spreads instantly. On-chain in
+
+271
+00:10:22,217 --> 00:10:27,017
+on-chain speed isolates the risk and
+
+272
+00:10:24,577 --> 00:10:29,857
+bricks remote software exploits. So, by
+
+273
+00:10:27,018 --> 00:10:31,577
+having it in different safety places,
+
+274
+00:10:29,857 --> 00:10:33,937
+and this is what I envision happening,
+
+275
+00:10:31,577 --> 00:10:35,778
+but also having the speed to move things
+
+276
+00:10:33,937 --> 00:10:37,737
+quickly if you wanted to.
+
+277
+00:10:35,778 --> 00:10:39,858
+Speed is a negative when it comes from
+
+278
+00:10:37,738 --> 00:10:41,498
+the hacking perspective. It's a positive
+
+279
+00:10:39,857 --> 00:10:44,177
+when you want to move it around quickly
+
+280
+00:10:41,498 --> 00:10:45,938
+and move it to someplace else. So, just
+
+281
+00:10:44,177 --> 00:10:48,177
+remember that. And this is why I wrote
+
+282
+00:10:45,937 --> 00:10:50,778
+this paper back in September, When
+
+283
+00:10:48,177 --> 00:10:53,977
+Wealth Becomes Money. And this was all
+
+284
+00:10:50,778 --> 00:10:55,498
+on how M2 is going to change as
+
+285
+00:10:53,977 --> 00:10:57,537
+tokenization
+
+286
+00:10:55,498 --> 00:10:58,738
+rewrites monetary economics. So, you
+
+287
+00:10:57,538 --> 00:11:00,057
+guys may be sitting there going, what
+
+288
+00:10:58,738 --> 00:11:02,818
+does this have to do with Bitcoin? What
+
+289
+00:11:00,057 --> 00:11:04,778
+does it Everything to me must move on
+
+290
+00:11:02,817 --> 00:11:07,258
+chain. The plumbing of the financial
+
+291
+00:11:04,778 --> 00:11:09,298
+system is old. And if you continue to
+
+292
+00:11:07,258 --> 00:11:11,898
+sit there and believe that the banking
+
+293
+00:11:09,298 --> 00:11:14,018
+system of today, which is archaic and
+
+294
+00:11:11,898 --> 00:11:16,098
+can't settle things instantly, when
+
+295
+00:11:14,018 --> 00:11:18,057
+communication wise, when internet wise,
+
+296
+00:11:16,097 --> 00:11:19,617
+you can get information in a second. You
+
+297
+00:11:18,057 --> 00:11:21,577
+can communicate from the Great Wall of
+
+298
+00:11:19,618 --> 00:11:23,498
+China to me while I'm sitting here in a
+
+299
+00:11:21,577 --> 00:11:25,577
+in a second, but somehow or another to
+
+300
+00:11:23,498 --> 00:11:27,778
+move stocks into money you can spend in
+
+301
+00:11:25,577 --> 00:11:29,898
+coffee is still taking forever when
+
+302
+00:11:27,778 --> 00:11:32,057
+there's a safer, faster way to do it.
+
+303
+00:11:29,898 --> 00:11:34,498
+It's going to happen. The only question
+
+304
+00:11:32,057 --> 00:11:36,018
+is how long it's going to happen. So, I
+
+305
+00:11:34,498 --> 00:11:39,618
+bring this up because this is the reason
+
+306
+00:11:36,018 --> 00:11:41,258
+why I have said repeatedly, once AI
+
+307
+00:11:39,618 --> 00:11:42,978
+reaches the point of breaking the trust
+
+308
+00:11:41,258 --> 00:11:44,498
+in the system, the trust of companies
+
+309
+00:11:42,977 --> 00:11:46,577
+and moats, that started with the SaaS
+
+310
+00:11:44,498 --> 00:11:48,418
+apocalypse. It's now spreading to banks.
+
+311
+00:11:46,577 --> 00:11:50,737
+Once you get to banks, it starts to get
+
+312
+00:11:48,418 --> 00:11:53,298
+into money. Once you're past money and
+
+313
+00:11:50,738 --> 00:11:55,858
+stocks, all of these assets are under
+
+314
+00:11:53,298 --> 00:11:59,018
+question because the banking system
+
+315
+00:11:55,857 --> 00:12:02,057
+needs to be dealt with. Meaning if the
+
+316
+00:11:59,018 --> 00:12:03,898
+governments can't defend the hacking
+
+317
+00:12:02,057 --> 00:12:06,177
+against the banks because it's too
+
+318
+00:12:03,898 --> 00:12:08,618
+complex and it's too interconnected,
+
+319
+00:12:06,177 --> 00:12:10,418
+they have to move to a new system.
+
+320
+00:12:08,618 --> 00:12:13,099
+This is why I believe we're at the
+
+321
+00:12:10,418 --> 00:12:15,339
+beginning stages of a bull market in
+
+322
+00:12:13,099 --> 00:12:18,059
+crypto. This is why it's part of my
+
+323
+00:12:15,339 --> 00:12:23,099
+settling the swarm thing. The swarm is
+
+324
+00:12:18,058 --> 00:12:25,578
+going to eat up everything. So, that's
+
+325
+00:12:23,099 --> 00:12:27,579
+why I created this index. 46 names. I'm
+
+326
+00:12:25,578 --> 00:12:31,498
+not going to go through this today, but
+
+327
+00:12:27,578 --> 00:12:31,498
+10 sectors.
+
+328
+00:12:31,778 --> 00:12:35,538
+So, this is what goes in on the weekly
+
+329
+00:12:33,938 --> 00:12:36,938
+for the subscribers in terms of the
+
+330
+00:12:35,538 --> 00:12:37,979
+deck. If you guys haven't looked at it
+
+331
+00:12:36,938 --> 00:12:39,538
+because you've been Wall Street, I
+
+332
+00:12:37,979 --> 00:12:41,099
+highly recommend at a minimum going
+
+333
+00:12:39,538 --> 00:12:42,899
+through and seeing the verticals. You
+
+334
+00:12:41,099 --> 00:12:44,658
+guys, if you have access, you can go see
+
+335
+00:12:42,899 --> 00:12:46,938
+all of the videos I did on each of the
+
+336
+00:12:44,658 --> 00:12:48,739
+different ones, which names are made up
+
+337
+00:12:46,938 --> 00:12:50,618
+of all of these in there.
+
+338
+00:12:48,739 --> 00:12:52,139
+At some point, this is going to turn
+
+339
+00:12:50,619 --> 00:12:54,139
+into a bull market. Right now, you can
+
+340
+00:12:52,139 --> 00:12:58,538
+see the agents in the in the machine
+
+341
+00:12:54,139 --> 00:13:01,538
+economy right now, 7 days versus Bitcoin
+
+342
+00:12:58,538 --> 00:13:03,818
+up 12%. The last 90 days down 30%, last
+
+343
+00:13:01,538 --> 00:13:05,298
+30 up 13. So again, I'm trying to break
+
+344
+00:13:03,818 --> 00:13:07,858
+these down just like you would in the
+
+345
+00:13:05,298 --> 00:13:09,858
+sector side. And then this will give you
+
+346
+00:13:07,859 --> 00:13:11,299
+what percentage of them are above the 20
+
+347
+00:13:09,859 --> 00:13:12,979
+day. So again, I'm trying to give you
+
+348
+00:13:11,298 --> 00:13:15,818
+guys something to go. The other thing is
+
+349
+00:13:12,979 --> 00:13:20,699
+in the major uh thing I want to separate
+
+350
+00:13:15,818 --> 00:13:23,298
+or segway into now is Bitcoin model. So,
+
+351
+00:13:20,698 --> 00:13:25,298
+if this is a bull market in crypto,
+
+352
+00:13:23,298 --> 00:13:27,739
+which means money starts moving away
+
+353
+00:13:25,298 --> 00:13:29,338
+from fiat assets and on chain into these
+
+354
+00:13:27,739 --> 00:13:31,778
+different crypto parts because the
+
+355
+00:13:29,339 --> 00:13:33,459
+plumbing system gets upgraded, this is
+
+356
+00:13:31,778 --> 00:13:34,899
+going to be a bull market in this and
+
+357
+00:13:33,458 --> 00:13:36,578
+the money is going to flow into it from
+
+358
+00:13:34,899 --> 00:13:37,979
+an investment standpoint.
+
+359
+00:13:36,578 --> 00:13:39,738
+That includes Bitcoin, that includes
+
+360
+00:13:37,979 --> 00:13:41,059
+Ethereum, that includes Solana, and all
+
+361
+00:13:39,739 --> 00:13:42,859
+the ones you've heard of. It includes
+
+362
+00:13:41,058 --> 00:13:45,218
+Near, it includes Zcash. These are all
+
+363
+00:13:42,859 --> 00:13:46,899
+part of this basket. You're going to
+
+364
+00:13:45,219 --> 00:13:49,059
+want to stay on top of this if this is
+
+365
+00:13:46,899 --> 00:13:50,739
+becoming something which is A, in a bull
+
+366
+00:13:49,058 --> 00:13:51,938
+market, and secondly, you want to
+
+367
+00:13:50,739 --> 00:13:53,859
+understand it because a lot of the
+
+368
+00:13:51,938 --> 00:13:55,298
+information as to why not banks, why
+
+369
+00:13:53,859 --> 00:13:56,899
+here.
+
+370
+00:13:55,298 --> 00:13:58,578
+At a minimum, you want to be on top of
+
+371
+00:13:56,899 --> 00:14:00,099
+what's happening. So if you know nothing
+
+372
+00:13:58,578 --> 00:14:01,658
+about crypto, just like when I started
+
+373
+00:14:00,099 --> 00:14:03,219
+this and people joined to subscribe
+
+374
+00:14:01,658 --> 00:14:04,739
+because they didn't understand AI and
+
+375
+00:14:03,219 --> 00:14:05,459
+they at least wanted to stay on top of
+
+376
+00:14:04,739 --> 00:14:07,699
+it.
+
+377
+00:14:05,458 --> 00:14:10,778
+Part of what you get for me is a lot of
+
+378
+00:14:07,698 --> 00:14:13,098
+signal and a lot of experience and a lot
+
+379
+00:14:10,778 --> 00:14:15,301
+of time thinking about these. This began
+
+380
+00:14:13,099 --> 00:14:18,261
+in 2013 for me when I went to at
+
+381
+00:14:15,301 --> 00:14:19,980
+Singularity University, 2014 is when I
+
+382
+00:14:18,260 --> 00:14:23,820
+read When Bitcoin Matters by Mark
+
+383
+00:14:19,980 --> 00:14:26,221
+Andresen. And I am at the end of the day
+
+384
+00:14:23,821 --> 00:14:28,021
+a Elliott wave person that believes the
+
+385
+00:14:26,221 --> 00:14:30,421
+time for things to focus on them,
+
+386
+00:14:28,020 --> 00:14:32,461
+particularly from a Bitcoin model, a
+
+387
+00:14:30,421 --> 00:14:34,621
+macro regime, is when the market is
+
+388
+00:14:32,461 --> 00:14:35,620
+finally at the stage where things are
+
+389
+00:14:34,620 --> 00:14:40,061
+lining up.
+
+390
+00:14:35,620 --> 00:14:42,620
+So what I did was I created a Bitcoin
+
+391
+00:14:40,061 --> 00:14:44,941
+fast model
+
+392
+00:14:42,620 --> 00:14:46,420
+and I created a slow model. So again,
+
+393
+00:14:44,941 --> 00:14:48,821
+for those of you didn't hear that this
+
+394
+00:14:46,421 --> 00:14:49,701
+weekend, you guys can go do this on your
+
+395
+00:14:48,821 --> 00:14:52,021
+own.
+
+396
+00:14:49,701 --> 00:14:55,021
+The way I approach this was I pay for
+
+397
+00:14:52,020 --> 00:14:56,900
+the highest thing on Open AI. Uh I don't
+
+398
+00:14:55,020 --> 00:14:59,620
+know if you need this for persistent
+
+399
+00:14:56,900 --> 00:15:01,900
+mode, but persistent mode, I believe is
+
+400
+00:14:59,620 --> 00:15:04,260
+in the $500 a month one. I'm not
+
+401
+00:15:01,900 --> 00:15:05,660
+suggesting people go pay $500 a month,
+
+402
+00:15:04,260 --> 00:15:07,380
+but if you want to do it for one month
+
+403
+00:15:05,660 --> 00:15:09,460
+or maybe there's a free trial, I don't
+
+404
+00:15:07,380 --> 00:15:11,100
+know. Maybe you can get it from some
+
+405
+00:15:09,461 --> 00:15:14,061
+other place. Maybe you can you can do
+
+406
+00:15:11,100 --> 00:15:16,380
+this in Grokbot or any of them. Um the
+
+407
+00:15:14,061 --> 00:15:18,181
+persistent mode to me was something I
+
+408
+00:15:16,380 --> 00:15:20,020
+really wanted to test where it would go
+
+409
+00:15:18,181 --> 00:15:22,661
+as long as it could until it found
+
+410
+00:15:20,020 --> 00:15:24,221
+something that it liked uh and that it
+
+411
+00:15:22,660 --> 00:15:26,020
+thought that worked. So I was doing a
+
+412
+00:15:24,221 --> 00:15:28,860
+back test and first thing I did was a
+
+413
+00:15:26,020 --> 00:15:30,820
+fast model. I went to GitHub and I said,
+
+414
+00:15:28,860 --> 00:15:33,301
+go search in GitHub and get me all of
+
+415
+00:15:30,821 --> 00:15:35,141
+the highest rated models. Get me any
+
+416
+00:15:33,301 --> 00:15:37,261
+models that are using a diversified
+
+417
+00:15:35,140 --> 00:15:38,900
+approach to signal generation.
+
+418
+00:15:37,260 --> 00:15:41,500
+And out of those, I want you to
+
+419
+00:15:38,900 --> 00:15:44,180
+basically go through a bunch of
+
+420
+00:15:41,500 --> 00:15:48,140
+permutations until you find an ensemble
+
+421
+00:15:44,181 --> 00:15:49,961
+model, a model of models that has a good
+
+422
+00:15:48,140 --> 00:15:51,120
+back test associated with it. These are
+
+423
+00:15:49,961 --> 00:15:53,041
+back tests. It doesn't mean they're
+
+424
+00:15:51,120 --> 00:15:54,920
+going to work. Uh they've worked in the
+
+425
+00:15:53,041 --> 00:15:56,081
+past. That's what a back test is.
+
+426
+00:15:54,921 --> 00:15:57,441
+Doesn't mean they'll work in the future.
+
+427
+00:15:56,081 --> 00:15:59,041
+But the good thing is again, when you
+
+428
+00:15:57,441 --> 00:16:01,041
+get into a bull market and very few
+
+429
+00:15:59,041 --> 00:16:03,801
+people are in, I tend to find that
+
+430
+00:16:01,041 --> 00:16:05,921
+signals work better when it's a bull
+
+431
+00:16:03,801 --> 00:16:07,961
+market where people are flowing in and
+
+432
+00:16:05,921 --> 00:16:09,001
+especially at the lack of size of this
+
+433
+00:16:07,961 --> 00:16:10,961
+space.
+
+434
+00:16:09,000 --> 00:16:13,560
+Then I after I created that, I wanted to
+
+435
+00:16:10,961 --> 00:16:15,841
+create a slower model. And with this
+
+436
+00:16:13,561 --> 00:16:19,142
+one, because of the success of the cross
+
+437
+00:16:15,841 --> 00:16:21,422
+asset risk monitor, I wanted to really
+
+438
+00:16:19,142 --> 00:16:23,382
+if it would work well with this. First,
+
+439
+00:16:21,422 --> 00:16:24,942
+I tried the cross-asset risk monitor
+
+440
+00:16:23,381 --> 00:16:27,621
+with this. So, think of the cross-asset
+
+441
+00:16:24,942 --> 00:16:31,701
+risk monitor as a regime. So, a regime
+
+442
+00:16:27,621 --> 00:16:33,822
+being risk on, no signal, risk off.
+
+443
+00:16:31,701 --> 00:16:37,022
+And this way, if it starts with are we
+
+444
+00:16:33,822 --> 00:16:38,782
+in risk on or not, have we gone through
+
+445
+00:16:37,022 --> 00:16:40,142
+a long period of risk off and now we're
+
+446
+00:16:38,782 --> 00:16:42,742
+finally at risk on, which is kind of
+
+447
+00:16:40,142 --> 00:16:44,862
+where we are now, now do the signals in
+
+448
+00:16:42,741 --> 00:16:48,501
+the model based on that. So, again,
+
+449
+00:16:44,861 --> 00:16:51,062
+adding another level to it uh to
+
+450
+00:16:48,501 --> 00:16:53,822
+basically go see whether I could find
+
+451
+00:16:51,062 --> 00:16:55,382
+anything. So, I then went into and I
+
+452
+00:16:53,822 --> 00:16:57,461
+said, what would happen if I waited for
+
+453
+00:16:55,381 --> 00:16:59,581
+both of these models to agree?
+
+454
+00:16:57,461 --> 00:17:01,861
+This is how I've been building things to
+
+455
+00:16:59,581 --> 00:17:05,021
+try and find a model for me to trade on
+
+456
+00:17:01,861 --> 00:17:07,341
+my own, basically caring more about the
+
+457
+00:17:05,021 --> 00:17:09,140
+slow model than the fast model, although
+
+458
+00:17:07,342 --> 00:17:10,862
+I might do the fast model as well
+
+459
+00:17:09,141 --> 00:17:13,381
+because I can set up an AI agent to do
+
+460
+00:17:10,862 --> 00:17:15,302
+it. Part of what is fun about doing this
+
+461
+00:17:13,381 --> 00:17:18,261
+whole thing is giving these bots the
+
+462
+00:17:15,301 --> 00:17:20,061
+ability of doing stuff for you. So, this
+
+463
+00:17:18,260 --> 00:17:22,662
+is a way that I went through it and now
+
+464
+00:17:20,061 --> 00:17:26,461
+I'm waiting for signals on it. So, how I
+
+465
+00:17:22,662 --> 00:17:27,981
+turn GitHub rule into a test, I started
+
+466
+00:17:26,461 --> 00:17:30,142
+with a breakout rule. So, the first
+
+467
+00:17:27,981 --> 00:17:31,821
+thing I went to was give me a breakout
+
+468
+00:17:30,142 --> 00:17:34,461
+rule. So, that was one of the things
+
+469
+00:17:31,821 --> 00:17:36,501
+that I I ended up doing.
+
+470
+00:17:34,461 --> 00:17:38,422
+So, that was the breakout side. I also
+
+471
+00:17:36,501 --> 00:17:40,501
+had one for buying pressure, which got
+
+472
+00:17:38,422 --> 00:17:42,622
+more into the buying demand versus the
+
+473
+00:17:40,501 --> 00:17:44,761
+selling demand. Then I got a trend
+
+474
+00:17:42,622 --> 00:17:46,762
+model, then I got a scoring.
+
+475
+00:17:44,761 --> 00:17:48,561
+And basically, this is the way that it
+
+476
+00:17:46,761 --> 00:17:51,081
+goes. So, an ensemble model, it adds
+
+477
+00:17:48,561 --> 00:17:53,481
+three votes, then it uses volatility to
+
+478
+00:17:51,082 --> 00:17:56,201
+limit the position size based on what
+
+479
+00:17:53,481 --> 00:17:58,201
+it's going through. So, I have a fast
+
+480
+00:17:56,201 --> 00:18:01,602
+model, okay?
+
+481
+00:17:58,201 --> 00:18:03,561
+And I went back and back tested it and
+
+482
+00:18:01,602 --> 00:18:05,402
+kept going and kept going and then
+
+483
+00:18:03,561 --> 00:18:08,161
+originally
+
+484
+00:18:05,402 --> 00:18:10,602
+uh I was playing with mining or hash
+
+485
+00:18:08,162 --> 00:18:12,402
+rates being involved in it as well, but
+
+486
+00:18:10,602 --> 00:18:13,802
+it didn't do anything. So, again, the
+
+487
+00:18:12,402 --> 00:18:16,122
+models were just going through
+
+488
+00:18:13,801 --> 00:18:18,121
+everything, comparing them at different
+
+489
+00:18:16,122 --> 00:18:21,063
+time periods, using everything back to
+
+490
+00:18:18,122 --> 00:18:22,343
+2014. And the reason I was doing 2014
+
+491
+00:18:21,063 --> 00:18:25,703
+because that's where the cross-asset
+
+492
+00:18:22,343 --> 00:18:27,343
+risk monitor was. So again, cross-asset
+
+493
+00:18:25,702 --> 00:18:30,182
+risk monitor to gauge liquidity
+
+494
+00:18:27,343 --> 00:18:32,182
+expectations. Money supply can grow even
+
+495
+00:18:30,182 --> 00:18:33,502
+as investors expect funding to tighten.
+
+496
+00:18:32,182 --> 00:18:36,103
+So if you've been following people that
+
+497
+00:18:33,502 --> 00:18:38,663
+have showed you the long-term charts of
+
+498
+00:18:36,103 --> 00:18:40,222
+M2 and money supply relative to Bitcoin,
+
+499
+00:18:38,663 --> 00:18:43,343
+you've obviously lost a lot of money
+
+500
+00:18:40,222 --> 00:18:45,822
+this year. Um, I've never bought into
+
+501
+00:18:43,343 --> 00:18:47,863
+this. I've also never bought into the
+
+502
+00:18:45,823 --> 00:18:49,863
+four-year cycle. Now, it's not that at
+
+503
+00:18:47,863 --> 00:18:53,383
+times these don't work. On the four-year
+
+504
+00:18:49,863 --> 00:18:55,763
+cycle side, it obviously
+
+505
+00:18:53,383 --> 00:18:58,043
+arguably has worked again. Uh, but
+
+506
+00:18:55,762 --> 00:19:00,122
+again, I'll say that four signals does
+
+507
+00:18:58,042 --> 00:19:03,282
+not make a signal make uh does not make
+
+508
+00:19:00,123 --> 00:19:05,883
+a uh a useful signal or robust for sure.
+
+509
+00:19:03,282 --> 00:19:08,642
+But on the money supply side, there is
+
+510
+00:19:05,883 --> 00:19:10,242
+truth to it, but eventually you get to a
+
+511
+00:19:08,643 --> 00:19:11,923
+point where the fundamentals start to
+
+512
+00:19:10,242 --> 00:19:13,242
+become the investor side. And that's
+
+513
+00:19:11,923 --> 00:19:15,442
+where I think we are. But more
+
+514
+00:19:13,242 --> 00:19:17,522
+importantly, you're dependent on
+
+515
+00:19:15,442 --> 00:19:19,883
+liquidity expectations. And so right
+
+516
+00:19:17,522 --> 00:19:21,202
+now, the Fed is tightening rates, even
+
+517
+00:19:19,883 --> 00:19:23,563
+though the money supply is still
+
+518
+00:19:21,202 --> 00:19:25,363
+growing, the dollar is going higher,
+
+519
+00:19:23,563 --> 00:19:27,963
+which means money supply around the
+
+520
+00:19:25,363 --> 00:19:29,883
+globe is getting tighter to some degree.
+
+521
+00:19:27,962 --> 00:19:31,482
+So people can make the argument that
+
+522
+00:19:29,883 --> 00:19:34,083
+because money supply is not expanding,
+
+523
+00:19:31,482 --> 00:19:36,762
+but you haven't seen money supply fall
+
+524
+00:19:34,083 --> 00:19:38,523
+to justify the fall in Bitcoin. Do I
+
+525
+00:19:36,762 --> 00:19:41,062
+think liquidity expectations are going
+
+526
+00:19:38,522 --> 00:19:43,262
+to change? Yes, on the asset side. I
+
+527
+00:19:41,063 --> 00:19:45,583
+don't know if that, you know, what that
+
+528
+00:19:43,262 --> 00:19:48,423
+means for the Fed, but because I believe
+
+529
+00:19:45,583 --> 00:19:49,983
+in uh AI is going to be deflationary as
+
+530
+00:19:48,423 --> 00:19:52,103
+well, the question is when will the
+
+531
+00:19:49,982 --> 00:19:53,942
+market start building in deflation?
+
+532
+00:19:52,103 --> 00:19:56,263
+That's already happening in market
+
+533
+00:19:53,942 --> 00:19:58,623
+investor expectations. The reason that
+
+534
+00:19:56,262 --> 00:20:01,382
+real two-year rates are going higher is
+
+535
+00:19:58,623 --> 00:20:03,143
+not because of the market's expectations
+
+536
+00:20:01,383 --> 00:20:05,383
+of inflation going forward. Those are
+
+537
+00:20:03,143 --> 00:20:06,903
+coming down. It's the Fed. So the market
+
+538
+00:20:05,383 --> 00:20:09,143
+is saying we are focused more on the
+
+539
+00:20:06,903 --> 00:20:11,462
+future. The Fed is saying we are focused
+
+540
+00:20:09,143 --> 00:20:13,663
+more on the past. When those come back
+
+541
+00:20:11,462 --> 00:20:16,182
+in line, I believe the cross-asset risk
+
+542
+00:20:13,663 --> 00:20:17,423
+monitor will have already have gotten
+
+543
+00:20:16,182 --> 00:20:19,143
+ahead of this.
+
+544
+00:20:17,423 --> 00:20:20,742
+And I believe that's what's starting to
+
+545
+00:20:19,143 --> 00:20:23,222
+happen. We'll see if it continues. So
+
+546
+00:20:20,742 --> 00:20:25,184
+again, these are the bars. You guys have
+
+547
+00:20:23,222 --> 00:20:27,865
+seen this now. The green bars are the
+
+548
+00:20:25,184 --> 00:20:30,424
+risk on periods, the the risk off the
+
+549
+00:20:27,865 --> 00:20:32,545
+red ones. The most powerful times tend
+
+550
+00:20:30,424 --> 00:20:34,305
+to be this period where you've had uh
+
+551
+00:20:32,545 --> 00:20:36,825
+where you come out of, and this one
+
+552
+00:20:34,305 --> 00:20:39,404
+isn't a good one, but an extended period
+
+553
+00:20:36,825 --> 00:20:41,265
+of red like these.
+
+554
+00:20:39,404 --> 00:20:44,024
+So these extended periods, this one had
+
+555
+00:20:41,265 --> 00:20:46,185
+too many risk ons in between. It's the
+
+556
+00:20:44,025 --> 00:20:48,585
+ones that have an extended period of
+
+557
+00:20:46,184 --> 00:20:50,464
+time where then you come out. So you get
+
+558
+00:20:48,585 --> 00:20:52,384
+to very oversold levels.
+
+559
+00:20:50,464 --> 00:20:53,664
+Uh I used a bunch of different things
+
+560
+00:20:52,384 --> 00:20:56,625
+I've shown you. I think we're going to
+
+561
+00:20:53,664 --> 00:20:59,625
+get a uh a red arrow uh thrust signal on
+
+562
+00:20:56,625 --> 00:21:00,984
+this today. Not sure yet, uh but it's
+
+563
+00:20:59,625 --> 00:21:03,025
+headed that way.
+
+564
+00:21:00,984 --> 00:21:04,784
+And how does Bitcoin do coming out of
+
+565
+00:21:03,025 --> 00:21:06,865
+that? And you can see that Bitcoin has
+
+566
+00:21:04,785 --> 00:21:09,665
+done well. So what I wanted to do was
+
+567
+00:21:06,865 --> 00:21:11,265
+use the cross asset risk monitor as part
+
+568
+00:21:09,664 --> 00:21:14,264
+of
+
+569
+00:21:11,265 --> 00:21:16,305
+the uh the signals that we were building
+
+570
+00:21:14,265 --> 00:21:18,865
+or the signals I was I was building.
+
+571
+00:21:16,305 --> 00:21:21,105
+Here are the numbers um when you turn to
+
+572
+00:21:18,865 --> 00:21:23,904
+risk off. These are the returns for
+
+573
+00:21:21,105 --> 00:21:25,985
+Bitcoin in the washout after you come
+
+574
+00:21:23,904 --> 00:21:28,105
+out of a washout. So the first risk on
+
+575
+00:21:25,984 --> 00:21:29,704
+after a washout, which is that red arrow
+
+576
+00:21:28,105 --> 00:21:31,384
+that we're looking at, Bitcoin was
+
+577
+00:21:29,704 --> 00:21:35,384
+higher five of seven times, blah, blah,
+
+578
+00:21:31,384 --> 00:21:37,265
+blah. Six month, seven of seven. Again,
+
+579
+00:21:35,384 --> 00:21:40,224
+these are just ways to go stress things.
+
+580
+00:21:37,265 --> 00:21:41,625
+I'm using it as another tool. It doesn't
+
+581
+00:21:40,224 --> 00:21:43,744
+have to be right all the time, but we're
+
+582
+00:21:41,625 --> 00:21:46,845
+in a completely unique environment when
+
+583
+00:21:43,744 --> 00:21:48,125
+we have seven in a total of 12 years.
+
+584
+00:21:46,845 --> 00:21:50,125
+We are in one of those right now where
+
+585
+00:21:48,125 --> 00:21:53,125
+we've had an extended duration of risk
+
+586
+00:21:50,125 --> 00:21:56,125
+off. Uh and that's at a time when the
+
+587
+00:21:53,125 --> 00:21:57,484
+economy's been good uh and earnings have
+
+588
+00:21:56,125 --> 00:21:59,884
+been good.
+
+589
+00:21:57,484 --> 00:22:02,284
+So how the slower Bitcoin model uses the
+
+590
+00:21:59,884 --> 00:22:06,045
+cross asset risk monitor? This is how it
+
+591
+00:22:02,285 --> 00:22:10,285
+uses it. Um I tested things on it to go
+
+592
+00:22:06,045 --> 00:22:13,125
+through when it moves the model to cash.
+
+593
+00:22:10,285 --> 00:22:15,125
+So again, for the slower one, this is
+
+594
+00:22:13,125 --> 00:22:16,805
+where it was more valuable. In the fast
+
+595
+00:22:15,125 --> 00:22:18,365
+model, it doesn't really help and that
+
+596
+00:22:16,805 --> 00:22:20,485
+makes sense because the best signals
+
+597
+00:22:18,365 --> 00:22:23,085
+from the cross asset risk monitor are
+
+598
+00:22:20,484 --> 00:22:26,425
+ones where we have all of the assets
+
+599
+00:22:23,085 --> 00:22:29,546
+going into a period of extreme
+
+600
+00:22:26,425 --> 00:22:31,145
+or extreme complacency. And so these
+
+601
+00:22:29,546 --> 00:22:34,066
+things have worked very well with it.
+
+602
+00:22:31,145 --> 00:22:36,346
+And so it has helped with sizing. It has
+
+603
+00:22:34,066 --> 00:22:37,905
+helped with uh a bunch of different
+
+604
+00:22:36,346 --> 00:22:40,826
+things in terms of the way the signal
+
+605
+00:22:37,905 --> 00:22:44,665
+gets generated. So how the slow model
+
+606
+00:22:40,826 --> 00:22:47,466
+used it, uh Bitcoin signals alone would
+
+607
+00:22:44,665 --> 00:22:47,465
+generate 70%.
+
+608
+00:22:47,705 --> 00:22:50,705
+So this is just Bitcoin again. I'm going
+
+609
+00:22:49,346 --> 00:22:52,586
+to go through the numbers, but this is
+
+610
+00:22:50,705 --> 00:22:54,825
+if you just basically went through the
+
+611
+00:22:52,586 --> 00:22:57,865
+Bitcoin signals alone on the model. If
+
+612
+00:22:54,826 --> 00:23:00,466
+you wait for persistent stress, then
+
+613
+00:22:57,865 --> 00:23:02,766
+you're getting into higher returns, but
+
+614
+00:23:00,465 --> 00:23:05,245
+that just means less signals. So what I
+
+615
+00:23:02,766 --> 00:23:06,966
+really wanted to do is here's the model.
+
+616
+00:23:05,246 --> 00:23:09,486
+You get some of them during good times,
+
+617
+00:23:06,965 --> 00:23:11,085
+but you can see that in a given year or
+
+618
+00:23:09,486 --> 00:23:14,006
+during this period, the model averaged
+
+619
+00:23:11,086 --> 00:23:17,846
+about 5.7 signals a year. Now that's buy
+
+620
+00:23:14,006 --> 00:23:21,206
+and sell. So about three in, three out.
+
+621
+00:23:17,846 --> 00:23:24,566
+Uh and that's where you basically get
+
+622
+00:23:21,205 --> 00:23:26,405
+the way this looks on a slower model,
+
+623
+00:23:24,566 --> 00:23:28,566
+one that you only get six a year or
+
+624
+00:23:26,405 --> 00:23:30,485
+let's say one every two months as
+
+625
+00:23:28,566 --> 00:23:32,526
+opposed to the faster model uh where you
+
+626
+00:23:30,486 --> 00:23:36,486
+were getting them much, much more often.
+
+627
+00:23:32,526 --> 00:23:40,166
+So here are the 14 early exits uh where
+
+628
+00:23:36,486 --> 00:23:43,406
+you got out of things and with using the
+
+629
+00:23:40,165 --> 00:23:45,485
+cross asset risk monitor. And this is
+
+630
+00:23:43,405 --> 00:23:49,885
+how it helped. So there was one period
+
+631
+00:23:45,486 --> 00:23:52,446
+where it did not help and that was in in
+
+632
+00:23:49,885 --> 00:23:55,365
+19. And then for the other ones, it did
+
+633
+00:23:52,445 --> 00:23:56,965
+help on these early exits. So again,
+
+634
+00:23:55,365 --> 00:23:58,645
+these are just the stats from it. You
+
+635
+00:23:56,965 --> 00:24:00,925
+guys don't have to care about this.
+
+636
+00:23:58,645 --> 00:24:02,725
+Here's the total return over the period
+
+637
+00:24:00,925 --> 00:24:04,525
+of the last five years. So what I wanted
+
+638
+00:24:02,726 --> 00:24:07,486
+to show you is since Bitcoin is
+
+639
+00:24:04,526 --> 00:24:10,966
+basically unchanged now over five years,
+
+640
+00:24:07,486 --> 00:24:14,006
+the fast model created 151% returns with
+
+641
+00:24:10,965 --> 00:24:15,925
+an annual return of 20. Remember, I'm
+
+642
+00:24:14,006 --> 00:24:18,766
+taking models and basically going back
+
+643
+00:24:15,925 --> 00:24:21,725
+to find ones that work. So I would not
+
+644
+00:24:18,766 --> 00:24:24,006
+say that, oh, I should just go use this.
+
+645
+00:24:21,726 --> 00:24:25,806
+I want to see how this goes with other
+
+646
+00:24:24,006 --> 00:24:28,766
+ones. The fact that I think we're going
+
+647
+00:24:25,806 --> 00:24:30,667
+into a bull market and I want to see
+
+648
+00:24:28,766 --> 00:24:33,307
+this one where I'm using the cross asset
+
+649
+00:24:30,666 --> 00:24:36,106
+risk monitor, which is both using
+
+650
+00:24:33,307 --> 00:24:38,666
+historical again, but I believe that the
+
+651
+00:24:36,106 --> 00:24:40,906
+liquidity factor should add a very big
+
+652
+00:24:38,666 --> 00:24:43,706
+positive side to it. You can see the
+
+653
+00:24:40,906 --> 00:24:45,706
+major jump in total returns without
+
+654
+00:24:43,707 --> 00:24:47,467
+having much increase in volatility.
+
+655
+00:24:45,707 --> 00:24:49,787
+That's why the sharp ratio goes up. More
+
+656
+00:24:47,467 --> 00:24:52,586
+importantly, sitting in Bitcoin for the
+
+657
+00:24:49,787 --> 00:24:55,747
+five years has done nothing. So, um I
+
+658
+00:24:52,586 --> 00:24:58,307
+think having signals to go in and out is
+
+659
+00:24:55,747 --> 00:24:59,907
+something that makes sense. So, um the
+
+660
+00:24:58,307 --> 00:25:03,386
+third approach, I wanted to combine the
+
+661
+00:24:59,906 --> 00:25:05,666
+two models and basically say only do
+
+662
+00:25:03,386 --> 00:25:07,986
+this when
+
+663
+00:25:05,666 --> 00:25:10,426
+they're both the same or when the
+
+664
+00:25:07,987 --> 00:25:12,586
+long-term one is in a buy or a sell.
+
+665
+00:25:10,426 --> 00:25:13,906
+Only take the sell signals. And I just
+
+666
+00:25:12,586 --> 00:25:16,146
+went through to see what the numbers
+
+667
+00:25:13,906 --> 00:25:19,026
+would look like. And again, I'm just
+
+668
+00:25:16,146 --> 00:25:21,547
+showing you this to show you basically
+
+669
+00:25:19,027 --> 00:25:23,386
+how you can play around with back tests
+
+670
+00:25:21,547 --> 00:25:25,267
+and get numbers that again, if they're
+
+671
+00:25:23,386 --> 00:25:28,106
+both in agreement, you got a higher
+
+672
+00:25:25,267 --> 00:25:29,747
+sharp ratio, you got less orders, all
+
+673
+00:25:28,106 --> 00:25:32,706
+types of stuff like that. Just different
+
+674
+00:25:29,747 --> 00:25:34,346
+ways to go through what went on. Uh and
+
+675
+00:25:32,707 --> 00:25:36,907
+again, you guys can go build these on
+
+676
+00:25:34,346 --> 00:25:38,787
+your own the same way I did using either
+
+677
+00:25:36,906 --> 00:25:40,186
+persistent mode, using ROC bot. You can
+
+678
+00:25:38,787 --> 00:25:41,507
+probably do this in Claude as well. In
+
+679
+00:25:40,186 --> 00:25:44,626
+fact, I know you can. You just got to
+
+680
+00:25:41,507 --> 00:25:46,427
+connect to a data source. Um the trading
+
+681
+00:25:44,626 --> 00:25:50,067
+costs were built in. You need to do that
+
+682
+00:25:46,426 --> 00:25:53,546
+as well. And then the drawdowns, again,
+
+683
+00:25:50,067 --> 00:25:57,886
+the analysis of the slow cross asset
+
+684
+00:25:53,547 --> 00:25:59,207
+risk monitor model was the best overall.
+
+685
+00:25:57,886 --> 00:26:00,767
+And that's how you guys can use it as
+
+686
+00:25:59,207 --> 00:26:03,007
+well. What I've said to people is
+
+687
+00:26:00,767 --> 00:26:04,767
+whether you're trading um AI stocks,
+
+688
+00:26:03,007 --> 00:26:07,167
+whether you're trading futures, whether
+
+689
+00:26:04,767 --> 00:26:09,126
+you're trading anything you want, now
+
+690
+00:26:07,166 --> 00:26:11,047
+you can go back test, use the data from
+
+691
+00:26:09,126 --> 00:26:13,086
+the cross asset risk monitor, assuming
+
+692
+00:26:11,047 --> 00:26:15,007
+you guys are getting it at the level of
+
+693
+00:26:13,086 --> 00:26:17,247
+subscriber that you would.
+
+694
+00:26:15,007 --> 00:26:19,287
+And then you can incorporate it into
+
+695
+00:26:17,247 --> 00:26:22,887
+your own back test to try and find
+
+696
+00:26:19,287 --> 00:26:25,567
+models that work. So, that's basically
+
+697
+00:26:22,886 --> 00:26:27,366
+how I think anyone who's using it should
+
+698
+00:26:25,567 --> 00:26:29,487
+be there. It gives you the chance to
+
+699
+00:26:27,366 --> 00:26:31,269
+kind of go back and test your rule. And
+
+700
+00:26:29,487 --> 00:26:34,349
+if you guys are looking for strategies
+
+701
+00:26:31,269 --> 00:26:35,828
+can work, um I think that's the best way
+
+702
+00:26:34,348 --> 00:26:38,229
+to do it. And these are just different
+
+703
+00:26:35,828 --> 00:26:40,709
+ways to kind of uh go through the
+
+704
+00:26:38,229 --> 00:26:43,308
+prompts, ask it different things.
+
+705
+00:26:40,709 --> 00:26:47,189
+Uh I spent a lot of time on these with
+
+706
+00:26:43,308 --> 00:26:49,709
+uh in particular, I built these uh in
+
+707
+00:26:47,189 --> 00:26:52,189
+ChatGPT in persistent mode. Then I
+
+708
+00:26:49,709 --> 00:26:54,068
+brought them into Gemini, uh Neon, and
+
+709
+00:26:52,189 --> 00:26:56,028
+then
+
+710
+00:26:54,068 --> 00:26:57,308
+I brought them into Claude, just
+
+711
+00:26:56,028 --> 00:26:59,028
+basically to go back through the
+
+712
+00:26:57,308 --> 00:27:02,148
+numbers, check them out, see what was
+
+713
+00:26:59,028 --> 00:27:03,828
+done. So I might do the research work in
+
+714
+00:27:02,148 --> 00:27:06,348
+one of them, but then I go check the
+
+715
+00:27:03,828 --> 00:27:09,308
+work and get some examples on this in
+
+716
+00:27:06,348 --> 00:27:12,868
+terms of what went on. Um each day at
+
+717
+00:27:09,308 --> 00:27:14,509
+4:00, I now get a signal. So this way at
+
+718
+00:27:12,868 --> 00:27:16,668
+the end of the day, and the reason it's
+
+719
+00:27:14,509 --> 00:27:19,548
+at 4:00 is because I run the cross asset
+
+720
+00:27:16,669 --> 00:27:21,549
+risk monitor every day at 3:45. That
+
+721
+00:27:19,548 --> 00:27:23,469
+generates the output that is necessary
+
+722
+00:27:21,548 --> 00:27:28,028
+for the signals to be generated and then
+
+723
+00:27:23,469 --> 00:27:30,068
+I get an email uh and a Twilio message
+
+724
+00:27:28,028 --> 00:27:31,788
+as well that just basically tells me
+
+725
+00:27:30,068 --> 00:27:33,548
+what the signal is. So that way, just
+
+726
+00:27:31,788 --> 00:27:35,709
+like your a quant strategy, I'm getting
+
+727
+00:27:33,548 --> 00:27:38,189
+it there. You can obviously get your AI
+
+728
+00:27:35,709 --> 00:27:40,629
+agents to have this as well. Uh but
+
+729
+00:27:38,189 --> 00:27:42,109
+that's it. So the point of this again
+
+730
+00:27:40,628 --> 00:27:43,908
+was to make sure that if you're not
+
+731
+00:27:42,108 --> 00:27:46,028
+thinking about this with the banking
+
+732
+00:27:43,909 --> 00:27:48,109
+system coming under attack, I don't see
+
+733
+00:27:46,028 --> 00:27:50,348
+a solution for the banking system other
+
+734
+00:27:48,108 --> 00:27:53,188
+than the
+
+735
+00:27:50,348 --> 00:27:54,588
+upgrade of every bank uh globally.
+
+736
+00:27:53,189 --> 00:27:56,788
+And all of that's going to take too much
+
+737
+00:27:54,588 --> 00:27:58,388
+time. And because the banks are already
+
+738
+00:27:56,788 --> 00:28:00,588
+moving to the blockchain, this is
+
+739
+00:27:58,388 --> 00:28:03,908
+already, you know, a movement uh for
+
+740
+00:28:00,588 --> 00:28:06,469
+tokenization, it's a movement for stable
+
+741
+00:28:03,909 --> 00:28:08,829
+coins that I believe the on-chain world,
+
+742
+00:28:06,469 --> 00:28:11,189
+the crypto ecosystem will start to
+
+743
+00:28:08,828 --> 00:28:13,229
+gather steam in the coming year.
+
+744
+00:28:11,189 --> 00:28:14,509
+Uh initially, I thought the agentic
+
+745
+00:28:13,229 --> 00:28:16,308
+commerce would be the biggest trigger
+
+746
+00:28:14,509 --> 00:28:17,949
+with tokenization, but now you've added
+
+747
+00:28:16,308 --> 00:28:21,269
+on the hackings, which will speed up the
+
+748
+00:28:17,949 --> 00:28:22,709
+decision making. Uh this will most
+
+749
+00:28:21,269 --> 00:28:25,108
+likely, well, this will be the last
+
+750
+00:28:22,709 --> 00:28:26,869
+video definitely for YouTube. Uh my
+
+751
+00:28:25,108 --> 00:28:28,788
+guess is if I get a red hour, I'll do a
+
+752
+00:28:26,868 --> 00:28:30,908
+quick video tomorrow for everyone in
+
+753
+00:28:28,788 --> 00:28:32,509
+terms of the cross asset risk monitor.
+
+754
+00:28:30,909 --> 00:28:34,430
+Uh for those of you I don't see until
+
+755
+00:28:32,509 --> 00:28:35,750
+next year, Happy New Year. For the
+
+756
+00:28:34,430 --> 00:28:38,509
+subscribers, I'll probably see you
+
+757
+00:28:35,750 --> 00:28:38,509
+tomorrow. Bye.

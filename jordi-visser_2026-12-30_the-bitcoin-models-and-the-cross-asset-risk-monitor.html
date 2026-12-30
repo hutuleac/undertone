@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: The Bitcoin Models and the Cross-Asset Risk Monitor</title>
+<meta name="description" content="Bitcoin trading models built with AI · crypto bull market · bank hacks and trust · self-custody and speed of money · liquidity vs M2 · Jordi Visser">
+<meta property="og:site_name" content="underTone">
+<meta property="og:title" content="The Bitcoin Models and the Cross-Asset Risk Monitor">
+<meta property="og:description" content="Bitcoin trading models built with AI · crypto bull market · bank hacks and trust · self-custody and speed of money · liquidity vs M2 · Jordi Visser">
+<meta property="og:image" content="https://hutuleac.github.io/undertone/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:14px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:16px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:11.5px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:12.5px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="page brief">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>The Bitcoin Models and the Cross-Asset Risk Monitor</h1>
+    <div class="byline">
+      Channel: <b>Jordi Visser</b> &middot; Speaker: <b>Jordi Visser</b> &middot; <b>2026-12-30</b>
+      <div class="stats-line"><span class="threads">5 threads · Bitcoin trading models built with AI · crypto bull market · bank hacks and trust · self-custody and speed of money · liquidity vs M2 &middot; </span><a href="https://www.youtube.com/watch?v=Ui48I_fWmSg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li>Visser believes crypto is at the <b>beginning stages of a bull market</b>, as bank hacks push money and assets on-chain.</li><li>Visser's fast Bitcoin model returned <b>151%</b> in a five-year backtest, about 20% a year, while Bitcoin itself was roughly unchanged.</li><li>The slow model, filtered by the cross-asset risk monitor, tested <b>best overall</b> and averages about 5.7 signals a year.</li><li>After a long risk-off washout, Bitcoin was higher six months later in <b>seven of seven</b> cases since 2014.</li><li>Money supply is the wrong Bitcoin gauge for Visser: what counts is <b>what investors expect liquidity to do</b>.</li><li>US banking rests on trust: <b>$200 trillion</b> of assets against $20 trillion of deposits, by Visser's figures.</li><li>Being able to move money in seconds is a <b>defense</b>, so Visser would split savings across a bank, multi-sig, cold storage and a spending wallet.</li></ol></div>
+    </section>
+
+    
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
+    
+<section class="theme fold" id="models">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Back-tested</span>
+    <span class="theme-status">WAITING FOR SIGNALS</span><span class="ttag">crypto</span><span class="ttag">finance</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Two Bitcoin models beat holding in backtests; the slow one tested best</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Visser's fast Bitcoin model made 151% over five flat years for Bitcoin; the slow one, gated by the risk monitor, was the best overall.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The fast model returned <b>151%</b> over five years, an annual return of 20, while Bitcoin ended basically unchanged.</li><li><span class="dot" style="background:#3f6b2e;"></span>Adding the cross-asset risk monitor to the slow model brought a <b>major jump in total return</b> without much more volatility, so the Sharpe ratio rose.</li><li><span class="dot" style="background:#3f6b2e;"></span>The slow model averages <b>about 5.7 signals a year</b>, roughly three in and three out; the fast one trades much more often.</li><li><span class="dot" style="background:#3f6b2e;"></span>The monitor forced <b>14 early exits</b> in the test; they helped except for one period in 2019.</li><li><span class="dot" style="background:#3f6b2e;"></span>The first risk-on after a washout has come only <b>seven times in 12 years</b>. Bitcoin was higher six months later in all seven.</li><li><span class="dot" style="background:#3f6b2e;"></span>A third version trades only when both models agree, or on the slow model's call: fewer orders and a higher Sharpe ratio.</li><li><span class="dot" style="background:#3f6b2e;"></span>The monitor did not help the fast model, and mining and hash-rate data added nothing.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;More importantly, sitting in Bitcoin for the five years has done nothing.&#8221;<cite>— Jordi Visser</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · 2027</span></b><span>Jordi Visser: Expected to share in a crypto bull market, but traded in and out on model signals rather than held; Visser is waiting for signals.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser searched many permutations for models that had worked, and says a good backtest doesn't mean they will work in the future. The monitor data is part of Visser's paid subscription.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="bull-market">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">High conviction</span>
+    <span class="theme-status">EARLY STAGE</span><span class="ttag">crypto</span><span class="ttag">finance</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Bank hacks could speed up a crypto bull market that is just starting</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Visser sees crypto at the beginning of a bull market, with bank hacks now adding to AI agent commerce and tokenization as triggers.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Visser expects the crypto ecosystem to <b>gather steam in the coming year</b> as banks themselves move to blockchain, tokenization and stablecoins.</li><li><span class="dot" style="background:#3f6b2e;"></span>Agent-driven commerce plus tokenization was the trigger Visser first expected; the hackings now <b>speed up the decision making</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>The chain of broken trust started with the <b>"SaaS apocalypse"</b>, is spreading to banks, and then reaches money and stocks.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser's crypto index tracks <b>46 names in 10 sectors</b>. Bitcoin, Ethereum, Solana, Near and Zcash are among them.</li><li><span class="dot" style="background:#3f6b2e;"></span>Its agents and machine economy sector is up <b>12%</b> over 7 days versus Bitcoin, up 13% over 30 days and down 30% over 90.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser finds signals work better in a bull market that <b>very few people are in</b>, especially in a space this small.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;This is why I believe we're at the beginning stages of a bull market in crypto.&#8221;<cite>— Jordi Visser</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Ethereum (ETH)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Jordi Visser: Named among the coins that would receive money moving on-chain.</span></div><div class="namechip"><b>Solana (SOL)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Jordi Visser: Named among the coins that would receive money moving on-chain.</span></div><div class="namechip"><b>Near (NEAR)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Jordi Visser: Part of Visser's 46-name crypto basket.</span></div><div class="namechip"><b>Zcash (ZEC)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>Jordi Visser: Part of Visser's 46-name crypto basket.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">On timing, Visser says the only question is how long it takes.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="banks">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#a23f22;">High conviction</span>
+    <span class="theme-status">STRUCTURAL RISK</span><span class="ttag">finance</span><span class="ttag">policy</span>
+  </div>
+  <h2 style="border-left:4px solid #a23f22;">The one-vault banking system will break under AI, Visser says</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">The US system stacks $200 trillion of assets on $20 trillion of deposits, by Visser's figures, and shared software lets one hack spread.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>Visser counts <b>$200 trillion</b> of US assets against $20 trillion of deposits: "it's all based on trust".</li><li><span class="dot" style="background:#a23f22;"></span>If trust goes and cash moves under the mattress or into money market funds, the economy <b>slowly deleverages</b>, as in a recession.</li><li><span class="dot" style="background:#a23f22;"></span>Banks that share a software provider can fall together: <b>one gets hit, and all of them can get hit</b>.</li><li><span class="dot" style="background:#a23f22;"></span>Upgrading every bank globally is the only fix Visser sees for the current system, and it would take too much time.</li><li><span class="dot" style="background:#a23f22;"></span>The alternative is <b>one global ledger</b>, upgraded once, with fewer banks connected to it and no domino effect.</li><li><span class="dot" style="background:#a23f22;"></span>People on Wall Street point to incidents at Coinbase and Binance as proof that banks are safer. Visser says that confuses <b>an application with the asset</b>.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;Eventually, this will just break and succumb to the pressure of AI.&#8221;<cite>— Jordi Visser</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>JPMorgan (JPM)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>The example bank: comparing it with Coinbase is not the same as comparing it with Bitcoin.</span></div><div class="namechip"><b>Coinbase (COIN)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Its hack is cited by Wall Street as proof crypto is less safe; Visser separates the app from the asset.</span></div><div class="namechip"><b>Binance<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>Also cited by Wall Street skeptics for its incidents.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser doesn't claim the replacement is perfectly safe: "Nothing will be 100% safe ever."</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="speed">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Framework</span>
+    <span class="theme-status">SELF-CUSTODY</span><span class="ttag">crypto</span><span class="ttag">finance</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Split your savings across wallets: moving money fast is a defense</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Visser would divide $50,000 between a bank, a multi-sig wallet, cold storage and a spending wallet, each with different keys.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>In the $50,000 example, $25,000 sits in cold storage, which Visser calls <b>the safest place</b>.</li><li><span class="dot" style="background:#3f6b2e;"></span>It copies what savers did in the financial crisis: <b>$2.5 million</b> spread over 10 banks to keep each under the $250,000 FDIC limit.</li><li><span class="dot" style="background:#3f6b2e;"></span>Visser's access times: spending wallet <b>under a second</b>, bank 1-2 seconds, cold storage 5-10 seconds, two-tier multi-sig 15-30 seconds.</li><li><span class="dot" style="background:#3f6b2e;"></span>Speed cuts both ways: it <b>helps a hacker</b>, but it also lets owners move money away and lets networks patch quickly, including for quantum resistance.</li><li><span class="dot" style="background:#3f6b2e;"></span>Tokenized stocks could be turned into cash and spent <b>at a coffee shop</b> within seconds, which ordinary shares can't do.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Speed of money is a defense, and that is the thing.&#8221;<cite>— Jordi Visser</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The times assume you are near a computer. Cold storage is called "100% untouchable", yet Visser notes the small device is also easier to lose.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="liquidity">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contrarian</span>
+    <span class="theme-status">FED STILL TIGHTENING</span><span class="ttag">macro-rates</span><span class="ttag">crypto</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Bitcoin follows liquidity expectations, not money supply or a four-year cycle</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Visser says anyone trading Bitcoin off M2 charts lost a lot this year, because investors expected tighter liquidity while money supply grew.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Money supply hasn't fallen enough to <b>justify the fall in Bitcoin</b>, so the M2 link broke this year.</li><li><span class="dot" style="background:#8a6918;"></span>China is the counterexample: money supply has been growing rapidly and <b>the stock market has done nothing</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Since around June, investors have felt liquidity draining, on top of a tightening Fed and <b>uncertainty over AI</b>.</li><li><span class="dot" style="background:#8a6918;"></span>The four-year cycle arguably worked again, but <b>four signals are too few</b> to be robust.</li><li><span class="dot" style="background:#8a6918;"></span>Real two-year rates are rising because of the Fed, while <b>market inflation expectations are coming down</b>.</li><li><span class="dot" style="background:#8a6918;"></span>Visser sees AI as deflationary and expects the risk monitor to turn <b>before the Fed and the market agree</b> again.</li><li><span class="dot" style="background:#8a6918;"></span>The monitor was heading toward a red-arrow thrust signal on recording day, though Visser was not sure yet.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;If investors don't take risk, the money that's going into the system does nothing.&#8221;<cite>— Jordi Visser</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Visser expects liquidity expectations to improve for assets, but doesn't know what that means for the Fed.</div></div>
+    </div>
+  </div>
+</section>
+
+    <section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div><h2>The Playbook</h2><div class="playbook"><div class="card"><div class="sec-eye"></div><h3>Build a trading model with AI, then have other AIs check it</h3><p>Let one AI search and backtest until it finds something that works, then verify the numbers in another. Visser believes ChatGPT's persistent mode needs the $500 a month plan.</p><ol><li>Ask the AI to find the highest-rated models on GitHub that use a diversified approach to signals.</li><li>Have it run through permutations until an ensemble (breakout, buying pressure, trend) backtests well.</li><li>Connect a data source and include trading costs.</li><li>Add a market-regime filter and test whether it improves returns and drawdowns.</li><li>Compare versions: fast, slow, and only when both agree.</li><li>Take the work to a second AI to go back through the numbers.</li></ol></div><div class="card"><div class="sec-eye"></div><h3>Get a daily model signal by email and text</h3><p>Automate the data run and the alert, so nothing has to be checked by hand.</p><ol><li>Run the market data job at 3:45 each day.</li><li>Generate the model signal from that output at 4:00.</li><li>Send the signal by email and Twilio message.</li></ol></div></div></section>
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🎯</div><div class="tline"><span class="cat">Crypto:</span> <span class="txt">Decide your Bitcoin entry and exit rules before the move, then test them with trading costs included</span></div></div><div class="irow"><div class="ic">🌊</div><div class="tline"><span class="cat">Macro:</span> <span class="txt">Read real two-year rates and the dollar alongside M2 before calling liquidity loose</span></div></div><div class="irow"><div class="ic">🔐</div><div class="tline"><span class="cat">Security:</span> <span class="txt">Check how much of your cash depends on one bank, one app or one key</span></div></div><div class="irow"><div class="ic">🧪</div><div class="tline"><span class="cat">AI research:</span> <span class="txt">Have a second AI model audit any backtest the first one produced</span></div></div><div class="irow"><div class="ic">🧭</div><div class="tline"><span class="cat">Markets:</span> <span class="txt">Learn the crypto sectors now, so a rotation makes sense when it comes</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;This, in my opinion, cannot work. There is no chance that this can work.&#8221; <cite>— Jordi Visser, on the banking system</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;I've never bought into this. I've also never bought into the four-year cycle.&#8221; <cite>— Jordi Visser, on M2 charts for Bitcoin</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;Everything to me must move on chain. The plumbing of the financial system is old.&#8221; <cite>— Jordi Visser</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;I don't see a solution for the banking system other than the upgrade of every bank globally.&#8221; <cite>— Jordi Visser</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Jordi Visser:</b> The on-chain world and crypto ecosystem start to gather steam in the coming year <span class="cmeta">crypto bull market · gathers steam · 2027</span></div><div class="ritem"><b>Jordi Visser:</b> The cross-asset risk monitor gives a red-arrow thrust signal <span class="cmeta">risk monitor thrust signal · triggered · 2026-12-30</span> <i>if Not sure yet, but headed that way</i></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      
+      <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><p class="empty">Nothing notable found in this category for this video.</p></div>
+    </section>
+
+    
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>When Wealth Becomes Money</b> <span class="rel">article</span> &mdash; Visser's own September paper on how tokenization changes M2 and monetary economics <span class="tag">Jordi Visser</span></div><div class="ritem"><b>Why Bitcoin Matters (Marc Andreessen)</b> <span class="rel">article</span> &mdash; The 2014 essay that followed Visser's first contact with Bitcoin at Singularity University in 2013 <span class="tag">Jordi Visser</span></div><div class="ritem"><b>University of Michigan consumer confidence</b> <span class="rel">study</span> &mdash; Example of a gauge built to measure whether people have the confidence to take risk <span class="tag">Jordi Visser</span></div><div class="ritem"><b>ChatGPT (persistent mode)</b> <span class="rel">tool</span> &mdash; Ran the long search for a Bitcoin model <span class="tag">Jordi Visser</span></div><div class="ritem"><b>Gemini</b> <span class="rel">tool</span> &mdash; Used to go back through the numbers <span class="tag">Jordi Visser</span></div><div class="ritem"><b>Claude</b> <span class="rel">tool</span> &mdash; Used to check the backtest work; Visser says it can build the models too <span class="tag">Jordi Visser</span></div><div class="ritem"><b>GitHub</b> <span class="rel">tool</span> &mdash; Source of the highest-rated trading models used as raw material <span class="tag">Jordi Visser</span></div></div></div></section>
+
+    <section class="sec fold" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Cross-asset risk monitor</b> &mdash; Visser's index of correlation, dispersion, factors and breadth across assets, read as what investors expect liquidity to do.</div><div><b>Ensemble model</b> &mdash; A model of models: several signals vote, and volatility limits the position size.</div><div><b>Washout</b> &mdash; A long stretch of risk-off readings that leaves markets very oversold.</div><div><b>Sharpe ratio</b> &mdash; Return earned per unit of volatility.</div><div><b>Multi-sig wallet</b> &mdash; A crypto wallet that needs more than one key to move money.</div><div><b>Cold storage</b> &mdash; Crypto keys kept offline on a small device.</div></div></div>
+    </section>
+  </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
+</div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
+})();</script>
+<script>function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'← Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to…',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();</script>
+</body>
+</html>
