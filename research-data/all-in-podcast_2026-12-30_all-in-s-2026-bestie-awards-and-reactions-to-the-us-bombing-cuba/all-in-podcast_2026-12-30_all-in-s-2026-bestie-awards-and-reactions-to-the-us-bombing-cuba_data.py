@@ -5,7 +5,7 @@ META = {
     "speakers": "Jason Calacanis, Chamath Palihapitiya, David Sacks, David Friedberg",
     "date": "2026-12-30",
     "video_url": "https://www.youtube.com/watch?v=jCzAQb0EQgE",
-    "thread_line": "7 threads · Anthropic overtaking OpenAI · Micron and memory beating Nvidia · Bitcoin, private credit and Leopold's margin call · self-improving AI · Moderna's cancer vaccine and oral GLP-1 pills · data center votes and 2028 · SpaceX, Cybertruck and China's car exports",
+    "thread_line": "7 threads · Anthropic overtaking OpenAI · Micron and the memory makers' year, Nvidia's CEO ouster · Bitcoin, private credit and Leopold's margin call · self-improving AI · Moderna's cancer vaccine and oral GLP-1 pills · data center votes and 2028 · SpaceX, Cybertruck and China's car exports",
     "category": "market",
     "region": "",
 }
@@ -17,7 +17,7 @@ SNAPSHOT = [
     "Palihapitiya's loser is private credit lent to software companies: in one sample, 14% of loans were already marked down by at least 20%.",
     "Friedberg says AI that improves itself arrived at all the major labs in the last couple of months.",
     "The science pick is the Merck and Moderna personalized cancer vaccine, which passed phase three. Moderna's stock went up almost tenfold.",
-    "Local voters are now AI's bottleneck: 53 of 56 data center ballot measures imposed restrictions.",
+    "Palihapitiya's political winner is the county commissioner: 53 of 56 local data center ballot measures imposed restrictions.",
     "On the US strike in Havana, Sacks says it is too early to tell an opening salvo from a negotiating tactic or a one-off.",
 ]
 
@@ -39,7 +39,7 @@ THEMES = [
         "quote": {"text": "So, OpenAI acquired users, Anthropic acquired budgets, the curves crossed.", "cite": "— Chamath Palihapitiya"},
         "watch": "Sacks is an open opponent of the AI safety movement, so his monopoly warning is also a position in that fight.",
         "names": [
-            {"name": "Anthropic", "blurb": "Business execution \"legitimately great\", but on track for a frontier intelligence monopoly the government should resist.", "who": S, "stance": "UNCERTAIN", "conviction": "High", "horizon": None},
+            {"name": "Anthropic", "blurb": "Business execution \"legitimately great\", but on track for a frontier intelligence monopoly the government should resist.", "who": S, "stance": "UNCERTAIN", "conviction": "Medium", "horizon": None},
             {"name": "Anthropic", "blurb": "One of the most amazing businesses ever built; durability still to be proven.", "who": J, "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
             {"name": "Anthropic", "blurb": "Fastest growth and biggest IPO ever; his winner in business and politics, with Dario Amodei his best CEO.", "who": F, "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
             {"name": "OpenAI", "blurb": "Lost the tempo to Anthropic, IPO postponed; still a top-two lab.", "who": S, "stance": "NEGATIVE VIEW", "conviction": "Medium", "horizon": "2026"},
@@ -49,8 +49,8 @@ THEMES = [
     {
         "id": "memory-nvidia", "tags": ["semis", "ai-infra", "software"],
         "color": "green", "badge": "Shareholder returns", "status": "MICRON: 87% GROSS MARGIN LAST QUARTER",
-        "title": "Micron, SK Hynix and Samsung beat Nvidia in the year its CEO was ousted",
-        "lead": "Palihapitiya's winner is the memory trio, up more in value than Anthropic; Friedberg's loser is Nvidia.",
+        "title": "Memory makers won 2026; Nvidia's CEO was ousted and back in 11 days",
+        "lead": "Palihapitiya's winner is Micron, SK Hynix and Samsung, up more in value than Anthropic; Friedberg's loser is Nvidia.",
         "bullets": [
             "Micron's last quarter brought in $63.6 billion, against $13.6 billion the prior year, at an 87% gross margin. Palihapitiya says he has never seen that from a memory company.",
             "He picks Micron's Sanjay Mehrotra as best CEO: almost $600 billion of shareholder returns in the year, first by money made for institutional investors.",
@@ -85,7 +85,7 @@ THEMES = [
         "quote": {"text": "you're at the beginning of this massive technical revolution and you have no idea what it's going to mean for the incumbent.", "cite": "— Chamath Palihapitiya, on private credit"},
         "watch": "The Griffin story is the hosts' own understanding. Sacks says he doesn't know how much of the outcome was engineered.",
         "names": [
-            {"name": "Bitcoin (BTC)", "blurb": "Biggest loser of the year; the speculative cult is gone and he expects no new all-time high.", "who": J, "stance": "NEGATIVE VIEW", "conviction": "High", "horizon": None},
+            {"name": "Bitcoin (BTC)", "blurb": "Biggest loser of the year; the speculative cult is gone and he expects no new all-time high.", "who": J, "stance": "NEGATIVE VIEW", "conviction": "Medium", "horizon": None},
             {"name": "Bitcoin (BTC)", "blurb": "Comes back, new high included, if its encryption is shown to be AI-proof.", "stance": "UNCERTAIN", "conviction": "Medium", "horizon": None},
         ],
     },
@@ -118,7 +118,7 @@ THEMES = [
             "He and Calacanis both back **oral GLP-1 pills**, since needles were the main barrier. Calacanis's brother lost 40 pounds on them; he himself lost 44 on the injectable.",
             "Friedberg says this week's reports show peer-reviewed papers with fraudulent data, which may make entire branches of research false. He blames the pressure to publish for the next grant.",
             "The hosts say about 10% of papers might be affected, and that Nature and Harvard took research offline. Palihapitiya asks what it means for routine advice such as birth control and statins.",
-            "Friedberg credits NIH's Jay Bhattacharya with changing grants so that scientists are rewarded for checking whether findings hold up.",
+            "Friedberg praises NIH's Jay Bhattacharya for trying to change grants so that scientists are rewarded for checking whether findings hold up.",
             "Friedberg's own breakthrough is AI's run of math proofs: VP not equal to VNP, a matrix multiplication bound of 2.25 and the Riemann hypothesis. Palihapitiya thinks they mean nothing yet.",
         ],
         "quote": {"text": "I think the biggest impediment to broad scale adoption was the fact that it was an injectable.", "cite": "— Chamath Palihapitiya, on GLP-1 drugs"},
@@ -131,7 +131,7 @@ THEMES = [
     {
         "id": "politics-datacenters", "tags": ["policy", "geopolitics", "ai-infra"],
         "color": "amber", "badge": "Power shift", "status": "DEMOCRATIC WAVE IN THE MIDTERMS",
-        "title": "Voters blocked data centers, crushed Republicans and lifted the young left",
+        "title": "Voters restricted data centers, crushed Republicans and lifted the young left",
         "lead": "53 of 56 local data center measures imposed restrictions, so county commissioners now hold leverage over AI.",
         "bullets": [
             "Palihapitiya's political winner is the **county commissioner**: five people can hold up trillion-dollar companies in the biggest infrastructure cycle since World War II.",
@@ -162,7 +162,7 @@ THEMES = [
         "quote": {"text": "You can't just concede that to China.", "cite": "— David Sacks, on the car industry"},
         "watch": None,
         "names": [
-            {"name": "SpaceX (SPCX)", "blurb": "Turnaround of the year, from near bankruptcy to perhaps the most important organization in human history.", "who": F, "stance": "POSITIVE VIEW", "conviction": "High", "horizon": None},
+            {"name": "SpaceX (SPCX)", "blurb": "Turnaround of the year, from near bankruptcy to perhaps the most important organization in human history.", "who": F, "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": None},
             {"name": "Tesla (TSLA)", "blurb": "Cybertruck with FSD 15 is his best new tech; expects a really big 2027 for it.", "who": S, "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": "2027"},
         ],
     },
@@ -171,7 +171,7 @@ THEMES = [
 TAKEAWAYS = [
     {"icon": "\U0001F3AF", "tag": "Markets", "title": "Look for suppliers that get paid whichever AI model wins, as memory makers did this year."},
     {"icon": "\U0001F4B3", "tag": "Credit", "title": "Check any private credit fund you hold for loans to software companies."},
-    {"icon": "\U0001F510", "tag": "Crypto", "title": "Follow Bitcoin's encryption upgrade: both sides of the all-time-high argument turn on trust in it."},
+    {"icon": "\U0001F510", "tag": "Crypto", "title": "Follow Bitcoin's encryption upgrade: the case for a new high depends on it."},
     {"icon": "\U0001F3D7\uFE0F", "tag": "Energy", "title": "Read local ballot results and county rulings before counting on a data center build-out."},
     {"icon": "\U0001F6E1\uFE0F", "tag": "AI safety", "title": "Isolate the network and monitor constantly when you run agents; don't trust training alone."},
     {"icon": "\U0001FA7A", "tag": "Health", "title": "Ask your doctor which evidence supports a long-term prescription, and don't stop one because of a podcast."},
@@ -218,7 +218,7 @@ REFERENCES = [
     {"kind": "study", "name": "METR report on Anthropic", "by": None, "note": "Describes the scale of the company's internal agent swarms."},
     {"kind": "person", "name": "Sabine Hossenfelder", "by": F, "note": "Physicist whose YouTube channel he recommends; she read out a CERN scientist's letter about working only for grants."},
     {"kind": "person", "name": "Eric Weinstein", "by": J, "note": "Told Friedberg in an interview that the scientific grant system was corrupt."},
-    {"kind": "person", "name": "Jay Bhattacharya", "by": F, "note": "His post explained how NIH is changing grants to reward replication."},
+    {"kind": "person", "name": "Jay Bhattacharya", "by": F, "note": "His post explained how NIH is trying to change grants to reward replication."},
     {"kind": "show", "name": "Foundation (Apple TV)", "by": F, "note": "Watched all three seasons; sees advanced technology retreating to a small Terminus while a populist push tries to stamp it out."},
     {"kind": "book", "name": "The Co-Creation, by Olivia Judson", "by": C, "note": "Life's history through energy; read it before Nick Lane."},
     {"kind": "book", "name": "The Vital Question, by Nick Lane", "by": C, "note": "Same subject, much more technical and dense."},

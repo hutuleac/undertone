@@ -7,7 +7,7 @@
    "channel": "All-In Podcast",
    "date": "2026-12-30",
    "speakers": "Jason Calacanis, Chamath Palihapitiya, David Sacks, David Friedberg",
-   "thread_line": "7 threads · Anthropic overtaking OpenAI · Micron and memory beating Nvidia · Bitcoin, private credit and Leopold's margin call · self-improving AI · Moderna's cancer vaccine and oral GLP-1 pills · data center votes and 2028 · SpaceX, Cybertruck and China's car exports",
+   "thread_line": "7 threads · Anthropic overtaking OpenAI · Micron and the memory makers' year, Nvidia's CEO ouster · Bitcoin, private credit and Leopold's margin call · self-improving AI · Moderna's cancer vaccine and oral GLP-1 pills · data center votes and 2028 · SpaceX, Cybertruck and China's car exports",
    "category": "market",
    "region": "",
    "tags": [
@@ -29,7 +29,7 @@
      "ticker": "ANT",
      "display": "Anthropic",
      "stance": "UNCERTAIN",
-     "conviction": "High",
+     "conviction": "Medium",
      "horizon": null,
      "color": "amber"
     },
@@ -128,7 +128,7 @@
      "ticker": "BTC",
      "display": "Bitcoin",
      "stance": "NEGATIVE VIEW",
-     "conviction": "High",
+     "conviction": "Medium",
      "horizon": null,
      "color": "red"
     },
@@ -164,7 +164,7 @@
      "ticker": "SPCX",
      "display": "SpaceX",
      "stance": "POSITIVE VIEW",
-     "conviction": "High",
+     "conviction": "Medium",
      "horizon": null,
      "color": "green"
     },

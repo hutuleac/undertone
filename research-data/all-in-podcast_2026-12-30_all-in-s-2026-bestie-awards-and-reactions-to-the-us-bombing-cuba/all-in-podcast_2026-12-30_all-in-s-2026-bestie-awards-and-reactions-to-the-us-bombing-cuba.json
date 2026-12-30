@@ -6,7 +6,7 @@
   "speakers": "Jason Calacanis, Chamath Palihapitiya, David Sacks, David Friedberg",
   "date": "2026-12-30",
   "video_url": "https://www.youtube.com/watch?v=jCzAQb0EQgE",
-  "thread_line": "7 threads · Anthropic overtaking OpenAI · Micron and memory beating Nvidia · Bitcoin, private credit and Leopold's margin call · self-improving AI · Moderna's cancer vaccine and oral GLP-1 pills · data center votes and 2028 · SpaceX, Cybertruck and China's car exports",
+  "thread_line": "7 threads · Anthropic overtaking OpenAI · Micron and the memory makers' year, Nvidia's CEO ouster · Bitcoin, private credit and Leopold's margin call · self-improving AI · Moderna's cancer vaccine and oral GLP-1 pills · data center votes and 2028 · SpaceX, Cybertruck and China's car exports",
   "category": "market",
   "region": ""
  },
@@ -17,7 +17,7 @@
   "Palihapitiya's loser is private credit lent to software companies: in one sample, 14% of loans were already marked down by at least 20%.",
   "Friedberg says AI that improves itself arrived at all the major labs in the last couple of months.",
   "The science pick is the Merck and Moderna personalized cancer vaccine, which passed phase three. Moderna's stock went up almost tenfold.",
-  "Local voters are now AI's bottleneck: 53 of 56 data center ballot measures imposed restrictions.",
+  "Palihapitiya's political winner is the county commissioner: 53 of 56 local data center ballot measures imposed restrictions.",
   "On the US strike in Havana, Sacks says it is too early to tell an opening salvo from a negotiating tactic or a one-off."
  ],
  "themes": [
@@ -53,7 +53,7 @@
      "blurb": "Business execution \"legitimately great\", but on track for a frontier intelligence monopoly the government should resist.",
      "who": "David Sacks",
      "stance": "UNCERTAIN",
-     "conviction": "High",
+     "conviction": "Medium",
      "horizon": null
     },
     {
@@ -100,8 +100,8 @@
    "color": "green",
    "badge": "Shareholder returns",
    "status": "MICRON: 87% GROSS MARGIN LAST QUARTER",
-   "title": "Micron, SK Hynix and Samsung beat Nvidia in the year its CEO was ousted",
-   "lead": "Palihapitiya's winner is the memory trio, up more in value than Anthropic; Friedberg's loser is Nvidia.",
+   "title": "Memory makers won 2026; Nvidia's CEO was ousted and back in 11 days",
+   "lead": "Palihapitiya's winner is Micron, SK Hynix and Samsung, up more in value than Anthropic; Friedberg's loser is Nvidia.",
    "bullets": [
     "Micron's last quarter brought in $63.6 billion, against $13.6 billion the prior year, at an 87% gross margin. Palihapitiya says he has never seen that from a memory company.",
     "He picks Micron's Sanjay Mehrotra as best CEO: almost $600 billion of shareholder returns in the year, first by money made for institutional investors.",
@@ -182,7 +182,7 @@
      "blurb": "Biggest loser of the year; the speculative cult is gone and he expects no new all-time high.",
      "who": "Jason Calacanis",
      "stance": "NEGATIVE VIEW",
-     "conviction": "High",
+     "conviction": "Medium",
      "horizon": null
     },
     {
@@ -238,7 +238,7 @@
     "He and Calacanis both back **oral GLP-1 pills**, since needles were the main barrier. Calacanis's brother lost 40 pounds on them; he himself lost 44 on the injectable.",
     "Friedberg says this week's reports show peer-reviewed papers with fraudulent data, which may make entire branches of research false. He blames the pressure to publish for the next grant.",
     "The hosts say about 10% of papers might be affected, and that Nature and Harvard took research offline. Palihapitiya asks what it means for routine advice such as birth control and statins.",
-    "Friedberg credits NIH's Jay Bhattacharya with changing grants so that scientists are rewarded for checking whether findings hold up.",
+    "Friedberg praises NIH's Jay Bhattacharya for trying to change grants so that scientists are rewarded for checking whether findings hold up.",
     "Friedberg's own breakthrough is AI's run of math proofs: VP not equal to VNP, a matrix multiplication bound of 2.25 and the Riemann hypothesis. Palihapitiya thinks they mean nothing yet."
    ],
    "quote": {
@@ -275,7 +275,7 @@
    "color": "amber",
    "badge": "Power shift",
    "status": "DEMOCRATIC WAVE IN THE MIDTERMS",
-   "title": "Voters blocked data centers, crushed Republicans and lifted the young left",
+   "title": "Voters restricted data centers, crushed Republicans and lifted the young left",
    "lead": "53 of 56 local data center measures imposed restrictions, so county commissioners now hold leverage over AI.",
    "bullets": [
     "Palihapitiya's political winner is the **county commissioner**: five people can hold up trillion-dollar companies in the biggest infrastructure cycle since World War II.",
@@ -324,7 +324,7 @@
      "blurb": "Turnaround of the year, from near bankruptcy to perhaps the most important organization in human history.",
      "who": "David Friedberg",
      "stance": "POSITIVE VIEW",
-     "conviction": "High",
+     "conviction": "Medium",
      "horizon": null
     },
     {
@@ -352,7 +352,7 @@
   {
    "icon": "🔐",
    "tag": "Crypto",
-   "title": "Follow Bitcoin's encryption upgrade: both sides of the all-time-high argument turn on trust in it."
+   "title": "Follow Bitcoin's encryption upgrade: the case for a new high depends on it."
   },
   {
    "icon": "🏗️",
@@ -688,7 +688,7 @@
    "kind": "person",
    "name": "Jay Bhattacharya",
    "by": "David Friedberg",
-   "note": "His post explained how NIH is changing grants to reward replication."
+   "note": "His post explained how NIH is trying to change grants to reward replication."
   },
   {
    "kind": "show",
