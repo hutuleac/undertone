@@ -2,6 +2,184 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "all-in-podcast_2026-12-30_all-in-s-2026-bestie-awards-and-reactions-to-the-us-bombing-cuba.html",
+   "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+   "channel": "All-In Podcast",
+   "date": "2026-12-30",
+   "speakers": "Jason Calacanis, Chamath Palihapitiya, David Sacks, David Friedberg",
+   "thread_line": "7 threads · Anthropic overtaking OpenAI · Micron and memory beating Nvidia · Bitcoin, private credit and Leopold's margin call · self-improving AI · Moderna's cancer vaccine and oral GLP-1 pills · data center votes and 2028 · SpaceX, Cybertruck and China's car exports",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "biotech",
+    "crypto",
+    "finance",
+    "geopolitics",
+    "health",
+    "policy",
+    "robotics",
+    "semis",
+    "software",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "UNCERTAIN",
+     "conviction": "High",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2026",
+     "color": "red"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2026",
+     "color": "green"
+    },
+    {
+     "key": "sk-hynix",
+     "ticker": "000660.KS",
+     "display": "SK Hynix",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2026",
+     "color": "green"
+    },
+    {
+     "key": "samsung",
+     "ticker": "005930.KS",
+     "display": "Samsung",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2026",
+     "color": "green"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "crowdstrike",
+     "ticker": "CRWD",
+     "display": "CrowdStrike",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2026",
+     "color": "green"
+    },
+    {
+     "key": "palo-alto-networks",
+     "ticker": "PANW",
+     "display": "Palo Alto Networks",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2026",
+     "color": "green"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "UNCERTAIN",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "moderna",
+     "ticker": "MRNA",
+     "display": "Moderna",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "merck",
+     "ticker": "MRK",
+     "display": "Merck",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "garyvee_2026-12-30_how-to-build-an-audience-before-youre-an-expert.html",
    "title": "How to Build an Audience Before You’re an Expert",
    "channel": "GaryVee",
