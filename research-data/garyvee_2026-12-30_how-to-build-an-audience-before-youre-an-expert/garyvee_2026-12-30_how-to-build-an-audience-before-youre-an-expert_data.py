@@ -32,6 +32,7 @@ THEMES = [
             "Pick a hobby you are just starting, such as knitting, home brewing or puzzles, and **document it from day one**.",
             "Hedged phrases like \"I humbly see\" or \"I'm curious about\" leave **much more room to create** than speaking as an authority.",
             "Aim to be **authentic when you speak**, not authoritative; waiting to be an expert held people back for decades.",
+            "Vaynerchuk calls content one of the **few moats of the next decade**: a must for the company, better still if you do it yourself.",
             "Shared interests such as golf, wine or sports can **win business better than authority**, because people buy from people.",
             "That applies in regulated work too. To a UBS employee: the only difference is that **you can't say illegal things**.",
             "Vaynerchuk treats **\"personal brand\" as slang for reputation** and \"imposter syndrome\" as a new name for insecurity.",
@@ -54,7 +55,7 @@ THEMES = [
             "About 80% of information is consumed on a phone, and 80% of that on social networks, by Vaynerchuk's figures.",
             "Social posts also feed **AI search answers** and will guide the purchases AI agents make.",
             "Three things don't change: **value, volume and humility**. Value can be a laugh, a tactic, an idea or 20 minutes of Jets talk.",
-            "Every event is a **production day**: an improvised answer may become the clip that brings in business.",
+            "In-person events are **exploding because people yearn for them**, and each one is a production day: an improvised answer may become the clip that brings in business.",
             "If a post gets no views, the first small group that saw it didn't like it. **Blame the content, not a shadow ban**.",
         ],
         "quote": {"text": "The people have spoken. Zucks didn't ban you.", "cite": "— Gary Vaynerchuk"},
@@ -95,6 +96,7 @@ THEMES = [
             "The pressure is real: an AI video may cost 49 cents instead of $400,000, which changes parts of the agency business.",
             "Cutting 200 people to save 1,800 jobs is a choice Vaynerchuk **says owners may face**.",
             "One hypothesis for 2035: 13 to 25 companies take most of the money, and governments **subsidize a three-day work week**.",
+            "In that scenario Google, Meta and Apple win, firms like Salesforce and Canva are **out of business**, and governments step in because 70% unemployment can't stand.",
             "Memorizing and repeating facts is **now worthless**, since Claude can answer in a second.",
         ],
         "quote": {"text": "I think the number one thing you could do to push your employees is to get them as AI native as possible cuz that's their only defense mechanism.", "cite": "— Gary Vaynerchuk"},
@@ -133,13 +135,12 @@ TAKEAWAYS = [
 HOT_TAKES = [
     {"take": "personal brand is slang for reputation", "cite": "— Gary Vaynerchuk", "theme": "learn-in-public", "why": "dismisses the term"},
     {"take": "People need a short-term ROI to justify investing in their business, and that's why most people stay small.", "cite": "— Gary Vaynerchuk", "theme": "free-reach", "why": "blames owners"},
-    {"take": "one of the theories by 2035 is extreme capitalism leads to a form of socialism", "cite": "— Gary Vaynerchuk", "theme": "ai-jobs", "why": "dated, contrarian scenario"},
-    {"take": "there is no way to get scaled awareness in 2026", "cite": "— Gary Vaynerchuk, on skipping digital marketing", "theme": "free-reach", "why": "absolute"},
+    {"take": "there is no way to get scaled awareness in 2026. Like what are you going to do? Knock door to door", "cite": "— Gary Vaynerchuk, on skipping digital marketing", "theme": "free-reach", "why": "absolute"},
     {"take": "I really think you created your ceilings.", "cite": "— Gary Vaynerchuk", "theme": "say-your-thing", "why": "many would disagree"},
 ]
 
 CLAIMS = [
-    {"who": "Gary Vaynerchuk", "claim": "AI and robots do not replace most small-business employees in the next 24 months", "metric": "AI job replacement in small businesses", "target": "not eating it up", "by": "2028-12", "condition": None, "entity": None, "theme": "ai-jobs"},
+    {"who": "Gary Vaynerchuk", "claim": "AI and robots do not replace most small-business employees in the next 24 months", "metric": "AI job replacement in small businesses", "target": "not eating it up", "by": "24 months", "condition": None, "entity": None, "theme": "ai-jobs"},
     {"who": "Gary Vaynerchuk", "claim": "Extreme capitalism leads to a form of socialism, with government-subsidized three-day work weeks", "metric": "companies holding most of the finances", "target": "13 to 25", "by": "2035", "condition": "One hypothesis, if a few giants put most other companies out of business", "entity": None, "theme": "ai-jobs"},
     {"who": "Gary Vaynerchuk", "claim": "Free social media awareness goes away when glasses replace the phone", "metric": "free organic reach", "target": "gone", "by": None, "condition": "When the phone is no longer the primary device", "entity": None, "theme": "free-reach"},
     {"who": "Gary Vaynerchuk", "claim": "Someone can go from zero to 10 million followers by documenting themselves learning something", "metric": "followers", "target": "10 million", "by": None, "condition": None, "entity": None, "theme": "learn-in-public"},
@@ -170,7 +171,6 @@ OTHER_NEWS = [
 GLOSSARY = [
     {"term": "Underpriced attention", "def": "A platform where many people are reading or watching but few are posting, so reach is cheap."},
     {"term": "AEO / GEO", "def": "Making content show up in the answers of AI assistants, as SEO does for search engines."},
-    {"term": "UGC", "def": "User-generated content: posts made by ordinary creators rather than by the brand."},
     {"term": "Production day", "def": "Any event or meeting that is also filmed to be cut into posts."},
 ]
 

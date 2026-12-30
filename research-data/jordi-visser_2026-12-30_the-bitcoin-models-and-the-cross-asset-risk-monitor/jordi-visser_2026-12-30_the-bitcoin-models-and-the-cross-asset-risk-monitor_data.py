@@ -40,7 +40,7 @@ THEMES = [
         "quote": {"text": "More importantly, sitting in Bitcoin for the five years has done nothing.", "cite": "— Jordi Visser"},
         "watch": "Visser searched many permutations for models that had worked, and says a good backtest doesn't mean they will work in the future. The monitor data is part of Visser's paid subscription.",
         "names": [
-            {"name": "Bitcoin (BTC)", "who": "Jordi Visser", "stance": "POSITIVE VIEW", "conviction": "High", "horizon": "2027",
+            {"name": "Bitcoin (BTC)", "who": "Jordi Visser", "stance": "POSITIVE VIEW", "conviction": "Medium", "horizon": "2027",
              "blurb": "Expected to share in a crypto bull market, but traded in and out on model signals rather than held; Visser is waiting for signals."},
         ],
     },
