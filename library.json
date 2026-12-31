@@ -379,6 +379,251 @@
    "entities": []
   },
   {
+   "html": "growyourwealth_2026-12-30_ies-din-semiconductori-pana-la-jumatatea-anului.html",
+   "title": "Ies din semiconductori până la jumătatea anului",
+   "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
+   "date": "2026-12-30",
+   "speakers": "GrowYourWealth",
+   "thread_line": "6 threads · exit from Nvidia, AMD and Broadcom by mid-2027 · bank stock picks for 2027 · Treasury yields above 5% · SpaceX and Nvidia chips · Nebius and Oracle financing · how to spot a market bottom",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "finance",
+    "macro-rates",
+    "semis",
+    "software",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "SELLING-REDUCING",
+     "conviction": "High",
+     "horizon": "by mid-2027",
+     "color": "red"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "SELLING-REDUCING",
+     "conviction": "Medium",
+     "horizon": "by mid-2027",
+     "color": "red"
+    },
+    {
+     "key": "broadcom",
+     "ticker": "AVGO",
+     "display": "Broadcom",
+     "stance": "SELLING-REDUCING",
+     "conviction": "Medium",
+     "horizon": "by mid-2027",
+     "color": "red"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "caterpillar",
+     "ticker": "CAT",
+     "display": "Caterpillar",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "crowdstrike",
+     "ticker": "CRWD",
+     "display": "CrowdStrike",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "palo-alto-networks",
+     "ticker": "PANW",
+     "display": "Palo Alto Networks",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "eli-lilly",
+     "ticker": "LLY",
+     "display": "Eli Lilly",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "micron",
+     "ticker": "MU",
+     "display": "Micron",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "alphabet",
+     "ticker": "GOOGL",
+     "display": "Alphabet",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "rocket-lab",
+     "ticker": "RKLB",
+     "display": "Rocket Lab",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "green"
+    },
+    {
+     "key": "ast-spacemobile",
+     "ticker": "ASTS",
+     "display": "AST SpaceMobile",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "nebius",
+     "ticker": "NBIS",
+     "display": "Nebius",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "ondas",
+     "ticker": "ONDS",
+     "display": "Ondas",
+     "stance": "OWNS",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "sofi",
+     "ticker": "SOFI",
+     "display": "SoFi",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "robinhood",
+     "ticker": "HOOD",
+     "display": "Robinhood",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "centrus-energy",
+     "ticker": "LEU",
+     "display": "Centrus Energy",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "iren",
+     "ticker": "IREN",
+     "display": "IREN",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
    "html": "jordi-visser_2026-12-30_the-bitcoin-models-and-the-cross-asset-risk-monitor.html",
    "title": "The Bitcoin Models and the Cross-Asset Risk Monitor",
    "channel": "Jordi Visser",

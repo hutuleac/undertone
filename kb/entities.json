@@ -1272,6 +1272,7 @@
   "uncork-capital": {"name": "Uncork Capital", "ticker": null, "kind": "company", "aliases": []},
   "unicredit": {"name": "UniCredit", "ticker": null, "kind": "company", "aliases": []},
   "uniswap": {"name": "Uniswap", "ticker": "UNI", "kind": "crypto", "aliases": ["uniswap (uni)"]},
+  "united-airlines": {"name": "United Airlines", "ticker": "UAL", "kind": "company", "aliases": ["united airlines (ual)"]},
   "united-rentals": {"name": "United Rentals", "ticker": "URI", "kind": "company", "aliases": ["united rentals (uri)"]},
   "united-states": {"name": "United States", "ticker": null, "kind": "country", "aliases": []},
   "unitedhealth": {"name": "UnitedHealth", "ticker": "UNH", "kind": "company", "aliases": ["unitedhealth (unh)"]},
