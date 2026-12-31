@@ -25,25 +25,25 @@ REVIEWED = os.path.join("kb", "question_reviews.json")   # video ids already wei
 MIN_MATCH = 0.18   # on the first seven pages: finds 68% of cited briefs when hidden, 0.4 extra hints per brief
 
 CSS = """
-.q-ans{font-family:var(--serif);font-size:clamp(19px,1.7vw,25px);line-height:1.45;margin:14px 0 0;max-width:62ch;text-wrap:pretty;}
+.q-ans{font-family:var(--serif);font-size:clamp(21px,1.88vw,27px);line-height:1.45;margin:14px 0 0;max-width:62ch;text-wrap:pretty;}
 .q-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 44px;margin:14px 0 0;}
-.q-grid h3,.q-split h3{font-size:17px;margin:0 0 4px;font-weight:600;}
-.q-it{padding:16px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55;}
+.q-grid h3,.q-split h3{font-size:18.5px;margin:0 0 4px;font-weight:600;}
+.q-it{padding:16px 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.55;}
 .q-it p,.q-split p{margin:0;}
-.q-n{display:flex;align-items:center;gap:4px;margin:0 0 8px;font-size:12.5px;color:var(--muted);}
+.q-n{display:flex;align-items:center;gap:4px;margin:0 0 8px;font-size:13.5px;color:var(--muted);}
 .q-n i{width:8px;height:8px;border-radius:50%;background:var(--brand);}.q-n span{margin-left:5px;}
-.q-who{margin:8px 0 0!important;font-size:13px;line-height:1.7;color:var(--muted);}
+.q-who{margin:8px 0 0!important;font-size:14.5px;line-height:1.7;color:var(--muted);}
 .q-who a,.q-it small a{color:var(--muted);text-underline-offset:3px;}
-.q-it blockquote{margin:10px 0 0;font-family:var(--serif);font-size:17px;line-height:1.45;}
+.q-it blockquote{margin:10px 0 0;font-family:var(--serif);font-size:18.5px;line-height:1.45;}
 .q-it blockquote small{display:block;font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin-top:3px;}
 .q-play{color:var(--brand)!important;margin-left:6px;white-space:nowrap;font-variant-numeric:tabular-nums;}
 .q-two{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin:14px 0 0;}
-.q-two h3{font-size:17px;margin:0 0 10px;font-weight:600;}
-.q-read,.q-split .q-read{margin:18px 0 0;font-size:15.5px;line-height:1.55;max-width:80ch;}.q-read b{color:var(--brand);}
-.q-split{padding:22px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55;}
-.q-split>h3{font-family:var(--serif);font-size:20px;}
+.q-two h3{font-size:18.5px;margin:0 0 10px;font-weight:600;}
+.q-read,.q-split .q-read{margin:18px 0 0;font-size:17px;line-height:1.55;max-width:80ch;}.q-read b{color:var(--brand);}
+.q-split{padding:22px 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.55;}
+.q-split>h3{font-family:var(--serif);font-size:22px;}
 .q-it ol{margin:8px 0 0;padding-left:20px;}.q-it li{margin-bottom:5px;}
-.q-when{color:var(--muted);font-size:13.5px;}
+.q-when{color:var(--muted);font-size:15px;}
 @media (max-width:760px){.q-two{grid-template-columns:1fr;row-gap:22px;}}
 """
 

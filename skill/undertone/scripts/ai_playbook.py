@@ -92,19 +92,19 @@ def build_all(db):
 
 CSS = """
 .ap-bar{margin:14px 0 6px;}
-.ap-bar input{width:100%;max-width:520px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;}
+.ap-bar input{width:100%;max-width:520px;font:inherit;font-size:17.5px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;}
 .ap-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
-.ap-chips button{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:transparent;color:inherit;cursor:pointer;}
+.ap-chips button{font:inherit;font-size:15.5px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:transparent;color:inherit;cursor:pointer;}
 .ap-chips button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;}
 html.dark .ap-chips button[aria-pressed=true]{color:#1c1a17;}
-#ap-n{font-size:13px;color:var(--muted);margin:10px 0 0;}
+#ap-n{font-size:14.5px;color:var(--muted);margin:10px 0 0;}
 .ap{border-top:1px solid var(--line);}
 .ap summary{cursor:pointer;padding:13px 0;line-height:1.45;}
 .ap summary b{font-weight:600;}
-.ap summary small{display:block;font-size:13px;color:var(--muted);}
-.ap-body{padding:0 0 16px 18px;font-size:15px;line-height:1.55;max-width:75ch;}
+.ap summary small{display:block;font-size:14.5px;color:var(--muted);}
+.ap-body{padding:0 0 16px 18px;font-size:16.5px;line-height:1.55;max-width:75ch;}
 .ap-body p{margin:0 0 8px;}.ap-body ol{margin:0 0 10px;padding-left:20px;}.ap-body li{margin-bottom:4px;}
-.ap-src{font-size:13px;color:var(--muted);}.ap-src a{color:var(--brand);text-underline-offset:3px;}
+.ap-src{font-size:14.5px;color:var(--muted);}.ap-src a{color:var(--brand);text-underline-offset:3px;}
 """
 
 # Filters stay out of the address and history: NAV_JS relies on both for its Back link.

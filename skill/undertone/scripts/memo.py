@@ -285,8 +285,8 @@ def _page(kicker, title, byline, sections):
 <script>(function(){{var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{{t=localStorage.getItem('theme')}}catch(e){{}}function a(){{d.classList.toggle('dark',t?t==='dark':m.matches)}}a();m.addEventListener('change',function(){{if(!t)a()}});window.toggleTheme=function(){{t=d.classList.contains('dark')?'light':'dark';try{{localStorage.setItem('theme',t)}}catch(e){{}}a()}}}})();</script>
 <title>{esc(kicker)}: {esc(title)}</title>
 <style>{g.CSS}
-.memo-h{{font-family:var(--serif);font-size:clamp(17px,1.3vw,21px);margin:0 0 10px;}}
-.memo-ev{{font-size:13px;color:var(--muted);margin:10px 0 0;}}
+.memo-h{{font-family:var(--serif);font-size:clamp(18.5px,1.41vw,23px);margin:0 0 10px;}}
+.memo-ev{{font-size:14.5px;color:var(--muted);margin:10px 0 0;}}
 .memo-ev a{{color:var(--brand);text-underline-offset:3px;}}
 .memo-list{{margin:16px 0 0;padding-left:20px;line-height:1.6;}}
 .memo-list li{{margin-bottom:8px;}}

@@ -214,9 +214,9 @@ def ties(db, key, esc):
 CSS = """
 .pos{list-style:none;margin:18px 0 0;padding:0;}
 .pos li:not([hidden]){display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(220px,3fr) minmax(220px,2.6fr);gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;}
-.pos .axis:not([hidden]){padding:0 0 4px;font-size:12px;color:var(--muted);}
+.pos .axis:not([hidden]){padding:0 0 4px;font-size:13px;color:var(--muted);}
 .pos .axis .track{height:18px;background:none;}.pos .axis span{position:absolute;}
-.who b{font-weight:600;}small{color:var(--muted);font-size:12.5px;}
+.who b{font-weight:600;}small{color:var(--muted);font-size:13.5px;}
 .track{position:relative;height:54px;margin-right:10px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat;}
 .d{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;opacity:.95;}
 .d::after{content:"";position:absolute;inset:-7px;}
@@ -225,16 +225,16 @@ CSS = """
 .d:hover,.d:focus-visible{outline:2px solid var(--ink);outline-offset:2px;z-index:2;}
 :root{--pos:#3f6b2e;--mid:#a37a14;--neg:#a23f22;}html.dark{--pos:#86bd6c;--mid:#d9b04a;--neg:#e58264;}
 .st{font-weight:600;}.st.s2{color:var(--pos);}.st.s1{color:var(--mid);}.st.s0{color:var(--neg);}
-.now{font-size:14px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
+.now{font-size:15.5px;line-height:1.5;}.now p,.dl p{margin:3px 0 0;}
 .dl a,.now a{color:var(--muted);text-underline-offset:3px;}
-.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:15px;line-height:1.55;}
+.dl{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 44px;font-size:16.5px;line-height:1.55;}
 .dl li{padding:13px 0;border-bottom:1px solid var(--line);}.dl small{display:block;margin-top:4px;}.dl b small{display:inline;}
-.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:17px;}
-.dl.next li{display:flex;gap:16px;}.by{flex:0 0 104px;color:var(--brand);font-weight:600;font-size:14px;}
+.dl.th a{color:var(--ink);font-weight:600;}.dl q{font-family:var(--serif);font-size:18.5px;}
+.dl.next li{display:flex;gap:16px;}.by{flex:0 0 114px;color:var(--brand);font-weight:600;font-size:15.5px;}
 .dl .play{color:var(--brand);margin-left:8px;white-space:nowrap;font-variant-numeric:tabular-nums;}
 .ties small{display:inline;}
-.key{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
-.more{margin:16px 0 0;font:inherit;font-size:14px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
+.key{font-size:15px;color:var(--muted);margin:12px 0 0;max-width:80ch;}
+.more{margin:16px 0 0;font:inherit;font-size:15.5px;font-weight:600;color:var(--brand);background:none;border:1px solid var(--line);border-radius:20px;padding:9px 18px;cursor:pointer;}
 @media (max-width:760px){.pos li:not([hidden]){grid-template-columns:1fr;}.pos .axis .who,.pos .axis .now{display:none;}.track{margin:0 8px;}
 /* phone: a track keeps only the lanes it uses, and one dot says nothing the date below doesn't */
 .pos li:not(.axis) .track{height:44px;}
