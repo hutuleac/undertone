@@ -192,3 +192,12 @@ GLOSSARY = [
     {"term": "Section 179", "def": "US tax provision allowing immediate deduction of qualifying equipment purchases, such as aircraft used in business."},
     {"term": "NIL", "def": "Name, image and likeness payments to college athletes; Kortes's analogy for loan-officer signing checks."},
 ]
+
+REFERENCES = []
+
+PLAYBOOK = [{'name': 'Get into mortgage lending',
+  'when': 'if you want to test the career',
+  'steps': ['Take the 20-hour licensing course',
+            'Learn the basics and lead generation',
+            'Join a team that hands you leads at a lower split',
+            'Move to finding your own clients']}]

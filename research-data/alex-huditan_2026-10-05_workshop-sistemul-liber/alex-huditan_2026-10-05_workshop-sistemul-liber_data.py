@@ -161,3 +161,33 @@ GLOSSARY = [
     {"term": "Time on post", "def": "How long readers stay on a post, which he calls the strongest Facebook ranking signal."},
     {"term": "Ho'oponopono", "def": "A Hawaiian forgiveness practice he cites as an example practical step."},
 ]
+
+REFERENCES = [{'kind': 'tool',
+  'name': 'Stripe',
+  'by': 'Alex Huditan',
+  'note': 'Takes the payment and redirects the buyer straight into the WhatsApp group.'},
+ {'kind': 'tool',
+  'name': 'ManyChat',
+  'by': 'Alex Huditan',
+  'note': 'Automates replies only on pages and Instagram, not on a personal profile.'},
+ {'kind': 'tool', 'name': 'Gumroad / Stan Store', 'by': 'Alex Huditan', 'note': 'Ways to sell without a registered company.'},
+ {'kind': 'person', 'name': 'Tony Robbins', 'by': 'Alex Huditan', 'note': 'Example of telling a painful family story lightly.'}]
+
+PLAYBOOK = [{'ai': 'business',
+  'kind': 'tip',
+  'name': "Have the model build a script that flags who didn't take part",
+  'what': 'Built with Claude for a rule: react to the daily post within 24 hours or you are removed',
+  'tool': 'Claude',
+  'who': 'Alex Huditan',
+  'theme': '24h-rule'},
+ {'name': 'Paid 10-day challenge',
+  'when': 'selling a first small product',
+  'steps': ['Post stories about it for a week from your personal profile',
+            'Collect sign-ups by private message and reply with a payment link',
+            'Redirect the payment page to a muted WhatsApp group',
+            'Send one short video exercise a day for 10 days',
+            'Remove anyone who does not react within 24 hours',
+            'Offer the next product at half price, only to finishers and only for four days']},
+ {'name': 'Make your experience teachable',
+  'when': 'when your advice sounds vague',
+  'steps': ['Take one thing you learned to do', 'Break it into step one, two and three', 'Give it away for free first and see who reacts']}]

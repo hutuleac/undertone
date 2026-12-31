@@ -179,3 +179,28 @@ GLOSSARY = [
     {"term": "Healing to 101%", "def": "Gottman-style idea that each conflict should end slightly better than before rather than slightly worse (99%)."},
     {"term": "Iron John", "def": "A fable by Robert Bly's retelling where the caged wild man represents repressed vitality."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Iron John (Robert Bly)', 'by': 'Shaan Puri', 'note': 'The fable behind good boy, wild man and great king.'},
+ {'kind': 'person', 'name': 'Gary Halbert', 'by': 'Shaan Puri', 'note': 'Money is lost selling people what they should want.'},
+ {'kind': 'person', 'name': 'Kevin Kelly', 'by': 'Shaan Puri', 'note': 'The cost of being himself was greatness; he gave it up.'},
+ {'kind': 'person', 'name': 'The Gottmans', 'by': 'Shaan Puri', 'note': 'Predict divorce from how couples fight and repair.'},
+ {'kind': 'person', 'name': 'Andrew Wilkinson', 'by': 'Shaan Puri', 'note': 'Introduced him to his coach.'},
+ {'kind': 'person', 'name': 'Steve Jobs', 'by': 'Shaan Puri', 'note': 'Dots only connect backwards, so make each one bold.'},
+ {'kind': 'show', 'name': 'Tom Hardy on Charles Bronson', 'by': 'Shaan Puri', 'note': 'On cutting a little piece of yourself off.'}]
+
+PLAYBOOK = [{'name': 'A-B-Z',
+  'when': 'when a goal feels too big',
+  'steps': ['A: write where you really are',
+            'Z: write the vivid happy ending',
+            'B: choose only the next step',
+            'Do B, then set a new A and B; Z stays']},
+ {'name': 'Find the permission you want',
+  'when': 'before asking anyone for advice',
+  'steps': ['Ask what permission you are really seeking',
+            'Ask why several times until you reach the fear',
+            'Decide whether you can give it to yourself']},
+ {'name': 'Repair to 101%',
+  'when': 'in an argument at home',
+  'steps': ['Ask what you are both trying to do here',
+            'Choose a response instead of a reaction',
+            'Break the tension with humour or ask to rewind']}]

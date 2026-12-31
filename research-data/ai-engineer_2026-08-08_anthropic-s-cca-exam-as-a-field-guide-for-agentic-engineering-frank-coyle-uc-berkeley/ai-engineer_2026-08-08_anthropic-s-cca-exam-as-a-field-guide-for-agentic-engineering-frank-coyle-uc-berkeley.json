@@ -243,5 +243,77 @@
    "term": "Böhm-Jacopini theorem",
    "def": "1966 proof that sequence, conditionals and loops suffice for Turing completeness."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Build the agent loop yourself",
+   "what": "The model only asks for a tool; your code runs it and feeds the result back",
+   "steps": [
+    "Call the model with the messages",
+    "Read stop_reason",
+    "If it is tool_use, run the tool and append the result",
+    "Call again until the model stops"
+   ],
+   "who": "Frank Coyle",
+   "theme": "stop-reason-loop"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Always check why the model stopped",
+   "what": "Running out of tokens also stops it, leaving a partial answer you must handle",
+   "who": "Frank Coyle",
+   "theme": "stop-reason-loop"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "One agent, one job, one or two tools",
+   "what": "More context costs more and confuses the model; a big window is no reason to fill it",
+   "who": "Frank Coyle",
+   "theme": "specialized-agents"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give a critic agent only the claim and the evidence",
+   "what": "Without the reasoning behind the claim it is less likely to drift into agreement",
+   "who": "Frank Coyle",
+   "theme": "specialized-agents"
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Böhm and Jacopini (1966) on program structure",
+   "by": "Frank Coyle",
+   "note": "Sequence, conditions and loops are all a language needs; agents now have the loop."
+  },
+  {
+   "kind": "person",
+   "name": "Boris Cherny",
+   "by": "Frank Coyle",
+   "note": "Says his job is now writing loops."
+  },
+  {
+   "kind": "person",
+   "name": "Peter Steinberger",
+   "by": "Frank Coyle",
+   "note": "Designs loops that prompt agents."
+  },
+  {
+   "kind": "person",
+   "name": "Sister Corita Kent",
+   "by": "Frank Coyle",
+   "note": "Quoted: nothing is a mistake, there is no win and no fail."
+  },
+  {
+   "kind": "product",
+   "name": "CCA exam (Anthropic)",
+   "by": "Frank Coyle",
+   "note": "$99, scenario based; its domains work as a free syllabus."
+  }
  ]
 }

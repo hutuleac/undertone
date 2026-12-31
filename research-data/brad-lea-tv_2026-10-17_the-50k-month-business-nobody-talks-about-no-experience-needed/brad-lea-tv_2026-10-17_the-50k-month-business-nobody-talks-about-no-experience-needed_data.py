@@ -114,3 +114,17 @@ GLOSSARY = [
     {"term": "Book of business", "def": "The portfolio of merchant accounts a rep has signed, which keeps producing income and can be sold."},
     {"term": "Chargeback", "def": "A disputed card payment reversed back to the customer, which costs the merchant."},
 ]
+
+REFERENCES = []
+
+PLAYBOOK = [{'name': 'Daily input scoreboard',
+  'when': 'every working day in sales',
+  'steps': ['Start 20 new conversations',
+            'Do 10 follow-ups',
+            'Collect 3 statements before you stop',
+            'Record how many calls each statement took']},
+ {'name': 'Believe your own offer',
+  'when': 'before pitching a small saving',
+  'steps': ['Turn the monthly saving into a yearly one',
+            'Multiply it over 10 years',
+            'Add what else you improve, such as service and answering the phone']}]

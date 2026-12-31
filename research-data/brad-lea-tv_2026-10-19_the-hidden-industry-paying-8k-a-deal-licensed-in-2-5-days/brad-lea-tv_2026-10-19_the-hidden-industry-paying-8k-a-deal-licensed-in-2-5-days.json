@@ -353,5 +353,17 @@
    "term": "NIL",
    "def": "Name, image and likeness payments to college athletes; Kortes's analogy for loan-officer signing checks."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Get into mortgage lending",
+   "when": "if you want to test the career",
+   "steps": [
+    "Take the 20-hour licensing course",
+    "Learn the basics and lead generation",
+    "Join a team that hands you leads at a lower split",
+    "Move to finding your own clients"
+   ]
+  }
  ]
 }

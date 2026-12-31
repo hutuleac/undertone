@@ -240,5 +240,67 @@
    "term": "Media kit",
    "def": "A creator's portfolio of best-performing videos sent to brands."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Six-part product video",
+   "when": "before filming any promotion",
+   "steps": [
+    "Hook in the first three seconds",
+    "Name the problem",
+    "Show it happened to you or someone close",
+    "Give a reason to trust you",
+    "Show how life changed",
+    "Only then show the product"
+   ]
+  },
+  {
+   "name": "Land a paid video retainer",
+   "when": "to steady commission income",
+   "steps": [
+    "Make a few videos that prove you can get views",
+    "Collect the best ones in a media kit",
+    "Email brands and agencies or apply on platforms",
+    "Agree a monthly package, such as 30 videos"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Think and Grow Rich (Napoleon Hill)",
+   "by": "Danny Fisher",
+   "note": "Read it and 'actually believed it'."
+  },
+  {
+   "kind": "article",
+   "name": "Instructions Before Visiting Earth (James McCrae)",
+   "by": "Brad Lea",
+   "note": "A piece he read aloud from."
+  },
+  {
+   "kind": "tool",
+   "name": "Kalodata",
+   "by": "Danny Fisher",
+   "note": "Finds products with rising revenue on TikTok Shop; he says he is not affiliated."
+  },
+  {
+   "kind": "tool",
+   "name": "Tribe",
+   "by": "Danny Fisher",
+   "note": "Place to apply for paid video work; he knows the founder."
+  },
+  {
+   "kind": "tool",
+   "name": "ManyChat",
+   "by": "Danny Fisher",
+   "note": "Sends the product link by private message."
+  },
+  {
+   "kind": "person",
+   "name": "Alex Hormozi",
+   "by": "Danny Fisher",
+   "note": "Never easier to make money, never harder to focus."
+  }
  ]
 }

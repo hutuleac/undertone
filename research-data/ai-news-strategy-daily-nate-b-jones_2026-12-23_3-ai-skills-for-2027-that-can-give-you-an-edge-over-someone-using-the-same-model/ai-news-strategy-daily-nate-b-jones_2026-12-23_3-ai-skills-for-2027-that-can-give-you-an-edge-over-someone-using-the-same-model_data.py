@@ -156,3 +156,26 @@ GLOSSARY = [
     {"term": "Bitter lesson", "def": "As he applies it: give each new model the chance to show how much of your added help it no longer needs."},
     {"term": "Meta skill", "def": "A skill that helps you build another skill, here one based on your own professional judgment."},
 ]
+
+REFERENCES = [{'kind': 'show',
+  'name': "Tobi Lütke's interview with David Senra",
+  'by': 'Nate B Jones',
+  'note': "Source of the 'make it 10 times faster' story."}]
+
+PLAYBOOK = [{'ai': 'business',
+  'kind': 'workflow',
+  'name': 'Turn your hard-to-explain judgement calls into a skill',
+  'what': 'Back-test the agent on your past decisions until it reasons like you',
+  'steps': ['Gather dozens of past decisions with the request, notes and your reply',
+            'Keep your decision and reasons out of the evidence and set some cases aside',
+            'Talk the odd cases through with the agent for a first draft of the skill',
+            'Have it run the old cases with a recommendation, a reason and what it still needs',
+            'Revise where it disagreed with you and rerun the set'],
+  'who': 'Nate B Jones',
+  'theme': 'hill-climbing'},
+ {'name': 'Ask for 10x',
+  'when': 'when an app you use daily is slow',
+  'steps': ['Pick one irritating operation and have the agent time it',
+            'Ask where the time goes, then ask for 10 times faster',
+            'Build the alternative and run both versions against the same baseline',
+            'Check that quality held and nothing was lost']}]

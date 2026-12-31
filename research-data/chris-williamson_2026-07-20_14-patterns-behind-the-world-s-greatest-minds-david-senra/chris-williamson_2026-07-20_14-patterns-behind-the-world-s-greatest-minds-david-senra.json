@@ -270,5 +270,87 @@
    "term": "Internal scorecard",
    "def": "Judging your own success by a private, self-defined standard (e.g. 'did I make something I'm proud of') rather than by external metrics like downloads, revenue, or other people's opinions."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Argue the other side first",
+   "when": "before trying to persuade someone",
+   "steps": [
+    "State the strongest version of the opposing view",
+    "Check that they agree it is fair",
+    "Then make your own case"
+   ]
+  },
+  {
+   "name": "Would you consume it yourself?",
+   "when": "before publishing anything",
+   "steps": [
+    "Go through the finished piece as a consumer",
+    "If you would not choose it, do not post it",
+    "If you would, work just as hard to get it seen"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Against the Odds (James Dyson)",
+   "by": "David Senra",
+   "note": "The most important book for his own career; 5,127 failed prototypes before one worked."
+  },
+  {
+   "kind": "book",
+   "name": "Michael Jordan: The Life (Roland Lazenby)",
+   "by": "David Senra",
+   "note": "700 pages; shows Jordan as a sponge for useful information."
+  },
+  {
+   "kind": "book",
+   "name": "Memoir by Arnold Schwarzenegger's former girlfriend",
+   "by": "David Senra",
+   "note": "Recommended for what it shows about him before fame; title not given."
+  },
+  {
+   "kind": "show",
+   "name": "The Last Dance",
+   "by": "David Senra",
+   "note": "Gives the 'dictator' image of Jordan that the biography corrects."
+  },
+  {
+   "kind": "show",
+   "name": "Netflix documentary on Kanye West",
+   "by": "David Senra",
+   "note": "Early years, when he refused to be talked down."
+  },
+  {
+   "kind": "person",
+   "name": "Josh Wolfe",
+   "by": "David Senra",
+   "note": "Chips on shoulders put chips in pockets."
+  },
+  {
+   "kind": "person",
+   "name": "Rick Rubin",
+   "by": "David Senra",
+   "note": "Make the thing you would want even if nobody saw it."
+  },
+  {
+   "kind": "person",
+   "name": "Charlie Munger",
+   "by": "David Senra",
+   "note": "Argue the other side first; keep a few good people close for life."
+  },
+  {
+   "kind": "person",
+   "name": "Daniel Ek",
+   "by": "David Senra",
+   "note": "Stay away from the circus."
+  },
+  {
+   "kind": "person",
+   "name": "David Ogilvy",
+   "by": "David Senra",
+   "note": "You can't save souls in an empty church."
+  }
  ]
 }

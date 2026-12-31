@@ -158,3 +158,12 @@ GLOSSARY = [
     {"term": "Franchisor royalty", "def": "Ongoing fee a franchisee pays the franchisor for brand, systems and coaching."},
     {"term": "Recurring monthly revenue", "def": "Contracted repeat service income, here from apartment security and 90-day filter changes."},
 ]
+
+REFERENCES = []
+
+PLAYBOOK = [{'name': 'Sell a service with proof',
+  'when': 'door to door, commercial clients',
+  'steps': ['Look at the thing nobody checks, such as the roof filters',
+            'Take a free photo and show the owner',
+            'Explain the cost of leaving it',
+            'Offer a recurring visit, here every 90 days']}]

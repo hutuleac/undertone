@@ -108,3 +108,16 @@ HOT_TAKES = [
 OTHER_NEWS = []
 
 GLOSSARY = []
+
+REFERENCES = [{'kind': 'study',
+  'name': 'Unnamed research on developers who lean on AI',
+  'by': 'CodeHead',
+  'note': 'They do worse when the AI is taken away; the video names no source.'},
+ {'kind': 'tool', 'name': 'Claude Code', 'by': 'CodeHead', 'note': 'Uses it every day; good, but no longer the bottleneck.'}]
+
+PLAYBOOK = [{'ai': 'coding',
+  'kind': 'tip',
+  'name': 'Try one problem before opening the AI',
+  'what': 'It shows whether you use the tool for speed or because you forgot how',
+  'who': 'CodeHead',
+  'theme': 'ai-dependency-atrophy'}]

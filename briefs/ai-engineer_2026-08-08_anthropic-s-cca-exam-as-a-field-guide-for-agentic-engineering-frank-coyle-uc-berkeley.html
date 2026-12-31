@@ -309,7 +309,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-    
+    <section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div><h2>The Playbook</h2><div class="playbook"><div class="card"><div class="sec-eye"></div><h3>Build the agent loop yourself</h3><p>The model only asks for a tool; your code runs it and feeds the result back</p><ol><li>Call the model with the messages</li><li>Read stop_reason</li><li>If it is tool_use, run the tool and append the result</li><li>Call again until the model stops</li></ol></div><div class="card"><div class="sec-eye"></div><h3>Always check why the model stopped</h3><p>Running out of tokens also stops it, leaving a partial answer you must handle</p><ol></ol></div><div class="card"><div class="sec-eye"></div><h3>One agent, one job, one or two tools</h3><p>More context costs more and confuses the model; a big window is no reason to fill it</p><ol></ol></div><div class="card"><div class="sec-eye"></div><h3>Give a critic agent only the claim and the evidence</h3><p>Without the reasoning behind the claim it is less likely to drift into agreement</p><ol></ol></div></div></section>
 
     <section class="sec">
       <div class="sec-eye">What to do with this</div>
@@ -343,7 +343,7 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
-    
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Böhm and Jacopini (1966) on program structure</b> <span class="rel">article</span> &mdash; Sequence, conditions and loops are all a language needs; agents now have the loop. <span class="tag">Frank Coyle</span></div><div class="ritem"><b>Boris Cherny</b> <span class="rel">person</span> &mdash; Says his job is now writing loops. <span class="tag">Frank Coyle</span></div><div class="ritem"><b>Peter Steinberger</b> <span class="rel">person</span> &mdash; Designs loops that prompt agents. <span class="tag">Frank Coyle</span></div><div class="ritem"><b>Sister Corita Kent</b> <span class="rel">person</span> &mdash; Quoted: nothing is a mistake, there is no win and no fail. <span class="tag">Frank Coyle</span></div><div class="ritem"><b>CCA exam (Anthropic)</b> <span class="rel">product</span> &mdash; $99, scenario based; its domains work as a free syllabus. <span class="tag">Frank Coyle</span></div></div></div></section>
 
     <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>
