@@ -292,6 +292,7 @@ def _page(kicker, title, byline, sections):
 .memo-list li{{margin-bottom:8px;}}
 .traj{{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;}}
 </style>
+{g.ANALYTICS}
 </head>
 <body>
 <div class="page">

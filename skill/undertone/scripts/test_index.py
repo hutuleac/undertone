@@ -30,4 +30,7 @@ alias = dict(re.findall(r"(\w+): '(\w+)'", re.search(r"ALIAS = \{(.*?)\}", g.IND
 assert {"dossiers", "channel", "dev", "life", "ro"} <= set(alias) and set(alias.values()) <= views
 # sections, filters and searches are history entries; only apply() may rewrite the current one in place
 assert "history.pushState" in g.INDEX_JS and "addEventListener('popstate', read)" in g.INDEX_JS
+# every page type loads the visit counter: brief, index and memo templates
+assert src.count("{ANALYTICS}\n</head>") == 2
+assert "{g.ANALYTICS}\n</head>" in open(g.memo.__file__, encoding="utf-8").read()
 print("index ok")

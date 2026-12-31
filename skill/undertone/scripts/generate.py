@@ -79,6 +79,7 @@ import os
 import re
 import shutil
 import sys
+from urllib.parse import quote
 import unicodedata
 
 from build_kb import DB_PATH as KB_PATH, build as build_kb
@@ -502,6 +503,16 @@ html.dark .m-blurb,html.dark .hit-text{color:#c4bfb2;}
 
 SITE_NAME = "underTone"
 SITE_URL = "https://hutuleac.github.io/undertone/"
+# Visit counter, no cookies. Skips localhost and file://; a device opts out by opening any brief with #toggle-goatcounter.
+ANALYTICS = '<script data-goatcounter="https://undertone-hithub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+
+
+def write_sitemap():
+    pages = sorted(p for d in ("", "dossiers/", "memos/") for p in glob.glob(d + "*.html"))
+    urls = "\n".join(f"<url><loc>{SITE_URL}{'' if p == 'index.html' else quote(p)}</loc></url>" for p in pages)
+    with open("sitemap.xml", "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                f"{urls}\n</urlset>\n")
 
 
 def social_meta(title, desc):
@@ -870,6 +881,7 @@ def build_html(data):
 {social_meta(META['title'], describe(META))}
 <style>{CSS}</style>
 <script>document.documentElement.classList.add('js')</script>
+{ANALYTICS}
 </head>
 <body>
 <div class="page brief">
@@ -1659,6 +1671,7 @@ def build_index():
 <title>{SITE_NAME} — YouTube Research Briefs</title>
 {social_meta("YouTube Research Briefs", f"{len(briefs)} theme-grouped briefs on markets, AI and the people building them: tickers, quotes and takes.")}
 <style>{INDEX_CSS}</style>
+{ANALYTICS}
 </head>
 <body>
 <div class="page">
@@ -1704,6 +1717,7 @@ def build_index():
     }
     with open("library.json", "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=1, ensure_ascii=False)
+    write_sitemap()
 
     for w in reg.summary_warnings() + kb_warnings:
         print(f"warning: {w}")
