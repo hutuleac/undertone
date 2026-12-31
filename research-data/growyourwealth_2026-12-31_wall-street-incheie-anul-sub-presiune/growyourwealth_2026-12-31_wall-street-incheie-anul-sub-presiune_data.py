@@ -116,7 +116,7 @@ THEMES = [
         "names": [
             _n("SpaceX (SPCX)", "Estimates unchanged after the report; AI infrastructure is now a separate line to track.", "WATCHING", "Medium", "2027"),
             _n("Anthropic", "Buys computing capacity from SpaceX; its models were reportedly used to train SpaceX and Tesla systems."),
-            _n("Tesla (TSLA)", "Q4 deliveries next; no confirmed financial effect from the Anthropic report.", "WATCHING", "None", "Q4 deliveries"),
+            _n("Tesla (TSLA)", "Q4 deliveries next; no confirmed financial effect from the Anthropic report."),
         ],
     },
     {
@@ -138,8 +138,8 @@ THEMES = [
         "watch": "The Broadcom call rests on expectations the author also describes as very high, which leaves less room for a positive surprise.",
         "names": [
             _n("Broadcom (AVGO)", "Expects excellent results and a rising stock toward the end of January.", "POSITIVE VIEW", "Medium", "end of January 2027"),
-            _n("Nvidia (NVDA)", "Fell 2.50%; 2027 depends on customers' funding and returns.", "WATCHING", "Medium", "2027"),
-            _n("AMD (AMD)", "A chance to gain share if interest becomes firm orders and better margins.", "WATCHING", "Medium", "2027"),
+            _n("Nvidia (NVDA)", "Fell 2.50%; 2027 depends on customers' funding and returns."),
+            _n("AMD (AMD)", "A chance to gain share if interest becomes firm orders and better margins."),
         ],
     },
     {
@@ -161,15 +161,15 @@ THEMES = [
         "quote": None,
         "watch": "The 24 December note listed these companies as holdings; this one gives no position sizes or changes.",
         "names": [
-            _n("Nebius (NBIS)", "Return on invested capital and dilution matter as much as revenue growth.", "WATCHING", "Medium", "2027"),
-            _n("Oracle (ORCL)", "Must fund and convert its cloud backlog into profitable revenue.", "WATCHING", "Medium", "2027"),
-            _n("Rocket Lab (RKLB)", "Neutron could lift its competitive position; delays would raise funding needs.", "WATCHING", "Medium", "2027"),
-            _n("Palantir (PLTR)", "Less exposed to data center costs, but its valuation is rate-sensitive.", "WATCHING", "Medium", "2027"),
-            _n("Ondas (ONDS)", "Needs firm orders and margins to support its valuation; dilution risk.", "WATCHING", "Medium", "2027"),
-            _n("SoFi (SOFI)", "Can add customers and profit; funding cost and credit quality matter.", "WATCHING", "Low", "2027"),
-            _n("Robinhood (HOOD)", "Can widen its products; would lose if speculative activity falls.", "WATCHING", "Low", "2027"),
-            _n("Centrus Energy (LEU)", "Can expand HALEU capacity; the risk is project execution.", "WATCHING", "Low", "2027"),
-            _n("IREN (IREN)", "Expanding AI infrastructure; funding, energy and Bitcoin volatility are the risks.", "WATCHING", "Low", "2027"),
+            _n("Nebius (NBIS)", "Return on invested capital and dilution matter as much as revenue growth."),
+            _n("Oracle (ORCL)", "Must fund and convert its cloud backlog into profitable revenue."),
+            _n("Rocket Lab (RKLB)", "Neutron could lift its competitive position; delays would raise funding needs."),
+            _n("Palantir (PLTR)", "Less exposed to data center costs, but its valuation is rate-sensitive."),
+            _n("Ondas (ONDS)", "Needs firm orders and margins to support its valuation; dilution risk."),
+            _n("SoFi (SOFI)", "Can add customers and profit; funding cost and credit quality matter."),
+            _n("Robinhood (HOOD)", "Can widen its products; would lose if speculative activity falls."),
+            _n("Centrus Energy (LEU)", "Can expand HALEU capacity; the risk is project execution."),
+            _n("IREN (IREN)", "Expanding AI infrastructure; funding, energy and Bitcoin volatility are the risks."),
         ],
     },
 ]

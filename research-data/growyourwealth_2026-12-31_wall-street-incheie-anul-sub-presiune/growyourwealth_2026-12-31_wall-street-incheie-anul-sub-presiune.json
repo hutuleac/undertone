@@ -165,9 +165,9 @@
      "name": "Tesla (TSLA)",
      "blurb": "Q4 deliveries next; no confirmed financial effect from the Anthropic report.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
+     "stance": "CASUAL MENTION",
      "conviction": "None",
-     "horizon": "Q4 deliveries"
+     "horizon": null
     }
    ]
   },
@@ -204,17 +204,17 @@
      "name": "Nvidia (NVDA)",
      "blurb": "Fell 2.50%; 2027 depends on customers' funding and returns.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Medium",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "AMD (AMD)",
      "blurb": "A chance to gain share if interest becomes firm orders and better margins.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Medium",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     }
    ]
   },
@@ -245,73 +245,73 @@
      "name": "Nebius (NBIS)",
      "blurb": "Return on invested capital and dilution matter as much as revenue growth.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Medium",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "Oracle (ORCL)",
      "blurb": "Must fund and convert its cloud backlog into profitable revenue.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Medium",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "Rocket Lab (RKLB)",
      "blurb": "Neutron could lift its competitive position; delays would raise funding needs.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Medium",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "Palantir (PLTR)",
      "blurb": "Less exposed to data center costs, but its valuation is rate-sensitive.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Medium",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "Ondas (ONDS)",
      "blurb": "Needs firm orders and margins to support its valuation; dilution risk.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Medium",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "SoFi (SOFI)",
      "blurb": "Can add customers and profit; funding cost and credit quality matter.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Low",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "Robinhood (HOOD)",
      "blurb": "Can widen its products; would lose if speculative activity falls.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Low",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "Centrus Energy (LEU)",
      "blurb": "Can expand HALEU capacity; the risk is project execution.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Low",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     },
     {
      "name": "IREN (IREN)",
      "blurb": "Expanding AI infrastructure; funding, energy and Bitcoin volatility are the risks.",
      "who": "GrowYourWealth",
-     "stance": "WATCHING",
-     "conviction": "Low",
-     "horizon": "2027"
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null
     }
    ]
   }
