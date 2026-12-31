@@ -251,5 +251,62 @@
    "term": "System",
    "def": "The collection of daily habits you follow, as opposed to the goal you are aiming at."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Two-minute rule",
+   "when": "starting a habit",
+   "steps": [
+    "Scale the habit down to two minutes or less",
+    "Do only that version and measure showing up, not results",
+    "Make it standard before you improve it"
+   ]
+  },
+  {
+   "name": "Bad-day version",
+   "when": "when time or energy runs short",
+   "steps": [
+    "Decide in advance what the smallest version is",
+    "Reduce the scope but keep the schedule",
+    "If you miss a day, never miss the next one"
+   ]
+  },
+  {
+   "name": "Alien test",
+   "when": "when reviewing your priorities",
+   "steps": [
+    "Picture an alien who sees only your actions, not your reasons",
+    "Write down the priorities it would list",
+    "Compare them with the ones you claim"
+   ]
+  },
+  {
+   "name": "Phone in another room",
+   "when": "every morning",
+   "steps": [
+    "Leave the phone in another room",
+    "Collect it at lunch"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Atomic Habits (James Clear)",
+   "by": "James Clear",
+   "note": "His own book; he would now add the question 'what would this look like if it was fun?'"
+  },
+  {
+   "kind": "person",
+   "name": "Ed Latimore",
+   "by": "James Clear",
+   "note": "The heaviest weight at the gym is the front door."
+  },
+  {
+   "kind": "person",
+   "name": "Steven Pressfield",
+   "by": "James Clear",
+   "note": "A wolf makes a territory its own by walking it every day."
+  }
  ]
 }

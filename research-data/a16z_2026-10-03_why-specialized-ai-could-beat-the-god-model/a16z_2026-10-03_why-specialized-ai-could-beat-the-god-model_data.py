@@ -163,3 +163,18 @@ GLOSSARY = [
     {"term": "Orthogonality thesis", "def": "The claim that intelligence and goals or ethics are independent."},
     {"term": "Bring your own cloud", "def": "Deploying a vendor's software inside the customer's own cloud or on-prem environment."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Satya Nadella', 'by': 'Amjad Masad', 'note': 'On why companies must own their intelligence.'},
+ {'kind': 'person', 'name': 'Alex Karp', 'by': 'Amjad Masad', 'note': "Warned that model companies move into their partners' businesses."},
+ {'kind': 'person',
+  'name': 'Noam Brown',
+  'by': 'Alex Atallah',
+  'note': 'Smarter agents have become better at coordinating with each other.'},
+ {'kind': 'tool', 'name': 'Qwen 8B', 'by': 'Amjad Masad', 'note': 'Small open model he trains into classifiers, such as a cost estimator.'}]
+
+PLAYBOOK = [{'ai': 'agents',
+  'kind': 'tip',
+  'name': 'Split agents by domain, with one chief of staff on top',
+  'what': 'Narrow agents can be tuned and quality-checked; one top agent coordinates them',
+  'who': 'Alex Atallah',
+  'theme': 'general-vs-specialized'}]

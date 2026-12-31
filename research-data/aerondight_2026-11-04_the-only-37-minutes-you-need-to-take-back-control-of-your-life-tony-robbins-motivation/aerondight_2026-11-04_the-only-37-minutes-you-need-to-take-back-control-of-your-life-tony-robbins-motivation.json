@@ -181,5 +181,61 @@
    "term": "Type one / type two decisions",
    "def": "Bezos' split between hard-to-reverse and easily reversible choices."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Decide, commit, resolve",
+   "when": "when you feel stuck",
+   "steps": [
+    "Pick one small decision and one big overdue one",
+    "Decide, which means cutting off the other options",
+    "Take one action within minutes, such as booking the meeting",
+    "Promise yourself you will not go back"
+   ]
+  },
+  {
+   "name": "OOCEMR for big decisions",
+   "when": "always on paper, never in your head",
+   "steps": [
+    "Outcomes: write what you want, rank it and add the why",
+    "Options: find at least three",
+    "Consequences: list the upside and downside of each",
+    "Evaluate: estimate how likely each one is",
+    "Mitigate: combine options to cut the downside",
+    "Resolve: choose and act"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Power of Positive Thinking (Norman Vincent Peale)",
+   "by": "Tony Robbins",
+   "note": "He interviewed Peale at 92; only people in cemeteries have no problems."
+  },
+  {
+   "kind": "book",
+   "name": "Tony Robbins' book of 50 financial interviews",
+   "by": "Tony Robbins",
+   "note": "The best investors decide without having all the information."
+  },
+  {
+   "kind": "article",
+   "name": "New York Times article on a time-management study",
+   "by": "Tony Robbins",
+   "note": "People who did more during COVID reported being more satisfied."
+  },
+  {
+   "kind": "person",
+   "name": "Jim Rohn",
+   "by": "Tony Robbins",
+   "note": "Resolve means promising yourself you will never give up."
+  },
+  {
+   "kind": "person",
+   "name": "Ray Kurzweil",
+   "by": "Tony Robbins",
+   "note": "The gambler who always wins: no limits means no value."
+  }
  ]
 }

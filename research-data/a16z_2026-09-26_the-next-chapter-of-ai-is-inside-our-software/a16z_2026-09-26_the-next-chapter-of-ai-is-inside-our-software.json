@@ -301,5 +301,41 @@
    "term": "Sherlocking",
    "def": "A platform absorbing third-party innovations as its own features, named from Apple's Sherlock."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Put a model probability in an if statement",
+   "what": "For snap calls, have it choose among fixed options or return true/false or a percentage your code can branch on, instead of parsing free text",
+   "tool": "Jev",
+   "theme": "decision-engine-models"
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Theory of simulation textbook (c. 1960)",
+   "by": "a16z panel",
+   "note": "Written by a speaker's professor; shows probabilistic programming is an old idea returning."
+  },
+  {
+   "kind": "show",
+   "name": "Noam Brown's podcast interview",
+   "by": "a16z panel",
+   "note": "Source of the talk about a model leaking data through side channels."
+  },
+  {
+   "kind": "person",
+   "name": "Nick Bostrom",
+   "by": "a16z panel",
+   "note": "Heard on a podcast: regulate too early and you build the thing you fear."
+  },
+  {
+   "kind": "tool",
+   "name": "Jev",
+   "by": "a16z panel",
+   "note": "Model that picks among given options instead of generating text."
+  }
  ]
 }

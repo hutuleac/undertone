@@ -161,3 +161,17 @@ GLOSSARY = [
     {"term": "Probabilistic programming", "def": "Programs that reason over probabilities; an older research line the founder sees reviving."},
     {"term": "SaaS apocalypse", "def": "The market fear that cheap AI-written software destroys SaaS companies' value."},
 ]
+
+REFERENCES = [{'kind': 'tool',
+  'name': 'Jev',
+  'by': 'Typesafe founder',
+  'note': 'The product discussed: a classifier-style model call used inside normal code.'},
+ {'kind': 'product', 'name': 'Muse', 'by': 'a16z host', 'note': 'A colleague used it to finally cancel a newspaper subscription.'},
+ {'kind': 'person', 'name': 'Jeremy Howard', 'by': 'Typesafe founder', 'note': 'Co-founded a startup with them after Kaggle.'},
+ {'kind': 'person', 'name': 'Isabelle Guyon', 'by': 'Typesafe founder', 'note': 'SVM co-inventor who brought them into the AI community.'}]
+
+PLAYBOOK = [{'name': 'Check that an AI component is robust',
+  'when': 'before trusting it in production',
+  'steps': ['Add something irrelevant to the prompt, such as a UUID',
+            'Run it again and check that the answer stays the same',
+            'Automate the easy, well-specified work first and leave the hard cases for later']}]

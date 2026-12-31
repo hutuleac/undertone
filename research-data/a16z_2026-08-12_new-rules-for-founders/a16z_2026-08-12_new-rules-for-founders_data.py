@@ -201,3 +201,28 @@ GLOSSARY = [
     {"term": "Harness wars", "def": "Tan's predicted 2027 competitive phase for AI agent interfaces/harnesses once compute costs drop enough for consumer-scale usage."},
     {"term": "API line", "def": "Venkatesh Rao's concept describing whether a worker (e.g., an Uber driver) operates above or below an app's control logic; Tan argues AI erodes this line by letting agents negotiate back with software."},
 ]
+
+REFERENCES = [{'kind': 'tool',
+  'name': 'Open Claw',
+  'by': 'Garry Tan',
+  'note': 'The agent he runs at full strength, then turns good runs into skill files.'},
+ {'kind': 'tool', 'name': 'Hermes Agent', 'by': 'Garry Tan', 'note': 'Alternative agent he names for the same method.'},
+ {'kind': 'tool', 'name': 'G Stack / G Brain', 'by': 'Garry Tan', 'note': 'His own open-source agent tools.'},
+ {'kind': 'tool', 'name': 'Memory Palace', 'by': 'Garry Tan', 'note': 'Open-source memory project he compares his own pipeline with.'},
+ {'kind': 'show',
+  'name': 'Light Cone podcast',
+  'by': 'Garry Tan',
+  'note': 'The Boris Cherny episode is what pushed him to start building again.'},
+ {'kind': 'person', 'name': 'Boris Cherny', 'by': 'Garry Tan', 'note': 'Creator of Claude Code.'}]
+
+PLAYBOOK = [{'ai': 'agents',
+  'kind': 'workflow',
+  'name': 'Turn a good agent run into a reusable skill',
+  'what': 'Do the task once with a fully loaded agent, then freeze what worked so it runs again',
+  'steps': ['Run the task with an agent given plenty of context',
+            'Iterate until the result is right',
+            'Convert the successful trace into markdown, code and tests',
+            'Schedule it if it repeats'],
+  'tool': 'Open Claw, Hermes Agent',
+  'who': 'Garry Tan',
+  'theme': 'markdown-employee'}]

@@ -259,5 +259,58 @@
    "term": "PRD",
    "def": "Product requirements document, the written spec that traditionally came before a prototype."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Ask for data at the right moment",
+   "when": "designing onboarding",
+   "steps": [
+    "Do not ask for a long list of data points at sign-up",
+    "Ask only for what the current task needs",
+    "Offer to store it for next time"
+   ]
+  },
+  {
+   "name": "Turn one insight into a product",
+   "when": "early product work",
+   "steps": [
+    "Commit to the insight, not to one solution",
+    "List several product versions of the same insight",
+    "Build a prototype instead of a six-page document",
+    "Write down second- and third-order effects before shipping"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Mark Pincus",
+   "by": "Manuel Bronstein",
+   "note": "Own a verb, and get married to your insights rather than to one version of the product."
+  },
+  {
+   "kind": "tool",
+   "name": "Muse",
+   "by": "Manuel Bronstein",
+   "note": "One of several assistants he runs the same task through to compare speed."
+  },
+  {
+   "kind": "tool",
+   "name": "Instinct",
+   "by": "Manuel Bronstein",
+   "note": "The other assistant he runs side by side."
+  },
+  {
+   "kind": "product",
+   "name": "Whoop",
+   "by": "Manuel Bronstein",
+   "note": "Shares its data with an assistant to plan nutrition and exercise."
+  },
+  {
+   "kind": "tool",
+   "name": "Spawn (Jacob Sansbury)",
+   "by": "Josh Elman",
+   "note": "Made a game live on the podcast with it; the making was the fun part."
+  }
  ]
 }

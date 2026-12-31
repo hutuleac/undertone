@@ -342,5 +342,48 @@
    "term": "Chyron",
    "def": "The text crawl at the bottom of a TV news screen."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Sit out the outrage cycle",
+   "when": "when a story explodes online",
+   "steps": [
+    "Ask what happened before the video started",
+    "Wait about 2.5 days, the usual half-life of a cycle",
+    "See whether anyone still talks about it before taking a side"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Me and Ted Against the World (Reese Schonfeld)",
+   "by": "Marc Andreessen",
+   "note": "The founding story of CNN by the man who built it with Ted Turner; source of the 'Randomonium' idea."
+  },
+  {
+   "kind": "study",
+   "name": "Availability cascades paper (Timur Kuran, Cass Sunstein)",
+   "by": "Marc Andreessen",
+   "note": "Explains viral outrage cycles and the 'availability entrepreneur' who picks the case to push."
+  },
+  {
+   "kind": "person",
+   "name": "René Girard",
+   "by": "Marc Andreessen",
+   "note": "Scapegoating works because people forget it is a cycle."
+  },
+  {
+   "kind": "show",
+   "name": "All in the Family",
+   "by": "Marc Andreessen",
+   "note": "Written to mock Archie Bunker, who became its star; watch old episodes to see how heated the past was."
+  },
+  {
+   "kind": "show",
+   "name": "Family Ties",
+   "by": "Marc Andreessen",
+   "note": "Same backfire in the 1980s: the conservative foil became the favourite."
+  }
  ]
 }
