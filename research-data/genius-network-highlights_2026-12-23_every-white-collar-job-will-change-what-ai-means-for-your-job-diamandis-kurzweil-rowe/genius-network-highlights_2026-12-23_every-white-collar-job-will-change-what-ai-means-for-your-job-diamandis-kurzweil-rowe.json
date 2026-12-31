@@ -430,5 +430,102 @@
    "term": "DOS conversation",
    "def": "Dan Sullivan's exercise of listing a person's or market's dangers, opportunities and strengths."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Test an AI replacement against the whole pipeline",
+   "what": "A 30-day call-centre test only closed buyers already sold, and sales later fell off",
+   "theme": "bottom-up-ai"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Let the person doing the work say where AI helps",
+   "what": "Pay by output so they tell you which step AI wins and which needs a human",
+   "theme": "bottom-up-ai"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Ask automation, simplicity, system before hiring",
+   "what": "A three-question gate that lifted revenue per person",
+   "steps": [
+    "Can a tool do it better",
+    "Can you cut the bottom 20% of the work each quarter",
+    "Can what is in your head become structured data"
+   ],
+   "theme": "shrinking-team"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Organise the data first, then point the model at it",
+   "what": "85% of any AI problem is the data you feed it",
+   "theme": "shrinking-team"
+  },
+  {
+   "name": "Quarterly cut",
+   "when": "every quarter, each person",
+   "steps": [
+    "List what you worked on",
+    "Measure what each task produced",
+    "Drop the bottom 20%"
+   ]
+  },
+  {
+   "name": "Weekly AI book report",
+   "when": "for a team",
+   "steps": [
+    "Each person tries one AI tool",
+    "They spend five minutes telling the others what they used it for",
+    "Keep a shared list of what works"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Ray Dalio on Tucker Carlson's show",
+   "by": "Jonathan Cronstedt",
+   "note": "AI is at PhD level in every category at once."
+  },
+  {
+   "kind": "article",
+   "name": "Fortune, May 16: Microsoft's AI chief on white-collar work",
+   "by": "Joe Polish",
+   "note": "Gives it 18 months until it is automated."
+  },
+  {
+   "kind": "article",
+   "name": "Amanda Hoover in Business Insider (February 3, 2026)",
+   "by": "Dan Sullivan",
+   "note": "Writing as the hottest job in tech."
+  },
+  {
+   "kind": "study",
+   "name": "McKinsey on searching for information",
+   "by": "Vishen Lakhiani",
+   "note": "Knowledge workers lose 20% of their time looking for things."
+  },
+  {
+   "kind": "tool",
+   "name": "Granola",
+   "by": "Peter Diamandis",
+   "note": "Call notes his AI used to draft a keynote."
+  },
+  {
+   "kind": "tool",
+   "name": "Airtable",
+   "by": "Vishen Lakhiani",
+   "note": "Holds 14 years of teachers as structured data."
+  },
+  {
+   "kind": "show",
+   "name": "Moonshots podcast",
+   "by": "Peter Diamandis",
+   "note": "His show, where he planned to press Figure's founder on robot timing."
+  }
  ]
 }

@@ -241,5 +241,37 @@
    "term": "AI Index",
    "def": "Stanford HAI's annual data report tracking AI benchmarks, adoption and public opinion."
   }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Stanford HAI AI Index",
+   "by": "Vanessa Parli",
+   "note": "Source of the trust survey and robot results."
+  },
+  {
+   "kind": "study",
+   "name": "BEHAVIOR robotics benchmark",
+   "by": "Vanessa Parli",
+   "note": "The best robots manage 12% of household tasks."
+  },
+  {
+   "kind": "study",
+   "name": "Pew survey on trust in AI",
+   "by": "Vanessa Parli",
+   "note": "Only 30-40% of Americans see more benefit than harm."
+  },
+  {
+   "kind": "person",
+   "name": "David Solomon",
+   "by": "Satish",
+   "note": "Work that took six analysts half a day now takes milliseconds."
+  },
+  {
+   "kind": "person",
+   "name": "Marvin Minsky / John McCarthy",
+   "by": "Host",
+   "note": "Who coined 'artificial intelligence'."
+  }
  ]
 }

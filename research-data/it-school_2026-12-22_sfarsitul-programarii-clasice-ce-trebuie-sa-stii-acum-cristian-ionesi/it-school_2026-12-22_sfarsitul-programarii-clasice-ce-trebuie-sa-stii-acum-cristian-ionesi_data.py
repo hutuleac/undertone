@@ -91,3 +91,20 @@ GLOSSARY = [
     {"term": "Context engineering", "def": "Designing what information and structure an agent gets so it does the job well."},
     {"term": "Skool", "def": "A community platform combining discussion groups, courses and live calls."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Claude / Codex', 'by': 'Cristian Ionesi', 'note': 'A $20 subscription is enough to start.'},
+ {'kind': 'tool', 'name': 'Skool', 'by': 'Cristian Ionesi', 'note': 'Hosts the free and paid communities.'}]
+
+PLAYBOOK = [{'ai': 'coding',
+  'kind': 'tip',
+  'name': 'Design what the agent loads, not just the request',
+  'what': 'A bare agent gets worse as a session grows; context engineering fixes that',
+  'who': 'Cristian Ionesi',
+  'theme': 'juniors-context'},
+ {'name': 'First public project',
+  'when': 'for a junior looking for work',
+  'steps': ['Pick a problem that interests you',
+            'Build it with a cheap AI subscription',
+            'Document how you made it',
+            'Post it on LinkedIn',
+            'Join an open-source project for feedback']}]

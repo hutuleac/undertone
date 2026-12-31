@@ -302,5 +302,82 @@
    "term": "Effort level",
    "def": "A setting capping how many tokens the model will spend on a problem."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give the model a goal and tools, not a flowchart",
+   "what": "Fixed step-by-step pipelines with a model call at each step are outdated",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "model-as-coordinator"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Let the model load what it needs",
+   "what": "Move context out of an always-loaded CLAUDE.md into skills, tools and MCPs",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "model-as-coordinator"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Scale from one agent to many in steps",
+   "what": "Add agents only as trust grows",
+   "steps": [
+    "Watch one agent write code",
+    "Run about ten sessions on separate checkouts",
+    "Let agents run sub-agents",
+    "Use orchestrated teams for large migrations"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "agent-scaling"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Evals for repeated work, feel for product",
+   "what": "Use evals for runs repeated thousands of times and model swaps; judge product by use",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "roi-return"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Replace approval clicks with a permission classifier",
+   "what": "People stop reading and click yes; a separate model decides instead",
+   "tool": "Claude Code auto mode",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "trust-layers"
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "1990s Harvard Business Review piece on computers and paper",
+   "by": "Boris Cherny",
+   "note": "Only companies that dropped the paper process became more productive."
+  },
+  {
+   "kind": "tool",
+   "name": "Claude Code",
+   "by": "Boris Cherny",
+   "note": "His product; took off with Opus 4 in May 2025."
+  },
+  {
+   "kind": "tool",
+   "name": "Cowork",
+   "by": "Boris Cherny",
+   "note": "How product, design and marketing teams work with agents."
+  },
+  {
+   "kind": "study",
+   "name": "Scaling laws paper",
+   "by": "Boris Cherny",
+   "note": "Its first authors went on to start Anthropic."
+  }
  ]
 }

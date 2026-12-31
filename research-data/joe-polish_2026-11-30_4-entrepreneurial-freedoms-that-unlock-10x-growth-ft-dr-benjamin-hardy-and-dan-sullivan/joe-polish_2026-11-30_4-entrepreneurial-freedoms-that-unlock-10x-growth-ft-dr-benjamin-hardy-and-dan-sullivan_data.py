@@ -179,3 +179,32 @@ GLOSSARY = [
     {"term": "Freedom machine", "def": "A company with a founder-independent strategy, written operating system and loyal leaders."},
     {"term": "Tammy", "def": "Polish's list of what you can spend: time, attention, money, effort and energy."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Fake Work', 'by': 'Joe Polish', 'note': 'Much of what companies do has no effect; he interviewed the author.'},
+ {'kind': 'book',
+  'name': 'Future Self (Benjamin Hardy)',
+  'by': 'Benjamin Hardy',
+  'note': 'His own book; the future you picture shapes what you see today.'},
+ {'kind': 'book',
+  'name': 'Entrepreneurial Leap (Gino Wickman)',
+  'by': 'Gino Wickman',
+  'note': 'Has the test for the six traits of an entrepreneur.'},
+ {'kind': 'book',
+  'name': 'The Book of Survival (Anthony Greenbank)',
+  'by': 'Joe Polish',
+  'note': 'You do not need to be strong, only to know what to do.'},
+ {'kind': 'book', 'name': 'Elon Musk (Walter Isaacson)', 'by': 'Joe Polish', 'note': 'Mentioned for what it says about his childhood.'},
+ {'kind': 'person', 'name': 'Johann Hari', 'by': 'Joe Polish', 'note': 'The opposite of addiction is connection.'},
+ {'kind': 'person', 'name': 'John Doerr', 'by': 'Benjamin Hardy', 'note': 'A goal properly set is halfway reached.'},
+ {'kind': 'person', 'name': 'Michael Porter', 'by': 'Benjamin Hardy', 'note': "Strategy is mostly what you don't do."},
+ {'kind': 'study', 'name': 'McKinsey: grow faster, die slow', 'by': 'Benjamin Hardy', 'note': 'Why growth goals should be large.'}]
+
+PLAYBOOK = [{'name': 'Ten times in three years',
+  'when': 'setting a company goal',
+  'steps': ["Set a goal ten times today's size",
+            'Give it less than three years',
+            'List what no longer fits and stop it',
+            'Find a partner who already reaches your customers']},
+ {'name': 'Sabbatical test',
+  'when': 'to stop being the bottleneck',
+  'steps': ['Set a start and end date today', 'Tell your family and team', 'Write down how the company runs', 'Leave and see what breaks']}]

@@ -125,3 +125,26 @@ GLOSSARY = [
     {"term": "Mail merge", "def": "Sending many personalized emails at once from a template and a contact sheet."},
     {"term": "Muse", "def": "Meta's AI personal assistant app, used here to scan cards, fill a sheet and draft emails."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Luma', 'by': 'Georgian Gaton', 'note': 'Event discovery; checks it once or twice a week.'},
+ {'kind': 'tool', 'name': 'Boardy', 'by': 'Georgian Gaton', 'note': 'AI that suggests introductions; two to four conversations a week.'},
+ {'kind': 'tool', 'name': 'Lunch Club', 'by': 'Georgian Gaton', 'note': 'Matches people by interest; no recent results yet.'},
+ {'kind': 'tool', 'name': "Partiful / Gary's Guide", 'by': 'Georgian Gaton', 'note': 'Other places to find events.'},
+ {'kind': 'tool', 'name': 'Muse', 'by': 'Georgian Gaton', 'note': 'Turned card photos into rows and drafted follow-ups.'}]
+
+PLAYBOOK = [{'ai': 'business',
+  'kind': 'workflow',
+  'name': 'Business card photo to spreadsheet row and draft follow-up',
+  'what': 'Snap the card; the row and email are ready for you to approve',
+  'steps': ['Connect calendar, email and a spreadsheet to the assistant',
+            'Send a photo of each card',
+            'Review the drafted follow-up and say send'],
+  'tool': 'Muse',
+  'who': 'Georgian Gaton',
+  'theme': 'muse-business-cards'},
+ {'name': 'Plan the follow-up first',
+  'when': 'before a networking event',
+  'steps': ['Write down your goal for the event',
+            'Prepare the link or resource you will send',
+            'Offer one channel the other person really uses',
+            'Block time in the calendar right after the event to write to people']}]

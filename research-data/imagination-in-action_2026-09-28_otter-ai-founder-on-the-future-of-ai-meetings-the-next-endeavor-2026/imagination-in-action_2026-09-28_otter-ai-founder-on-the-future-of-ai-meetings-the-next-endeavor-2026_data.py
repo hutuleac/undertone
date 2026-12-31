@@ -159,3 +159,12 @@ GLOSSARY = [
     {"term": "Seat-based pricing", "def": "Charging per human user, versus usage-based pricing that charges by work done."},
     {"term": "ARR", "def": "Annual recurring revenue, the annualized run rate of current subscriptions."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Otter', 'by': 'Sam Liang', 'note': 'His product; turns meetings into searchable notes and actions.'},
+ {'kind': 'tool', 'name': 'Slack', 'by': 'Sam Liang', 'note': 'Where the engine sends the message you mentioned in a meeting.'}]
+
+PLAYBOOK = [{'name': 'Grade your own meeting',
+  'when': 'after a customer call',
+  'steps': ['Give the transcript to an AI',
+            'Ask whether you asked the right questions',
+            'Ask which cues you missed and whether you talked too much']}]

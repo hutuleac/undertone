@@ -164,3 +164,21 @@ GLOSSARY = [
     {"term": "P-hacking", "def": "Testing until something looks statistically significant, producing false findings."},
     {"term": "Slop autophagy", "def": "Models degrading as they train on AI-generated output."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'The Bitter Lesson (Rich Sutton)',
+  'by': 'Scott Clark',
+  'note': 'More data beats clever design, set against the no-free-lunch theorem.'},
+ {'kind': 'person', 'name': 'Karl Popper', 'by': 'Nick Edwards', 'note': 'Falsifiable hypotheses as an engineering rule.'},
+ {'kind': 'study',
+  'name': 'OpenAI and Molecule One chemistry result',
+  'by': 'Peter',
+  'note': 'A recipe others can reproduce in about a day.'},
+ {'kind': 'tool', 'name': 'Docker', 'by': 'Scott Clark', 'note': 'Ship the whole environment so results can be repeated exactly.'}]
+
+PLAYBOOK = [{'name': 'Make results repeatable',
+  'when': 'with any AI-assisted analysis',
+  'steps': ['Fix every random seed', 'Package the code in a container', 'Share the notes of each step', 'Have someone run it again']},
+ {'name': 'Cheap tests first',
+  'when': 'exploring many options',
+  'steps': ['Define the goal and its trade-offs', 'Run many cheap, rough tests', 'Save the expensive test for the best few']}]

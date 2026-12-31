@@ -314,5 +314,31 @@
    "term": "CVM",
    "def": "The EU Cooperation and Verification Mechanism for judiciary reform in Romania and Bulgaria."
   }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Reason to Be Happy (Kaushik Basu)",
+   "by": "Dumitru Bortun",
+   "note": "Romanian edition at Publica, 2024; praises rational thinking."
+  },
+  {
+   "kind": "book",
+   "name": "What Do We Do with So Many Fools? (Teodor Paleologu)",
+   "by": "Dumitru Bortun",
+   "note": "Some people know too little to notice it."
+  },
+  {
+   "kind": "book",
+   "name": "Mimicked Democracy (Matei Dogan)",
+   "by": "Dumitru Bortun",
+   "note": "Published in Paris; dates Romania's imitation of democracy from 1866."
+  },
+  {
+   "kind": "show",
+   "name": "Dogville",
+   "by": "Dumitru Bortun",
+   "note": "Community has two edges."
+  }
  ]
 }

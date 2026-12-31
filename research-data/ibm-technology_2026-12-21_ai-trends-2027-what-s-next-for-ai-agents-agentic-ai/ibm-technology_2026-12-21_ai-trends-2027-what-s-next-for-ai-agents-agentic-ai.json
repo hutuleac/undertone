@@ -280,5 +280,45 @@
    "term": "Catastrophic forgetting",
    "def": "New training overwriting what a model already knew."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Give your service an interface for agents",
+   "what": "A second front door beside the one for people",
+   "steps": [
+    "Describe what it can do in agent-readable form",
+    "Offer a standard connection such as MCP",
+    "Identify the agent and the person behind it",
+    "Let that person set permissions"
+   ],
+   "tool": "MCP",
+   "theme": "agent-web"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Save checkpoints and compact old context on long runs",
+   "what": "At 99% per step, 100 steps succeed only about 37% of the time",
+   "theme": "long-horizon"
+  },
+  {
+   "name": "Check a long run before trusting it",
+   "when": "before giving an agent many steps",
+   "steps": [
+    "Estimate how reliable one step is",
+    "Multiply it over all the steps; 99% over 100 steps is only 37%",
+    "Add checkpoints or shorten the run until the odds are good"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "MCP",
+   "by": "Martin Keen",
+   "note": "A standard way for agents to connect to a service."
+  }
  ]
 }

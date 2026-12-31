@@ -128,3 +128,12 @@ GLOSSARY = [
     {"term": "GDP-B", "def": "Brynjolfsson's project valuing digital goods that standard GDP misses."},
     {"term": "Sovereign AI", "def": "A national capability over models, talent and compute; the term itself is not yet well defined."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'Stanford HAI AI Index', 'by': 'Vanessa Parli', 'note': 'Yearly, independent data on AI; published in April.'},
+ {'kind': 'article', 'name': 'AI 100', 'by': 'Vanessa Parli', 'note': 'Five-yearly study the Index grew out of.'},
+ {'kind': 'study', 'name': 'GDP-B (Erik Brynjolfsson)', 'by': 'Vanessa Parli', 'note': 'Tries to measure the value of free digital goods.'},
+ {'kind': 'person', 'name': 'Diyi Yang', 'by': 'Vanessa Parli', 'note': 'Works on how AI and people strengthen each other.'},
+ {'kind': 'study', 'name': 'FrontierMath Tier 4 (Epoch)', 'by': 'Alex', 'note': 'Benchmark found to contain errors.'},
+ {'kind': 'study', 'name': 'ImageNet', 'by': 'Vanessa Parli', 'note': 'Pushed research forward, though its flaws are now known.'}]
+
+PLAYBOOK = []

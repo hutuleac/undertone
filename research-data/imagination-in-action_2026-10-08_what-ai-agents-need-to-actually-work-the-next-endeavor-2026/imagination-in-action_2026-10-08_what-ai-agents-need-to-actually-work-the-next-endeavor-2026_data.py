@@ -153,3 +153,21 @@ GLOSSARY = [
     {"term": "Iceberg table formats", "def": "Open table format that separates compute from storage, giving companies flexibility and sovereignty."},
     {"term": "MCP", "def": "Model Context Protocol, the connector standard that lets agents reach internal systems."},
 ]
+
+REFERENCES = [{'kind': 'study',
+  'name': "Melissa Valentine's 2021 course research",
+  'by': 'Melissa Valentine',
+  'note': 'The bond between data scientist and domain expert best predicted success.'},
+ {'kind': 'tool', 'name': 'Iceberg', 'by': 'Satyen Sangani', 'note': 'Table format that separates compute from storage.'},
+ {'kind': 'tool', 'name': 'LanceDB', 'by': 'Audience', 'note': 'Vector search over files.'},
+ {'kind': 'person',
+  'name': 'Arize developer',
+  'by': 'Melissa Valentine',
+  'note': "Source of the phrase 'turtles all the way down' for agent loops."}]
+
+PLAYBOOK = [{'ai': 'business',
+  'kind': 'tip',
+  'name': 'Define the use case and eval before building context',
+  'what': 'Without them you cannot know when you are done',
+  'who': 'Satyen Sangani',
+  'theme': 'catalog-context-ownership'}]

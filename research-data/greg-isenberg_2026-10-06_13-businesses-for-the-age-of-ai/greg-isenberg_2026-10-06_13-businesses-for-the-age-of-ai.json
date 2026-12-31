@@ -308,5 +308,91 @@
    "term": "Vertical agent",
    "def": "An agent given responsibility for a recurring job in a specific industry."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Sell a finished job that agents mostly do",
+   "what": "Agents deliver, a person reviews the exceptions, you charge per completed job",
+   "steps": [
+    "Pick one narrow service such as bookkeeping",
+    "Let agents prepare the work",
+    "Review only the exceptions",
+    "Charge per month or per job"
+   ],
+   "who": "Greg Isenberg",
+   "theme": "agent-delivered-services"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Wrap the model in a harness for one industry",
+   "what": "Tools, workflow rules, memory and checks around the model, built for one recurring job",
+   "who": "Greg Isenberg",
+   "theme": "agent-delivered-services"
+  },
+  {
+   "name": "ACP funnel",
+   "when": "before building a product",
+   "steps": [
+    "Audience: grow one with free content",
+    "Community: bring the most interested together",
+    "Product: build what they ask for"
+   ]
+  },
+  {
+   "name": "Food-truck version",
+   "when": "testing an offline business",
+   "steps": [
+    "Find the smallest version that gives the experience",
+    "Run it somewhere cheap, even a backyard",
+    "Rent a space only after people come back"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "product",
+   "name": "Othership",
+   "by": "Greg Isenberg",
+   "note": "Sauna and cold plunge club that began in the founder's backyard."
+  },
+  {
+   "kind": "product",
+   "name": "Fellow",
+   "by": "Greg Isenberg",
+   "note": "Coffee gear for design lovers; he is a fan and not affiliated."
+  },
+  {
+   "kind": "product",
+   "name": "The Minimal Company",
+   "by": "Greg Isenberg",
+   "note": "Phones for people who do not want to scroll."
+  },
+  {
+   "kind": "tool",
+   "name": "TrustMRR (Marc Lou)",
+   "by": "Greg Isenberg",
+   "note": "Marketplace for buying and selling startups."
+  },
+  {
+   "kind": "tool",
+   "name": "Harvey / Spellbook",
+   "by": "Greg Isenberg",
+   "note": "Legal AI products that grew from wrappers into full harnesses."
+  },
+  {
+   "kind": "person",
+   "name": "Brian Norgard",
+   "by": "Greg Isenberg",
+   "note": "The best way to sell software is by selling hardware."
+  },
+  {
+   "kind": "person",
+   "name": "Bryan Johnson",
+   "by": "Greg Isenberg",
+   "note": "Built a movement around longevity; room remains in niches."
+  }
  ]
 }
