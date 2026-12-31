@@ -330,8 +330,7 @@
    "when": "when you need to remember the answer",
    "steps": [
     "Attempt the problem yourself",
-    "Then ask AI and compare",
-    "Repeat it from memory a few days later"
+    "Then ask AI and compare"
    ]
   }
  ],

@@ -203,4 +203,4 @@ PLAYBOOK = [{'ai': 'research',
   'theme': 'ai-self-analysis-and-creativity'},
  {'name': 'Trips with your parents',
   'when': 'while there is still time',
-  'steps': ['Count how often you see them in a year', 'Multiply by the years you may have left', 'Book a trip, even if it feels awkward']}]
+  'steps': ['Remember that most of your time together is over when you leave home', 'Book a trip on purpose, even if it feels awkward']}]

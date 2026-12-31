@@ -253,7 +253,7 @@ PLAYBOOK = [{'name': 'Punch card',
             'Move the role before you try to change the person']},
  {'name': 'Count creative hours',
   'when': 'for long projects',
-  'steps': ['Log creative hours every day', 'Keep the last 365 days above 1,000', 'Cut other work when the number falls']},
+  'steps': ['Log creative hours every day', 'Keep the last 365 days above 1,000']},
  {'name': 'Score the day',
   'when': 'every evening',
   'steps': ['Give the day a score from -2 to +2', 'Note what you did', 'Look for what the +2 days share']}]

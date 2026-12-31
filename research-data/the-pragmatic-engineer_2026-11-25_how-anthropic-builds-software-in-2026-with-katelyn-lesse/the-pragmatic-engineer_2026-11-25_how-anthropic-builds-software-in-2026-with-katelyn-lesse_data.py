@@ -176,7 +176,7 @@ REFERENCES = [{'kind': 'book',
   'note': 'A feel-good science fiction break from daily work.'},
  {'kind': 'tool', 'name': 'Rust', 'by': 'Katelyn Lesse', 'note': "The compiler checks the agents' work."},
  {'kind': 'tool', 'name': 'Claude Code / Cowork', 'by': 'Katelyn Lesse', 'note': "Anthropic's own tools, for hands-on thinking."},
- {'kind': 'tool', 'name': "Michael Hartl's Rails tutorials", 'by': 'Gergely Orosz', 'note': 'How people used to learn a new stack.'}]
+ {'kind': 'tool', 'name': "Michael Hartl's Rails tutorials", 'by': 'Katelyn Lesse', 'note': 'How people used to learn a new stack.'}]
 
 PLAYBOOK = [{'ai': 'coding',
   'kind': 'workflow',

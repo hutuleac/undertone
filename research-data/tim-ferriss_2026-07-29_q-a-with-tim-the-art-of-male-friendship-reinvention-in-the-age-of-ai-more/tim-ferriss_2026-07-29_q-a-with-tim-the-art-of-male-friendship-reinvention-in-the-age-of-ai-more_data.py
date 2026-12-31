@@ -276,4 +276,4 @@ PLAYBOOK = [{'ai': 'everyday',
             'Use paper flashcards, not your phone']},
  {'name': 'Grease the groove',
   'when': 'to get stronger at one exercise',
-  'steps': ['Do about half of what you could', 'Rest 30 to 60 seconds', 'Repeat many short sets, never to failure']}]
+  'steps': ['Do 10 sets of 2, for example pull-ups, far below your limit', 'Rest 30 to 60 seconds between sets', 'At the end, one slow set to failure: 5 seconds up, 5 down']}]

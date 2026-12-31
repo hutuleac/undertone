@@ -241,4 +241,4 @@ PLAYBOOK = [{'ai': 'business',
   'theme': 'internal-ai-workflows'},
  {'name': 'Try before you ask AI',
   'when': 'when you need to remember the answer',
-  'steps': ['Attempt the problem yourself', 'Then ask AI and compare', 'Repeat it from memory a few days later']}]
+  'steps': ['Attempt the problem yourself', 'Then ask AI and compare']}]
