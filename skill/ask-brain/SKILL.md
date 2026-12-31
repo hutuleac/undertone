@@ -3,7 +3,7 @@ name: ask-brain
 version: 1.0.0
 allowed-tools: Read, Bash, Grep
 description: |
-  Answer questions from the underTone library (formerly YT Stocks Brain): what a person thinks about a company or topic, how a view changed, who disagrees, what is predicted, what stakes were disclosed. Use for questions about people, companies, tickers or themes covered in the user's YouTube research briefs. Triggers on: "ask the brain", "întreabă baza", "ce spune X despre Y", "what does X say about Y", "who is bearish on", "cine e negativ pe", "what do my sources say about".
+  Answer questions from the underTone library: what a person thinks about a company or topic, how a view changed, who disagrees, what is predicted, what stakes were disclosed. Use for questions about people, companies, tickers or themes covered in the user's YouTube research briefs. Triggers on: "ask the brain", "întreabă baza", "ce spune X despre Y", "what does X say about Y", "who is bearish on", "cine e negativ pe", "what do my sources say about".
 ---
 
 # Ask the brain

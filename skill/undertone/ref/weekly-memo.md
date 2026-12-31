@@ -10,7 +10,7 @@ precision**: which narratives are emerging, which are fading, and which new name
    after the last memo or old videos briefed late are never skipped). Don't edit `signals` except
    `label` (step 2) and don't edit `briefs`.
 2. Fill `title`, `summary` (2-3 sentences, the answer), `insights` (3: each a headline claim,
-   3-5 evidence bullets with the numbers from the context, `evidence` = brief `.html` files) and
+   3-5 evidence bullets with the numbers from the context, `evidence` = bare brief file names, without `briefs/`) and
    `watch` (3-5, prioritized, each with why it's worth a closer look, and `entities` = the
    registry keys it's about, shown in `[key]` in the context — next week's memo follows them up
    automatically). Connect dots across narratives: an insight that explains *why* several of them

@@ -7,8 +7,8 @@ graph/brain over stocks, investing, and industry trends. Static HTML, no build s
 ## Repo
 - **Remote:** https://github.com/hutuleac/undertone.git (`main` branch, no other branches used)
 - **Live site:** https://hutuleac.github.io/undertone/ — GitHub Pages serving `main` branch root
-- **Name:** underTone (repo `undertone`) since 2026-12-26, "for now"; formerly YT Stocks Brain. The local folder is
-  `~/Projects/undertone`; the skill is `undertone` (was `yt-stocks-brain`), and claude-mem history before the rename is under project `YT-Stocks-Brain`. `hutuleac/YT-Stocks-Brain` is a small redirect repo for old links: never push briefs there.
+- **Name:** underTone (repo `undertone`) since 2026-12-26, "for now". The local folder is
+  `~/Projects/undertone`; the skill is `undertone`. claude-mem history before that date is filed under project `YT-Stocks-Brain`.
 - Finished `.html` briefs go in `briefs/` (since 2026-12-31). The root never gains files, only the refreshed
   `index.html`/`search-hits.json`/`library.json`. Everything else (transcripts, JSON, archived data files) lives in
   `research-data/<slug>/`.
