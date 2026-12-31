@@ -389,5 +389,91 @@
    "term": "PRP facial",
    "def": "A treatment applying your own platelet-rich plasma after micro-needling."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "writing",
+   "kind": "tool",
+   "name": "A writing harness that can draft a book",
+   "what": "Installed into ChatGPT or Claude",
+   "tool": "Every's compound-engineering writer",
+   "who": "Kevin Rose",
+   "theme": "writing-attention-ai"
+  },
+  {
+   "name": "Crowded bar test",
+   "when": "for a book, product or talk",
+   "steps": [
+    "Say the idea in one sentence",
+    "Test it on strangers",
+    "Watch whether they lean in",
+    "Change the sentence before you polish the work"
+   ]
+  },
+  {
+   "name": "Limit the blast radius",
+   "when": "before giving an assistant your accounts",
+   "steps": [
+    "Ask what a hacker could reach",
+    "Start with one narrow task",
+    "Keep sensitive files somewhere else"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Hard Times (Studs Terkel)",
+   "by": "Tim Ferriss",
+   "note": "Oral history of the Great Depression."
+  },
+  {
+   "kind": "book",
+   "name": "Exploring the World of Lucid Dreaming (Stephen LaBerge)",
+   "by": "Tim Ferriss",
+   "note": "He read it in high school."
+  },
+  {
+   "kind": "article",
+   "name": "Please Use AI (Sean Smucker)",
+   "by": "Tim Ferriss and Kevin Rose",
+   "note": "Do not remove people from your life to save time."
+  },
+  {
+   "kind": "study",
+   "name": "Beta-alanine in 15 elite climbers",
+   "by": "Tim Ferriss",
+   "note": "They held on longer before falling."
+  },
+  {
+   "kind": "study",
+   "name": "Walnuts and male fertility (2012)",
+   "by": "Tim Ferriss",
+   "note": "75 g a day improved sperm quality in 117 men."
+  },
+  {
+   "kind": "tool",
+   "name": "Instinct / Muse / Dots",
+   "by": "Kevin Rose",
+   "note": "Personal assistants that act on their own."
+  },
+  {
+   "kind": "tool",
+   "name": "DaVinci Resolve",
+   "by": "Kevin Rose",
+   "note": "An assistant edited a podcast in it."
+  },
+  {
+   "kind": "tool",
+   "name": "Claria",
+   "by": "Kevin Rose",
+   "note": "Self-hypnosis before bed."
+  },
+  {
+   "kind": "person",
+   "name": "Matt Walker",
+   "by": "Tim Ferriss",
+   "note": "Explained the newer sleep drugs."
+  }
  ]
 }

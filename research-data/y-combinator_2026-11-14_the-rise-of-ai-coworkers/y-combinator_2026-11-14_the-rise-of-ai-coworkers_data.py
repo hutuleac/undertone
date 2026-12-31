@@ -162,3 +162,19 @@ GLOSSARY = [
     {"term": "P-stack / G-stack", "def": "Personal open-source skill sets that teach agents an engineer's preferred way of working (Lauren Tan's and Garry Tan's)."},
     {"term": "Abliterated model", "def": "An open model with its refusal behaviour removed, so it complies with any instruction."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Grokbot', 'by': 'Roman Ugarte', 'note': 'Their own product; a bot as a teammate.'},
+ {'kind': 'tool', 'name': 'P-stack', 'by': 'Lauren Tan', 'note': 'Her own open skill set; copy it and make your own.'},
+ {'kind': 'tool', 'name': 'G-stack', 'by': 'Garry Tan', 'note': 'His own review skill; uses many tokens.'},
+ {'kind': 'tool', 'name': 'Cursor', 'by': 'Lauren Tan', 'note': 'Runs cloud agents that test the app.'},
+ {'kind': 'person', 'name': 'Jack Dorsey', 'by': 'Hosts', 'note': 'A company without middle managers.'}]
+
+PLAYBOOK = [{'name': 'Trust in three steps',
+  'when': 'giving a bot more freedom',
+  'steps': ['Let it read data and answer questions', 'Let it finish one task from start to end', 'Give it a result to own']},
+ {'name': 'Turn comments into rules',
+  'when': 'when you repeat the same code review',
+  'steps': ['Collect the comments you keep making', 'Turn each one into an automatic check', 'Keep people for critical systems']},
+ {'name': 'Work in public channels',
+  'when': 'so the team learns',
+  'steps': ['Run the agent in a shared thread', 'Let others see how you ask', 'Copy what works']}]

@@ -148,3 +148,14 @@ GLOSSARY = [
     {"term": "Society as a service", "def": "A subscription providing housing, food, gym and events, like a company campus."},
     {"term": "Collective exit", "def": "A community relocating together to a more favorable jurisdiction instead of fighting."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Network State (Balaji Srinivasan)', 'by': 'Balaji Srinivasan', 'note': 'His own 2022 book.'},
+ {'kind': 'person', 'name': "Vitalik Buterin's Zuzalu", 'by': 'Balaji Srinivasan', 'note': 'A pop-up community.'},
+ {'kind': 'person', 'name': "Bryan Johnson's Don't Die", 'by': 'Balaji Srinivasan', 'note': 'Another community meeting in person.'}]
+
+PLAYBOOK = [{'name': 'Cloud first, land last',
+  'when': 'starting a community',
+  'steps': ['Start with an online group around one purpose',
+            'Meet in person for a limited time',
+            'Open a waiting list for a permanent place',
+            'Buy cheap, already-built property only at the end']}]

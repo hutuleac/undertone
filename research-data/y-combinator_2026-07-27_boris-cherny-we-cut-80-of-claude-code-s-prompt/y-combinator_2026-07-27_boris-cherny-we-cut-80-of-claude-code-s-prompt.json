@@ -271,5 +271,113 @@
    "term": "Loops and routines",
    "def": "Scheduled, repeating single-task prompts in Claude Code — a 'loop' runs locally (cron-style), a 'routine' runs fully in the cloud — used for recurring maintenance work like dead-code cleanup or test-suite upkeep."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Rebuild your system prompt from zero",
+   "what": "Every six months delete your CLAUDE.md, skills and hooks (or your product's whole system prompt) and bring lines back only where you see it fail",
+   "steps": [
+    "Delete the whole prompt",
+    "Run real tasks and watch",
+    "Add one instruction at a time and check its effect"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "system-prompt-ablation"
+  },
+  {
+   "ai": "coding",
+   "kind": "prompt",
+   "name": "Give a big job a check it can run itself",
+   "what": "His prompt for a rewrite: run the old app, screenshot it, compare it with the new one pixel by pixel and \"don't stop until you're done\"",
+   "steps": [
+    "Pick a task with a hard pass or fail",
+    "Point the model at the tests or the original to compare with",
+    "Tell it not to stop until they match"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "case-studies-rewrites"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Describe the goal, limits and done, not the steps",
+   "what": "Spelling out each step like to a junior engineer hides what the model can do; try tasks harder than you expect it to manage",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "product-overhang-unhobbling"
+  },
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Schedule agents for code upkeep",
+   "what": "Daily routines remove dead code, finish rolled-out experiments, add missing tests and merge duplicate abstractions",
+   "steps": [
+    "Pick one chore",
+    "Write it as a one-sentence prompt",
+    "Run it on a daily schedule"
+   ],
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "dynamic-workflows-self-maintenance"
+  },
+  {
+   "ai": "agents",
+   "kind": "prompt",
+   "name": "Say \"use a workflow\" for jobs too big for one agent",
+   "what": "In Claude Code \"use a workflow\" starts many agents in stages, some doing the work and others checking it",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "dynamic-workflows-self-maintenance"
+  },
+  {
+   "ai": "coding",
+   "kind": "tool",
+   "name": "Run Claude Code without its built-in prompts",
+   "what": "Set CLAUDE_CODE_SIMPLE=1 to remove the system and tool prompts, or pass your own with --system-prompt, and compare",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "system-prompt-ablation"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Fix the gap where it struggles",
+   "what": "Give a task that is too hard and a way to check it, watch where it fails, then add a better prompt, a skill or an MCP connection for missing context",
+   "tool": "Claude Code",
+   "who": "Boris Cherny, who leads Claude Code",
+   "theme": "advice-for-builders"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Let a model draw through code",
+   "what": "Ask it to use OpenCV to draw an image; it manages portraits, animals and landscapes",
+   "tool": "Claude, OpenCV",
+   "who": "Boris Cherny, who leads Claude Code"
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "Claude Code",
+   "by": "Boris Cherny",
+   "note": "His own product."
+  },
+  {
+   "kind": "tool",
+   "name": "Bun",
+   "by": "Boris Cherny",
+   "note": "Rewritten in Rust by Claude in 11 days."
+  },
+  {
+   "kind": "study",
+   "name": "ARC-AGI-3",
+   "by": "Boris Cherny",
+   "note": "Visual reasoning test; about 30%."
+  }
  ]
 }

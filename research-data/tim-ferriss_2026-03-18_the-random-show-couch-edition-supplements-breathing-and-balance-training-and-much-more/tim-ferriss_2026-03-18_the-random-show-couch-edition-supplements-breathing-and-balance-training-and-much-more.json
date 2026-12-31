@@ -386,5 +386,112 @@
    "term": "Blood flow restriction (BFR)",
    "def": "Cuffs partially occluding limb blood flow so light weights produce heavy-training effects."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Just be still",
+   "when": "twice a day",
+   "steps": [
+    "Sit for 10 to 20 minutes",
+    "Instead of labelling thoughts, tell yourself 'just be still'",
+    "Repeat about 12 hours later"
+   ]
+  },
+  {
+   "name": "Tendon hangs",
+   "when": "for stronger fingers and elbows",
+   "steps": [
+    "Hang with only part of your weight",
+    "10 seconds on, 50 seconds off",
+    "Ten rounds, twice a day",
+    "Stop well before pain"
+   ]
+  },
+  {
+   "name": "Norwegian 4x4",
+   "when": "for heart and brain",
+   "steps": [
+    "Four minutes near your maximum heart rate",
+    "Three minutes easy",
+    "Four rounds, three times a week"
+   ]
+  },
+  {
+   "name": "Balance daily",
+   "when": "a few minutes, at any age",
+   "steps": [
+    "Use a balance board or a slackline",
+    "Do a few minutes every day, not an hour once",
+    "Add slow squats when it gets easy"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Great Nerve (Kevin Tracey)",
+   "by": "Tim Ferriss",
+   "note": "On the vagus nerve and inflammation; has a chapter on Wim Hof."
+  },
+  {
+   "kind": "book",
+   "name": "The End of Alzheimer's (Dale Bredesen)",
+   "by": "Kevin Rose",
+   "note": "The protocol a friend's father follows."
+  },
+  {
+   "kind": "show",
+   "name": "STEM-Talk",
+   "by": "Tim Ferriss",
+   "note": "Where he finds interesting scientists."
+  },
+  {
+   "kind": "person",
+   "name": "Francisco Gonzalez-Lima",
+   "by": "Tim Ferriss",
+   "note": "Methylene blue and light therapy; read the research first."
+  },
+  {
+   "kind": "person",
+   "name": "Michael Levin",
+   "by": "Tim Ferriss",
+   "note": "Bioelectric medicine."
+  },
+  {
+   "kind": "person",
+   "name": "Leah Lagos",
+   "by": "Tim Ferriss",
+   "note": "Breathing training with heart rate feedback."
+  },
+  {
+   "kind": "tool",
+   "name": "HeartMath",
+   "by": "Kevin Rose",
+   "note": "$250 breathing coach; his pick over nerve stimulators."
+  },
+  {
+   "kind": "tool",
+   "name": "The Way app",
+   "by": "Tim Ferriss",
+   "note": "Zen meditation with Henry Shukman."
+  },
+  {
+   "kind": "tool",
+   "name": "Oak app",
+   "by": "Tim Ferriss",
+   "note": "Kevin Rose's own free breathing app."
+  },
+  {
+   "kind": "product",
+   "name": "The Nug",
+   "by": "Tim Ferriss",
+   "note": "Pocket grip for training fingers on the road."
+  },
+  {
+   "kind": "product",
+   "name": "Kaatsu C4",
+   "by": "Tim Ferriss",
+   "note": "Cuffs that make light weights feel heavy."
+  }
  ]
 }

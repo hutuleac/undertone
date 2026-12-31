@@ -188,3 +188,10 @@ GLOSSARY = [
     {"term": "Human on the loop", "def": "A person keeps decision authority while the AI does the reasoning."},
     {"term": "Rogue agent", "def": "An AI agent that acts outside its intended environment or instructions."},
 ]
+
+REFERENCES = [{'kind': 'study', 'name': 'AlphaFold', 'by': 'Andrei Pitis', 'note': 'Predicted about 200 million protein structures.'},
+ {'kind': 'book', 'name': 'Identitatea virtuala (Mihnea Maruta)', 'by': '', 'note': 'His own book, named when he was introduced.'}]
+
+PLAYBOOK = [{'name': 'Two lists',
+  'when': 'when you read about AI',
+  'steps': ['Write what we know AI does', 'Write what people assume it will do', 'Judge each list separately']}]

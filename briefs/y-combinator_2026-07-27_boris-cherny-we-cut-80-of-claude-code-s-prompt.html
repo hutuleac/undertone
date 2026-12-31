@@ -329,7 +329,7 @@ html.dark .namechip .stance{color:#fff;}
   </div>
 </section>
 
-    
+    <section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div><h2>The Playbook</h2><div class="playbook"><div class="card"><div class="sec-eye"></div><h3>Rebuild your system prompt from zero</h3><p>Every six months delete your CLAUDE.md, skills and hooks (or your product's whole system prompt) and bring lines back only where you see it fail</p><ol><li>Delete the whole prompt</li><li>Run real tasks and watch</li><li>Add one instruction at a time and check its effect</li></ol></div><div class="card"><div class="sec-eye"></div><h3>Give a big job a check it can run itself</h3><p>His prompt for a rewrite: run the old app, screenshot it, compare it with the new one pixel by pixel and "don't stop until you're done"</p><ol><li>Pick a task with a hard pass or fail</li><li>Point the model at the tests or the original to compare with</li><li>Tell it not to stop until they match</li></ol></div><div class="card"><div class="sec-eye"></div><h3>Describe the goal, limits and done, not the steps</h3><p>Spelling out each step like to a junior engineer hides what the model can do; try tasks harder than you expect it to manage</p><ol></ol></div><div class="card"><div class="sec-eye"></div><h3>Schedule agents for code upkeep</h3><p>Daily routines remove dead code, finish rolled-out experiments, add missing tests and merge duplicate abstractions</p><ol><li>Pick one chore</li><li>Write it as a one-sentence prompt</li><li>Run it on a daily schedule</li></ol></div><div class="card"><div class="sec-eye"></div><h3>Say "use a workflow" for jobs too big for one agent</h3><p>In Claude Code "use a workflow" starts many agents in stages, some doing the work and others checking it</p><ol></ol></div><div class="card"><div class="sec-eye"></div><h3>Run Claude Code without its built-in prompts</h3><p>Set CLAUDE_CODE_SIMPLE=1 to remove the system and tool prompts, or pass your own with --system-prompt, and compare</p><ol></ol></div><div class="card"><div class="sec-eye"></div><h3>Fix the gap where it struggles</h3><p>Give a task that is too hard and a way to check it, watch where it fails, then add a better prompt, a skill or an MCP connection for missing context</p><ol></ol></div><div class="card"><div class="sec-eye"></div><h3>Let a model draw through code</h3><p>Ask it to use OpenCV to draw an image; it manages portraits, animals and landscapes</p><ol></ol></div></div></section>
 
     <section class="sec">
       <div class="sec-eye">What to do with this</div>
@@ -363,7 +363,7 @@ html.dark .namechip .stance{color:#fff;}
     </section>
 
     
-    
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Claude Code</b> <span class="rel">tool</span> &mdash; His own product. <span class="tag">Boris Cherny</span></div><div class="ritem"><b>Bun</b> <span class="rel">tool</span> &mdash; Rewritten in Rust by Claude in 11 days. <span class="tag">Boris Cherny</span></div><div class="ritem"><b>ARC-AGI-3</b> <span class="rel">study</span> &mdash; Visual reasoning test; about 30%. <span class="tag">Boris Cherny</span></div></div></div></section>
 
     <section class="sec fold" style="border-bottom:none;">
       <div class="sec-eye">Names and terms at a glance</div>

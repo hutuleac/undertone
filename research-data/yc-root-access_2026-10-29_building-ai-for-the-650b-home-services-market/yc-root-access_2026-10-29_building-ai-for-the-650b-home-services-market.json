@@ -202,5 +202,50 @@
    "term": "Telematica",
    "def": "The founders' earlier YC company building APIs for electric vehicles."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Learn, do not pitch",
+   "when": "looking for a real problem",
+   "steps": [
+    "Say you want to learn how the business works",
+    "Ask about a normal day",
+    "Ask for the top three problems",
+    "Drop any idea that is not number one"
+   ]
+  },
+  {
+   "name": "Lowest-risk first job",
+   "when": "selling AI to a careful customer",
+   "steps": [
+    "Show a short demo",
+    "Let the owner choose a safe use, such as confirming appointments",
+    "Run it for a few hours",
+    "Compare with their usual results"
+   ]
+  },
+  {
+   "name": "Three months per idea",
+   "when": "before you find the right one",
+   "steps": [
+    "Pick an idea",
+    "Work on it for three months",
+    "Move on if it does not work"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "ServiceTitan",
+   "by": "Broccoli co-founders",
+   "note": "The system their first customer used."
+  },
+  {
+   "kind": "tool",
+   "name": "Broccoli",
+   "by": "Broccoli co-founders",
+   "note": "Their own product; answers calls for home services."
+  }
  ]
 }

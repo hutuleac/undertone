@@ -156,3 +156,15 @@ GLOSSARY = [
     {"term": "Self-driving company", "def": "Replit's term for firms whose work is increasingly run by AI agents."},
     {"term": "Schlep", "def": "Tedious but necessary work, like enterprise admin controls."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Replit', 'by': 'Amjad Masad', 'note': 'His own product.'},
+ {'kind': 'person', 'name': 'Ray Kurzweil', 'by': 'Amjad Masad', 'note': 'His chart of computing power is still a straight line.'},
+ {'kind': 'person', 'name': 'Andrej Karpathy', 'by': 'Amjad Masad', 'note': 'Called the first agent an AGI moment.'},
+ {'kind': 'tool', 'name': 'OpenClaw', 'by': 'Amjad Masad', 'note': 'What convinced most people at the end of 2025.'}]
+
+PLAYBOOK = [{'name': 'Watch the workaround',
+  'when': 'looking for what to build',
+  'steps': ['Invite users and watch them work', 'Find what they do by hand, again and again', 'Build that loop into the product']},
+ {'name': 'Write your predictions',
+  'when': 'to see further ahead',
+  'steps': ['Write down what you expect', 'Assume growth will speed up', 'Check and revise it regularly']}]

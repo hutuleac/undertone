@@ -201,3 +201,18 @@ GLOSSARY = [
     {"term": "Control board", "def": "The federal financial oversight board that took over DC government functions in the late 1990s."},
     {"term": "Level A suit", "def": "The highest-protection hazmat suit: fully encapsulating, for chemical and biological hot zones."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Extreme Ownership (Jocko Willink)', 'by': 'Tim Ferriss', 'note': "The same thinking as her family's rule."},
+ {'kind': 'person', 'name': 'Charles Ramsey', 'by': 'Cathy Lanier', 'note': 'The outsider chief who promoted her.'}]
+
+PLAYBOOK = [{'name': 'Close the loop',
+  'when': 'when people give you tips or feedback',
+  'steps': ['Give them a direct way to reach you', 'Act on what they say', 'Tell everyone when it led to a result']},
+ {'name': 'Decide without all the facts',
+  'when': 'under pressure',
+  'steps': ['Name what could go wrong on each path', 'Prepare the fix for each', 'Decide', 'If you were wrong, say so and change course']},
+ {'name': 'Red team as quality check',
+  'when': 'for any safety rule',
+  'steps': ['Send someone to try to get around it',
+            'Find out if the rule failed or the way it was applied',
+            'Fix that part, without blame']}]

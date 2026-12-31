@@ -182,3 +182,21 @@ GLOSSARY = [
     {"term": "NMDA receptor", "def": "A receptor central to how connections between neurons strengthen."},
     {"term": "Eroom's law", "def": "Moore's law spelled backwards: drug development getting steadily costlier."},
 ]
+
+REFERENCES = [{'kind': 'study', 'name': 'Three-minute theta burst trial, 414 people', 'by': 'Jonathan Downar', 'note': 'As good as the long session.'},
+ {'kind': 'person', 'name': 'Nolan Williams', 'by': 'Jonathan Downar', 'note': 'How brain areas fire in the wrong order in depression.'},
+ {'kind': 'person', 'name': 'Paul Fitzgerald', 'by': 'Jonathan Downar', 'note': 'Compared four protocols; same results on average.'},
+ {'kind': 'book', 'name': 'Neuromancer (William Gibson)', 'by': 'Jonathan Downar', 'note': 'Drew him to the field as a teenager.'},
+ {'kind': 'book', 'name': 'The Algorithm', 'by': 'Tim Ferriss', 'note': 'On cutting steps and costs.'},
+ {'kind': 'tool', 'name': 'Clinical TMS Society', 'by': 'Jonathan Downar', 'note': 'A place to start looking for a clinic.'},
+ {'kind': 'tool', 'name': 'Interventional Psychiatry Consortium', 'by': 'Jonathan Downar', 'note': 'New professional group.'}]
+
+PLAYBOOK = [{'name': 'Choose a TMS clinic',
+  'when': 'if other treatment has failed',
+  'steps': ['Look for at least two to three years in business',
+            'Ask how many sessions they have done',
+            'Avoid places that claim to treat everything',
+            'Ask what the device is approved for']},
+ {'name': 'Plan the treatment day',
+  'when': 'for a one-day protocol',
+  'steps': ['Keep the day free of work', 'Expect tiredness and perhaps a headache', 'Wait up to three weeks before you judge it']}]

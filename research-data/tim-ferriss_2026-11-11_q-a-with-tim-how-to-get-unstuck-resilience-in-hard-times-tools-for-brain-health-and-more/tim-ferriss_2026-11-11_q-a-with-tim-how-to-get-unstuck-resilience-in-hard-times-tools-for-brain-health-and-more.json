@@ -333,5 +333,97 @@
    "term": "Metabolic psychiatry",
    "def": "Using ketogenic and metabolic approaches to treat mental illness."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Cost of doing nothing",
+   "when": "when you put off a change",
+   "steps": [
+    "Make three columns: 1, 3 and 10 years",
+    "Write what it costs your body, money and relationships",
+    "Compare with the risk of changing",
+    "Take the smallest next step"
+   ]
+  },
+  {
+   "name": "Upside time and downside time",
+   "when": "when the news gets you down",
+   "steps": [
+    "Put time in the calendar to look for good news",
+    "Put separate time for risks and what you can do",
+    "Take social apps off your phone for a month or two"
+   ]
+  },
+  {
+   "name": "Test one thing at a time",
+   "when": "with supplements or medicine",
+   "steps": [
+    "Start with the best-studied option, with your doctor",
+    "Measure before and after",
+    "Add nothing else until you know"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Hard Times (Studs Terkel)",
+   "by": "Tim Ferriss",
+   "note": "Joy and hardship in the Great Depression."
+  },
+  {
+   "kind": "book",
+   "name": "Awareness (Anthony de Mello)",
+   "by": "Tim Ferriss",
+   "note": "The book he likes to give."
+  },
+  {
+   "kind": "book",
+   "name": "The 80/20 Principle (Richard Koch)",
+   "by": "Tim Ferriss",
+   "note": "Decide what to drop."
+  },
+  {
+   "kind": "book",
+   "name": "The Effective Executive (Peter Drucker)",
+   "by": "Tim Ferriss",
+   "note": "Decide what matters."
+  },
+  {
+   "kind": "book",
+   "name": "Atomic Habits (James Clear)",
+   "by": "Tim Ferriss",
+   "note": "Turn intentions into behaviour."
+  },
+  {
+   "kind": "person",
+   "name": "Casey Neistat",
+   "by": "Tim Ferriss",
+   "note": "Watch him for finishing work on schedule."
+  },
+  {
+   "kind": "person",
+   "name": "Tommy Wood and Rhonda Patrick",
+   "by": "Tim Ferriss",
+   "note": "His sources on brain health."
+  },
+  {
+   "kind": "person",
+   "name": "Terry Laughlin",
+   "by": "Tim Ferriss",
+   "note": "Total Immersion; how he learned to swim."
+  },
+  {
+   "kind": "tool",
+   "name": "Obo",
+   "by": "Tim Ferriss",
+   "note": "For learning; he is involved with the company."
+  },
+  {
+   "kind": "product",
+   "name": "Roost laptop stand",
+   "by": "Tim Ferriss",
+   "note": "Brings the screen to eye level."
+  }
  ]
 }
