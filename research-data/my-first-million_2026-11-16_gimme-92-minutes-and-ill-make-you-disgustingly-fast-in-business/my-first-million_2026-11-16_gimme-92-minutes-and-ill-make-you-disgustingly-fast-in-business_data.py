@@ -205,3 +205,19 @@ PLAYBOOK = [
     {"name": "90 seconds of suffering", "when": "when something stings", "steps": ["Set a 90-second limit.", "Feel the emotion fully, without fixing it or building a story around it.", "Decide whether you want to continue or move on."]},
     {"name": "Turn a pitch into free consulting", "when": "fundraising", "steps": ["Present for 8 of your 30 minutes.", "Ask what this reminds them of and what you are missing.", "Rewrite the deck around the answers before the next meeting."]},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Mind Children (Hans Moravec)', 'by': 'James Currier', 'note': 'Read in 1991; shaped his view of AI.'},
+ {'kind': 'article', 'name': "Patrick Collison's 'fast' list", 'by': 'Shaan Puri', 'note': 'Big projects done surprisingly quickly.'},
+ {'kind': 'article',
+  'name': 'Paul Graham on playing house',
+  'by': 'Shaan Puri',
+  'note': 'Meetings and pitches instead of building something people want.'},
+ {'kind': 'person', 'name': 'Tony Robbins', 'by': 'Shaan Puri', 'note': 'Allow yourself 90 seconds of full suffering.'},
+ {'kind': 'person',
+  'name': 'Mike Cassidy',
+  'by': 'James Currier',
+  'note': 'Prototype in three weeks, team in 72 hours, funding in three days.'},
+ {'kind': 'article',
+  'name': 'NFX: 40 questions for fundraising',
+  'by': 'James Currier',
+  'note': "His firm's own list of questions to ask investors."}]

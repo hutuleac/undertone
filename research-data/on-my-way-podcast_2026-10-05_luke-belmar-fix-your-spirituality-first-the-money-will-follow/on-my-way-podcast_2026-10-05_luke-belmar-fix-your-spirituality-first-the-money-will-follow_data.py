@@ -183,3 +183,13 @@ GLOSSARY = [
     {"term": "Base", "def": "A fully staffed home in a city so you can step in and live immediately; Luke says his is his body."},
     {"term": "CC33", "def": "Capital Club's nickname, for the age Jesus was at his death."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Bible',
+  'by': 'Luke Belmar',
+  'note': "Prodigal son, Solomon's vanity and 'you cannot serve both God and money'."},
+ {'kind': 'book', 'name': 'Study Quran', 'by': 'Luke Belmar', 'note': 'Reading it now, a gift from a friend.'}]
+
+PLAYBOOK = [{'name': 'Two kinds of decisions',
+  'when': 'before acting',
+  'steps': ['Ask whether you can turn back', 'If yes, try it and learn', 'If not, slow down, because you will carry it']}]

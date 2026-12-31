@@ -198,3 +198,23 @@ GLOSSARY = [
     {"term": "Key-man risk", "def": "The danger that a business suffers badly if one central person leaves."},
     {"term": "Barter media", "def": "Trading unsold goods for advertising credits instead of cash."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Individual Empire (Gary Vaynerchuk)',
+  'by': 'Gary Vaynerchuk',
+  'note': 'His coming book: creators as the next Fortune 500.'},
+ {'kind': 'book', 'name': 'Crush It (Gary Vaynerchuk)', 'by': 'Gary Vaynerchuk', 'note': 'His first book, on earning a living online.'},
+ {'kind': 'person', 'name': 'Ev Williams', 'by': 'Gary Vaynerchuk', 'note': 'Underrated founder of Blogger and Twitter.'},
+ {'kind': 'product', 'name': 'Liquid Death', 'by': 'Gary Vaynerchuk', 'note': 'Shows where value moved from old-style brands.'}]
+
+PLAYBOOK = [{'name': 'Record long, cut short',
+  'when': 'for any personal brand',
+  'steps': ['Record long-form regularly',
+            'Cut it into short pieces',
+            'Edit each one for its own platform',
+            'Remake the winners with better production']},
+ {'name': 'Pick your medium',
+  'when': 'before choosing a platform',
+  'steps': ['Ask whether you are best at writing, on camera or interviewing',
+            'Start with that one',
+            'Care about the people who matter, not everyone']}]

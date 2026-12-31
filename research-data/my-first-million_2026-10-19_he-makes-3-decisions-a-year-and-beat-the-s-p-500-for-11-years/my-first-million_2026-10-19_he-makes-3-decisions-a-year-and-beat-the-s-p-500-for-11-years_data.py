@@ -185,3 +185,23 @@ GLOSSARY = [
     {"term": "DARE", "def": "Panic-attack method: Dismiss, Allow, Run towards, Engage."},
     {"term": "Next play mentality", "def": "Sports idea of letting the last bad play not affect the next one."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'DARE', 'by': 'Sam Parr', 'note': 'On panic attacks; got him flying without medication after 15 years.'},
+ {'kind': 'book', 'name': 'The Score', 'by': 'Shaan Puri', 'note': 'How the game you play changes who you are.'},
+ {'kind': 'person', 'name': 'Warren Buffett', 'by': 'Sam Parr', 'note': "'Lethargy bordering on sloth' as a strategy."},
+ {'kind': 'person', 'name': 'Scott Galloway', 'by': 'Shaan Puri', 'note': 'Keep your sails up when there is no wind.'},
+ {'kind': 'person', 'name': 'George St-Pierre', 'by': 'Shaan Puri', 'note': 'Rehearsed every detail of fight day for months.'},
+ {'kind': 'tool', 'name': 'Claude', 'by': 'Sam Parr', 'note': "Counted the investor's decisions from a brokerage export."}]
+
+PLAYBOOK = [{'name': 'DARE for panic',
+  'when': 'when fear rises',
+  'steps': ["Dismiss it: 'so what?'", 'Allow it to be there', 'Run towards it: ask for more', 'Engage with something else once it peaks']},
+ {'name': 'Decide less, write it down',
+  'when': 'for choices you cannot undo',
+  'steps': ['Skip the agonising if it is reversible',
+            'Stay with what you understand',
+            'Write how it could fail',
+            'Judge it later by what you knew, not by the result']},
+ {'name': 'Rehearse the real thing',
+  'when': 'the day before a hard moment',
+  'steps': ['Go to the actual room', 'Go through every step, including clothes and first words', 'Let the fear come now']}]

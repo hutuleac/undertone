@@ -207,3 +207,22 @@ GLOSSARY = [
     {"term": "Web Lab", "def": "Amazon's system for running thousands of concurrent A/B tests."},
     {"term": "Trust equation", "def": "Exercise splitting trust into intimacy, credibility and integrity."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Leadership and Self-Deception (Arbinger Institute)',
+  'by': 'Ethan Evans',
+  'note': 'See the person, not a machine to fix.'},
+ {'kind': 'person', 'name': 'Benjamin Graham', 'by': 'Ethan Evans', 'note': 'Voting machine versus weighing machine, as quoted by Bezos.'},
+ {'kind': 'person', 'name': 'Naval Ravikant', 'by': '', 'note': 'Live so you would do well in 99 of 100 lives.'},
+ {'kind': 'person', 'name': 'Tony Robbins', 'by': 'Shaan Puri', 'note': 'Built his skill by helping strangers in public.'}]
+
+PLAYBOOK = [{'name': 'The question-mark email',
+  'when': 'when a customer complains',
+  'steps': ["Forward the complaint with only '?'",
+            'Expect an answer within 24 hours: is it true, why, what now',
+            'Treat the story as a sign that your numbers miss something']},
+ {'name': 'Practise before you leave',
+  'when': 'planning a new career',
+  'steps': ['Do the new work in public, in small doses',
+            'Get approval from your employer',
+            'Leave once you have answered many real questions']}]

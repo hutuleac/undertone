@@ -342,5 +342,44 @@
    "term": "Inner scorecard",
    "def": "Judging yourself by your own standards instead of other people's opinion."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Rate your team from 1 to 5",
+   "when": "before hiring or promoting",
+   "steps": [
+    "1 does not deliver; 2 needs every step",
+    "3 solves the problem you give",
+    "4 builds a system so it stays solved",
+    "5 finds the problem worth solving",
+    "Act on anyone below 3"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "product",
+   "name": "Mostly Metrics",
+   "by": "Sam Parr",
+   "note": "Newsletter by a former CFO that reached $5.5 million a year."
+  },
+  {
+   "kind": "study",
+   "name": "1920s waiter study",
+   "by": "Shaan Puri",
+   "note": "Unfinished tasks stay in mind; finished ones fade."
+  },
+  {
+   "kind": "person",
+   "name": "Werner Forssmann",
+   "by": "Shaan Puri",
+   "note": "Put a catheter into his own heart, later won a Nobel Prize."
+  },
+  {
+   "kind": "person",
+   "name": "Demis Hassabis",
+   "by": "Shaan Puri",
+   "note": "Sold to Google for computing power, not for the highest price."
+  }
  ]
 }

@@ -154,3 +154,20 @@ GLOSSARY = [
     {"term": "Conviction arbitrage", "def": "Profiting by believing in an opportunity before the market does."},
     {"term": "COGS", "def": "Cost of goods sold — the direct cost of producing what a company sells."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Fierce Nerds (Paul Graham)',
+  'by': 'Shaan Puri',
+  'note': 'Essay on nerds who are ferocious in their own field.'},
+ {'kind': 'person', 'name': 'Syed Balkhi', 'by': 'Sam Parr', 'note': 'Buys a gas station for every child.'},
+ {'kind': 'person', 'name': 'Ray Dalio', 'by': 'Shaan Puri', 'note': 'Work with your nature instead of fighting it.'},
+ {'kind': 'person', 'name': 'Charlie Munger', 'by': 'Shaan Puri', 'note': 'Still making deals weeks before he died.'}]
+
+PLAYBOOK = [{'name': 'Spend only the returns',
+  'when': 'as your income grows',
+  'steps': ['Invest the income first',
+            'Live from what the investments earn',
+            'Or cap yearly spending at 3% of what you own in liquid assets']},
+ {'name': 'Complex or just new?',
+  'when': 'before rejecting a deal',
+  'steps': ['Ask whether it is hard or only unfamiliar', 'Find someone who has done it', 'Ask what it costs and how fast it pays back']}]

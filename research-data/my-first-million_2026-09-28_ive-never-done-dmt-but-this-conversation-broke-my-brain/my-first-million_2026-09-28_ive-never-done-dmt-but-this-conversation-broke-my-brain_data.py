@@ -179,3 +179,26 @@ GLOSSARY = [
     {"term": "Great Filter", "def": "The idea that civilizations destroy themselves before they can leave their solar system, explaining the Fermi paradox."},
     {"term": "Ancestor simulation", "def": "Bostrom's term for descendants simulating their past; Musk referred to it."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Simulation Hypothesis (Rizwan Virk)', 'by': 'Rizwan Virk', 'note': 'His own book on the subject.'},
+ {'kind': 'book', 'name': 'Zen Entrepreneurship (Rizwan Virk)', 'by': 'Rizwan Virk', 'note': 'His first book, about dreams and business.'},
+ {'kind': 'article',
+  'name': 'Are You Living in a Computer Simulation? (Nick Bostrom, 2003)',
+  'by': 'Rizwan Virk',
+  'note': 'The three options behind the simulation argument.'},
+ {'kind': 'book', 'name': 'Simulacron-3', 'by': 'Rizwan Virk', 'note': '1960s novel behind The Thirteenth Floor.'},
+ {'kind': 'show', 'name': 'The 13th Floor', 'by': 'Rizwan Virk', 'note': 'In some ways explains the idea better than The Matrix.'},
+ {'kind': 'show', 'name': 'The Matrix', 'by': 'Rizwan Virk', 'note': 'The best-known version of the idea.'},
+ {'kind': 'book',
+  'name': 'Autobiography of a Yogi (Yogananda)',
+  'by': 'Rizwan Virk',
+  'note': "Steve Jobs's favourite; compares life to a film projector."},
+ {'kind': 'person', 'name': 'John Wheeler', 'by': 'Rizwan Virk', 'note': "'It from bit': things are answers to yes/no questions."},
+ {'kind': 'person', 'name': 'Jacques Vallee', 'by': 'Rizwan Virk', 'note': 'UFO reports are too strange for ordinary aliens.'},
+ {'kind': 'person', 'name': 'John Mack', 'by': 'Rizwan Virk', 'note': 'Harvard psychiatrist who took abduction accounts seriously.'},
+ {'kind': 'study',
+  'name': 'Smallville agent simulation (Stanford, Google)',
+  'by': 'Rizwan Virk',
+  'note': 'About 100 AI characters living in a small town.'}]
+
+PLAYBOOK = []

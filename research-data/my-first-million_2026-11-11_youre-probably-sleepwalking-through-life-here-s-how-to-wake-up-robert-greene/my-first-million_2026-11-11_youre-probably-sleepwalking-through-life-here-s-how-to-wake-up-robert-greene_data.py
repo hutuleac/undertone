@@ -201,3 +201,28 @@ GLOSSARY = [
     {"term": "Presence and absence", "def": "Greene's dialectic: be seen, then vanish so people want you back."},
     {"term": "Situational awareness", "def": "A military term for staying observant of your surroundings."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Sublime (Robert Greene)',
+  'by': 'Robert Greene',
+  'note': 'His new book on awe, with exercises in each chapter.'},
+ {'kind': 'book', 'name': 'The 48 Laws of Power (Robert Greene)', 'by': 'Robert Greene', 'note': 'His own first book, after 60 jobs.'},
+ {'kind': 'book', 'name': 'Mastery (Robert Greene)', 'by': 'Robert Greene', 'note': 'His own book; social skill is part of mastery.'},
+ {'kind': 'book', 'name': 'The 50th Law (with 50 Cent)', 'by': 'Robert Greene', 'note': 'His own book on fearlessness.'},
+ {'kind': 'book',
+  'name': "Man's Search for Meaning (Viktor Frankl)",
+  'by': 'Robert Greene',
+  'note': 'Those with something to live for survived.'},
+ {'kind': 'book',
+  'name': 'Dying to Live (Susan Blackmore)',
+  'by': 'Robert Greene',
+  'note': 'Skeptical view of near-death experiences; enjoyed it a lot.'},
+ {'kind': 'person', 'name': 'Nando Parrado', 'by': '', 'note': 'Climbed out of the Andes to spare his father the grief.'},
+ {'kind': 'person', 'name': 'Ryan Holiday', 'by': 'Robert Greene', 'note': 'Former researcher, hired for his character.'}]
+
+PLAYBOOK = [{'name': 'Phone-free walk',
+  'when': 'when days blur together',
+  'steps': ['Lock the phone in a drawer', 'Walk outside', 'Pay attention to one thing at a time']},
+ {'name': 'Disappear for a while',
+  'when': 'when people take you for granted',
+  'steps': ['Say less than necessary', 'Stop posting for a week or more', 'Come back with something new']}]

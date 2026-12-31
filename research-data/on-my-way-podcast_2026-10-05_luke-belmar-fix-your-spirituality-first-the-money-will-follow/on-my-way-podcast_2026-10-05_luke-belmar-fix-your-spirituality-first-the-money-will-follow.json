@@ -294,5 +294,30 @@
    "term": "CC33",
    "def": "Capital Club's nickname, for the age Jesus was at his death."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Two kinds of decisions",
+   "when": "before acting",
+   "steps": [
+    "Ask whether you can turn back",
+    "If yes, try it and learn",
+    "If not, slow down, because you will carry it"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Bible",
+   "by": "Luke Belmar",
+   "note": "Prodigal son, Solomon's vanity and 'you cannot serve both God and money'."
+  },
+  {
+   "kind": "book",
+   "name": "Study Quran",
+   "by": "Luke Belmar",
+   "note": "Reading it now, a gift from a friend."
+  }
  ]
 }

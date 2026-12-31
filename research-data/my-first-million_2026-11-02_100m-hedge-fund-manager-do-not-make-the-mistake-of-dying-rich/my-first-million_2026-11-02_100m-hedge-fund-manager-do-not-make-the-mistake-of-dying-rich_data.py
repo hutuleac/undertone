@@ -176,3 +176,26 @@ GLOSSARY = [
     {"term": "Centurion Olympics", "def": "His doctor's exercise of choosing ~10 activities for your final decade and projecting the VO2 max needed to do them."},
     {"term": "Future Bill", "def": "His shorthand for the later self whose health and time you borrow from when you neglect them now."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Die with Zero (Bill Perkins)',
+  'by': 'Bill Perkins',
+  'note': 'His own book: spend money while you can enjoy it.'},
+ {'kind': 'book', 'name': 'Your Money or Your Life', 'by': 'Bill Perkins', 'note': 'Money is hours of your life.'},
+ {'kind': 'person', 'name': 'Daniel Negreanu', 'by': 'Bill Perkins', 'note': 'Told him about the ownership exercise.'}]
+
+PLAYBOOK = [{'name': 'Time buckets',
+  'when': 'once a year',
+  'steps': ['Split your life into periods of three to five years',
+            'Put each experience in the period it needs',
+            'Move early what depends on health or young children',
+            'Adjust as you learn']},
+ {'name': 'Own the story',
+  'when': 'about a time you were wronged',
+  'steps': ['Write what happened', 'Rewrite it taking 100% ownership of your part', 'See what you could do differently']},
+ {'name': 'Last-decade training',
+  'when': 'for long-term health',
+  'steps': ['Pick about 10 things you want to do in your last decade', 'Find the fitness each one needs', 'Train for that now']},
+ {'name': 'Three days for the year',
+  'when': 'every year',
+  'steps': ['Block three days', 'Decide what the year should hold', 'Put it in the calendar']}]

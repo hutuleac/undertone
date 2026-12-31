@@ -132,3 +132,17 @@ GLOSSARY = [
     {"term": "Do the opposite", "def": "Seinfeld bit where George reverses every instinct; Shaan's shorthand for breaking a pattern that isn't working."},
     {"term": "Laugh track", "def": "His sister's nickname for him as a shy teen — not even a background character."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': 'Scott Harrison (Charity Water)',
+  'by': 'Shaan Puri',
+  'note': "Called to tell him he says 'like' 500 times an episode."},
+ {'kind': 'person', 'name': 'Tim Ferriss', 'by': 'Shaan Puri', 'note': 'He asked what Ferriss would do, and that became the podcast.'},
+ {'kind': 'show', 'name': 'Seinfeld: do the opposite', 'by': 'Shaan Puri', 'note': 'Showed him to swap planning for action.'}]
+
+PLAYBOOK = [{'name': 'Be that person',
+  'when': 'before something that scares you',
+  'steps': ['Pick someone you admire', 'Ask what they would do here', 'Do that, even if it feels awkward at first']},
+ {'name': '90 days to a customer',
+  'when': 'instead of a business plan',
+  'steps': ['Find a place and put down a deposit', 'Set an opening date within 90 days', 'Serve people and learn what makes them happy']}]

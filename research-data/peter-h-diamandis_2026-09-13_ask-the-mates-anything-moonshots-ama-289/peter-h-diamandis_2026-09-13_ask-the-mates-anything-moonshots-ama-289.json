@@ -291,5 +291,77 @@
    "term": "Defensive co-scaling",
    "def": "Alex's term for the idea that AI-driven offense (e.g., cyberattacks) and AI-driven defense (e.g., rewriting vulnerable legacy code) advance together, which he cites as a reason to let the industry self-correct rather than pre-regulate."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Block 10 to 20% of your week for experiments",
+   "what": "If you wait for spare time you never catch up",
+   "who": "Salim Ismail",
+   "theme": "ai-era-playbook"
+  },
+  {
+   "name": "Own one risk",
+   "when": "to influence policy",
+   "steps": [
+    "Pick one narrow, specific scenario",
+    "Write the best document on it, with your name",
+    "Publish before it happens"
+   ]
+  },
+  {
+   "name": "Start from a problem",
+   "when": "helping a young person choose",
+   "steps": [
+    "Ask which problem they care about",
+    "Work back to the skills it needs",
+    "Learn them on the way"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Diamond Age (Neal Stephenson)",
+   "by": "Peter Diamandis",
+   "note": "Highly recommended; its Young Primer is an AI teacher for every child."
+  },
+  {
+   "kind": "tool",
+   "name": "mercor.com",
+   "by": "Dave Blundin",
+   "note": "Describe your expertise and learn what it is worth."
+  },
+  {
+   "kind": "product",
+   "name": "TKS.world",
+   "by": "Peter Diamandis",
+   "note": "Program for ages 13-18; he is involved with it."
+  },
+  {
+   "kind": "product",
+   "name": "Alpha School",
+   "by": "Peter Diamandis",
+   "note": "School built around AI by a friend."
+  },
+  {
+   "kind": "person",
+   "name": "Emad Mostaque",
+   "by": "Salim Ismail",
+   "note": "Every person should have a sovereign AI agent."
+  },
+  {
+   "kind": "person",
+   "name": "Drew Houston",
+   "by": "Dave Blundin",
+   "note": "You become the average of the five people around you."
+  },
+  {
+   "kind": "person",
+   "name": "Mark Twain",
+   "by": "Peter Diamandis",
+   "note": "The day you were born and the day you find out why."
+  }
  ]
 }

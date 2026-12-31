@@ -445,5 +445,84 @@
    "term": "Smallest highest hoops",
    "def": "His term for niches with a big prize and few competitors because they're hard to reach."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Twenty versions",
+   "when": "when quality matters",
+   "steps": [
+    "Make many quick versions",
+    "Compare them side by side",
+    "After each round, cut what failed"
+   ]
+  },
+  {
+   "name": "Nausea test",
+   "when": "choosing the next project",
+   "steps": [
+    "Feeling great means too little risk",
+    "Feeling sick means too much",
+    "Look for a slight unease"
+   ]
+  },
+  {
+   "name": "Effect first",
+   "when": "designing an experience",
+   "steps": [
+    "Decide what people should feel",
+    "Then work out how to do it",
+    "Then how to present it"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Market Wizards",
+   "by": "Nick Kokonas",
+   "note": "The rare great book on trading."
+  },
+  {
+   "kind": "book",
+   "name": "Art & Fear",
+   "by": "Shaan Puri",
+   "note": "The pottery class graded on volume also made the best pots."
+  },
+  {
+   "kind": "show",
+   "name": "Stop Making Sense",
+   "by": "Nick Kokonas",
+   "note": "Start with an empty stage and add only what is needed."
+  },
+  {
+   "kind": "show",
+   "name": "Sleep No More",
+   "by": "Nick Kokonas",
+   "note": "Immersive theatre he compares his new venue with."
+  },
+  {
+   "kind": "person",
+   "name": "Derren Brown",
+   "by": "Nick Kokonas",
+   "note": "Used his videos to train restaurant staff."
+  },
+  {
+   "kind": "person",
+   "name": "Nate Staniforth",
+   "by": "Nick Kokonas",
+   "note": "Magician behind the Strange House project."
+  },
+  {
+   "kind": "person",
+   "name": "Jeff Tweedy",
+   "by": "Nick Kokonas",
+   "note": "Writes two or three songs a week to keep 12 good ones a year."
+  },
+  {
+   "kind": "person",
+   "name": "Naval Ravikant",
+   "by": "",
+   "note": "The great ones go back to the bottom of the mountain."
+  }
  ]
 }
