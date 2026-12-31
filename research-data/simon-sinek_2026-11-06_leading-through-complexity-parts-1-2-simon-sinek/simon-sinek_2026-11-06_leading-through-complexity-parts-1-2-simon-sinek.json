@@ -284,5 +284,41 @@
    "term": "Green / yellow / red ideas",
    "def": "Sinek's sort by cost: green is doable in a week for little money, yellow takes more, red takes a lot."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Green, yellow, red ideas",
+   "when": "for a team session",
+   "steps": [
+    "Collect every idea, no criticism",
+    "Let anyone build on any idea",
+    "Sort by time and money; green means within a week and cheap",
+    "Say yes to green first",
+    "Pair idea people with people who get things done"
+   ]
+  },
+  {
+   "name": "Ask, do not rescue",
+   "when": "when a team member brings a problem",
+   "steps": [
+    "Ask 'what are you going to do?'",
+    "Let them try",
+    "Stand by them if it fails"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Peter Tomaggio",
+   "by": "Simon Sinek",
+   "note": "A former boss who always asked: what do you think we should do?"
+  },
+  {
+   "kind": "person",
+   "name": "US Marine Corps",
+   "by": "Simon Sinek",
+   "note": "Give your best advice, then make the decision succeed."
+  }
  ]
 }

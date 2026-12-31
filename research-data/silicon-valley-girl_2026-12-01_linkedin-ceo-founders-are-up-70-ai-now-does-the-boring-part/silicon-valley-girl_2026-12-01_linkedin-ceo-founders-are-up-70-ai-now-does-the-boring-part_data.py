@@ -138,3 +138,19 @@ GLOSSARY = [
     {"term": "Annotation work", "def": "Experts grading model answers so AI learns what a great answer looks like."},
     {"term": "Backfill hiring", "def": "Hiring to replace someone who left; traditionally about two-thirds of hiring."},
 ]
+
+REFERENCES = [{'kind': 'tool',
+  'name': 'LinkedIn Connected Apps',
+  'by': 'Daniel Shapiro',
+  'note': 'Its own feature; proves you really use tools such as Replit or Lovable.'},
+ {'kind': 'tool', 'name': 'Replit / Lovable', 'by': 'Daniel Shapiro', 'note': 'Build something small and show it.'}]
+
+PLAYBOOK = [{'name': 'Three more people',
+  'when': 'looking for a job',
+  'steps': ['Talk to one person near the role', 'Ask for three more people to meet', 'Repeat; one person reached 50 conversations']},
+ {'name': 'From comment to post',
+  'when': 'starting to publish',
+  'steps': ['Comment on posts by people in your field',
+            'Notice a thought from your working week',
+            'Turn it into a post with a clear view',
+            'Do not show off']}]

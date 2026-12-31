@@ -141,3 +141,17 @@ GLOSSARY = [
     {"term": "Research taste", "def": "The ability to filter quickly which questions to ask and how to tackle them, built from experience."},
     {"term": "Phase 1 trial", "def": "The first human trial stage, testing toxicity and tolerable dose, started small and raised gradually."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'AlphaFold', 'by': 'Max Jaderberg', 'note': 'Showed that models can generalise in biology.'}]
+
+PLAYBOOK = [{'name': 'Mission tree',
+  'when': 'when the goal is huge',
+  'steps': ['Write the mission at the top',
+            'Break it into goals for each team and person',
+            'Give each team a number it can move every day',
+            'Change the number if progress does not show up in real projects']},
+ {'name': 'Hire learners',
+  'when': 'when nobody is an expert yet',
+  'steps': ['Ask about a time they entered a new field',
+            'Ask where their technical work failed',
+            "Prefer people who learn the other team's language"]}]

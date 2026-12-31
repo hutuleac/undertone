@@ -138,3 +138,17 @@ GLOSSARY = [
     {"term": "Pictures not prompts", "def": "Dazzle's idea of learning what you want from your photos instead of typed descriptions."},
     {"term": "Human in the loop", "def": "A person reviewing an agent's work on complex or costly tasks before it completes."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Dazzle', 'by': 'Marissa Mayer', 'note': 'Her own product; an assistant that learns from your photos.'},
+ {'kind': 'person', 'name': 'Ethan Mollick', 'by': 'Marissa Mayer', 'note': 'On staff who do not use AI.'},
+ {'kind': 'person', 'name': 'Tory Burch', 'by': 'Marissa Mayer', 'note': 'On mothers who work and mothers who stay home.'}]
+
+PLAYBOOK = [{'name': 'Choose between offers',
+  'when': 'for a big career decision',
+  'steps': ['List your best past decisions',
+            'Find what they had in common',
+            'Look for the smartest people',
+            'Pick something you are a little not ready for']},
+ {'name': 'Important before urgent',
+  'when': 'every week',
+  'steps': ['Block time for the bigger picture', 'Ask if this is still the best use of your time', 'Protect the slot']}]

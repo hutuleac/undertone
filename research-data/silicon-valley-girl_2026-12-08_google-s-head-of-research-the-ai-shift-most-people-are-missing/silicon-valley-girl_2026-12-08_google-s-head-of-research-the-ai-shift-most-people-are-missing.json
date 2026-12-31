@@ -209,5 +209,64 @@
    "term": "Global hydrologic model",
    "def": "A frontier-style model for water that learns from data-rich places and infers floods where data is thin."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "research",
+   "kind": "tool",
+   "name": "Deep Review for technical and legal documents",
+   "what": "Checks whether each claim follows from what came before",
+   "tool": "Google Deep Review",
+   "who": "Yossi Matias, whose company makes it",
+   "theme": "co-scientist"
+  },
+  {
+   "name": "Start on the impossible",
+   "when": "when experts say it cannot be done",
+   "steps": [
+    "Set a bold goal",
+    "Ask which missing data blocks it",
+    "Take small steps you can measure",
+    "Check regularly that the goal is still the right one"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "AI co-scientist",
+   "by": "Yossi Matias",
+   "note": "Google's own system; reads papers and ranks new ideas to test."
+  },
+  {
+   "kind": "tool",
+   "name": "Deep Review",
+   "by": "Yossi Matias",
+   "note": "Google's own tool; checks whether each claim follows."
+  },
+  {
+   "kind": "tool",
+   "name": "MedGemma",
+   "by": "Yossi Matias",
+   "note": "Google's open medical models."
+  },
+  {
+   "kind": "study",
+   "name": "Nature paper on global flood forecasting",
+   "by": "Yossi Matias",
+   "note": "Forecasts up to seven days ahead in 150 countries."
+  },
+  {
+   "kind": "study",
+   "name": "Study of 133 patent lawyers",
+   "by": "Host",
+   "note": "Judgement improved with AI; only seniors kept it without."
+  },
+  {
+   "kind": "person",
+   "name": "Duke Ellington",
+   "by": "Yossi Matias",
+   "note": "If it sounds good, it is good."
+  }
  ]
 }

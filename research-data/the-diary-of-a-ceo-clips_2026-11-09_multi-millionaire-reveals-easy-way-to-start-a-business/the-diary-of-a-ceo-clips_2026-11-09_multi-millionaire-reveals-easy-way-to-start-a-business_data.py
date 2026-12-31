@@ -131,3 +131,23 @@ GLOSSARY = [
     {"term": "Pick-pack-ship fee", "def": "Per-order fulfillment charge for picking, packing and shipping items."},
     {"term": "Law of abundance", "def": "His view that markets are big enough for copycats to win too; business is not zero-sum."},
 ]
+
+REFERENCES = [{'kind': 'tool',
+  'name': 'Wayback Machine (web.archive.org)',
+  'by': 'Chris Koerner',
+  'note': "See how a competitor's prices and pages changed."},
+ {'kind': 'tool', 'name': 'WHOIS', 'by': 'Chris Koerner', 'note': "Look up a competitor's domain history."},
+ {'kind': 'tool', 'name': 'Similarweb', 'by': 'Chris Koerner', 'note': 'Traffic over time.'},
+ {'kind': 'tool', 'name': 'Alibaba', 'by': 'Chris Koerner', 'note': 'Find suppliers for a proven product.'},
+ {'kind': 'tool', 'name': 'Facebook Marketplace / Craigslist', 'by': 'Chris Koerner', 'note': 'Quick tests of real demand.'}]
+
+PLAYBOOK = [{'name': 'Study a competitor',
+  'when': 'before you launch',
+  'steps': ['Open old versions of their site in the Wayback Machine',
+            'Note changes in price, headline and layout',
+            'Compare the dates with their traffic on Similarweb',
+            'Copy what worked, never the brand or the content']},
+ {'name': 'Ask why the fee exists',
+  'when': 'before simplifying what others do',
+  'steps': ['List what every competitor does the same way', 'Find the reason for each', 'Change only what has no good reason']},
+ {'name': 'Thirty-day trial', 'when': 'hiring', 'steps': ['Give several people a 30-day trial', 'Compare real work', 'Keep the best one']}]

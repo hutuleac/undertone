@@ -156,3 +156,15 @@ GLOSSARY = [
     {"term": "Span of control", "def": "How much a firm can grow without directly supervising each person; digitization raises it."},
     {"term": "Stanford HAI", "def": "Stanford Institute for Human-Centered AI, co-founded by Li and Athey among others."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': 'John Rawls',
+  'by': 'Neale Mahoney',
+  'note': 'The veil of ignorance: build protections before you know who needs them.'},
+ {'kind': 'person', 'name': 'David Autor', 'by': 'Neale Mahoney', 'note': "About 70% of today's occupations are newer than 70 years."},
+ {'kind': 'article',
+  'name': 'Wall Street Journal piece on the American Dream',
+  'by': 'Neale Mahoney',
+  'note': 'Belief fell from 70% to 25% in a generation.'}]
+
+PLAYBOOK = []

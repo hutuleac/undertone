@@ -371,5 +371,100 @@
    "term": "Simmering six",
    "def": "Josh Waitzkin's term for staying at medium intensity instead of oscillating between full rest and full activation."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Punch card",
+   "when": "when you get too many requests",
+   "steps": [
+    "Give yourself a fixed number of points a year",
+    "Charge more for what costs more, such as travel",
+    "Ask 'any punches left?' and not 'am I free?'",
+    "Set low expectations from the first call"
+   ]
+  },
+  {
+   "name": "Change the seat first",
+   "when": "when someone frustrates you",
+   "steps": [
+    "Write what they do well under pressure",
+    "Try them on a small task of that kind",
+    "Move the role before you try to change the person"
+   ]
+  },
+  {
+   "name": "Count creative hours",
+   "when": "for long projects",
+   "steps": [
+    "Log creative hours every day",
+    "Keep the last 365 days above 1,000",
+    "Cut other work when the number falls"
+   ]
+  },
+  {
+   "name": "Score the day",
+   "when": "every evening",
+   "steps": [
+    "Give the day a score from -2 to +2",
+    "Note what you did",
+    "Look for what the +2 days share"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "What to Make of a Life (Jim Collins)",
+   "by": "Jim Collins",
+   "note": "His own new book: cliffs, fog and fire."
+  },
+  {
+   "kind": "book",
+   "name": "Good to Great (Jim Collins)",
+   "by": "Jim Collins",
+   "note": "His update: it is about the right seats."
+  },
+  {
+   "kind": "book",
+   "name": "Built to Last (Jim Collins, Jerry Porras)",
+   "by": "Jim Collins",
+   "note": "His own book; 50,000 copies were ordered overnight."
+  },
+  {
+   "kind": "book",
+   "name": "Great by Choice (Jim Collins, Morten Hansen)",
+   "by": "Jim Collins",
+   "note": "Winners got more from their luck, not more luck."
+  },
+  {
+   "kind": "book",
+   "name": "Beloved (Toni Morrison)",
+   "by": "Jim Collins",
+   "note": "Published when she was 56."
+  },
+  {
+   "kind": "person",
+   "name": "John W. Gardner",
+   "by": "Jim Collins",
+   "note": "His work on self-renewal started the study."
+  },
+  {
+   "kind": "person",
+   "name": "Josh Waitzkin",
+   "by": "Tim Ferriss",
+   "note": "Avoid the simmering six: rest fully or go all in."
+  },
+  {
+   "kind": "person",
+   "name": "Irv Grousbeck",
+   "by": "Jim Collins",
+   "note": "An easy way back can have negative value."
+  },
+  {
+   "kind": "tool",
+   "name": "Enneagram",
+   "by": "Tim Ferriss",
+   "note": "Helps with who fits a small team."
+  }
  ]
 }

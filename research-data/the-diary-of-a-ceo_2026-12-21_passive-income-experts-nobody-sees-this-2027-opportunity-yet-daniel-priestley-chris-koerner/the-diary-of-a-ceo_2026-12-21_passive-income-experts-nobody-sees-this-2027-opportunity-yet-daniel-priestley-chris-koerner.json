@@ -468,5 +468,137 @@
    "term": "Coase's law",
    "def": "Companies end up the size that coordination requires, and technology changes that size."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Rank and rent a local lead site",
+   "what": "Find search demand with little supply, build a cheap site, sell the leads",
+   "steps": [
+    "Have an agent scan cities and trades for unmet search demand",
+    "Buy the domain and build the site with a coding tool",
+    "Add call tracking and a lead form",
+    "Rent the leads to a local firm"
+   ],
+   "who": "Chris Koerner",
+   "theme": "ai-business-moats"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Turn a coffee chat into a consulting proposal",
+   "what": "Record it, let AI draft, price it",
+   "steps": [
+    "Record the meeting",
+    "Have AI draft the proposal",
+    "Quote a setup fee plus a monthly one"
+   ],
+   "who": "Chris Koerner",
+   "theme": "opportunities-2027"
+  },
+  {
+   "name": "CHEST audit",
+   "when": "looking for a business idea",
+   "steps": [
+    "Childhood: what were you obsessed with?",
+    "Hijack: what can you not stop talking about? Ask five friends",
+    "Envy: whose life do you want?",
+    "Spend: where does your money go?",
+    "Teach: what would you teach for free?"
+   ]
+  },
+  {
+   "name": "Waiting list test",
+   "when": "before building",
+   "steps": [
+    "Announce the idea without the details",
+    "Aim for 150 sign-ups",
+    "Ask five questions: situation, goal, what failed, budget, anything else",
+    "Show two prices to different people"
+   ]
+  },
+  {
+   "name": "Call the suppliers",
+   "when": "for a local service",
+   "steps": [
+    "Call every provider in the city",
+    "Count who answers",
+    "Ask if they would work for you",
+    "Compare with the number of residents"
+   ]
+  },
+  {
+   "name": "LAPS every week",
+   "when": "once you sell",
+   "steps": [
+    "Count leads, appointments, presentations and sales",
+    "Put them on the wall",
+    "Fix the weakest step first"
+   ]
+  },
+  {
+   "name": "Four-part sales call",
+   "when": "selling a service",
+   "steps": [
+    "Opening: build rapport",
+    "Discovery: where they are and what stopped them",
+    "Presentation: insight, method, price",
+    "Completion: objections and next step"
+   ]
+  },
+  {
+   "name": "Wing walker's code",
+   "when": "before leaving a job",
+   "steps": [
+    "Test in your spare 20-30 hours a week",
+    "Look for signs it can replace your income",
+    "Let go of the job only then"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Do Things That Don't Scale (Paul Graham)",
+   "by": "Steven Bartlett",
+   "note": "Airbnb's founders took the photos themselves."
+  },
+  {
+   "kind": "book",
+   "name": "Scorecard Marketing (Daniel Priestley)",
+   "by": "Chris Koerner",
+   "note": "His co-guest's book, used as an example of a good question."
+  },
+  {
+   "kind": "article",
+   "name": "Jack Dorsey's essay on AI and managing work",
+   "by": "Daniel Priestley",
+   "note": "AI could do much of the coordination."
+  },
+  {
+   "kind": "article",
+   "name": "Financial Times report on social media",
+   "by": "Steven Bartlett",
+   "note": "Time spent has stalled since 2022."
+  },
+  {
+   "kind": "person",
+   "name": "Codie Sanchez",
+   "by": "Chris Koerner",
+   "note": "Runs a marketplace for buying businesses."
+  },
+  {
+   "kind": "study",
+   "name": "Marshmallow tower study",
+   "by": "Chris Koerner",
+   "note": "Children beat executives because they keep trying."
+  },
+  {
+   "kind": "tool",
+   "name": "Vidary",
+   "by": "Daniel Priestley",
+   "note": "His own app for video scripts and teleprompter."
+  }
  ]
 }

@@ -228,5 +228,76 @@
    "term": "Talent density",
    "def": "How many people you can trust to see a hard problem through, which limits what a team can build."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Email drafts that learn from your edits",
+   "what": "Each day the agent compares its drafts with what you sent",
+   "steps": [
+    "Let the agent draft replies",
+    "Edit and send yourself",
+    "Have it compare drafts with sent mail daily",
+    "Update its notes on tone and priorities"
+   ],
+   "tool": "Muse",
+   "who": "Adam Mosseri",
+   "theme": "loops"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Briefings that grade themselves",
+   "what": "A long prompt was useless; grading against what mattered fixed it",
+   "steps": [
+    "Collect post-meeting mail, notes and chat",
+    "Ask for the three or four things not to miss",
+    "Grade each briefing against what actually mattered",
+    "Still read the full document"
+   ],
+   "who": "Adam Mosseri",
+   "theme": "loops"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Start with one rule by text",
+   "what": "Ask a proactive agent to flag important mail unanswered after a day or two",
+   "who": "Adam Mosseri",
+   "theme": "command-center"
+  },
+  {
+   "name": "Name who decides",
+   "when": "when delegating",
+   "steps": [
+    "Pick the person closest to the work",
+    "Say in public that it is their decision",
+    "Hold them accountable for the result"
+   ]
+  },
+  {
+   "name": "Hire for learning speed",
+   "when": "interviews",
+   "steps": [
+    "Look for grit, quick learning and self-awareness",
+    "Ask about something the candidate will not know",
+    "Watch how they work it out"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "Muse / Claude / ChatGPT",
+   "by": "Adam Mosseri",
+   "note": "Tools he rotates, with one shared memory."
+  },
+  {
+   "kind": "show",
+   "name": "Acquired",
+   "by": "Adam Mosseri",
+   "note": "A smaller audience, but a very valuable one."
+  }
  ]
 }

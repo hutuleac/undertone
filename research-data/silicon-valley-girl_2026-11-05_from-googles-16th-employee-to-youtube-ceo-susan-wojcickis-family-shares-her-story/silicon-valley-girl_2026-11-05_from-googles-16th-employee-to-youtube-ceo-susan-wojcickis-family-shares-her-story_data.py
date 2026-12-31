@@ -128,3 +128,18 @@ GLOSSARY = [
     {"term": "Metastasis", "def": "Cancer that has spread from its original site to other parts of the body."},
     {"term": "Stage four", "def": "The stage at which cancer has spread widely; the family says it is too late for a cure."},
 ]
+
+REFERENCES = [{'kind': 'tool',
+  'name': '23andMe',
+  'by': "Susan Wojcicki's family",
+  'note': 'Free kit and surveys for anyone with lung cancer who joins the community.'}]
+
+PLAYBOOK = [{'name': 'Prepare for the doctor',
+  'when': 'before an appointment',
+  'steps': ['Photograph your results and medicines',
+            'Ask AI to explain them and suggest five questions',
+            'Record the conversation, with permission',
+            'Keep the transcript with your records']},
+ {'name': 'Fixed family slots',
+  'when': 'with a demanding job',
+  'steps': ['Turn work dinners into lunches', 'Pick family times that never move', 'Bring the children to some of your work events']}]

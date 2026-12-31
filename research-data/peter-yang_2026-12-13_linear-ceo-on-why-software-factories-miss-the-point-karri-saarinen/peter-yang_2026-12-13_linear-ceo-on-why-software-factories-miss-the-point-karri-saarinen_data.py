@@ -155,7 +155,7 @@ GLOSSARY = [{'term': 'Software factory', 'def': 'Automated pipeline in which age
 
 REFERENCES = [{'kind': 'tool', 'name': 'Linear', 'by': 'Karri Saarinen', 'note': 'His product; its workbench joins tracking and doing.'},
  {'kind': 'tool', 'name': 'Datadog', 'by': 'Karri Saarinen', 'note': 'Checked by automation before unused code is removed.'},
- {'kind': 'article', 'name': "Karri Saarinen's article on staying hands-on as CEO", 'by': 'Peter Yang', 'note': 'Mentioned by the host.'}]
+ {'kind': 'article', 'name': "Karri Saarinen's article on keeping track of the team as CEO", 'by': 'Peter Yang', 'note': 'How a CEO sets direction without blocking people.'}]
 
 PLAYBOOK = [{'ai': 'agents',
   'kind': 'tip',

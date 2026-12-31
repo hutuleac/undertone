@@ -81,3 +81,9 @@ GLOSSARY = [
     {"term": "AI first", "def": "Attempting every task with AI before doing it manually, while staying responsible for the result."},
     {"term": "Speed to market", "def": "How quickly a product goes from idea to customers."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Lane Castleman', 'by': 'Host', 'note': 'AI first on everything, repeated at every weekly call.'}]
+
+PLAYBOOK = [{'name': 'AI first, you own it',
+  'when': 'as a team rule',
+  'steps': ['Try AI first on every task', 'Repeat the rule on the weekly call', 'Whoever sends the work answers for it']}]

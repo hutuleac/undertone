@@ -283,5 +283,98 @@
    "term": "Invisible PR",
    "def": "Bartlett's term for reputation built unseen that shows up when it matters."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Fortune and luck resume",
+   "when": "when you feel stuck",
+   "steps": [
+    "List what simply happened to you",
+    "Next to each, write what you did about it",
+    "Look for places where you did nothing"
+   ]
+  },
+  {
+   "name": "Failure resume",
+   "when": "once a year",
+   "steps": [
+    "List your personal, work and study failures",
+    "Write what each one taught you",
+    "Write what you will do next time"
+   ]
+  },
+  {
+   "name": "Riskometer",
+   "when": "before a goal that scares you",
+   "steps": [
+    "Score yourself 0 to 10 on social, emotional, financial, physical, intellectual and political risk",
+    "Pick one to stretch",
+    "Find people who are strong where you are not"
+   ]
+  },
+  {
+   "name": "Five-minute favour",
+   "when": "asking a busy person for help",
+   "steps": [
+    "Do your homework first",
+    "Ask for one small, specific thing",
+    "Write the email they would have to send",
+    "Say thank you and offer something back"
+   ]
+  },
+  {
+   "name": "Tell it three ways",
+   "when": "when your own story holds you back",
+   "steps": [
+    "Tell your life as a victim",
+    "Tell it again as the lucky one",
+    "Tell it through the funny parts",
+    "Notice what each version lets you see"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Man's Search for Meaning (Viktor Frankl)",
+   "by": "Tina Seelig",
+   "note": "Between stimulus and response there is a space."
+  },
+  {
+   "kind": "book",
+   "name": "The Power of Moments (Chip and Dan Heath)",
+   "by": "Tina Seelig",
+   "note": "On designing experiences people remember."
+  },
+  {
+   "kind": "study",
+   "name": "Richard Wiseman's newspaper study",
+   "by": "Tina Seelig",
+   "note": "Lucky people notice what others miss."
+  },
+  {
+   "kind": "person",
+   "name": "Heidi Roizen",
+   "by": "Tina Seelig",
+   "note": "Make yourself easy to help."
+  },
+  {
+   "kind": "person",
+   "name": "Adam Grant",
+   "by": "Tina Seelig",
+   "note": "Credited with the five-minute favour."
+  },
+  {
+   "kind": "person",
+   "name": "Rory Sutherland",
+   "by": "Steven Bartlett",
+   "note": "The absurd things you do are the ones people remember."
+  },
+  {
+   "kind": "study",
+   "name": "Restaurant study on candy with the bill",
+   "by": "Steven Bartlett",
+   "note": "A surprise second piece raised tips by up to about 23%."
+  }
  ]
 }

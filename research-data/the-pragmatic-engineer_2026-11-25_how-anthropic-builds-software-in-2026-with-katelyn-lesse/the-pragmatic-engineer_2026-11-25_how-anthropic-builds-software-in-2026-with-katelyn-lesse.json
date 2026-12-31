@@ -338,5 +338,64 @@
    "term": "Two-pizza team",
    "def": "A team of roughly five to ten people, small enough to understand and own its system."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "coding",
+   "kind": "workflow",
+   "name": "Rewrite a service by shadowing it",
+   "what": "The new code runs behind the old until outputs match",
+   "steps": [
+    "Put a thin front door on the old service",
+    "Shadow every request through the new one",
+    "Keep the old one as fallback",
+    "Drive the differences down, then remove the door"
+   ],
+   "tool": "Claude, Rust",
+   "who": "Katelyn Lesse, who works on Claude",
+   "theme": "rust-rewrite"
+  },
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "Let a classifier decide who reviews a change",
+   "what": "Human, how many and which team, or merge; risky changes still get eyes",
+   "who": "Katelyn Lesse, who works on Claude",
+   "theme": "review-classifier"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Keep credentials out of the agent's sandbox",
+   "what": "A proxy holds them and injects them on the way out",
+   "who": "Katelyn Lesse, who works on Claude",
+   "theme": "managed-agents"
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Project Hail Mary (Andy Weir)",
+   "by": "Katelyn Lesse",
+   "note": "A feel-good science fiction break from daily work."
+  },
+  {
+   "kind": "tool",
+   "name": "Rust",
+   "by": "Katelyn Lesse",
+   "note": "The compiler checks the agents' work."
+  },
+  {
+   "kind": "tool",
+   "name": "Claude Code / Cowork",
+   "by": "Katelyn Lesse",
+   "note": "Anthropic's own tools, for hands-on thinking."
+  },
+  {
+   "kind": "tool",
+   "name": "Michael Hartl's Rails tutorials",
+   "by": "Gergely Orosz",
+   "note": "How people used to learn a new stack."
+  }
  ]
 }

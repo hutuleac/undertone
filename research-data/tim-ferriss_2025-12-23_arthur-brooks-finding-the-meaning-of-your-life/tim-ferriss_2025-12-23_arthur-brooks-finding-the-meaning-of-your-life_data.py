@@ -213,3 +213,31 @@ GLOSSARY = [
     {"term": "Anhedonia", "def": "Inability to feel pleasure, from a dopamine deficit such as a hangover's trough."},
     {"term": "Cyclical ketogenic diet", "def": "Ketosis broken by a weekly carb load after a glycogen-depleting workout."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Meaning of Your Life (Arthur Brooks)', 'by': 'Arthur Brooks', 'note': 'His own book, on finding purpose.'},
+ {'kind': 'book', 'name': 'Build the Life You Want (Arthur Brooks, Oprah Winfrey)', 'by': 'Tim Ferriss', 'note': "Brooks's earlier book."},
+ {'kind': 'book',
+  'name': 'The Master and His Emissary (Iain McGilchrist)',
+  'by': 'Arthur Brooks',
+  'note': 'One half of the brain asks how, the other asks why.'},
+ {'kind': 'book', 'name': 'Awe (Dacher Keltner)', 'by': 'Arthur Brooks', 'note': 'On losing yourself in something bigger.'},
+ {'kind': 'book', 'name': 'Flow (Mihaly Csikszentmihalyi)', 'by': 'Arthur Brooks', 'note': 'Being fully absorbed in what you do.'},
+ {'kind': 'person', 'name': 'Brad Wilcox', 'by': 'Arthur Brooks', 'note': 'Research on why marriage is good for men and women.'},
+ {'kind': 'person', 'name': 'Rhonda Patrick', 'by': 'Arthur Brooks', 'note': 'Source for his higher creatine dose.'},
+ {'kind': 'person', 'name': 'Chris Palmer', 'by': 'Tim Ferriss', 'note': 'Diet and mental health, at Harvard.'},
+ {'kind': 'tool', 'name': 'Morpheus strap', 'by': 'Tim Ferriss', 'note': 'Learn what easy cardio feels like.'},
+ {'kind': 'tool', 'name': 'Way app', 'by': 'Tim Ferriss', 'note': 'Morning meditation.'}]
+
+PLAYBOOK = [{'name': 'Leave the last 10%',
+  'when': 'writing or other deep work',
+  'steps': ['Stop before you finish', "List tomorrow's tasks by how much focus they need", 'Finish the piece first thing in the morning']},
+ {'name': '80% rule', 'when': 'when you keep searching', 'steps': ['Learn until you are about 80% sure', 'Choose', 'Stop looking']},
+ {'name': 'Four rules for a marriage',
+  'when': 'every day',
+  'steps': ['More fun, less complaining', 'Pray or meditate together', 'Look at each other when you talk', 'Touch often']},
+ {'name': 'Find your mood type',
+  'when': 'to manage yourself better',
+  'steps': ['Rate how strong your good moods are',
+            'Rate how strong your bad moods are',
+            'Notice what you use to escape the bad ones',
+            'Replace it with exercise, faith, people or work you love']}]
