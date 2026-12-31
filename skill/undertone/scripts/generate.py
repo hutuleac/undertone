@@ -755,6 +755,12 @@ def lead_name(x):
     return esc(x["name"]) if x["name"] else f'&#8220;{esc(x["heard"])}&#8221; <small>as captioned</small>' if x["heard"] else f'Not named <small>{esc((x["sector"] or "").replace("-", " "))}</small>'
 
 
+def leads_for(own, url):
+    """A brief's own LEADS, else its rows in kb/leads_backfill.json."""
+    vid = re.search(r"[\w-]{11}$", url or "")
+    return own or (vid and enrich.load_leads().get(vid[0])) or []
+
+
 def render_leads(items):
     """Optional LEADS: stakes the speakers disclosed and companies they described without naming."""
     if not items:
@@ -938,7 +944,7 @@ def build_html(data):
       <div style="margin-top:16px;">{render_icards(data.OTHER_NEWS, with_tag_detail=True)}</div>
     </section>
 
-    {render_leads(data.LEADS)}
+    {render_leads(leads_for(data.LEADS, META.get("video_url")))}
     {render_references(data.REFERENCES)}
 
     <section class="sec{' fold' if data.GLOSSARY else ''}" style="border-bottom:none;">
@@ -1110,8 +1116,7 @@ def _content_hits(d):
             add("Relation", f'{r.get("from","")} {r.get("rel","").replace("_"," ")} {r.get("to","")}' + (f' — {r["note"]}' if r.get("note") else ""))
         for it in d.get("other_news", []) or []:
             add("News", it.get("title", ""), it.get("tag", ""))
-        vid = re.search(r"[\w-]{11}$", d["meta"].get("video_url") or "")
-        for x in d.get("leads") or (vid and enrich.load_leads().get(vid[0])) or []:
+        for x in leads_for(d.get("leads"), d["meta"].get("video_url")):
             add("Lead", f'{x.get("name") or x.get("heard") or "Not named"}: {x.get("what", "")}', x.get("who", ""))
         for x in d.get("references", []) or []:
             add("Reference", " — ".join(v for v in (x.get("name"), x.get("note")) if v), x.get("by", ""))

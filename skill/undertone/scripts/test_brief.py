@@ -6,10 +6,10 @@ import check_quotes
 import generate as g
 
 
-def page(url, bullets=("one", "two")):
+def page(url, bullets=("one", "two"), leads=()):
     return g.build_html(SimpleNamespace(
         META={"title": "T", "channel": "C", "speakers": "S", "date": "2026-01-02", "video_url": url, "thread_line": "2 threads"},
-        SNAPSHOT=["snap"], TAKEAWAYS=[], HOT_TAKES=[], CLAIMS=[], RELATIONS=[], OTHER_NEWS=[], PLAYBOOK=[], REFERENCES=[], LEADS=[],
+        SNAPSHOT=["snap"], TAKEAWAYS=[], HOT_TAKES=[], CLAIMS=[], RELATIONS=[], OTHER_NEWS=[], PLAYBOOK=[], REFERENCES=[], LEADS=list(leads),
         GLOSSARY=[{"term": "X", "def": "x"}],
         THEMES=[{"id": "a", "title": "Theme", "lead": "The lead", "bullets": list(bullets), "quote": {"text": "Said", "cite": "S"},
                  "names": [{"name": "Acme", "blurb": "b", "stance": "OWNS"}]}]))
@@ -33,6 +33,9 @@ assert g.describe({"channel": "C", "thread_line": "3 threads · rates · gold"})
 assert g.describe({"channel": "C", "thread_line": "3 threads: rates"}) == "rates · C"
 assert g.describe({"channel": "C"}) == "C"
 assert 'content="2 threads' not in h and "2 threads" in h, "the count stays on the page, not in the description"
+older = "https://www.youtube.com/watch?v=" + next(k for k in g.enrich.load_leads() if k != "_doc")
+assert 'id="leads"' in page(older) and 'id="leads"' not in h, "an older brief shows its rows from kb/leads_backfill.json"
+assert "Own Co" in page(older, leads=[{"name": "Own Co", "what": "w"}]) and page(older, leads=[{"name": "Own Co", "what": "w"}]).count('class="ritem"') == 1, "own leads win"
 reg = {"alphabet": {"name": "Alphabet", "ticker": "GOOGL", "aliases": ["google"]}, "arm": {"name": "Arm", "ticker": "ARM", "aliases": []}}
 def hidden(title, *names):
     return check_quotes.hidden_positions([{"id": "a", "title": title, "lead": "", "names": [{"name": n, "stance": s} for n, s in names]}], reg)
