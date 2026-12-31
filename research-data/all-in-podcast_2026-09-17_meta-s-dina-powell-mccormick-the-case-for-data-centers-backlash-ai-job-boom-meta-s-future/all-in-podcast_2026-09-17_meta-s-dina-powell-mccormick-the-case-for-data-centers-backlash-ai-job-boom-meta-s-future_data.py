@@ -169,7 +169,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Senators Tom Cotton and Mark Warner (intelligence committees), Zuckerberg's \"The future is for everyone\" essay, David Sacks' 500K jobs figure, and an unconfirmed report of Zuckerberg urging Meta to \"go as fast as we can.\"", "tag": "Sources"},
     {"icon": "\U0001F3C8", "title": "Asides: Dina was at the Texas-Ohio State game; she joked her panel should beat Senator McCormick's All-In views (\"put it on Polymarket\"); the pre-roll quotes 3.5B people on Meta daily and \"the next 3 years could be the whole game.\"", "tag": "Culture"},
 ]
 
@@ -180,3 +179,8 @@ GLOSSARY = [
     {"term": "RSI", "def": "Recursive self-improvement — an AI optimizing itself against a reward function."},
     {"term": "Conversation focus", "def": "Meta glasses feature that isolates the voice of the person you're looking at."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'The Future Is for Everyone (Mark Zuckerberg)',
+  'by': 'Dina Powell McCormick',
+  'note': 'Why spreading AI widely makes society more stable.'}]

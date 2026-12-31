@@ -239,7 +239,6 @@ OTHER_NEWS = [
     {"icon": "\U0001FAB0", "title": "Alex's Eon Systems announced the first multi-behavior fruit-fly upload months before Google's; he opposes uploaded flies being forced to day-trade Bitcoin or play Doom. RSI could someday make giant data centers unnecessary (DeepSeek moments as micro-examples).", "tag": "Science"},
     {"icon": "⚡", "title": "Hardware notes from Dave's week: Vera Rubin chips shipping, Positron's inference-time accelerator, a panel with Cerebras' Andrew Feldman on inference speed.", "tag": "Semis"},
     {"icon": "\U0001F4F5", "title": "Phone-free experiences: Dave's kids' school took 7th graders to a phone-free Maine island (later cancelled as \"inhumane\"); Peter's son is happiest after no-phone camp. Dave warns an AI product as addictive as the worst drug is coming.", "tag": "Life"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Dario's essay and CBS interview, Elon at the All-In Summit, Fortune/Reuters/NYT on OpenAI, Anthropic's threat report, Steve Jurvetson on X, the Wall Street Journal, Andon Labs, MIT's AI report, Vala Afshar's PISA chart, Neil Postman, Yann LeCun, Walter Isaacson (as a future biographer), Vernor Vinge's *Fast Times at Fairmont High*.", "tag": "Sources"},
     {"icon": "\U0001F3AC", "title": "Moonshots Live: Star Trek Hollywood premiere Sept 24 with ~25 cast members incl. William Shatner, main event Sept 25.", "tag": "Events"},
 ]
 
@@ -255,3 +254,9 @@ GLOSSARY = [
     {"term": "PISA", "def": "OECD's Programme for International Student Assessment testing 15-year-olds in reading, math and science."},
     {"term": "pFab", "def": "Salim's 'probability of fabulousness', the counterweight to pDoom."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Amusing Ourselves to Death (Neil Postman)', 'by': '', 'note': 'A wonderful read on how public debate declined.'},
+ {'kind': 'book',
+  'name': 'Fast Times at Fairmont High (Vernor Vinge)',
+  'by': 'Alex Wissner-Gross',
+  'note': 'A picture of what school could become.'}]

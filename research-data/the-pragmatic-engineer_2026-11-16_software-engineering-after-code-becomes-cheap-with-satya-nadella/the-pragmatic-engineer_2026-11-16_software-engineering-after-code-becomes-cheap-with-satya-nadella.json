@@ -305,7 +305,7 @@
   },
   {
    "icon": "📚",
-   "title": "Sources referenced: Diego's decision-engine work, the GitHub Copilot and Cowork team blogs, and Hayek on pricing and distributed knowledge. GitHub Universe: Nadella met the first graduating class that never used an IDE before Copilot.",
+   "title": "At GitHub Universe, Nadella met the first graduating class that never used an IDE before Copilot.",
    "tag": "Sources"
   }
  ],
@@ -333,6 +333,14 @@
   {
    "term": "Brownfield",
    "def": "Existing systems with legacy builds and CI/CD, as opposed to new greenfield projects."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Friedrich Hayek",
+   "by": "Satya Nadella",
+   "note": "Knowledge is spread out, so there should be many models."
   }
  ]
 }

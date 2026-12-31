@@ -249,7 +249,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F4B1", "title": "AMA: Salim says Bitcoin plus Lightning covers decentralization, security and scale; stablecoins have credibility and liquidity issues; machine-to-machine commerce will dwarf existing systems.", "tag": "Crypto"},
     {"icon": "⚡", "title": "AMA: Dave quotes Elon, 'future of all value is basically energy and matter'; energy stays an investment theme with regulators needing to protect household use against GPU bids. Alex says the threat to energy and compute value is demand, not supply.", "tag": "Energy"},
     {"icon": "\U0001F9EC", "title": "AMA: Emad says removing dangerous knowledge (bio, chem) from pre-training does not hurt overall capability, though malicious code in training lowers performance.", "tag": "AI safety"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Gavin Baker (dark-fiber analogy, via All-In), Chamath's posts, Ramez Naam's open-closed chart, Levi Turk's Chain Theory explainer, Jensen Huang's sold-out order book, Eric Schmidt on US-Canada, Brad Templeton on dogs, Douglas Adams.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -261,3 +260,9 @@ GLOSSARY = [
     {"term": "Goodhart's law", "def": "When a measure becomes a target it stops being a good measure."},
     {"term": "Undistillable state", "def": "A bound-entangled quantum state that cannot be distilled into a clean entangled pair, used by Alex as a dark-matter candidate."},
 ]
+
+REFERENCES = [{'kind': 'show',
+  'name': "Levi Turk's explainer on Chain Theory",
+  'by': 'Peter Diamandis',
+  'note': "On Alex Wissner-Gross's own physics idea."},
+ {'kind': 'person', 'name': 'Douglas Adams', 'by': '', 'note': 'What feels normal depends on when you were born.'}]

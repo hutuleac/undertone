@@ -339,7 +339,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Scammer Payback (YouTube), Lucian Croitoru's 3h45 'Follow the Money' interview (BNR adviser), Andrei Bratucu, the GDLCC interview series, Prof. Gosu's Substack, Android Authority (unlock with Google account), economica.net (car registrations), JPMorgan (iPhone delivery data), INS (labor data).", "tag": "Sources"},
     {"icon": "\U0001F94A", "title": "Robot boxing: Frankie Lapena took a heavy punch from a robot in a ring; the host expects robot leagues but human fights to stay first.", "tag": "Robotics"},
     {"icon": "\U0001F9D1‍\U0001F91D‍\U0001F9D1", "title": "The 'Gen Zer' stare: people swipe left in real life; his advice is to give others a path of empathy because everyone is 'fried' and cooperation is ongoing negotiation.", "tag": "Culture"},
     {"icon": "\U0001F3A7", "title": "Podcast tools: Adobe Podcast's cloud noise removal beats its Premiere plugin; the iPhone's built-in noise cancelling was aggressive but worked on an A7 motorway clip.", "tag": "Creator tools"},
@@ -356,3 +355,5 @@ GLOSSARY = [
     {"term": "Headless agent", "def": "An AI agent with no app or interface of its own, reached through messaging such as WhatsApp or iMessage."},
     {"term": "Prompt caching", "def": "Reusing an already-processed context so repeat calls cost far less."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Scammer Payback', 'by': 'George Buhnici', 'note': 'His channel for relaxing.'}]

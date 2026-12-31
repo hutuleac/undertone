@@ -179,7 +179,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4F0", "title": "Sources referenced: Elon's 2003 Stanford talk, a Bezos interview clip, Michael Nicolls' Starlink presentation, SpaceX's new safety page, the Washington Post, Goldberg's own article, and Elon's early blogs and Bezos' shareholder letters as his reading list.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -190,3 +189,6 @@ GLOSSARY = [
     {"term": "Direct-to-cell", "def": "Starlink service connecting ordinary phones to satellites without a dish."},
     {"term": "Saturn V", "def": "The Apollo-era super-heavy rocket Elon named in 2003 as the benchmark to succeed."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': "Elon Musk's talk at Stanford (2003)", 'by': 'Herbert', 'note': 'The SpaceX plan, 23 years ago.'},
+ {'kind': 'article', 'name': "Jeff Bezos's shareholder letters", 'by': 'Larry Goldberg', 'note': 'Why he backed Bezos early.'}]

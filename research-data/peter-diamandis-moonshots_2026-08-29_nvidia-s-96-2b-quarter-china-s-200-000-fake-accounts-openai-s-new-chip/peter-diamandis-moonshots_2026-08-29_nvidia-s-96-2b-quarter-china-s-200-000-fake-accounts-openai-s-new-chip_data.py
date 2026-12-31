@@ -352,7 +352,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: Immad Mostaque's (absent guest) framing of AI as a persuasive, culture-spreading force; Alvin Graylin's on-record view that the CCP isn't strategically targeting US opinion so much as pursuing its own domestic progress; David Brin's proposal for public access to surveillance tools; Eric Brynjolfsson's \"white-collar drudgery\" framing behind the Washington Post jobs story.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -362,3 +361,9 @@ GLOSSARY = [
     {"term": "Glaciogenic cloud seeding", "def": "A weather-modification technique that introduces ice-nucleating particles into clouds to trigger or enhance precipitation."},
     {"term": "World model", "def": "An AI model trained to predict the next state of physical reality (used for video generation, robotics, and simulation), contrasted here with language models that predict the next token of text."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': 'David Brin',
+  'by': 'Alex Wissner-Gross',
+  'note': 'Let citizens use the same surveillance tools as the police.'},
+ {'kind': 'person', 'name': 'Erik Brynjolfsson', 'by': '', 'note': "AI takes over 'white-collar drudgery'."}]

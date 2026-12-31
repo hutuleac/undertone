@@ -300,11 +300,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: Paul Graham's 'Founder Mode' essay; guests Chad (Grüns), Eric Ryan (Method), Craig Clemens (Golden Hippo), Mike Whitmire (gold-SEO site); ChatGPT comparison of IM8 vs AG1.",
-   "tag": "Sources"
-  },
-  {
    "icon": "📦",
    "title": "Brand name logic: IM8 = 'I am' + 8 flipped (infinity); 8 is lucky in China. Yeung's other names: YouBuy (group buying), Prenetics (prevention + genetics).",
    "tag": "Branding"
@@ -330,6 +325,14 @@
   {
    "term": "Postbiotic",
    "def": "Beneficial compounds produced by gut bacteria, alongside pre- and probiotics."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Founder Mode (Paul Graham)",
+   "by": "",
+   "note": "On staying close to the details as a founder."
   }
  ]
 }

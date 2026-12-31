@@ -412,11 +412,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: SemiAnalysis ClusterMax 3.0, 'Nvidia's Backstop Universe' and 'Most Neoclouds Suck at Security' reports; Ilya Sutskever's tweet on neocloud cyber risk.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🏭",
    "title": "Chip design: US R&D headcount flat for 20 years while value at Nvidia and Broadcom exploded; AI-assisted design should improve chips across phones, robots and sensors.",
    "tag": "Semis"
@@ -448,6 +443,20 @@
   {
    "term": "Offtaker",
    "def": "A creditworthy buyer committed to take a project's capacity, which lets lenders finance it."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "ClusterMAX 3.0 (SemiAnalysis)",
+   "by": "Jordan Nanos",
+   "note": "His own ranking of GPU cloud providers."
+  },
+  {
+   "kind": "article",
+   "name": "Most Neoclouds Suck at Security (SemiAnalysis)",
+   "by": "Dylan Patel",
+   "note": "Their own article."
   }
  ]
 }

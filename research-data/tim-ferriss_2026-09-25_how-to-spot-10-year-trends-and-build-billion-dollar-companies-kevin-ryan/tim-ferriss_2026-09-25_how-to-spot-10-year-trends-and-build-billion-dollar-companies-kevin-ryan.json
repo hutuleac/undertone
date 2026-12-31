@@ -478,11 +478,6 @@
    "icon": "🌿",
    "title": "Tim tried methylone in 2015 and did an ibogaine podcast in 2015 that later echoed in an Oval Office executive order.",
    "tag": "Psychedelics"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: foundersjourney.org, Michael Pollan's *How to Change Your Mind*, a Business Week article on the internet, Sasha Shulgin, the PSFC (Psychedelic Science Funders Collaborative), Henry Blodget and Peter Kafka at Business Insider.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -509,6 +504,20 @@
   {
    "term": "Methylone",
    "def": "An MDMA-related compound with shorter, gentler effects, developed by Transcend for PTSD."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "How to Change Your Mind (Michael Pollan)",
+   "by": "Kevin Ryan",
+   "note": "Changed his view of psychedelics at 54."
+  },
+  {
+   "kind": "tool",
+   "name": "foundersjourney.org",
+   "by": "Tim Ferriss",
+   "note": "Kevin Ryan's exercise for spotting 10-year trends."
   }
  ]
 }

@@ -343,7 +343,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4D6", "title": "Sources referenced this episode: Mark Andreessen's 'Why Bitcoin Matters' essay (2014), the Bitcoin white paper, Jesse Livermore's Reminiscences of a Stock Operator, the All-In podcast (Bessent interview), a Stripe executive's a16z podcast interview ('Tokens are the new dollar'), a Nikkei interview with Scott Bessent, and Warren Pies' commentary on GPU availability data.", "tag": "References"},
     {"icon": "\U0001F4B0", "title": "Visser mentions launching a separate paid crypto-focused video/paper series on his subscriber site (via Mark Whailing) at no extra cost to existing subscribers, alongside continuing his weekly AI/macro content.", "tag": "Business note"},
 ]
 
@@ -356,3 +355,10 @@ GLOSSARY = [
     {"term": "Clarity Act", "def": "Pending US legislation to establish market-structure rules for digital assets/crypto, referenced here as under political pressure to pass."},
     {"term": "Genius Act", "def": "US legislation related to stablecoin regulation; as of this video, Treasury was in a public-comment rulemaking period on it."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Reminiscences of a Stock Operator (Edwin Lefevre)',
+  'by': 'Jordi Visser',
+  'note': 'A good first book; do not fight the market.'},
+ {'kind': 'article', 'name': 'Why Bitcoin Matters (Marc Andreessen)', 'by': 'Jordi Visser', 'note': 'His homework for viewers.'},
+ {'kind': 'article', 'name': 'The Bitcoin white paper (Satoshi Nakamoto)', 'by': 'Jordi Visser', 'note': 'Also on the homework list.'}]

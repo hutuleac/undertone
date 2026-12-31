@@ -650,11 +650,6 @@
    "icon": "🎓",
    "title": "Dave on MIT seniors: they all worship Elon and all know Brendan Foody, who started Mercor at 18. The outro video, \"Nothing Went Boom\" by Bright Mirror, was generated end-to-end by Claude Opus 5.5.",
    "tag": "Culture"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Semafor (accord drafting), Fortune, Reuters and WSJ (Anthropic, OpenAI), NYT (religious scholars), Ram's post on RSI and alignment, Bostrom's *Superintelligence*, Mo Gawdat, the *Culture* series, *Expeditionary Force* (Skippy), *Monty Python's Life of Brian*.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -693,6 +688,26 @@
   {
    "term": "Distillation",
    "def": "Training a smaller, cheaper model to match a larger one. Alex reads GPT-6.1 Sol as a distillate of Astra."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Culture series (Iain M. Banks)",
+   "by": "",
+   "note": "A future without money, where society provides what you need."
+  },
+  {
+   "kind": "book",
+   "name": "Expeditionary Force (Craig Alanson)",
+   "by": "Salim Ismail",
+   "note": "His favourite science fiction; an AI starts a religion."
+  },
+  {
+   "kind": "show",
+   "name": "Monty Python's Life of Brian",
+   "by": "",
+   "note": "Watch it before you debate religion."
   }
  ]
 }

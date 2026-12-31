@@ -164,7 +164,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: *The Goal* (Goldratt, read in undergrad) for the constraint framing; the Thailand floods disk-drive crisis; Andy Jassy's public bullishness on AWS potential.", "tag": "Sources"},
     {"icon": "\U0001F6A8", "title": "The host's question raised the Hugging Face attack and AI extinction-risk debate; Garman's answer was that CEOs ask how to trust agents (permissions, sandboxing, guardrails, human in the loop).", "tag": "Security"},
     {"icon": "\U0001F9D1‍\U0001F4BB", "title": "Garman interned at AWS in 2005 and his project was to identify which customers would care; the answer was startups.", "tag": "History"},
 ]
@@ -177,3 +176,8 @@ GLOSSARY = [
     {"term": "Forward-deployed engineer (FDE)", "def": "A vendor engineer embedded with a customer to build a first agent system and transfer the skills."},
     {"term": "Neocloud", "def": "A GPU-focused cloud provider outside the big three, often with high customer concentration."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Goal (Eliyahu Goldratt)',
+  'by': 'Matt Garman',
+  'note': 'There is never one constraint, only the latest one.'}]

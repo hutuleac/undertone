@@ -462,11 +462,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: Stripe's Cheeky Pike podcast (John Collison with Sam Altman), WSJ, Washington Post, All-In discussion of CoreWeave, a post by Andrej Karpathy on his own YouTube-style tool, Benzinga.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🧪",
    "title": "Peter Morales's Code Metal uses formal methods (mathematical proof of code properties) to verify AI-generated code on defense, automotive and aerospace hardware.",
    "tag": "Software"
@@ -488,6 +483,14 @@
   {
    "term": "Jevons paradox",
    "def": "When efficiency gains raise total consumption of a resource instead of lowering it."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Cheeky Pint with Sam Altman",
+   "by": "",
+   "note": "Why running AI at home will not replace data centres."
   }
  ]
 }

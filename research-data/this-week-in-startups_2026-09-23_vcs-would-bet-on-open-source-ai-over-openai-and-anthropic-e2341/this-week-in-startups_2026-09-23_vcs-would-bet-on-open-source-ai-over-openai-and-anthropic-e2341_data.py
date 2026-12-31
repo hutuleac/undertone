@@ -214,7 +214,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F331", "title": "Pre-seed: Jenny Fielding's Everywhere VC writes $250k B2B pre-seed checks, 'one of about 10 left'; Jason's Founder University (US, Saudi Arabia twice a year, Japan; next November) produced TaxGPT, now tens of millions in revenue after Y Combinator; The Syndicate has 4,000+ members and a waitlist.", "tag": "Venture"},
     {"icon": "\U0001F4DC", "title": "Seed history: Clavier raised one of the first seed funds ($15M, 2007); Mike Maples coined 'seed'; Jenny ran Techstars NY for 7.5 years (one 2014/15 class produced two unicorns); SendGrid and SpotHero (recently acquired) were early wins; 500 Startups' average pre-money was under $5M in its first two funds; 80-90% of such startups return nothing. Jason's Weblogs sold to AOL for $30M at ~300x its $125,000 revenue; Mark Cuban turned $300k for 15% into $5M in 18 months.", "tag": "History"},
     {"icon": "\U0001F454", "title": "Jason modeled his wardrobe on Daniel Craig's Bond (Tom Ford), lost 40 pounds and gained 10 of muscle; he used Gemini to make a founder graphic that would have cost $300 and six weeks from an illustrator.", "tag": "Personal"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Business Insider and Harmonic (Instinct), an unnamed LLM routing company (token share), an unnamed cap-table company (seed valuations), an OpenRouter investor's comment, Augment data (Practical VC's top 40), MRI studies on AI essay writing, and Bill Gurley's 'priced to perfection' framing.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -226,3 +225,8 @@ GLOSSARY = [
     {"term": "Multistage fund", "def": "A large firm investing from seed through growth, able to overpay at seed to secure later rounds."},
     {"term": "ZIRP", "def": "The zero-interest-rate era when private valuations peaked."},
 ]
+
+REFERENCES = [{'kind': 'study',
+  'name': 'Brain scans of people writing with AI',
+  'by': 'Jason Calacanis',
+  'note': 'Activity is lowest when AI writes the essay.'}]

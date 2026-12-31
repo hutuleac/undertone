@@ -625,11 +625,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: Scammer Payback (YouTube), Lucian Croitoru's 3h45 'Follow the Money' interview (BNR adviser), Andrei Bratucu, the GDLCC interview series, Prof. Gosu's Substack, Android Authority (unlock with Google account), economica.net (car registrations), JPMorgan (iPhone delivery data), INS (labor data).",
-   "tag": "Sources"
-  },
-  {
    "icon": "🥊",
    "title": "Robot boxing: Frankie Lapena took a heavy punch from a robot in a ring; the host expects robot leagues but human fights to stay first.",
    "tag": "Robotics"
@@ -684,6 +679,14 @@
   {
    "term": "Prompt caching",
    "def": "Reusing an already-processed context so repeat calls cost far less."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Scammer Payback",
+   "by": "George Buhnici",
+   "note": "His channel for relaxing."
   }
  ]
 }

@@ -322,11 +322,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: *The Goal* (Goldratt, read in undergrad) for the constraint framing; the Thailand floods disk-drive crisis; Andy Jassy's public bullishness on AWS potential.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🚨",
    "title": "The host's question raised the Hugging Face attack and AI extinction-risk debate; Garman's answer was that CEOs ask how to trust agents (permissions, sandboxing, guardrails, human in the loop).",
    "tag": "Security"
@@ -361,6 +356,14 @@
   {
    "term": "Neocloud",
    "def": "A GPU-focused cloud provider outside the big three, often with high customer concentration."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Goal (Eliyahu Goldratt)",
+   "by": "Matt Garman",
+   "note": "There is never one constraint, only the latest one."
   }
  ]
 }

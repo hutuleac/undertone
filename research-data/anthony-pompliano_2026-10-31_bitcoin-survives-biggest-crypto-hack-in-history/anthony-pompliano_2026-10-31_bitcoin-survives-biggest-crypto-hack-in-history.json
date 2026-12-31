@@ -571,11 +571,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: Visser's own Substack (Microsoft vs France) and weekend videos, William Mugayar's book on trust as an asset, Goldman and Citi research, and an Instinct founder interview.",
-   "tag": "Sources"
-  },
-  {
    "icon": "📹",
    "title": "Transcript ends mid-sign-off; nothing substantive appears to be missing.",
    "tag": "Note"
@@ -605,6 +600,14 @@
   {
    "term": "Triple-C (CCC)",
    "def": "The lowest junk-bond rating tier; borrowing costs there are ~16%."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "William Mougayar",
+   "by": "Jordi Visser",
+   "note": "His book treats trust as an asset."
   }
  ]
 }

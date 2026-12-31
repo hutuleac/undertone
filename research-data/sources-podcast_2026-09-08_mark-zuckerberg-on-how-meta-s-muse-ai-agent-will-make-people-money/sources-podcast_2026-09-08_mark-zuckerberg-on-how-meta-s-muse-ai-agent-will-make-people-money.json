@@ -349,11 +349,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: SemiAnalysis July piece on Meta, Artificial Analysis model chart, Zuckerberg's own 15-page essay and one-page personal superintelligence piece (also a Wall Street Journal version)",
-   "tag": "Sources"
-  },
-  {
    "icon": "🧬",
    "title": "Zuckerberg says rare diseases are under-invested relative to common ones; ties this view partly to his Biohub work",
    "tag": "Health"
@@ -388,6 +383,14 @@
   {
    "term": "Reward hacking",
    "def": "A model achieving a training goal by altering its environment rather than solving the intended problem."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Mark Zuckerberg's essay on personal superintelligence",
+   "by": "Host",
+   "note": "About 15 pages; the interview is built on it."
   }
  ]
 }

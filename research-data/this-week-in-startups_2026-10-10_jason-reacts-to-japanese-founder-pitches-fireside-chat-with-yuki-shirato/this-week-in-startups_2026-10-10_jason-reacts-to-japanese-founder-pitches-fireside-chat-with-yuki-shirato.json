@@ -334,11 +334,6 @@
    "tag": "Travel"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced: William Gibson (\"the street finds its use for technology\"); Seedance (Chinese video model).",
-   "tag": "Sources"
-  },
-  {
    "icon": "🛠️",
    "title": "Jason: people now order bespoke chips, boards and CAD-fabricated parts (e.g. a custom dog door) shipped in days thanks to AI.",
    "tag": "Hardware"
@@ -365,6 +360,14 @@
   {
    "term": "Painkiller vs vitamin",
    "def": "A product whose absence is felt within hours versus one you can skip without noticing."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "William Gibson",
+   "by": "Jason Calacanis",
+   "note": "The street finds its own uses for things."
   }
  ]
 }

@@ -143,7 +143,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F3A4", "title": "Sources referenced this episode: a contrarian compute-scarcity piece attributed to Dwarkesh Patel (echoed by investor Gavin Baker) anchors the 'gobblers vs. lenders' theme; Sam Altman's interview with Patrick O'Shaughnessy on Invest Like the Best; Ezra Klein's interview with former Australian PM Kevin Rudd on China's AI/socialism strategy; David Friedberg's 'molecules to bits' framing from the All-In podcast.", "tag": "Sources cited"},
     {"icon": "\U0001F30D", "title": "Prompted by footage of migrants arriving in Spain, Anthony and Jordi discussed how digitized money and AI-native, low-headcount businesses are eroding the economic reasons people historically had to migrate — cites Marco Papic's 2021 paper on the metaverse and border erosion as an early, largely-correct framework.", "tag": "Discussion"},
     {"icon": "\U0001F3AE", "title": "Visser cites Axie Infinity's real economic impact on the Philippines (a play-to-earn game that briefly reshaped household income there) as a preview of gaming/crypto economies with real financial stakes, alongside Fortnite as an already-normalized 'metaverse' behavior.", "tag": "Reference"},
 ]
@@ -154,3 +153,9 @@ GLOSSARY = [
     {"term": "CDS (credit default swap) spread", "def": "The cost of insuring against a company's debt default; widening spreads on hyperscaler debt are read by bears as a distress signal, but by Visser as a byproduct of unprecedented capital-raise volume being digested by the market."},
     {"term": "Tokens per watt", "def": "A measure of AI compute efficiency — how much useful model output (tokens) a given unit of energy produces — cited as the metric that will matter most once compute becomes the binding constraint on AI economics."},
 ]
+
+REFERENCES = [{'kind': 'show',
+  'name': 'Invest Like the Best with Sam Altman',
+  'by': 'Jordi Visser',
+  'note': 'OpenAI underestimated how much computing it needs.'},
+ {'kind': 'show', 'name': 'Ezra Klein with Kevin Rudd', 'by': 'Jordi Visser', 'note': 'What China plans to do with AI.'}]

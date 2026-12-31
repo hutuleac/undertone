@@ -531,11 +531,6 @@
    "icon": "📢",
    "title": "Dave on Elon's \"contaminated by empathy\": US decisions skew to media outliers (a Learjet crash) while China lets statisticians decide — why it has abundant energy and Europe doesn't.",
    "tag": "Culture"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Wall Street Journal, Financial Times, SemiAnalysis/Dylan Patel, Anthropic's S-1, MIT CSAIL, Kevin Kelly, Neal Stephenson's Diamond Age.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -570,6 +565,20 @@
   {
    "term": "MTP",
    "def": "Massive transformative purpose — a cause to point intelligence at."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Diamond Age (Neal Stephenson)",
+   "by": "",
+   "note": "Many ways to live with technology, side by side."
+  },
+  {
+   "kind": "person",
+   "name": "Kevin Kelly",
+   "by": "",
+   "note": "The next 10,000 business plans add AI to something."
   }
  ]
 }

@@ -201,7 +201,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: New York Times (Anthropic and religious leaders), Scientific American (Lean verification of the OpenAI proofs), Sabine Hossenfelder video and Eric Weinstein interview (expert gatekeeping), Leopold Aschenbrenner (math and code progress), Eliezer Yudkowsky's \"If Anyone Builds It, Everyone Dies\", The Economist (a million AI jobs), Twitter Files, Polymarket", "tag": "Sources"},
     {"icon": "\U0001F30F", "title": "Calacanis runs a 12-week pre-accelerator for unincorporated builders, investing in the top 10 of 50 per cohort, now in Saudi Arabia and Japan twice a year, with plans for a Japan office and a Japanese version of his show", "tag": "Startups"},
 ]
 
@@ -216,3 +215,9 @@ GLOSSARY = [
     {"term": "Socialism point of guaranteed return (SPGR)", "def": "Friedberg's theory that countries keep adding state services until the system breaks, then revert to market policies."},
     {"term": "Rentier", "def": "Someone whose income comes from owning existing assets rather than producing new goods."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'If Anyone Builds It, Everyone Dies (Eliezer Yudkowsky, Nate Soares)',
+  'by': '',
+  'note': 'The case for stopping; the hosts disagree with it.'},
+ {'kind': 'person', 'name': 'Sabine Hossenfelder', 'by': '', 'note': 'Physicist whose videos question big science projects.'}]

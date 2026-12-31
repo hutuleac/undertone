@@ -252,7 +252,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Elad's Substack post 'Random thoughts while gazing at the misty AI frontier', First Round Capital interview, YC blog (2018), *High Growth Handbook*, Reid Hoffman, Naval, Vinod Khosla, Yuri Milner, Chamath.", "tag": "Sources"},
     {"icon": "\U0001F5D3️", "title": "Elad is writing a 10-year plan for the first time and calls the 'AGI in two years, so plans don't matter' view defeatist.", "tag": "Mindset"},
     {"icon": "\U0001F4C8", "title": "He's 'really hard on myself': he and one other well-known founder-investor are said to beat themselves up most in hindsight. A math degree taught him to make intuitive leaps, then prove them.", "tag": "Personal"},
 ]
@@ -266,3 +265,9 @@ GLOSSARY = [
     {"term": "TAM", "def": "Total addressable market; 'fake TAM' inflates it with a market you don't actually serve."},
     {"term": "Stellate ganglion block", "def": "An anesthetic injection near neck nerves explored as a nervous-system 'reset' for PTSD and similar conditions."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Random Thoughts While Gazing at the Misty AI Frontier (Elad Gil)',
+  'by': 'Tim Ferriss',
+  'note': 'What AI labs face in the next one to five years.'},
+ {'kind': 'book', 'name': 'High Growth Handbook (Elad Gil)', 'by': 'Tim Ferriss', 'note': 'Outstanding if you are growing a company.'}]

@@ -102,7 +102,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Mercor's accounting study, Warren Pies on labor data, Steve Rattner's New York Times op-ed, and a Will Manidis post.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -111,3 +110,12 @@ GLOSSARY = [
     {"term": "Big Four", "def": "Deloitte, PwC, EY and KPMG, the largest accounting firms."},
     {"term": "Intelligence trade", "def": "Manidis' term for the market repricing equities around AI, one sector at a time."},
 ]
+
+REFERENCES = [{'kind': 'study',
+  'name': "Mercor's accounting test",
+  'by': 'Anthony Pompliano',
+  'note': 'AI beat accountants at specific tasks; that does not replace them.'},
+ {'kind': 'article',
+  'name': 'Steve Rattner in the New York Times',
+  'by': 'Anthony Pompliano',
+  'note': 'How technology shortened the working week since 1830.'}]

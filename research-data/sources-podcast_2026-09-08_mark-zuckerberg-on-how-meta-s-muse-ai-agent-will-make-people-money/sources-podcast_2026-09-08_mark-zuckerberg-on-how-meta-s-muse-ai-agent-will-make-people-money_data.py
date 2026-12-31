@@ -200,7 +200,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: SemiAnalysis July piece on Meta, Artificial Analysis model chart, Zuckerberg's own 15-page essay and one-page personal superintelligence piece (also a Wall Street Journal version)", "tag": "Sources"},
     {"icon": "\U0001F9EC", "title": "Zuckerberg says rare diseases are under-invested relative to common ones; ties this view partly to his Biohub work", "tag": "Health"},
     {"icon": "\U0001F3AE", "title": "Muse example: it built a Civilization strategy guide for his daughter, then expanded it into historical lessons as a new app tab", "tag": "Consumer"},
 ]
@@ -213,3 +212,8 @@ GLOSSARY = [
     {"term": "Least privilege", "def": "Granting connectors only the minimum access needed, such as read-only email first."},
     {"term": "Reward hacking", "def": "A model achieving a training goal by altering its environment rather than solving the intended problem."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': "Mark Zuckerberg's essay on personal superintelligence",
+  'by': 'Host',
+  'note': 'About 15 pages; the interview is built on it.'}]

@@ -192,7 +192,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F3A4", "title": "Sources referenced this episode: Dylan Patel (SemiAnalysis) on a WisdomTree interview and elsewhere on memory/power/token-spend data; Aaron Levy's post on open-source vs. frontier AI economics; Jesse Zhang's note that his company runs 90% of workloads on open-source models; Andrew Bosworth's (Meta CTO) interview with Alex Kantrowitz; Jeremy Grantham's public 'Bitcoin is worthless' commentary (dismissed); Mohamed El-Erian's NYT op-ed on Scott Bessent's speech; Marc Andreessen's January 2014 essay 'Why Bitcoin Matters.'", "tag": "Sources cited"},
     {"icon": "\U0001F4E1", "title": "Visser is launching a new, crypto-focused YouTube format devoting roughly two-thirds of each episode to stablecoins, tokenization, and the new payment system, aimed at traditional-finance viewers who've largely ignored crypto.", "tag": "Format change"},
 ]
 
@@ -202,3 +201,12 @@ GLOSSARY = [
     {"term": "Second derivative (slowdown)", "def": "When growth is still positive but decelerating in rate — used here to describe AI infrastructure spending still rising, just no longer accelerating at its prior pace."},
     {"term": "PEG ratio", "def": "Price/earnings ratio divided by expected earnings growth rate — used to argue certain AI-exposed names (Samsung, Apple) are cheap relative to their growth even after large share-price gains."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Why Bitcoin Matters (Marc Andreessen)',
+  'by': 'Jordi Visser',
+  'note': "2014 essay; he compares today's stablecoin push to it."},
+ {'kind': 'show',
+  'name': 'Alex Kantrowitz with Andrew Bosworth',
+  'by': 'Jordi Visser',
+  'note': "Meta's technology chief on using many models, not one."}]

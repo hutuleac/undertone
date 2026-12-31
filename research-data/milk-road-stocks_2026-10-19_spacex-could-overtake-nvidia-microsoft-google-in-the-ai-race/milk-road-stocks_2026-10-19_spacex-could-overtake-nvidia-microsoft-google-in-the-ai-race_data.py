@@ -193,7 +193,6 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F3CE️", "title": "Tesla Roadster options: performance (street legal), thrust (200k down, not road legal in Europe, 6G launch) and rocket (invite for 100-150 people, barrel rolls); host weighed a deposit against buying the stock.", "tag": "Consumer"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: Polymarket (merger odds), Goldman Sachs (per-megawatt projections), Dialectic's open-source SpaceX model, Steven Pinker's work on progress, and Charlie Munger's incentive quote.", "tag": "Sources"},
     {"icon": "\U0001F9D1‍\U0001F4BC", "title": "Zurrer says AI is not causing mass job loss; entrepreneurs he knows now run four to six companies at once.", "tag": "Careers"},
 ]
 
@@ -203,3 +202,6 @@ GLOSSARY = [
     {"term": "P(doom)", "def": "A speaker's estimated probability that AI causes catastrophic harm to humanity."},
     {"term": "Spot vs long-dated contract", "def": "Selling compute at current market prices versus locking in multi-year contracts and financing."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Charlie Munger', 'by': 'Ryan Zurrer', 'note': 'Look at the incentives.'},
+ {'kind': 'person', 'name': 'Steven Pinker', 'by': 'Ryan Zurrer', 'note': 'By most measures, life keeps getting better.'}]

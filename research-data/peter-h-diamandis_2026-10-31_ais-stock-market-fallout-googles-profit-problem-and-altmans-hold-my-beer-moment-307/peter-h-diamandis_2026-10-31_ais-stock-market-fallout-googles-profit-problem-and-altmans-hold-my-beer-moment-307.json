@@ -637,11 +637,6 @@
    "icon": "🎭",
    "title": "Sir Patrick Stewart (Captain Picard) passed away at 86 in LA, per the panel.",
    "tag": "Culture"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Cheeky Pint (John Collison's podcast), Artificial Analysis index, ARK Invest chart (Cathie Wood), National Student Clearinghouse, GMAC, the Rothwell study on peer review, Jeff Bezos's inevitable-and-unchanging framework, and Brad Templeton on robot horses.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -672,6 +667,20 @@
   {
    "term": "Gauge (physics)",
    "def": "A symmetry where no choice is more correct than another, which Alex says applies to the simulation question under Chain Theory."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Cheeky Pint with Sam Altman",
+   "by": "",
+   "note": "Source of two of the stories."
+  },
+  {
+   "kind": "person",
+   "name": "Jeff Bezos",
+   "by": "",
+   "note": "Build on what is inevitable and what never changes."
   }
  ]
 }

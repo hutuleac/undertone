@@ -228,7 +228,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F9EC", "title": "Peter had a call with the president of Isomorphic Labs; Dave says Elon is turning to longevity, a market bigger than AI.", "tag": "Biotech"},
     {"icon": "\U0001F4DD", "title": "Salim doubled down on last episode's religion comments: every major religion has a history of forced conversion.", "tag": "Culture"},
     {"icon": "\U0001F3AD", "title": "Sir Patrick Stewart (Captain Picard) passed away at 86 in LA, per the panel.", "tag": "Culture"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Cheeky Pint (John Collison's podcast), Artificial Analysis index, ARK Invest chart (Cathie Wood), National Student Clearinghouse, GMAC, the Rothwell study on peer review, Jeff Bezos's inevitable-and-unchanging framework, and Brad Templeton on robot horses.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -240,3 +239,6 @@ GLOSSARY = [
     {"term": "Firm fixed price (FFP)", "def": "A contract at a set price per unit, which Anduril favors over cost-plus bids."},
     {"term": "Gauge (physics)", "def": "A symmetry where no choice is more correct than another, which Alex says applies to the simulation question under Chain Theory."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Cheeky Pint with Sam Altman', 'by': '', 'note': 'Source of two of the stories.'},
+ {'kind': 'person', 'name': 'Jeff Bezos', 'by': '', 'note': 'Build on what is inevitable and what never changes.'}]

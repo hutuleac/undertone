@@ -185,7 +185,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Michael Saylor (listened to him ~7 times in 2020), the film It's a Wonderful Life (fractional reserve banking), the documentary Limitless with Chris Hemsworth, the movie Oppenheimer as a model for AI Manhattan projects, Buffett's compounding position, his weekly Substack on HRV and a second planned YouTube channel.", "tag": "References"},
     {"icon": "\U0001F4AC", "title": "Visser's heuristic for dating a year's best asset: 'look back every five years and ask what the best performing asset was'.", "tag": "Markets"},
 ]
 
@@ -195,3 +194,6 @@ GLOSSARY = [
     {"term": "Fractional reserve banking", "def": "Banks lend out most deposits, relying on depositors not all withdrawing at once."},
     {"term": "Tokenization", "def": "Representing assets such as stocks on a blockchain; Visser's reason ETH may beat Bitcoin."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': "It's a Wonderful Life", 'by': 'Jordi Visser', 'note': 'The bank run scene explains banking.'},
+ {'kind': 'show', 'name': 'Limitless with Chris Hemsworth', 'by': 'Jordi Visser', 'note': 'Documentary on ageing.'}]

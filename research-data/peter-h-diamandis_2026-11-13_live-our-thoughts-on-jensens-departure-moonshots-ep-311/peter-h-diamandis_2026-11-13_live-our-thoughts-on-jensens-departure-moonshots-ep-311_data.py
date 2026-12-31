@@ -203,7 +203,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F680", "title": "Starship flight 15 launches Friday the 13th, with a booster catch and a ship catch about 22 hours later.", "tag": "Space"},
     {"icon": "\U0001F4E7", "title": "An Outlook outage hit about 130,000 users; Peter calls it a preview of a cyberattack that takes down email.", "tag": "Cyber"},
     {"icon": "\U0001F3AE", "title": "GTA 6 releases next week; Emad expects photoreal visits to any place or era within a couple of years.", "tag": "Culture"},
-    {"icon": "\U0001F4F0", "title": "Sources referenced: New York Times, Financial Times, Bloomberg, a Fox News segment, the AI 2027 paper, Polymarket, and the panel's own book Solve Everything.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -213,3 +212,9 @@ GLOSSARY = [
     {"term": "Circular financing", "def": "A supplier funding customers who then buy its products, as Nvidia did across AI startups."},
     {"term": "Fyodorov's common task", "def": "Alex's term for reconstructing the full history of our past light cone with AI and physics."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'AI 2027', 'by': 'Alex Wissner-Gross', 'note': 'About on time, but its two endings are too simple.'},
+ {'kind': 'book',
+  'name': 'Solve Everything (Peter Diamandis, Alex Wissner-Gross)',
+  'by': 'Peter Diamandis',
+  'note': "The hosts' own book."}]

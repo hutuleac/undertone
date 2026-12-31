@@ -195,7 +195,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4F0", "title": "Sources referenced this episode: **The Artificial Intelligence Show** (OpenAI/Hugging Face \"Open Face\" episode), **Marc Andreessen** on the Latent Space podcast, a **Gavin Baker** podcast appearance, and a **Bill Gates** public statement on shifting his view of agents.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -207,3 +206,9 @@ GLOSSARY = [
     {"term": "ATR% (average true range percent)", "def": "The average 14-day trading-range-as-percentage across a basket of stocks; Visser uses its decline across his 100-name AI portfolio as a signal that forced selling has stopped."},
     {"term": "PEG ratio", "def": "A stock's forward price-to-earnings ratio divided by its expected earnings growth rate; a low PEG suggests valuation isn't outrunning growth."},
 ]
+
+REFERENCES = [{'kind': 'show',
+  'name': 'The Artificial Intelligence Show: OpenAI and Hugging Face',
+  'by': 'Jordi Visser',
+  'note': 'The one podcast to hear that week.'},
+ {'kind': 'show', 'name': 'Latent Space with Marc Andreessen', 'by': 'Jordi Visser', 'note': 'AI as the best use for crypto.'}]

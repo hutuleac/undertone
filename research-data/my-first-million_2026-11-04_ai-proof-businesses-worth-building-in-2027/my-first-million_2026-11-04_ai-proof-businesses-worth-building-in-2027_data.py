@@ -139,7 +139,6 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F512", "title": "**Private Photo Vault** (a hidden photo-storage app MFM discussed years ago) has ~1M ratings; the Vegas-raised founder told Sam it's 'a behemoth' (numbers off the record).", "tag": "Apps"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Pieter Levels on AI and moats, Ev Williams' rule (find a universal desire, remove friction), a creator who reverse-engineers app algorithms like Tinder's.", "tag": "Sources"},
     {"icon": "\U0001F4F1", "title": "Scale check: Snapchat does about $4B a year, which is why a $1B app nobody has heard of stood out.", "tag": "Apps"},
 ]
 
@@ -151,3 +150,5 @@ GLOSSARY = [
     {"term": "SAFU fund", "def": "Binance's emergency user-protection fund, fed by 10% of trading fees."},
     {"term": "DeFi lending", "def": "Permissionless protocols that lend against posted crypto collateral and auto-liquidate if it falls."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Ev Williams', 'by': '', 'note': 'Find an old, universal desire and remove friction.'}]

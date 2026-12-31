@@ -157,7 +157,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Tony Robbins' *Money*, Graham Stephan's podcast and the Iced Coffee Hour, a podcast on Home Depot, a Vanity Fair piece on single-person unicorns, Ethan Mollick (next video), the host's recent LinkedIn CEO interview.", "tag": "Sources"},
     {"icon": "\U0001F1E7\U0001F1EC", "title": "Bulgaria's inflation: about 130% in 1991 and about 1,700% a few years later; Tenev's grandparents stored wealth in copper cookware.", "tag": "Macro"},
 ]
 
@@ -167,3 +166,6 @@ GLOSSARY = [
     {"term": "Trump accounts", "def": "Accounts that give stock to every child under 18; up to $5,000 per year, owned at 18 as described."},
     {"term": "V2MOM", "def": "Salesforce's planning system, in which company values drive the annual plan and budget."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Money: Master the Game (Tony Robbins)', 'by': 'Marina Mogilko', 'note': 'How she started investing.'},
+ {'kind': 'show', 'name': 'The Iced Coffee Hour (Graham Stephan)', 'by': 'Marina Mogilko', 'note': 'What she listened to while learning.'}]

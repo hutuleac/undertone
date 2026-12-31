@@ -215,7 +215,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "📰", "title": "Sources referenced: Time, 60 Minutes, the Wall Street Journal, Semafor, Washington Post and Linus Torvalds' line that enough eyeballs make every bug shallow.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -224,3 +223,5 @@ GLOSSARY = [
     {"term": "Connectome", "def": "The map of every neural connection in a brain."},
     {"term": "Data overhang", "def": "Data already collected that nobody has had the capacity to analyze."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Linus Torvalds', 'by': 'Alex Wissner-Gross', 'note': 'With enough eyes on it, every bug is easy.'}]

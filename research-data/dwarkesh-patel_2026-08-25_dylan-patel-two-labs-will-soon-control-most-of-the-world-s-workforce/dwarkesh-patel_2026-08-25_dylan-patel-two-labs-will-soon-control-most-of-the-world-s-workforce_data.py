@@ -215,7 +215,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: economist Basil Halpern's \"second Volcker shock\" framing (1980s rate hikes that triggered roughly 40 sovereign defaults, mostly in Latin America), and researcher Damon Binder's input-output-table analysis of how fast a fully-automated economy could double its capital stock.", "tag": "Sources"},
     {"icon": "\U0001F3A4", "title": "The conversation builds directly on an earlier Dwarkesh-Dylan episode (the original per-gigawatt wafer-count figures) and on Dwarkesh's separate interview with Nvidia CEO Jensen Huang about export controls, a view Dwarkesh says this conversation partly revised.", "tag": "Prior episodes"},
 ]
 
@@ -226,3 +225,5 @@ GLOSSARY = [
     {"term": "Bullwhip effect", "def": "A supply-chain phenomenon where a price or demand signal takes a long time to reach raw suppliers, so production capacity expands slowly even after demand or prices spike."},
     {"term": "Basis points (bips)", "def": "Hundredths of a percentage point, used to describe interest-rate moves — e.g. \"250 bips\" means a 2.5 percentage-point increase."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Damon Binder', 'by': 'Dylan Patel', 'note': 'How fast a fully automated economy could grow.'}]

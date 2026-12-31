@@ -450,11 +450,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: Howard Marks, Torsten Slok, Tom Lee, The Compound and Friends, ChartKidMatt, a16z, Goldman Sachs, No Priors (May 2023), Larry Fink framing, SF Fed, Chris Perkins, Pomp.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🚢",
    "title": "A ship hacking off the Texas coast reported today; he says everything is under attack and agent swarms will bring more hacks.",
    "tag": "Cyber"
@@ -486,6 +481,26 @@
   {
    "term": "Mag billion",
    "def": "His label for a tokenized economy with vastly more growth companies than the Mag 7."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "The Compound and Friends",
+   "by": "Jordi Visser",
+   "note": "He listens to them a lot."
+  },
+  {
+   "kind": "show",
+   "name": "No Priors with Illia Polosukhin (2023)",
+   "by": "Jordi Visser",
+   "note": "Why agents need a way to pay each other."
+  },
+  {
+   "kind": "person",
+   "name": "Howard Marks",
+   "by": "Jordi Visser",
+   "note": "Great investments begin in discomfort."
   }
  ]
 }

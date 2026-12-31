@@ -405,7 +405,7 @@
   },
   {
    "icon": "🎧",
-   "title": "Sourcing named in this episode: the All-In Podcast ('Google's AI Brain Drain'), the Moonshots podcast (episodes with Imad Mostaque and with a researcher named Kush), Anthony Pompliano's podcast (Figure discussion), SemiAnalysis (SpaceX data-center analysis), Louis-Vincent Gave/Gavekal Research (yen-intervention and 'compute dollar' piece), Bill Dudley (relaying Kevin Warsh's Fed commentary), Brad Gersner (talk on Nvidia financing limits), and David Sacks (the 'two-horse race' framing). Visser also names Michael Burry and Jim Chanos as bears whose all-or-nothing calls he explicitly contrasts with his own probabilistic approach.",
+   "title": "Visser names Michael Burry and Jim Chanos as bears whose all-or-nothing calls he contrasts with his own probabilistic approach.",
    "tag": "Sources referenced"
   }
  ],
@@ -437,6 +437,26 @@
   {
    "term": "Six-month rate of change, aggregate weekly payrolls",
    "def": "A broader labor-market gauge combining weekly hours, wage growth, and job hires, which Visser cites as showing the weakest reading since 2012."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "All-In: Google's AI Brain Drain",
+   "by": "Jordi Visser",
+   "note": "His pick of the week."
+  },
+  {
+   "kind": "show",
+   "name": "Moonshots with Emad Mostaque",
+   "by": "Jordi Visser",
+   "note": "He combined it with other interviews in one prompt."
+  },
+  {
+   "kind": "article",
+   "name": "Louis-Vincent Gave on the yen",
+   "by": "Jordi Visser",
+   "note": "Shaped his view of the economy."
   }
  ]
 }

@@ -148,7 +148,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Citi stablecoin report (through 2030, bull/base/bear), Scott Bessent's yen-intervention comments, Elon Musk's age-of-abundance framing, Breaking Bad (origin of \"nothing stops this train\").", "tag": "Sources"},
     {"icon": "\U0001F1EA\U0001F1EC", "title": "Egypt inflation of 10-15% is background noise locally; Egyptians store value in gold, real estate and dollars.", "tag": "Macro"},
 ]
 
@@ -157,3 +156,6 @@ GLOSSARY = [
     {"term": "Off-the-run Treasuries", "def": "Older, less liquid Treasury securities, which stopped trading in March 2020."},
     {"term": "Net international investment position", "def": "A country's foreign assets minus its foreign liabilities; Japan's is strongly positive."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Breaking Bad', 'by': 'Lyn Alden', 'note': "Where 'nothing stops this train' comes from."},
+ {'kind': 'article', 'name': "Citi's stablecoin report", 'by': 'Lyn Alden', 'note': 'Forecasts to 2030 with good, middle and bad cases.'}]

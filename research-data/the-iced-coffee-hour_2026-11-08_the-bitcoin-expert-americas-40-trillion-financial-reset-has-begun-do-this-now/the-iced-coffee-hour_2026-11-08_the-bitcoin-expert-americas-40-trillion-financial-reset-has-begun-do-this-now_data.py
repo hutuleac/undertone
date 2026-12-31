@@ -195,7 +195,6 @@ RELATIONS = [
 OTHER_NEWS = [
     {"icon": "\U0001F575", "title": "Satoshi theories: Pomp thinks Satoshi is likely dead and one of four or five early people; his wife thinks a woman; Peter Thiel points to a late-1990s Antigua conference of about 250 cryptographers and payments people.", "tag": "Crypto"},
     {"icon": "⛵", "title": "Pomp interviewed fugitive John McAfee on his boat in the Bahamas in 2019; his lessons were no fear and questioning everything.", "tag": "Culture"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Saifedean Ammous's The Bitcoin Standard, Mark Yusko, Howard Marks, Julian Robertson, Fred Wilson, Chris Camillo, Rick Edelman, Sam Callahan and Lyn Alden.", "tag": "Sources"},
     {"icon": "⌚", "title": "Best advice: invest your portfolio like it's your children's; you're only taking care of it for the next generation.", "tag": "Mindset"},
 ]
 
@@ -206,3 +205,9 @@ GLOSSARY = [
     {"term": "Clarity Act", "def": "Pending US crypto market-structure bill, stalled over whether stablecoin rewards count as bank interest."},
     {"term": "VWAP", "def": "Volume-weighted average price execution, used by banks to buy large blocks without moving the price."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Bitcoin Standard (Saifedean Ammous)',
+  'by': 'Anthony Pompliano',
+  'note': 'The one that stood out when he was learning.'},
+ {'kind': 'person', 'name': 'Mark Yusko', 'by': 'Anthony Pompliano', 'note': 'Introduced him to the great investors.'}]

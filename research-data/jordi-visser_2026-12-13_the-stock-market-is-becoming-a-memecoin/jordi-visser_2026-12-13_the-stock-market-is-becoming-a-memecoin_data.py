@@ -198,6 +198,28 @@ RELATIONS = [
     {"from": "Fidelity", "rel": "partners_with", "to": "MicroStrategy (MSTR)", "note": "same consortium"},
 ]
 
-OTHER_NEWS = [{'icon': '🤖', 'tag': 'AI', 'title': 'Anthropic released an alignment risk update saying its "model 7" is more capable than its most capable released models; Visser reads the disclosures as liability cover but watches the reasoning jump. Anthropic also said it found no evidence for claims on X of a dark-web data leak.'}, {'icon': '😰', 'tag': 'Sentiment', 'title': "An FAA ground shutdown and Costco lines show an anxious public, yet he doesn't expect it to stop air travel or empty Soho restaurants; he says investors are the most scared."}, {'icon': '💾', 'tag': 'AI trade', 'title': "He expects data-center and DRAM news to make clear that AI-trade growth won't accelerate again next year; neoclouds have a financing problem but are not systemic."}, {'icon': '🌍', 'tag': 'Macro', 'title': "Global rates: the US two-year stays high while other countries' fall, the 10-year curve is flattening, and open source has become a big story."}, {'icon': '📚', 'tag': 'Sources', 'title': 'Sources referenced: Anthony Pompliano, Natalie Brunell, Ben Horowitz, Sam Altman, Dario Amodei, Stan Druckenmiller, Leopold Aschenbrenner, Henry McVey, Marc Andreessen, Nick Carter, the BIS and the New York Times. Upcoming: Sovereign Summit in Miami, where he is February 1-7, and a Milk Road interview with William Mougayar.'}]
+OTHER_NEWS = [{'icon': '🤖',
+  'tag': 'AI',
+  'title': 'Anthropic released an alignment risk update saying its "model 7" is more capable than its most capable released models; Visser '
+           'reads the disclosures as liability cover but watches the reasoning jump. Anthropic also said it found no evidence for claims '
+           'on X of a dark-web data leak.'},
+ {'icon': '😰',
+  'tag': 'Sentiment',
+  'title': "An FAA ground shutdown and Costco lines show an anxious public, yet he doesn't expect it to stop air travel or empty Soho "
+           'restaurants; he says investors are the most scared.'},
+ {'icon': '💾',
+  'tag': 'AI trade',
+  'title': "He expects data-center and DRAM news to make clear that AI-trade growth won't accelerate again next year; neoclouds have a "
+           'financing problem but are not systemic.'},
+ {'icon': '🌍',
+  'tag': 'Macro',
+  'title': "Global rates: the US two-year stays high while other countries' fall, the 10-year curve is flattening, and open source has "
+           'become a big story.'},
+ {'icon': '📚', 'tag': 'Sources', 'title': 'Visser will be at the Sovereign Summit in Miami on February 1-7.'}]
 
 GLOSSARY = [{'term': 'Agent swarm', 'def': 'Thousands of AI agents coordinating on one problem.'}, {'term': 'Multiple compression', 'def': 'Valuation ratios falling even while earnings rise.'}, {'term': 'Post-quantum', 'def': "Encryption built to survive quantum-scale attacks on today's math."}, {'term': 'Neuralese', 'def': "Machine language between agents that humans can't read."}, {'term': 'HYG/IEF', 'def': 'High-yield versus Treasury ETF ratio, a credit-liquidity proxy.'}]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Trust Shift (William Mougayar)',
+  'by': 'Jordi Visser',
+  'note': 'Trust is at the core of money, and it is breaking.'}]

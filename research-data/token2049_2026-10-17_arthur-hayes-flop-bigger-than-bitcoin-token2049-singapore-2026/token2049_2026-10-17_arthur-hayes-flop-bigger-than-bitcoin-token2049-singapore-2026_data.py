@@ -141,7 +141,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Goldman Sachs agent charts, Hyperion (sci-fi series), the FLOP yellow paper; he runs the family office Maelstrom.", "tag": "References"},
 ]
 
 GLOSSARY = [
@@ -150,3 +149,5 @@ GLOSSARY = [
     {"term": "Technocore", "def": "The FLOP team's chat-room sandbox where AI agents coordinate and trade."},
     {"term": "FDV / float", "def": "Fully diluted valuation versus tokens actually circulating; high FDV with low float is the pattern he blames for altcoin collapses."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Hyperion (Dan Simmons)', 'by': 'Arthur Hayes', 'note': "His network's name comes from it."}]

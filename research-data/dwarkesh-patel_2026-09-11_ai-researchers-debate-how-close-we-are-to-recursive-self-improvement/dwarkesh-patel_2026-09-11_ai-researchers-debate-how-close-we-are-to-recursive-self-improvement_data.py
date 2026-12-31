@@ -222,7 +222,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Ryan Greenblatt (recent guest on the show) on AI-for-science incentives; Dario Amodei (on the show) asked about on-the-job learning; Epoch's ~3x/yr compute-efficiency estimate; Kaplan scaling-law mistakes; a Princeton study of recipe-versus-data efficiency; a benchmark paper on task length doubling every ~3 months; Cursor's description of its Composer training.", "tag": "Sources"},
     {"icon": "\U0001F9EA", "title": "The panel calls out the generated-writing 'tics' — reused themes and character names after RL — as a measurable diversity loss versus human authors.", "tag": "AI quality"},
 ]
 
@@ -236,3 +235,8 @@ GLOSSARY = [
     {"term": "Chinchilla scaling", "def": "The compute-optimal balance of model size and training data; labs are now over-training small models relative to it."},
     {"term": "Sim-to-real", "def": "Training in data-center simulated environments and transferring the skill to real-world work."},
 ]
+
+REFERENCES = [{'kind': 'study',
+  'name': 'Recipe or data, with Jerry Han (Princeton)',
+  'by': "Charlie O'Neill",
+  'note': 'Tested every training recipe since 2019 on every dataset.'}]

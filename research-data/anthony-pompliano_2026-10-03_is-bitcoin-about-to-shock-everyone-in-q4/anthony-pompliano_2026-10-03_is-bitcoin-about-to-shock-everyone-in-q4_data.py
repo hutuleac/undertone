@@ -202,7 +202,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: Invest Like the Best (Instinct founder interview), the All-In podcast and SemiAnalysis (compute share), No Priors (Illia Polosukhin, 2023), the Ramp AI Index and OpenRouter-type usage data, Dan Ives, Michael Saylor, William Mougayar's coming book, and Jordi's weekly subscriber video with about 25 slides.", "tag": "Sources"},
     {"icon": "\U0001F916", "title": "A new agent product lets users 'raise an agent as a baby'; Pomp says he can't vouch for its legitimacy and calls the launch video hilarious.", "tag": "AI agents"},
     {"icon": "❄️", "title": "Pomp's thematic-investing example: a big snow season in the mountains — how would you invest along that theme with a describe-it index builder?", "tag": "Investing"},
 ]
@@ -215,3 +214,13 @@ GLOSSARY = [
     {"term": "Micron moment", "def": "Jordi's label for a stretch when the market underestimates how fast a trend accelerates."},
     {"term": "L1 / L2", "def": "Base-layer blockchains and the networks built on top of them."},
 ]
+
+REFERENCES = [{'kind': 'show',
+  'name': 'Invest Like the Best with the founder of Instinct',
+  'by': 'Anthony Pompliano',
+  'note': 'He spends about 40% of his time looking for computing power.'},
+ {'kind': 'show',
+  'name': 'No Priors with Illia Polosukhin (2023)',
+  'by': 'Jordi Visser',
+  'note': 'Agents as the economic actors of the future.'},
+ {'kind': 'person', 'name': 'William Mougayar', 'by': 'Jordi Visser', 'note': 'Has a new book on the way.'}]

@@ -183,7 +183,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F3A4", "title": "Sources referenced this episode: a Bank of England warning about AI agents causing market meltdowns; Demis Hassabis's essay on AGI; a lengthy discussion on the Pomp podcast this week about AI model routers and open-source adoption timelines; Morgan Stanley capex commentary rebutting 'capex is slowing' narratives.", "tag": "Sources cited"},
     {"icon": "\U0001F1EF\U0001F1F5", "title": "Japan reclassified Bitcoin and crypto as financial assets this week; South Korea wrote crypto into its state asset rulebook (its first update in 76 years) and moved toward allowing spot Bitcoin ETFs.", "tag": "Regulatory"},
 ]
 
@@ -192,3 +191,5 @@ GLOSSARY = [
     {"term": "Head and shoulders (neckline break)", "def": "A technical chart pattern signaling a potential trend reversal; Visser specifically watches for a break below the pattern's 'neckline' followed by an immediate reversal back above it as a bullish continuation signal within an intact uptrend."},
     {"term": "VWAP (volume-weighted average price)", "def": "The average price a security has traded at throughout the day, weighted by volume — traders use a stock reclaiming its VWAP early in a session as a signal of shifting intraday momentum."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': "Demis Hassabis's essay on AGI", 'by': 'Jordi Visser', 'note': 'AGI a few short years away.'}]

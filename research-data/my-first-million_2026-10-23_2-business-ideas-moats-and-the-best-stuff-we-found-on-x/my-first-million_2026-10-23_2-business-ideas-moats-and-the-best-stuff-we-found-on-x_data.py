@@ -179,7 +179,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Pieter Levels' tweet and blog post, a podcast clip of Alexander Wang, Nikita's tweet, Men's Health 'Jim and Fridge', Tim Ferriss, and a Lex Fridman video with Jensen Huang", "tag": "Sources"},
     {"icon": "\U0001F3AF", "title": "A comedian line used by a host: if you invite me to your wedding, you're an asshole; going is a cost of being a friend", "tag": "Culture"},
 ]
 
@@ -188,3 +187,5 @@ GLOSSARY = [
     {"term": "Penultimate step", "def": "The approach step in a jump that sets up max vertical, a skill basketball players learn."},
     {"term": "Effort moment", "def": "The point when a founder runs out of cash and starts deciding faster and simpler."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'Pieter Levels on SaaS', 'by': '', 'note': 'He no longer believes in software subscriptions.'}]

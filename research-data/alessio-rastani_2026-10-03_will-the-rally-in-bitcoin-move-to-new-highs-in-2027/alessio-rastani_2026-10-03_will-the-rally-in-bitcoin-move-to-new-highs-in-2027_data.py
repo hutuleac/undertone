@@ -125,7 +125,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: trader Manuel Blay's Dow theory model and Gustave Le Bon's *The Crowd*.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -136,3 +135,9 @@ GLOSSARY = [
     {"term": "200 SMA", "def": "200-period simple moving average, a common long-term trend line."},
     {"term": "Double bottom", "def": "Two lows at roughly the same level, read as a potential reversal."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Crowd (Gustave Le Bon)',
+  'by': 'Alessio Rastani',
+  'note': 'What the crowd thinks is often a good contrarian signal.'},
+ {'kind': 'person', 'name': 'Manuel Blay', 'by': 'Alessio Rastani', 'note': 'Reads Bitcoin through Dow theory.'}]

@@ -359,13 +359,7 @@
    "note": "circular financing loop: compute revenue funds model revenue which funds compute purchases"
   }
  ],
- "other_news": [
-  {
-   "icon": "📰",
-   "title": "Sources referenced this episode: **The Artificial Intelligence Show** (OpenAI/Hugging Face \"Open Face\" episode), **Marc Andreessen** on the Latent Space podcast, a **Gavin Baker** podcast appearance, and a **Bill Gates** public statement on shifting his view of agents.",
-   "tag": "Sources"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "Double debasement",
@@ -394,6 +388,20 @@
   {
    "term": "PEG ratio",
    "def": "A stock's forward price-to-earnings ratio divided by its expected earnings growth rate; a low PEG suggests valuation isn't outrunning growth."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "The Artificial Intelligence Show: OpenAI and Hugging Face",
+   "by": "Jordi Visser",
+   "note": "The one podcast to hear that week."
+  },
+  {
+   "kind": "show",
+   "name": "Latent Space with Marc Andreessen",
+   "by": "Jordi Visser",
+   "note": "AI as the best use for crypto."
   }
  ]
 }

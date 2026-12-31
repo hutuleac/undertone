@@ -223,7 +223,7 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "⌚", "title": "Watches game: Patek Philippe hold, Rolex buy/hold, Richard Mille (Robbins owns eight, one a gift, others bought by his wife) hold, Audemars Piguet not durable enough for his use.", "tag": "Lifestyle"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Money Master the Game, Unshakable, The Holy Grail of Investing, Ray Dalio's video series, Gary Cohn, Secretary of Labor on 401(k)s; young men's sports betting called 'best long-term investment' by 24% (cited by Robbins).", "tag": "Sources"},
+    {"icon": "\U0001F4DA", "title": "Young men's sports betting: 24% call it the 'best long-term investment', a figure Robbins cites.", "tag": "Sources"},
     {"icon": "\U0001F54A", "title": "Book proceeds from the new paperback go to Feeding America (host says);", "tag": "Charity"},
 ]
 
@@ -234,3 +234,14 @@ GLOSSARY = [
     {"term": "Two sigma", "def": "Robbins' point that one-on-one tutoring lifts a student two standard deviations, outperforming 98% of a normal class."},
     {"term": "All-weather portfolio", "def": "Dalio's idea of balancing assets by risk so some do well in any economic environment."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Money: Master the Game (Tony Robbins)',
+  'by': 'Tony Robbins',
+  'note': "His own; includes Dalio's all-weather portfolio."},
+ {'kind': 'book', 'name': 'Unshakeable (Tony Robbins)', 'by': 'Tony Robbins', 'note': 'His own; how to handle falling markets.'},
+ {'kind': 'book',
+  'name': 'The Holy Grail of Investing (Tony Robbins, Christopher Zook)',
+  'by': 'Tony Robbins',
+  'note': 'His own; 8 to 12 investments that do not move together.'},
+ {'kind': 'person', 'name': 'Ray Dalio', 'by': 'Tony Robbins', 'note': "The source of the 'holy grail' idea."}]

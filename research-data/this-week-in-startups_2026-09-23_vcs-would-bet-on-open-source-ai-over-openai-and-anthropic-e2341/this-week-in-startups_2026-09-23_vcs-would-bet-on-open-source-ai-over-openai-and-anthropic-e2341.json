@@ -531,11 +531,6 @@
    "icon": "👔",
    "title": "Jason modeled his wardrobe on Daniel Craig's Bond (Tom Ford), lost 40 pounds and gained 10 of muscle; he used Gemini to make a founder graphic that would have cost $300 and six weeks from an illustrator.",
    "tag": "Personal"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Business Insider and Harmonic (Instinct), an unnamed LLM routing company (token share), an unnamed cap-table company (seed valuations), an OpenRouter investor's comment, Augment data (Practical VC's top 40), MRI studies on AI essay writing, and Bill Gurley's 'priced to perfection' framing.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -566,6 +561,14 @@
   {
    "term": "ZIRP",
    "def": "The zero-interest-rate era when private valuations peaked."
+  }
+ ],
+ "references": [
+  {
+   "kind": "study",
+   "name": "Brain scans of people writing with AI",
+   "by": "Jason Calacanis",
+   "note": "Activity is lowest when AI writes the essay."
   }
  ]
 }

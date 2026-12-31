@@ -218,7 +218,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F9E0", "title": "Neuralink hives: Haber sees medical uses (doctors sharing one view with AI); Buhnici cites ~16 bits/second human bandwidth and research that scrolling overstimulation is more toxic than total screen time.", "tag": "Neurotech"},
     {"icon": "\U0001F6E1", "title": "Silicon Valley security: Black Hawks around Sunnyvale data centers and Skydio drones on surveillance duty; Skydio has left the commercial market.", "tag": "Security"},
     {"icon": "\U0001F393", "title": "Schools that ban AI teach kids to cheat without getting caught; good schools are expensive and give useless diplomas.", "tag": "Education"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Buhnici's Substack series on AI religions, Umberto Eco on the church business, Nassim Taleb's optionality, a Musk post on X about billionaires, Peter Diamandis (\"an idealist\"), and Argentina as first to try AI personhood.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -229,3 +228,7 @@ GLOSSARY = [
     {"term": "Prosumer", "def": "A household that produces and sells electricity back to the grid; needs a bidirectional meter in Romania."},
     {"term": "Effective accelerationism (e/acc)", "def": "The movement holding that faster tech progress is the will of the universe: \"accelerate or die\"."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Umberto Eco', 'by': '', 'note': 'On how the business of the church pushed believers aside.'},
+ {'kind': 'person', 'name': 'Nassim Taleb', 'by': '', 'note': 'Going places and meeting people creates options.'},
+ {'kind': 'article', 'name': "George Buhnici's Substack series on AI religions", 'by': 'George Buhnici', 'note': 'His own series.'}]

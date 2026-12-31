@@ -396,11 +396,6 @@
   },
   {
    "icon": "•",
-   "title": "Sources referenced: an a16z report on user-seconds, Colin Wright's political-spectrum cartoon, the political-compass test, Bloomberg/Forbes wealth figures.",
-   "tag": "Cited sources"
-  },
-  {
-   "icon": "•",
    "title": "The transcript ends mid-sentence in the sign-off.",
    "tag": "Note"
   }
@@ -421,6 +416,14 @@
   {
    "term": "Akiya",
    "def": "Abandoned homes in Japan's emptying villages."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Colin Wright's political cartoon",
+   "by": "",
+   "note": "The left moved while he stood still."
   }
  ]
 }

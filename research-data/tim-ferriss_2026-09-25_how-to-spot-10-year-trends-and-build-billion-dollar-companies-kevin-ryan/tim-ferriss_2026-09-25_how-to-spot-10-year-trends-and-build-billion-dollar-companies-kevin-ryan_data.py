@@ -225,7 +225,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F4F0", "title": "He launched the **Dilbert** website in 1995 (IBM was the first advertiser at a price he made up). His boss passed on an internet division to 'wait for the next internet'.", "tag": "Media"},
     {"icon": "\U0001F48D", "title": "Zola, his wedding registry idea from 12 years ago, will serve 150,000-200,000 couples this year. He also skied 101 km to the South Pole in 2023.", "tag": "Ventures"},
     {"icon": "\U0001F33F", "title": "Tim tried methylone in 2015 and did an ibogaine podcast in 2015 that later echoed in an Oval Office executive order.", "tag": "Psychedelics"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: foundersjourney.org, Michael Pollan's *How to Change Your Mind*, a Business Week article on the internet, Sasha Shulgin, the PSFC (Psychedelic Science Funders Collaborative), Henry Blodget and Peter Kafka at Business Insider.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -236,3 +235,9 @@ GLOSSARY = [
     {"term": "Public benefit corporation", "def": "A for-profit company with a stated public mission written into its charter."},
     {"term": "Methylone", "def": "An MDMA-related compound with shorter, gentler effects, developed by Transcend for PTSD."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'How to Change Your Mind (Michael Pollan)',
+  'by': 'Kevin Ryan',
+  'note': 'Changed his view of psychedelics at 54.'},
+ {'kind': 'tool', 'name': 'foundersjourney.org', 'by': 'Tim Ferriss', 'note': "Kevin Ryan's exercise for spotting 10-year trends."}]

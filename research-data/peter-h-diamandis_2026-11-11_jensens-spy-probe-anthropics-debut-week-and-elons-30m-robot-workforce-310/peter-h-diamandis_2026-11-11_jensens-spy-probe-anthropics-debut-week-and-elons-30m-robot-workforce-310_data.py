@@ -232,7 +232,6 @@ HOT_TAKES = [
 OTHER_NEWS = [
     {"icon": "\U0001F69A", "title": "Peter at the Upsummit: Zipline announced **$1.5B** financing at a $20B valuation, a million Uber Eats deliveries a year and a nationwide Walmart rollout; Varda ships ~10 kg protein-crystallizing vehicles to orbit; Larry Page says he listens to the pod.", "tag": "Space"},
     {"icon": "\U0001F9EC", "title": "Emad: a quantum-computing conjecture proof from Alex's company points to a second physics golden age; his agent team shrank from hundreds to a dozen as coordination overhead hurt.", "tag": "AI"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: SemiAnalysis, METR, Cohere, Christopher Clark, Brett Adcock, Ron Baron, Strauss-Howe, E.O. Wilson, Douglas Adams, Ian Banks, Vinay Gupta.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -243,3 +242,10 @@ GLOSSARY = [
     {"term": "CLPS", "def": "NASA's Commercial Lunar Payload Services program."},
     {"term": "AIC", "def": "Delaware's proposed AI company entity run by an agent."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Culture series (Iain M. Banks)', 'by': '', 'note': "Elon Musk's favourite series."},
+ {'kind': 'person', 'name': 'E. O. Wilson', 'by': 'Salim Ismail', 'note': 'Old emotions, medieval institutions, godlike technology.'},
+ {'kind': 'person',
+  'name': 'William Strauss and Neil Howe',
+  'by': 'Alex Wissner-Gross',
+  'note': 'The idea of an 80-year cycle in history.'}]

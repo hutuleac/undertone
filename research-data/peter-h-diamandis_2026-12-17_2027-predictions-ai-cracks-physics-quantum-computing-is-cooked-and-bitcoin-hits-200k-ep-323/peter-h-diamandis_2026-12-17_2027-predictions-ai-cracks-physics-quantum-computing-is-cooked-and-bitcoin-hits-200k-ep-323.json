@@ -583,11 +583,6 @@
    "tag": "Culture"
   },
   {
-   "icon": "📖",
-   "title": "Sources referenced: Artificial Analysis Intelligence Index, OpenRouter token data, Check Point, CrowdStrike, Andon Labs, Scott Aaronson's blog post, Steven Kotler on flow state.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🃏",
    "title": "Salim ends with a prediction that he will be labeled a non-dual idealist.",
    "tag": "Culture"
@@ -622,6 +617,20 @@
   {
    "term": "Network state",
    "def": "Balaji Srinivasan's idea of communities coordinating across borders, replacing the nation state's bundle of services."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Holy Holy Holy (Scott Aaronson)",
+   "by": "",
+   "note": "Blog post on quantum computing."
+  },
+  {
+   "kind": "person",
+   "name": "Steven Kotler",
+   "by": "",
+   "note": "Decades of work on flow."
   }
  ]
 }

@@ -219,7 +219,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "📰", "title": "Sources referenced: the a16z podcast, the New York Times, 60 Minutes, the Trust Shift book on trust, Dwarkesh Patel's Karpathy interview, a letter Visser attributes to Leopold, and All-In on Silicon Valley Bank.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -228,3 +227,9 @@ GLOSSARY = [
     {"term": "Agent swarm", "def": "Many AI agents working together on one problem."},
     {"term": "Fat model thesis", "def": "The view that model makers will absorb the value of the applications built on them."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Trust Shift (William Mougayar)', 'by': 'Jordi Visser', 'note': 'Trust is what everything is valued on.'},
+ {'kind': 'show',
+  'name': 'Dwarkesh Podcast with Andrej Karpathy',
+  'by': 'Jordi Visser',
+  'note': 'A year ago he said useful agents were a decade away.'}]

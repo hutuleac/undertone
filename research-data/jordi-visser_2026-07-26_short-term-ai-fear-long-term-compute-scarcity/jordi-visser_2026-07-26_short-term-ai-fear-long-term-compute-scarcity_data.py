@@ -181,7 +181,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F3A4", "title": "Sources referenced this episode: a Daniel Cornum paper (via Aaron Levy) on why low-margin businesses may become AI's biggest winners; three podcasts synthesized via a 'mosaic' prompting method (All-In, Moonshots with Emad Mostaque, and Stephen Hoe/Steve of Silicon Data on the token index); Sandy Kaul's writing on agentic AI and crypto infrastructure; a Michael Dell chart on video-generation compute demand.", "tag": "Sources cited"},
     {"icon": "\U0001F310", "title": "S&P launched its first-ever crypto index tied to Bitcoin this week; Russia's parliament passed a law regulating its crypto market, joining Japan and South Korea in recent regulatory moves.", "tag": "Regulatory"},
 ]
 
@@ -191,3 +190,8 @@ GLOSSARY = [
     {"term": "ROIC (return on invested capital)", "def": "A measure of how efficiently a company turns invested capital into profit — used here to assess whether hyperscaler AI capex is being allocated toward projects with credible expected returns."},
     {"term": "Backlog (RPO)", "def": "Remaining performance obligations — contracted revenue a company expects to recognize in the future but hasn't yet billed; used as the key forward-looking demand signal for cloud/AI infrastructure providers."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Daniel Cornum on AI and low-margin companies',
+  'by': 'Jordi Visser',
+  'note': 'The biggest winners may be the companies with the thinnest margins.'}]

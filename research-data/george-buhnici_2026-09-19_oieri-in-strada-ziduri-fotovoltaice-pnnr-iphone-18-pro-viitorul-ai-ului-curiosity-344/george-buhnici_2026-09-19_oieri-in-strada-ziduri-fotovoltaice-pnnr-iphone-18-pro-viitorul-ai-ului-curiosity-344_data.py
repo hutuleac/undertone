@@ -350,7 +350,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: a Windows security explainer channel, Gamers Nexus (LG TV hack), Agrointeligenta (shepherd pay), Tim Marshall's 'The Future of Geography', Alex Dima's transhumance documentary, Android and Windows security bulletins, Hosterion (hosting).", "tag": "Sources"},
     {"icon": "\U0001F6A8", "title": "Security notices: update Pixels to September 2026 patches (modem flaw lets attackers take over with no click, 200+ fixes); update C200/C220 cameras; Windows 11's re-enabled Memory Integrity can cost 5-10% game performance on older PCs.", "tag": "Security"},
     {"icon": "\U0001F4F5", "title": "TikTok now requires login to watch, like Instagram; many countries plan Australia-style age/ID rules.", "tag": "Platforms"},
     {"icon": "\U0001F3AC", "title": "AI-made series: an AI-generated cartoon with continuity gets millions of views per episode; Gossip Goblin is turning into a film; 'story always wins'.", "tag": "AI media"},
@@ -366,3 +365,10 @@ GLOSSARY = [
     {"term": "KYC", "def": "Know-your-customer identity checks, which for fintechs often involve selfie videos and ID scans."},
     {"term": "Memory Integrity", "def": "A Windows security feature that verifies code loaded into memory, at a cost in gaming performance."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Gamers Nexus', 'by': 'George Buhnici', 'note': 'Its investigation into LG TVs.'},
+ {'kind': 'book', 'name': 'The Future of Geography (Tim Marshall)', 'by': 'George Buhnici', 'note': 'How countries compete in space.'},
+ {'kind': 'show',
+  'name': "Alex Dima's documentary on moving sheep across Transylvania",
+  'by': '',
+  'note': 'Life with the sheep; recommended.'}]

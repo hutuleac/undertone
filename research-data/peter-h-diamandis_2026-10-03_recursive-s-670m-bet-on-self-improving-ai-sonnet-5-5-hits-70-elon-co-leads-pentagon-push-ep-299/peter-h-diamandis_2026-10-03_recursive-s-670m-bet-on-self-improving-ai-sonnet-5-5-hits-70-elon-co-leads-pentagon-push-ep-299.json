@@ -650,11 +650,6 @@
    "tag": "Weekly numbers"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced this episode: MIT Technology Review (Brain It), CNBC (Ro Khanna), Common Dreams poll, Rich Sutton's *bitter lesson*, Pessimists Archive, humanprogress.org, Jason Weston's self-improvement paper.",
-   "tag": "Sources"
-  },
-  {
    "icon": "💸",
    "title": "Socher: agents that buy on Amazon without being on the platform get shut off, and a $20M deepfake-executive Zoom wire shows verification gaps.",
    "tag": "Agents"
@@ -701,6 +696,32 @@
   {
    "term": "Jevons paradox",
    "def": "Cheaper use of a resource raises total consumption; the panel applies it to micro-decisions and software."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "The Bitter Lesson (Rich Sutton)",
+   "by": "Richard Socher",
+   "note": "More data and computing beat clever tricks."
+  },
+  {
+   "kind": "tool",
+   "name": "Pessimists Archive",
+   "by": "Richard Socher",
+   "note": "Old fears about new technology; back to the printing press."
+  },
+  {
+   "kind": "tool",
+   "name": "humanprogress.org",
+   "by": "Richard Socher",
+   "note": "Data on how life gets better."
+  },
+  {
+   "kind": "study",
+   "name": "Jason Weston's paper on self-improving AI",
+   "by": "Richard Socher",
+   "note": "The parts of itself an AI could improve."
   }
  ]
 }

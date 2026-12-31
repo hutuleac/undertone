@@ -317,11 +317,6 @@
  ],
  "other_news": [
   {
-   "icon": "📰",
-   "title": "Sources referenced: Bloomberg's Mark Gurman, The Information, Group-IB, Cube Research (Amit Eyal Gavarin), Business Insider, Terence Tao at the World Science Festival, Abhishek Saha",
-   "tag": "Sources"
-  },
-  {
    "icon": "🎨",
    "title": "La Maison du Pastel, a 300-year-old Paris pastel maker run by 20-somethings, sold out after a Business Insider story",
    "tag": "Culture"
@@ -339,6 +334,14 @@
   {
    "term": "P-SIM",
    "def": "A person's probability that we live in a simulation."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Terence Tao at the World Science Festival",
+   "by": "",
+   "note": "He worries that people will lose skills."
   }
  ]
 }

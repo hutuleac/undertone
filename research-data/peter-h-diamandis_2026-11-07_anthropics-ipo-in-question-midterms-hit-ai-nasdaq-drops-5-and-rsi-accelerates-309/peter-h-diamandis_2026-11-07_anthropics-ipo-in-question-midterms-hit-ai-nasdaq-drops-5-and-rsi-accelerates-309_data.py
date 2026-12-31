@@ -198,7 +198,6 @@ HOT_TAKES = [
 OTHER_NEWS = [
     {"icon": "\U0001F30C", "title": "Alex: the overlooked sci-fi scenario is the Fermi paradox — few years from relativistic von Neumann probes; Salim's closing: institutions are sublinear, so be active, not passive.", "tag": "Space"},
     {"icon": "\U0001F399", "title": "Dave: the podcast genre survives because people need to be inspired by people, with far more AI content in the middle; Alex disputes the premise.", "tag": "Media"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Goldman Sachs, Polymarket, METR, AI 2027, Eric Schmidt, Noam Brown, Michael Saylor's speech, Philip Johnston, Ray Kurzweil's law of accelerating returns.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -209,3 +208,5 @@ GLOSSARY = [
     {"term": "Kessler syndrome", "def": "Cascading orbital debris collisions that make an orbit unusable."},
     {"term": "NSTM-6", "def": "White House policy on synthetic DNA/RNA screening for federally funded research."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'AI 2027', 'by': 'Alex Wissner-Gross', 'note': 'Reality is within 10-15% of its forecast.'}]

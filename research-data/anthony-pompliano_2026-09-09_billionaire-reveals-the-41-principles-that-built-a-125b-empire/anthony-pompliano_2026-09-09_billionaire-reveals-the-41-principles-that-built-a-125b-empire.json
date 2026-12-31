@@ -388,11 +388,6 @@
    "icon": "📱",
    "title": "The book ships with a free Principle Companion app: type in a current problem and it teaches one or two relevant principles. Chase: \"I learned more in the last 18 months than I've learned in the last 18 years\" writing it; Charles is on his fifth book (after *Good Profit*).",
    "tag": "Books"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Joseph Schumpeter (creative destruction), Maslow (self-actualization), Clayton Christensen's *How Will You Measure Your Life?*, Joe Liemandt, and critics' books on the Murdochs and Peter Thiel that Pomp reads for balance.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -423,6 +418,20 @@
   {
    "term": "Micro-school",
    "def": "A small, individualized school where the teacher acts as a guide and students set much of their day."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "How Will You Measure Your Life? (Clayton Christensen)",
+   "by": "Anthony Pompliano",
+   "note": "A favourite; do not outsource raising your children."
+  },
+  {
+   "kind": "person",
+   "name": "Joseph Schumpeter",
+   "by": "Chase Koch",
+   "note": "Creative destruction: change yourself before the market does."
   }
  ]
 }

@@ -156,7 +156,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: New York Times and CNN reporting, Time magazine, Kiriakou's own podcast, Neil Strauss's podcast To Die For, Jack Barsky's book, The Sopranos and LA Confidential as analogies, and Roza's book *Honey Trap: How Never Be Trapped Again*.", "tag": "Sources"},
     {"icon": "\U0001F3AF", "title": "Kiriakou recalls Colin Powell asking who would run a plot to kill George H.W. Bush; 47 cruise missiles hit Iraqi intelligence HQ at night and killed a janitor — 'Powell killed the janitor,' his boss said.", "tag": "History"},
     {"icon": "\U0001F355", "title": "After prison, Kiriakou says the FBI tailed him routinely; he once bought the surveillance team pizza, and Aldrich Ames and Robert Hanssen were caught through Western penetrations of the KGB.", "tag": "Espionage"},
     {"icon": "\U0001F3DD", "title": "Roza's stated goal: buy an island and build an internet-free orphanage for thousands of children.", "tag": "Life"},
@@ -170,3 +169,9 @@ GLOSSARY = [
     {"term": "Dead drop", "def": "A hidden spot for passing notes or material without meeting."},
     {"term": "Warm turnover", "def": "Handing an asset to a successor case officer in person."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Honey Trap: How Never Be Trapped Again (Aliia Roza)',
+  'by': 'Aliia Roza',
+  'note': 'Her own; how to spot manipulation.'},
+ {'kind': 'show', 'name': 'To Die For (Neil Strauss)', 'by': 'Aliia Roza', 'note': 'She tells her story there.'}]

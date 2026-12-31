@@ -185,7 +185,6 @@ RELATIONS = []
 OTHER_NEWS = [
     {"icon": "\U0001F6C2", "title": "Yuki gave Jason a Japanese passport as a gag; Jason says five more years of work to earn a real one.", "tag": "Culture"},
     {"icon": "\U0001F363", "title": "Jason's \"bang bang bang\" rule: two breakfasts, two lunches, three dinners when somewhere great; he skis Hokkaido each January.", "tag": "Travel"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: William Gibson (\"the street finds its use for technology\"); Seedance (Chinese video model).", "tag": "Sources"},
     {"icon": "\U0001F6E0️", "title": "Jason: people now order bespoke chips, boards and CAD-fabricated parts (e.g. a custom dog door) shipped in days thanks to AI.", "tag": "Hardware"},
     {"icon": "\U0001F3EF", "title": "Japanese parents are shifting toward accepting a founder-first path since big corporates remain a fallback.", "tag": "Careers"},
 ]
@@ -196,3 +195,5 @@ GLOSSARY = [
     {"term": "Bottom-up TAM", "def": "Market size built from counted customers times price rather than a top-down industry total."},
     {"term": "Painkiller vs vitamin", "def": "A product whose absence is felt within hours versus one you can skip without noticing."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'William Gibson', 'by': 'Jason Calacanis', 'note': 'The street finds its own uses for things.'}]

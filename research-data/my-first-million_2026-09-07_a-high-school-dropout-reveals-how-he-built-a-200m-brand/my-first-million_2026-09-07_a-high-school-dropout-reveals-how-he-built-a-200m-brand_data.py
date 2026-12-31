@@ -164,7 +164,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Paul Graham's 'Founder Mode' essay; guests Chad (Grüns), Eric Ryan (Method), Craig Clemens (Golden Hippo), Mike Whitmire (gold-SEO site); ChatGPT comparison of IM8 vs AG1.", "tag": "Sources"},
     {"icon": "\U0001F4E6", "title": "Brand name logic: IM8 = 'I am' + 8 flipped (infinity); 8 is lucky in China. Yeung's other names: YouBuy (group buying), Prenetics (prevention + genetics).", "tag": "Branding"},
 ]
 
@@ -175,3 +174,5 @@ GLOSSARY = [
     {"term": "NSF Certified for Sport", "def": "Third-party certification that a product is free of banned substances for professional athletes."},
     {"term": "Postbiotic", "def": "Beneficial compounds produced by gut bacteria, alongside pre- and probiotics."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'Founder Mode (Paul Graham)', 'by': '', 'note': 'On staying close to the details as a founder.'}]

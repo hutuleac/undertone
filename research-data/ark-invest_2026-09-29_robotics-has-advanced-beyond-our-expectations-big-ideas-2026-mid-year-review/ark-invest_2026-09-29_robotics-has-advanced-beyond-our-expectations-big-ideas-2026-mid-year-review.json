@@ -349,13 +349,7 @@
    "note": "US robotaxi"
   }
  ],
- "other_news": [
-  {
-   "icon": "📈",
-   "title": "Sources referenced: ARK's own Big Ideas 2026 report and Waymo's safety disclosures; no outside publications named.",
-   "tag": "Sources"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "Autonomous-capable vehicle",
@@ -372,6 +366,14 @@
   {
    "term": "Star Mind",
    "def": "SpaceX's rebranded name for its orbital AI data center satellites."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Big Ideas 2026 (ARK Invest)",
+   "by": "Tasha Keeney",
+   "note": "ARK's own yearly report; this episode updates it."
   }
  ]
 }

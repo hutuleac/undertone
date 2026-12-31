@@ -686,11 +686,6 @@
    "icon": "🎵",
    "title": "The outro video \"Tomorrow Comes Alive\" by CJ Truhart from the Moonshots Live event; teen AI workshop at YXO World in Austin on the 24th.",
    "tag": "Community"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Politico (Altman), Axios (Bessent, Larry Fink), Nature Medicine, Futures column in Nature (Vernor Vinge), Charlie Stross's story Antibodies, Greg Bear, Onco.cc, Artificial Analysis, Epoch AI, the World Bank report.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -725,6 +720,20 @@
   {
    "term": "Kyoto vision",
    "def": "The US-led statement of 17 nations on superintelligence-powered science."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Antibodies (Charles Stross)",
+   "by": "Alex Wissner-Gross",
+   "note": "Short story: what if hard problems suddenly became easy?"
+  },
+  {
+   "kind": "person",
+   "name": "Greg Bear",
+   "by": "Emad Mostaque",
+   "note": "Novels about a world that bans intelligence."
   }
  ]
 }

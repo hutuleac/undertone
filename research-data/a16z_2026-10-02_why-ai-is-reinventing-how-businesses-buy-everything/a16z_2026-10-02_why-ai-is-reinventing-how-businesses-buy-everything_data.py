@@ -182,7 +182,7 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Seema Amble's essay \"The incumbents are coming\", and Alex Rampell's distribution-vs-innovation framing. Lio's practice of making forward-deployed engineers automate their own work is likened to Google's.", "tag": "Sources"},
+    {"icon": "\U0001F4DA", "title": "Lio makes its forward-deployed engineers automate their own work, a practice likened to Google's.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -194,3 +194,8 @@ GLOSSARY = [
     {"term": "MRO", "def": "Maintenance, repair and operations supplies, a classic indirect-spend category."},
     {"term": "Forward-deployed engineer (FDE)", "def": "An engineer embedded with a customer to configure and deploy the product, ideally automating that setup over time."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'The Incumbents Are Coming (Seema Amble)',
+  'by': 'Seema Amble',
+  'note': 'Her own piece: can old software vendors win the AI race?'}]

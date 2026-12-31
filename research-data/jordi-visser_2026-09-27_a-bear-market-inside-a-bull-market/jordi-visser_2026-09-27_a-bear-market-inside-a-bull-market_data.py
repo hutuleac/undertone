@@ -207,7 +207,6 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F1FA\U0001F1F8", "title": "Visser presented on the linear-vs-exponential 'time mismatch' theme to the Freedom Tech community in DC this week, and lists a run of upcoming appearances: the Bitcoin Treasury Conference, a Pompliano event, and a bridge/tokenization industry event on October 27.", "tag": "Events"},
-    {"icon": "\U0001F4FA", "title": "Sources referenced this episode: Blackstone's John Gray on AI adoption across portfolio companies; a Dwarkesh Patel interview with OpenAI's Noam Brown on multi-agent systems; Vlad Tenev (Robinhood) on the Moonshots podcast; Ali Yahya (a16z) on the Unchained podcast; an a16z panel with Chris Dixon and Ali Yahya on AI-and-crypto.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -218,3 +217,6 @@ GLOSSARY = [
     {"term": "Multiple compression", "def": "A stock's price/earnings ratio falling even as earnings grow, because the market prices in shrinking future competitive advantage or higher discount rates."},
     {"term": "Machine-native economy", "def": "BlackRock's term for an economy where AI agents transact directly with each other via purpose-built payment protocols, rather than routing through human-facing financial rails."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Dwarkesh Podcast with Noam Brown', 'by': 'Jordi Visser', 'note': 'Researchers underestimated their own AI.'},
+ {'kind': 'show', 'name': 'Moonshots with Vlad Tenev', 'by': 'Jordi Visser', 'note': 'Where to start on tokenization.'}]

@@ -167,7 +167,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4E1", "title": "Sources referenced: the Moonshots Podcast, Abundance 360, Mike Rowe's TED talk on the trades shortage, Rob Nail of Singularity University, and the book on future crimes.", "tag": "Sources"},
     {"icon": "\U0001F9E0", "title": "Elon Musk and Sam Altman committed a billion dollars to an open-source AI fund and an OpenAI challenge for robots that do housework (older clip).", "tag": "AI"},
 ]
 
@@ -177,3 +176,5 @@ GLOSSARY = [
     {"term": "Knee of the curve", "def": "The point where an exponential trend leaves the slow start and begins to dominate."},
     {"term": "VBIED", "def": "Vehicle-borne improvised explosive device, the FBI's term for a car used as a bomb."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': "Mike Rowe's TED talk", 'by': '', 'note': 'He warned years ago about the shortage of plumbers.'}]

@@ -436,11 +436,6 @@
    "icon": "🇺🇸",
    "title": "Visser presented on the linear-vs-exponential 'time mismatch' theme to the Freedom Tech community in DC this week, and lists a run of upcoming appearances: the Bitcoin Treasury Conference, a Pompliano event, and a bridge/tokenization industry event on October 27.",
    "tag": "Events"
-  },
-  {
-   "icon": "📺",
-   "title": "Sources referenced this episode: Blackstone's John Gray on AI adoption across portfolio companies; a Dwarkesh Patel interview with OpenAI's Noam Brown on multi-agent systems; Vlad Tenev (Robinhood) on the Moonshots podcast; Ali Yahya (a16z) on the Unchained podcast; an a16z panel with Chris Dixon and Ali Yahya on AI-and-crypto.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -467,6 +462,20 @@
   {
    "term": "Machine-native economy",
    "def": "BlackRock's term for an economy where AI agents transact directly with each other via purpose-built payment protocols, rather than routing through human-facing financial rails."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Dwarkesh Podcast with Noam Brown",
+   "by": "Jordi Visser",
+   "note": "Researchers underestimated their own AI."
+  },
+  {
+   "kind": "show",
+   "name": "Moonshots with Vlad Tenev",
+   "by": "Jordi Visser",
+   "note": "Where to start on tokenization."
   }
  ]
 }

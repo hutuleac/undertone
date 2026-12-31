@@ -271,11 +271,6 @@
    "icon": "🌍",
    "title": "Pal just did a trip from Singapore to northern Zimbabwe, Cape Town and Doha, and had his wisdom teeth out at 58; the show was filmed with student-budget snacks.",
    "tag": "Life"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: his own X post from the day before on why AI capex isn't going bust, and his Global Macro Investor article on bottlenecks clearing; *The Everything Code* book (endorsements quoted from Peter Diamandis, Mickey Malka, Ahmed Mosc).",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -294,6 +289,14 @@
   {
    "term": "Log trend",
    "def": "A long-term price trend line on a logarithmic scale; deviations are measured in standard deviations."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Everything Code (Raoul Pal)",
+   "by": "Raoul Pal",
+   "note": "His own book."
   }
  ]
 }

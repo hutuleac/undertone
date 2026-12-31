@@ -341,13 +341,7 @@
   }
  ],
  "relations": [],
- "other_news": [
-  {
-   "icon": "📺",
-   "title": "Sources referenced: Altimeter Capital interview \"Jensen Huang: Does AI revenue justify capex?\" (clips and earnings chart); Kevin's own earlier video on playing the SpaceX merger via Tesla.",
-   "tag": "Sources"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "PEG ratio",
@@ -364,6 +358,14 @@
   {
    "term": "Q2 lap",
    "def": "The point where a strong quarter becomes the year-over-year comparison base, making growth look slower."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Altimeter Capital's interview with Jensen Huang",
+   "by": "Kevin Paffrath",
+   "note": "The clips in this video come from it."
   }
  ]
 }

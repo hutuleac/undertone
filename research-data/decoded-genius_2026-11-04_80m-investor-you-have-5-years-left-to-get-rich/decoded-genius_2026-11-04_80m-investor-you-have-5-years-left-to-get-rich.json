@@ -442,11 +442,6 @@
    "icon": "🎬",
    "tag": "Ventures",
    "title": "Sold Collect-a-Con, the largest Pokemon convention, to Ari Emanuel; opening an Austin studio to build a woman creator's podcast; a non-investing Dumb Money spin-off is coming. Advice to the young: authentic relationships and creating content scale trust."
-  },
-  {
-   "icon": "📚",
-   "tag": "Sources",
-   "title": "Sources referenced: Nassim Taleb's The Black Swan, Jack Schwager's Unknown Market Wizards, his own book Laughing at Wall Street (2010), Covestor, Business Insider, Google Trends, earnings-call transcripts."
   }
  ],
  "glossary": [
@@ -469,6 +464,32 @@
   {
    "term": "ADR",
    "def": "US-listed certificate representing shares of a foreign company."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Black Swan (Nassim Taleb)",
+   "by": "Chris Camillo",
+   "note": "People refuse to accept the unusual until they see it."
+  },
+  {
+   "kind": "book",
+   "name": "Unknown Market Wizards (Jack Schwager)",
+   "by": "Chris Camillo",
+   "note": "He is one of the investors in it."
+  },
+  {
+   "kind": "book",
+   "name": "Laughing at Wall Street (Chris Camillo)",
+   "by": "Chris Camillo",
+   "note": "His own story of learning to invest."
+  },
+  {
+   "kind": "tool",
+   "name": "Google Trends",
+   "by": "Chris Camillo",
+   "note": "See rising demand before the results come out."
   }
  ]
 }

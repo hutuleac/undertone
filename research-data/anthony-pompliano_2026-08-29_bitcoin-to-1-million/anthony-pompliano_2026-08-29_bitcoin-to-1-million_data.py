@@ -211,7 +211,6 @@ HOT_TAKES = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F916", "title": "Elon Musk reportedly told a user asking about using Grok Bot for banking that xAI would guarantee their money against AI-agent-caused loss, an apparent push to get entrepreneurs experimenting with agentic finance tools.", "tag": "AI agents"},
-    {"icon": "\U0001F4F9", "title": "Sources referenced this episode: Anthony Pompliano's prior interview with Roman Yampolskiy (AI-safety researcher); the Dwarkesh Patel/Dylan Patel podcast conversation on compute demand; Diary of a CEO's earlier interview with Yampolskiy; and Jordi Visser's own 'Silent IPO' Substack essay from the prior year.", "tag": "Sources cited"},
 ]
 
 GLOSSARY = [
@@ -220,3 +219,9 @@ GLOSSARY = [
     {"term": "Yield curve suppression / jawboning", "def": "Verbal or policy actions (bond buybacks, currency intervention, public statements) intended to push down long-term interest rates without a formal rate cut."},
     {"term": "Silent IPO (Visser's term)", "def": "Visser's thesis, from a prior Substack essay, that AI's disruptive capability arrives before most public companies or investors are positioned to compete with or price it."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'The Silent IPO (Jordi Visser)',
+  'by': 'Jordi Visser',
+  'note': 'His own paper on early Bitcoin holders selling to new ones.'},
+ {'kind': 'person', 'name': 'Roman Yampolskiy', 'by': 'Anthony Pompliano', 'note': 'AI safety researcher he interviewed that week.'}]

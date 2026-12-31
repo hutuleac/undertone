@@ -166,7 +166,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4F0", "title": "Sources referenced: Bloomberg's Mark Gurman, The Information, Group-IB, Cube Research (Amit Eyal Gavarin), Business Insider, Terence Tao at the World Science Festival, Abhishek Saha", "tag": "Sources"},
     {"icon": "\U0001F3A8", "title": "La Maison du Pastel, a 300-year-old Paris pastel maker run by 20-somethings, sold out after a Business Insider story", "tag": "Culture"},
 ]
 
@@ -175,3 +174,5 @@ GLOSSARY = [
     {"term": "MCP", "def": "Model Context Protocol, a standard that lets AI agents call tools and data sources directly instead of clicking a UI."},
     {"term": "P-SIM", "def": "A person's probability that we live in a simulation."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Terence Tao at the World Science Festival', 'by': '', 'note': 'He worries that people will lose skills.'}]

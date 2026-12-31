@@ -168,7 +168,6 @@ RELATIONS = []
 
 OTHER_NEWS = [
     {"icon": "\U0001F30C", "title": "Cosmic web vs brain: an astrophysicist and a neurosurgeon found a remarkable similarity in 2020; he cites John Wheeler's \"it from bit\" and the holographic principle for \"everything is compute\".", "tag": "Science"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: David Mattin (flywheel), Ribbit Capital (token factories), John Wheeler; his own GMI archive and book *The Everything Code*.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -181,3 +180,7 @@ GLOSSARY = [
     {"term": "ISM", "def": "US manufacturing survey used to read the business cycle; liquidity leads it ~6 months."},
     {"term": "Synthetic demographics", "def": "AI agents and robots counted as new economic participants that offset an aging workforce."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Everything Code (Raoul Pal)', 'by': 'Raoul Pal', 'note': 'His own; debt, population and liquidity.'},
+ {'kind': 'person', 'name': 'John Wheeler', 'by': 'Raoul Pal', 'note': "'It from bit': reality comes from information."},
+ {'kind': 'article', 'name': 'Token factories (Ribbit Capital)', 'by': 'Raoul Pal', 'note': 'Simple and profoundly correct, he says.'}]

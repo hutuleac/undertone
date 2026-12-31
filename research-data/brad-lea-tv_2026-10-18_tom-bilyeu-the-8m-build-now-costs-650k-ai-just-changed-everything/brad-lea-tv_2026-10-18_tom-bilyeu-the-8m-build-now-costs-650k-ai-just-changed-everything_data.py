@@ -244,7 +244,6 @@ RELATIONS = [
 OTHER_NEWS = [
     {"icon": "\U0001F510", "title": "Crypto's bigger threat is quantum, not AI, per Tom; a quantum plan already exists and would be fast-tracked if AI started to threaten encryption.", "tag": "Crypto"},
     {"icon": "\U0001F6A8", "title": "Stories of AI agents making **$30,000** overnight from a \"make me money\" prompt are \"almost certainly\" fake, Tom says.", "tag": "AI hype"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Matt Ridley's *The Rational Optimist*, Connor Leahy, Go champion Lee Sedol (\"like competing against an alien intelligence\"), Alex Karp, Jensen Huang; Tom gets AI stories by training his X feed.", "tag": "Sources"},
     {"icon": "⌨️", "title": "Both prefer typing to talking to AI; Tom says he organizes thoughts better at typing speed and calls himself \"a deep thinker, but not a fast thinker.\"", "tag": "Habits"},
     {"icon": "\U0001F4FA", "title": "Tom streams live Monday, Wednesday and Friday on the Tom Bilyeu YouTube channel (AI, economics, politics); Kaizen feedback is friends and family until about June or July.", "tag": "Media"},
 ]
@@ -259,3 +258,6 @@ GLOSSARY = [
     {"term": "Video Turing test", "def": "Whether a video-call AI can fool about 80% of people into thinking it's human."},
     {"term": "Deterministic vs probabilistic", "def": "Code that gives the same output every time vs AI output that can vary; Tom's line for what AI can't replace yet."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Rational Optimist (Matt Ridley)', 'by': 'Tom Bilyeu', 'note': '80,000 years of progress is evidence too.'},
+ {'kind': 'person', 'name': 'Connor Leahy', 'by': 'Tom Bilyeu', 'note': 'Useful for keeping the risks in view.'}]

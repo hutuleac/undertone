@@ -162,7 +162,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: *The Economist* (AI jobs roundup), David Autor (MIT, occupation history), MIT economists' agent time-horizon study, the *New York Times* (earthquake alerts), Demis Hassabis at Google I/O ('foothills of AGI').", "tag": "Sources"},
     {"icon": "\U0001F9E0", "title": "On cheaper intelligence: human creativity, ingenuity and entrepreneurship gain value; the definition of intelligence keeps moving, as mental arithmetic did after calculators.", "tag": "Culture"},
     {"icon": "\U0001F310", "title": "Host cited research that AI translation into some languages can shift meaning by up to 60%, critical for health questions; Google is mapping Indic dialects and working in Latin America and Africa.", "tag": "Languages"},
 ]
@@ -175,3 +174,5 @@ GLOSSARY = [
     {"term": "Serial depth opacity", "def": "Risk that a model's reasoning happens outside the visible chain-of-thought, so it can't be inspected."},
     {"term": "Missed use", "def": "The risk of not deploying AI where it could close gaps in health or education access."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'David Autor', 'by': 'James Manyika', 'note': "Most of today's jobs did not exist in the 1950s."}]

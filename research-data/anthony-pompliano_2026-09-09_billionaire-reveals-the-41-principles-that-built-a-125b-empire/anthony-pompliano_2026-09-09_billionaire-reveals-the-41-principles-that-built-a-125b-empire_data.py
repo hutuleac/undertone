@@ -174,7 +174,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F4D6", "title": "Charles Koch's method: from his mid-20s he read Hayek, von Mises and Milton Friedman, but also Mao, Lenin and Hitler to disprove his own views, compared Venezuela vs. Chile, Hong Kong vs. China, North vs. South Korea, and first tested principle-based management inside Koch in the early 1980s.", "tag": "Ideas"},
     {"icon": "\U0001F3E0", "title": "Family: Sunday economics lessons with quizzes every 15 minutes, and a 6 p.m. dinner check-in on five values — love, courage, faith, honor, loyalty; Fred Koch handed Charles the company in 1961 on one condition: don't sell it. Chase was employee 8,548 at 15.", "tag": "Family"},
     {"icon": "\U0001F4F1", "title": "The book ships with a free Principle Companion app: type in a current problem and it teaches one or two relevant principles. Chase: \"I learned more in the last 18 months than I've learned in the last 18 years\" writing it; Charles is on his fifth book (after *Good Profit*).", "tag": "Books"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Joseph Schumpeter (creative destruction), Maslow (self-actualization), Clayton Christensen's *How Will You Measure Your Life?*, Joe Liemandt, and critics' books on the Murdochs and Peter Thiel that Pomp reads for balance.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -186,3 +185,12 @@ GLOSSARY = [
     {"term": "Gas to bread spread", "def": "Koch's failed plan to own the chain from natural gas to fertilizer to food."},
     {"term": "Micro-school", "def": "A small, individualized school where the teacher acts as a guide and students set much of their day."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'How Will You Measure Your Life? (Clayton Christensen)',
+  'by': 'Anthony Pompliano',
+  'note': 'A favourite; do not outsource raising your children.'},
+ {'kind': 'person',
+  'name': 'Joseph Schumpeter',
+  'by': 'Chase Koch',
+  'note': 'Creative destruction: change yourself before the market does.'}]

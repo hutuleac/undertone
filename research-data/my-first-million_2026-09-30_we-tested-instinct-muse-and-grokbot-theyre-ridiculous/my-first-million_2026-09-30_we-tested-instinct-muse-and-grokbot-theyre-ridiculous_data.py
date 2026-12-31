@@ -208,7 +208,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F3AF", "title": "Host's health bot goal: reach 199 lbs by a set date, daily tracking, pull-up counts for the Murph, and Friday shot-side reminders.", "tag": "Health"},
     {"icon": "⏳", "title": "Dwarkesh's 1500s thought experiment: no amount of money would make the hosts live in the year 1500 (mortality, no showers); nobody read, life expectancy ~30.", "tag": "Culture"},
     {"icon": "\U0001F9E9", "title": "Hugging Face began as a chat app for teenagers before pivoting to the open-source model hub; a host believes it later sold to Nvidia for tens of billions.", "tag": "Startups"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: Invest Like the Best (Instinct founder interview), Dwarkesh's OpenAI agents blog post and 1500s clip, the All-In podcast on Anthropic's motives, Paul Graham's \"How to Do Great Work\", Artificial Isabel's AI film, OpenRouter's routing data, and Elon Musk's \"highest ELO game\" line.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -220,3 +219,6 @@ GLOSSARY = [
     {"term": "K-shaped", "def": "A split outcome where one group pulls up and another falls, versus a U- or V-shaped recovery."},
     {"term": "Lindy", "def": "The longer something has lasted, the more likely it keeps lasting; the inverse applies to very fast risers."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'How to Do Great Work (Paul Graham)', 'by': '', 'note': 'Move to the edge of a field and you see the gaps.'},
+ {'kind': 'show', 'name': 'Invest Like the Best with the founder of Instinct', 'by': '', 'note': 'His first interview.'}]

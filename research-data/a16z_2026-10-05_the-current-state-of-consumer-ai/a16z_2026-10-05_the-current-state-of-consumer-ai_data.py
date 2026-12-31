@@ -170,7 +170,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: a16z Top 100 Consumer AI Apps report (7th edition) using Yipit card-spend data; a16z's State of Markets (Sarah Wang's \"power law\" comment); Assistant Benchmark and its founder David Pollon (recent podcast); Eugenia Kuyda's quote; Olivia Moore's \"The Great Expansion\" piece.", "tag": "Sources"},
     {"icon": "\U0001F3AC", "title": "AI micro-dramas are named as the one entertainment format already blowing up; no AI-native dating, recruiting or social product is on the list.", "tag": "Media"},
 ]
 
@@ -181,3 +180,12 @@ GLOSSARY = [
     {"term": "Network category", "def": "A product type that only works with multiple users matching or interacting, such as dating or recruiting."},
     {"term": "Cost to serve", "def": "The inference cost of running each user's AI usage, far higher than for classic consumer internet apps."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Top 100 Consumer AI Apps (a16z)',
+  'by': 'Olivia Moore',
+  'note': 'Her own report, seventh edition; who pays for AI.'},
+ {'kind': 'article',
+  'name': 'The Great Expansion (Olivia Moore)',
+  'by': 'Olivia Moore',
+  'note': 'Her own piece on consumer products that become business products.'}]

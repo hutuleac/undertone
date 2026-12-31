@@ -198,7 +198,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4E1", "title": "Sources referenced: Elad Gil's '10x acceleration in 2027' piece, an a16z outlook, Leopold's similar piece (his hedge fund blew up in July, per Visser), Alexander Wang of Meta, the Carlson brothers, Henry McVay (KKR), William Mougayar's book Trust Shift, Stan Druckenmiller's Morgan Stanley interview, and Clem of Hugging Face (interviewed on Pompliano's show).", "tag": "Sources"},
     {"icon": "\U0001F916", "title": "Visser: swarm-created companies are near; Elad Gil, Elon Musk and the Collisons all say we are in the singularity. He built a Claude widget on his iPhone in five minutes as an example.", "tag": "AI"},
     {"icon": "\U0001F4B0", "title": "Hugging Face incident in August is where Visser dates the start of swarms becoming the main story.", "tag": "AI"},
     {"icon": "\U0001F30D", "title": "Central banks: the EU raised rates, the Bank of England surprised by not raising, and Japan raised; Trump announced more tariffs.", "tag": "Macro"},
@@ -212,3 +211,6 @@ GLOSSARY = [
     {"term": "Survivor index", "def": "A basket of firms with moats or safe revenue that Visser expects to exist in three years."},
     {"term": "Tokenization", "def": "Putting real assets such as property on blockchains so fractions can be traded or borrowed against."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': '10x Acceleration in 2027 (Elad Gil)', 'by': 'Jordi Visser', 'note': 'He calls it a great article.'},
+ {'kind': 'book', 'name': 'Trust Shift (William Mougayar)', 'by': 'Jordi Visser', 'note': 'Trust in institutions matters more every day.'}]

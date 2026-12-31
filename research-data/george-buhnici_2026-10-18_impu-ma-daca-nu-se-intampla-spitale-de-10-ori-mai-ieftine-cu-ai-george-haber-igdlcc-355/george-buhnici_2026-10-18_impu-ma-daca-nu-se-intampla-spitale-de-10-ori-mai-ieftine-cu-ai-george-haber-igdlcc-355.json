@@ -440,11 +440,6 @@
    "icon": "🎓",
    "title": "Schools that ban AI teach kids to cheat without getting caught; good schools are expensive and give useless diplomas.",
    "tag": "Education"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Buhnici's Substack series on AI religions, Umberto Eco on the church business, Nassim Taleb's optionality, a Musk post on X about billionaires, Peter Diamandis (\"an idealist\"), and Argentina as first to try AI personhood.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -471,6 +466,26 @@
   {
    "term": "Effective accelerationism (e/acc)",
    "def": "The movement holding that faster tech progress is the will of the universe: \"accelerate or die\"."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Umberto Eco",
+   "by": "",
+   "note": "On how the business of the church pushed believers aside."
+  },
+  {
+   "kind": "person",
+   "name": "Nassim Taleb",
+   "by": "",
+   "note": "Going places and meeting people creates options."
+  },
+  {
+   "kind": "article",
+   "name": "George Buhnici's Substack series on AI religions",
+   "by": "George Buhnici",
+   "note": "His own series."
   }
  ]
 }

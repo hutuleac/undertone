@@ -138,7 +138,6 @@ RELATIONS = []
 OTHER_NEWS = [
     {"icon": "\U0001F3A8", "title": "Pal plans to launch a digital art fund, **Epoch One**, with a management firm \"in the next month or so\"; thesis is owning the scarcest assets in the crypto economy.", "tag": "Crypto"},
     {"icon": "\U0001F30D", "title": "Pal just did a trip from Singapore to northern Zimbabwe, Cape Town and Doha, and had his wisdom teeth out at 58; the show was filmed with student-budget snacks.", "tag": "Life"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: his own X post from the day before on why AI capex isn't going bust, and his Global Macro Investor article on bottlenecks clearing; *The Everything Code* book (endorsements quoted from Peter Diamandis, Mickey Malka, Ahmed Mosc).", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -147,3 +146,5 @@ GLOSSARY = [
     {"term": "Excess liquidity", "def": "Liquidity in excess of GDP, which Pal says explains speculative assets like Bitcoin."},
     {"term": "Log trend", "def": "A long-term price trend line on a logarithmic scale; deviations are measured in standard deviations."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Everything Code (Raoul Pal)', 'by': 'Raoul Pal', 'note': 'His own book.'}]

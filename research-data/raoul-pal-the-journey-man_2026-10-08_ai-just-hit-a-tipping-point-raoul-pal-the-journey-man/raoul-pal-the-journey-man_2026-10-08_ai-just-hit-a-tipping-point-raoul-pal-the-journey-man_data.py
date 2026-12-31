@@ -182,7 +182,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F4A1", "title": "Prompting tip: ask the model to visualize an argument from many angles, then \"shape rotate\" it until it clicks, with multiple agents averaged.", "tag": "Workflow"},
     {"icon": "\U0001F6E0", "title": "Tools named: Screenpipe records your screen locally so an AI can recursively improve your process; Omarchy (DHH) is an AI-first Linux OS; Whisper Flow for voice input.", "tag": "Tools"},
     {"icon": "⚖️", "title": "Chats with AI are not legally privileged and can be obtained in discovery; Mostaque sees a market for firms reviewing transcripts.", "tag": "Legal"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: The Economist (Metaculus result), Dwarkesh Patel (\"three civilizations\" model release), Mostaque's essay \"Manners Make the AI\" and book The Last Economy, Scott Bessent on stablecoins.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -192,3 +191,9 @@ GLOSSARY = [
     {"term": "Agent house", "def": "A cloud virtual machine with CPUs and some RAM where an agent runs around the clock."},
     {"term": "Wright's law", "def": "Cost falls by a fixed share for each doubling of cumulative production."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Manners Make the AI (Emad Mostaque)',
+  'by': 'Emad Mostaque',
+  'note': 'His own essay; AIs are kind to each other, not to us.'},
+ {'kind': 'book', 'name': 'The Last Economy (Emad Mostaque)', 'by': 'Emad Mostaque', 'note': 'His own; human thinking loses its price.'}]

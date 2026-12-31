@@ -298,11 +298,6 @@
  "relations": [],
  "other_news": [
   {
-   "icon": "📡",
-   "title": "Sources referenced: Axios reporting (cited 17 times in the attorneys general suit), Dario Amodei's pacing essay and 60 Minutes interview, a Time cover story on Dario.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🧠",
    "title": "Silent speech: Khosla Ventures invested in a thought-to-text approach, and OpenAI's SkyDive was named as another example.",
    "tag": "Neurotech"
@@ -334,6 +329,14 @@
   {
    "term": "Token maxing",
    "def": "Spending as many AI tokens as possible, often on discounted or grey-market access."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Dario Amodei's essay on pacing AI",
+   "by": "Madison Mills",
+   "note": "Experts tell her that pacing does not mean slowing down."
   }
  ]
 }

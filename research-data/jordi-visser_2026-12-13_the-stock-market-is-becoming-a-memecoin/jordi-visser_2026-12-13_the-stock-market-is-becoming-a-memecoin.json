@@ -466,7 +466,7 @@
   {
    "icon": "📚",
    "tag": "Sources",
-   "title": "Sources referenced: Anthony Pompliano, Natalie Brunell, Ben Horowitz, Sam Altman, Dario Amodei, Stan Druckenmiller, Leopold Aschenbrenner, Henry McVey, Marc Andreessen, Nick Carter, the BIS and the New York Times. Upcoming: Sovereign Summit in Miami, where he is February 1-7, and a Milk Road interview with William Mougayar."
+   "title": "Visser will be at the Sovereign Summit in Miami on February 1-7."
   }
  ],
  "glossary": [
@@ -489,6 +489,14 @@
   {
    "term": "HYG/IEF",
    "def": "High-yield versus Treasury ETF ratio, a credit-liquidity proxy."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Trust Shift (William Mougayar)",
+   "by": "Jordi Visser",
+   "note": "Trust is at the core of money, and it is breaking."
   }
  ]
 }

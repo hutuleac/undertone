@@ -237,7 +237,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Visser's own Substack (Microsoft vs France) and weekend videos, William Mugayar's book on trust as an asset, Goldman and Citi research, and an Instinct founder interview.", "tag": "Sources"},
     {"icon": "\U0001F4F9", "title": "Transcript ends mid-sign-off; nothing substantive appears to be missing.", "tag": "Note"},
 ]
 
@@ -249,3 +248,5 @@ GLOSSARY = [
     {"term": "Base effects", "def": "Year-over-year inflation falling because last year's spike drops out of the comparison."},
     {"term": "Triple-C (CCC)", "def": "The lowest junk-bond rating tier; borrowing costs there are ~16%."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'William Mougayar', 'by': 'Jordi Visser', 'note': 'His book treats trust as an asset.'}]

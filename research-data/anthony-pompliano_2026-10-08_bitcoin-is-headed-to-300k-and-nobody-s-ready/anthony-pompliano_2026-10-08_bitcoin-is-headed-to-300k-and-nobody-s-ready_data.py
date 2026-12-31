@@ -163,7 +163,6 @@ RELATIONS = []
 
 OTHER_NEWS = [
     {"icon": "\U0001F4DB", "title": "Domain stories: Barhydt waited two years to buy Abra.com from a software firm that had acquired an HR company of that name; Pompliano's Instagram handle 'Pomp Global' exists because the original @pomp owner (a DJ) wanted a life-changing payout; his AI CFO product is spelled Sylvia.", "tag": "Business"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Nick Shirley's video on the $20B train, Jordi Visser's debate on debt, Charlie Munger's incentives line, the All-In conference, and a Treasury conference attendee's $300K claim.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -173,3 +172,5 @@ GLOSSARY = [
     {"term": "Tokenized yield", "def": "A token (for example BTCAF) that earns yield itself and can be used as collateral on other apps."},
     {"term": "Perps", "def": "Perpetual futures, derivatives with no expiry that crypto venues offer."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Charlie Munger', 'by': 'Bill Barhydt', 'note': "Show me the incentive and I'll show you the outcome."}]

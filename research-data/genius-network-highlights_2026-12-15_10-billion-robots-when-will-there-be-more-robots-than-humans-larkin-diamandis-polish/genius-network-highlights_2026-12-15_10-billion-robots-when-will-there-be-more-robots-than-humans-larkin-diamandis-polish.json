@@ -334,11 +334,6 @@
  ],
  "other_news": [
   {
-   "icon": "📡",
-   "title": "Sources referenced: the Moonshots Podcast, Abundance 360, Mike Rowe's TED talk on the trades shortage, Rob Nail of Singularity University, and the book on future crimes.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🧠",
    "title": "Elon Musk and Sam Altman committed a billion dollars to an open-source AI fund and an OpenAI challenge for robots that do housework (older clip).",
    "tag": "AI"
@@ -360,6 +355,14 @@
   {
    "term": "VBIED",
    "def": "Vehicle-borne improvised explosive device, the FBI's term for a car used as a bomb."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Mike Rowe's TED talk",
+   "by": "",
+   "note": "He warned years ago about the shortage of plumbers."
   }
  ]
 }

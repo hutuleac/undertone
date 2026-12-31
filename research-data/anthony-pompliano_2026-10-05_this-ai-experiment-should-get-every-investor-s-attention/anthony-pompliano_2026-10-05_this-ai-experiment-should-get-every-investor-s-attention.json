@@ -174,13 +174,7 @@
   }
  ],
  "relations": [],
- "other_news": [
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Mercor's accounting study, Warren Pies on labor data, Steve Rattner's New York Times op-ed, and a Will Manidis post.",
-   "tag": "Sources"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "Frontier model",
@@ -197,6 +191,20 @@
   {
    "term": "Intelligence trade",
    "def": "Manidis' term for the market repricing equities around AI, one sector at a time."
+  }
+ ],
+ "references": [
+  {
+   "kind": "study",
+   "name": "Mercor's accounting test",
+   "by": "Anthony Pompliano",
+   "note": "AI beat accountants at specific tasks; that does not replace them."
+  },
+  {
+   "kind": "article",
+   "name": "Steve Rattner in the New York Times",
+   "by": "Anthony Pompliano",
+   "note": "How technology shortened the working week since 1830."
   }
  ]
 }

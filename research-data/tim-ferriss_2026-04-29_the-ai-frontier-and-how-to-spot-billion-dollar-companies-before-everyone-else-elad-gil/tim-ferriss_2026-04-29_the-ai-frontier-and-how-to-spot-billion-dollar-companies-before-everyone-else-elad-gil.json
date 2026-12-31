@@ -568,11 +568,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: Elad's Substack post 'Random thoughts while gazing at the misty AI frontier', First Round Capital interview, YC blog (2018), *High Growth Handbook*, Reid Hoffman, Naval, Vinod Khosla, Yuri Milner, Chamath.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🗓️",
    "title": "Elad is writing a 10-year plan for the first time and calls the 'AGI in two years, so plans don't matter' view defeatist.",
    "tag": "Mindset"
@@ -611,6 +606,20 @@
   {
    "term": "Stellate ganglion block",
    "def": "An anesthetic injection near neck nerves explored as a nervous-system 'reset' for PTSD and similar conditions."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Random Thoughts While Gazing at the Misty AI Frontier (Elad Gil)",
+   "by": "Tim Ferriss",
+   "note": "What AI labs face in the next one to five years."
+  },
+  {
+   "kind": "book",
+   "name": "High Growth Handbook (Elad Gil)",
+   "by": "Tim Ferriss",
+   "note": "Outstanding if you are growing a company."
   }
  ]
 }

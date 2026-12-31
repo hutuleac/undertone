@@ -328,7 +328,7 @@
  "other_news": [
   {
    "icon": "📚",
-   "title": "Sources referenced: Seema Amble's essay \"The incumbents are coming\", and Alex Rampell's distribution-vs-innovation framing. Lio's practice of making forward-deployed engineers automate their own work is likened to Google's.",
+   "title": "Lio makes its forward-deployed engineers automate their own work, a practice likened to Google's.",
    "tag": "Sources"
   }
  ],
@@ -360,6 +360,14 @@
   {
    "term": "Forward-deployed engineer (FDE)",
    "def": "An engineer embedded with a customer to configure and deploy the product, ideally automating that setup over time."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "The Incumbents Are Coming (Seema Amble)",
+   "by": "Seema Amble",
+   "note": "Her own piece: can old software vendors win the AI race?"
   }
  ]
 }

@@ -172,13 +172,7 @@
   }
  ],
  "relations": [],
- "other_news": [
-  {
-   "icon": "📚",
-   "title": "Sources referenced: LeCun's 2022 position paper, the Barlow Twins and DINOv3 papers, Horace Barlow (1961), and Geoffrey Hinton's related information-content ideas.",
-   "tag": "Sources"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "JEPA",
@@ -199,6 +193,26 @@
   {
    "term": "World model",
    "def": "A model predicting the next state of the world given the current state and an action."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "A Path Towards Autonomous Machine Intelligence (Yann LeCun)",
+   "by": "Narrator",
+   "note": "His 60-page plan from 2022."
+  },
+  {
+   "kind": "study",
+   "name": "Barlow Twins",
+   "by": "Yann LeCun",
+   "note": "Learning from pictures without labels."
+  },
+  {
+   "kind": "study",
+   "name": "DINOv3",
+   "by": "Narrator",
+   "note": "How far that approach has come."
   }
  ]
 }

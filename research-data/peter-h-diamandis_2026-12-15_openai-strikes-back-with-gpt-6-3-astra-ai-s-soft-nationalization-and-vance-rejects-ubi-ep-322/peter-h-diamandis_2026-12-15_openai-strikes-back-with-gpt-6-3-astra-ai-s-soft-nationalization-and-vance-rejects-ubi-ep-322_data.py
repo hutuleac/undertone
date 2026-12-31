@@ -323,7 +323,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "📰", "title": "Sources referenced: Axios (two reports on lab security), Matthew Yglesias's book 1 Billion Americans, AI Digest's AI Village, Terence Tao's video, Arthur C. Clarke's The Light of Other Days, and Nate Bargatze's oven skit.", "tag": "Sources"},
     {"icon": "🤖", "title": "Emad recommends the Matic robot vacuum.", "tag": "Products"},
 ]
 
@@ -334,3 +333,14 @@ GLOSSARY = [
     {"term": "Soft nationalization", "def": "Government embedding of staff, approvals and equity in AI labs short of outright ownership."},
     {"term": "Weightflation", "def": "Alex's idea that people delay projects because a stronger model will soon solve them."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'One Billion Americans (Matthew Yglesias)',
+  'by': 'Alex Wissner-Gross',
+  'note': 'The case for a far larger country.'},
+ {'kind': 'book',
+  'name': 'The Light of Other Days (Arthur C. Clarke, Stephen Baxter)',
+  'by': '',
+  'note': 'A novel about being able to see anything, anywhere, at any time.'},
+ {'kind': 'show', 'name': 'Terence Tao on AI and mathematics', 'by': '', 'note': 'AI as a new Copernican revolution.'},
+ {'kind': 'tool', 'name': 'AI Village (AI Digest)', 'by': '', 'note': 'Watch AI agents work side by side.'}]

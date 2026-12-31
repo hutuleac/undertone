@@ -390,11 +390,6 @@
    "tag": "Consumer"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced this episode: Polymarket (merger odds), Goldman Sachs (per-megawatt projections), Dialectic's open-source SpaceX model, Steven Pinker's work on progress, and Charlie Munger's incentive quote.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🧑‍💼",
    "title": "Zurrer says AI is not causing mass job loss; entrepreneurs he knows now run four to six companies at once.",
    "tag": "Careers"
@@ -416,6 +411,20 @@
   {
    "term": "Spot vs long-dated contract",
    "def": "Selling compute at current market prices versus locking in multi-year contracts and financing."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Charlie Munger",
+   "by": "Ryan Zurrer",
+   "note": "Look at the incentives."
+  },
+  {
+   "kind": "person",
+   "name": "Steven Pinker",
+   "by": "Ryan Zurrer",
+   "note": "By most measures, life keeps getting better."
   }
  ]
 }

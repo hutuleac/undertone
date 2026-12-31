@@ -204,7 +204,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Paul Tudor Jones, Lyn Alden, Charlie Munger, Jeff Bezos ('your margin is my opportunity'), Schumpeter, Milton Friedman, Ray Kurzweil, Singularity University, *The Big Short*, What Bitcoin Did with Danny Knowles, and Jordi's Visser Labs papers.", "tag": "Sources"},
     {"icon": "\U0001F3EB", "title": "Jordi's 2013 pivot: China's ghost cities and Draghi's 2012 'line in the sand' ended the industrial era for him; he moved his focus to Silicon Valley and exponential tech, while Amazon kept rising with 'no valuation' — like Bitcoin.", "tag": "Background"},
 ]
 
@@ -217,3 +216,6 @@ GLOSSARY = [
     {"term": "ZIRP", "def": "Zero interest-rate policy."},
     {"term": "M2 / M3", "def": "Broad money supply measures; M3 adds less liquid holdings."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'The Big Short', 'by': 'Jordi Visser', 'note': 'The housing bubble was plain to those who understood debt.'},
+ {'kind': 'show', 'name': 'What Bitcoin Did with Danny Knowles', 'by': 'Alex Thorn', 'note': 'Another recent interview with Visser.'}]

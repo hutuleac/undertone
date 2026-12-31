@@ -150,7 +150,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Wittgenstein, a far-left history of Germany (unnamed), Karp's co-written book *The Technology Republic*, and a conversation with the Crown family patriarch.", "tag": "Sources"},
     {"icon": "\U0001F476", "title": "Host floated \"one share of SpaceX for every child\" as a wealth-sharing idea; Karp said he supports all efforts but returned to education as the one proven fix.", "tag": "Policy"},
 ]
 
@@ -162,3 +161,6 @@ GLOSSARY = [
     {"term": "Maven", "def": "US Department of War AI targeting/intelligence program Palantir works on."},
     {"term": "Distillation", "def": "Training a cheaper model on a stronger model's outputs, which Karp names as a Chinese practice."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Technology Republic (Alex Karp, Nicholas Zamiska)', 'by': 'Host', 'note': "Karp's own book."},
+ {'kind': 'person', 'name': 'Ludwig Wittgenstein', 'by': 'Alex Karp', 'note': 'Believing you follow a rule is not following it.'}]

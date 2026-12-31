@@ -542,11 +542,6 @@
    "icon": "🎙",
    "title": "Chamath calls press secretary **Karoline Leavitt** 'an absolute goat' and tells Jason he'd be a great press secretary without his 'stupid ideas'.",
    "tag": "Politics"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Ramp (unpublished chart), RAND public-spending chart, New York Times, Wall Street Journal, Polymarket, Alex Karp on CNBC, Rob Henderson's 'luxury beliefs', Jason's tweet on how Trump could save his second term.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -573,6 +568,14 @@
   {
    "term": "Luxury beliefs",
    "def": "Rob Henderson's term for positions that bring status to the people holding them while the costs land on others."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Rob Henderson",
+   "by": "",
+   "note": "Coined 'luxury beliefs'."
   }
  ]
 }

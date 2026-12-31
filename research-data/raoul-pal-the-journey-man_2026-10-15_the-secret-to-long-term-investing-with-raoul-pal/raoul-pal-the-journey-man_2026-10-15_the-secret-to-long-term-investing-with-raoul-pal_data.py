@@ -179,7 +179,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Tom DeMark (DeMark indicators, his own Real Vision Academy series), Peter Brandt (classical charting series), TradingView, and Claude / ChatGPT for writing Pine Script.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -190,3 +189,7 @@ GLOSSARY = [
     {"term": "ISM", "def": "The US manufacturing survey Pal uses as his business-cycle gauge."},
     {"term": "GMI macro seasons", "def": "Global Macro Investor's map of business-cycle and liquidity phases to the asset classes that historically do best in each."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Tom DeMark', 'by': 'Raoul Pal', 'note': 'Teaches his own indicators.'},
+ {'kind': 'person', 'name': 'Peter Brandt', 'by': 'Raoul Pal', 'note': 'Classical charting.'},
+ {'kind': 'tool', 'name': 'TradingView', 'by': 'Raoul Pal', 'note': 'Where he sets up his log regression channels.'}]

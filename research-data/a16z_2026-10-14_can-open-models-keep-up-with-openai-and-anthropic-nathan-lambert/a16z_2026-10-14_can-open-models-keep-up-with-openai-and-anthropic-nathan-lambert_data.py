@@ -200,7 +200,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: a prominent paper on stealing reasoning traces from closed models; Claude system cards; Cursor's SQLite-rewrite write-up; Zuckerberg's Llama 3 open-source post; Jensen Huang on distillation; Lambert's own book code.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -213,3 +212,12 @@ GLOSSARY = [
     {"term": "Jevons paradox", "def": "Cheaper units drive enough extra demand that total spend rises."},
     {"term": "Pre-training ladder", "def": "A series of scaled-up runs used to test whether an idea holds at larger scale."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': "Cursor's write-up on rewriting SQLite",
+  'by': 'Nathan Lambert',
+  'note': 'A cheaper mix of models matched two top ones.'},
+ {'kind': 'article',
+  'name': "Mark Zuckerberg's post on open source (Llama 3)",
+  'by': 'Nathan Lambert',
+  'note': 'He calls it the best blog post on the subject.'}]

@@ -217,7 +217,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F9D2", "title": "**Kids building software**: at an Overskill hackathon ($10,000 prize) his son, a high-school dropout, built 12 apps in a night, and his daughter built a study app that turns teacher notes into outlines and note cards.", "tag": "AI"},
     {"icon": "\U0001F4D6", "title": "**Vincent James** (*12 Month Millionaire*): Brunson is publishing parts one and two after James settled ~18 years of running from federal authorities; VSL at 12month.com.", "tag": "Publishing"},
     {"icon": "\U0001F3AE", "title": "**Flappy Bird**: Ryan recalls its creator pulling the app while it made ~$100,000 a day because it was \"brain rotting everyone\".", "tag": "Culture"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Myron Golden (four levels of value), Alex Hormozi (AI-productivity video; YouTube book launch), Eben Pagan's *Opportunity*, Jeff Walker, Agora, Dean Graziosi and Tony Robbins, Anthony Pompliano, Jacob Hansen.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -228,3 +227,6 @@ GLOSSARY = [
     {"term": "Merchant of record", "def": "The legal seller that processes the payment; owning it puts the transaction volume on your books."},
     {"term": "Four levels of value", "def": "Myron Golden's ladder of earning: muscle, management, communication, imagination."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Opportunity (Eben Pagan)', 'by': 'Russell Brunson', 'note': 'Fewer giant chances, far more small ones.'},
+ {'kind': 'person', 'name': 'Myron Golden', 'by': 'Russell Brunson', 'note': 'Four levels of value, from muscle to imagination.'}]

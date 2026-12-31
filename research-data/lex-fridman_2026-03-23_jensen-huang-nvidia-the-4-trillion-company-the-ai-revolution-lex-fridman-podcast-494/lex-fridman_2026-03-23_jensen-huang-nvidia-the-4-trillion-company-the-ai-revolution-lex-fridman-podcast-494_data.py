@@ -257,7 +257,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Ilya Sutskever's 'we're out of data / pre-training is over' remark; the OpenClaw creator Peter's podcast with Lex; Jim Cramer (retail investors); Morris Chang's 2013 TSMC CEO offer; Alan Kay quote that closes the show ('the best way to predict the future is to invent it').", "tag": "Sources"},
     {"icon": "\U0001F3AE", "title": "Gaming: GeForce remains Nvidia's number one marketing strategy; Nvidia's RTX Remix lets modders inject new graphics tech into older games such as Skyrim.", "tag": "Consumer"},
 ]
 
@@ -271,3 +270,5 @@ GLOSSARY = [
     {"term": "OpenClaw", "def": "Open-source agent project that Jensen calls the 'iPhone of tokens'."},
     {"term": "DLSS 5", "def": "Nvidia's AI rendering tech, described as guided by the artist's 3D geometry and textures."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Alan Kay', 'by': 'Lex Fridman', 'note': 'The best way to predict the future is to invent it.'}]

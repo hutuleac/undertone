@@ -191,7 +191,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Jordi Visser's June 4 article 'The fireworks show is over', John Collison's interview with Mark Zuckerberg and Alexander Wang, Grayscale on privacy, Vitalik Buterin at Token49", "tag": "Sources"},
     {"icon": "\U0001F9D2", "title": "Origin story: his 13-year-old son knew crypto tokens via Reddit and Twitter in 2020, which led Visser to look into crypto and Michael Saylor", "tag": "Personal"},
     {"icon": "\U0001F4B0", "title": "Guest on the show says no humans will be involved in crypto trading within five years; Visser agrees on execution but says humans will still direct agents", "tag": "Crypto"},
 ]
@@ -202,3 +201,8 @@ GLOSSARY = [
     {"term": "RWA", "def": "Real-world assets such as property or securities represented on a blockchain."},
     {"term": "Sharpe ratio", "def": "Return per unit of volatility, used to judge risk-adjusted performance."},
 ]
+
+REFERENCES = [{'kind': 'show',
+  'name': 'Cheeky Pint with Mark Zuckerberg and Alexandr Wang',
+  'by': 'Jordi Visser',
+  'note': 'Shopping by agents has gone vertical at Stripe.'}]

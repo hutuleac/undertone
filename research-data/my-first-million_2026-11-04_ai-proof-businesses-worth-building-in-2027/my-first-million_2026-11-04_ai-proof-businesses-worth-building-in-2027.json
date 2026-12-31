@@ -261,11 +261,6 @@
    "tag": "Apps"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced: Pieter Levels on AI and moats, Ev Williams' rule (find a universal desire, remove friction), a creator who reverse-engineers app algorithms like Tinder's.",
-   "tag": "Sources"
-  },
-  {
    "icon": "📱",
    "title": "Scale check: Snapchat does about $4B a year, which is why a $1B app nobody has heard of stood out.",
    "tag": "Apps"
@@ -295,6 +290,14 @@
   {
    "term": "DeFi lending",
    "def": "Permissionless protocols that lend against posted crypto collateral and auto-liquidate if it falls."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Ev Williams",
+   "by": "",
+   "note": "Find an old, universal desire and remove friction."
   }
  ]
 }

@@ -196,7 +196,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Global Macro Investor and Real Vision Pro notes; ARC research on AI word output; Scott Bessent's Greenspan-style policy comments; Barry Silbert on Zcash; Jeff Park on real estate; Dan Tapiero (Dantier) and Paul Tudor Jones; the 'buy the dip' cartoon video; Peter Brandt on trading; Gondi lending markets; Invest Like the Best podcast.", "tag": "References"},
     {"icon": "\U0001F6EB", "title": "Dubai's TOKEN2049 was cancelled by the Middle East war; Pal and the host discuss spending too many days traveling; events tour: Singapore, London, Dubai, Miami.", "tag": "Events"},
 ]
 
@@ -207,3 +206,6 @@ GLOSSARY = [
     {"term": "Log-regression channel", "def": "A long-term trend band; deviations of 1-2 standard deviations trigger his buy or sell levels."},
     {"term": "Economic density", "def": "Pal's measure of a chain's developers, applications per user and stablecoin-to-TVL strength."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Invest Like the Best', 'by': '', 'note': "Source of 'what is the kindest thing anyone has done for you?'"},
+ {'kind': 'person', 'name': 'Jeff Park', 'by': 'Raoul Pal', 'note': 'Buy a cheap piece in a great neighbourhood.'}]

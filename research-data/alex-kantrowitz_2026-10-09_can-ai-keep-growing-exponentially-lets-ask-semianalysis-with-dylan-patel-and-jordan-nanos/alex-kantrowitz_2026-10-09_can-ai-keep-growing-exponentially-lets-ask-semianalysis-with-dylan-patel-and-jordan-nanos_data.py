@@ -181,7 +181,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: SemiAnalysis ClusterMax 3.0, 'Nvidia's Backstop Universe' and 'Most Neoclouds Suck at Security' reports; Ilya Sutskever's tweet on neocloud cyber risk.", "tag": "Sources"},
     {"icon": "\U0001F3ED", "title": "Chip design: US R&D headcount flat for 20 years while value at Nvidia and Broadcom exploded; AI-assisted design should improve chips across phones, robots and sensors.", "tag": "Semis"},
     {"icon": "\U0001F30D", "title": "Sovereign AI: countries want to be net token exporters; telecom-style infrastructure view explains why government agencies share neocloud clusters.", "tag": "Policy"},
     {"icon": "\U0001F6E2", "title": "Oracle's New Mexico data center delayed by missing pipelines; Oracle declared force majeure after SemiAnalysis flagged it from April.", "tag": "Energy"},
@@ -193,3 +192,6 @@ GLOSSARY = [
     {"term": "ClusterMax", "def": "SemiAnalysis's rating of GPU clouds on reliability, security, storage, networking and support."},
     {"term": "Offtaker", "def": "A creditworthy buyer committed to take a project's capacity, which lets lenders finance it."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'ClusterMAX 3.0 (SemiAnalysis)', 'by': 'Jordan Nanos', 'note': 'His own ranking of GPU cloud providers.'},
+ {'kind': 'article', 'name': 'Most Neoclouds Suck at Security (SemiAnalysis)', 'by': 'Dylan Patel', 'note': 'Their own article.'}]

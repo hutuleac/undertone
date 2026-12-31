@@ -223,7 +223,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: *Ronin*, *Seven Samurai*, Neal Stephenson, William Gibson, Bulgakov (Pevear & Volokhonsky translation), Men's Journal (2018), Jens Voigt, *7 Powers*, *A Failure of Nerve*, *Influence*, Ron Chernow, *A Mind at Play*, Tim's *Tribe of Mentors*.", "tag": "Sources"},
     {"icon": "\U0001F9E0", "title": "Brain-computer interfaces: Levchin thinks fMRI can't get deep signal through the skull, but newer ultrasound approaches reach inches into the brain. Tim notes focused ultrasound on the nucleus accumbens for addiction.", "tag": "Neurotech"},
     {"icon": "\U0001F310", "title": "Where to find him: levchin.com, sci-fi.vc and affirm.com. He keeps a short project list and builds in public.", "tag": "Links"},
 ]
@@ -237,3 +236,18 @@ GLOSSARY = [
     {"term": "Hammerhead", "def": "Cycling slang for a rider who can't help going hard on every road."},
     {"term": "Homo sovieticus", "def": "Term for the mindset shaped by life under Soviet socialism."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Master and Margarita (Mikhail Bulgakov)',
+  'by': 'Max Levchin',
+  'note': 'The book he gives most; Pevear and Volokhonsky translation.'},
+ {'kind': 'book', 'name': '7 Powers (Hamilton Helmer)', 'by': 'Max Levchin', 'note': 'What makes a business last.'},
+ {'kind': 'book', 'name': 'A Failure of Nerve (Edwin Friedman)', 'by': 'Max Levchin', 'note': 'Leading when your decision is unpopular.'},
+ {'kind': 'book', 'name': 'Influence (Robert Cialdini)', 'by': 'Max Levchin', 'note': 'How people are persuaded.'},
+ {'kind': 'book', 'name': 'Titan (Ron Chernow)', 'by': 'Max Levchin', 'note': "Rockefeller; the most business-like of Chernow's lives."},
+ {'kind': 'book', 'name': 'A Mind at Play (Jimmy Soni, Rob Goodman)', 'by': 'Max Levchin', 'note': 'The life of Claude Shannon.'},
+ {'kind': 'book', 'name': 'Cryptonomicon (Neal Stephenson)', 'by': 'Max Levchin', 'note': 'The team read it while building PayPal.'},
+ {'kind': 'book', 'name': 'Neuromancer (William Gibson)', 'by': 'Max Levchin', 'note': 'New friends handed it to him in America.'},
+ {'kind': 'show', 'name': 'Ronin', 'by': 'Max Levchin', 'note': 'Whenever there is any doubt, there is no doubt.'},
+ {'kind': 'show', 'name': 'Seven Samurai', 'by': 'Max Levchin', 'note': 'Leadership.'},
+ {'kind': 'person', 'name': 'Jens Voigt', 'by': 'Max Levchin', 'note': "'Shut up legs.'"}]

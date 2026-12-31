@@ -193,7 +193,6 @@ RELATIONS = [
 OTHER_NEWS = [
     {"icon": "\U0001F30D", "title": "Europe: Russia-Ukraine sent energy costs soaring, and the continent now faces rearming at hundreds of billions to a trillion euros a year; its ESG-driven retreat from hydrocarbons was \"much more pronounced\" than the US.", "tag": "Geopolitics"},
     {"icon": "\U0001F504", "title": "No energy form has been replaced in 180 years — the world uses more of every kind than ever; Quantum stays all-of-the-above (oil, gas, midstream, wind, solar, storage, building nuclear).", "tag": "Energy"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Alan Armstrong (Williams) at CERAWeek; Ben Graham and David Dodd's value-investing tradition; Tony Robbins.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -204,3 +203,8 @@ GLOSSARY = [
     {"term": "Replacement cost", "def": "What it would cost to build an equivalent asset today."},
     {"term": "Lateral", "def": "The horizontal section of a shale well drilled through the reservoir."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': 'Benjamin Graham and David Dodd',
+  'by': 'Wil VanLoh',
+  'note': 'A professor who followed them led him into investing.'}]

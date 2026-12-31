@@ -452,11 +452,6 @@
    "tag": "Crypto infrastructure"
   },
   {
-   "icon": "📚",
-   "title": "**Sources referenced:** BlackRock's report on AI and digital assets; Raoul Pal's essay on everything becoming a token; Raoul's agent thesis; Pump.fun and FOMO apps; Jack Butcher's X Money art sale; Neuner's Crypto Banter show and Crypto Insider channel; Real Vision's trade-idea platform.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🧠",
    "title": "**Process habit:** Neuner works with ~10 researchers and publishes a daily show telling viewers everything he learned and every portfolio move that day; he says he learned to give opinions without apologising once they are well researched.",
    "tag": "Workflow"
@@ -486,6 +481,14 @@
   {
    "term": "Free float",
    "def": "The share of a security or token that is actually tradable in the market."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "BlackRock's report on AI and digital assets",
+   "by": "",
+   "note": "Agents that pay each other need blockchains."
   }
  ]
 }

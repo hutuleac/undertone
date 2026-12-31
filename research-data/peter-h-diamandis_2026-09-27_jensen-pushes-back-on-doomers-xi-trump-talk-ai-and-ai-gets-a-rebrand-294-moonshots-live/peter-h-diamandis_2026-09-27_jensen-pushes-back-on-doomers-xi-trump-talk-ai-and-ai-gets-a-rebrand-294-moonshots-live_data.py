@@ -196,7 +196,6 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F3AC", "title": "The first Moonshots Live event opened after a night with **William Shatner**. Peter's challenge: leave with one sentence, 'this is what I'm going to build', and say it to three people. Salim credits the Future Vision XPRIZE for 'shifting the world towards positive things'.", "tag": "Events"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Jensen Huang and Mark Zuckerberg interview clips, Geoffrey Hinton, Nick Bostrom (the term 'superintelligence'), Boris Power, Yann LeCun, Sam Rodriques (Edison Scientific / FutureHouse), and Peter and Alex's book *Solve Everything*.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -209,3 +208,12 @@ GLOSSARY = [
     {"term": "Longevity escape velocity", "def": "The point where life-extension gains outpace aging, adding more than a year of life per year."},
     {"term": "Move 37", "def": "AlphaGo's creative, unexpected move against Lee Sedol, shorthand for search-discovered solutions."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Solve Everything (Peter Diamandis, Alex Wissner-Gross)',
+  'by': 'Peter Diamandis',
+  'note': "The hosts' own book."},
+ {'kind': 'article',
+  'name': 'Millennium Problems for Biology (Sam Rodriques)',
+  'by': '',
+  'note': 'Hard problems that a normal lab can check in days.'}]

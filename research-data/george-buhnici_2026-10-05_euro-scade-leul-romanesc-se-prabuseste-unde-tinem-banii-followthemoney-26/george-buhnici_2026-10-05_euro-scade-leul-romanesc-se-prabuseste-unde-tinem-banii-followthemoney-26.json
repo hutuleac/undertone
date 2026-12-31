@@ -357,11 +357,6 @@
    "tag": "AI"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced: Bloomberg (Hormuz export chart), S&P (rating verdict), CFA Romania (2027 forecast), Digi24 (debate), NBC (Rubio comments), Dumitru Bortun interview, Thomas Sowell's Basic Economics, Michael Saylor weekly BTC update, Cryptoviner market update.",
-   "tag": "Sources"
-  },
-  {
    "icon": "⚽",
    "title": "George wore the national-team shirt hoping it marks a bottom for Romania and its football team.",
    "tag": "Culture"
@@ -387,6 +382,14 @@
   {
    "term": "BNR",
    "def": "National Bank of Romania, the central bank defending the leu."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Basic Economics (Thomas Sowell)",
+   "by": "George Buhnici",
+   "note": "The book he keeps going back to."
   }
  ]
 }

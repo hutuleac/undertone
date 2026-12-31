@@ -174,7 +174,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: AlexNet; early chain-of-thought work from Stanford; the OpenClaw creator Peter and the Hermes agent team; open-source projects Linux, Kubernetes, PyTorch, TensorFlow, Torch, Caffe and Theano.", "tag": "Sources"},
     {"icon": "\U0001F4F1", "title": "Jensen made his first post on X in 2026 ('probably the last human on Earth'), announcing something he called important to the industry.", "tag": "Culture"},
 ]
 
@@ -186,3 +185,6 @@ GLOSSARY = [
     {"term": "Physical AI", "def": "AI that understands and acts in the physical world, such as robots and self-driving cars."},
     {"term": "Sim-to-real", "def": "Training robots in simulation, then transferring the skill to the real world with reinforcement learning."},
 ]
+
+REFERENCES = [{'kind': 'study', 'name': 'AlexNet', 'by': 'Jensen Huang', 'note': 'He saw a new way to make software.'},
+ {'kind': 'study', 'name': 'Early chain-of-thought work from Stanford', 'by': 'Jensen Huang', 'note': 'An early sign of reasoning.'}]

@@ -774,6 +774,16 @@ def render_leads(items):
             f'<div class="riskbox" style="--box-accent:#6d4b9c;">{rows}</div></div></section>')
 
 
+def render_other_news(items):
+    if not items:
+        return ""
+    return f"""<section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;">{render_icards(items, with_tag_detail=True)}</div>
+    </section>"""
+
+
 def render_references(items):
     """Optional REFERENCES: [{"kind", "name", "by", "note"}] -- what the speakers cite or recommend."""
     if not items:
@@ -938,11 +948,7 @@ def build_html(data):
       <div{' class="fold-body"' if data.RELATIONS else ''} style="margin-top:16px;">{render_relations(data.RELATIONS)}</div>
     </section>
 
-    <section class="sec">
-      <div class="sec-eye">Beyond the main threads</div>
-      <h2>Other Notable News</h2>
-      <div style="margin-top:16px;">{render_icards(data.OTHER_NEWS, with_tag_detail=True)}</div>
-    </section>
+    {render_other_news(data.OTHER_NEWS)}
 
     {render_leads(leads_for(data.LEADS, META.get("video_url")))}
     {render_references(data.REFERENCES)}

@@ -297,13 +297,7 @@
   }
  ],
  "relations": [],
- "other_news": [
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Goldman Sachs agent charts, Hyperion (sci-fi series), the FLOP yellow paper; he runs the family office Maelstrom.",
-   "tag": "References"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "FLOP",
@@ -320,6 +314,14 @@
   {
    "term": "FDV / float",
    "def": "Fully diluted valuation versus tokens actually circulating; high FDV with low float is the pattern he blames for altcoin collapses."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Hyperion (Dan Simmons)",
+   "by": "Arthur Hayes",
+   "note": "His network's name comes from it."
   }
  ]
 }

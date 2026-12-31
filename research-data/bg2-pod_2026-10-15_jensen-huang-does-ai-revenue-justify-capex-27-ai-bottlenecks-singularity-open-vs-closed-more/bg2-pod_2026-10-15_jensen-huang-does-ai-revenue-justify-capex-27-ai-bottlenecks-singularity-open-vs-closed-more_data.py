@@ -279,7 +279,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F3AE", "title": "Nvidia has shipped **1.67 billion** GPUs since it began as a graphics-chip company for gamers.", "tag": "Nvidia"},
     {"icon": "⏳", "title": "On free time: Keynes (1930) predicted 8x growth and a 15-hour week. He got the growth right and the week wrong because 'work is purpose'. Jensen: AI will bring 'more opportunities', not more leisure.", "tag": "Work"},
     {"icon": "\U0001F441️", "title": "Why AI benefits feel invisible: it is 'soft matter' already inside search, shopping, Netflix, Walmart and FedEx. 'If we shut off the data centers... for a weekend, everybody would notice.'", "tag": "AI adoption"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: SemiAnalysis/Dylan Patel (GW forecasts), Altimeter's Nvidia forecast chart, Dario Amodei's *pacing the frontier*, Bill Gates on new laws, Jensen's Goldman 'first growth value company' remark, and an earlier interview where Ezra asked about a 2-3 year bubble window.", "tag": "Sources"},
     {"icon": "\U0001F52E", "title": "Altimeter's investor day 'in a couple weeks' is themed *entering the singularity*. Elon, Sam Altman and Demis Hassabis are cited as saying we are 'in the foothills'.", "tag": "Events"},
 ]
 
@@ -292,3 +291,5 @@ GLOSSARY = [
     {"term": "Fungibility (compute)", "def": "Ability to redeploy the same infrastructure across workloads, models, customers and regions, which lowers financing risk and TCO."},
     {"term": "Revenue share (Nvidia)", "def": "Nvidia invests in a neocloud, books the hardware sale, and takes a share of its revenue for years in return for offtake and software support."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'Pacing the Frontier (Dario Amodei)', 'by': '', 'note': 'Some readers took it to mean slowing down.'}]

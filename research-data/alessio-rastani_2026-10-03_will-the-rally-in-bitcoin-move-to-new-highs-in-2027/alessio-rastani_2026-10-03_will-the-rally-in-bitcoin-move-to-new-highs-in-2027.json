@@ -215,13 +215,7 @@
   }
  ],
  "relations": [],
- "other_news": [
-  {
-   "icon": "📚",
-   "title": "Sources referenced: trader Manuel Blay's Dow theory model and Gustave Le Bon's *The Crowd*.",
-   "tag": "Sources"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "Dow theory",
@@ -246,6 +240,20 @@
   {
    "term": "Double bottom",
    "def": "Two lows at roughly the same level, read as a potential reversal."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Crowd (Gustave Le Bon)",
+   "by": "Alessio Rastani",
+   "note": "What the crowd thinks is often a good contrarian signal."
+  },
+  {
+   "kind": "person",
+   "name": "Manuel Blay",
+   "by": "Alessio Rastani",
+   "note": "Reads Bitcoin through Dow theory."
   }
  ]
 }

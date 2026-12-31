@@ -269,7 +269,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F4AD", "title": "Jon Stewart devoted an episode to AI with an Anthropic whistleblower; the panel plans a segment on it.", "tag": "Culture"},
     {"icon": "\U0001F9EC", "title": "Hair regrowth and skin regrowth are among the effects Peter saw in Sinclair-lab mice.", "tag": "Longevity"},
     {"icon": "\U0001F3B5", "title": "The outro video \"Tomorrow Comes Alive\" by CJ Truhart from the Moonshots Live event; teen AI workshop at YXO World in Austin on the 24th.", "tag": "Community"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Politico (Altman), Axios (Bessent, Larry Fink), Nature Medicine, Futures column in Nature (Vernor Vinge), Charlie Stross's story Antibodies, Greg Bear, Onco.cc, Artificial Analysis, Epoch AI, the World Bank report.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -282,3 +281,9 @@ GLOSSARY = [
     {"term": "P(doom) / P(fab)", "def": "The probability of AI catastrophe, and its optimistic counterpart for abundance."},
     {"term": "Kyoto vision", "def": "The US-led statement of 17 nations on superintelligence-powered science."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Antibodies (Charles Stross)',
+  'by': 'Alex Wissner-Gross',
+  'note': 'Short story: what if hard problems suddenly became easy?'},
+ {'kind': 'person', 'name': 'Greg Bear', 'by': 'Emad Mostaque', 'note': 'Novels about a world that bans intelligence.'}]

@@ -565,11 +565,6 @@
    "tag": "Life"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced: Dario's essay and CBS interview, Elon at the All-In Summit, Fortune/Reuters/NYT on OpenAI, Anthropic's threat report, Steve Jurvetson on X, the Wall Street Journal, Andon Labs, MIT's AI report, Vala Afshar's PISA chart, Neil Postman, Yann LeCun, Walter Isaacson (as a future biographer), Vernor Vinge's *Fast Times at Fairmont High*.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🎬",
    "title": "Moonshots Live: Star Trek Hollywood premiere Sept 24 with ~25 cast members incl. William Shatner, main event Sept 25.",
    "tag": "Events"
@@ -615,6 +610,20 @@
   {
    "term": "pFab",
    "def": "Salim's 'probability of fabulousness', the counterweight to pDoom."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Amusing Ourselves to Death (Neil Postman)",
+   "by": "",
+   "note": "A wonderful read on how public debate declined."
+  },
+  {
+   "kind": "book",
+   "name": "Fast Times at Fairmont High (Vernor Vinge)",
+   "by": "Alex Wissner-Gross",
+   "note": "A picture of what school could become."
   }
  ]
 }

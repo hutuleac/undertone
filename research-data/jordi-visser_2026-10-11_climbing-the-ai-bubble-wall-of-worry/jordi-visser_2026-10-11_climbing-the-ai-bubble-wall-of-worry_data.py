@@ -246,7 +246,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F6F0", "title": "SpaceX makes a big play to become a wireless carrier (\"You don't hear the bears on that anymore\"); tech companies racing to put AI data centers in space.", "tag": "Space"},
     {"icon": "⚛", "title": "Google and Constellation announced a big nuclear capacity agreement.", "tag": "Energy"},
     {"icon": "\U0001F393", "title": "Recommends Singularity University's executive program (where Moonshots and Peter Diamandis come from); notes Michael Saylor and Diamandis were MIT roommates and fraternity brothers.", "tag": "Education"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Ray Dalio, The Economist, Jason Furman, Henry McVey (KKR), Aaron Levie, Instinct AI, Cloudflare, Paul Graham, Warren Pies, Citrini Research, IMF, Vitalik Buterin, Stripe's annual letter, the Pomp podcast, Ray Kurzweil, Andrej Karpathy on Dwarkesh.", "tag": "Sources"},
     {"icon": "\U0001F399", "title": "Plans to speak at bigger conferences next year despite being an introvert; crypto video (Monday) and two more videos coming for subscribers.", "tag": "Channel"},
 ]
 
@@ -259,3 +258,5 @@ GLOSSARY = [
     {"term": "Tokenization", "def": "Representing stocks and other assets as on-chain tokens that can trade 24/7."},
     {"term": "Zombie companies", "def": "Firms whose survival depends on cheap refinancing, exposed when rates rise."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Dwarkesh Podcast with Andrej Karpathy', 'by': 'Jordi Visser', 'note': 'How wrong the timing on agents was.'}]

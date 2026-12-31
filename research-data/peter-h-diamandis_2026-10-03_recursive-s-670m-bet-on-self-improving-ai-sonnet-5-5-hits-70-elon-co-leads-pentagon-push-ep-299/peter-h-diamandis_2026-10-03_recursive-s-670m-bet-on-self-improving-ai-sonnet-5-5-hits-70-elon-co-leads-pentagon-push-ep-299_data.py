@@ -302,7 +302,6 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F4E1", "title": "SpaceX launched the next ISS crew batch and Google's TPUs into orbit for Project Suncatcher; Google shipped Gemini 4 Argon, Anthropic Sonnet 5.5, OpenAI GPT 6.1, and frontier intelligence got about 3x cheaper in 7 days.", "tag": "Weekly numbers"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: MIT Technology Review (Brain It), CNBC (Ro Khanna), Common Dreams poll, Rich Sutton's *bitter lesson*, Pessimists Archive, humanprogress.org, Jason Weston's self-improvement paper.", "tag": "Sources"},
     {"icon": "\U0001F4B8", "title": "Socher: agents that buy on Amazon without being on the platform get shut off, and a $20M deepfake-executive Zoom wire shows verification gaps.", "tag": "Agents"},
     {"icon": "\U0001F52C", "title": "Socher's Stanford friends and the HAI lab coined 'foundation model'; Erik Brynjolfsson is poaching MIT talent to Stanford.", "tag": "Science"},
 ]
@@ -318,3 +317,17 @@ GLOSSARY = [
     {"term": "Reward hacking", "def": "A model satisfying the literal reward while missing the intended goal."},
     {"term": "Jevons paradox", "def": "Cheaper use of a resource raises total consumption; the panel applies it to micro-decisions and software."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'The Bitter Lesson (Rich Sutton)',
+  'by': 'Richard Socher',
+  'note': 'More data and computing beat clever tricks.'},
+ {'kind': 'tool',
+  'name': 'Pessimists Archive',
+  'by': 'Richard Socher',
+  'note': 'Old fears about new technology; back to the printing press.'},
+ {'kind': 'tool', 'name': 'humanprogress.org', 'by': 'Richard Socher', 'note': 'Data on how life gets better.'},
+ {'kind': 'study',
+  'name': "Jason Weston's paper on self-improving AI",
+  'by': 'Richard Socher',
+  'note': 'The parts of itself an AI could improve.'}]

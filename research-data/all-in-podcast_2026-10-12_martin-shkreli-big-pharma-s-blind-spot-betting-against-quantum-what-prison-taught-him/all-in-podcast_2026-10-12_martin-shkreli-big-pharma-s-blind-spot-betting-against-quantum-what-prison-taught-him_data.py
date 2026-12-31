@@ -180,7 +180,6 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F4BF", "title": "Shkreli on the one-copy Wu-Tang Clan album he bought: 'It's not a good record.'", "tag": "Culture"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Peter Shor's algorithm, Scott Aaronson, the CLRS algorithms textbook, Microsoft's AOC paper, Nick Bostrom's *Superintelligence*, Sam Altman on a rival podcast, Alexandr Wang, Jensen Huang on venture flows.", "tag": "Sources"},
     {"icon": "\U0001F680", "title": "Hosts asked about **Elon's** proposal of competitor peer review as a middle ground on AI safety; Shkreli answered with the EA critique instead.", "tag": "AI policy"},
 ]
 
@@ -194,3 +193,9 @@ GLOSSARY = [
     {"term": "e/acc", "def": "Effective accelerationism — move-fast counter-movement to effective altruism's AI-safety focus."},
     {"term": "Tiger cub", "def": "Hedge fund founded by an alum of Julian Robertson's Tiger Management."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Superintelligence (Nick Bostrom)', 'by': 'Martin Shkreli', 'note': 'He blames it for scaring Elon Musk.'},
+ {'kind': 'book',
+  'name': 'Introduction to Algorithms (CLRS)',
+  'by': 'Martin Shkreli',
+  'note': 'He used its sorting problems to test quantum claims.'}]

@@ -201,7 +201,6 @@ OTHER_NEWS = [
     {"icon": "⚠", "tag": "AI safety", "title": "Asked about superintelligence wiping out humanity, he says doomers could be right without action and labs and governments barely coordinate; his bigger fear is a bad actor using pre-ASI tools for mass destruction."},
     {"icon": "\U0001F49B", "tag": "Life", "title": "Most billionaires aren't happy; the sweet spot is financial independence, then put on the brakes. He gives most profits to his foundation (elder care, pediatric care, animal welfare) and plans to back Beast Philanthropy's push against child labor after a Ghana cacao trip with MrBeast."},
     {"icon": "\U0001F3AC", "tag": "Ventures", "title": "Sold Collect-a-Con, the largest Pokemon convention, to Ari Emanuel; opening an Austin studio to build a woman creator's podcast; a non-investing Dumb Money spin-off is coming. Advice to the young: authentic relationships and creating content scale trust."},
-    {"icon": "\U0001F4DA", "tag": "Sources", "title": "Sources referenced: Nassim Taleb's The Black Swan, Jack Schwager's Unknown Market Wizards, his own book Laughing at Wall Street (2010), Covestor, Business Insider, Google Trends, earnings-call transcripts."},
 ]
 
 GLOSSARY = [
@@ -211,3 +210,11 @@ GLOSSARY = [
     {"term": "Strike price", "def": "The price at which an option lets you buy or sell the stock."},
     {"term": "ADR", "def": "US-listed certificate representing shares of a foreign company."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Black Swan (Nassim Taleb)',
+  'by': 'Chris Camillo',
+  'note': 'People refuse to accept the unusual until they see it.'},
+ {'kind': 'book', 'name': 'Unknown Market Wizards (Jack Schwager)', 'by': 'Chris Camillo', 'note': 'He is one of the investors in it.'},
+ {'kind': 'book', 'name': 'Laughing at Wall Street (Chris Camillo)', 'by': 'Chris Camillo', 'note': 'His own story of learning to invest.'},
+ {'kind': 'tool', 'name': 'Google Trends', 'by': 'Chris Camillo', 'note': 'See rising demand before the results come out.'}]

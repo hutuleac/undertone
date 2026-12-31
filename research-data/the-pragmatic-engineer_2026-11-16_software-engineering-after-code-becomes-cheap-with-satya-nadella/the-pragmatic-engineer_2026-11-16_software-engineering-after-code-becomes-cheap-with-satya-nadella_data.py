@@ -162,7 +162,7 @@ RELATIONS = [
 OTHER_NEWS = [
     {"icon": "\U0001F4BB", "title": "Open-source turn after 2014: VS Code, the GitHub acquisition, TypeScript and SQL Server on Linux. Nadella says that by true accounting Microsoft would rank at or near the top of open-source contributors, while some big beneficiaries \"have hardly contributed\".", "tag": "Open source"},
     {"icon": "\U0001F465", "title": "VS Code taught \"building in the open\": Erich Gamma and Amanda Silver's team took daily direction from community feedback instead of from a vice president.", "tag": "Product"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Diego's decision-engine work, the GitHub Copilot and Cowork team blogs, and Hayek on pricing and distributed knowledge. GitHub Universe: Nadella met the first graduating class that never used an IDE before Copilot.", "tag": "Sources"},
+    {"icon": "\U0001F4DA", "title": "At GitHub Universe, Nadella met the first graduating class that never used an IDE before Copilot.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -173,3 +173,5 @@ GLOSSARY = [
     {"term": "Unmetered intelligence", "def": "Local inference on your own hardware, used without per-token billing."},
     {"term": "Brownfield", "def": "Existing systems with legacy builds and CI/CD, as opposed to new greenfield projects."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Friedrich Hayek', 'by': 'Satya Nadella', 'note': 'Knowledge is spread out, so there should be many models.'}]

@@ -179,7 +179,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Bob Elliott (macro charts show no AI inflection); Chris Martenson ('I-shaped economy'); an extensive study that AI adopters grow headcount faster.", "tag": "Sources"},
     {"icon": "\U0001F91D", "title": "Alden's firm convenes portfolio founders to share AI-implementation frictions; consulting firms at risk of AI disruption are pivoting to sell AI implementation.", "tag": "AI adoption"},
 ]
 
@@ -189,3 +188,5 @@ GLOSSARY = [
     {"term": "Open-weight models", "def": "AI models with publicly downloadable weights that can pressure the pricing of closed frontier labs."},
     {"term": "Equal-weight S&P 500", "def": "Index giving each constituent the same weight, tilting toward mid-caps and away from concentration."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Chris Martenson', 'by': '', 'note': "The 'I-shaped economy'."}]

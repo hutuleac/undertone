@@ -420,11 +420,6 @@
    "tag": "Culture"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced: Saifedean Ammous's The Bitcoin Standard, Mark Yusko, Howard Marks, Julian Robertson, Fred Wilson, Chris Camillo, Rick Edelman, Sam Callahan and Lyn Alden.",
-   "tag": "Sources"
-  },
-  {
    "icon": "⌚",
    "title": "Best advice: invest your portfolio like it's your children's; you're only taking care of it for the next generation.",
    "tag": "Mindset"
@@ -450,6 +445,20 @@
   {
    "term": "VWAP",
    "def": "Volume-weighted average price execution, used by banks to buy large blocks without moving the price."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Bitcoin Standard (Saifedean Ammous)",
+   "by": "Anthony Pompliano",
+   "note": "The one that stood out when he was learning."
+  },
+  {
+   "kind": "person",
+   "name": "Mark Yusko",
+   "by": "Anthony Pompliano",
+   "note": "Introduced him to the great investors."
   }
  ]
 }

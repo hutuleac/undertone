@@ -153,7 +153,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4C8", "title": "Sources referenced: ARK's own Big Ideas 2026 report and Waymo's safety disclosures; no outside publications named.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -162,3 +161,8 @@ GLOSSARY = [
     {"term": "FAA Part 135", "def": "The certification that allows airline-like commercial drone operations."},
     {"term": "Star Mind", "def": "SpaceX's rebranded name for its orbital AI data center satellites."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Big Ideas 2026 (ARK Invest)',
+  'by': 'Tasha Keeney',
+  'note': "ARK's own yearly report; this episode updates it."}]

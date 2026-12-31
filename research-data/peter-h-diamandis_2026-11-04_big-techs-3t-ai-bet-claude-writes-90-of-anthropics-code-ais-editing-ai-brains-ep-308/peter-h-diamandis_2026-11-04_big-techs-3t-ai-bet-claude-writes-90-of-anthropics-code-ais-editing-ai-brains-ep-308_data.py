@@ -232,7 +232,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F9ED", "title": "AMA: Salim says 79% of corporate workers feel no connection to their work — purpose ≠ employment; Dave: AI will unlock human self-improvement via daily planning; Alex: a second renaissance rediscovering the post-WWII era after Tyler Cowen's great stagnation.", "tag": "Society"},
     {"icon": "\U0001F916", "title": "Robots: Alex expects humanoid supply to overwhelm demand until new uses (robots building data centers) clear it, like Starship upmass needing orbital data centers; Peter: go to trade school — the singularity needs electricians and plumbers.", "tag": "Robotics"},
     {"icon": "\U0001F4E2", "title": "Dave on Elon's \"contaminated by empathy\": US decisions skew to media outliers (a Learjet crash) while China lets statisticians decide — why it has abundant energy and Europe doesn't.", "tag": "Culture"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Wall Street Journal, Financial Times, SemiAnalysis/Dylan Patel, Anthropic's S-1, MIT CSAIL, Kevin Kelly, Neal Stephenson's Diamond Age.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -245,3 +244,6 @@ GLOSSARY = [
     {"term": "CPT symmetry", "def": "Charge-parity-time symmetry; antimatter measurements test it."},
     {"term": "MTP", "def": "Massive transformative purpose — a cause to point intelligence at."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Diamond Age (Neal Stephenson)', 'by': '', 'note': 'Many ways to live with technology, side by side.'},
+ {'kind': 'person', 'name': 'Kevin Kelly', 'by': '', 'note': 'The next 10,000 business plans add AI to something.'}]

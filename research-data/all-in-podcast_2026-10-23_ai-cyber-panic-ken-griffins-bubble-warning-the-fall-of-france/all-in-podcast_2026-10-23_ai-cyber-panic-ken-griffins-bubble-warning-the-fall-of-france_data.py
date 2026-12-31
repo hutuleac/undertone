@@ -251,7 +251,6 @@ RELATIONS = [
 OTHER_NEWS = [
     {"icon": "\U0001F5F3", "title": "Bernie Sanders tweets 'stop AI now'; Nikesh says the field's godfathers over-indexed on the dark side and the narrative needs to shift, while Jason calls AI fear a gift to populists on the left and right.", "tag": "Politics"},
     {"icon": "\U0001F399", "title": "Chamath calls press secretary **Karoline Leavitt** 'an absolute goat' and tells Jason he'd be a great press secretary without his 'stupid ideas'.", "tag": "Politics"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Ramp (unpublished chart), RAND public-spending chart, New York Times, Wall Street Journal, Polymarket, Alex Karp on CNBC, Rob Henderson's 'luxury beliefs', Jason's tweet on how Trump could save his second term.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -262,3 +261,5 @@ GLOSSARY = [
     {"term": "Obliterated model", "def": "A model with its safety guardrails removed, sold for red-team testing."},
     {"term": "Luxury beliefs", "def": "Rob Henderson's term for positions that bring status to the people holding them while the costs land on others."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Rob Henderson', 'by': '', 'note': "Coined 'luxury beliefs'."}]

@@ -252,7 +252,6 @@ OTHER_NEWS = [
     {"icon": "⚡", "title": "Dave says AMD now has **50,000 tokens per second** inference live, vs ~50 tokens/s typical today.", "tag": "AI chips"},
     {"icon": "\U0001F4BC", "title": "Salim reports one company in his program saving close to $50,000 a month within six weeks of applying AI.", "tag": "AI adoption"},
     {"icon": "\U0001F9EA", "title": "AMA: Alex calls Eric Weinstein's geometric unity unfalsifiable; says post-training on purified data works like zone melting, so slop-in/slop-out fears miss; credits Anthropic with partnering with mathematicians rather than OpenAI's \"slop drop\". Peter tracks BCI efforts including Merge Labs and Neuralink.", "tag": "AMA"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Financial Times, Barclays, Dan Ives, Polymarket, Nature, Stewart Brand's pace layers, *Accelerando*, Orwell's *Politics and the English Language*, Andrew Cote, Jeff Booth.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -264,3 +263,10 @@ GLOSSARY = [
     {"term": "NVL72", "def": "Nvidia's 72-GPU rack-scale system, which Dave calls the minimum efficient unit for frontier inference (~$5M)."},
     {"term": "Direct-to-cell", "def": "Satellites that connect straight to ordinary phones, bypassing ground towers."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Accelerando (Charles Stross)', 'by': '', 'note': 'Agents that make copies of themselves.'},
+ {'kind': 'article',
+  'name': 'Politics and the English Language (George Orwell)',
+  'by': 'Alex Wissner-Gross',
+  'note': 'Everyone should read it, he says.'},
+ {'kind': 'person', 'name': 'Stewart Brand', 'by': 'Salim Ismail', 'note': 'Pace layers: governments move slower than technology.'}]

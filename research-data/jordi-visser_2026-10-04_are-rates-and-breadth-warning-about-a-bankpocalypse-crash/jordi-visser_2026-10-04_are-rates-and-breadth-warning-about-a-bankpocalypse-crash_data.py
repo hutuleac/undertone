@@ -202,7 +202,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Howard Marks, Torsten Slok, Tom Lee, The Compound and Friends, ChartKidMatt, a16z, Goldman Sachs, No Priors (May 2023), Larry Fink framing, SF Fed, Chris Perkins, Pomp.", "tag": "Sources"},
     {"icon": "\U0001F6A2", "title": "A ship hacking off the Texas coast reported today; he says everything is under attack and agent swarms will bring more hacks.", "tag": "Cyber"},
     {"icon": "\U0001F9D1‍\U0001F393", "title": "His 21-year-old son, a finance major, works AI-natively in an internship after a one-week Python bootcamp; he urges parents to get kids using AI.", "tag": "Careers"},
     {"icon": "\U0001F3DB", "title": "Treasury buyback (~$6B) and Fed signals (Williams: no urgency) cited as part of the rates backdrop.", "tag": "Macro"},
@@ -214,3 +213,10 @@ GLOSSARY = [
     {"term": "T+1", "def": "Trade settlement one business day after the trade, down from T+2."},
     {"term": "Mag billion", "def": "His label for a tokenized economy with vastly more growth companies than the Mag 7."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'The Compound and Friends', 'by': 'Jordi Visser', 'note': 'He listens to them a lot.'},
+ {'kind': 'show',
+  'name': 'No Priors with Illia Polosukhin (2023)',
+  'by': 'Jordi Visser',
+  'note': 'Why agents need a way to pay each other.'},
+ {'kind': 'person', 'name': 'Howard Marks', 'by': 'Jordi Visser', 'note': 'Great investments begin in discomfort.'}]

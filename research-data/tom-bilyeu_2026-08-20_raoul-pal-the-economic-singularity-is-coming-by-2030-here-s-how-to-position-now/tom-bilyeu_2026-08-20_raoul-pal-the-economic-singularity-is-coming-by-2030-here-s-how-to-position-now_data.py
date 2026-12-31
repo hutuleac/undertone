@@ -207,7 +207,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F3A4", "title": "Sources referenced this episode: Tom Marlo and Luke Gromen are named as the origin of the 'dollar loses reserve-currency status' thesis Raoul spends significant time rebutting; an unnamed Stripe co-founder is paraphrased describing a future where AI agents transact directly; Elon Musk's interview with The Economist is cited as an earlier public airing of the 'economic singularity' concept.", "tag": "Sources cited"},
     {"icon": "\U0001F399", "title": "Raoul says he's never written a line of code but built roughly 20 tools/products himself (including a 15-indicator research dashboard) using Claude Code; he dictates via WhisperFlow instead of typing and runs six parallel Claude sessions as an orchestrator across different tasks.", "tag": "Workflow note"},
     {"icon": "\U0001F916", "title": "Raoul is launching a free AI trained on his own voice and content within a couple of weeks at realvision.ai — covers his economic theses plus personal topics like wine, travel, and music.", "tag": "Product launch"},
 ]
@@ -220,3 +219,5 @@ GLOSSARY = [
     {"term": "Reed's Law", "def": "A proposed law stating network value scales even faster than Metcalfe's Law (which already scales with the square of connected users) — described here as a 'double exponential' behind AI adoption curves."},
     {"term": "K-shaped economy", "def": "A recovery or growth pattern where different segments of the population or economy diverge sharply — one group's fortunes rising while another's decline — rather than moving together."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': "The Economist's interview with Elon Musk", 'by': 'Raoul Pal', 'note': 'On the economic singularity.'}]

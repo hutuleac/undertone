@@ -160,7 +160,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4E1", "title": "Sources referenced: Axios reporting (cited 17 times in the attorneys general suit), Dario Amodei's pacing essay and 60 Minutes interview, a Time cover story on Dario.", "tag": "Sources"},
     {"icon": "\U0001F9E0", "title": "Silent speech: Khosla Ventures invested in a thought-to-text approach, and OpenAI's SkyDive was named as another example.", "tag": "Neurotech"},
     {"icon": "\U0001F6E1", "title": "Demo attacks mentioned: lip-reading video, typed codes on phones, passwords from eye reflections; sources say a pause in new models would be fine.", "tag": "Security"},
     {"icon": "\U0001F3E0", "title": "Pompliano rates the Matic home cleaning robot, which keeps its floor map on-device, as his best consumer tech buy since Eight Sleep.", "tag": "Consumer tech"},
@@ -172,3 +171,8 @@ GLOSSARY = [
     {"term": "Pacing the frontier", "def": "Dario Amodei's idea of a lab slowing its frontier development, which critics say is not real while R&D continues."},
     {"term": "Token maxing", "def": "Spending as many AI tokens as possible, often on discounted or grey-market access."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': "Dario Amodei's essay on pacing AI",
+  'by': 'Madison Mills',
+  'note': 'Experts tell her that pacing does not mean slowing down.'}]

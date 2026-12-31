@@ -394,11 +394,6 @@
    "tag": "Culture"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced: Peter Shor's algorithm, Scott Aaronson, the CLRS algorithms textbook, Microsoft's AOC paper, Nick Bostrom's *Superintelligence*, Sam Altman on a rival podcast, Alexandr Wang, Jensen Huang on venture flows.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🚀",
    "title": "Hosts asked about **Elon's** proposal of competitor peer review as a middle ground on AI safety; Shkreli answered with the EA critique instead.",
    "tag": "AI policy"
@@ -436,6 +431,20 @@
   {
    "term": "Tiger cub",
    "def": "Hedge fund founded by an alum of Julian Robertson's Tiger Management."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Superintelligence (Nick Bostrom)",
+   "by": "Martin Shkreli",
+   "note": "He blames it for scaring Elon Musk."
+  },
+  {
+   "kind": "book",
+   "name": "Introduction to Algorithms (CLRS)",
+   "by": "Martin Shkreli",
+   "note": "He used its sorting problems to test quantum claims."
   }
  ]
 }

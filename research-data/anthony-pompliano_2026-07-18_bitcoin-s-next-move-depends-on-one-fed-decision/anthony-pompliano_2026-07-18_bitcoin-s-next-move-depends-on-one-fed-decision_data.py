@@ -169,7 +169,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F399", "title": "Sources referenced this episode: Brad Gerstner's appearance on the All-In podcast anchors Jordi Visser's TAM and enterprise-adoption argument throughout; Demis Hassabis's essay on AGI (forecasting it since 2010) is cited as the most credible AGI-timing signal he tracks.", "tag": "Sources cited"},
     {"icon": "\U0001F3A4", "title": "Anthony Pompliano ran street interviews at a Jay-Z concert asking attendees why prices feel so expensive — used to argue that what people call 'inflation' is mostly a cumulative five-to-six-year price increase, not the current inflation rate.", "tag": "Field reporting"},
 ]
 
@@ -180,3 +179,9 @@ GLOSSARY = [
     {"term": "Debasement trade", "def": "Positioning in assets (Bitcoin, gold, equities) expected to rise in nominal terms as currency purchasing power falls due to deficit spending and money printing."},
     {"term": "Cultural weights", "def": "Visser's term for default values or worldview baked into a model's training data (e.g. capitalist vs. socialist framing) that could surface unpredictably in a model's responses, distinct from its raw intelligence or benchmark performance."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': "Demis Hassabis's essay on AGI",
+  'by': 'Jordi Visser',
+  'note': 'The voice he finds most level-headed on timing.'},
+ {'kind': 'show', 'name': 'All-In with Brad Gerstner', 'by': 'Jordi Visser', 'note': 'AI as the largest market ever.'}]

@@ -301,11 +301,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: *The Economist* (AI jobs roundup), David Autor (MIT, occupation history), MIT economists' agent time-horizon study, the *New York Times* (earthquake alerts), Demis Hassabis at Google I/O ('foothills of AGI').",
-   "tag": "Sources"
-  },
-  {
    "icon": "🧠",
    "title": "On cheaper intelligence: human creativity, ingenuity and entrepreneurship gain value; the definition of intelligence keeps moving, as mental arithmetic did after calculators.",
    "tag": "Culture"
@@ -340,6 +335,14 @@
   {
    "term": "Missed use",
    "def": "The risk of not deploying AI where it could close gaps in health or education access."
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "David Autor",
+   "by": "James Manyika",
+   "note": "Most of today's jobs did not exist in the 1950s."
   }
  ]
 }

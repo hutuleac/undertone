@@ -183,7 +183,6 @@ HOT_TAKES = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F3A4", "title": "Sources referenced this episode: the All-In podcast (David Sacks on Kimi K3 and compute economics); Sam Altman's interview on Invest Like the Best; a widely-shared (1M+ views) contrarian X post from Dwarkesh on compute pricing power; investor Gavin Baker's public commentary on hyperscaler credit spreads; Ezra Klein's interview with former Australian PM Kevin Rudd on China's AI strategy.", "tag": "Sources cited"},
     {"icon": "\U0001F510", "title": "Rising cyber-incident activity flagged, including hacks affecting OpenAI, Hugging Face, and reportedly Claude — Visser says this is worth monitoring as AI infrastructure becomes a bigger attack surface.", "tag": "Cybersecurity"},
 ]
 
@@ -193,3 +192,6 @@ GLOSSARY = [
     {"term": "CCC / option-adjusted spread", "def": "The extra yield investors demand to hold the riskiest tier of high-yield (junk) bonds versus safer benchmarks; a widening or diverging spread here relative to broader high-yield debt is often an early credit-stress signal."},
     {"term": "Terminal value", "def": "The estimated value of a company's cash flows far into the future; Visser argues AI's pace of disruption makes this unknowable for many code-based businesses, which by itself compresses valuation multiples independent of near-term earnings."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Invest Like the Best with Sam Altman', 'by': 'Jordi Visser', 'note': "One of Altman's better interviews."},
+ {'kind': 'show', 'name': 'Ezra Klein with Kevin Rudd', 'by': 'Jordi Visser', 'note': 'Why China may give its AI away.'}]

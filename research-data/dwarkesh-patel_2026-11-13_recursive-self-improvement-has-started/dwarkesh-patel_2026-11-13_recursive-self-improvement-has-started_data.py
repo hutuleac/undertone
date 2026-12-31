@@ -153,7 +153,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: METR, OpenAI and Anthropic uplift posts, Toby Ord's essay, Chris Olah, Sholto Douglas, 3Blue1Brown's compression video, the GPT-4 paper, and a DeepSeek RL paper.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -163,3 +162,9 @@ GLOSSARY = [
     {"term": "Sample efficiency", "def": "How much data a model needs to learn a capability; the flip side of online learning."},
     {"term": "muP", "def": "A parameterization that lets small models predict optimal hyperparameters for a 100x larger run."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': "Toby Ord's essay on AI and mathematics",
+  'by': 'Dwarkesh Patel',
+  'note': 'AI proves things but rarely asks the deep questions.'},
+ {'kind': 'show', 'name': '3Blue1Brown on compression and intelligence', 'by': 'Dwarkesh Patel', 'note': 'Highly recommended.'}]

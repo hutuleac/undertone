@@ -212,7 +212,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Leopold Aschenbrenner's *Situational Awareness* (165 pages; page 71 / figure 70), Brad Gerstner's All-In Summit deck, Andrew Yang on CNBC, Druckenmiller, Peter Thiel, Michael Saylor (\"Bitcoin finds you\"), Marc Andreessen's 2014 Bitcoin essay (cited in Jordi's ghost-rails paper), Signull on X, the Matt Shumer and Citrini articles.", "tag": "Sources"},
     {"icon": "\U0001F4B3", "title": "Instinct AI will get a programmable wallet capped at ~$100 — refill it like a Dunkin' card and let the agent handle DoorDash, Uber or Amazon orders.", "tag": "AI"},
     {"icon": "\U0001F4F0", "title": "Jordi's crypto research: weekly Sunday video in the same slide format, 10 verticals, starting with \"why now\"; at ai22vresearch.com (visser-labs.com redirects).", "tag": "Research"},
     {"icon": "\U0001F382", "title": "Pomp's breakfast alpha: to win the who-pays fight, tell the server it's the other person's birthday.", "tag": "Life"},
@@ -227,3 +226,8 @@ GLOSSARY = [
     {"term": "SPY perp", "def": "A perpetual-futures contract tracking the S&P 500 ETF, tradable 24/7 on crypto venues like Coinbase."},
     {"term": "Tokenization", "def": "Turning real assets (e.g., a house) into programmable tokens usable as short-term collateral."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Situational Awareness (Leopold Aschenbrenner)',
+  'by': 'Jordi Visser',
+  'note': 'He sends everyone to the chart on page 71.'}]

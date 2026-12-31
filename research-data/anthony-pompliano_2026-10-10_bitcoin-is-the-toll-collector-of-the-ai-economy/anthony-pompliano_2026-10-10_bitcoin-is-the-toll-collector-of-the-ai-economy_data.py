@@ -175,7 +175,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Bloomberg piece on Visser's bank call; Torsten Slok's agentic bank run article; Paul Graham on Amazon and agents; Elon Musk on Grok routing; a Wall Street Journal piece on AI budgeting; Citrini, BlackRock and Bloomberg crypto-and-Wall-Street research; Ray Dalio's bond-yield comment; Situational Awareness (page 71 chart); Pompliano's new book of letters.", "tag": "References"},
 ]
 
 GLOSSARY = [
@@ -184,3 +183,12 @@ GLOSSARY = [
     {"term": "Fat protocol thesis", "def": "2017 crypto idea that most value accrues to the base protocol layer; used here as the analog for model labs."},
     {"term": "Token maxing", "def": "Companies throwing unconstrained spend at AI tokens, now giving way to efficiency."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Torsten Slok on agents and bank runs',
+  'by': 'Jordi Visser',
+  'note': 'A related angle on money leaving banks.'},
+ {'kind': 'article',
+  'name': 'Situational Awareness (Leopold Aschenbrenner)',
+  'by': 'Jordi Visser',
+  'note': 'Page 71 again: expect more chaos next year.'}]

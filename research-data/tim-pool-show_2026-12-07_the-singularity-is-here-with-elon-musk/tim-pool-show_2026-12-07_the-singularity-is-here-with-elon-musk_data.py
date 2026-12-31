@@ -174,7 +174,6 @@ OTHER_NEWS = [
     {"icon": "\u2022", "title": "Musk on Tesla's IPO: market cap was about $1.5B, now roughly 1,000x higher. Pool says he bought Tesla when it fell during the Twitter purchase.", "tag": "Markets"},
     {"icon": "\u2022", "title": "Musk says Lewis Hamilton is wrong that people are starving in America; the problem is excess, low-quality calories.", "tag": "Culture"},
     {"icon": "\u2022", "title": "Musk endorses Taco Bell's breakfast Crunchwrap and says McDonald's quality improved after In-N-Out pressure.", "tag": "Food"},
-    {"icon": "\u2022", "title": "Sources referenced: an a16z report on user-seconds, Colin Wright's political-spectrum cartoon, the political-compass test, Bloomberg/Forbes wealth figures.", "tag": "Cited sources"},
     {"icon": "\u2022", "title": "The transcript ends mid-sentence in the sign-off.", "tag": "Note"},
 ]
 
@@ -184,3 +183,5 @@ GLOSSARY = [
     {"term": "PAM", "def": "The payment accounts master system, the biggest of the open-loop payment computers DOGE found."},
     {"term": "Akiya", "def": "Abandoned homes in Japan's emptying villages."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': "Colin Wright's political cartoon", 'by': '', 'note': 'The left moved while he stood still.'}]

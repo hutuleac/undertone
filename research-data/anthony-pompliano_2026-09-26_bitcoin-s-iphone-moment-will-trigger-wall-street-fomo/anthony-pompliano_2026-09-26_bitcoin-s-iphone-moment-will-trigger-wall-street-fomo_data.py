@@ -194,7 +194,6 @@ RELATIONS = [
 OTHER_NEWS = [
     {"icon": "\U0001F4CB", "title": "Jordi's Washington talk (15 minutes, a same-day train trip) argued 'long speed, short friction' to politicians; he cited the Clarity Act's idea-to-rejection timeline against Anthropic's revenue jump.", "tag": "Policy"},
     {"icon": "\U0001F4E4", "title": "Jordi's tokenization paper is on his Substack; his 22V Research launched token coverage this week (weekly vertical deep dives). Michael Saylor's line 'you don't find Bitcoin, Bitcoin finds you' is applied to AI.", "tag": "Research"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Situational Awareness (page 71), Dwarkesh's interview with Noam Brown, BlackRock's AI-and-crypto paper, Peter Lynch's book, The Code Breaker, Google Trends, Michael Saylor, and X posts by biologists; Jordi also cites the July 2 Meta town-hall report.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -204,3 +203,14 @@ GLOSSARY = [
     {"term": "Breadth", "def": "How many stocks participate in a rally; weak breadth means gains are concentrated in a few names."},
     {"term": "Debasement trade", "def": "Buying hard assets like gold or Bitcoin on expectation that money supply growth erodes currency value."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Situational Awareness (Leopold Aschenbrenner)',
+  'by': 'Jordi Visser',
+  'note': 'Page 71: the point where AI takes off.'},
+ {'kind': 'show', 'name': 'Dwarkesh Podcast with Noam Brown', 'by': 'Jordi Visser', 'note': 'OpenAI underestimated its own models.'},
+ {'kind': 'book',
+  'name': 'The Code Breaker (Walter Isaacson)',
+  'by': 'Jordi Visser',
+  'note': 'Features the CRISPR scientist whose opinion he trusts.'},
+ {'kind': 'person', 'name': 'Peter Lynch', 'by': 'Jordi Visser', 'note': 'Find what Wall Street does not cover yet.'}]

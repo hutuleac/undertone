@@ -528,11 +528,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: Leopold Aschenbrenner's *Situational Awareness* (165 pages; page 71 / figure 70), Brad Gerstner's All-In Summit deck, Andrew Yang on CNBC, Druckenmiller, Peter Thiel, Michael Saylor (\"Bitcoin finds you\"), Marc Andreessen's 2014 Bitcoin essay (cited in Jordi's ghost-rails paper), Signull on X, the Matt Shumer and Citrini articles.",
-   "tag": "Sources"
-  },
-  {
    "icon": "💳",
    "title": "Instinct AI will get a programmable wallet capped at ~$100 — refill it like a Dunkin' card and let the agent handle DoorDash, Uber or Amazon orders.",
    "tag": "AI"
@@ -577,6 +572,14 @@
   {
    "term": "Tokenization",
    "def": "Turning real assets (e.g., a house) into programmable tokens usable as short-term collateral."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Situational Awareness (Leopold Aschenbrenner)",
+   "by": "Jordi Visser",
+   "note": "He sends everyone to the chart on page 71."
   }
  ]
 }

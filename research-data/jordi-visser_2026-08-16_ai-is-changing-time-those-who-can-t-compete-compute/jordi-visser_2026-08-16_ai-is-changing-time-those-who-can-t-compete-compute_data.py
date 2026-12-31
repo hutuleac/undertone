@@ -231,7 +231,7 @@ RELATIONS = [
 OTHER_NEWS = [
     {"icon": "\U0001F6A8", "title": "Visser warns of AI bots impersonating him across platforms — he never initiates trade recommendations via WhatsApp, X, or LinkedIn DMs, and may not respond even to legitimate outreach given volume.", "tag": "Safety notice"},
     {"icon": "\U0001F310", "title": "He built his new site, visserlabs.com, largely by prompting AI tools — about an hour of work, plus roughly a day to configure the domain — and it scored 100/100 on a Network Solutions site assessment.", "tag": "Personal update"},
-    {"icon": "\U0001F3A7", "title": "Sourcing named in this episode: the All-In Podcast ('Google's AI Brain Drain'), the Moonshots podcast (episodes with Imad Mostaque and with a researcher named Kush), Anthony Pompliano's podcast (Figure discussion), SemiAnalysis (SpaceX data-center analysis), Louis-Vincent Gave/Gavekal Research (yen-intervention and 'compute dollar' piece), Bill Dudley (relaying Kevin Warsh's Fed commentary), Brad Gersner (talk on Nvidia financing limits), and David Sacks (the 'two-horse race' framing). Visser also names Michael Burry and Jim Chanos as bears whose all-or-nothing calls he explicitly contrasts with his own probabilistic approach.", "tag": "Sources referenced"},
+    {"icon": "\U0001F3A7", "title": "Visser names Michael Burry and Jim Chanos as bears whose all-or-nothing calls he contrasts with his own probabilistic approach.", "tag": "Sources referenced"},
 ]
 
 GLOSSARY = [
@@ -243,3 +243,10 @@ GLOSSARY = [
     {"term": "Tokenization (Figure Connect)", "def": "Moving traditional loan/asset marketplace volume onto blockchain-based settlement rails; Figure's tokenized marketplace is expected to approach 70% of its total volume."},
     {"term": "Six-month rate of change, aggregate weekly payrolls", "def": "A broader labor-market gauge combining weekly hours, wage growth, and job hires, which Visser cites as showing the weakest reading since 2012."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': "All-In: Google's AI Brain Drain", 'by': 'Jordi Visser', 'note': 'His pick of the week.'},
+ {'kind': 'show',
+  'name': 'Moonshots with Emad Mostaque',
+  'by': 'Jordi Visser',
+  'note': 'He combined it with other interviews in one prompt.'},
+ {'kind': 'article', 'name': 'Louis-Vincent Gave on the yen', 'by': 'Jordi Visser', 'note': 'Shaped his view of the economy.'}]

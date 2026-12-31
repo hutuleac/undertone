@@ -201,7 +201,6 @@ RELATIONS = [
 
 OTHER_NEWS = [
     {"icon": "\U0001F552", "title": "**Block time as a universal clock:** Neuner says agents should reason in block numbers, not hours, and expects a dedicated chain acting as an 'oracle for time' to settle microtransactions across thousands of chains; fastest chains finalize in ~100 ms. Raoul: blockchain as an immutable log of events is underused.", "tag": "Crypto infrastructure"},
-    {"icon": "\U0001F4DA", "title": "**Sources referenced:** BlackRock's report on AI and digital assets; Raoul Pal's essay on everything becoming a token; Raoul's agent thesis; Pump.fun and FOMO apps; Jack Butcher's X Money art sale; Neuner's Crypto Banter show and Crypto Insider channel; Real Vision's trade-idea platform.", "tag": "Sources"},
     {"icon": "\U0001F9E0", "title": "**Process habit:** Neuner works with ~10 researchers and publishes a daily show telling viewers everything he learned and every portfolio move that day; he says he learned to give opinions without apologising once they are well researched.", "tag": "Workflow"},
 ]
 
@@ -213,3 +212,8 @@ GLOSSARY = [
     {"term": "Agentic L1", "def": "A layer-one blockchain designed for transactions between AI agents."},
     {"term": "Free float", "def": "The share of a security or token that is actually tradable in the market."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': "BlackRock's report on AI and digital assets",
+  'by': '',
+  'note': 'Agents that pay each other need blockchains.'}]

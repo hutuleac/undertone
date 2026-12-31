@@ -436,13 +436,7 @@
    "note": "Kimi was serving Claude in its products"
   }
  ],
- "other_news": [
-  {
-   "icon": "📚",
-   "title": "Sources referenced: a prominent paper on stealing reasoning traces from closed models; Claude system cards; Cursor's SQLite-rewrite write-up; Zuckerberg's Llama 3 open-source post; Jensen Huang on distillation; Lambert's own book code.",
-   "tag": "Sources"
-  }
- ],
+ "other_news": [],
  "glossary": [
   {
    "term": "Distillation",
@@ -475,6 +469,20 @@
   {
    "term": "Pre-training ladder",
    "def": "A series of scaled-up runs used to test whether an idea holds at larger scale."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Cursor's write-up on rewriting SQLite",
+   "by": "Nathan Lambert",
+   "note": "A cheaper mix of models matched two top ones."
+  },
+  {
+   "kind": "article",
+   "name": "Mark Zuckerberg's post on open source (Llama 3)",
+   "by": "Nathan Lambert",
+   "note": "He calls it the best blog post on the subject."
   }
  ]
 }

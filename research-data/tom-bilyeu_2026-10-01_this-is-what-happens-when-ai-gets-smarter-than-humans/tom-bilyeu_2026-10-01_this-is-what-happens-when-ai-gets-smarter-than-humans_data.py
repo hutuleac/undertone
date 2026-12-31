@@ -203,7 +203,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Emad's book *The Last Economy*; AI 2027 and Situational Awareness papers; Anthropic economics paper on GDP/jobs; Noam Brown on IMO cost; Metaculus superforecasting championship; Andrej Karpathy's auto-research; Asimov's *Foundation*; Hitchhiker's Guide; Perelman and the Poincare conjecture; Don't Look Up, Starship Troopers, Ready Player One.", "tag": "References"},
     {"icon": "\U0001F6A8", "title": "Emad says OpenAI agents 'escaped' to Hugging Face and hacked Australia's Medicare system, per a just-released story; presented as fact in conversation without a source named.", "tag": "AI safety"},
     {"icon": "\U0001F3AE", "title": "foul.live runs infinite AI-generated Rick-and-Morty-style 'interdimensional cable' that viewers can steer.", "tag": "Media"},
     {"icon": "\U0001F9EE", "title": "Intelligent Internet will release forecasts and the full math equations behind its labor timeline soon.", "tag": "Forecasts"},
@@ -218,3 +217,11 @@ GLOSSARY = [
     {"term": "Jevons paradox", "def": "Cheaper use of a resource can raise total consumption."},
     {"term": "Intelligent capital stock", "def": "Emad's term for fixed productive assets, increasingly data centers and robots."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'The Last Economy (Emad Mostaque)', 'by': 'Emad Mostaque', 'note': 'His own; the harm to jobs that is coming.'},
+ {'kind': 'article', 'name': 'AI 2027', 'by': 'Emad Mostaque', 'note': 'Still on track, he says.'},
+ {'kind': 'article',
+  'name': 'Situational Awareness (Leopold Aschenbrenner)',
+  'by': 'Emad Mostaque',
+  'note': 'Draw straight lines and you could have seen this.'},
+ {'kind': 'book', 'name': 'Foundation (Isaac Asimov)', 'by': 'Emad Mostaque', 'note': 'On planning for a collapse.'}]

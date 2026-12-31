@@ -215,7 +215,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F3C6", "title": "Interspecies Communication XPRIZE soft-launched, funded to $10 million by Palmer Luckey, for bidirectional communication with wild animals.", "tag": "Science"},
     {"icon": "\U0001F4DA", "title": "Emad predicts a Diamond Age-style illustrated primer for every child; Peter says education is killing children's sense of wonder.", "tag": "Education"},
     {"icon": "\U0001F3AC", "title": "Panel jokes: Moonshots replaced by AI versions of the hosts by September, per Emad; Peter biologically turning 45 for the fourth year.", "tag": "Culture"},
-    {"icon": "\U0001F4D6", "title": "Sources referenced: Artificial Analysis Intelligence Index, OpenRouter token data, Check Point, CrowdStrike, Andon Labs, Scott Aaronson's blog post, Steven Kotler on flow state.", "tag": "Sources"},
     {"icon": "\U0001F0CF", "title": "Salim ends with a prediction that he will be labeled a non-dual idealist.", "tag": "Culture"},
     {"icon": "\U0001F9D8", "title": "Dave expects flow-state science to matter in 2027, and Peter floats a flow-state XPRIZE; Kotler's research collective reports athletes in flow up to 5 hours.", "tag": "Mindset"},
 ]
@@ -228,3 +227,6 @@ GLOSSARY = [
     {"term": "BQP", "def": "The complexity class associated with problems quantum computers can solve efficiently."},
     {"term": "Network state", "def": "Balaji Srinivasan's idea of communities coordinating across borders, replacing the nation state's bundle of services."},
 ]
+
+REFERENCES = [{'kind': 'article', 'name': 'Holy Holy Holy (Scott Aaronson)', 'by': '', 'note': 'Blog post on quantum computing.'},
+ {'kind': 'person', 'name': 'Steven Kotler', 'by': '', 'note': 'Decades of work on flow.'}]

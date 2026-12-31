@@ -551,11 +551,6 @@
    "icon": "🧬",
    "title": "AMA: Emad says removing dangerous knowledge (bio, chem) from pre-training does not hurt overall capability, though malicious code in training lowers performance.",
    "tag": "AI safety"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Gavin Baker (dark-fiber analogy, via All-In), Chamath's posts, Ramez Naam's open-closed chart, Levi Turk's Chain Theory explainer, Jensen Huang's sold-out order book, Eric Schmidt on US-Canada, Brad Templeton on dogs, Douglas Adams.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -586,6 +581,20 @@
   {
    "term": "Undistillable state",
    "def": "A bound-entangled quantum state that cannot be distilled into a clean entangled pair, used by Alex as a dark-matter candidate."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Levi Turk's explainer on Chain Theory",
+   "by": "Peter Diamandis",
+   "note": "On Alex Wissner-Gross's own physics idea."
+  },
+  {
+   "kind": "person",
+   "name": "Douglas Adams",
+   "by": "",
+   "note": "What feels normal depends on when you were born."
   }
  ]
 }

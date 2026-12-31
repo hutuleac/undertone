@@ -187,7 +187,6 @@ RELATIONS = []
 OTHER_NEWS = [
     {"icon": "\U0001F1E7\U0001F1F7", "title": "Brazil: first-round results (unofficial) favor the son of Jair Bolsonaro; Brazilian stocks had their best day since 2020, which George compares to the market mood after Trump's 2024 win.", "tag": "Politics"},
     {"icon": "\U0001F916", "title": "Trump is renaming artificial intelligence to \"superintelligence\", after the Gulf of Mexico and Lake Ontario renames; the hosts promised to cover why later.", "tag": "AI"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Bloomberg (Hormuz export chart), S&P (rating verdict), CFA Romania (2027 forecast), Digi24 (debate), NBC (Rubio comments), Dumitru Bortun interview, Thomas Sowell's Basic Economics, Michael Saylor weekly BTC update, Cryptoviner market update.", "tag": "Sources"},
     {"icon": "⚽", "title": "George wore the national-team shirt hoping it marks a bottom for Romania and its football team.", "tag": "Culture"},
 ]
 
@@ -198,3 +197,5 @@ GLOSSARY = [
     {"term": "STRC", "def": "Strategy's preferred-stock product used to fund Bitcoin purchases."},
     {"term": "BNR", "def": "National Bank of Romania, the central bank defending the leu."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Basic Economics (Thomas Sowell)', 'by': 'George Buhnici', 'note': 'The book he keeps going back to.'}]

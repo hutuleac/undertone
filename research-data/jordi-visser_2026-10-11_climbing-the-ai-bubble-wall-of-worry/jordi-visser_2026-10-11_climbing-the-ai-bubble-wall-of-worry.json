@@ -618,11 +618,6 @@
    "tag": "Education"
   },
   {
-   "icon": "📚",
-   "title": "Sources referenced: Ray Dalio, The Economist, Jason Furman, Henry McVey (KKR), Aaron Levie, Instinct AI, Cloudflare, Paul Graham, Warren Pies, Citrini Research, IMF, Vitalik Buterin, Stripe's annual letter, the Pomp podcast, Ray Kurzweil, Andrej Karpathy on Dwarkesh.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🎙",
    "title": "Plans to speak at bigger conferences next year despite being an introvert; crypto video (Monday) and two more videos coming for subscribers.",
    "tag": "Channel"
@@ -656,6 +651,14 @@
   {
    "term": "Zombie companies",
    "def": "Firms whose survival depends on cheap refinancing, exposed when rates rise."
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Dwarkesh Podcast with Andrej Karpathy",
+   "by": "Jordi Visser",
+   "note": "How wrong the timing on agents was."
   }
  ]
 }

@@ -267,7 +267,6 @@ OTHER_NEWS = [
     {"icon": "\U0001F6E1️", "title": "AMA: Dave says Palmer Luckey worries about human actors using AI, not escaped AI, and so does Dave. Not every CEO warns of danger: he cites Jensen Huang's \"zero\" extinction risk by 2033, plus Alex Karp and Zuck. Social media is a broken analogy for AI, which is far more capable and far more convincing.", "tag": "AMA"},
     {"icon": "\U0001F3DB️", "title": "AMA: Salim's rule is common protections with distributed experimentation, because central governance creates bottlenecks that can be captured. Emad: everyone gets a 150-IQ AI buddy now that models max out Norway Mensa scores. Alex: worry about too few people copying Elon's civilizational stack, not an Elon monopoly.", "tag": "AMA"},
     {"icon": "\U0001F393", "title": "Dave on MIT seniors: they all worship Elon and all know Brendan Foody, who started Mercor at 18. The outro video, \"Nothing Went Boom\" by Bright Mirror, was generated end-to-end by Claude Opus 5.5.", "tag": "Culture"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Semafor (accord drafting), Fortune, Reuters and WSJ (Anthropic, OpenAI), NYT (religious scholars), Ram's post on RSI and alignment, Bostrom's *Superintelligence*, Mo Gawdat, the *Culture* series, *Expeditionary Force* (Skippy), *Monty Python's Life of Brian*.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -281,3 +280,13 @@ GLOSSARY = [
     {"term": "Euthyphro dilemma", "def": "Is something good because God commands it, or commanded because it's good? Salim applies it to AI constitutions."},
     {"term": "Distillation", "def": "Training a smaller, cheaper model to match a larger one. Alex reads GPT-6.1 Sol as a distillate of Astra."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Culture series (Iain M. Banks)',
+  'by': '',
+  'note': 'A future without money, where society provides what you need.'},
+ {'kind': 'book',
+  'name': 'Expeditionary Force (Craig Alanson)',
+  'by': 'Salim Ismail',
+  'note': 'His favourite science fiction; an AI starts a religion.'},
+ {'kind': 'show', 'name': "Monty Python's Life of Brian", 'by': '', 'note': 'Watch it before you debate religion.'}]

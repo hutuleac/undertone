@@ -354,11 +354,6 @@
  ],
  "other_news": [
   {
-   "icon": "🎤",
-   "title": "Sources referenced this episode: a Daniel Cornum paper (via Aaron Levy) on why low-margin businesses may become AI's biggest winners; three podcasts synthesized via a 'mosaic' prompting method (All-In, Moonshots with Emad Mostaque, and Stephen Hoe/Steve of Silicon Data on the token index); Sandy Kaul's writing on agentic AI and crypto infrastructure; a Michael Dell chart on video-generation compute demand.",
-   "tag": "Sources cited"
-  },
-  {
    "icon": "🌐",
    "title": "S&P launched its first-ever crypto index tied to Bitcoin this week; Russia's parliament passed a law regulating its crypto market, joining Japan and South Korea in recent regulatory moves.",
    "tag": "Regulatory"
@@ -380,6 +375,14 @@
   {
    "term": "Backlog (RPO)",
    "def": "Remaining performance obligations — contracted revenue a company expects to recognize in the future but hasn't yet billed; used as the key forward-looking demand signal for cloud/AI infrastructure providers."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Daniel Cornum on AI and low-margin companies",
+   "by": "Jordi Visser",
+   "note": "The biggest winners may be the companies with the thinnest margins."
   }
  ]
 }

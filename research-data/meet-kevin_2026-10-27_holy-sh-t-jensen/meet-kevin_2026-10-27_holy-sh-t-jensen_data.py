@@ -148,7 +148,6 @@ CLAIMS = [
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4FA", "title": "Sources referenced: Altimeter Capital interview \"Jensen Huang: Does AI revenue justify capex?\" (clips and earnings chart); Kevin's own earlier video on playing the SpaceX merger via Tesla.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
@@ -157,3 +156,8 @@ GLOSSARY = [
     {"term": "Open-weight model", "def": "A model whose weights are released so enterprises can run it on their own hardware (e.g. Qwen)."},
     {"term": "Q2 lap", "def": "The point where a strong quarter becomes the year-over-year comparison base, making growth look slower."},
 ]
+
+REFERENCES = [{'kind': 'show',
+  'name': "Altimeter Capital's interview with Jensen Huang",
+  'by': 'Kevin Paffrath',
+  'note': 'The clips in this video come from it.'}]

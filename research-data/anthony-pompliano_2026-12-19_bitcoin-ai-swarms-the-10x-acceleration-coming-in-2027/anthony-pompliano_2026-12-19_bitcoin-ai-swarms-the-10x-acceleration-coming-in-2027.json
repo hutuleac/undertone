@@ -451,11 +451,6 @@
  "relations": [],
  "other_news": [
   {
-   "icon": "📡",
-   "title": "Sources referenced: Elad Gil's '10x acceleration in 2027' piece, an a16z outlook, Leopold's similar piece (his hedge fund blew up in July, per Visser), Alexander Wang of Meta, the Carlson brothers, Henry McVay (KKR), William Mougayar's book Trust Shift, Stan Druckenmiller's Morgan Stanley interview, and Clem of Hugging Face (interviewed on Pompliano's show).",
-   "tag": "Sources"
-  },
-  {
    "icon": "🤖",
    "title": "Visser: swarm-created companies are near; Elad Gil, Elon Musk and the Collisons all say we are in the singularity. He built a Claude widget on his iPhone in five minutes as an example.",
    "tag": "AI"
@@ -496,6 +491,20 @@
   {
    "term": "Tokenization",
    "def": "Putting real assets such as property on blockchains so fractions can be traded or borrowed against."
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "10x Acceleration in 2027 (Elad Gil)",
+   "by": "Jordi Visser",
+   "note": "He calls it a great article."
+  },
+  {
+   "kind": "book",
+   "name": "Trust Shift (William Mougayar)",
+   "by": "Jordi Visser",
+   "note": "Trust in institutions matters more every day."
   }
  ]
 }

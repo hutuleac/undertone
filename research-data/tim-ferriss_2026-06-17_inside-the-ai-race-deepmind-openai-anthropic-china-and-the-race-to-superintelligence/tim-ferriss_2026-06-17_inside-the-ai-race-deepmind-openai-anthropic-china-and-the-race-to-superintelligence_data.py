@@ -240,7 +240,6 @@ RELATIONS = [
 ]
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Sources referenced: Geoffrey Hinton, Shane Legg's 2009 talk, Benedict Evans on Lenny's podcast, the Milken conference panel, Nick Bostrom's paperclip maximizer, *Ender's Game*, *The Fabric of Reality*, *Gödel, Escher, Bach*, Louis Pasteur.", "tag": "Sources"},
     {"icon": "\U0001F1E8\U0001F1F3", "title": "Tim studied at two Chinese universities in 1996 ('a pretty unfriendly time') and hopes to interview Chinese technologists before geopolitics heats up.", "tag": "China"},
     {"icon": "\U0001F4D6", "title": "Tim's aside: Mark Zuckerberg's early Facebook profile listed *Ender's Game* as his only book.", "tag": "Trivia"},
 ]
@@ -254,3 +253,12 @@ GLOSSARY = [
     {"term": "Bayh-Dole Act", "def": "1980 US law letting universities license federally funded inventions, enabling generous tech transfer."},
     {"term": "Mythos", "def": "Anthropic model with advanced cyber-offense capability whose access the US government took control of."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': "Ender's Game (Orson Scott Card)", 'by': 'Sebastian Mallaby', 'note': 'Demis Hassabis told him to read it.'},
+ {'kind': 'book', 'name': 'The Fabric of Reality (David Deutsch)', 'by': 'Sebastian Mallaby', 'note': "Also on Hassabis's list."},
+ {'kind': 'book',
+  'name': 'Godel, Escher, Bach (Douglas Hofstadter)',
+  'by': 'Sebastian Mallaby',
+  'note': 'Convinced Hassabis that computers could copy the brain.'},
+ {'kind': 'show', 'name': "Lenny's Podcast with Benedict Evans", 'by': 'Tim Ferriss', 'note': 'A level-headed view of AI.'},
+ {'kind': 'person', 'name': 'Shane Legg', 'by': 'Sebastian Mallaby', 'note': 'His 2009 talk put superintelligence at 2030.'}]

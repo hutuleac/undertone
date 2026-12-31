@@ -255,11 +255,6 @@
  ],
  "other_news": [
   {
-   "icon": "📚",
-   "title": "Sources referenced: New York Times and CNN reporting, Time magazine, Kiriakou's own podcast, Neil Strauss's podcast To Die For, Jack Barsky's book, The Sopranos and LA Confidential as analogies, and Roza's book *Honey Trap: How Never Be Trapped Again*.",
-   "tag": "Sources"
-  },
-  {
    "icon": "🎯",
    "title": "Kiriakou recalls Colin Powell asking who would run a plot to kill George H.W. Bush; 47 cruise missiles hit Iraqi intelligence HQ at night and killed a janitor — 'Powell killed the janitor,' his boss said.",
    "tag": "History"
@@ -299,6 +294,20 @@
   {
    "term": "Warm turnover",
    "def": "Handing an asset to a successor case officer in person."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Honey Trap: How Never Be Trapped Again (Aliia Roza)",
+   "by": "Aliia Roza",
+   "note": "Her own; how to spot manipulation."
+  },
+  {
+   "kind": "show",
+   "name": "To Die For (Neil Strauss)",
+   "by": "Aliia Roza",
+   "note": "She tells her story there."
   }
  ]
 }

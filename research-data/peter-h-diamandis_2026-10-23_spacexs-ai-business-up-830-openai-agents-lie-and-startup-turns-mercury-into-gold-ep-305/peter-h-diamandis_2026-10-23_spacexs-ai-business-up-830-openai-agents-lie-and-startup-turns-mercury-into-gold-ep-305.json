@@ -662,11 +662,6 @@
    "icon": "🧪",
    "title": "AMA: Alex calls Eric Weinstein's geometric unity unfalsifiable; says post-training on purified data works like zone melting, so slop-in/slop-out fears miss; credits Anthropic with partnering with mathematicians rather than OpenAI's \"slop drop\". Peter tracks BCI efforts including Merge Labs and Neuralink.",
    "tag": "AMA"
-  },
-  {
-   "icon": "📚",
-   "title": "Sources referenced: Financial Times, Barclays, Dan Ives, Polymarket, Nature, Stewart Brand's pace layers, *Accelerando*, Orwell's *Politics and the English Language*, Andrew Cote, Jeff Booth.",
-   "tag": "Sources"
   }
  ],
  "glossary": [
@@ -697,6 +692,26 @@
   {
    "term": "Direct-to-cell",
    "def": "Satellites that connect straight to ordinary phones, bypassing ground towers."
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Accelerando (Charles Stross)",
+   "by": "",
+   "note": "Agents that make copies of themselves."
+  },
+  {
+   "kind": "article",
+   "name": "Politics and the English Language (George Orwell)",
+   "by": "Alex Wissner-Gross",
+   "note": "Everyone should read it, he says."
+  },
+  {
+   "kind": "person",
+   "name": "Stewart Brand",
+   "by": "Salim Ismail",
+   "note": "Pace layers: governments move slower than technology."
   }
  ]
 }
