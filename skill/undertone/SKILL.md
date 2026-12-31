@@ -182,7 +182,7 @@ people," "you often hear") are opinions to capture in bullets, not references �
 named source or a named person's stated view.
 
 EXCLUDED — sponsor content never goes in the brief. Skip paid sponsorship segments, "this video
-is sponsored by" reads, host-endorsed sponsor products/tools, and sponsor discount codes/links
+is sponsored by" reads, host-endorsed sponsor products/tools, and anything recommended with a discount code or link
 entirely — do not give them a theme, an OTHER_NEWS entry, a CLAIMS row, a RELATIONS edge, or a GLOSSARY term. If
 a sponsor segment interrupts an otherwise substantive discussion mid-transcript, skip only the
 sponsor material and continue capturing the surrounding content normally.
@@ -250,13 +250,14 @@ sponsor material and continue capturing the surrounding content normally.
 - `REFERENCES` — one row per book, article, show, person, tool, product or study a speaker cites, uses
   or recommends: `{"kind", "name", "by", "note"}`. `note` is why it came up. Never a sponsor.
 - `PLAYBOOK` — `{"name", "when", "steps"}` for every method a speaker lays out as steps. Expected in
-  `dev` and `life` briefs, where the workflow is the main yield; leave it empty when none is given.
+  `dev` and `life` briefs, where the workflow is the main yield; in `market` briefs, only for a repeatable method
+  (when to buy, how much, when to sell). Find every step in the transcript before writing it; leave it empty when none is given.
   **AI use goes on the AI Playbook page** (every category, market included): a row with `ai` (`coding`, `agents`,
   `research`, `writing`, `business`, `everyday`), `kind` (`workflow`, `prompt`, `tip`, `tool`), `what`, `tool`, `who`,
   `theme`. Include it only if the reader could do it tomorrow; opinions about AI stay in themes. A tip needs no
   `steps`. Quotation marks in `name`/`what` only around the speaker's own words. Say when the speaker sells the tool.
 - `OTHER_NEWS` — only items that don't fit inside any theme. If everything folds into a theme,
-  it's fine for this section to end up short or empty — never pad it.
+  it's fine for this section to end up short or empty (an empty one is hidden) — never pad it.
 - `GLOSSARY` — compact term/definition pairs, tightened to one sentence each.
 
 Any list left empty renders an honest "nothing found" placeholder — never fabricate content to

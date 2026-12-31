@@ -24,7 +24,7 @@ precision**: which narratives are emerging, which are fading, and which new name
 3. `python3 <skill-folder>/scripts/memo.py render memos/<ISO-week>.json` → `memos/<week>.html`,
    index rebuilt with the link in the Signals section. "What moved", "Trajectory" and the watch-list
    follow-up are computed, not written.
-4. Commit `memos/` with the message `Add weekly memo <ISO-week>: <title>` and a short body, then push.
+4. Commit `memos/`, `index.html` and `sitemap.xml` with the message `Add weekly memo <ISO-week>: <title>` and a short body, then push.
 
 ## Monthly memo
 
