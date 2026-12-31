@@ -44404,15 +44404,6 @@
      "conviction": "None",
      "horizon": null,
      "color": "amber"
-    },
-    {
-     "key": "eight-sleep",
-     "ticker": null,
-     "display": "Eight Sleep",
-     "stance": "POSITIVE VIEW",
-     "conviction": "Medium",
-     "horizon": null,
-     "color": "green"
     }
    ]
   },

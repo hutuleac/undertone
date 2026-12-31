@@ -171,8 +171,8 @@ Key things baked into the current skill that aren't obvious from a first read:
 ## Backlog (agreed, not built — Oct 2026)
 - **Scheduled memo routine: parked by the user on 2026-12-26**, don't raise it again. Memos are written by hand when `memo due:` prints.
   If wanted later: create it at claude.ai/code/routines (no environment id needed), instructions in `ref/scheduled-memo.md`.
-- **Weekly memo W53 was written early, on Sat 2026-12-26** (covers all briefs up to then). Next: the December
-  monthly memo is due from Fri 2027-01-01, the next weekly in W01 (from Mon 2027-01-04). Workflow: `ref/weekly-memo.md`.
+- **Weekly memo W53 was written early, on Sat 2026-12-26** (covers all briefs up to then). The December
+  monthly memo is written (2027-01-01). Next: the weekly in W01 (from Mon 2027-01-04). Workflow: `ref/weekly-memo.md`.
 - **Claim outcomes:** `kb/claim_outcomes.json` exists but stays empty by design (direction over
   precision). Only fill it if the user asks for speaker track records.
 - **Fixing a brief after the root data file is deleted:** edit
