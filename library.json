@@ -2,6 +2,188 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "growyourwealth_2026-12-31_wall-street-incheie-anul-sub-presiune.html",
+   "title": "Wall Street încheie anul sub presiune",
+   "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",
+   "date": "2026-12-31",
+   "speakers": "GrowYourWealth",
+   "thread_line": "6 threads · Fed minutes and 2027 rate hikes · SpaceX, Anthropic and Tesla · the case for a January short squeeze · Nvidia, Broadcom and AMD · Nebius and Oracle financing · 2026 lessons",
+   "category": "market",
+   "region": "ro",
+   "tags": [
+    "ai-infra",
+    "finance",
+    "macro-rates",
+    "mindset",
+    "semis",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "ast-spacemobile",
+     "ticker": "ASTS",
+     "display": "AST SpaceMobile",
+     "stance": "OWNS",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "qqq",
+     "ticker": "QQQ",
+     "display": "QQQ",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "early 2027",
+     "color": "green"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": "near term",
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "CASUAL MENTION",
+     "conviction": "None",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "WATCHING",
+     "conviction": "None",
+     "horizon": "Q4 deliveries",
+     "color": "amber"
+    },
+    {
+     "key": "broadcom",
+     "ticker": "AVGO",
+     "display": "Broadcom",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "end of January 2027",
+     "color": "green"
+    },
+    {
+     "key": "nvidia",
+     "ticker": "NVDA",
+     "display": "Nvidia",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "amd",
+     "ticker": "AMD",
+     "display": "AMD",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "nebius",
+     "ticker": "NBIS",
+     "display": "Nebius",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "oracle",
+     "ticker": "ORCL",
+     "display": "Oracle",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "rocket-lab",
+     "ticker": "RKLB",
+     "display": "Rocket Lab",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "palantir",
+     "ticker": "PLTR",
+     "display": "Palantir",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "ondas",
+     "ticker": "ONDS",
+     "display": "Ondas",
+     "stance": "WATCHING",
+     "conviction": "Medium",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "sofi",
+     "ticker": "SOFI",
+     "display": "SoFi",
+     "stance": "WATCHING",
+     "conviction": "Low",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "robinhood",
+     "ticker": "HOOD",
+     "display": "Robinhood",
+     "stance": "WATCHING",
+     "conviction": "Low",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "centrus-energy",
+     "ticker": "LEU",
+     "display": "Centrus Energy",
+     "stance": "WATCHING",
+     "conviction": "Low",
+     "horizon": "2027",
+     "color": "amber"
+    },
+    {
+     "key": "iren",
+     "ticker": "IREN",
+     "display": "IREN",
+     "stance": "WATCHING",
+     "conviction": "Low",
+     "horizon": "2027",
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "all-in-podcast_2026-12-30_all-in-s-2026-bestie-awards-and-reactions-to-the-us-bombing-cuba.html",
    "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
    "channel": "All-In Podcast",

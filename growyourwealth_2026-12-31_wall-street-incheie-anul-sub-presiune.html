@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: Wall Street încheie anul sub presiune</title>
+<meta name="description" content="Fed minutes and 2027 rate hikes · SpaceX, Anthropic and Tesla · the case for a January short squeeze · Nvidia, Broadcom and AMD · Nebius and Oracle financing · 2026 lessons · GrowYourWealth">
+<meta property="og:site_name" content="underTone">
+<meta property="og:title" content="Wall Street încheie anul sub presiune">
+<meta property="og:description" content="Fed minutes and 2027 rate hikes · SpaceX, Anthropic and Tesla · the case for a January short squeeze · Nvidia, Broadcom and AMD · Nebius and Oracle financing · 2026 lessons · GrowYourWealth">
+<meta property="og:image" content="https://hutuleac.github.io/undertone/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(15px,1.05vw,18px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(13px,1vw,16px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(12.5px,.95vw,14px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:14px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:16px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(24px,3.4vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(13px,1vw,15px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(12.5px,.95vw,14.5px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(20px,2vw,26px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(14.5px,.95vw,16.5px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(26px,3.4vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:18px;}
+.playbook ol{margin:0;padding-left:18px;font-size:14.5px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:12px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(20px,2.2vw,28px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(16px,1.15vw,19px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(14px,.95vw,15.5px);line-height:1.65;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:16px;width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.1vw,18px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:13px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:14.5px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:14.5px;color:#171916;}
+.namechip span{font-size:13px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:14px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(14px,.95vw,15.5px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:12.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:13.5px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(14px,.95vw,15.5px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:11px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:11px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(13.5px,.9vw,15px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.8px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:14.5px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:13px;line-height:1.5;color:var(--muted);}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:23px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:15.5px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:16px;}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:16px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:14.5px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:11.5px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:12.5px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="page brief">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>Wall Street încheie anul sub presiune</h1>
+    <div class="byline">
+      Channel: <b>GrowYourWealth</b> &middot; Speaker: <b>GrowYourWealth</b> &middot; <b>2026-12-31</b>
+      <div class="stats-line"><span class="threads">6 threads · Fed minutes and 2027 rate hikes · SpaceX, Anthropic and Tesla · the case for a January short squeeze · Nvidia, Broadcom and AMD · Nebius and Oracle financing · 2026 lessons</span></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li>Source note: built from GrowYourWealth's pasted written note of 31 December (no video), so figures are as the author states them.</li><li>The author's IBKR portfolio ends 2026 at <b>+5.44%</b>, against +7.1% for the S&amp;P 500 and +6.4% for the Nasdaq as of 30 December.</li><li>The Fed minutes show almost all officials see inflation risks that could require more hikes in 2027.</li><li>All four indices fell on 30 December: S&amp;P 500 -<b>0.84%</b>, Nasdaq -0.83%, Dow -0.98%, Russell 2000 -1.53%. About 92% of S&amp;P stocks were down at one point.</li><li>The author still sees a possible short squeeze in early 2027: short interest in QQQ is at <b>11%</b> of shares outstanding, the highest since 2023.</li><li>SpaceX lost over <b>2%</b> on reports that its engineers and Tesla's used Anthropic models to train their own systems, which could strain the SpaceX-Anthropic compute deal.</li><li>For 2027: rebuild cash, avoid leverage at any price, take profits in euphoria and close broken positions fast.</li></ol></div>
+    </section>
+
+    
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
+    
+<section class="theme fold" id="lessons-2027">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Strategy change</span>
+    <span class="theme-status">PLANNED — FROM 2027</span><span class="ttag">finance</span><span class="ttag">mindset</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">After a +5.44% year, the 2027 plan is more cash, no leverage and faster exits</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">The author regrets not taking solid profits in the summer and says a stock that breaks, as AST SpaceMobile did in 2026, must be sold quickly.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>The IBKR portfolio is up <b>5.44%</b> for 2026, which the author calls in line with the market. The S&amp;P 500 was up 7.1%, the Russell 2000 6.6%, the Nasdaq 6.4% and the Dow 4.0% at the 30 December close.</li><li><span class="dot" style="background:#8a6918;"></span>The regret: too much trust that Trump would end the Iran incursion sooner and that Republicans wouldn't lose both chambers.</li><li><span class="dot" style="background:#8a6918;"></span>Three rules for 2027: <b>rebuild the cash position</b>, avoid leverage at any price, and monitor company fundamentals all the time.</li><li><span class="dot" style="background:#8a6918;"></span>Be more relaxed about taking some profits and about closing some losing positions; both are part of an investor's work.</li><li><span class="dot" style="background:#8a6918;"></span>If something important and negative hits a sector or a holding, sell as fast as possible. When euphoria peaks, take profits.</li><li><span class="dot" style="background:#8a6918;"></span>A concentrated portfolio can add many points over the S&amp;P 500, but brings more volatility and more responsibility for position sizes.</li><li><span class="dot" style="background:#8a6918;"></span>2026 followed three years, 2023 to 2025, in which the author says the portfolios beat the S&amp;P 500 by a wide margin.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Cu siguranta era mai bine sa fi marcat profituri consistente in vara&#8221;<cite>— GrowYourWealth</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>AST SpaceMobile (ASTS)<span class="stance" style="background:#3f6b2e;">OWNS · Low</span></b><span>GrowYourWealth: The author's 2026 example of a holding hit by bad news that should be sold quickly; the 2027 opening is commercial satellite service, with launch and capital risk.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The 24 December note set a harder rule: sell the whole portfolio above $3.5M in extreme greed. This one speaks of taking profits and rebuilding cash, and doesn't mention that trigger.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="fed-rates">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#a23f22;">Headwind</span>
+    <span class="theme-status">WATCH — FED DECISION 27 JANUARY</span><span class="ttag">macro-rates</span>
+  </div>
+  <h2 style="border-left:4px solid #a23f22;">Fed minutes keep 2027 rate hikes open, and small caps pay first</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Almost all Fed officials see inflation risks, so funding stays expensive for growth companies whose profits are years away.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>The latest hike had broad support, further moves depend on the data, and easing is not assured.</li><li><span class="dot" style="background:#a23f22;"></span>Early on 30 December the 10-year Treasury yielded <b>5.093%</b> and the 2-year 4.876%, per Nasdaq; yields eased later. WTI was near $77 and Brent near $87, and oil kept falling.</li><li><span class="dot" style="background:#a23f22;"></span>Stocks kept falling after yields steadied, which the author reads as a sign that AI fears weighed too.</li><li><span class="dot" style="background:#a23f22;"></span>Closes on 30 December: S&amp;P 500 7,331.44 (-<b>0.84%</b>), Nasdaq 24,729.82 (-0.83%), Dow 49,962.51 (-0.98%), Russell 2000 2,645.17 (-1.53%). It was the third straight decline.</li><li><span class="dot" style="background:#a23f22;"></span>Over the last trading week the S&amp;P 500 lost <b>1.3%</b>, the Nasdaq 1.8%, the Dow 1.1% and the Russell 2000 2.1%.</li><li><span class="dot" style="background:#a23f22;"></span>The selling was broad: about <b>92%</b> of S&amp;P 500 stocks were down at one point, and thin year-end liquidity amplified the moves. Transports lost 0.63%, utilities 1.31% and the SOX chip index 1.49%.</li><li><span class="dot" style="background:#a23f22;"></span>The higher the discount rate, the less distant profits are worth today, so a growth stock can fall hard even when the business has good prospects.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="short-squeeze">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contested</span>
+    <span class="theme-status">WATCH — S&amp;P 7,393-7,402 UP, 7,300 DOWN</span><span class="ttag">finance</span><span class="ttag">macro-rates</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">The bullish case for January: crowded shorts in QQQ and fear already priced in</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">With QQQ short interest at 11%, the highest since 2023, the author sees conditions for a short squeeze in early 2027.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Priced in already, in the author's view: tough regulation, several Fed hikes, Cuba and Iran, and the AI bubble scare.</li><li><span class="dot" style="background:#8a6918;"></span><b>52%</b> of S&amp;P 500 stocks trade above their 50-day average, and January is described as the index's fourth-strongest month.</li><li><span class="dot" style="background:#8a6918;"></span>Tax-loss harvesting is over, so US investors have no more fiscal reason to sell.</li><li><span class="dot" style="background:#8a6918;"></span>The author expects <b>Bitcoin's</b> upward signal to carry over to stocks and 2026 to end on a slightly positive note.</li><li><span class="dot" style="background:#8a6918;"></span>VIX recently dipped below 16, its lowest since October, then rose over <b>8%</b> to close near 16.82. The author reads that as distrust, and warns that a low VIX doesn't guarantee stability.</li><li><span class="dot" style="background:#8a6918;"></span>The Santa rally is losing so far: +<b>0.71%</b>, -0.16%, -0.34% and -0.84%, or -0.64% over four sessions, with 31 December, 4 and 5 January left.</li><li><span class="dot" style="background:#8a6918;"></span>A first good sign is the S&amp;P 500 back above 7,393-7,402. If AI selling continues and spreads, it could test 7,300.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Sentimentul investitorilor este principalul indicator avansat pe pietele actuale&#8221;<cite>— GrowYourWealth</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>QQQ<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium · early 2027</span></b><span>GrowYourWealth: Short interest at 11% of shares outstanding, the highest since 2023; read as fuel for a squeeze.</span></div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low · near term</span></b><span>GrowYourWealth: Its upward signal is expected to carry over to stocks.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The note describes improving breadth and easing Nvidia worries, but also a day when about 92% of the S&amp;P was down and Nvidia lost 2.50%.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="spacex-anthropic">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Developing</span>
+    <span class="theme-status">WATCH — THE COMPUTE CONTRACT</span><span class="ttag">ai-infra</span><span class="ttag">space</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">SpaceX and Tesla's reported use of Anthropic models puts a compute deal at risk</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">SpaceX fell over 2%, but the author sees no reason to change its financial estimates, even if it cut Anthropic's access to its compute.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 3 names</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Per the New York Times, SpaceX and Tesla engineers used Anthropic's AI models to train their own systems. <b>Elon Musk</b> disputed part of the reporting.</li><li><span class="dot" style="background:#8a6918;"></span>The Wall Street Journal says the dispute could affect the deal under which SpaceX supplies Anthropic with computing capacity.</li><li><span class="dot" style="background:#8a6918;"></span>Three outcomes: a settlement limits the damage to reputation and share price, a renegotiation can hit margins and revenue, and a cancelled contract carries larger financial and operational risk.</li><li><span class="dot" style="background:#8a6918;"></span>In 2027 the author would track SpaceX's AI infrastructure separately from Starlink, Starship, Starshield and launches, because it adds capital, intellectual property and customer risks.</li><li><span class="dot" style="background:#8a6918;"></span>For Tesla, legal or commercial effects are possible, but no financial consequence is confirmed.</li><li><span class="dot" style="background:#8a6918;"></span>Tesla's Q4 production and delivery figures come next, alongside progress on Robotaxi, FSD, Optimus and Energy. Car deliveries still drive current results, while much of the valuation reflects future opportunities.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>SpaceX (SPCX)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: Estimates unchanged after the report; AI infrastructure is now a separate line to track.</span></div><div class="namechip"><b>Anthropic<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>GrowYourWealth: Buys computing capacity from SpaceX; its models were reportedly used to train SpaceX and Tesla systems.</span></div><div class="namechip"><b>Tesla (TSLA)<span class="stance" style="background:#8a6918;">WATCHING · Q4 deliveries</span></b><span>GrowYourWealth: Q4 deliveries next; no confirmed financial effect from the Anthropic report.</span></div></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="chips">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Mixed</span>
+    <span class="theme-status">WATCH — CHINA EXPORT LAW, BROADCOM RESULTS</span><span class="ttag">semis</span><span class="ttag">ai-infra</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Broadcom is expected to report excellent results; Nvidia depends on its customers' funding</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Nvidia fell 2.50%, more than the chip index, as investors questioned rates and whether AI spending pays back.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 points · 3 names · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Broadcom</b>: the author expects an excellent report and upward pressure on the stock toward the end of January. Growth expectations for Q1 revenue and EPS are already very high.</li><li><span class="dot" style="background:#8a6918;"></span>Broadcom's 2027 questions are dependence on a few large customers, their pace of spending and whether margins hold. Mature businesses bring cash but don't rule out a correction.</li><li><span class="dot" style="background:#8a6918;"></span><b>Nvidia's</b> 2027 depends on whether data center operators can fund more spending and earn money from the equipment they bought.</li><li><span class="dot" style="background:#8a6918;"></span><b>AMD</b> has a chance to win share from customers who want an alternative to Nvidia, but interest must become firm orders, revenue and better margins. Outside manufacturers and software costs are risks.</li><li><span class="dot" style="background:#8a6918;"></span>A new step in US law on chip exports to China is expected in early 2027. It could hit Nvidia and AMD revenue, Broadcom and Tesla supply, and equipment access for Nebius, Oracle and IREN.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Broadcom (AVGO)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium · end of January 2027</span></b><span>GrowYourWealth: Expects excellent results and a rising stock toward the end of January.</span></div><div class="namechip"><b>Nvidia (NVDA)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: Fell 2.50%; 2027 depends on customers' funding and returns.</span></div><div class="namechip"><b>AMD (AMD)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: A chance to gain share if interest becomes firm orders and better margins.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The Broadcom call rests on expectations the author also describes as very high, which leaves less room for a positive surprise.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="capital-cost">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Execution test</span>
+    <span class="theme-status">WATCH — FUNDING AND DILUTION IN 2027</span><span class="ttag">ai-infra</span><span class="ttag">finance</span><span class="ttag">space</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">For Nebius, Oracle, Rocket Lab and Ondas, the cost of capital decides 2027</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">The author expects a split between companies that benefit from AI and those that turn it into lasting profit; funding is the test.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 9 names · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Nebius</b> must invest before it collects its contract revenue. Watch whether capacity is ready on time, how well it is used and whether growth can be funded without excessive dilution.</li><li><span class="dot" style="background:#8a6918;"></span><b>Oracle's</b> cloud contracts give a clearer view of future revenue, but honoring them takes large investments. Debt, cash flow and how much of the backlog becomes profitable revenue matter.</li><li><span class="dot" style="background:#8a6918;"></span><b>Rocket Lab</b> needs a lot of capital while small companies fund themselves at high cost. A Neutron success would improve its position significantly; more delays would raise costs.</li><li><span class="dot" style="background:#8a6918;"></span><b>Palantir</b> mainly sells software, so it may be less exposed to data center costs, but its valuation is sensitive to rates. Commercial revenue, AIP, government contracts and profitability matter.</li><li><span class="dot" style="background:#8a6918;"></span><b>Ondas</b> could jump on a large anti-drone contract, but needs firm orders, deliveries and good margins. Dilution remains a risk, and no major new contract is confirmed.</li><li><span class="dot" style="background:#8a6918;"></span>One line each: SoFi on funding costs and credit quality, Robinhood on speculative activity, Centrus on delivering its HALEU expansion, IREN on funding, energy and Bitcoin volatility.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nebius (NBIS)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: Return on invested capital and dilution matter as much as revenue growth.</span></div><div class="namechip"><b>Oracle (ORCL)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: Must fund and convert its cloud backlog into profitable revenue.</span></div><div class="namechip"><b>Rocket Lab (RKLB)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: Neutron could lift its competitive position; delays would raise funding needs.</span></div><div class="namechip"><b>Palantir (PLTR)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: Less exposed to data center costs, but its valuation is rate-sensitive.</span></div><div class="namechip"><b>Ondas (ONDS)<span class="stance" style="background:#8a6918;">WATCHING · Medium · 2027</span></b><span>GrowYourWealth: Needs firm orders and margins to support its valuation; dilution risk.</span></div><div class="namechip"><b>SoFi (SOFI)<span class="stance" style="background:#8a6918;">WATCHING · Low · 2027</span></b><span>GrowYourWealth: Can add customers and profit; funding cost and credit quality matter.</span></div><div class="namechip"><b>Robinhood (HOOD)<span class="stance" style="background:#8a6918;">WATCHING · Low · 2027</span></b><span>GrowYourWealth: Can widen its products; would lose if speculative activity falls.</span></div><div class="namechip"><b>Centrus Energy (LEU)<span class="stance" style="background:#8a6918;">WATCHING · Low · 2027</span></b><span>GrowYourWealth: Can expand HALEU capacity; the risk is project execution.</span></div><div class="namechip"><b>IREN (IREN)<span class="stance" style="background:#8a6918;">WATCHING · Low · 2027</span></b><span>GrowYourWealth: Expanding AI infrastructure; funding, energy and Bitcoin volatility are the risks.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The 24 December note listed these companies as holdings; this one gives no position sizes or changes.</div></div>
+    </div>
+  </div>
+</section>
+
+    
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">💵</div><div class="tline"><span class="cat">Portfolio:</span> <span class="txt">Decide your cash level for 2027 before January's data arrives.</span></div></div><div class="irow"><div class="ic">✂️</div><div class="tline"><span class="cat">Risk:</span> <span class="txt">Write down, for each holding, the news that would make you sell it at once.</span></div></div><div class="irow"><div class="ic">🏦</div><div class="tline"><span class="cat">AI infra:</span> <span class="txt">Rank your AI names by who funds the growth: own cash, debt or new shares.</span></div></div><div class="irow"><div class="ic">📊</div><div class="tline"><span class="cat">Markets:</span> <span class="txt">Wait for the S&amp;P 500 to reclaim 7,393-7,402 before trusting the squeeze case.</span></div></div><div class="irow"><div class="ic">📅</div><div class="tline"><span class="cat">Macro:</span> <span class="txt">Mark 5, 8 and 27 January: ISM and JOLTS, the jobs report, the Fed decision.</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;Contextul pare tot mai favorabil pentru un „short squeeze”&#8221; <cite>— GrowYourWealth</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;anul 2027 va fi anul in care "semintele plantate" vor produce roadele asteptate.&#8221; <cite>— GrowYourWealth</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;Ne asteptam la o raportare excelenta din partea conducerii AVGO&#8221; <cite>— GrowYourWealth</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;Piata gaseste intotdeauna motive sa revina pe crestere&#8221; <cite>— GrowYourWealth</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>GrowYourWealth:</b> Conditions increasingly favor a short squeeze at the start of 2027. <span class="cmeta">short squeeze · occurs · early 2027</span> <span class="tag">QQQ</span></div><div class="ritem"><b>GrowYourWealth:</b> The last session of 2026 could end the year on a slightly positive note. <span class="cmeta">31 December session · slightly positive · 2026-12-31</span> <i>if Bitcoin's upward signal carries over to stocks</i></div><div class="ritem"><b>GrowYourWealth:</b> The S&amp;P 500 could test 7,300. <span class="cmeta">S&amp;P 500 · 7,300</span> <i>if AI selling continues and spreads to more stocks</i></div><div class="ritem"><b>GrowYourWealth:</b> A return above 7,393-7,402 would be the first favorable signal for the S&amp;P 500. <span class="cmeta">S&amp;P 500 · &gt;7,393-7,402</span> <i>if yields steady and buyers return</i></div><div class="ritem"><b>GrowYourWealth:</b> Broadcom will deliver an excellent report, with upward pressure on the stock toward the end of January. <span class="cmeta">results / share price · excellent / up · 2027-01</span> <span class="tag">Broadcom (AVGO)</span></div><div class="ritem"><b>Federal Reserve (cited by GrowYourWealth):</b> More Fed rate hikes could become necessary in 2027. <span class="cmeta">Fed funds rate · higher · 2027</span> <i>if inflation risks persist</i></div><div class="ritem"><b>GrowYourWealth:</b> The Fed's next rate decision is on 27 January. <span class="cmeta">Fed decision · 2027-01-27</span></div><div class="ritem"><b>GrowYourWealth:</b> Weekly US jobless claims are due on 31 December. <span class="cmeta">jobless claims · 2026-12-31</span></div><div class="ritem"><b>GrowYourWealth:</b> ISM Manufacturing and JOLTS are due on 5 January. <span class="cmeta">ISM / JOLTS · 2027-01-05</span></div><div class="ritem"><b>GrowYourWealth:</b> The US jobs report is due on 8 January. <span class="cmeta">nonfarm payrolls · 2027-01-08</span></div><div class="ritem"><b>GrowYourWealth:</b> A new step in US legislation on chip exports to China is expected at the start of the year. <span class="cmeta">export legislation · new step · 2027-01</span> <span class="tag">Nvidia (NVDA)</span></div><div class="ritem"><b>GrowYourWealth:</b> 2027 will be the year the positions built in 2026 pay off. <span class="cmeta">portfolio returns · recover · 2027</span></div></div></div>
+    </section>
+
+    <section class="sec fold">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>2 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>SpaceX (SPCX)</b> <span class="rel">supplies</span> <b>Anthropic</b> &mdash; computing capacity; the deal could be affected by the model-training dispute (WSJ)</div><div class="ritem"><b>AMD (AMD)</b> <span class="rel">competes with</span> <b>Nvidia (NVDA)</b> &mdash; the alternative for customers who want other accelerators</div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🔐</div><div><div class="title">Cybersecurity was one of the few areas with buyers on 30 December, after reports that the code of some Google AI models was compromised. Investors expect more spending on protecting data, models and infrastructure. <span class="tag">Cybersecurity</span></div></div></div><div class="irow"><div class="ic">🌎</div><div><div class="title">Diplomatic tension between the US and Cuba continues. <span class="tag">Geopolitics</span></div></div></div></div></div>
+    </section>
+
+    
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>New York Times</b> <span class="rel">article</span> &mdash; Report that SpaceX and Tesla engineers used Anthropic models to train their own systems. <span class="tag">GrowYourWealth</span></div><div class="ritem"><b>Wall Street Journal</b> <span class="rel">article</span> &mdash; Report that the dispute could affect the SpaceX-Anthropic compute deal. <span class="tag">GrowYourWealth</span></div><div class="ritem"><b>Nasdaq</b> <span class="rel">article</span> &mdash; Source of the intraday Treasury yields and oil prices on 30 December. <span class="tag">GrowYourWealth</span></div></div></div></section>
+
+    <section class="sec fold" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Short squeeze</b> &mdash; A sharp price rise caused when short sellers are forced to buy shares back.</div><div><b>Short interest</b> &mdash; Shares sold short and not yet bought back, shown here as a share of all shares outstanding.</div><div><b>Discount rate</b> &mdash; The rate used to convert future profits into today's value; when it rises, distant profits are worth less.</div><div><b>Tax-loss harvesting</b> &mdash; Selling losing positions before year-end to offset taxable gains.</div><div><b>Santa Claus rally</b> &mdash; Seasonal tendency for stocks to rise in the last five sessions of a year and the first two of the next.</div><div><b>HALEU</b> &mdash; High-assay low-enriched uranium, a fuel needed by many advanced reactor designs.</div></div></div>
+    </section>
+  </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
+</div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
+})();</script>
+<script>function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'← Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to…',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();</script>
+</body>
+</html>
