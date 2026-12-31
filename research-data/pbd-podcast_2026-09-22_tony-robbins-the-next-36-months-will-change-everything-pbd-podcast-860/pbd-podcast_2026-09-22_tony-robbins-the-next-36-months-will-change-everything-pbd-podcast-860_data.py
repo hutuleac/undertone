@@ -245,3 +245,13 @@ REFERENCES = [{'kind': 'book',
   'by': 'Tony Robbins',
   'note': 'His own; 8 to 12 investments that do not move together.'},
  {'kind': 'person', 'name': 'Ray Dalio', 'by': 'Tony Robbins', 'note': "The source of the 'holy grail' idea."}]
+
+PLAYBOOK = [{'name': 'Vet a fund manager',
+  'when': 'before you hand over money',
+  'steps': ['Ask for audited accounts; without them, stop',
+            'Look for steady results over many funds, not one hit',
+            'Ask if the results came from luck or timing',
+            'Do not be the one they learn on']},
+ {'name': 'Think in percentages',
+  'when': 'sizing an investment',
+  'steps': ['Decide the share of your wealth, not a fixed sum', 'Keep each position small', 'Keep enough money you can reach quickly']}]

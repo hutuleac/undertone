@@ -193,3 +193,13 @@ GLOSSARY = [
 REFERENCES = [{'kind': 'person', 'name': 'Tom DeMark', 'by': 'Raoul Pal', 'note': 'Teaches his own indicators.'},
  {'kind': 'person', 'name': 'Peter Brandt', 'by': 'Raoul Pal', 'note': 'Classical charting.'},
  {'kind': 'tool', 'name': 'TradingView', 'by': 'Raoul Pal', 'note': 'Where he sets up his log regression channels.'}]
+
+PLAYBOOK = [{'name': 'Log regression channel',
+  'when': 'to see how far a price is from its trend',
+  'steps': ['Ask AI to write the indicator for TradingView',
+            'Use weekly or monthly charts',
+            'Look for one or more deviations below the trend',
+            'Use it for big decisions, not for trading']},
+ {'name': 'Size by volatility',
+  'when': 'choosing how much of each asset',
+  'steps': ['Compare how much each one normally moves', 'Give the wilder one less weight', 'Keep some cash for the yearly shock']}]

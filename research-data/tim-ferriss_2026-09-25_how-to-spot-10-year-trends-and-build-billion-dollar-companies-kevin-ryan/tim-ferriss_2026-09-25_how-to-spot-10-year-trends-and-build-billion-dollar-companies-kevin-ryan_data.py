@@ -241,3 +241,12 @@ REFERENCES = [{'kind': 'book',
   'by': 'Kevin Ryan',
   'note': 'Changed his view of psychedelics at 54.'},
  {'kind': 'tool', 'name': 'foundersjourney.org', 'by': 'Tim Ferriss', 'note': "Kevin Ryan's exercise for spotting 10-year trends."}]
+
+PLAYBOOK = [{'name': 'Twenty trends',
+  'when': 'looking for a business to start',
+  'steps': ['List 20 trends that will last 10 years',
+            'For each, ask what will exist that does not exist today',
+            'Ask who supplies the winners']},
+ {'name': 'Two-week crush',
+  'when': 'you have a new idea',
+  'steps': ['Do not write a business plan yet', 'Wait two weeks', 'If it still will not leave you alone, start']}]

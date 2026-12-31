@@ -250,3 +250,15 @@ REFERENCES = [{'kind': 'show', 'name': "All-In: Google's AI Brain Drain", 'by': 
   'by': 'Jordi Visser',
   'note': 'He combined it with other interviews in one prompt.'},
  {'kind': 'article', 'name': 'Louis-Vincent Gave on the yen', 'by': 'Jordi Visser', 'note': 'Shaped his view of the economy.'}]
+
+PLAYBOOK = [{'ai': 'research',
+  'kind': 'prompt',
+  'name': 'Score your own views over time',
+  'what': 'Ask it to "analyze a chronological series of weekly market commentary transcripts" and track how conviction changes',
+  'who': 'Jordi Visser',
+  'theme': 'portfolio-scorecard'},
+ {'name': 'Track a view over time',
+  'when': 'with anyone you follow closely',
+  'steps': ['Collect their transcripts in date order',
+            'Ask AI to score long-term conviction, short-term outlook and appetite for risk',
+            'Look at what changed and when']}]

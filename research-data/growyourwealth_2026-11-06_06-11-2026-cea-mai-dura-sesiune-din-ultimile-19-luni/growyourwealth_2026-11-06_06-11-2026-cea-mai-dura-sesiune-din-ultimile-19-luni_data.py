@@ -258,3 +258,11 @@ GLOSSARY = [
     {"term": "ARR", "def": "Annualized run-rate revenue from capacity in service and contracted; not realized GAAP revenue."},
     {"term": "GB200 NVL72", "def": "Nvidia's rack-scale AI system of 72 GPUs, whose power and cooling Vertiv co-developed."},
 ]
+
+PLAYBOOK = [{'name': 'Five checks after a crash',
+  'when': 'in the days after a big fall',
+  'steps': ['Test the reason you own it, not the price',
+            'Add up everything exposed to the same risk',
+            'Buy in stages, once prices settle',
+            'Keep a cash reserve',
+            'Make no permanent decision on a temporary feeling']}]

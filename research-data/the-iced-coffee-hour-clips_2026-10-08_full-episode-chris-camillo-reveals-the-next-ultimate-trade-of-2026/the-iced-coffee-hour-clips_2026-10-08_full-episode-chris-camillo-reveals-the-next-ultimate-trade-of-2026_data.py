@@ -199,3 +199,13 @@ GLOSSARY = [
     {"term": "Sensor Tower", "def": "App and game tracking service; historically accurate on Steam, new to console estimates."},
     {"term": "Vibes investing", "def": "Camillo's term for buying or shorting on narrative and hype rather than unit or revenue benchmarks."},
 ]
+
+PLAYBOOK = [{'name': 'Is the drop structural?',
+  'when': 'a share you own falls on news',
+  'steps': ['Find what is driving the drop',
+            'Ask if it changes the long term',
+            'If not, he buys more',
+            'If it does, look again and perhaps trim']},
+ {'name': 'Scrolling with limits',
+  'when': 'if your work needs social media',
+  'steps': ['Keep the phone in black and white', 'Turn colour on only when you use it on purpose', 'Set fixed hours for research']}]

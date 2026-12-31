@@ -435,6 +435,26 @@
    "def": "Term for the mindset shaped by life under Soviet socialism."
   }
  ],
+ "playbook": [
+  {
+   "name": "No doubt",
+   "when": "about a key hire or co-founder",
+   "steps": [
+    "Notice that you doubt",
+    "Accept that you already know the answer",
+    "Decide, and do not delay the unpleasant part"
+   ]
+  },
+  {
+   "name": "Stay up and fight",
+   "when": "for a couple who also work together",
+   "steps": [
+    "Do not go to bed angry",
+    "Say out loud what bothers you",
+    "Stay up until it is settled"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "book",

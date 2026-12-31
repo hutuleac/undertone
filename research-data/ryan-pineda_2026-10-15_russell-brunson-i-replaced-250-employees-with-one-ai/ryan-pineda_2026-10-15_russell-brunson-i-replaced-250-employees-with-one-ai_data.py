@@ -230,3 +230,25 @@ GLOSSARY = [
 
 REFERENCES = [{'kind': 'book', 'name': 'Opportunity (Eben Pagan)', 'by': 'Russell Brunson', 'note': 'Fewer giant chances, far more small ones.'},
  {'kind': 'person', 'name': 'Myron Golden', 'by': 'Russell Brunson', 'note': 'Four levels of value, from muscle to imagination.'}]
+
+PLAYBOOK = [{'ai': 'writing',
+  'kind': 'workflow',
+  'name': 'Write sales videos from the best ones',
+  'what': 'AI analyzed 37 strong sales videos for their shared script structure, then the author added their own voice and stories',
+  'steps': ['Transcribe the strongest examples in your field',
+            'Ask for the structure they share',
+            'Give it samples of your voice and your stories'],
+  'who': 'Russell Brunson, who sells AI setups',
+  'theme': 'ai-copy-sales'},
+ {'ai': 'business',
+  'kind': 'tip',
+  'name': 'Turn course exercises into copy-paste prompts',
+  'what': 'The reader learns the idea, then pastes a prompt that does the exercise',
+  'who': 'Russell Brunson, who sells courses',
+  'theme': 'ai-copy-sales'},
+ {'name': 'Learn from the best scripts',
+  'when': 'writing a sales video',
+  'steps': ['Collect the best examples in your field',
+            'Have AI transcribe them and find the common structure',
+            'Teach it your voice',
+            'Add your own stories']}]

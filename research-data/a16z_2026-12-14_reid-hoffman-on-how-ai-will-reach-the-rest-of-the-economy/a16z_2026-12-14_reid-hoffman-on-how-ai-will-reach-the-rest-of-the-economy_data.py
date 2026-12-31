@@ -231,3 +231,12 @@ GLOSSARY = [
     {"term": "Token spend", "def": "What a company pays for AI model usage."},
     {"term": "SPV memo", "def": "Investment write-up for a special purpose vehicle, a one-deal fund."},
 ]
+
+PLAYBOOK = [{'name': 'Ask what is wrong with it',
+  'when': 'before you build an idea',
+  'steps': ['Explain the idea to the smartest people you know and to AI',
+            'Ask each one: what is wrong with my idea?',
+            'Repeat as the idea changes']},
+ {'name': 'Say it, then ship it',
+  'when': 'before you need to raise money',
+  'steps': ['Meet investors early, before you raise', 'Tell them what you will ship in three months', 'Ship it']}]

@@ -361,3 +361,12 @@ GLOSSARY = [
     {"term": "Closet indexing", "def": "An active fund charging active fees while hugging its benchmark."},
     {"term": "Power law", "def": "In venture, a few winners return the fund — Sheel Mohnot expects ~10 companies to drive a $2B target."},
 ]
+
+PLAYBOOK = [{'name': 'Never-sell bucket',
+  'when': 'for your best companies',
+  'steps': ['Put the few best in a separate group', 'Review them when the business gets worse, not when the price looks high']},
+ {'name': 'Rules on a calm day',
+  'when': 'to protect you from yourself',
+  'steps': ['Write the rules when nothing is happening',
+            'Automate what you add and how you rebalance',
+            'Wait 30 days before changing anything during a storm']}]

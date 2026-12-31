@@ -232,3 +232,10 @@ GLOSSARY = [
     {"term": "PCE", "def": "Personal Consumption Expenditures price index, a US inflation measure published by the BEA."},
     {"term": "Inference", "def": "Running a trained AI model for users, as opposed to training it."},
 ]
+
+PLAYBOOK = [{'name': 'Sell in euphoria, buy in panic',
+  'when': 'his own rule for 2027',
+  'steps': ['Set the exit in advance: portfolio target, extreme greed, VIX below 14',
+            'Sell when all are true, even positions at a loss',
+            'Start again smaller',
+            'Add only in panic, with VIX above 20 to 25']}]

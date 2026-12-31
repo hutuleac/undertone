@@ -390,6 +390,18 @@
    "def": "A stock's forward price-to-earnings ratio divided by its expected earnings growth rate; a low PEG suggests valuation isn't outrunning growth."
   }
  ],
+ "playbook": [
+  {
+   "name": "Size by probability, with an exit",
+   "when": "for a speculative position",
+   "steps": [
+    "Estimate the chance it works",
+    "Put in about the same share of your money",
+    "Decide the exit first: for him, a break of the lows",
+    "Come back only when the price is above its 200-day average"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "show",

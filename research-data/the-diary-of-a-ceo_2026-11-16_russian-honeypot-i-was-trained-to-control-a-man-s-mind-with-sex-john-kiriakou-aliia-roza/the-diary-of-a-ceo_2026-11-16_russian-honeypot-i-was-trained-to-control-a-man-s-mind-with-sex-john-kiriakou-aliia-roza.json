@@ -296,6 +296,18 @@
    "def": "Handing an asset to a successor case officer in person."
   }
  ],
+ "playbook": [
+  {
+   "name": "Spot the mirror",
+   "when": "someone new seems too perfect",
+   "steps": [
+    "Change your gesture and see if they copy it",
+    "Notice endless 'me too'",
+    "Be careful with early talk of soulmates",
+    "Watch for doubts planted about your friends"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "book",

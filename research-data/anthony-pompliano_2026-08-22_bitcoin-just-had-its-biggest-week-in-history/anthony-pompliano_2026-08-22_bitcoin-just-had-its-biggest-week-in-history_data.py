@@ -391,3 +391,7 @@ GLOSSARY = [
      "a discounted-cash-flow model — central to Visser's argument that competition uncertainty is "
      "compressing valuation multiples across the AI trade."},
 ]
+
+PLAYBOOK = [{'name': 'Size by probability',
+  'when': 'deciding how much to put into one idea',
+  'steps': ['Ask how likely you think the idea is to be right', 'Put in about that share: 5% likely, about 5% of your savings']}]

@@ -221,3 +221,10 @@ GLOSSARY = [
 ]
 
 REFERENCES = [{'kind': 'show', 'name': "The Economist's interview with Elon Musk", 'by': 'Raoul Pal', 'note': 'On the economic singularity.'}]
+
+PLAYBOOK = [{'name': 'Cash for the fall',
+  'when': 'before you invest',
+  'steps': ['Work out how much loss, in money, you can really bear',
+            'Keep that amount in cash',
+            'Invest only the rest, without debt',
+            'Use the cash when the market falls']}]

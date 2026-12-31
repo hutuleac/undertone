@@ -187,3 +187,18 @@ GLOSSARY = [
     {"term": "Regime model", "def": "A model that classifies the market state (bull, mixed, stress/bear) rather than predicting a price."},
     {"term": "Prediction market", "def": "An exchange (Polymarket, Kalshi) where traders buy contracts on outcomes; prices read as crowd-implied odds."},
 ]
+
+PLAYBOOK = [{'ai': 'research',
+  'kind': 'tip',
+  'name': 'Ask why two companies attack the same space differently',
+  'what': 'Better than show me the next big stock: ask how A and B differ and who has the edge',
+  'who': 'Eric Jackson',
+  'theme': 'retail-and-ai'},
+ {'name': 'Three questions before selling',
+  'when': 'when a share disappoints',
+  'steps': ['Did I misjudge the management?', 'Was I too early?', 'Is this a blip or something serious?']},
+ {'name': 'Ask AI a harder question',
+  'when': 'researching companies',
+  'steps': ["Do not ask for 'the next' winner",
+            'Take two companies going after the same market',
+            'Ask why they do it differently and who has the edge']}]

@@ -466,6 +466,41 @@
    "def": "US-listed certificate representing shares of a foreign company."
   }
  ],
+ "playbook": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Stress-test a trend before investing",
+   "what": "Ask a model to validate it, find exposed companies and check what is priced in",
+   "steps": [
+    "State the trend you see",
+    "Ask the model to validate it",
+    "Ask which companies are exposed",
+    "Check what is already priced in"
+   ],
+   "tool": "ChatGPT, Claude, Grok",
+   "theme": "method"
+  },
+  {
+   "name": "Four tests for a trend",
+   "when": "you notice something before the market does",
+   "steps": [
+    "Does it really move sales, image or costs for a listed company?",
+    "Do investors already know?",
+    "Is something bigger happening at that company?",
+    "When will everyone else find out?"
+   ]
+  },
+  {
+   "name": "Pay for risk with trade-offs",
+   "when": "if you want to take big risks at all",
+   "steps": [
+    "Keep a separate account for risk",
+    "Fund it with money you would have spent on treats or the casino",
+    "Never use college or retirement money"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "book",

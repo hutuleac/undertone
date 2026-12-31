@@ -251,3 +251,10 @@ REFERENCES = [{'kind': 'book',
  {'kind': 'show', 'name': 'Ronin', 'by': 'Max Levchin', 'note': 'Whenever there is any doubt, there is no doubt.'},
  {'kind': 'show', 'name': 'Seven Samurai', 'by': 'Max Levchin', 'note': 'Leadership.'},
  {'kind': 'person', 'name': 'Jens Voigt', 'by': 'Max Levchin', 'note': "'Shut up legs.'"}]
+
+PLAYBOOK = [{'name': 'No doubt',
+  'when': 'about a key hire or co-founder',
+  'steps': ['Notice that you doubt', 'Accept that you already know the answer', 'Decide, and do not delay the unpleasant part']},
+ {'name': 'Stay up and fight',
+  'when': 'for a couple who also work together',
+  'steps': ['Do not go to bed angry', 'Say out loud what bothers you', 'Stay up until it is settled']}]

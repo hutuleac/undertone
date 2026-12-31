@@ -212,3 +212,10 @@ REFERENCES = [{'kind': 'show',
   'by': 'Jordi Visser',
   'note': 'The one podcast to hear that week.'},
  {'kind': 'show', 'name': 'Latent Space with Marc Andreessen', 'by': 'Jordi Visser', 'note': 'AI as the best use for crypto.'}]
+
+PLAYBOOK = [{'name': 'Size by probability, with an exit',
+  'when': 'for a speculative position',
+  'steps': ['Estimate the chance it works',
+            'Put in about the same share of your money',
+            'Decide the exit first: for him, a break of the lows',
+            'Come back only when the price is above its 200-day average']}]

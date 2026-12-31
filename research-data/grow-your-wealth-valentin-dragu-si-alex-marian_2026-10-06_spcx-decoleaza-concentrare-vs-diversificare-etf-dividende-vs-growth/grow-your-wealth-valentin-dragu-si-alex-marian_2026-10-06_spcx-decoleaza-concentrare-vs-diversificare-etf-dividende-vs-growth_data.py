@@ -244,3 +244,7 @@ GLOSSARY = [
     {"term": "HALEU", "def": "High-assay low-enriched uranium, fuel for advanced reactors; Centrus's structural edge."},
     {"term": "Lockup expiry", "def": "The date insiders and early holders may first sell shares after a listing."},
 ]
+
+PLAYBOOK = [{'name': 'Total growth, not dividend',
+  'when': 'choosing between growth and income',
+  'steps': ['Add price growth and dividend together', 'Build capital first', 'Move towards steady payers when you need the income']}]

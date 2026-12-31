@@ -184,3 +184,7 @@ GLOSSARY = [
     {"term": "Barbell", "def": "Pairing highly resilient assets with high-risk disruption bets and little in between."},
     {"term": "Ego tax", "def": "The cost of doing things to feed your ego or audience instead of what you actually want."},
 ]
+
+PLAYBOOK = [{'name': 'Amateur or professional?',
+  'when': 'when you need help',
+  'steps': ['If the problem is already solved, hire an expert', 'If nobody has solved it, let amateurs try']}]

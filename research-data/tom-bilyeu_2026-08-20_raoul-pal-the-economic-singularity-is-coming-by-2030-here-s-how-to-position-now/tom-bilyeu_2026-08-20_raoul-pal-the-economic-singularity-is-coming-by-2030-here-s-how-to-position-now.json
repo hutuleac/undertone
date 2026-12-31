@@ -365,6 +365,18 @@
    "def": "A recovery or growth pattern where different segments of the population or economy diverge sharply — one group's fortunes rising while another's decline — rather than moving together."
   }
  ],
+ "playbook": [
+  {
+   "name": "Cash for the fall",
+   "when": "before you invest",
+   "steps": [
+    "Work out how much loss, in money, you can really bear",
+    "Keep that amount in cash",
+    "Invest only the rest, without debt",
+    "Use the cash when the market falls"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "show",

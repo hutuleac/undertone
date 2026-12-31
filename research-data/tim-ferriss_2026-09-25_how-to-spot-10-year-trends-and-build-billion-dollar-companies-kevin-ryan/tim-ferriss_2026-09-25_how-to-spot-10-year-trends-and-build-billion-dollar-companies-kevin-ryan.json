@@ -506,6 +506,26 @@
    "def": "An MDMA-related compound with shorter, gentler effects, developed by Transcend for PTSD."
   }
  ],
+ "playbook": [
+  {
+   "name": "Twenty trends",
+   "when": "looking for a business to start",
+   "steps": [
+    "List 20 trends that will last 10 years",
+    "For each, ask what will exist that does not exist today",
+    "Ask who supplies the winners"
+   ]
+  },
+  {
+   "name": "Two-week crush",
+   "when": "you have a new idea",
+   "steps": [
+    "Do not write a business plan yet",
+    "Wait two weeks",
+    "If it still will not leave you alone, start"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "book",

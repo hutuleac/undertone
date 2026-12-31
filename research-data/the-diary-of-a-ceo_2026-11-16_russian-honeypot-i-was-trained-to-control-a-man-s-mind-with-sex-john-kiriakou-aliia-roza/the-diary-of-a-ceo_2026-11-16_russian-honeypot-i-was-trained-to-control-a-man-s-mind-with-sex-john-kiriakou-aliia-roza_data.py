@@ -175,3 +175,10 @@ REFERENCES = [{'kind': 'book',
   'by': 'Aliia Roza',
   'note': 'Her own; how to spot manipulation.'},
  {'kind': 'show', 'name': 'To Die For (Neil Strauss)', 'by': 'Aliia Roza', 'note': 'She tells her story there.'}]
+
+PLAYBOOK = [{'name': 'Spot the mirror',
+  'when': 'someone new seems too perfect',
+  'steps': ['Change your gesture and see if they copy it',
+            "Notice endless 'me too'",
+            'Be careful with early talk of soulmates',
+            'Watch for doubts planted about your friends']}]

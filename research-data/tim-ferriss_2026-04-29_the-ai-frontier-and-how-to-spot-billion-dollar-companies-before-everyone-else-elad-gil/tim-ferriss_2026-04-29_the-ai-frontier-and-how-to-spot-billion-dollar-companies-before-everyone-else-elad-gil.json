@@ -608,6 +608,59 @@
    "def": "An anesthetic injection near neck nerves explored as a nervous-system 'reset' for PTSD and similar conditions."
   }
  ],
+ "playbook": [
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Demand primary sources and run it in several models",
+   "what": "Ask for the data, the original sources, a summary and a double check, then compare what each model says",
+   "steps": [
+    "Ask it to aggregate the data",
+    "Ask for primary sources and a check",
+    "Run the same question in two or three models"
+   ],
+   "who": "Elad Gil",
+   "theme": "learning-and-health"
+  },
+  {
+   "ai": "research",
+   "kind": "tip",
+   "name": "Audit your own past decisions with a coding agent",
+   "what": "Feed it years of records and ask which sources brought good results and what holding longer would have done",
+   "tool": "Claude Code",
+   "who": "Tim Ferriss",
+   "theme": "learning-and-health"
+  },
+  {
+   "name": "Four tests for an AI product",
+   "when": "deciding if it will last",
+   "steps": [
+    "Does it get much better when the model does?",
+    "Is it deep in how people work?",
+    "Does it own data nobody else has?",
+    "Is it the main place where the records live?"
+   ]
+  },
+  {
+   "name": "One or two beliefs",
+   "when": "judging a late-stage investment",
+   "steps": [
+    "Write what you must believe for it to become big",
+    "One or two beliefs: look closer",
+    "Three: too complicated",
+    "None: it does not make sense"
+   ]
+  },
+  {
+   "name": "Board seat as a job",
+   "when": "adding someone to the board",
+   "steps": [
+    "Write a job description for the seat",
+    "Look for someone you could work with for years",
+    "Accept a lower price for a better person"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "article",

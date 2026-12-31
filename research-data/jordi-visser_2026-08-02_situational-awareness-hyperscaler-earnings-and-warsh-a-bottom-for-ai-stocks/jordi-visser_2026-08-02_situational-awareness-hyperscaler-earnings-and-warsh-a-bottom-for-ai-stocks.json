@@ -395,6 +395,18 @@
    "def": "The estimated value of a company's cash flows far into the future; Visser argues AI's pace of disruption makes this unknowable for many code-based businesses, which by itself compresses valuation multiples independent of near-term earnings."
   }
  ],
+ "playbook": [
+  {
+   "name": "Follow-through day",
+   "when": "after a panic low in the market",
+   "steps": [
+    "Do not try to call the exact bottom",
+    "Wait about 4 to 10 sessions for a clear rise on high volume",
+    "Prefer names still above a rising 200-day average",
+    "Start small"
+   ]
+  }
+ ],
  "references": [
   {
    "kind": "show",

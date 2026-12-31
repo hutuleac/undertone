@@ -195,3 +195,10 @@ GLOSSARY = [
 
 REFERENCES = [{'kind': 'show', 'name': 'Invest Like the Best with Sam Altman', 'by': 'Jordi Visser', 'note': "One of Altman's better interviews."},
  {'kind': 'show', 'name': 'Ezra Klein with Kevin Rudd', 'by': 'Jordi Visser', 'note': 'Why China may give its AI away.'}]
+
+PLAYBOOK = [{'name': 'Follow-through day',
+  'when': 'after a panic low in the market',
+  'steps': ['Do not try to call the exact bottom',
+            'Wait about 4 to 10 sessions for a clear rise on high volume',
+            'Prefer names still above a rising 200-day average',
+            'Start small']}]

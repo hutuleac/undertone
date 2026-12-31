@@ -238,3 +238,10 @@ GLOSSARY = [
     {"term": "Permanent capital", "def": "Investor money that cannot be withdrawn on demand, letting the manager hold for the long term."},
     {"term": "Pod trader", "def": "A highly compensated trader at a multi-manager fund who runs a leveraged short-term book."},
 ]
+
+PLAYBOOK = [{'name': 'Will it stand the test of time?',
+  'when': 'choosing a company to keep for years',
+  'steps': ['Can someone replace what it does?',
+            'Can it live without raising new money?',
+            'Would it survive high rates or a pandemic?',
+            'Do profits keep growing?']}]

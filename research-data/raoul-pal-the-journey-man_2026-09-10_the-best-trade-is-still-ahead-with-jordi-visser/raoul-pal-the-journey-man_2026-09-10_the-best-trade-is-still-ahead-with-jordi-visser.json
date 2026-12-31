@@ -335,5 +335,37 @@
    "term": "Axie Infinity",
    "def": "A play-to-earn crypto game Visser cites as the case study that first drew him into crypto, and as an early model for how a virtual/tokenized economy can function."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Add a coordinator agent once you run many",
+   "what": "Managing 75 agents took two hours a morning until one took over the fixes",
+   "who": "Jordi Visser",
+   "theme": "agent-spend-explosion"
+  },
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "A personal morning newspaper",
+   "what": "Agents collect from chosen sites and cross-check what is trending",
+   "steps": [
+    "Pick the sites you trust",
+    "Have an agent collect each morning",
+    "Cross-check against trending posts"
+   ],
+   "who": "Jordi Visser",
+   "theme": "agent-spend-explosion"
+  },
+  {
+   "name": "Three thirds, never touched",
+   "when": "for people who trade too much",
+   "steps": [
+    "Split into Nasdaq, S&P 500 and Bitcoin",
+    "Do not rebalance",
+    "Be ready for Bitcoin to become most of it"
+   ]
+  }
  ]
 }
