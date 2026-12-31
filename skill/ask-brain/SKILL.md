@@ -19,7 +19,7 @@ description: |
 3. If results are thin, widen once: drop a filter, try a synonym, or grep the transcripts
    (`research-data/*/*.txt`) for the wording. Then say what is missing.
 4. Answer in the user's language, conclusion first, then 3-6 dated points. Rules:
-   - Every point carries its date and a link to the brief (`https://hutuleac.github.io/undertone/<html>`);
+   - Every point carries its date and a link to the brief (`https://hutuleac.github.io/undertone/briefs/<html>`);
      quotes also carry the video link.
    - Show changes of mind in date order and name who disagrees.
    - `[holder unclear]` and evidence bullets have no confirmed speaker: say "on <show>", or open the brief to check.

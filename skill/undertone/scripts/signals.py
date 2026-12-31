@@ -20,6 +20,8 @@ import math
 import sqlite3
 from collections import defaultdict
 
+from build_kb import BRIEFS
+
 RECENT_N, PRIOR_N = 30, 90  # briefs, newest first; prior = the PRIOR_N before the recent ones
 EMERGE_LIFT, MAINSTREAM_PCT = 1.25, 30  # emerging = recent share >= 1.25x prior and under 30% of briefs
 _POS = ("OWN", "BUY", "ADD", "POSITIVE", "LONG", "BULL")
@@ -215,7 +217,7 @@ def _body(rows, claims, notes):
         th = "".join(f'<div class="sig-theme"><b>{esc(_plain(t, 200))}</b> {esc(_plain(l))}</div>' for t, l in r["themes"])
         nt = "".join(f'<div class="m-blurb">{esc(x)}</div>' for x in r["notes"]) if notes else ""
         items.append(f'<li><span class="m-date">{esc(r["date"])}</span><span class="m-channel">{esc(r["channel"])}</span>'
-                     f'<a href="{esc(r["html"])}">{esc(r["title"])}</a>{th}{nt}</li>')
+                     f'<a href="{BRIEFS}{esc(r["html"])}">{esc(r["title"])}</a>{th}{nt}</li>')
     out = f'<ul class="mentions">{"".join(items)}</ul>' if items else ""
     if claims:
         out += ('<div class="sig-fwd"><span>Where speakers see it heading</span><ul>' + "".join(

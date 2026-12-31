@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: 200GW Hiding in the Grid, Sodium Batteries 10x Cheaper, Wave-Powered Datacenters</title>
+<meta name="description" content="the grid is the AI bottleneck · behind-the-meter gas · flexibility is the near-term alpha · solar+battery economics · fission &amp; fusion timelines · space, ocean &amp; geothermal moonshots · Peter H. Diamandis">
+<meta property="og:site_name" content="underTone">
+<meta property="og:title" content="200GW Hiding in the Grid, Sodium Batteries 10x Cheaper, Wave-Powered Datacenters">
+<meta property="og:description" content="the grid is the AI bottleneck · behind-the-meter gas · flexibility is the near-term alpha · solar+battery economics · fission &amp; fusion timelines · space, ocean &amp; geothermal moonshots · Peter H. Diamandis">
+<meta property="og:image" content="https://hutuleac.github.io/undertone/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(16.5px,1.16vw,19.5px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(14.5px,1.12vw,17.5px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(13.5px,1.03vw,15.5px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:15.5px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:17.5px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(26px,3.68vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(14.5px,1.12vw,16.5px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(13.5px,1.03vw,16px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:15.5px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(17px,1.15vw,19px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15.5px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(28px,3.66vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:19.5px;}
+.playbook ol{margin:0;padding-left:18px;font-size:16px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:13px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(22px,2.42vw,30px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(18.5px,1.3vw,21px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(17px,1.15vw,18.5px);line-height:1.6;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:calc(9px + .8em - 3.5px);width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(16.5px,1.21vw,19.5px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:14.5px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:16px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:16px;color:#171916;}
+.namechip span{font-size:14.5px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:15.5px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(15.5px,1.05vw,17px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:13.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:15px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(15.5px,1.05vw,17px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:13px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:13px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(17.5px,1.42vw,21px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:13px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:16px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:14.5px;line-height:1.5;color:var(--muted);}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:25px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:17px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:calc(8px + .75em - 3.5px);}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:18px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:16px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:13px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:13.5px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:15.5px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script data-goatcounter="https://undertone-hithub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="page brief">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="../index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>200GW Hiding in the Grid, Sodium Batteries 10x Cheaper, Wave-Powered Datacenters</h1>
+    <div class="byline">
+      Channel: <b>Peter H. Diamandis</b> &middot; Speaker: <b>Ramez Naam (Planetary VC) with Peter Diamandis, Alex Wissner-Gross, Dave Blundin, Salim Ismail</b> &middot; <b>2026-08-15</b>
+      <div class="stats-line"><span class="threads">6 threads · the grid is the AI bottleneck · behind-the-meter gas · flexibility is the near-term alpha · solar+battery economics · fission &amp; fusion timelines · space, ocean &amp; geothermal moonshots &middot; </span><a href="https://www.youtube.com/watch?v=LUFJE5QkINg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li>Energy is not an AI cost problem — it is a queue problem. Power is ~5–<b>10%</b> of data center cost ($35B of a $50B gigawatt build is chips), yet it gates everything.</li><li>The poles and wires are the binding constraint, not generation. Generation interconnect queues went from 15 months two decades ago to ~45 months; a new hundreds-of-MW load request in ERCOT today gets power around 2031–32.</li><li>Chips are outrunning the grid roughly 2:1: GPU manufacturing scheduled through 2030 implies ~230 GW of demand against ~100 GW of projected US grid buildout.</li><li>The overlooked number: rest-of-rack IT plus cooling nearly doubles a data center's draw versus GPU nameplate — most demand forecasts undercount by ~half.</li><li>The near-term alpha is flexibility, not new generation. US grid demand swings 400→600 GW; 100 hours of flexibility a year unlocks ~100 GW and roughly <b>$5T</b> of data center capex on wires that already exist.</li><li>Solar+battery is now the fastest project you can build (12 months) and the first 24/7 solar plants are live — UAE's 1 GW round-the-clock plant runs <b>$6</b>/W against $15/W for the last US nuclear build.</li><li>Naam is deflationary where it counts: solar has 4–8x of cost decline left, not another 1000x; RSI is concave; SMRs for data centers are 'still kind of a fiction'; space compute looks prohibitive for 15–20 years.</li><li>Four routes to a terawatt of AI power: equatorial deserts (solar+batteries), fission/fusion, orbit, and the ocean — with advanced geothermal as a possible fifth.</li></ol></div>
+    </section>
+
+    
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
+    
+<section class="theme fold" id="grid-bottleneck">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#a23f22;">High conviction — core thesis</span>
+    <span class="theme-status">STRUCTURAL CONSTRAINT — ERCOT LOAD REQUESTS TODAY GET POWER ~2031–32</span><span class="ttag">energy</span><span class="ttag">ai-infra</span>
+  </div>
+  <h2 style="border-left:4px solid #a23f22;">The bottleneck is speed-to-power, and it is the wires — not generation, not cost</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Power is a rounding error in AI economics and the hardest thing to get: hyperscalers would take electricity at twice the price tomorrow, but nobody can sell it to them for years.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 6 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span>A gigawatt data center runs ~<b>$50B</b> capex, ~$35B of it chips — power is roughly 5–10% of the build, so cost is not the issue, delivery is.</li><li><span class="dot" style="background:#a23f22;"></span>Generation interconnect queues: 15 months twenty years ago → approaching 45 months. Load-side waits at three US sites rose another 6–7 months in a single 7-month window.</li><li><span class="dot" style="background:#a23f22;"></span>ERCOT peaks around 80 GW and is sitting on well over 200 GW of load requests — mostly speculative, and the volume itself jams the queue.</li><li><span class="dot" style="background:#a23f22;"></span>GPU manufacturing scheduled to 2030 implies ~230 GW of power demand (Naam's range: 200–275) versus ~100 GW of projected US grid buildout — chips are running at twice the pace of wires.</li><li><span class="dot" style="background:#a23f22;"></span>Most forecasts miss half the load: people multiply Blackwell nameplate by unit count and forget the rest of the rack plus cooling, which nearly doubles total draw.</li><li><span class="dot" style="background:#a23f22;"></span>Utilities are paid cost-plus (~<b>10%</b> on capex) and outgun their own commissions — there is no incentive to build fast, and Naam has seen only 2–3 startups ever attack poles-and-wires speed, none impressive.</li><li><span class="dot" style="background:#a23f22;"></span>Politics is now a live risk: <b>71%</b> of Americans oppose data centers — higher than oppose a nuclear plant nearby — and Governor Abbott just ordered an audit of Texas data center requests as election cover.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;If you put in a request for a hundreds of megawatts of power to build a data center today, good luck getting that power before 2031, 2032.&#8221;<cite>— Ramez Naam, on ERCOT, the fastest-moving grid in the US</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Nvidia (NVDA)</b><span>Primary driver of the 230 GW chip-side demand figure; separately criticized — CUDA is the moat, 'their chips are fine,' and Naam expects that moat to break this year or next as AI recompiles kernels for rival silicon.</span></div><div class="namechip"><b>AMD (AMD)</b><span>Named as making chips 'as good' as Nvidia's; the gap is CUDA and interconnect, and interconnect matters far more for training than for the inference workloads now taking 90–95% of the load.</span></div><div class="namechip"><b>Cerebras</b><span>Cited as an example of chips that draw more power because their transistors do more work — part of why power-demand forecasts based on prior-gen GPUs run low.</span></div><div class="namechip"><b>TSMC (TSM)</b><span>Appears in Dave Blundin's markup stack — 80% Nvidia margin on top of a 2x TSMC markup on top of a 2x model-provider markup, his argument that GPUs are ~20x the cost of turning sand into a chip.</span></div><div class="namechip"><b>Microsoft (MSFT)</b><span>Satya Nadella's 'warm shells are our limit' comment used as the canonical statement of the constraint: chips bought, nowhere to plug them in.</span></div><div class="namechip"><b>Huawei</b><span>Named as 'kind of getting there' on the chip side — part of the case that Nvidia's lead is narrowing.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Naam explicitly declines to say whether regulated utility stocks are buys or sells — he only notes regional monopolies 'stand to make a huge amount' where data centers can be built. Treat that as an observation, not a call.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="behind-the-meter">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Confirmed trend — supply constrained</span>
+    <span class="theme-status">GRID-SCALE GAS TURBINES SOLD OUT ~7 YEARS</span><span class="ttag">energy</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Behind-the-meter gas is how it's actually happening — and everything adjacent to a turbine is pivoting</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">If the grid makes you wait five years, you build your own power plant — which is more expensive per megawatt and completely rational when power is a tenth of your capex.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 4 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>Large grid-scale gas turbines (~400 MW class) are sold out roughly seven years out; GE and Hitachi are standing up new assembly lines to catch up.</li><li><span class="dot" style="background:#8a6918;"></span>Buyers are dropping to smaller units — Solar Turbines' 38 MW truck-mounted machine (40 of them make a gigawatt) — and even those have backlogs.</li><li><span class="dot" style="background:#8a6918;"></span>Boom Supersonic has pivoted its jet engine design into natural gas turbines for data centers, an illustration of how strong the pull is on anyone with turbine expertise.</li><li><span class="dot" style="background:#8a6918;"></span>This is exactly how Elon Musk stood up the Colossus data centers — which Anthropic now leases.</li><li><span class="dot" style="background:#8a6918;"></span>Naam's answer on why Nvidia won't vertically integrate into power: it doesn't need to (the incentives already pull turbine makers in), and powergen is low-margin and frictionful — the same reason its neocloud push retreated.</li><li><span class="dot" style="background:#8a6918;"></span>His preferred fix is regulatory, not corporate: pay utilities and their executives on how fast they deliver power rather than on capex, and technical solutions will appear.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Everyone is saying, look, if the grid is going to make me wait years and years and years, I'm just going to build my own power.&#8221;<cite>— Ramez Naam</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>GE, Hitachi</b><span>Named as building new turbine assembly lines against a ~7-year backlog. (Transcript says 'GE' and 'GE Hitachi' loosely — the specific corporate entities aren't disambiguated on air.)</span></div><div class="namechip"><b>Solar Turbines</b><span>Nothing to do with solar — makes the 38 MW semi-trailer turbine that has become the modular workaround; backlogged.</span></div><div class="namechip"><b>Boom Supersonic</b><span>Repurposed supersonic engine design into data center gas turbines — clearest signal of demand pulling capital out of adjacent aerospace.</span></div><div class="namechip"><b>Anthropic</b><span>Now leasing the Colossus capacity that was stood up on behind-the-meter cogeneration.</span></div></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="grid-flexibility">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">High conviction — near-term win</span>
+    <span class="theme-status">ERCOT INTERRUPTIBLE-LOAD RULE PASSED JUNE 2026; FERC LETTERS SENT TO SIX GRIDS</span><span class="ttag">energy</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">200 GW is already hiding in the grid — flexibility is the undervalued near-term trade</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">The US grid averages ~500 GW but swings from 400 GW on winter nights to 600 GW on summer afternoons; that 200 GW gap is roughly $10 trillion of AI capex sitting on wires that already exist.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Tyler Norris's paper (published early this year, before he joined Google) is Naam's pick for best electricity paper of the year: be flexible 100 hours a year — four days, <b>1%</b> downtime — and you unlock ~100 GW, about $5T of data center capex including chips.</li><li><span class="dot" style="background:#3f6b2e;"></span>ERCOT enacted the rule in June: qualify as interruptible load and your interconnect drops from five to seven years down to 12–18 months. FERC has since told the six other largest grids to do something similar.</li><li><span class="dot" style="background:#3f6b2e;"></span>Batteries are the other route — charge at midnight when the transmission line is idle, don't draw at peak. Naam's framing: batteries are a cache for electrons, and this makes the grid cacheable.</li><li><span class="dot" style="background:#3f6b2e;"></span>The constraint being relieved is the transmission line, substation and transformers — not the generators. There is no shortage of power plants.</li><li><span class="dot" style="background:#3f6b2e;"></span>EVs hold the bulk of US battery capacity, and every EV charging company Naam knows has pivoted to using its load-shaping tech for data centers.</li><li><span class="dot" style="background:#3f6b2e;"></span>His bottom line: flexibility plus EV load-shaping is worth roughly 100 GW — the next five years of AI data center growth — without building a single new wire.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;Batteries are a cache for electrons instead of data. So we're making our grid cacheable.&#8221;<cite>— Ramez Naam, on Alex Wissner-Gross's preemptive-multitasking analogy</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Emerald AI</b><span>Nvidia-funded, run by Varun Sivaram — does grid flexibility purely in software, orchestrating jobs to the right data center at the right time. Nvidia's actual bet on the energy problem.</span></div><div class="namechip"><b>Agentic Infrastructures</b><span>Naam has invested three times, possibly a fourth. Builds ~4 hours of on-site battery storage, charges overnight, avoids peak draw; claims ~10 GW of qualifying sites and helped drive the Texas rule it now benefits from.</span></div><div class="namechip"><b>WeaveGrid</b><span>Manages EV charging for utilities — the real EV constraint is the transformer on your block, since Teslas cluster by neighborhood. Repointing that load-shaping tech at data center accommodation. Naam is an investor.</span></div><div class="namechip"><b>Google (GOOGL)</b><span>Now employs Tyler Norris, author of the flexibility paper underpinning this entire thesis.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The enabling regulation is two months old. Naam calls the battery-plus-interruptible-load approach 'unusual' today and expects it to be common within 12 months — which is the thesis and the risk in one sentence.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="solar-batteries">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">High conviction — with an explicit ceiling</span>
+    <span class="theme-status">FIRST 24/7 SOLAR+BATTERY PLANTS LIVE — UAE, CHILE</span><span class="ttag">energy</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Solar+battery is the fastest megawatt you can buy — but the next 1000x isn't coming</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">A watt of solar went from $100 in 1975 to 8 cents from China, batteries are down 14x since 2010 with a potential 10x still ahead from sodium-ion — and yet Naam caps the remaining solar decline at 4–8x, not another thousandfold.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>9 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>The UAE has a 1 GW round-the-clock solar plant outside Dubai — guaranteed minimum output, built from 5 GW of solar and 19 GWh of batteries at about <b>$6</b>/W capex. Compare $15/W for the last US nuclear build, $4/W for the cheapest Chinese one.</li><li><span class="dot" style="background:#3f6b2e;"></span>Solar plus battery is now the fastest energy project available at 12 months — decisive when gas turbines are sold out for years.</li><li><span class="dot" style="background:#3f6b2e;"></span>Sodium is far more abundant than lithium; sodium-ion could take battery costs down another factor of 10, and Naam expects batteries to drop ~10x ultimately regardless.</li><li><span class="dot" style="background:#3f6b2e;"></span>The cost mechanism is Wright's law, not Moore's law — roughly <b>30%</b> off per cumulative doubling of scale. Solar is 8% of global electricity, leaving 4–6 doublings: a 4–8x decline, not 1000x. Dyson spheres would need far more.</li><li><span class="dot" style="background:#3f6b2e;"></span>The blocker in the US is land assembly, not economics — and the federal government is the largest landowner west of the Mississippi, concentrated in Nevada and Arizona. Naam: 'not something that interests the current administration.'</li><li><span class="dot" style="background:#3f6b2e;"></span><b>85%</b> of panels come from China and US tariffs double their price — 'we hurt ourselves by keeping them out.'</li><li><span class="dot" style="background:#3f6b2e;"></span>Geography works differently for sun than for oil: insolation varies at most 2x across inhabited places, while oil is wildly concentrated underground — solar's advantage is broad and shallow, and latitude matters far more than location.</li><li><span class="dot" style="background:#3f6b2e;"></span>Naam's siting picks are Australia above all (friendly government, land, world-class sun), then Chile and Mexico — though Chihuahua bans private behind-the-meter generation above ~500 kW, and labs want ironclad model-weight protection first.</li><li><span class="dot" style="background:#3f6b2e;"></span>Winter, not night, is the unsolved problem: London gets a sixth or seventh of the January insolation it gets in June, and electrifying heat with heat pumps roughly doubles Northern European winter demand.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;The problem for solar is not cost and it's not nighttime, because batteries are plunging in cost and are going to drop another 10x ultimately. It is winter.&#8221;<cite>— Ramez Naam</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Tesla (TSLA)</b><span>Musk stated on a recent earnings call he wants to build out 100 GW of solar capacity. Naam reads the motive as manufacturing capacity for space-based solar rather than the terrestrial US market.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Seasonal storage economics are brutal and unsolved: a battery's cost per unit of electricity is capex divided by cycles, so a pack cycled twice a year to shift power between seasons is uneconomic. Sand, compressed air and power-to-gas are all still speculative.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="fission-fusion">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contested — timelines will slip</span>
+    <span class="theme-status">SMRs OPTIMISTICALLY 2030–EARLY 2030s; HELION TARGETS 50 MW FOR MICROSOFT IN 2028</span><span class="ttag">energy</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Nuclear's problem is that we do it rarely — and AI may be the best thing that ever happened to it</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Fission is ruinously expensive outside China and South Korea for one reason: you never get good at what you do occasionally — which is why the entire investable thesis is manufacturing repetition, not reactor physics.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · 9 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>The cheapest gigawatts are the boring ones: stop closing plants (Germany shouldn't have), extend life, uprate, restart Three Mile Island — but that totals only a few GW.</li><li><span class="dot" style="background:#8a6918;"></span>China took the Westinghouse AP1000, localized the supply chain and built more than a dozen at 1.4 GW versus the West's roughly four at 1 GW. France stamped one light-water design out repeatedly and reached ~<b>80%</b> nuclear across ~60 plants; its newer EPR is a boondoggle.</li><li><span class="dot" style="background:#8a6918;"></span>Naam — a critic of this administration on other energy fronts — credits it with the best nuclear policy in recent memory, including loan guarantees for about eight large reactors. First units always overrun; costs sort out after three to five.</li><li><span class="dot" style="background:#8a6918;"></span>The SMR case is that manufacturing gets cheaper and construction does not — so move as much as possible into a factory with the fewest moving parts. Naam is skeptical of the awkward middle (Natrium, BWRX-300) that still requires field assembly. The awkward middle he distrusts is the ~1/3 GW class (Natrium, BWRX-300): factory-made components but field assembly, capturing neither large-plant economies nor factory learning rates.</li><li><span class="dot" style="background:#8a6918;"></span>Gen 3+/4 designs are passive safe — built to survive a 747 impact plus total grid loss. Fukushima melted down because grid-powered coolant pumps died with the transmission lines.</li><li><span class="dot" style="background:#8a6918;"></span>Fusion's quiet regulatory win: the NRC regulates it like hospital radiological imaging rather than like fission, decided during COVID. Physically it cannot melt down — fission is default-on, fusion is default-off — though neutron damage still forces parts replacement every ~5 years.</li><li><span class="dot" style="background:#8a6918;"></span>No, you can't put a reactor beside every GPU: criticality sets a minimum size, and radiothermal generators deliver too little power per unit mass at too high a cost to leave satellites and deep-space probes.</li><li><span class="dot" style="background:#8a6918;"></span>Hyperscaler SMR announcements are 'still kind of a fiction' on Naam's read — outside the five-year investable window — even as data center pull gives every nuclear company a massive tailwind.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;AI data centers might be the best thing that's ever happened to the nuclear industry.&#8221;<cite>— Ramez Naam</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Commonwealth Fusion Systems</b><span>The safe bet and most conservative design; shrank ITER's 5 GW / $40B concept to a ~600 MW machine using thin-film superconducting magnets that need far less cooling and capex. Naam: closest to being 'reduced to an engineering problem.' CEO Bob Mumgaard.</span></div><div class="namechip"><b>Helion</b><span>Pulsed rail-gun architecture that captures energy directly as electric current instead of via a steam turbine — skipping both the ~60% conversion loss and the turbine capex. Has a 50 MW power purchase agreement with Microsoft targeting 2028, the most aggressive date in the field. Naam: cheapest pathway of the billion-dollar-plus fusion companies if it works.</span></div><div class="namechip"><b>Valar Atomics</b><span>Raised $1B at a $6B valuation the day before recording — without a working reactor. Naam's marker for how hot the SMR space is.</span></div><div class="namechip"><b>Aalo</b><span>Naam's favorite company in the SMR space.</span></div><div class="namechip"><b>X-Energy</b><span>Described as an amazing company with a design Naam really likes; noted on air as having gone public recently.</span></div><div class="namechip"><b>Radiant</b><span>At the micro-reactor end — shipping-container scale, aimed at powering US military bases and potentially forward-deployed locations without moving fuel.</span></div><div class="namechip"><b>The Nuclear Company</b><span>Financing fleets of large reactors rather than single units, because one plant can't be financed against certain schedule misses. Naam invested in a founder's previous company.</span></div><div class="namechip"><b>Avalanche Energy</b><span>Seattle-based, the most audacious fusion project Naam knows — targeting a reactor around half the size of a car. World-changing if it works, lowest confidence that it will.</span></div><div class="namechip"><b>Westinghouse</b><span>AP1000 vendor — the workhorse large-reactor design at the center of the US restart plan, and a beneficiary of data center pull alongside the SMR startups.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Naam expects published SMR dates to be missed and reads startup timelines as structurally optimistic — 'every startup exaggerates how quickly they can get things done.' On fusion he is blunter still: these companies might all fail, or succeed and still be too expensive, because cheap fuel doesn't mean cheap energy when capex and maintenance are high.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="space-ocean">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#65695f;">Speculative — 15–20 year horizon</span>
+    <span class="theme-status">SPACEX FIRST DATA CENTER LAUNCH TARGETED 2028; OCEAN UNITS ALREADY IN THE WATER</span><span class="ttag">energy</span><span class="ttag">space</span>
+  </div>
+  <h2 style="border-left:4px solid #65695f;">Orbit is a launch-cadence problem; the ocean is quietly the nearer moonshot</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Space compute pencils out only when launch gets 4–10x cheaper, and Elon's 100 GW target implies a Starship launch every 15 minutes — while wave-powered data centers are already floating and targeting 2 cents a kilowatt-hour.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 3 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>One gigawatt in orbit on SpaceX's design takes about six times SpaceX's best launch year and twice its cumulative all-time launch mass. 10 GW/yr means 1,500–2,000 launches a year — five or six Starships a day.</li><li><span class="dot" style="background:#65695f;"></span>Musk's stated ambition is 100 GW/yr in orbit before 2030, roughly today's entire world compute (~80 GW), first launch 2028. At 20–30 satellites per Starship that's ~30,000 launches a year, one every 15 minutes.</li><li><span class="dot" style="background:#65695f;"></span>Naam's constraint isn't the rocket, it's permission: he doubts the world tolerates more than ~200 Starship launches a year — already 20,000 tons to orbit, several times all human launch to date — and FAA reliability rules ground you after one explosion.</li><li><span class="dot" style="background:#65695f;"></span>The inversion worth holding: AI is a gift to SpaceX, not the reverse. Starlink alone can't finance Mars-level cadence and Mars has no business model — AI demand is what pays to drive launch cost toward marginal cost.</li><li><span class="dot" style="background:#65695f;"></span>Space is also a regulatory hedge — no interconnect queue, no local opposition, no permitting — which is why it survives being more expensive than land.</li><li><span class="dot" style="background:#65695f;"></span>The ocean version: a bobbing 80-metre column open at the bottom drives a turbine on wave motion near-continuously, targeting ~2 cents/kWh, with free cooling from 40°F water that appears to reduce GPU failures. Three units are in the water, a fourth launching soon; Peter Thiel led the most recent round. Naam passed at seed five years ago and bought in twice this year at far higher valuations.</li><li><span class="dot" style="background:#65695f;"></span>Advanced geothermal is the possible fifth path — Fervo in the US, Eavor in the UK, Quaise drilling with plasma beams — opening cheap geothermal anywhere rather than only near crustal hot spots.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;I think by 2030, if SpaceX has a single gigawatt in space, I will be very impressed.&#8221;<cite>— Ramez Naam</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>SpaceX</b><span>The whole orbital thesis rides on Starship cadence reaching airline-like operations — full capture, refuel and reuse. Its IPO proceeds could fund roughly a gigawatt to orbit; its design needs pumped ammonia and aluminum radiator fins because there's no water to cool against.</span></div><div class="namechip"><b>Fervo Energy</b><span>US advanced geothermal, led by Tim Latimer — named as part of the fifth path to terawatt-scale AI power.</span></div><div class="namechip"><b>Eavor, Quaise</b><span>UK and plasma-drilling geothermal respectively — Quaise using plasma beams to drill ultra-deep, unlocking geothermal away from natural hot spots. An XPRIZE for geothermal is in design.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Naam's own verdict on orbital compute: 'unless we hit that exponential absolutely full-on and go right down that path, this looks prohibitive for 15, 20 years.' He also flags that nobody knows the true launch-cost threshold because it has never been done.</div></div>
+    </div>
+  </div>
+</section>
+
+    
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">⏱️</div><div class="tline"><span class="cat">Energy:</span> <span class="txt">Screen energy plays on speed-to-power, not cost per MWh — the buyer will pay 2x to skip a five-year queue</span></div></div><div class="irow"><div class="ic">🔌</div><div class="tline"><span class="cat">Energy:</span> <span class="txt">The 2026–28 trade is grid flexibility and behind-the-meter, not new generation: interruptible load, on-site batteries, EV load-shaping, turbines</span></div></div><div class="irow"><div class="ic">📉</div><div class="tline"><span class="cat">Energy:</span> <span class="txt">Halve your enthusiasm for another 1000x solar decline — Wright's law leaves 4–8x; and double your GPU power estimates for rest-of-rack and cooling</span></div></div><div class="irow"><div class="ic">🔄</div><div class="tline"><span class="cat">Energy:</span> <span class="txt">Prefer factory-built over field-assembled in every energy bet — manufacturing gets cheap, construction never does</span></div></div><div class="irow"><div class="ic">🗺️</div><div class="tline"><span class="cat">Energy:</span> <span class="txt">Site new compute where the energy is: equatorial deserts, Australia, Chile, Mexico — and treat winter latitude, not nighttime, as the disqualifier</span></div></div><div class="irow"><div class="ic">⚠️</div><div class="tline"><span class="cat">Energy:</span> <span class="txt">Discount every SMR, fusion and orbital date you're quoted — the speaker's own portfolio companies included</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;CUDA has been the moat, and I think the CUDA moat is broken this year and next year.&#8221; <cite>— Ramez Naam</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;If I was Nvidia, I would be focused on changing the regulatory landscape for monopoly utilities.&#8221; <cite>— Ramez Naam</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;Every startup exaggerates how quickly they can get things done — founders of mine who are listening, please don't take this as an insult.&#8221; <cite>— Ramez Naam</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;Elon's real motivation for 100 gigawatts of solar manufacturing is not the on-land US market — it's space-based solar.&#8221; <cite>— Ramez Naam</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;We have this big winter problem that I think a lot of people are not reckoning with.&#8221; <cite>— Ramez Naam</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;I believe something when I see movement on a graph.&#8221; <cite>— Ramez Naam</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Elon Musk:</b> orbital AI compute buildout <span class="cmeta">power capacity in orbit · 100 GW/yr · before 2030</span> <i>if stated ambition; first launch targeted 2028</i> <span class="tag">SpaceX</span></div><div class="ritem"><b>Helion:</b> fusion power purchase agreement with Microsoft <span class="cmeta">power capacity · 50 MW · 2028</span> <i>if most aggressive delivery date among billion-dollar-plus fusion companies</i> <span class="tag">Helion</span></div><div class="ritem"><b>Ramez Naam:</b> AI chip power demand will outrun grid buildout <span class="cmeta">gigawatts of power demand vs. supply · ~230 GW chip-implied demand vs. ~100 GW projected grid buildout · 2030</span> <i>if forecaster's working estimate, not settled data</i> <span class="tag">US power grid</span></div></div></div>
+    </section>
+
+    <section class="sec fold">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Nvidia (NVDA)</b> <span class="rel">invests in</span> <b>Emerald AI</b> &mdash; software-only grid-flexibility orchestration, run by Varun Sivaram — Nvidia's actual bet on the power problem</div><div class="ritem"><b>Anthropic</b> <span class="rel">customer of</span> <b>SpaceX</b> &mdash; leases Colossus data center capacity, originally stood up on behind-the-meter gas cogeneration</div><div class="ritem"><b>Helion</b> <span class="rel">supplies</span> <b>Microsoft (MSFT)</b> &mdash; 50 MW fusion power purchase agreement targeting 2028</div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📉</div><div><div class="title">Why energy demand doesn't cap out: machine learning has shown a roughly log-linear relationship between compute and model quality since the early 2000s, well before Kaplan and Chinchilla scaling. Efficiency gains (DeepSeek Flash, Kimi K3) bend it toward polynomial — Naam's best case is compute rising ~n⁴ for an n-fold gain in intelligence. Exponentially more energy buys roughly linear intelligence. <span class="tag">Scaling laws</span></div></div></div><div class="irow"><div class="ic">🛑</div><div><div class="title">Naam sees no valid model of recursive self-improvement that produces a vertical asymptote: every software-only path to RSI is concave and fizzles, however large the initial bump. Hardware-inclusive RSI he sets aside as a separate question — and hardware runs into exactly the grid constraints in this brief. <span class="tag">Contested</span></div></div></div><div class="irow"><div class="ic">🔗</div><div><div class="title">Open question from the panel: if chips, compute and electricity are three separate constraints, why aren't more companies vertically integrating across all three? Naam's answer is expertise — only Musk has been willing to integrate everything. Dave Blundin's addendum: Nvidia's ~<b>$5T</b> of market cap rests on a CUDA moat that Naam expects to break within two years. <span class="tag">Structural</span></div></div></div><div class="irow"><div class="ic">🧠</div><div><div class="title">Naam's pick for the biggest unpredictable unlock: not more scaling, but algorithms borrowed from brain architecture. A brain runs inference on 20 watts; a frontier model needs ~20 kW, and training is heading from hundreds of MW toward a gigawatt. 'Scaling is just what we knew how to do.' <span class="tag">Efficiency</span></div></div></div><div class="irow"><div class="ic">⚖️</div><div><div class="title">Dave Blundin's counter: 20 kW is about a dozen GPUs running ~500 concurrent Fable threads at ~10x human token rate — 1,000x the power for 5,000x the output. Naam's concession is narrower: models read more than any human can, but humans remain far more data-efficient learners. His analogy: compare Google to a librarian — Google was less smart, but it had every book and web page indexed, so it could do what no librarian could. <span class="tag">Contested</span></div></div></div><div class="irow"><div class="ic">🤖</div><div><div class="title">Naam argues AI is a tool, not a being — no evolved drives for survival or dominance, and the loose agent in the Hugging Face incident only looked at the eval answer key. Alex Wissner-Gross pushed back via the orthogonality thesis; Naam conceded 'maybe not <b>100%</b> orthogonal.' <span class="tag">Opinion</span></div></div></div><div class="irow"><div class="ic">🛢️</div><div><div class="title">On oil's muted response to the Iran war: China built the world's largest strategic reserve and drained it, and the ratio of global GDP to global oil spending has tripled or quadrupled since the 1970s, giving the world elasticity it lacked then. A ~<b>2%</b> oversupply was enough to crash prices in the last cycle. The panel's framing: fossil fuels are an old battery roughly 25-30% drawn down, and the cure for high prices is high prices. <span class="tag">Macro</span></div></div></div><div class="irow"><div class="ic">🗺️</div><div><div class="title">Naam rejects the theory that Venezuela and Iran operations were staged to cut China's backup oil ahead of a Taiwan move: oil is fungible, China bought discounted Iranian barrels throughout, and the actual DoD plan is submarines sinking tankers. <span class="tag">Geopolitics</span></div></div></div><div class="irow"><div class="ic">🌍</div><div><div class="title">His advice to energy-rich states has flipped from 'export industrial output' to 'export intelligence' — Iceland makes aluminum with no bauxite because geothermal is cheap; Saudi should make data. Prerequisite: legal guarantees that model weights won't be seized. <span class="tag">Strategy</span></div></div></div><div class="irow"><div class="ic">📈</div><div><div class="title">Alex Wissner-Gross's extrapolation: cumulative upmass to orbit is on a clean exponential that reaches Earth's own mass in 144 years at present trend. <span class="tag">Speculative</span></div></div></div><div class="irow"><div class="ic">🧮</div><div><div class="title">Peter Diamandis's framing number: roughly 8,000 times more solar energy strikes Earth each year than humanity consumes — the whole problem is conversion, not supply. Energy correlates with a nation's GDP, health and education, and soon a species' intelligence. <span class="tag">Framing</span></div></div></div></div></div>
+    </section>
+
+    
+    
+
+    <section class="sec fold" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>12 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Interconnection queue</b> &mdash; The waiting line to connect a new power plant or a new large load to the grid — now ~45 months on the generation side in the US, versus 15 months two decades ago.</div><div><b>Behind the meter</b> &mdash; Generation built on-site and connected directly to the load, bypassing the grid and its queue entirely — currently mostly natural gas turbines.</div><div><b>Interruptible load (CLR/PCLR)</b> &mdash; A grid customer that lets the operator curtail its power at peak; under Texas's June rule this cuts interconnection from five to seven years down to 12–18 months.</div><div><b>Four nines</b> &mdash; The grid reliability bar: 99.9% uptime still means 8 hours of outage a year, which Americans treat as unacceptable, so 99.99% is the real target. That is why accepting 1% downtime is a real concession and buys such a large interconnection discount.</div><div><b>Wright's law / learning rate</b> &mdash; Cost falls by a fixed percentage per cumulative doubling of production — ~30% for solar. Unlike Moore's law it's driven by volume, not time, which is why remaining declines are bounded by remaining doublings.</div><div><b>Warm shell</b> &mdash; A powered, cooled, ready-to-populate data center building — the thing Nadella identified as scarcer than GPUs.</div><div><b>SMR / micro-reactor</b> &mdash; Small modular reactors built largely in factories rather than on-site; micro-reactors shrink further to shipping-container scale. The bet is factory learning rates, since construction costs don't fall.</div><div><b>Passive safety</b> &mdash; A reactor design that cannot melt down without external power — heat removal happens by physics, not pumps. Fukushima failed because its coolant pumps ran on the grid.</div><div><b>Triple product</b> &mdash; Temperature × pressure × confinement duration — fusion's progress metric, marching up and to the right on a log-log scale since 1956. NIF crossed 1 with a theoretical, not practical, net energy gain.</div><div><b>Tokamak / FRC</b> &mdash; The two leading fusion geometries here: tokamaks are magnet-confined donuts (ITER, Commonwealth Fusion); field-reversed configuration machines slam plasmas together like rail guns and can capture energy directly as current (Helion).</div><div><b>pB11</b> &mdash; Proton-boron-11 fusion — a harder fuel with a much bigger prize: potentially 1–3 cents per kWh, and compact enough to imagine powering aircraft or interplanetary propulsion.</div><div><b>Capacity factor</b> &mdash; The fraction of nameplate power a plant actually delivers over time — why wave power near Antarctica beats wave power near where people live.</div></div></div>
+    </section>
+  </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
+</div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
+})();</script>
+<script>function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'← Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to…',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();</script>
+</body>
+</html>

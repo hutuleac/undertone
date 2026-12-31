@@ -21,7 +21,7 @@ import sys
 import tempfile
 
 import signals
-from build_kb import DB_PATH
+from build_kb import BRIEFS, DB_PATH
 
 MEMO_DIR = "memos"
 WEEK_RE, MONTH_RE = re.compile(r"\d{4}-W\d{2}$"), re.compile(r"\d{4}-\d{2}$")
@@ -363,7 +363,7 @@ def render(path):
         d = diff(m["signals"], prev and prev.get("signals"))
 
         def link(ev):
-            return f'<a href="../{esc(ev)}">{esc(titles.get(ev, ev))}</a>'
+            return f'<a href="../{BRIEFS}{esc(ev)}">{esc(titles.get(ev, ev))}</a>'
 
         insights = "".join(
             f'<div class="card" style="margin-top:16px;"><h3 class="memo-h">{g.emph(i["title"], auto=False)}</h3>'

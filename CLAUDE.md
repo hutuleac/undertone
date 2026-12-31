@@ -9,9 +9,11 @@ graph/brain over stocks, investing, and industry trends. Static HTML, no build s
 - **Live site:** https://hutuleac.github.io/undertone/ — GitHub Pages serving `main` branch root
 - **Name:** underTone (repo `undertone`) since 2026-12-26, "for now"; formerly YT Stocks Brain. The local folder is
   `~/Projects/undertone`; the skill is `undertone` (was `yt-stocks-brain`), and claude-mem history before the rename is under project `YT-Stocks-Brain`. `hutuleac/YT-Stocks-Brain` is a small redirect repo for old links: never push briefs there.
-- Working directory root should only ever gain the finished `.html` brief + the refreshed
+- Finished `.html` briefs go in `briefs/` (since 2026-12-31). The root never gains files, only the refreshed
   `index.html`/`search-hits.json`/`library.json`. Everything else (transcripts, JSON, archived data files) lives in
   `research-data/<slug>/`.
+- **A brief's id is its bare file name** (`html` in `library.json`, `brain.db` and memo JSON). Links add `BRIEFS`
+  (`build_kb.py`). `404.html` forwards old root addresses to `briefs/`; keep it.
 - **Future knowledge-graph build:** use `library.json` + per-brief `.json` as the source (already
   structured: themes, entities/tickers, quotes). Don't parse HTML (pure presentation, redundant
   with the JSON it's generated from) or transcripts (too noisy for direct extraction) — transcripts

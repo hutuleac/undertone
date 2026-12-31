@@ -1,4 +1,5 @@
 """Run: python3 test_index.py. Header, filters and links of index.html, on made-up briefs."""
+import json
 import re
 
 import generate as g
@@ -14,6 +15,13 @@ for html in (g._render_chrono_view(briefs), g._render_channel_view(briefs)):
     assert re.findall(r'data-cat="(\w+)"', html) == ["market", "dev", "life"]
     assert html.count('data-ro="1"') == 1, "Romania is a region on top of the category"
     assert [html.count(f"</i>{x}</span>") for x in ("Markets", "Dev", "Life")] == [1, 1, 1], "colour never stands alone"
+
+    assert re.findall(r'href="([^"]+)"', html) == [f"briefs/{x}.html" for x in "abc"], "brief pages live in briefs/"
+
+# search results link through the same folder; the manifest keeps the bare file name as the brief's id
+hits = json.loads(g._content_hits_payload([b | {"hits": []} for b in briefs]))
+assert [b[3] for b in hits["b"]] == [f"briefs/{x}.html" for x in "abc"]
+assert g.dossier.link({"html": "a.html", "theme_id": "t1"}) == "../briefs/a.html#t1"
 
 cat = [("People", "ann-lee", "Ann Lee", None, 5), ("People", "bo-lee", "Bo Lee", None, 4), ("People", "cy-roy", "Cy Roy", None, 3),
        ("Topics", "topic:memory-chips", "Memory", None, 6), ("Companies and assets", "acme", "Acme", "ACM", 9)]

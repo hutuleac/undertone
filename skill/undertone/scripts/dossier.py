@@ -18,6 +18,7 @@ import sys
 from collections import defaultdict
 
 import enrich
+from build_kb import BRIEFS
 
 OUT = "dossiers"
 SIDE = {"OWNS": 1, "BUYING-ADDING": 1, "POSITIVE VIEW": 1, "WATCHING": 0, "UNCERTAIN": 0,
@@ -80,7 +81,7 @@ def series(rows, by_person):
 
 
 def link(r, up="../"):
-    return f'{up}{r["html"]}' + (f'#{r["theme_id"]}' if r["theme_id"] else "")
+    return f'{up}{BRIEFS}{r["html"]}' + (f'#{r["theme_id"]}' if r["theme_id"] else "")
 
 
 def more_btn(n):

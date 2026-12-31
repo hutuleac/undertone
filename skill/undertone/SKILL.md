@@ -268,7 +268,7 @@ Copy `<skill-folder>/scripts/TEMPLATE.py` to the scratchpad, fill it in, then:
 python3 <skill-folder>/scripts/generate.py <data-file>.py
 python3 <skill-folder>/scripts/finish.py <slug-substring> --src <scratchpad-dir> [--kind key=kind ...]
 ```
-`generate.py` writes the `.html`, `research-data/<slug>/` json plus archived data file, and rebuilds
+`generate.py` writes `briefs/<slug>.html`, `research-data/<slug>/` json plus archived data file, and rebuilds
 `index.html`, `library.json` and the KB. A new entity prints `warning: new entity '<key>' ... set its
 kind`. `finish.py` runs the selftests, copies the transcripts into the slug folder, sets kinds from
 `--kind key=kind` (company / fund / crypto / commodity / person / country / government / org /
@@ -312,7 +312,7 @@ Output layout, index sections and correction passes: `ref/outputs.md`.
 - Conflicts of interest sit in the relevant theme's `watch`, not in a bullet and not dropped.
 - Bullets are short and concrete — no dense multi-sentence paragraphs inside a theme.
 - HTML well-formed, closes `</html>`.
-- Working folder root only gained the `.html`; transcript/JSON live in `research-data/<slug>/`.
+- `briefs/` gained the `.html` and the root no new file; transcript/JSON live in `research-data/<slug>/`.
 
 ## Reporting back to the user
 After `finish.py` pushes, reply with one short paragraph (3-4 sentences): what the video is, the

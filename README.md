@@ -51,6 +51,7 @@ The site is static HTML on GitHub Pages: no framework and no server.
 | Path | What it holds |
 | --- | --- |
 | [`library.json`](library.json) | Manifest of every brief and its companies, people and tags |
+| `briefs/` | The brief pages, one per video |
 | `research-data/<slug>/` | Transcript, JSON and data file behind each brief |
 | [`kb/`](kb) | Entity registry, topics, question pages and other hand-kept knowledge |
 | `dossiers/`, `memos/` | Generated company, person and topic pages; weekly and monthly memos |

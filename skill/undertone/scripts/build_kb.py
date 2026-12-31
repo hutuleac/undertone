@@ -24,6 +24,7 @@ from collections import Counter
 import enrich
 
 DB_PATH = os.path.join("kb", "brain.db")
+BRIEFS = "briefs/"  # folder of the brief pages, added only when linking: the bare file name stays the brief's id
 OUTCOMES_PATH = os.path.join("kb", "claim_outcomes.json")
 
 SCHEMA = """

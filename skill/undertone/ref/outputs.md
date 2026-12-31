@@ -2,8 +2,8 @@
 
 Outputs (channel-first naming so same-creator videos group together in Finder/`ls`, with the
 upload date giving chronological order within each creator):
-- `<slug-channel>_<date>_<slug-title>.html` — standalone, responsive brief, written to the
-  **current working directory**.
+- `<slug-channel>_<date>_<slug-title>.html` — standalone, responsive brief, written to
+  **`briefs/`**.
 - `<slug-channel>_<date>_<slug-title>.json` — same structured data, written to
   **`research-data/<slug-channel>_<date>_<slug-title>/`** (created automatically).
 - `<slug-channel>_<date>_<slug-title>_data.py` — an archived copy of the data file you passed
@@ -25,7 +25,7 @@ upload date giving chronological order within each creator):
 Filename convention: lowercase, non-alphanumerics → single hyphen, diacritics stripped, date as
 `YYYY-MM-DD` (from `META["date"]`). Example: `jordi-visser_2026-08-09_the-ai-crash-is-over.html`.
 `finish.py` copies the transcripts into `research-data/<slug>/`. Keep the data file you fill in in the
-scratchpad: the working folder root only gains the finished `.html` plus the refreshed `index.html`,
+scratchpad: `briefs/` gains the finished `.html`; the root only gets the refreshed `index.html`,
 `search-hits.json` and `library.json`.
 
 **Fixing a brief after the root data file is gone:** edit the archived

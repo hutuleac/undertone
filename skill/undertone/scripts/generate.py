@@ -9,7 +9,7 @@ RELATIONS / OTHER_NEWS / GLOSSARY — see SKILL.md Sections 3-5 for what each fi
     python3 generate.py <data_file.py>
 
 Writes:
-  <slug-channel>_<date>_<slug-title>.html       -> current working directory
+  <slug-channel>_<date>_<slug-title>.html       -> briefs/
   <slug-channel>_<date>_<slug-title>.json       -> research-data/<same-slug>/
   <slug-channel>_<date>_<slug-title>_data.py     -> research-data/<same-slug>/ (archived copy
                                                      of the data file, so the brief can be
@@ -82,7 +82,7 @@ import sys
 from urllib.parse import quote
 import unicodedata
 
-from build_kb import DB_PATH as KB_PATH, build as build_kb
+from build_kb import BRIEFS, DB_PATH as KB_PATH, build as build_kb
 import dossier
 import enrich
 import memo
@@ -508,7 +508,7 @@ ANALYTICS = '<script data-goatcounter="https://undertone-hithub.goatcounter.com/
 
 
 def write_sitemap():
-    pages = sorted(p for d in ("", "dossiers/", "memos/") for p in glob.glob(d + "*.html"))
+    pages = ["index.html"] + sorted(p for d in (BRIEFS, "dossiers/", "memos/") for p in glob.glob(d + "*.html"))
     urls = "\n".join(f"<url><loc>{SITE_URL}{'' if p == 'index.html' else quote(p)}</loc></url>" for p in pages)
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -874,8 +874,8 @@ def build_html(data):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script>(function(){{var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{{t=localStorage.getItem('theme')}}catch(e){{}}function a(){{d.classList.toggle('dark',t?t==='dark':m.matches)}}a();m.addEventListener('change',function(){{if(!t)a()}});window.toggleTheme=function(){{t=d.classList.contains('dark')?'light':'dark';try{{localStorage.setItem('theme',t)}}catch(e){{}}a()}}}})();</script>
 <title>Research: {esc(META['title'])}</title>
 {social_meta(META['title'], describe(META))}
@@ -887,7 +887,7 @@ def build_html(data):
 <div class="page brief">
   <header class="hero">
     {THEME_BTN}
-    <div class="backlink"><a href="index.html">&#8592; All Research Briefs</a></div>
+    <div class="backlink"><a href="../index.html">&#8592; All Research Briefs</a></div>
     <div class="kicker">A YouTube Research Brief</div>
     <h1>{esc(META['title'])}</h1>
     <div class="byline">
@@ -1150,7 +1150,7 @@ def _load_brief(json_path):
         return None
     base = os.path.splitext(os.path.basename(json_path))[0]
     html_name = f"{base}.html"
-    if not os.path.exists(html_name):
+    if not os.path.exists(BRIEFS + html_name):
         return None
     if "meta" in d:  # current schema
         m = d["meta"]
@@ -1224,7 +1224,7 @@ def _render_chrono_view(briefs):
         f'<tr class="row"{_cat_attrs(b)} data-search="{_search_blob(b["title"], b["channel"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))}">'
         f'<td class="idx-date">{esc(b["date"])}{_cat_mark(b)}</td>'
         f'<td class="idx-channel" title="{esc(b["channel"])}">{esc(b["channel"])}</td>'
-        f'<td class="idx-title"><a href="{esc(b["html"])}">{esc(b["title"])}</a></td>'
+        f'<td class="idx-title"><a href="{BRIEFS}{esc(b["html"])}">{esc(b["title"])}</a></td>'
         f'<td class="idx-thread"><span title="{esc(b["thread_line"])}">{esc(topics(b["thread_line"]) or b["thread_line"])}</span></td></tr>'
         for b in briefs
     ) or '<tr><td colspan="4" class="empty">No briefs found yet.</td></tr>'
@@ -1249,7 +1249,7 @@ def _render_channel_view(briefs):
             b["title"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))))
         rows = "".join(
             f'<li{_cat_attrs(b)} data-row="{_search_blob(channel, b["title"], b["speakers"], b["thread_line"], " ".join(b["tags"]), _entity_words(b))}"><span class="idx-date">{esc(b["date"])}</span> {_cat_mark(b)} '
-            f'<a href="{esc(b["html"])}">{esc(b["title"])}</a> '
+            f'<a href="{BRIEFS}{esc(b["html"])}">{esc(b["title"])}</a> '
             f'<span class="idx-thread">{esc(topics(b["thread_line"]) or b["thread_line"])}</span></li>'
             for b in items
         )
@@ -1324,7 +1324,7 @@ def _render_entity_view(briefs, pages=()):
                 f'<li><span class="dot" style="background:{color};"></span>'
                 f'<span class="m-date">{esc(b["date"])}</span>'
                 f'<span class="m-channel">{esc(b["channel"])}</span>'
-                f'<a href="{esc(b["html"])}">{esc(b["title"])}</a>'
+                f'<a href="{BRIEFS}{esc(b["html"])}">{esc(b["title"])}</a>'
                 + (f'<span class="m-stance">{esc(stance_bits)}</span>' if stance_bits else "")
                 + (f'<div class="m-blurb">{emph(m["blurb"], auto=False)}</div>' if m["blurb"] else "")
                 + "</li>"
@@ -1341,12 +1341,12 @@ def _render_entity_view(briefs, pages=()):
 
 def _content_hits_payload(briefs):
     """Compact JSON payload for the Quotes & Takes view. Brief fields are stored once in "b"
-    ([date, channel, title, html, speakers]) and each of the ~25k hits in "x" points at its brief
+    ([date, channel, title, link, speakers]) and each of the ~25k hits in "x" points at its brief
     by index: [brief_idx, theme anchor or "", type, text, cite]. The search blobs are built in the
     browser on first search (getData in INDEX_JS), not shipped: that halves the payload."""
     out_b, out_x = [], []
     for i, b in enumerate(briefs):
-        out_b.append([b["date"], esc(b["channel"]), esc(b["title"]), esc(b["html"]), esc(b["speakers"])])
+        out_b.append([b["date"], esc(b["channel"]), esc(b["title"]), BRIEFS + esc(b["html"]), esc(b["speakers"])])
         for h in b["hits"]:
             out_x.append([i, h["theme_id"] or "", esc(h["type"]), esc(h["text"]), esc(h["cite"])])
     return json.dumps({"b": out_b, "x": out_x}, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/")
@@ -1749,7 +1749,8 @@ def main():
     title_slug = slugify(data.META["title"])
     base = f"{channel_slug}_{date_slug}_{title_slug}"
 
-    html_path = f"{base}.html"
+    os.makedirs(BRIEFS, exist_ok=True)
+    html_path = f"{BRIEFS}{base}.html"
     with open(html_path, "w", encoding="utf-8") as f:
         f.write(build_html(data))
 
