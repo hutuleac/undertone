@@ -111,7 +111,7 @@ Key things baked into the current skill that aren't obvious from a first read:
   Those rows also show inside the older briefs (`leads_for` in `generate.py`).
 - **Older briefs (Jan 2027):** all Life and Dev briefs now have `REFERENCES` and `PLAYBOOK`, written from the brief plus filtered
   transcript passages, not a full re-read, so small mentions can be missing. In older Market briefs, 106 had their
-  "Sources referenced" line turned into `REFERENCES` (lines with only news outlets stay as they were) and 26 or so with a repeatable
+  "Sources referenced" line turned into `REFERENCES` (lines with only news outlets stay as they were) and 24 with a repeatable
   method got a `PLAYBOOK`; the rest have neither on purpose.
 - **Question pages (Dec 2026, seven so far):** one real question answered across Life and Dev briefs: what people agree on,
   where they split, what to try. Content is hand-written in `kb/questions/<slug>.json` (sources are
