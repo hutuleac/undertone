@@ -108,6 +108,9 @@ Key things baked into the current skill that aren't obvious from a first read:
   prints `lead?` lines so they aren't missed. Older briefs: `kb/leads_backfill.json` (keyed by video id,
   171 rows; every older transcript passed through a wide first-person filter and the hits read, so
   stakes phrased unusually can still be missing; plain positions in listed shares stay in stances). Table `leads` in `brain.db`, page `dossiers/leads.html`.
+  Those rows also show inside the older briefs (`leads_for` in `generate.py`).
+- **Older briefs (Jan 2027):** all Life and Dev briefs now have `REFERENCES` and `PLAYBOOK`, written from the brief plus filtered
+  transcript passages, not a full re-read, so small mentions can be missing. The 318 older Market briefs were left out on purpose.
 - **Question pages (Dec 2026, seven so far):** one real question answered across Life and Dev briefs: what people agree on,
   where they split, what to try. Content is hand-written in `kb/questions/<slug>.json` (sources are
   `<video id>#<theme id>`), rendered by `scripts/question.py` on every rebuild to `dossiers/question-<slug>.html`,
