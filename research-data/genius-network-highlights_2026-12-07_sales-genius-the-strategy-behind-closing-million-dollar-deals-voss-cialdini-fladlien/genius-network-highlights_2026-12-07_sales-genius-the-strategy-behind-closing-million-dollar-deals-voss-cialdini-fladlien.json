@@ -290,5 +290,98 @@
    "term": "Bonus depreciation",
    "def": "A tax rule that lets a business deduct much of an asset's cost up front, one of the tools behind Wilson's tax-efficient deals."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Find the real objection",
+   "when": "when a buyer hesitates",
+   "steps": [
+    "Listen to the first objection",
+    "Ask 'in addition to that, is there anything else?'",
+    "Repeat until nothing new comes up",
+    "Answer the last one"
+   ]
+  },
+  {
+   "name": "Answer objections before the meeting",
+   "when": "for consultative sales",
+   "steps": [
+    "List every objection you hear",
+    "Keep the three or four big ones",
+    "Make one piece of content for each",
+    "Send it before the call, with proof from similar clients"
+   ]
+  },
+  {
+   "name": "That's right, then silence",
+   "when": "before you disagree or make an offer",
+   "steps": [
+    "Summarise what they think and feel",
+    "Keep going until they say 'that's right'",
+    "Say nothing and let them speak"
+   ]
+  },
+  {
+   "name": "Turn gains into losses",
+   "when": "writing an offer",
+   "steps": [
+    "Work out what the customer loses each day without it",
+    "Lead with that loss",
+    "Put what rivals cannot match at the top"
+   ]
+  },
+  {
+   "name": "Royalty before equity",
+   "when": "raising money",
+   "steps": [
+    "Agree on a middle valuation",
+    "Offer a small share of sales on top",
+    "Let the investor's equity shrink once they are repaid"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Daniel Kahneman",
+   "by": "Robert Cialdini",
+   "note": "Losses motivate about twice as much as gains."
+  },
+  {
+   "kind": "person",
+   "name": "Zig Ziglar",
+   "by": "",
+   "note": "The fire alarm story: do not spend the customer's money for them."
+  },
+  {
+   "kind": "person",
+   "name": "J. Douglas Edwards",
+   "by": "",
+   "note": "His list of 13 ways to close a sale."
+  },
+  {
+   "kind": "person",
+   "name": "Marianne Williamson",
+   "by": "Jason Fladlien",
+   "note": "People fear their potential more than their weaknesses."
+  },
+  {
+   "kind": "person",
+   "name": "Dan Sullivan",
+   "by": "Richard Wilson",
+   "note": "Unique ability, applied to choosing investments."
+  },
+  {
+   "kind": "show",
+   "name": "Shark Tank",
+   "by": "Richard Wilson",
+   "note": "Where royalty deals became famous."
+  },
+  {
+   "kind": "study",
+   "name": "UK appointment cards study",
+   "by": "Robert Cialdini",
+   "note": "Patients who wrote their own card missed 18% fewer appointments."
+  }
  ]
 }

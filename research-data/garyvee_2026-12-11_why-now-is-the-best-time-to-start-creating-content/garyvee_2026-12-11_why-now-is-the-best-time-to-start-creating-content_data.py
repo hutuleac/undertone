@@ -189,3 +189,24 @@ GLOSSARY = [
     {"term": "FYP", "def": "TikTok's For You page, where strangers can discover a post or live stream."},
     {"term": "Snapchat Spotlight", "def": "Snapchat's public short-video feed, similar to Instagram's."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Day Trading Attention (Gary Vaynerchuk)',
+  'by': 'Justin Colby',
+  'note': "Vaynerchuk's latest book, out about two years."},
+ {'kind': 'tool', 'name': 'Substack', 'by': 'Gary Vaynerchuk', 'note': "'Incredibly bullish' on it."},
+ {'kind': 'tool',
+  'name': 'TikTok Live',
+  'by': 'Gary Vaynerchuk',
+  'note': 'Reaches strangers, while Instagram Live mostly reaches followers.'},
+ {'kind': 'person', 'name': 'Steven Bartlett', 'by': 'Gary Vaynerchuk', 'note': 'Invented nothing; executes better.'},
+ {'kind': 'person', 'name': 'Alex Hormozi', 'by': 'Gary Vaynerchuk', 'note': 'Another late starter who won on execution.'}]
+
+PLAYBOOK = [{'name': 'One-hour morning live',
+  'when': 'every morning',
+  'steps': ['Go live on TikTok for an hour', 'Talk through a real problem from your field', 'Answer whoever shows up']},
+ {'name': 'One video, every platform',
+  'when': 'for each piece of content',
+  'steps': ['Post the same video everywhere',
+            'Rewrite the text for each platform',
+            'If needed, change the first three seconds or the headline']}]

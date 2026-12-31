@@ -297,5 +297,70 @@
    "term": "Seven greats",
    "def": "Tracy's checklist: leadership, product, marketing plan, sales plan, numbers, business plan and customer service."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Who, not how",
+   "when": "when you procrastinate",
+   "steps": [
+    "Write down the three things you are avoiding",
+    "For each, ask who can do it better than you",
+    "Give it to them instead of planning how to do it"
+   ]
+  },
+  {
+   "name": "Zero-based thinking",
+   "when": "when something causes constant stress",
+   "steps": [
+    "Ask whether you would start it again today, knowing what you know",
+    "If not, accept that it is too late to fix",
+    "Set a date and get out quickly"
+   ]
+  },
+  {
+   "name": "Buy time on big decisions",
+   "when": "above all when hiring",
+   "steps": [
+    "Ask whether the consequences are large",
+    "If so, wait a day, a week or a month",
+    "Decide when calm"
+   ]
+  },
+  {
+   "name": "Own dashboard",
+   "when": "for each person in the team",
+   "steps": [
+    "Agree a standard with a plan, not just a goal",
+    "Pick the three to five drivers behind it",
+    "Let the person report their own numbers",
+    "If they fall short, they explain what they will change"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Thinking, Fast and Slow (Daniel Kahneman)",
+   "by": "Brian Tracy",
+   "note": "People think fast where they should think slowly."
+  },
+  {
+   "kind": "book",
+   "name": "The Zurich Axioms",
+   "by": "Brian Tracy",
+   "note": "Have the courage to cut losses quickly."
+  },
+  {
+   "kind": "person",
+   "name": "Peter Drucker",
+   "by": "Brian Tracy",
+   "note": "The worst use of time is doing well what need not be done."
+  },
+  {
+   "kind": "person",
+   "name": "Warren Buffett",
+   "by": "Keith Cunningham",
+   "note": "You can't produce a baby in a month by getting nine women pregnant."
+  }
  ]
 }

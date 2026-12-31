@@ -134,3 +134,12 @@ GLOSSARY = [
     {"term": "Deep Blue", "def": "IBM's 1997 chess machine that beat Kasparov, built to showcase parallel processing."},
     {"term": "Luddites", "def": "Early 19th-century British opponents of mechanization who feared losing the traditional countryside way of life."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': 'Yann LeCun',
+  'by': 'Garry Kasparov',
+  'note': 'Language models will hit a wall without understanding the physical world.'},
+ {'kind': 'person', 'name': 'Lord Byron', 'by': 'Garry Kasparov', 'note': 'His 1812 speech was the strongest case against the machines.'},
+ {'kind': 'person', 'name': 'René Descartes', 'by': 'Garry Kasparov', 'note': 'The old debate about mind and body.'}]
+
+PLAYBOOK = []

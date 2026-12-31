@@ -171,3 +171,21 @@ GLOSSARY = [
     {"term": "Deployments", "def": "Her and her husband's name for intense work seasons with no balance, followed by seasons of choice."},
     {"term": "Portuñol", "def": "Informal mix of Spanish and Portuguese she picked up working in South America."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': "Kevin O'Leary",
+  'by': 'Codie Sanchez',
+  'note': 'Most people are not built for entrepreneurship because they cannot decide.'},
+ {'kind': 'person', 'name': 'Jeff Bezos', 'by': 'Codie Sanchez', 'note': 'One-way and two-way doors.'}]
+
+PLAYBOOK = [{'name': 'One-way or two-way door',
+  'when': 'when decisions pile up',
+  'steps': ['Sort each decision by whether you can reverse it',
+            'Make the reversible ones today',
+            'Take your time only on the ones you cannot undo']},
+ {'name': 'Hire on receipts',
+  'when': 'before making an offer',
+  'steps': ['Look for hard things they have done, not credentials',
+            'Check they stayed long enough to get good',
+            'Check they have won somewhere else',
+            'Wait for the right person, and part quickly with the wrong one']}]

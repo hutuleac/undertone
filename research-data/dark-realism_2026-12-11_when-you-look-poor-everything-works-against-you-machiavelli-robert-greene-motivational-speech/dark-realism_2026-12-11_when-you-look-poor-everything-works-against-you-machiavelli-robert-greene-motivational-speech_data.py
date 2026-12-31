@@ -147,3 +147,28 @@ GLOSSARY = [
     {"term": "Healthy narcissist", "def": "Someone who knows their self-love and turns it outward into empathy and useful work."},
     {"term": "Anti-seducer", "def": "A person whose moralizing, stinginess or self-absorption pushes others away."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Fall of Public Man (Richard Sennett)',
+  'by': 'Robert Greene',
+  'note': 'Had a big impact on him; people once played public roles knowingly.'},
+ {'kind': 'book',
+  'name': 'The 48 Laws of Power (Robert Greene)',
+  'by': 'Robert Greene',
+  'note': 'His own book; laws on saying less and on hiring friends are discussed.'},
+ {'kind': 'book',
+  'name': 'The Art of Seduction (Robert Greene)',
+  'by': 'Robert Greene',
+  'note': 'His own book; seduction as a high form of power.'},
+ {'kind': 'book',
+  'name': 'The Laws of Human Nature (Robert Greene)',
+  'by': 'Robert Greene',
+  'note': 'His own book; chapter on reading body language.'},
+ {'kind': 'person', 'name': '50 Cent', 'by': 'Robert Greene', 'note': 'Co-author; taught him that nodding looks weak.'},
+ {'kind': 'person', 'name': 'Heinz Kohut', 'by': 'Robert Greene', 'note': 'Psychologist on how children build self-esteem.'},
+ {'kind': 'person',
+  'name': 'Milton Erickson',
+  'by': 'Robert Greene',
+  'note': 'Paralysed by polio, he became a master reader of body language.'}]
+
+PLAYBOOK = []

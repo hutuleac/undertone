@@ -251,5 +251,78 @@
    "term": "Modeling recovery",
    "def": "Fisher's phrase for letting people hear you own and repair a mistake."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Weakness first",
+   "when": "in a pitch",
+   "steps": [
+    "Name a real drawback near the start",
+    "Bridge with 'however'",
+    "Follow with your strongest point"
+   ]
+  },
+  {
+   "name": "Feedback card",
+   "when": "after every talk",
+   "steps": [
+    "Ask for a score from 1 to 10 on ideas, delivery and comparison with other speakers",
+    "Ask for the best takeaway and one improvement",
+    "Use the answers to fix the talk and as proof for new clients"
+   ]
+  },
+  {
+   "name": "Six parts of a speech",
+   "when": "when preparing a talk",
+   "steps": [
+    "Points people can repeat at home",
+    "Stories that move them",
+    "Why you care",
+    "Facts for the sceptics",
+    "Small activities that keep people alert",
+    "One thing to do afterwards"
+   ]
+  },
+  {
+   "name": "Late-night DJ voice",
+   "when": "in a tense conversation",
+   "steps": [
+    "Slow down and lower your voice",
+    "Calmly set what they say beside what they do",
+    "Ask 'how does that work?' with real curiosity"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Antifragile (Nassim Taleb)",
+   "by": "Chris Voss",
+   "note": "Linked to staying curious under pressure."
+  },
+  {
+   "kind": "book",
+   "name": "Man's Search for Meaning (Viktor Frankl)",
+   "by": "Chris Voss",
+   "note": "The survivors stayed curious."
+  },
+  {
+   "kind": "study",
+   "name": "eBay trinkets with stories",
+   "by": "Bo Eason",
+   "note": "Worthless objects sold for far more once each had a story."
+  },
+  {
+   "kind": "person",
+   "name": "Warren Buffett",
+   "by": "",
+   "note": "Better speaking can raise your value by 50%."
+  },
+  {
+   "kind": "person",
+   "name": "Tommy Mello",
+   "by": "Chris Voss",
+   "note": "His sales team learns about the customer before mentioning the product."
+  }
  ]
 }

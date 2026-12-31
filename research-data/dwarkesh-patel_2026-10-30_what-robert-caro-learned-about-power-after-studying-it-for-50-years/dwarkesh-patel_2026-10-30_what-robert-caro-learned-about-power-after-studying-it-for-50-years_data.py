@@ -143,3 +143,23 @@ GLOSSARY = [
     {"term": "Triborough Bridge Authority", "def": "The toll authority Moses used as his power base and office."},
     {"term": "Coke Stevenson", "def": "Texas governor Johnson beat in the disputed 1948 Senate race."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Power Broker (Robert Caro)',
+  'by': 'Robert Caro',
+  'note': 'His Robert Moses biography; 350,000 words were cut to fit one volume.'},
+ {'kind': 'book',
+  'name': 'The Years of Lyndon Johnson (Robert Caro)',
+  'by': 'Robert Caro',
+  'note': 'The multi-volume biography; he is now writing about Vietnam.'},
+ {'kind': 'person', 'name': 'Robert Gottlieb', 'by': 'Robert Caro', 'note': 'His editor, who made the cuts.'},
+ {'kind': 'person', 'name': 'Sam Rayburn', 'by': 'Robert Caro', 'note': 'Still lacks a good biography.'}]
+
+PLAYBOOK = [{'name': 'One-sentence test',
+  'when': 'before starting a long project',
+  'steps': ['Ask what the project is really about',
+            'Keep at it until the answer fits one sentence, or one paragraph at most',
+            'Build everything around that point']},
+ {'name': 'Uninterrupted morning',
+  'when': 'every working day',
+  'steps': ['Turn the phone off in the morning', 'Talk to no one while you work', 'Return calls in the evening']}]

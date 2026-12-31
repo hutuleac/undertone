@@ -121,3 +121,14 @@ GLOSSARY = [
     {"term": "Unanimous consent agreement", "def": "A Senate deal that caps debate time and amendments on one bill."},
     {"term": "YIMBY", "def": "\"Yes in my backyard\": a coalition that benefits from new construction."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Power Broker (Robert Caro)',
+  'by': 'Dwarkesh Patel',
+  'note': 'How Robert Moses built power nobody could remove.'},
+ {'kind': 'book',
+  'name': 'The Years of Lyndon Johnson (Robert Caro)',
+  'by': 'Dwarkesh Patel',
+  'note': 'How Johnson turned a weak Senate post into real control.'}]
+
+PLAYBOOK = []

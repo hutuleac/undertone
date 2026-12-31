@@ -167,3 +167,17 @@ GLOSSARY = [
     {"term": "High-taste feedback loop", "def": "Naval's term for training data or evaluation signal supplied by expert practitioners whose judgment about quality is itself hard to replicate or crowdsource."},
     {"term": "AI handler / \"Pokémon trainer\"", "def": "Naval's analogy for the human role in a world where AI reaches expert level but not superintelligence: directing and taking responsibility for AI/robot output rather than doing the underlying work."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Codex', 'by': 'Naval Ravikant', 'note': 'One of the models he runs on the same task at once.'},
+ {'kind': 'tool',
+  'name': 'ClickHouse / Athena',
+  'by': 'Naval Ravikant',
+  'note': 'What a good model now suggests for telemetry instead of Postgres.'}]
+
+PLAYBOOK = [{'ai': 'coding',
+  'kind': 'tip',
+  'name': 'Run the same task on several models at once',
+  'what': 'Treat wasted tokens as cheap; judge only your time and the output',
+  'tool': 'Codex, Claude, Gemini',
+  'who': 'Naval Ravikant',
+  'theme': 'waste-tokens-save-time'}]

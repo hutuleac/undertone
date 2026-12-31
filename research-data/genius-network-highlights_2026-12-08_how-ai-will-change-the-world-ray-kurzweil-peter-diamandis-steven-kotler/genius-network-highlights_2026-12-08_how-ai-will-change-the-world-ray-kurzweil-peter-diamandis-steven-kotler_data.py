@@ -186,3 +186,26 @@ GLOSSARY = [
     {"term": "GNR", "def": "Genetics, nanotechnology and robotics (including AI), the three technologies Kurzweil ties to existential risk."},
     {"term": "Asilomar guidelines", "def": "Biotech safety rules that came out of a California conference and have been refined for 40 years."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'Perceptrons (Minsky, Papert, 1969)',
+  'by': 'Ray Kurzweil',
+  'note': 'Killed neural net funding for 25 years; Minsky later regretted it.'},
+ {'kind': 'article',
+  'name': "Why the Future Doesn't Need Us (Bill Joy, Wired)",
+  'by': 'Ray Kurzweil',
+  'note': 'Cover story prompted by his book on AI risk.'},
+ {'kind': 'person', 'name': 'Kevin Kelly', 'by': '', 'note': 'Future business models: take anything and add smartness.'},
+ {'kind': 'person', 'name': 'Marvin Minsky', 'by': 'Ray Kurzweil', 'note': 'His mentor for 55 years.'},
+ {'kind': 'tool', 'name': 'TensorFlow', 'by': 'Ray Kurzweil', 'note': 'Open tools for teams to try on their own data.'},
+ {'kind': 'tool', 'name': 'Talk to Books / Semantris', 'by': 'Ray Kurzweil', 'note': 'Google language demos to play with.'},
+ {'kind': 'article', 'name': 'Asilomar guidelines', 'by': 'Ray Kurzweil', 'note': 'Forty years of safe biotech as a model for AI.'}]
+
+PLAYBOOK = [{'name': 'Think first, AI second',
+  'when': 'every time you write or plan',
+  'steps': ['Start with your own ideas', 'Write a rough version yourself', 'Then ask AI for feedback']},
+ {'name': 'Time the market with the curve',
+  'when': 'planning a product',
+  'steps': ['Plot price and performance of the technology you depend on',
+            'Project it to your launch date',
+            'Design for that point, not for today']}]
