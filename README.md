@@ -44,7 +44,7 @@ YouTube URL → transcript → brief (HTML + JSON) → knowledge base → dossie
 3. `generate.py` renders the pages and rebuilds the index and the knowledge base.
 4. `finish.py` archives the transcript, checks quotes against it, commits and pushes.
 
-The site is static HTML on GitHub Pages: no framework, no server, no build pipeline.
+The site is static HTML on GitHub Pages: no framework and no server.
 
 ## The data
 
