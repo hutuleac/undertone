@@ -1,0 +1,1145 @@
+{
+ "month": "2026-12",
+ "date": "2027-01-01",
+ "title": "The question moved from who sells the chips to who lends the money",
+ "summary": "December opened on **who funds the AI buildout and who can't be replaced**, and closed on a rally that fixed prices but not the financing. AI infra / neoclouds was still the biggest narrative but swung hard, 40% → 10% → 10% → 30% of recent briefs. Part of the drop is long interviews that name few stocks, and six of the nine briefs behind the rebound come from one channel. The steadiest thread was the lending question, which came up in all four weekly memos. SoftBank / ARM financing spiked to 7% at the start of the month on one channel and was gone by W52, while software was the only emerging narrative at the close (3% → 10%, just three briefs). The open thread into January is whether lenders keep paying for the buildout with the 10-year near 5%, and whether demand holds after 2027.",
+ "weeks": [
+  "2026-W50",
+  "2026-W51",
+  "2026-W52",
+  "2026-W53"
+ ],
+ "base": {
+  "window": {
+   "latest": "2026-11-14",
+   "recent_from": "2026-11-01",
+   "recent_briefs": 30,
+   "prior_briefs": 90
+  },
+  "narratives": [
+   {
+    "members": [
+     "micron",
+     "eli-lilly",
+     "marvell"
+    ],
+    "names": [
+     "Micron",
+     "Eli Lilly",
+     "Marvell"
+    ],
+    "tickers": [
+     "MU",
+     "LLY",
+     "MRVL"
+    ],
+    "tag": "semis",
+    "briefs_all": 24,
+    "briefs": 4,
+    "prior": 4,
+    "recent_pct": 13,
+    "prior_pct": 4,
+    "lift": 3.0,
+    "sent_recent": 0.72,
+    "sent_prior": 0.67,
+    "emerging": true,
+    "label": "Visser book: Micron + Eli Lilly"
+   },
+   {
+    "members": [
+     "cloudflare",
+     "servicenow",
+     "crowdstrike",
+     "palo-alto-networks",
+     "costco"
+    ],
+    "names": [
+     "Cloudflare",
+     "ServiceNow",
+     "CrowdStrike",
+     "Palo Alto Networks",
+     "Costco"
+    ],
+    "tickers": [
+     "NET",
+     "NOW",
+     "CRWD",
+     "PANW",
+     "COST"
+    ],
+    "tag": "software",
+    "briefs_all": 7,
+    "briefs": 2,
+    "prior": 2,
+    "recent_pct": 7,
+    "prior_pct": 2,
+    "lift": 3.0,
+    "sent_recent": -0.33,
+    "sent_prior": 0.34,
+    "emerging": true,
+    "label": "software margins vs AI spend"
+   },
+   {
+    "members": [
+     "vistra",
+     "vertiv",
+     "situational-awareness",
+     "constellation",
+     "lone-pine-capital"
+    ],
+    "names": [
+     "Vistra",
+     "Vertiv",
+     "Situational Awareness",
+     "Constellation",
+     "Lone Pine Capital"
+    ],
+    "tickers": [
+     "VST",
+     "VRT",
+     "CEG"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 5,
+    "briefs": 2,
+    "prior": 2,
+    "recent_pct": 7,
+    "prior_pct": 2,
+    "lift": 3.0,
+    "sent_recent": 1.0,
+    "sent_prior": 0.67,
+    "emerging": true,
+    "label": "AI power names"
+   },
+   {
+    "members": [
+     "robinhood",
+     "palantir",
+     "amd",
+     "oracle",
+     "coreweave",
+     "broadcom",
+     "nebius",
+     "iren",
+     "rocket-lab",
+     "ast-spacemobile",
+     "sofi",
+     "centrus-energy",
+     "ondas"
+    ],
+    "names": [
+     "Robinhood",
+     "Palantir",
+     "AMD",
+     "Oracle",
+     "CoreWeave",
+     "Broadcom",
+     "Nebius",
+     "IREN",
+     "Rocket Lab",
+     "AST SpaceMobile",
+     "SoFi",
+     "Centrus Energy",
+     "Ondas"
+    ],
+    "tickers": [
+     "HOOD",
+     "PLTR",
+     "AMD",
+     "ORCL",
+     "CRWV",
+     "AVGO",
+     "NBIS",
+     "IREN",
+     "RKLB",
+     "ASTS",
+     "SOFI",
+     "LEU",
+     "ONDS"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 59,
+    "briefs": 14,
+    "prior": 23,
+    "recent_pct": 47,
+    "prior_pct": 26,
+    "lift": 1.85,
+    "sent_recent": 0.46,
+    "sent_prior": 0.6,
+    "emerging": false,
+    "label": "AI infra / neoclouds"
+   },
+   {
+    "members": [
+     "ethereum",
+     "coinbase",
+     "solana",
+     "hyperliquid",
+     "sui",
+     "franklin-templeton"
+    ],
+    "names": [
+     "Ethereum",
+     "Coinbase",
+     "Solana",
+     "Hyperliquid",
+     "Sui",
+     "Franklin Templeton"
+    ],
+    "tickers": [
+     "ETH",
+     "COIN",
+     "SOL",
+     "HYPE",
+     "SUI",
+     "BEN"
+    ],
+    "tag": "crypto",
+    "briefs_all": 30,
+    "briefs": 2,
+    "prior": 10,
+    "recent_pct": 7,
+    "prior_pct": 11,
+    "lift": 0.71,
+    "sent_recent": 0.5,
+    "sent_prior": 0.77,
+    "emerging": false,
+    "label": "crypto platforms"
+   },
+   {
+    "members": [
+     "goldman-sachs",
+     "visa",
+     "mastercard",
+     "ford",
+     "general-motors"
+    ],
+    "names": [
+     "Goldman Sachs",
+     "Visa",
+     "Mastercard",
+     "Ford",
+     "General Motors"
+    ],
+    "tickers": [
+     "GS",
+     "V",
+     "MA",
+     "F",
+     "GM"
+    ],
+    "tag": "finance",
+    "briefs_all": 11,
+    "briefs": 1,
+    "prior": 3,
+    "recent_pct": 3,
+    "prior_pct": 3,
+    "lift": 1.29,
+    "sent_recent": -0.33,
+    "sent_prior": -0.44,
+    "emerging": false
+   },
+   {
+    "members": [
+     "tsmc",
+     "samsung",
+     "asml"
+    ],
+    "names": [
+     "TSMC",
+     "Samsung",
+     "ASML"
+    ],
+    "tickers": [
+     "TSM",
+     "005930.KS",
+     "ASML"
+    ],
+    "tag": "semis",
+    "briefs_all": 9,
+    "briefs": 1,
+    "prior": 2,
+    "recent_pct": 3,
+    "prior_pct": 2,
+    "lift": 1.8,
+    "sent_recent": 0.67,
+    "sent_prior": null,
+    "emerging": false,
+    "label": "memory majors (Samsung, SK Hynix, TSMC)"
+   },
+   {
+    "members": [
+     "paypal",
+     "instacart",
+     "openrouter",
+     "airbnb",
+     "scale-ai"
+    ],
+    "names": [
+     "PayPal",
+     "Instacart",
+     "OpenRouter",
+     "Airbnb",
+     "Scale AI"
+    ],
+    "tickers": [
+     "PYPL",
+     "CART",
+     "ABNB"
+    ],
+    "tag": "software",
+    "briefs_all": 7,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": 0.33,
+    "emerging": false
+   },
+   {
+    "members": [
+     "cisco",
+     "coherent",
+     "lumentum",
+     "credo",
+     "astera-labs",
+     "ciena",
+     "nokia"
+    ],
+    "names": [
+     "Cisco",
+     "Coherent",
+     "Lumentum",
+     "Credo",
+     "Astera Labs",
+     "Ciena",
+     "Nokia"
+    ],
+    "tickers": [
+     "CSCO",
+     "COHR",
+     "LITE",
+     "CRDO",
+     "ALAB",
+     "CIEN",
+     "NOK"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 6,
+    "briefs": 1,
+    "prior": 0,
+    "recent_pct": 3,
+    "prior_pct": 0,
+    "lift": 9.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "at-t",
+     "verizon",
+     "barclays",
+     "t-mobile"
+    ],
+    "names": [
+     "AT&T",
+     "Verizon",
+     "Barclays",
+     "T-Mobile"
+    ],
+    "tickers": [
+     "T",
+     "VZ",
+     "BCS",
+     "TMUS"
+    ],
+    "tag": "space",
+    "briefs_all": 6,
+    "briefs": 0,
+    "prior": 6,
+    "recent_pct": 0,
+    "prior_pct": 7,
+    "lift": 0.23,
+    "sent_recent": null,
+    "sent_prior": -0.27,
+    "emerging": false
+   },
+   {
+    "members": [
+     "jpmorgan",
+     "citi",
+     "bank-of-america"
+    ],
+    "names": [
+     "JPMorgan",
+     "Citi",
+     "Bank of America"
+    ],
+    "tickers": [
+     "JPM",
+     "C",
+     "BAC"
+    ],
+    "tag": "finance",
+    "briefs_all": 6,
+    "briefs": 0,
+    "prior": 5,
+    "recent_pct": 0,
+    "prior_pct": 6,
+    "lift": 0.27,
+    "sent_recent": null,
+    "sent_prior": -0.17,
+    "emerging": false
+   },
+   {
+    "members": [
+     "blackrock",
+     "apollo",
+     "qqq",
+     "kkr",
+     "blackstone",
+     "brookfield"
+    ],
+    "names": [
+     "BlackRock",
+     "Apollo",
+     "QQQ",
+     "KKR",
+     "Blackstone",
+     "Brookfield"
+    ],
+    "tickers": [
+     "BLK",
+     "APO",
+     "QQQ",
+     "KKR",
+     "BX",
+     "BN"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 2,
+    "recent_pct": 0,
+    "prior_pct": 2,
+    "lift": 0.6,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false,
+    "label": "private credit / alt managers"
+   },
+   {
+    "members": [
+     "morgan-stanley",
+     "bitwise",
+     "charles-schwab",
+     "okx"
+    ],
+    "names": [
+     "Morgan Stanley",
+     "Bitwise",
+     "Charles Schwab",
+     "OKX"
+    ],
+    "tickers": [
+     "MS",
+     "SCHW"
+    ],
+    "tag": "crypto",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 3,
+    "recent_pct": 0,
+    "prior_pct": 3,
+    "lift": 0.43,
+    "sent_recent": null,
+    "sent_prior": 0.83,
+    "emerging": false
+   },
+   {
+    "members": [
+     "harvey",
+     "cursor",
+     "decagon"
+    ],
+    "names": [
+     "Harvey",
+     "Cursor",
+     "Decagon"
+    ],
+    "tickers": [],
+    "tag": "software",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": 0.67,
+    "emerging": false
+   },
+   {
+    "members": [
+     "caterpillar",
+     "ge-vernova",
+     "hut-8"
+    ],
+    "names": [
+     "Caterpillar",
+     "GE Vernova",
+     "Hut 8"
+    ],
+    "tickers": [
+     "CAT",
+     "GEV",
+     "HUT"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": 0.67,
+    "emerging": false,
+    "label": "power + grid buildout"
+   },
+   {
+    "members": [
+     "bytedance",
+     "crusoe",
+     "jane-street"
+    ],
+    "names": [
+     "ByteDance",
+     "Crusoe",
+     "Jane Street"
+    ],
+    "tickers": [],
+    "tag": "ai-infra",
+    "briefs_all": 4,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "bending-spoons",
+     "figma",
+     "micro1"
+    ],
+    "names": [
+     "Bending Spoons",
+     "Figma",
+     "Micro1"
+    ],
+    "tickers": [
+     "BSP",
+     "FIG"
+    ],
+    "tag": "finance",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": 0.67,
+    "emerging": false
+   },
+   {
+    "members": [
+     "instinct-ai",
+     "databricks",
+     "elevenlabs"
+    ],
+    "names": [
+     "Instinct AI",
+     "Databricks",
+     "ElevenLabs"
+    ],
+    "tickers": [],
+    "tag": "software",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": 0.33,
+    "emerging": false
+   }
+  ],
+  "new_names": [
+   {
+    "key": "engineers-gate",
+    "name": "Engineers Gate",
+    "ticker": null,
+    "briefs": 2,
+    "first_seen": "2026-11-06",
+    "sent": null
+   },
+   {
+    "key": "samlyn-capital",
+    "name": "Samlyn Capital",
+    "ticker": null,
+    "briefs": 2,
+    "first_seen": "2026-11-06",
+    "sent": null
+   },
+   {
+    "key": "megaspeed",
+    "name": "Megaspeed",
+    "ticker": null,
+    "briefs": 2,
+    "first_seen": "2026-11-12",
+    "sent": null
+   },
+   {
+    "key": "fireworks-ai",
+    "name": "Fireworks AI",
+    "ticker": null,
+    "briefs": 2,
+    "first_seen": "2026-11-12",
+    "sent": -0.33
+   }
+  ]
+ },
+ "signals": {
+  "window": {
+   "latest": "2026-12-26",
+   "recent_from": "2026-12-13",
+   "recent_briefs": 30,
+   "prior_briefs": 90
+  },
+  "narratives": [
+   {
+    "members": [
+     "cloudflare",
+     "crowdstrike",
+     "palo-alto-networks",
+     "servicenow",
+     "snowflake",
+     "fortinet"
+    ],
+    "names": [
+     "Cloudflare",
+     "CrowdStrike",
+     "Palo Alto Networks",
+     "ServiceNow",
+     "Snowflake",
+     "Fortinet"
+    ],
+    "tickers": [
+     "NET",
+     "CRWD",
+     "PANW",
+     "NOW",
+     "SNOW",
+     "FTNT"
+    ],
+    "tag": "software",
+    "briefs_all": 10,
+    "briefs": 3,
+    "prior": 3,
+    "recent_pct": 10,
+    "prior_pct": 3,
+    "lift": 3.0,
+    "sent_recent": 0.43,
+    "sent_prior": -0.33,
+    "emerging": true,
+    "label": "software margins vs AI spend"
+   },
+   {
+    "members": [
+     "palantir",
+     "robinhood",
+     "amd",
+     "oracle",
+     "coreweave",
+     "broadcom",
+     "nebius",
+     "iren",
+     "rocket-lab",
+     "ast-spacemobile",
+     "sofi",
+     "ondas",
+     "centrus-energy",
+     "cleanspark"
+    ],
+    "names": [
+     "Palantir",
+     "Robinhood",
+     "AMD",
+     "Oracle",
+     "CoreWeave",
+     "Broadcom",
+     "Nebius",
+     "IREN",
+     "Rocket Lab",
+     "AST SpaceMobile",
+     "SoFi",
+     "Ondas",
+     "Centrus Energy",
+     "CleanSpark"
+    ],
+    "tickers": [
+     "PLTR",
+     "HOOD",
+     "AMD",
+     "ORCL",
+     "CRWV",
+     "AVGO",
+     "NBIS",
+     "IREN",
+     "RKLB",
+     "ASTS",
+     "SOFI",
+     "ONDS",
+     "LEU",
+     "CLSK"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 71,
+    "briefs": 9,
+    "prior": 28,
+    "recent_pct": 30,
+    "prior_pct": 31,
+    "lift": 1.0,
+    "sent_recent": 0.47,
+    "sent_prior": 0.5,
+    "emerging": false,
+    "label": "AI infra / neoclouds"
+   },
+   {
+    "members": [
+     "ethereum",
+     "coinbase",
+     "solana",
+     "hyperliquid",
+     "sui",
+     "franklin-templeton"
+    ],
+    "names": [
+     "Ethereum",
+     "Coinbase",
+     "Solana",
+     "Hyperliquid",
+     "Sui",
+     "Franklin Templeton"
+    ],
+    "tickers": [
+     "ETH",
+     "COIN",
+     "SOL",
+     "HYPE",
+     "SUI",
+     "BEN"
+    ],
+    "tag": "crypto",
+    "briefs_all": 31,
+    "briefs": 1,
+    "prior": 6,
+    "recent_pct": 3,
+    "prior_pct": 7,
+    "lift": 0.69,
+    "sent_recent": 0.67,
+    "sent_prior": 0.7,
+    "emerging": false,
+    "label": "crypto platforms"
+   },
+   {
+    "members": [
+     "ford",
+     "visa",
+     "mastercard",
+     "general-motors"
+    ],
+    "names": [
+     "Ford",
+     "Visa",
+     "Mastercard",
+     "General Motors"
+    ],
+    "tickers": [
+     "F",
+     "V",
+     "MA",
+     "GM"
+    ],
+    "tag": "finance",
+    "briefs_all": 10,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": -0.33,
+    "emerging": false
+   },
+   {
+    "members": [
+     "jpmorgan",
+     "citi",
+     "bank-of-america",
+     "fidelity"
+    ],
+    "names": [
+     "JPMorgan",
+     "Citi",
+     "Bank of America",
+     "Fidelity"
+    ],
+    "tickers": [
+     "JPM",
+     "C",
+     "BAC"
+    ],
+    "tag": "finance",
+    "briefs_all": 8,
+    "briefs": 0,
+    "prior": 2,
+    "recent_pct": 0,
+    "prior_pct": 2,
+    "lift": 0.6,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "cisco",
+     "lumentum",
+     "coherent",
+     "credo",
+     "astera-labs",
+     "ciena",
+     "lattice-semiconductor",
+     "nokia"
+    ],
+    "names": [
+     "Cisco",
+     "Lumentum",
+     "Coherent",
+     "Credo",
+     "Astera Labs",
+     "Ciena",
+     "Lattice Semiconductor",
+     "Nokia"
+    ],
+    "tickers": [
+     "CSCO",
+     "LITE",
+     "COHR",
+     "CRDO",
+     "ALAB",
+     "CIEN",
+     "LSCC",
+     "NOK"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 7,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": 0.67,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "at-t",
+     "verizon",
+     "t-mobile"
+    ],
+    "names": [
+     "AT&T",
+     "Verizon",
+     "T-Mobile"
+    ],
+    "tickers": [
+     "T",
+     "VZ",
+     "TMUS"
+    ],
+    "tag": "space",
+    "briefs_all": 7,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": -0.33,
+    "emerging": false
+   },
+   {
+    "members": [
+     "blackrock",
+     "apollo",
+     "kkr",
+     "blackstone",
+     "brookfield"
+    ],
+    "names": [
+     "BlackRock",
+     "Apollo",
+     "KKR",
+     "Blackstone",
+     "Brookfield"
+    ],
+    "tickers": [
+     "BLK",
+     "APO",
+     "KKR",
+     "BX",
+     "BN"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 6,
+    "briefs": 1,
+    "prior": 2,
+    "recent_pct": 3,
+    "prior_pct": 2,
+    "lift": 1.8,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false,
+    "label": "private credit / alt managers"
+   },
+   {
+    "members": [
+     "harvey",
+     "cursor",
+     "decagon"
+    ],
+    "names": [
+     "Harvey",
+     "Cursor",
+     "Decagon"
+    ],
+    "tickers": [],
+    "tag": "software",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "caterpillar",
+     "ge-vernova",
+     "hut-8"
+    ],
+    "names": [
+     "Caterpillar",
+     "GE Vernova",
+     "Hut 8"
+    ],
+    "tickers": [
+     "CAT",
+     "GEV",
+     "HUT"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 5,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false,
+    "label": "power + grid buildout"
+   },
+   {
+    "members": [
+     "walmart",
+     "costco",
+     "nike"
+    ],
+    "names": [
+     "Walmart",
+     "Costco",
+     "Nike"
+    ],
+    "tickers": [
+     "WMT",
+     "COST",
+     "NKE"
+    ],
+    "tag": "consumer",
+    "briefs_all": 4,
+    "briefs": 1,
+    "prior": 1,
+    "recent_pct": 3,
+    "prior_pct": 1,
+    "lift": 3.0,
+    "sent_recent": 0.67,
+    "sent_prior": -0.11,
+    "emerging": false
+   },
+   {
+    "members": [
+     "vistra",
+     "vertiv",
+     "constellation"
+    ],
+    "names": [
+     "Vistra",
+     "Vertiv",
+     "Constellation"
+    ],
+    "tickers": [
+     "VST",
+     "VRT",
+     "CEG"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 4,
+    "briefs": 1,
+    "prior": 2,
+    "recent_pct": 3,
+    "prior_pct": 2,
+    "lift": 1.8,
+    "sent_recent": 0.67,
+    "sent_prior": 0.78,
+    "emerging": false,
+    "label": "AI power / Vistra-Vertiv"
+   },
+   {
+    "members": [
+     "bytedance",
+     "crusoe",
+     "jane-street"
+    ],
+    "names": [
+     "ByteDance",
+     "Crusoe",
+     "Jane Street"
+    ],
+    "tickers": [],
+    "tag": "ai-infra",
+    "briefs_all": 4,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "bending-spoons",
+     "figma",
+     "micro1"
+    ],
+    "names": [
+     "Bending Spoons",
+     "Figma",
+     "Micro1"
+    ],
+    "tickers": [
+     "BSP",
+     "FIG"
+    ],
+    "tag": "finance",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   },
+   {
+    "members": [
+     "sandisk",
+     "cadence",
+     "synopsys"
+    ],
+    "names": [
+     "SanDisk",
+     "Cadence",
+     "Synopsys"
+    ],
+    "tickers": [
+     "SNDK",
+     "CDNS",
+     "SNPS"
+    ],
+    "tag": "ai-infra",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 1,
+    "recent_pct": 0,
+    "prior_pct": 1,
+    "lift": 1.0,
+    "sent_recent": null,
+    "sent_prior": -0.67,
+    "emerging": false
+   },
+   {
+    "members": [
+     "bitwise",
+     "charles-schwab",
+     "okx"
+    ],
+    "names": [
+     "Bitwise",
+     "Charles Schwab",
+     "OKX"
+    ],
+    "tickers": [
+     "SCHW"
+    ],
+    "tag": "crypto",
+    "briefs_all": 3,
+    "briefs": 0,
+    "prior": 0,
+    "recent_pct": 0,
+    "prior_pct": 0,
+    "lift": 3.0,
+    "sent_recent": null,
+    "sent_prior": null,
+    "emerging": false
+   }
+  ],
+  "new_names": [
+   {
+    "key": "navan",
+    "name": "Navan",
+    "ticker": "NAVN",
+    "briefs": 3,
+    "first_seen": "2026-12-17",
+    "sent": 0.83
+   }
+  ]
+ }
+}
