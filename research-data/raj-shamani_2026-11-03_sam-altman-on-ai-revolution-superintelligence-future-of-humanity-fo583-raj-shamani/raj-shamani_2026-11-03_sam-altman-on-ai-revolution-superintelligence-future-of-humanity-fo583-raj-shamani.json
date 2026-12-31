@@ -276,5 +276,46 @@
    "term": "Pluralism",
    "def": "His preference for several competing AI efforts over a single dominant one."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Test a bold idea",
+   "when": "before betting on it",
+   "steps": [
+    "Explain it to a smart, optimistic person outside the field",
+    "If nobody is convinced, doubt it",
+    "If everyone is, it may be too obvious",
+    "Update it with what you hear"
+   ]
+  },
+  {
+   "name": "Avoid yes-men",
+   "when": "as you get more senior",
+   "steps": [
+    "Stay close to people who have known you 10 years or more",
+    "Reward the ones who push back hard",
+    "Ask 'maybe I'm wrong' before big decisions"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Sam Altman's essay with 13 rules",
+   "by": "Raj Shamani",
+   "note": "Altman says he remembers none of them."
+  },
+  {
+   "kind": "person",
+   "name": "Paul Graham",
+   "by": "Sam Altman",
+   "note": "Demo day insecurity pushes founders."
+  },
+  {
+   "kind": "study",
+   "name": "AlexNet",
+   "by": "Sam Altman",
+   "note": "Early sign that scaling neural networks works."
+  }
  ]
 }

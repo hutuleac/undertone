@@ -176,3 +176,31 @@ GLOSSARY = [
     {"term": "Superhuman Go", "def": "New agent-builder product launched roughly three weeks before this recording, built on the same cross-app infrastructure that powers Grammarly, letting users create custom \"help\"-style agents."},
     {"term": "AI superhighway", "def": "Shishir's internal metaphor for Grammarly's cross-app annotation and suggestion infrastructure, now opened up to third-party agents via Superhuman Go."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': 'Four Minutes to Package (Shishir Mehrotra)',
+  'by': 'Shishir Mehrotra',
+  'note': "His own article; it led to a seat on Spotify's board."},
+ {'kind': 'person',
+  'name': 'Bill Campbell',
+  'by': 'Shishir Mehrotra',
+  'note': 'Measured himself by how many people he helped become CEOs.'},
+ {'kind': 'show', 'name': 'Mad Men', 'by': 'Shishir Mehrotra', 'note': 'One ad a year then, millions of variants now.'},
+ {'kind': 'tool', 'name': 'Superhuman Go', 'by': 'Shishir Mehrotra', 'note': 'His own product; agents that act inside your tools.'}]
+
+PLAYBOOK = [{'ai': 'writing',
+  'kind': 'tip',
+  'name': 'Run fact and brand checks while you write, not at the end',
+  'what': 'An agent verifies claims inside your tools without being asked',
+  'tool': 'Superhuman Go',
+  'who': 'Shishir Mehrotra, whose company sells it',
+  'theme': 'agent-stack'},
+ {'name': 'Find the eigenquestion',
+  'when': 'when a problem has too many questions',
+  'steps': ['List all the questions',
+            'Ask which one would settle most of the others',
+            'Keep only two',
+            'Practise on silly problems, such as how to sell a teleporter']},
+ {'name': 'Practise judgement cheaply',
+  'when': 'early in your career',
+  'steps': ['Start a small project with a friend', 'Make the decisions yourself', 'Get quick feedback and repeat']}]

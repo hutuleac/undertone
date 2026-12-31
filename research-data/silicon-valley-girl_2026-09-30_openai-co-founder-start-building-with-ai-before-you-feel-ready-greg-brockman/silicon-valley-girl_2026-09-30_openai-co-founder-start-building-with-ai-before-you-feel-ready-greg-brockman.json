@@ -243,5 +243,59 @@
    "term": "White page problem",
    "def": "Not knowing where to start with an open-ended AI assistant."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "A layered morning briefing",
+   "what": "Summary, then priorities, then researched options",
+   "steps": [
+    "Start with a short summary",
+    "List pending items in priority order",
+    "Add researched options for each"
+   ],
+   "who": "Greg Brockman, whose company sells it",
+   "theme": "openai-internal"
+  },
+  {
+   "name": "Automate after five",
+   "when": "for a small daily annoyance",
+   "steps": [
+    "Do the task by hand with the AI a few times",
+    "After about five repeats, automate it",
+    "Stay responsible for the result"
+   ]
+  },
+  {
+   "name": "First weekend with an agent",
+   "when": "one hour",
+   "steps": [
+    "Sign up and connect your context",
+    "Send it a message, even a random one",
+    "Improve from its answer",
+    "Give it one recurring task"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "Dots",
+   "by": "Greg Brockman",
+   "note": "OpenAI's personal agent; his suggestion for a first weekend."
+  },
+  {
+   "kind": "tool",
+   "name": "Codex",
+   "by": "Greg Brockman",
+   "note": "Used by communications staff for event seating and diets."
+  },
+  {
+   "kind": "tool",
+   "name": "ChatGPT",
+   "by": "Greg Brockman",
+   "note": "Two blind brothers use it every day, even to find a cable port."
+  }
  ]
 }

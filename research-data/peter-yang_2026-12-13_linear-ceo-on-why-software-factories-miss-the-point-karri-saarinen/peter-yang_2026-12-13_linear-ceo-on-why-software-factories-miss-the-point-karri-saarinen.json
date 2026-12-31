@@ -252,5 +252,46 @@
    "term": "Feature flag",
    "def": "Code switch that turns a feature on or off without redeploying."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Agent notes: short human summary first, detail hidden below",
+   "what": "Keeps trackers readable when agents write into them",
+   "tool": "Linear",
+   "who": "Karri Saarinen, who builds it",
+   "theme": "linear-workbench"
+  },
+  {
+   "name": "Automate the chores first",
+   "when": "for a product team",
+   "steps": [
+    "List recurring maintenance work",
+    "Automate finding, fixing and checking it",
+    "Have the owner approve removals",
+    "Keep a person deciding on new features"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "Linear",
+   "by": "Karri Saarinen",
+   "note": "His product; its workbench joins tracking and doing."
+  },
+  {
+   "kind": "tool",
+   "name": "Datadog",
+   "by": "Karri Saarinen",
+   "note": "Checked by automation before unused code is removed."
+  },
+  {
+   "kind": "article",
+   "name": "Karri Saarinen's article on staying hands-on as CEO",
+   "by": "Peter Yang",
+   "note": "Mentioned by the host."
+  }
  ]
 }

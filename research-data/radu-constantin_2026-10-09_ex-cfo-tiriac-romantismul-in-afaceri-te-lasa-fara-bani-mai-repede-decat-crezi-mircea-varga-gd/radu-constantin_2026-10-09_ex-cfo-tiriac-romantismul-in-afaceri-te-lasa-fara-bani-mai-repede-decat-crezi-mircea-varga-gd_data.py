@@ -193,3 +193,25 @@ GLOSSARY = [
     {"term": "Dumping", "def": "Selling below cost to take a market, which a small low-cost player is not necessarily doing."},
     {"term": "BCA", "def": "Romanian abbreviation for autoclaved aerated concrete blocks."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Excel', 'by': 'Mircea Varga', 'note': 'A fan since kindergarten; anything repeated monthly can be automated.'},
+ {'kind': 'person', 'name': 'Ion Tiriac', 'by': 'Mircea Varga', 'note': 'More appreciated abroad than at home.'}]
+
+PLAYBOOK = [{'name': 'Price from the market back',
+  'when': 'launching a product',
+  'steps': ['Find the price customers already pay for alternatives',
+            'Enter at or below it',
+            'Work back to the costs that leave a profit',
+            'Raise the price once people have tried it']},
+ {'name': 'Marginal contribution',
+  'when': 'before you call a product too expensive to make',
+  'steps': ['Take net sales per unit',
+            'Subtract only the variable costs',
+            'If something is left, more volume helps cover fixed costs',
+            'Decide on volume, not on percentage margin alone']},
+ {'name': 'Interview for profile',
+  'when': 'hiring',
+  'steps': ['Relax the candidate or break the rehearsed answers with a joke',
+            'Ask the same question several times in different ways',
+            'Let them name their salary first',
+            'Be honest about how hard the job is']}]

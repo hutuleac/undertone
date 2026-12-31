@@ -152,3 +152,21 @@ GLOSSARY = [
 
 OTHER_NEWS = [{'icon': '📅', 'tag': 'Workflow', 'title': 'Linear was never built around **agile**; Saarinen sees sprints as a way to set focus and protect the team from leadership adding work.'}, {'icon': '🚀', 'tag': 'Founding story', 'title': "He started Linear because existing tools were too slow or complicated, and sees the same problem in today's agent tooling."}, {'icon': '🎬', 'tag': 'Recommendation', 'title': 'Peter Yang uses Claude to check and summarise Linear tickets for video editing work.'}]
 GLOSSARY = [{'term': 'Software factory', 'def': 'Automated pipeline in which agents take incoming work and produce software changes.'}, {'term': 'Workbench', 'def': "Linear's new environment for running agents inside the context of a project."}, {'term': 'Triage', 'def': "Linear's intake queue where new issues are sorted before work starts."}, {'term': 'Feature flag', 'def': 'Code switch that turns a feature on or off without redeploying.'}]
+
+REFERENCES = [{'kind': 'tool', 'name': 'Linear', 'by': 'Karri Saarinen', 'note': 'His product; its workbench joins tracking and doing.'},
+ {'kind': 'tool', 'name': 'Datadog', 'by': 'Karri Saarinen', 'note': 'Checked by automation before unused code is removed.'},
+ {'kind': 'article', 'name': "Karri Saarinen's article on staying hands-on as CEO", 'by': 'Peter Yang', 'note': 'Mentioned by the host.'}]
+
+PLAYBOOK = [{'ai': 'agents',
+  'kind': 'tip',
+  'name': 'Agent notes: short human summary first, detail hidden below',
+  'what': 'Keeps trackers readable when agents write into them',
+  'tool': 'Linear',
+  'who': 'Karri Saarinen, who builds it',
+  'theme': 'linear-workbench'},
+ {'name': 'Automate the chores first',
+  'when': 'for a product team',
+  'steps': ['List recurring maintenance work',
+            'Automate finding, fixing and checking it',
+            'Have the owner approve removals',
+            'Keep a person deciding on new features']}]

@@ -401,5 +401,55 @@
    "term": "Product-market fit",
    "def": "Evidence that enough customers really want the product to keep it alive."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "coding",
+   "kind": "tip",
+   "name": "One orchestrator over several coding sessions",
+   "what": "About six projects in parallel with a seventh controlling them and pushing to GitHub",
+   "tool": "Claude Code",
+   "who": "Sergiu Biriș",
+   "theme": "ai-solo-founder"
+  },
+  {
+   "name": "Equity for work",
+   "when": "when a client brings a strong idea",
+   "steps": [
+    "Build the product for free",
+    "Ask for a co-founder's share instead",
+    "Use your own company as the first customer"
+   ]
+  },
+  {
+   "name": "Smallest piece first",
+   "when": "starting from zero",
+   "steps": [
+    "Pick a problem someone really has",
+    "Break it into many small pieces",
+    "Build for the smallest one",
+    "Find distribution before adding more"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "The Playlist (Netflix)",
+   "by": "Sergiu Biris",
+   "note": "On Spotify's first years; he lived the same things."
+  },
+  {
+   "kind": "tool",
+   "name": "Claude Code",
+   "by": "Sergiu Biris",
+   "note": "Six projects in parallel plus one that coordinates them."
+  },
+  {
+   "kind": "tool",
+   "name": "Invoflux",
+   "by": "Sergiu Biris",
+   "note": "His own product for collecting invoices and receipts."
+  }
  ]
 }

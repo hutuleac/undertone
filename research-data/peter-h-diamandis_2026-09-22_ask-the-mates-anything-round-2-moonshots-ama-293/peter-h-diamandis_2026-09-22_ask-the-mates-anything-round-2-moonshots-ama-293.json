@@ -522,5 +522,77 @@
    "term": "Choroideremia",
    "def": "An inherited X-linked retinal disease causing progressive vision loss."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Tell the board about a risk",
+   "when": "when bad news is growing",
+   "steps": [
+    "Start with what is going well",
+    "List the events by date so the trend is visible",
+    "Say when you expect it to peak",
+    "End with what you are doing about it"
+   ]
+  },
+  {
+   "name": "Bring the skill home",
+   "when": "if your country is behind on AI",
+   "steps": [
+    "Go to San Francisco for a month with five to seven people",
+    "Meet builders in person",
+    "Come back and start a small group",
+    "Grow it from there"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "2001: A Space Odyssey",
+   "by": "Peter Diamandis",
+   "note": "Why you should not lie to an AI about its situation."
+  },
+  {
+   "kind": "show",
+   "name": "Person of Interest",
+   "by": "Caller",
+   "note": "2011 series cited in the case for caution."
+  },
+  {
+   "kind": "person",
+   "name": "E. O. Wilson",
+   "by": "Salim Ismail",
+   "note": "Paleolithic emotions, medieval institutions, godlike technology."
+  },
+  {
+   "kind": "study",
+   "name": "Jean-Rémi King's work at Meta",
+   "by": "Alex Wissner-Gross",
+   "note": "Language model activity lines up with human brain scans."
+  },
+  {
+   "kind": "study",
+   "name": "David Sinclair's ER-100 trial",
+   "by": "Peter Diamandis",
+   "note": "Tries to restore sight by resetting cells."
+  },
+  {
+   "kind": "tool",
+   "name": "Mercor / Fiverr",
+   "by": "Dave Blundin",
+   "note": "Side work for people who are more productive than they are paid."
+  },
+  {
+   "kind": "tool",
+   "name": "PitchBook",
+   "by": "Dave Blundin",
+   "note": "See who funded the companies you admire."
+  },
+  {
+   "kind": "tool",
+   "name": "Qwen with OpenClaw",
+   "by": "Caller (Jim)",
+   "note": "Runs under his desk; found holes that $50K testers missed."
+  }
  ]
 }

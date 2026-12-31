@@ -120,3 +120,23 @@ GLOSSARY = [
     {"term": "Shadow mode", "def": "Running an agent beside the live process and comparing decisions without acting on them."},
     {"term": "S&OP", "def": "Sales and operations planning: turning a demand forecast into production and purchasing."},
 ]
+
+REFERENCES = [{'kind': 'tool', 'name': 'JD Edwards / SAP', 'by': 'Sergio', 'note': 'Core systems the agents may read but not write to directly.'}]
+
+PLAYBOOK = [{'ai': 'business',
+  'kind': 'workflow',
+  'name': 'Let agents earn autonomy',
+  'what': 'Start with recommendations and keep a stop switch',
+  'steps': ['Start with recommend-only and shadow tests',
+            'Have a supervisor approve corrections before the agent learns them',
+            'Send anything under 90% confidence to a person with a deadline and backup',
+            'Give each agent and workflow a kill switch'],
+  'who': "Grupo PDC's team",
+  'theme': 'governance'},
+ {'name': 'From workflow to agents',
+  'when': 'a first project in 90 days',
+  'steps': ['Map what people really do, with the business and tech teams together',
+            'Pick one workflow with impact that can be proven in 90 days',
+            'Break it into tasks and give each agent one job and an owner',
+            'Run it next to the old process',
+            'Give more freedom only after it passes']}]

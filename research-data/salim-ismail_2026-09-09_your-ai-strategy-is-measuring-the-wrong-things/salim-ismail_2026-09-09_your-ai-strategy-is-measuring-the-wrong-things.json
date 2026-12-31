@@ -228,5 +228,64 @@
    "term": "Token maxing",
    "def": "His term for high visible token spend and individual output paired with flat results at the level of the whole firm."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Track how often people override the agent",
+   "what": "A falling rate means it is learning; flat after three months means you bought software",
+   "who": "Salim Ismail",
+   "theme": "four-real-metrics"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Three checks for AI theatre",
+   "what": "Rewarding tokens, one agent per old department, or faster tasks with the same cycle time all signal no real change",
+   "who": "Salim Ismail",
+   "theme": "three-question-test"
+  },
+  {
+   "name": "Pay someone to disagree",
+   "when": "before a big investment",
+   "steps": [
+    "Name one person to argue against it",
+    "Give them time and protection",
+    "Expect them to win sometimes"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "study",
+   "name": "Coordination study, Johns Hopkins preprint (2026)",
+   "by": "Salim Ismail",
+   "note": "About 74% of workflows need no coordination; the caveat is that it is a preprint."
+  },
+  {
+   "kind": "book",
+   "name": "Exponential Organizations (Salim Ismail)",
+   "by": "Salim Ismail",
+   "note": "His 2014 book; gave words but no way to measure."
+  },
+  {
+   "kind": "book",
+   "name": "The Organizational Singularity (Salim Ismail)",
+   "by": "Salim Ismail",
+   "note": "The sequel, with diagnostics and a playbook."
+  },
+  {
+   "kind": "tool",
+   "name": "Building an EXO skill (openexo.com)",
+   "by": "Salim Ismail",
+   "note": "His own free skill with the diagnostic; needs no email."
+  },
+  {
+   "kind": "person",
+   "name": "Mark Jenkins (OpenText)",
+   "by": "Salim Ismail",
+   "note": "Count workflows run safely by agents, not users."
+  }
  ]
 }

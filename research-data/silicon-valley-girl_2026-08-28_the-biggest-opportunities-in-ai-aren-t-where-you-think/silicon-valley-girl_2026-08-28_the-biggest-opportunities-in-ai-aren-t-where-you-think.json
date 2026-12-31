@@ -289,5 +289,82 @@
    "term": "AI Aspire",
    "def": "One of Ng's ventures; works with large corporations including banks on AI deployment involving highly sensitive financial data."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "Script the weekly document checks",
+   "what": "A finance chief built scripts that open files, check they agree and flag problems",
+   "steps": [
+    "List what you check by hand each week",
+    "Ask a coding assistant to script it",
+    "Review only what it flags"
+   ],
+   "who": "Andrew Ng",
+   "theme": "internal-ai-workflows"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Check data retention before uploading company numbers",
+   "what": "Analyze business metrics with a model yourself, choosing one by its retention policy",
+   "who": "Andrew Ng",
+   "theme": "internal-ai-workflows"
+  },
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Build a research helper for your writing",
+   "what": "A marketer made a desktop app that collects related articles and lets them chat with the results while writing",
+   "steps": [
+    "Describe your topic",
+    "Have a coding assistant build the collector",
+    "Chat with what it finds as you write"
+   ],
+   "who": "Andrew Ng",
+   "theme": "internal-ai-workflows"
+  },
+  {
+   "name": "Try before you ask AI",
+   "when": "when you need to remember the answer",
+   "steps": [
+    "Attempt the problem yourself",
+    "Then ask AI and compare",
+    "Repeat it from memory a few days later"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Erik Brynjolfsson and Andrew McAfee",
+   "by": "Andrew Ng",
+   "note": "Look at tasks, not jobs; AI can do 30-40% of many."
+  },
+  {
+   "kind": "study",
+   "name": "Research on students using AI",
+   "by": "Andrew Ng",
+   "note": "Better homework, much weaker memory later."
+  },
+  {
+   "kind": "tool",
+   "name": "Llama / Qwen",
+   "by": "Andrew Ng",
+   "note": "Open models to run locally for sensitive data."
+  },
+  {
+   "kind": "tool",
+   "name": "Coursera / DeepLearning.AI / Udemy",
+   "by": "Andrew Ng",
+   "note": "Faster than university courses; the first two are his own."
+  },
+  {
+   "kind": "person",
+   "name": "Yoshua Bengio",
+   "by": "Host",
+   "note": "More worried about losing control of AI."
+  }
  ]
 }

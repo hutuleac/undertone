@@ -304,5 +304,88 @@
    "term": "Unsaturated benchmark",
    "def": "A personal test task current AI still can't do, rechecked as models improve."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "agents",
+   "kind": "workflow",
+   "name": "Brief an agent like a new team member",
+   "what": "The biggest mistake is trusting it too much",
+   "steps": [
+    "Define what good and bad look like",
+    "Set check-in points where it must report",
+    "Ask for several examples to choose from",
+    "Watch closely early on"
+   ],
+   "who": "Ethan Mollick",
+   "theme": "managing-agents"
+  },
+  {
+   "ai": "writing",
+   "kind": "tip",
+   "name": "Think first, then brainstorm with AI",
+   "what": "The first idea anchors you, and first drafts are best written yourself",
+   "who": "Ethan Mollick",
+   "theme": "delegate-and-adapt"
+  },
+  {
+   "ai": "research",
+   "kind": "tip",
+   "name": "Have AI fact-check the sources too",
+   "what": "It found errors in a book, in a paper's table and in a news story",
+   "who": "Ethan Mollick",
+   "theme": "delegate-and-adapt"
+  },
+  {
+   "name": "Simulated customer",
+   "when": "before talking to real ones",
+   "steps": [
+    "Describe the customer to the AI",
+    "Pitch the idea and ask for objections",
+    "Fix the obvious problems",
+    "Then test with real people"
+   ]
+  },
+  {
+   "name": "Keep your own benchmarks",
+   "when": "with every new model",
+   "steps": [
+    "Save a few tasks you know well",
+    "Run them on each new model",
+    "Trust it only as far as those results go"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "study",
+   "name": "Kenya entrepreneurs with GPT-4 advice",
+   "by": "Ethan Mollick",
+   "note": "Strong ones earned about 18% more; weak ones could not use the advice."
+  },
+  {
+   "kind": "study",
+   "name": "Alex Imas on negotiation agents",
+   "by": "Ethan Mollick",
+   "note": "Good agent builders are not the best negotiators."
+  },
+  {
+   "kind": "study",
+   "name": "Early research on brainstorming",
+   "by": "Ethan Mollick",
+   "note": "Groups get stuck on the first idea."
+  },
+  {
+   "kind": "tool",
+   "name": "Granola",
+   "by": "Marina Mogilko",
+   "note": "A new model mined her notes from a forgotten call."
+  },
+  {
+   "kind": "tool",
+   "name": "Dot / Codex",
+   "by": "Ethan Mollick",
+   "note": "Summarise his world a couple of times a day."
+  }
  ]
 }

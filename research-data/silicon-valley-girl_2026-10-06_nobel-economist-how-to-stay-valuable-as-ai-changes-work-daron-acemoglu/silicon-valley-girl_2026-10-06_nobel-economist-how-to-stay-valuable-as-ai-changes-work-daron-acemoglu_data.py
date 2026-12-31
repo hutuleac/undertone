@@ -166,3 +166,22 @@ GLOSSARY = [
     {"term": "Pro-worker AI", "def": "AI designed to raise worker productivity and capability rather than replace workers."},
     {"term": "Jagged frontier", "def": "AI being strong at some tasks and weak at others, making it uneven to deploy."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': 'Erik Brynjolfsson',
+  'by': 'Daron Acemoglu',
+  'note': "More optimistic about speed, yet said the impact was 'basically zero' in May."},
+ {'kind': 'person', 'name': 'Dario Amodei', 'by': 'Host', 'note': 'His 25% chance of things going really badly.'},
+ {'kind': 'book',
+  'name': "Daron Acemoglu's new book on liberal democracy",
+  'by': 'Daron Acemoglu',
+  'note': 'Why community matters for democracy.'}]
+
+PLAYBOOK = [{'name': 'AI as critic',
+  'when': 'when you write or study',
+  'steps': ['Do the thinking and the first version yourself', 'Ask AI to criticise it', 'Fix it yourself']},
+ {'name': 'Compare two business cases',
+  'when': 'before automating',
+  'steps': ['Work out the gain from automating 5% of jobs',
+            'Work out the gain from making everyone 5% more productive',
+            'Choose with both numbers in front of you']}]

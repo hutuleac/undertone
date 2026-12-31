@@ -314,5 +314,115 @@
    "term": "Claude Projects",
    "def": "Anthropic product for working in multiple Claude threads with more ease."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "Have other sessions try to prove it wrong",
+   "what": "Tell it to \"fire off five threads\" that attack the work; a judge sorts the criticism and the original decides",
+   "steps": [
+    "Finish a draft or result",
+    "Start several sessions whose only job is to prove it wrong",
+    "Have a judge session separate actionable points",
+    "Send those back to the original, which may decline"
+   ],
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "verification"
+  },
+  {
+   "ai": "research",
+   "kind": "workflow",
+   "name": "Source-check every number",
+   "what": "The one job trusted to a single thread",
+   "steps": [
+    "Ask for a primary source for every figure",
+    "Have it check each source is a good one",
+    "Fix what fails"
+   ],
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "verification"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Give the raw data and tools, not a hand-picked slice",
+   "what": "Imagine being the model: you'd want everything and a computer",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "full-access"
+  },
+  {
+   "ai": "research",
+   "kind": "prompt",
+   "name": "\"What is the strongest counterargument?\"",
+   "what": "Ask \"what is the strongest counterargument?\" or to \"magnify it by 100\"",
+   "who": "Adam Davidson, told by Felix Rieseberg",
+   "theme": "process-over-output"
+  },
+  {
+   "ai": "agents",
+   "kind": "prompt",
+   "name": "Take the same steps a professional would",
+   "what": "Ask it to \"take the same steps that a professional in this field would take\", not to act like one",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "process-over-output"
+  },
+  {
+   "ai": "writing",
+   "kind": "workflow",
+   "name": "Turn your past feedback into review rules",
+   "what": "Including principles you hold but never wrote down",
+   "steps": [
+    "Gather all the feedback you have given",
+    "Have the model condense it into rules",
+    "Surface the unstated principles",
+    "Compare its feedback with yours for a few rounds before trusting it"
+   ],
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "process-over-output"
+  },
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Delete stale skills and role personas",
+   "what": "A good skill ages fast; removing one can improve output",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "full-access"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Start with one tool in the browser, add connectors later",
+   "what": "Log in to one tool through the built-in browser and connect only after the job works",
+   "tool": "Claude desktop app",
+   "who": "Felix Rieseberg, who works on Claude",
+   "theme": "ambition-getting-started"
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Adam Davidson",
+   "by": "Felix Rieseberg",
+   "note": "Writer whose prompts ask for the strongest counterargument."
+  },
+  {
+   "kind": "tool",
+   "name": "Blender",
+   "by": "Felix Rieseberg",
+   "note": "Telling Claude to use it is what made 3D work good."
+  },
+  {
+   "kind": "tool",
+   "name": "Claude Tag",
+   "by": "Felix Rieseberg",
+   "note": "Claude inside Slack, for teams."
+  },
+  {
+   "kind": "study",
+   "name": "Math Olympiad results",
+   "by": "Felix Rieseberg",
+   "note": "General models soon beat a specialised one."
+  }
  ]
 }

@@ -224,3 +224,31 @@ GLOSSARY = [
     {"term": "GC license", "def": "General contractor license; requirements vary sharply by state."},
     {"term": "UGC", "def": "User-generated content: ads made by customers or creators rather than the brand."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Tommy Mello', 'by': 'Parker Smith', 'note': 'His biggest mistake was leaving Phoenix too early.'},
+ {'kind': 'person',
+  'name': 'Codie Sanchez',
+  'by': 'Parker Smith',
+  'note': 'Buying from a retiring owner is not wrong, but unrealistic for most.'},
+ {'kind': 'tool', 'name': 'LoopNet / BizBuySell', 'by': 'Parker Smith', 'note': 'Business listings everyone else sees too.'},
+ {'kind': 'product', 'name': 'New Balance', 'by': 'Ryan Pineda', 'note': 'Won by accepting that it is a dad brand.'}]
+
+PLAYBOOK = [{'name': 'Start a home service',
+  'when': 'with a full-time job',
+  'steps': ['Look for a big gap between product cost and quoted price',
+            'Check licensing in your state',
+            'Run small local ads and sell by phone',
+            'Pay licensed people to install',
+            'Collect reviews fast and raise the price once you rank first']},
+ {'name': 'Solve for X',
+  'when': "before copying someone's path",
+  'steps': ['Write down the result you want',
+            'Write down your limits: time, money, family',
+            'Design a way that fits both',
+            "Ask 'why does it have to be done that way?'"]},
+ {'name': 'Size a local market',
+  'when': 'before expanding',
+  'steps': ['Count the households that could buy',
+            'Assume 5% of them over five years',
+            'Multiply by the average ticket and margin',
+            'Add services or crews before adding cities']}]
