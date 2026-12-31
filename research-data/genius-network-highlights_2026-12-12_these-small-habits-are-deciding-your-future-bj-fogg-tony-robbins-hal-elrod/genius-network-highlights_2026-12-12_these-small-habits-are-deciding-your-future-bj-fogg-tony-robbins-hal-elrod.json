@@ -446,5 +446,114 @@
    "term": "Second stage recovery",
    "def": "Dealing with the feelings that caused an addiction, once the substance or behavior has stopped."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Tiny habit recipe",
+   "when": "starting any habit",
+   "steps": [
+    "Pick something you already do every day as the anchor",
+    "Attach a version that takes under a minute",
+    "Celebrate right away in a way that feels natural",
+    "Keep the minimum small, even when you do more"
+   ]
+  },
+  {
+   "name": "When a habit isn't working",
+   "when": "before you blame yourself",
+   "steps": [
+    "Is it tiny enough?",
+    "Is the prompt specific?",
+    "Have you practised the celebration?",
+    "Do you really want it? If not, drop it"
+   ]
+  },
+  {
+   "name": "Untangle a bad habit",
+   "when": "instead of quitting by force",
+   "steps": [
+    "Start with the easiest part",
+    "Remove the prompt, for example by charging the phone in another room",
+    "Or make it harder to do",
+    "Or make it less appealing"
+   ]
+  },
+  {
+   "name": "SAVERS morning",
+   "when": "when you wake up",
+   "steps": [
+    "Silence",
+    "Affirmations",
+    "Visualisation",
+    "Exercise",
+    "Reading",
+    "Writing"
+   ]
+  },
+  {
+   "name": "Ten-minute priming",
+   "when": "after waking",
+   "steps": [
+    "Three minutes on things you are grateful for, one of them small",
+    "Three minutes wishing well to yourself and others",
+    "Three minutes picturing three results as done"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Tiny Habits (BJ Fogg)",
+   "by": "BJ Fogg",
+   "note": "His own book; page 304 lists 20 recipes for stopping habits."
+  },
+  {
+   "kind": "book",
+   "name": "The Miracle Morning (Hal Elrod)",
+   "by": "Hal Elrod",
+   "note": "His own book; source of the six morning practices."
+  },
+  {
+   "kind": "book",
+   "name": "The One Thing",
+   "by": "Hal Elrod",
+   "note": "Source of the 66-day figure."
+  },
+  {
+   "kind": "book",
+   "name": "Willpower Doesn't Work (Benjamin Hardy)",
+   "by": "Benjamin Hardy",
+   "note": "His own book: change how you see it and you need less willpower."
+  },
+  {
+   "kind": "book",
+   "name": "The Effective Executive (Peter Drucker)",
+   "by": "Eben Pagan",
+   "note": "Work in uninterrupted blocks of a couple of hours."
+  },
+  {
+   "kind": "book",
+   "name": "In Search of Excellence (Tom Peters)",
+   "by": "Verne Harnish",
+   "note": "The trait that still holds is a bias for action."
+  },
+  {
+   "kind": "person",
+   "name": "Jim Loehr and Tony Schwartz",
+   "by": "Eben Pagan",
+   "note": "Willpower is limited; spend it on building a ritual."
+  },
+  {
+   "kind": "person",
+   "name": "B. F. Skinner",
+   "by": "Nir Eyal",
+   "note": "Variable rewards, the reason feeds are hard to put down."
+  },
+  {
+   "kind": "person",
+   "name": "Kop Kopmeyer",
+   "by": "Brian Tracy",
+   "note": "Collected 1,000 success principles and put self-discipline first."
+  }
  ]
 }

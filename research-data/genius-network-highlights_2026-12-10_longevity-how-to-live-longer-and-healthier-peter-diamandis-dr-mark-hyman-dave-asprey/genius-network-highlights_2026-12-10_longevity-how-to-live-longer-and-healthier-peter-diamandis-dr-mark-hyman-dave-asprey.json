@@ -359,5 +359,52 @@
    "term": "Flow",
    "def": "A state of deep absorption; Csikszentmihalyi argued it drives learning and adult development."
   }
+ ],
+ "playbook": [
+  {
+   "name": "First food cuts",
+   "when": "starting to eat better",
+   "steps": [
+    "Drop drinks with sugar",
+    "Drop white flour and anything made in a factory",
+    "Drop fried food",
+    "Add good protein, fish and olive oil"
+   ]
+  },
+  {
+   "name": "Change with a group",
+   "when": "when a health habit does not stick",
+   "steps": [
+    "Find a few people with the same goal",
+    "Start together and meet regularly",
+    "Keep each other going; in one program groups lost twice as much weight"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Preventing Alzheimer's (Daniel Amen, 2005)",
+   "by": "Daniel Amen",
+   "note": "His own book; criticised then, later echoed by university programs."
+  },
+  {
+   "kind": "person",
+   "name": "Aubrey de Grey",
+   "by": "Jeffrey Gladden",
+   "note": "The body as a hundred-year-old car: repair the damage."
+  },
+  {
+   "kind": "person",
+   "name": "Mihaly Csikszentmihalyi",
+   "by": "Steven Kotler",
+   "note": "Have a backup plan for reaching flow as the body ages."
+  },
+  {
+   "kind": "product",
+   "name": "Oura ring / Whoop",
+   "by": "Jeffrey Gladden",
+   "note": "Feedback on whether your habits work."
+  }
  ]
 }

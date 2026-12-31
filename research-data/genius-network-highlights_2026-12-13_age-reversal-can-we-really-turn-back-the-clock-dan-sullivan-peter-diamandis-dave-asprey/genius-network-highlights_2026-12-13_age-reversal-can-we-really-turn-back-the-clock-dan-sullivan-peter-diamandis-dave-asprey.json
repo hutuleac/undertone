@@ -339,5 +339,49 @@
     "Go further with a CIMT ultrasound and a small-vessel test."
    ]
   }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Lifespan (David Sinclair)",
+   "by": "Richard Rossi",
+   "note": "The book he recommends to start with."
+  },
+  {
+   "kind": "book",
+   "name": "Perfect Practice (Sachin Patel)",
+   "by": "Sachin Patel",
+   "note": "His own book for clinicians, with a podcast of the same name."
+  },
+  {
+   "kind": "person",
+   "name": "Dan Buettner",
+   "by": "Jeffrey Bland",
+   "note": "Blue Zones: outdoor movement, colourful plants and good relationships."
+  },
+  {
+   "kind": "person",
+   "name": "The Conboys (Berkeley)",
+   "by": "Jeffrey Gladden",
+   "note": "Removing aging factors from blood matters more than adding young blood."
+  },
+  {
+   "kind": "person",
+   "name": "Liz Parrish",
+   "by": "David Kekich",
+   "note": "First person to take anti-aging gene therapies."
+  },
+  {
+   "kind": "person",
+   "name": "William Osler",
+   "by": "Aaron Hartman",
+   "note": "A person is as old as their arteries."
+  },
+  {
+   "kind": "person",
+   "name": "Rob Freitas",
+   "by": "David Kekich",
+   "note": "Work on nanomedicine."
+  }
  ]
 }

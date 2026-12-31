@@ -230,3 +230,22 @@ GLOSSARY = [
     {"term": "Spaced repetition", "def": "Reviewing material at growing intervals, just before you would forget it."},
     {"term": "Explanation effect", "def": "Learning something better because you expect to explain it to someone."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'ADHD 2.0 (Ned Hallowell)',
+  'by': 'Ned Hallowell',
+  'note': 'His own book; has a chapter on calming the default mode network.'},
+ {'kind': 'book', 'name': "Kary Mullis's autobiography", 'by': 'Ned Hallowell', 'note': 'The PCR idea came to him while driving.'},
+ {'kind': 'person',
+  'name': 'Mihaly Csikszentmihalyi',
+  'by': 'Steven Kotler',
+  'note': 'Blocking small moments of flow produced signs of burnout.'},
+ {'kind': 'person', 'name': 'Ross Edgley', 'by': 'Eelco de Boer', 'note': 'Athlete whose book he read on training for longer efforts.'},
+ {'kind': 'study',
+  'name': 'McKinsey ten-year study',
+  'by': 'Steven Kotler',
+  'note': 'Executives reported 500% higher productivity in flow.'},
+ {'kind': 'book',
+  'name': "Preventing Alzheimer's (Daniel Amen, 2005)",
+  'by': 'Daniel Amen',
+  'note': 'His own book: go after every risk factor.'}]

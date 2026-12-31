@@ -306,5 +306,78 @@
    "term": "PDR",
    "def": "Prevent, detect, reverse: one cardiologist's framework for heart disease."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Three questions for any treatment",
+   "when": "before stem cells, peptides or supplements",
+   "steps": [
+    "Is it proven, with published studies?",
+    "Is it tested, sterile and registered?",
+    "Is it safe for me right now?"
+   ]
+  },
+  {
+   "name": "Even breathing",
+   "when": "any time of day",
+   "steps": [
+    "Close your mouth and breathe through the nose",
+    "Breathe in for 5 to 6 seconds",
+    "Breathe out for 5 to 6 seconds"
+   ]
+  },
+  {
+   "name": "Pick your number",
+   "when": "planning the next decades",
+   "steps": [
+    "Write the age you expect to die",
+    "Imagine being in great shape a year before",
+    "Move the number up and redo your plans"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "Lifespan (David Sinclair)",
+   "by": "",
+   "note": "Recommended first read on slowing aging."
+  },
+  {
+   "kind": "book",
+   "name": "Preventing Alzheimer's (Daniel Amen, 2005)",
+   "by": "Daniel Amen",
+   "note": "His own book: you can make your brain better."
+  },
+  {
+   "kind": "study",
+   "name": "PNAS study on optimism",
+   "by": "Peter Diamandis",
+   "note": "Optimists live 15% longer."
+  },
+  {
+   "kind": "study",
+   "name": "Himalayan Tartary buckwheat study",
+   "by": "Jeffrey Bland",
+   "note": "50 people, 90 days; 47% less immune aging among those already aged."
+  },
+  {
+   "kind": "study",
+   "name": "University of Maryland breakfast study",
+   "by": "",
+   "note": "An Egg McMuffin damaged artery function for hours, oatmeal did not."
+  },
+  {
+   "kind": "person",
+   "name": "William Osler",
+   "by": "",
+   "note": "You are as old as your arteries."
+  },
+  {
+   "kind": "person",
+   "name": "Dario Amodei",
+   "by": "Peter Diamandis",
+   "note": "Predicted lifespan could double in 10 years."
+  }
  ]
 }

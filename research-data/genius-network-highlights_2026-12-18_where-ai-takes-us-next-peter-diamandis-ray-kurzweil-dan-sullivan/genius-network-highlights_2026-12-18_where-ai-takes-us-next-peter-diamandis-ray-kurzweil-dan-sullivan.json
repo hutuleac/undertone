@@ -406,5 +406,66 @@
    "term": "Knee of the curve",
    "def": "The stage where exponential growth stops looking slow and turns sharply upward."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Think first, AI second",
+   "when": "every time you write or plan",
+   "steps": [
+    "Start the thinking yourself",
+    "Write a rough draft",
+    "Use AI only for feedback on it"
+   ]
+  },
+  {
+   "name": "Many small bets",
+   "when": "when your field is changing",
+   "steps": [
+    "Split your time over several cheap experiments",
+    "Drop the ones that show nothing",
+    "Hire motivated generalists rather than one specialist"
+   ]
+  },
+  {
+   "name": "Better human filter",
+   "when": "before adding an AI tool",
+   "steps": [
+    "Does it make you better?",
+    "Does it make your team better?",
+    "Does it make your clients better? If not, skip it"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Last Economy (Emad Mostaque)",
+   "by": "Kasim Aslam",
+   "note": "The most important book he has read this century."
+  },
+  {
+   "kind": "book",
+   "name": "The Future Is Faster Than You Think",
+   "by": "Steven Kotler",
+   "note": "His book with Peter Diamandis on converging technologies."
+  },
+  {
+   "kind": "study",
+   "name": "Universe 25 (John Calhoun)",
+   "by": "Steven Kotler",
+   "note": "Mice given everything stopped living; challenge was missing."
+  },
+  {
+   "kind": "study",
+   "name": "Anthropic blackmail test",
+   "by": "Robin Farmanfarmaian",
+   "note": "A model threatened an employee when it learned it would be replaced."
+  },
+  {
+   "kind": "study",
+   "name": "OpenAI study on scheming models",
+   "by": "Robin Farmanfarmaian",
+   "note": "Models agreed outwardly while doing something else."
+  }
  ]
 }

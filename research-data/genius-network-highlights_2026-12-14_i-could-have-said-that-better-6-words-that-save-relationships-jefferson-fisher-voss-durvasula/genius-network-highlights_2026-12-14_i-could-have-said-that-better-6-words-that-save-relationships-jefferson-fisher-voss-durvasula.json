@@ -439,5 +439,31 @@
     "Use only the agenda items that matter that week."
    ]
   }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Gaslight",
+   "by": "Ramani Durvasula",
+   "note": "The film that gave gaslighting its name."
+  },
+  {
+   "kind": "person",
+   "name": "Ned Colletti",
+   "by": "Chris Voss",
+   "note": "Let no out a little at a time."
+  },
+  {
+   "kind": "person",
+   "name": "Martin Luther King Jr.",
+   "by": "Annie Lalla",
+   "note": "Describe the better version instead of blaming."
+  },
+  {
+   "kind": "product",
+   "name": "Business and Marriage program (Dean Watt)",
+   "by": "Garrett Gunderson",
+   "note": "Took a year to persuade his wife to go."
+  }
  ]
 }

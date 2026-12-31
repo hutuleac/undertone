@@ -421,5 +421,73 @@
    "term": "Compassionate inquiry",
    "def": "Maté's practice of asking why you did something out of curiosity instead of blame."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Be ready for the yes",
+   "when": "when someone close is addicted",
+   "steps": [
+    "Choose the place and check the insurance in advance",
+    "Stop paying for or covering up what keeps it going",
+    "Wait for a moment of clarity, such as the morning after",
+    "Offer one concrete step and go together"
+   ]
+  },
+  {
+   "name": "Recover first",
+   "when": "for the family",
+   "steps": [
+    "Join a family group yourself",
+    "Decide what you will and will not live with",
+    "Tell them how it affects you, starting from love"
+   ]
+  },
+  {
+   "name": "Curious question",
+   "when": "when a habit has a hold on you",
+   "steps": [
+    "Swap 'why did I do that?' for 'I wonder why I did this'",
+    "Ask what the habit gives you",
+    "Look for the pain it covers"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "In the Realm of Hungry Ghosts (Gabor Maté)",
+   "by": "Gabor Maté",
+   "note": "His book on addiction, with a chapter for families."
+  },
+  {
+   "kind": "book",
+   "name": "The Miracle Morning for Addiction Recovery",
+   "by": "Joe Polish",
+   "note": "Co-written with Anna David and Hal Elrod."
+  },
+  {
+   "kind": "person",
+   "name": "Chris Doyle",
+   "by": "Joe Polish",
+   "note": "The person he recommends when an intervention is needed."
+  },
+  {
+   "kind": "product",
+   "name": "Al-Anon",
+   "by": "Joe Polish",
+   "note": "For families who have organised their lives around the drinker."
+  },
+  {
+   "kind": "study",
+   "name": "2022 national drug-use survey",
+   "by": "Chris Doyle",
+   "note": "94.7% of those who met the criteria saw no need for help."
+  },
+  {
+   "kind": "show",
+   "name": "From the Inside (album, Alice Cooper)",
+   "by": "Alice Cooper",
+   "note": "Written about the patients he met in hospital."
+  }
  ]
 }

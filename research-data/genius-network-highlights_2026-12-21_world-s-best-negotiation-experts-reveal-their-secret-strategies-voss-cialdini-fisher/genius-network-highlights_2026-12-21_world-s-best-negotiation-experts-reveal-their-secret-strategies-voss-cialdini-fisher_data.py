@@ -175,3 +175,27 @@ GLOSSARY = [
     {"term": "Decision fatigue", "def": "The drop in decision quality as a day's choices use up mental energy."},
     {"term": "Letter of intent", "def": "A short document of main terms agreed before a full lease or contract."},
 ]
+
+REFERENCES = [{'kind': 'person', 'name': 'Ned Colletti', 'by': 'Chris Voss', 'note': 'Let no out a little at a time so nobody is blindsided.'},
+ {'kind': 'person', 'name': 'Anwar Sadat', 'by': 'Robert Cialdini', 'note': "Praised the other side's fairness, and they lived up to it."},
+ {'kind': 'person', 'name': 'Oprah Winfrey', 'by': 'Chris Voss', 'note': 'His pick for the greatest negotiator.'},
+ {'kind': 'person', 'name': 'Jonathan Smith', 'by': 'Chris Voss', 'note': 'Every relationship succeeds or fails on shared core values.'}]
+
+PLAYBOOK = [{'name': 'Say no without saying no',
+  'when': 'on a low offer',
+  'steps': ['Call the offer generous', "Say 'it just doesn't work for me'", "Or ask 'how am I supposed to do that?' and wait"]},
+ {'name': 'Ask for a no',
+  'when': 'when a request is stalled',
+  'steps': ["Rewrite the question so 'no' moves it forward", "Use 'is now a bad time?' or 'are you against...?'", 'Send it short']},
+ {'name': 'Accusations audit',
+  'when': 'before a hard conversation',
+  'steps': ['List the worst things they could think of you', 'Say them first, without denying them', 'Pause, then make your point']},
+ {'name': 'Two landlords',
+  'when': 'renting or renewing space',
+  'steps': ['Find a second place you would really take',
+            'Name a true flaw the landlord cannot fix',
+            'Push on a point you care less about and trade it for money',
+            'Send both a letter and let each know about the other']},
+ {'name': 'Praise the trait you want',
+  'when': 'with anyone you deal with often',
+  'steps': ['Name the good behaviour you have seen', 'Thank them for being that kind of person', 'Let them live up to it']}]

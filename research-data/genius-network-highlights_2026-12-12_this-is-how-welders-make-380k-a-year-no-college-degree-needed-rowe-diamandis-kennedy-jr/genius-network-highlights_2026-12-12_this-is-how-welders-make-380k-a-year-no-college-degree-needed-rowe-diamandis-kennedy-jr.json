@@ -347,5 +347,64 @@
    "term": "Posthumous degree",
    "def": "A degree awarded to a student who died before finishing."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Manage to their goals",
+   "when": "with each team member",
+   "steps": [
+    "Ask for their one-, three- and five-year dreams, in detail",
+    "Work backwards to a yearly income",
+    "Show which small change at work gets them there",
+    "Leave company targets for last"
+   ]
+  },
+  {
+   "name": "Repair with a video call to AI",
+   "when": "before calling a technician",
+   "steps": [
+    "Film the broken part",
+    "Ask the assistant what it sees and what to try",
+    "Follow one step at a time"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "show",
+   "name": "Dirty Jobs",
+   "by": "Mike Rowe",
+   "note": "Playing the apprentice for 350 episodes is what earned trust."
+  },
+  {
+   "kind": "show",
+   "name": "Moonshots podcast",
+   "by": "Peter Diamandis",
+   "note": "His show, where he planned to press Figure's founder on robot timing."
+  },
+  {
+   "kind": "tool",
+   "name": "ChatGPT with video",
+   "by": "Joe Polish",
+   "note": "Showed it a broken door latch and fixed it."
+  },
+  {
+   "kind": "tool",
+   "name": "Khan Academy / Minerva",
+   "by": "Peter Zeihan",
+   "note": "Much of the education at almost no cost."
+  },
+  {
+   "kind": "person",
+   "name": "Pete Stavros",
+   "by": "Tommy Mello",
+   "note": "His model of sharing ownership with workers."
+  },
+  {
+   "kind": "product",
+   "name": "mikeroweWORKS Foundation scholarships",
+   "by": "Mike Rowe",
+   "note": "$12-14 million this year for trade training."
+  }
  ]
 }

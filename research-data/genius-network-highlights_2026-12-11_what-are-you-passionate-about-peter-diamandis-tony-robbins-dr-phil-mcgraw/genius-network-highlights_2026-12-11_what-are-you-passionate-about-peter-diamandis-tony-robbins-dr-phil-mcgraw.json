@@ -324,5 +324,80 @@
    "term": "Emotional contagion",
    "def": "The tendency to absorb the moods of the people you spend most time with."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Passion, hero, multiplier",
+   "when": "reviewing how you spend your time",
+   "steps": [
+    "Draw a line down a page",
+    "Left: work you loved, that helped someone and paid off",
+    "Right: everything else",
+    "Remove one item from the right every 90 days"
+   ]
+  },
+  {
+   "name": "Curiosity list",
+   "when": "when you have no clear passion",
+   "steps": [
+    "Write 15 to 25 specific curiosities",
+    "Mark where they overlap",
+    "Spend 10 minutes a day on them for five days",
+    "Share what you learn"
+   ]
+  },
+  {
+   "name": "Face the worst first",
+   "when": "before a big goal",
+   "steps": [
+    "List everything you would hate to go through to reach it",
+    "Decide whether you are willing",
+    "Commit before you know how"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "So Good They Can't Ignore You (Cal Newport)",
+   "by": "Joe Polish",
+   "note": "Build rare skills first; the title comes from Steve Martin."
+  },
+  {
+   "kind": "book",
+   "name": "Deep Work (Cal Newport)",
+   "by": "Joe Polish",
+   "note": "Newport's later book."
+  },
+  {
+   "kind": "book",
+   "name": "Good to Great",
+   "by": "Tony Hsieh",
+   "note": "Companies with a purpose beyond money do better."
+  },
+  {
+   "kind": "book",
+   "name": "Tribal Leadership",
+   "by": "Tony Hsieh",
+   "note": "Cited for the same point."
+  },
+  {
+   "kind": "person",
+   "name": "Elizabeth Gilbert",
+   "by": "Ellen Long",
+   "note": "Waitressed so her writing did not have to pay the bills."
+  },
+  {
+   "kind": "person",
+   "name": "Carl Rogers",
+   "by": "Neil Strauss",
+   "note": "What is most personal is universal."
+  },
+  {
+   "kind": "tool",
+   "name": "Emergenetics",
+   "by": "",
+   "note": "Profile test one speaker uses to map how you think."
+  }
  ]
 }

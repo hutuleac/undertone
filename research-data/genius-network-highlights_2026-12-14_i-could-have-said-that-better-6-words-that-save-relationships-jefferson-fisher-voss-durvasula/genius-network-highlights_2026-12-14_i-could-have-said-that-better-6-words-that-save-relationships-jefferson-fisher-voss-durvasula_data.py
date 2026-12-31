@@ -246,3 +246,11 @@ GLOSSARY = [
     {"term": "Sunk cost fallacy", "def": "Staying with something because of what you already put in, not what it will give you."},
     {"term": "Strategic umbrage", "def": "Using anger on purpose as a negotiating tactic."},
 ]
+
+REFERENCES = [{'kind': 'show', 'name': 'Gaslight', 'by': 'Ramani Durvasula', 'note': 'The film that gave gaslighting its name.'},
+ {'kind': 'person', 'name': 'Ned Colletti', 'by': 'Chris Voss', 'note': 'Let no out a little at a time.'},
+ {'kind': 'person', 'name': 'Martin Luther King Jr.', 'by': 'Annie Lalla', 'note': 'Describe the better version instead of blaming.'},
+ {'kind': 'product',
+  'name': 'Business and Marriage program (Dean Watt)',
+  'by': 'Garrett Gunderson',
+  'note': 'Took a year to persuade his wife to go.'}]

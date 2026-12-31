@@ -207,3 +207,24 @@ GLOSSARY = [
     {"term": "Computronium", "def": "Matter and energy organized to be maximally efficient for computation."},
     {"term": "Hierarchical hidden Markov model", "def": "A layered pattern-recognition method behind speech and language recognition."},
 ]
+
+REFERENCES = [{'kind': 'book',
+  'name': 'The Singularity Is Nearer (Ray Kurzweil)',
+  'by': 'Peter Diamandis',
+  'note': 'Update of the 2005 book; read out on stage.'},
+ {'kind': 'book',
+  'name': 'The Age of Spiritual Machines (Ray Kurzweil)',
+  'by': 'Ray Kurzweil',
+  'note': 'His 1990s predictions; he counts 86% correct.'},
+ {'kind': 'person', 'name': 'Stewart Brand', 'by': 'Steven Kotler', 'note': 'His 1968 line about being as gods gave their book its title.'},
+ {'kind': 'person', 'name': 'Buckminster Fuller', 'by': 'Steven Kotler', 'note': 'Measured how fast information grows.'},
+ {'kind': 'tool', 'name': 'Talk to Books', 'by': 'Ray Kurzweil', 'note': 'Searches over 100,000 books by meaning.'},
+ {'kind': 'tool', 'name': 'Manus / OpenClaw', 'by': '', 'note': 'Named as the tipping point where AI improves itself.'},
+ {'kind': 'show', 'name': 'Star Trek', 'by': 'Peter Diamandis', 'note': 'The hopeful kind of future film he wants more of.'}]
+
+PLAYBOOK = [{'name': 'Find your Kodak',
+  'when': 'once a year, for your industry',
+  'steps': ['Name what has just become digital',
+            'Check whether it doubles in power regularly',
+            'Ask who it will displace',
+            'Decide whether you are that company or its replacement']}]
