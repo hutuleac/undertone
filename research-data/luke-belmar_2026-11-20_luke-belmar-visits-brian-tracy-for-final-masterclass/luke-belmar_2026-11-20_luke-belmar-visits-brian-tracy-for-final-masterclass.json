@@ -660,5 +660,91 @@
     "Don't lose money; no early luxury debt."
    ]
   }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Master Key to Riches (Napoleon Hill)",
+   "by": "Brian Tracy",
+   "note": "Follow-up to Think and Grow Rich; the key is self-discipline."
+  },
+  {
+   "kind": "book",
+   "name": "Think and Grow Rich (Napoleon Hill)",
+   "by": "Brian Tracy",
+   "note": "Studied it for years."
+  },
+  {
+   "kind": "book",
+   "name": "The Richest Man in Babylon",
+   "by": "Brian Tracy",
+   "note": "Pay yourself 10% first."
+  },
+  {
+   "kind": "book",
+   "name": "The Millionaire Next Door",
+   "by": "Brian Tracy",
+   "note": "Buy two-year-old cars and keep them."
+  },
+  {
+   "kind": "book",
+   "name": "Eat That Frog (Brian Tracy)",
+   "by": "Brian Tracy",
+   "note": "His own book on doing the hardest task first."
+  },
+  {
+   "kind": "book",
+   "name": "Goals (Brian Tracy)",
+   "by": "Brian Tracy",
+   "note": "His own book on writing goals."
+  },
+  {
+   "kind": "book",
+   "name": "Something for Nothing (Brian Tracy)",
+   "by": "Brian Tracy",
+   "note": "His own book: people take the fastest, easiest route."
+  },
+  {
+   "kind": "book",
+   "name": "How to Raise Happy, Healthy, Self-Confident Children (Brian Tracy)",
+   "by": "Brian Tracy",
+   "note": "Written after reading about 30 parenting books."
+  },
+  {
+   "kind": "book",
+   "name": "Delivering Happiness (Tony Hsieh)",
+   "by": "Brian Tracy",
+   "note": "Zappos: we are in the happiness business."
+  },
+  {
+   "kind": "person",
+   "name": "Jim Rohn",
+   "by": "Brian Tracy",
+   "note": "What counts is the person you must become."
+  },
+  {
+   "kind": "person",
+   "name": "Peter Drucker",
+   "by": "Brian Tracy",
+   "note": "Would you start this again today?"
+  },
+  {
+   "kind": "person",
+   "name": "Jay Abraham",
+   "by": "Brian Tracy",
+   "note": "Three levers: more sales, bigger sales, more often."
+  },
+  {
+   "kind": "person",
+   "name": "Ivy Lee",
+   "by": "Brian Tracy",
+   "note": "List six tasks, rank them and start at one."
+  },
+  {
+   "kind": "person",
+   "name": "Dale Carnegie",
+   "by": "Brian Tracy",
+   "note": "Make people feel important."
+  }
  ]
 }

@@ -210,5 +210,57 @@
    "term": "Exposure parenting",
    "def": "A parenting approach focused on deliberately giving children broad early access to many potential interests and environments, on the theory that most people never discover what they'd love simply because they're never exposed to enough options."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Get curious about the feeling",
+   "when": "when shame or anger shows up",
+   "steps": [
+    "Do not argue with it",
+    "Ask what it is and whether it happened before",
+    "Stay with the question until it eases"
+   ]
+  },
+  {
+   "name": "Take the child along",
+   "when": "for parents",
+   "steps": [
+    "Bring them to real work, meetings or trips",
+    "Let them watch without explaining everything",
+    "Ask what they thought afterwards"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "How to Win Friends and Influence People (Dale Carnegie)",
+   "by": "Sam Parr",
+   "note": "People want to feel important; curiosity does it honestly."
+  },
+  {
+   "kind": "book",
+   "name": "Outliers (Malcolm Gladwell)",
+   "by": "Shaan Puri",
+   "note": "Bill Gates and his rare early access to a computer."
+  },
+  {
+   "kind": "book",
+   "name": "Open (Andre Agassi)",
+   "by": "Shaan Puri",
+   "note": "Pushed to greatness in a sport he did not love."
+  },
+  {
+   "kind": "show",
+   "name": "How to Take Over the World (Ben Wilson)",
+   "by": "Shaan Puri",
+   "note": "Podcast on great leaders; the episode on his diagnosis is recommended."
+  },
+  {
+   "kind": "person",
+   "name": "Mohnish Pabrai",
+   "by": "Shaan Puri",
+   "note": "Looks for founders who started selling as children."
+  }
  ]
 }

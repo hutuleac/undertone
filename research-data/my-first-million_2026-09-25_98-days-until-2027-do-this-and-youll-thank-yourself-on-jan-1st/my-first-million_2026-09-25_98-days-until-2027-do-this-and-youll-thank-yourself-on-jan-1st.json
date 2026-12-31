@@ -345,5 +345,82 @@
    "term": "Rick mode / Prick mode",
    "def": "The hosts' names for a playful creating mindset and a ruthless editing mindset."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Write your number first",
+   "when": "before valuing anything",
+   "steps": [
+    "Make your own estimate",
+    "Write it down",
+    "Only then read the price, news or other opinions"
+   ]
+  },
+  {
+   "name": "Six hats",
+   "when": "when a discussion goes in circles",
+   "steps": [
+    "White: only the facts",
+    "Yellow: the best case",
+    "Black: what could go wrong",
+    "Ask people to argue the side they normally don't"
+   ]
+  },
+  {
+   "name": "Two modes",
+   "when": "for creative work",
+   "steps": [
+    "First write freely and judge nothing",
+    "Wait a few hours",
+    "Come back and cut without mercy"
+   ]
+  },
+  {
+   "name": "Complaint slot",
+   "when": "with a business partner",
+   "steps": [
+    "Write complaints down during the week",
+    "Raise them only in one 45-minute weekly meeting",
+    "Drop the ones that no longer matter"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "book",
+   "name": "The Untethered Soul",
+   "by": "Sam Parr",
+   "note": "'Only fine' as a book, but it taught him to treat thoughts as a roommate."
+  },
+  {
+   "kind": "book",
+   "name": "Six Thinking Hats (Edward de Bono)",
+   "by": "Sam Parr",
+   "note": "Very productive; look at a problem from set angles."
+  },
+  {
+   "kind": "show",
+   "name": "Inside Out",
+   "by": "Shaan Puri",
+   "note": "Picture of the different voices in your head."
+  },
+  {
+   "kind": "person",
+   "name": "Joel Greenblatt",
+   "by": "Shaan Puri",
+   "note": "The jelly bean jar: crowds guess well only when they guess alone."
+  },
+  {
+   "kind": "person",
+   "name": "Jerry Seinfeld",
+   "by": "Shaan Puri",
+   "note": "Two minds: a child who writes and an editor who cuts."
+  },
+  {
+   "kind": "person",
+   "name": "Zach Dell",
+   "by": "Shaan Puri",
+   "note": "One notebook for working in the business, one for working on it."
+  }
  ]
 }

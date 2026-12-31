@@ -190,3 +190,30 @@ GLOSSARY = [
     {"term": "Vagal authority", "def": "Joe's term for a calm nervous-system presence that shapes how feedback is received."},
     {"term": "Habenula", "def": "A brain region that tracks dopamine and discourages repeating a failed action, per the guest."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': "Descartes' Error", 'by': 'Joe Hudson', 'note': 'Without emotion, even choosing a pen takes half an hour.'},
+ {'kind': 'book', 'name': 'Listen (Hand in Hand Parenting)', 'by': 'Joe Hudson', 'note': 'One of the most profound practices in his life.'},
+ {'kind': 'book', 'name': 'The Tibetan Book of Living and Dying', 'by': 'Joe Hudson', 'note': 'Practice for facing the worst case.'},
+ {'kind': 'book', 'name': "Joe Hudson's coming book of 52 experiments", 'by': 'Joe Hudson', 'note': 'Finished; out in a year or so.'},
+ {'kind': 'show',
+  'name': 'Art of Accomplishment podcast',
+  'by': 'Joe Hudson',
+  'note': 'His own; about 180 episodes, including one on designing experiments.'}]
+
+PLAYBOOK = [{'name': 'One experiment a week',
+  'when': 'instead of a self-improvement list',
+  'steps': ['Pick one small thing to try', 'Do it for a week, with no pass or fail', 'Note what changed and choose the next one']},
+ {'name': 'Answer the inner voice',
+  'when': 'when self-criticism repeats',
+  'steps': ['Write the 20 things it says most',
+            'Write seven ways each is false',
+            "Try a new reaction every two days, such as 'I see how scared you are'"]},
+ {'name': 'Hard conversation',
+  'when': 'within days, not months',
+  'steps': ['Notice what you fear will happen',
+            'Start with open questions',
+            "Say what you feel, such as 'I feel we lost trust'",
+            'Hand back the problem: ask for a plan by tomorrow']},
+ {'name': 'Enjoy it 10% more',
+  'when': 'five times a day',
+  'steps': ['Stop for a second in what you are doing', 'Ask how to enjoy it 10% more', 'Make that small change and carry on']}]

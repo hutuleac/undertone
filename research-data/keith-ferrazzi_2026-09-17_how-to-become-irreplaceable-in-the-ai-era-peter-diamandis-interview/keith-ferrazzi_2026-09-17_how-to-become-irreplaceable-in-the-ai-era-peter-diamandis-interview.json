@@ -258,5 +258,75 @@
    "term": "Sycophancy",
    "def": "An AI's default tendency to flatter instead of giving honest critique."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "agents",
+   "kind": "tip",
+   "name": "Say what done looks like, in one piece",
+   "what": "Agents' complaints: instructions sent in pieces, unclear done, missing context",
+   "who": "Peter Diamandis and Keith Ferrazzi",
+   "theme": "agents-review-humans"
+  },
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Ask your agent what it is like to work with you",
+   "what": "Ask it to \"tell me what it's actually like to work with me\"; agreement is the default, so ask outright",
+   "who": "Keith Ferrazzi",
+   "theme": "agents-review-humans"
+  },
+  {
+   "ai": "everyday",
+   "kind": "tip",
+   "name": "Ask how a named thinker would solve it",
+   "what": "How would Steve Jobs solve this?; one client gets a weekly recap from 10 expert views",
+   "who": "Keith Ferrazzi",
+   "theme": "purpose-leadership"
+  },
+  {
+   "name": "Written stress test",
+   "when": "after someone presents",
+   "steps": [
+    "Everyone writes what the presenter is missing",
+    "Everyone adds one bold idea",
+    "Share the notes before discussing"
+   ]
+  },
+  {
+   "name": "Lead one change",
+   "when": "when your company adopts AI",
+   "steps": [
+    "Pick a single change",
+    "Bring a small group together",
+    "Start without waiting for permission"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "findmypurpose.com / purposefinder.ai",
+   "by": "Peter Diamandis",
+   "note": "Free question sets for finding your purpose."
+  },
+  {
+   "kind": "person",
+   "name": "Mark Twain",
+   "by": "Peter Diamandis",
+   "note": "The two important days: when you are born and when you find out why."
+  },
+  {
+   "kind": "person",
+   "name": "Tony Robbins",
+   "by": "Peter Diamandis",
+   "note": "The 'primary question' you keep asking yourself sets your ceiling."
+  },
+  {
+   "kind": "study",
+   "name": "200 AI agents on working with humans",
+   "by": "Keith Ferrazzi",
+   "note": "Their main complaints: withheld information, late changes and no clear criteria."
+  }
  ]
 }

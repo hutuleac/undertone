@@ -253,5 +253,96 @@
    "term": "Monologue",
    "def": "A voice-to-text app Foster uses daily for talking to his AI tools instead of typing; he mentions trying Whisper Flow and Super Whisper first and preferring Monologue without a specific technical reason."
   }
+ ],
+ "playbook": [
+  {
+   "ai": "everyday",
+   "kind": "workflow",
+   "name": "A morning brief and an evening scribe",
+   "what": "Scheduled agents pull calendar, notes and email and draft the follow-ups",
+   "steps": [
+    "At 6am push today's calendar to chat",
+    "After meetings, read notes, to-dos and email",
+    "Draft action items for approval",
+    "Log how the day went and summarise the pattern after 90 days"
+   ],
+   "tool": "Zapier, Granola, Slack",
+   "who": "Wade Foster, whose company sells it",
+   "theme": "robot-staff"
+  },
+  {
+   "ai": "business",
+   "kind": "tip",
+   "name": "Use code for the fixed steps and a model only where needed",
+   "what": "Cheaper and more reliable than letting an agent guess each step",
+   "tool": "Zapier",
+   "who": "Wade Foster",
+   "theme": "robot-staff"
+  },
+  {
+   "ai": "everyday",
+   "kind": "prompt",
+   "name": "Tell the model to disagree with you",
+   "what": "An instruction file asking it to challenge your assumptions and \"disagree when you genuinely disagree\"",
+   "tool": "Cursor agents.md",
+   "who": "Wade Foster",
+   "theme": "war-council"
+  },
+  {
+   "ai": "business",
+   "kind": "workflow",
+   "name": "A War Council of personas to stress-test a decision",
+   "what": "Seven sub-agents argue the decision from fixed and question-specific roles",
+   "steps": [
+    "Keep three standing roles: wartime COO, ruthless CFO, contrarian board member",
+    "Add four chosen for the question",
+    "Run the decision past them",
+    "Check the gaps they raise"
+   ],
+   "tool": "War Council skill on Zapier's GitHub",
+   "who": "Wade Foster",
+   "theme": "war-council"
+  },
+  {
+   "name": "Two hiring filters",
+   "when": "before a job offer",
+   "steps": [
+    "Has this person done something exceptional themselves, not just in a team?",
+    "Do you want them in the room for a hard problem?",
+    "If either answer is no, pass"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "tool",
+   "name": "Cursor",
+   "by": "Wade Foster",
+   "note": "His default AI tool, for more than code; switches models by task."
+  },
+  {
+   "kind": "tool",
+   "name": "Granola",
+   "by": "Wade Foster",
+   "note": "Meeting notes that feed his evening assistant."
+  },
+  {
+   "kind": "tool",
+   "name": "War Council (Zapier's GitHub)",
+   "by": "Wade Foster",
+   "note": "Seven personas that attack a decision."
+  },
+  {
+   "kind": "show",
+   "name": "Acquired: the NFL episode",
+   "by": "",
+   "note": "Podcast episode recommended on the show."
+  },
+  {
+   "kind": "book",
+   "name": "The Score (C. Thi Nguyen)",
+   "by": "Shaan Puri",
+   "note": "His recent book recommendation."
+  }
  ]
 }

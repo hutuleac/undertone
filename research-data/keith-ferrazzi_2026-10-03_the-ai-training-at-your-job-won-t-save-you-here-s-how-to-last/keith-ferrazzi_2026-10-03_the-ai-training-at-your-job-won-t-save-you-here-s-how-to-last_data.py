@@ -150,3 +150,25 @@ GLOSSARY = [
     {"term": "Zero-based workflow redesign", "def": "Rebuilding an end-to-end process from scratch around AI instead of patching the old one."},
     {"term": "Token maxing", "def": "Maximizing AI token usage as a target, which Ferrazzi says should give way to measurable outcomes."},
 ]
+
+REFERENCES = [{'kind': 'person',
+  'name': 'Garry Tan',
+  'by': 'Keith Ferrazzi',
+  'note': 'Built a company brain where AI sets agendas and tracks promises.'},
+ {'kind': 'person',
+  'name': 'Matt Hicks (Red Hat)',
+  'by': 'Keith Ferrazzi',
+  'note': 'Had leaders write 10 pages about their daily work to feed the AI.'},
+ {'kind': 'tool', 'name': 'ServiceNow', 'by': 'Keith Ferrazzi', 'note': 'Source of process data for the company brain.'}]
+
+PLAYBOOK = [{'ai': 'business',
+  'kind': 'tip',
+  'name': 'Pick a level: company, workflow or yourself',
+  'what': 'Most stop at personal productivity; re-engineering a workflow has the larger upside',
+  'who': 'Keith Ferrazzi',
+  'theme': 'enterprise-underdelivery'},
+ {'name': 'AI belts',
+  'when': 'teaching a whole team',
+  'steps': ['Yellow: put volunteers in small groups with a coach from the same role',
+            'Brown: show a measurable result from using the tools',
+            'Black: redesign your own workflow and teach others']}]

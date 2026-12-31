@@ -181,3 +181,30 @@ GLOSSARY = [
     {"term": "VCR formula", "def": "Dean Jackson's vision, capability and reach."},
     {"term": "FOCK", "def": "Polish's acronym for focus, organization, communication and connections."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'Secrets of Deal Making (Zig Ziglar)', 'by': '', 'note': 'Old book remembered for the fire alarm story.'},
+ {'kind': 'book', 'name': 'Think and Grow Rich (Napoleon Hill)', 'by': '', 'note': 'Names the wrong partner among 31 reasons for failure.'},
+ {'kind': 'book', 'name': 'How to Catch a Shark (with Kevin Harrington)', 'by': '', 'note': 'Co-written by one of the speakers.'},
+ {'kind': 'article',
+  'name': 'What happened when I paid $100,000 to help someone (Inc.)',
+  'by': '',
+  'note': "A member's own article on giving first."},
+ {'kind': 'person', 'name': 'Steve Sims', 'by': '', 'note': 'Has a book on building relationships that change both sides.'},
+ {'kind': 'person', 'name': 'Seth Godin', 'by': 'Joe Polish', 'note': 'Art is a personal gift that changes the person who receives it.'},
+ {'kind': 'person', 'name': 'Marianne Williamson', 'by': '', 'note': 'We fear our own potential more than our weakness.'},
+ {'kind': 'person', 'name': 'Evan Carmichael', 'by': '', 'note': '25 subscribers in his first year, 4 million now.'}]
+
+PLAYBOOK = [{'name': 'Repeat the last three words',
+  'when': 'when you need time or information',
+  'steps': ['Listen to the end', 'Repeat the last three words as a question', 'Stay quiet and let them add more']},
+ {'name': 'First word is a breath',
+  'when': 'before answering a provocation',
+  'steps': ['Breathe in twice through the nose', 'Breathe out slowly', 'Only then speak, calmly']},
+ {'name': 'ELF filter',
+  'when': 'choosing clients and projects',
+  'steps': ['Ask whether it is easy, lucrative and fun',
+            'Or hard, annoying, lame and frustrating',
+            'Before dropping a bad one, make the counteroffer that would make it worth it']},
+ {'name': 'Vision, capability, reach',
+  'when': 'when an idea is stuck',
+  'steps': ['Write down what you have of each', 'Find the one that is missing', 'Ask who already has it and what they would gain']}]

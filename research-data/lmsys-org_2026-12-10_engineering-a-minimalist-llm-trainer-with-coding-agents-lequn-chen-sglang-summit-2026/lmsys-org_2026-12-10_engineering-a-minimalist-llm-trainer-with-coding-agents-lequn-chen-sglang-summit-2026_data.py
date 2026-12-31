@@ -153,3 +153,23 @@ GLOSSARY = [
     {"term": "Context parallel", "def": "Splitting one long sequence's tokens across many GPUs."},
     {"term": "NVL72 / NVL8", "def": "Nvidia systems linking 72 or 8 GPUs in one high-speed NVLink domain."},
 ]
+
+REFERENCES = [{'kind': 'tool',
+  'name': 'Megatron',
+  'by': 'Lequn Chen',
+  'note': 'The standard training framework, and the pain points that led to a new one.'},
+ {'kind': 'tool', 'name': 'TorchTitan', 'by': 'Lequn Chen', 'note': 'Meant to be simpler; was not in practice.'},
+ {'kind': 'tool', 'name': 'Miles', 'by': 'Lequn Chen', 'note': 'Reinforcement learning framework with its own Megatron fork.'},
+ {'kind': 'tool', 'name': 'Lotus', 'by': 'Lequn Chen', 'note': 'Their own trainer; release to come.'},
+ {'kind': 'tool', 'name': 'Flash Attention', 'by': 'Lequn Chen', 'note': 'Their numerical checks found and fixed bugs in it.'}]
+
+PLAYBOOK = [{'ai': 'coding',
+  'kind': 'workflow',
+  'name': 'Keep agent-written code free of slop',
+  'what': 'Basic engineering around a simple agent loop',
+  'steps': ["Keep one folder for instructions and one for the agent's questions",
+            'Try several solutions, keep the best, avoid extra options',
+            'Build small parts, test them and compose',
+            "Design types so mistakes can't be expressed"],
+  'who': 'Lequn Chen',
+  'theme': 'agent-code'}]

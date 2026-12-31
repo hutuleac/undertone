@@ -188,3 +188,30 @@ GLOSSARY = [
     {"term": "Focus is convex", "def": "Thiel's idea that impact rises disproportionately with the last increments of focus."},
     {"term": "Cloning", "def": "MrBeast's practice of having a hire shadow him for months to learn how he decides."},
 ]
+
+REFERENCES = [{'kind': 'article',
+  'name': "Marc Andreessen's post defending Yo",
+  'by': 'Shaan Puri',
+  'note': 'One bit can say a lot once you agree what it means.'},
+ {'kind': 'show',
+  'name': "Kevin Kelly on David Perell's podcast",
+  'by': 'Shaan Puri',
+  'note': 'He gave up greatness to have the life he wanted.'},
+ {'kind': 'article', 'name': '1,000 True Fans (Kevin Kelly)', 'by': 'Shaan Puri', 'note': 'Shaped his thinking.'},
+ {'kind': 'person', 'name': 'Peter Thiel', 'by': 'Shaan Puri', 'note': 'One person, one problem.'},
+ {'kind': 'person', 'name': 'Jack Welch', 'by': 'Shaan Puri', 'note': 'Be number one or two, or fix, sell or close it.'}]
+
+PLAYBOOK = [{'name': 'Reward it on the spot',
+  'when': 'leading a team',
+  'steps': ['See the behaviour you want', 'Reward it within the hour, even with a gong', 'Say exactly what it was for']},
+ {'name': 'Friction inbox',
+  'when': 'in any growing team',
+  'steps': ['Open one address for anything that slows people down',
+            'Give it to one person',
+            'Remove the real causes, not just the symptoms']},
+ {'name': 'One-bit answers',
+  'when': 'to cut meetings',
+  'steps': ["Agree what 'okay', 'no' and '?' mean", 'Answer messages with only that', 'If more is needed, talk right away']},
+ {'name': 'Shadow to clone',
+  'when': 'training a key person',
+  'steps': ['Let them follow you all day for months', 'Show every decision and why', 'Hand over decisions once they predict yours']}]

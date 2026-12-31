@@ -184,3 +184,23 @@ GLOSSARY = [
     {"term": "Prompt injection", "def": "Hostile text in content a model reads that tries to hijack its actions."},
     {"term": "Agent topology", "def": "How agents are arranged and who can talk to whom."},
 ]
+
+REFERENCES = [{'kind': 'book', 'name': 'iWoz (Steve Wozniak)', 'by': 'Boris Cherny', 'note': 'Highly recommended; on moving hardware into software.'},
+ {'kind': 'tool', 'name': 'Claude Code', 'by': 'Boris Cherny', 'note': 'Does about 90% of his coding through its projects.'},
+ {'kind': 'tool', 'name': 'Lean', 'by': 'Boris Cherny', 'note': 'Proves properties of programs together with Claude.'},
+ {'kind': 'person', 'name': 'Jarred Sumner', 'by': '', 'note': 'Example of deep expertise that still matters, on Bun.'},
+ {'kind': 'study', 'name': 'Gray Swan red-team contest', 'by': 'Boris Cherny', 'note': '$300,000 contest; almost no attack succeeded.'}]
+
+PLAYBOOK = [{'ai': 'coding',
+  'kind': 'tip',
+  'name': 'Give standing goals, not single fixes',
+  'what': 'Keep the codebase healthy rather than "fix this test"',
+  'tool': 'Claude Code',
+  'who': 'Boris Cherny, who leads Claude Code',
+  'theme': 'agent-work'},
+ {'ai': 'coding',
+  'kind': 'tip',
+  'name': 'Talk your prompts instead of typing them',
+  'what': 'Voice input, when ideas are the bottleneck',
+  'who': 'Boris Cherny, who leads Claude Code',
+  'theme': 'all-code-ai'}]

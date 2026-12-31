@@ -230,5 +230,69 @@
    "term": "A+ content, C- delivery",
    "def": "Prioritize interesting substance over production polish when starting out."
   }
+ ],
+ "playbook": [
+  {
+   "name": "Five D's",
+   "when": "planning a year of content",
+   "steps": [
+    "Done: your track record",
+    "Deliver: what helps followers",
+    "Do: your work and hobbies",
+    "Dreams: what you openly want",
+    "Dork out: what you collect or obsess over",
+    "Spend 10 minutes listing stories for each"
+   ]
+  },
+  {
+   "name": "Rule of 100",
+   "when": "starting on any platform",
+   "steps": [
+    "Commit to 100 pieces",
+    "Improve one thing in each",
+    "Judge the results only after the last one"
+   ]
+  },
+  {
+   "name": "Binge bank",
+   "when": "while almost nobody is watching",
+   "steps": [
+    "Make six to eight strong pieces, about an hour in total",
+    "Order them like a first season",
+    "Send every new visitor there"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "kind": "person",
+   "name": "Tim Ferriss",
+   "by": "Shaan Puri",
+   "note": "Better the 100 right readers than 100,000 random ones."
+  },
+  {
+   "kind": "person",
+   "name": "MrBeast",
+   "by": "Shaan Puri",
+   "note": "Make 100 videos and improve one thing each time."
+  },
+  {
+   "kind": "person",
+   "name": "James Clear",
+   "by": "Shaan Puri",
+   "note": "Author of Atomic Habits; what he sells is the feeling of self-control."
+  },
+  {
+   "kind": "person",
+   "name": "Sam Sulek",
+   "by": "Shaan Puri",
+   "note": "Films plain workouts that feel real."
+  },
+  {
+   "kind": "person",
+   "name": "Joe Rogan",
+   "by": "Shaan Puri",
+   "note": "Three-hour episodes: nothing is too long, only too boring."
+  }
  ]
 }
