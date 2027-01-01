@@ -536,6 +536,64 @@
    ]
   },
   {
+   "html": "david-shapiro_2026-12-30_mustafa-suleyman-s-15-predictions-for-2027.html",
+   "title": "Mustafa Suleyman's 15 Predictions for 2027",
+   "channel": "David Shapiro",
+   "date": "2026-12-30",
+   "speakers": "David Shapiro, reading and answering Mustafa Suleyman's post",
+   "thread_line": "6 threads · Mustafa Suleyman's AI predictions for 2027 · frontier compute · open-weight models · AI agents and cyber attacks · AI pause · humanoid robots and jobs",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "biotech",
+    "career",
+    "geopolitics",
+    "health",
+    "policy",
+    "robotics",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "garyvee_2026-12-30_how-to-build-an-audience-before-youre-an-expert.html",
    "title": "How to Build an Audience Before You’re an Expert",
    "channel": "GaryVee",
