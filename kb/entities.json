@@ -231,6 +231,7 @@
   "brookfield": {"name": "Brookfield", "ticker": "BN", "kind": "company", "aliases": ["brookfield (bn)"]},
   "browave": {"name": "Browave", "ticker": null, "kind": "company", "aliases": ["browave (two)"]},
   "brr": {"name": "BRR", "ticker": null, "kind": "company", "aliases": []},
+  "bruce-schneier": {"name": "Bruce Schneier", "ticker": null, "kind": "person", "aliases": []},
   "build-a-bear": {"name": "Build-A-Bear", "ticker": "BBW", "kind": "company", "aliases": ["build-a-bear (bbw)"]},
   "butterfinger": {"name": "Butterfinger", "ticker": null, "kind": "product", "aliases": []},
   "bybit": {"name": "Bybit", "ticker": null, "kind": "company", "aliases": []},

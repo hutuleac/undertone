@@ -184,6 +184,37 @@
    ]
   },
   {
+   "html": "lex-fridman_2026-12-31_ai-breaking-cryptography-encryption-security-hacking-spying-privacy-lex-fridman-podcast-508.html",
+   "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+   "channel": "Lex Fridman",
+   "date": "2026-12-31",
+   "speakers": "Bruce Schneier, Lex Fridman",
+   "thread_line": "8 threads · AI against encryption (P-256, RSA) · post-quantum keys and Bitcoin · Microsoft's patch flood · NSA secrets · backdoors · AI mass spying · hacking tax and democracy · passwords and security theater",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "career",
+    "crypto",
+    "dev-workflow",
+    "finance",
+    "geopolitics",
+    "mindset",
+    "policy",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "UNCERTAIN",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "all-in-podcast_2026-12-30_all-in-s-2026-bestie-awards-and-reactions-to-the-us-bombing-cuba.html",
    "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
    "channel": "All-In Podcast",
