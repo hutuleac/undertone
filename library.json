@@ -2,6 +2,51 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "brighter-with-herbert_2026-12-31_the-tesla-number-analysts-could-be-getting-wrong.html",
+   "title": "The Tesla Number Analysts Could Be Getting Wrong",
+   "channel": "Brighter with Herbert",
+   "date": "2026-12-31",
+   "speakers": "Brian White (FutureAza), with guest host Soren (Brilliant Advice)",
+   "thread_line": "5 threads · Tesla Q4 2026 deliveries · Robotaxi and Cybercab · FSD 15 · Megapack energy storage · NHTSA door handle probe",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "consumer",
+    "energy",
+    "policy",
+    "robotics"
+   ],
+   "entities": [
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "Q4 2026 report",
+     "color": "green"
+    },
+    {
+     "key": "waymo",
+     "ticker": null,
+     "display": "Waymo",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "zoox",
+     "ticker": null,
+     "display": "Zoox",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "growyourwealth_2026-12-31_wall-street-incheie-anul-sub-presiune.html",
    "title": "Wall Street încheie anul sub presiune",
    "channel": "Grow your WEALTH - Valentin Dragu si Alex Marian",

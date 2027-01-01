@@ -226,6 +226,7 @@
   "brian-elliott": {"name": "Brian Elliott", "ticker": null, "kind": "person", "aliases": []},
   "brian-tracy": {"name": "Brian Tracy", "ticker": null, "kind": "person", "aliases": []},
   "brian-wang": {"name": "Brian Wang", "ticker": null, "kind": "person", "aliases": []},
+  "brian-white": {"name": "Brian White", "ticker": null, "kind": "person", "aliases": []},
   "bridge": {"name": "Bridge", "ticker": null, "kind": "company", "aliases": []},
   "bristol-myers-squibb": {"name": "Bristol-Myers Squibb", "ticker": "BMY", "kind": "company", "aliases": ["bristol-myers squibb (bmy)"]},
   "broadcom": {"name": "Broadcom", "ticker": "AVGO", "kind": "company", "aliases": ["broadcom (avgo)"], "heard": ["bradcom"]},
@@ -1411,7 +1412,7 @@
   "zonga": {"name": "Zonga", "ticker": null, "kind": "product", "aliases": []},
   "zoom": {"name": "Zoom", "ticker": "ZM", "kind": "company", "aliases": ["zoom (zm)"]},
   "zoominfo": {"name": "ZoomInfo", "ticker": "GTM", "kind": "company", "aliases": ["zoominfo (gtm)"]},
-  "zoox": {"name": "Zoox", "ticker": null, "kind": "company", "aliases": []},
+  "zoox": {"name": "Zoox", "ticker": null, "kind": "company", "aliases": [], "heard": ["zooks"]},
   "zscaler": {"name": "Zscaler", "ticker": "ZS", "kind": "company", "aliases": ["zscaler (zs)"]},
   "zt-group": {"name": "ZT Group", "ticker": null, "kind": "company", "aliases": []}
 }
