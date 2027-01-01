@@ -30,7 +30,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-SELFTESTS = [["memo.py", "selftest"], ["build_kb.py"], ["entities.py"], ["signals.py"], ["test_canonicalize.py"], ["test_enrich.py"], ["dossier.py", "selftest"], ["question.py", "check"], ["test_ai_playbook.py"], ["test_question.py"], ["test_index.py"], ["test_brief.py"], ["check_coverage.py", "--selftest"]]
+SELFTESTS = [["test_start.py"], ["memo.py", "selftest"], ["build_kb.py"], ["entities.py"], ["signals.py"], ["test_canonicalize.py"], ["test_enrich.py"], ["dossier.py", "selftest"], ["question.py", "check"], ["test_ai_playbook.py"], ["test_question.py"], ["test_index.py"], ["test_brief.py"], ["check_coverage.py", "--selftest"]]
 
 
 def sh(cmd, **kw):

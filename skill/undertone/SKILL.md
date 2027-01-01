@@ -30,7 +30,7 @@ python3 <skill-folder>/scripts/start.py "URL_OR_ID" <scratchpad-dir>
 ```
 Exits `EXISTS: <folder>` if the video is already in `research-data/` (stop, tell the user). Otherwise
 it prints metadata, fetches captions with yt-dlp (falling back to `youtube-transcript-api` on 429
-or failure), cleans to `<id>.en.txt` (timestamps stripped, rolling duplicates collapsed) and
+or failure), takes the original language's track (never a dub), cleans to `<id>.<lang>.txt` (timestamps stripped, rolling duplicates collapsed) and
 prints `flag:` lines for possible sponsor paragraphs and a cut-off ending. Read the full `.txt`,
 never the raw `.srt` — with the Read tool in `offset`/`limit` chunks (~60 lines, every chunk to
 the end), never `cat` or a sandbox tool: those summarize large output, and a brief drafted from a

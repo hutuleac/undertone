@@ -7,8 +7,9 @@ start.py — one call from URL to cleaned transcript.
 0. Fast-forwards the repo from GitHub (warns and goes on if it can't).
 1. Duplicate check: exits 3 if research-data/ already holds this video id.
 2. Metadata via yt-dlp --print (title|channel|date), best effort.
-3. Transcript: yt-dlp auto-captions, falling back to fetch_transcript_api.py on 429 / failure.
-4. Cleans to <id>.en.txt; clean_transcript.py flags sponsor-looking paragraphs and a cut-off ending.
+3. Transcript: the original language's auto-captions (never a dub or a translation), falling back to
+   fetch_transcript_api.py on 429 / failure.
+4. Cleans to <id>.<lang>.txt; clean_transcript.py flags sponsor-looking paragraphs and a cut-off ending.
 
 Read the printed .txt path; nothing is deleted from it (flags are for you to skip, not removed).
 """
@@ -35,6 +36,28 @@ def run(cmd, **kw):
     return subprocess.run(cmd, capture_output=True, text=True, **kw)
 
 
+def fetch_captions(vid, url, out, language, run=run):
+    """Path of <vid>.<lang>.srt in the video's original language, or None.
+    Plain `en` is never requested: on a dubbed video it is a dub translated back to English, and
+    `en-orig` is itself a dub when the video is not in English."""
+    lang = (language if language not in ("", "NA") else "en").split("-")[0]
+    srt = os.path.join(out, f"{vid}.{lang}.srt")
+    if os.path.exists(srt):
+        return srt
+    run(["yt-dlp", "--skip-download", "--write-auto-sub", "--sub-lang", f"{lang}-orig", "--convert-subs", "srt",
+         "--no-warnings", url, "-o", os.path.join(out, "%(id)s.%(ext)s")])
+    orig = os.path.join(out, f"{vid}.{lang}-orig.srt")
+    if os.path.exists(orig):
+        os.rename(orig, srt)
+        return srt
+    print("yt-dlp captions failed (likely 429); using transcript API")
+    r = run([sys.executable, os.path.join(HERE, "fetch_transcript_api.py"), vid, lang], cwd=out)
+    if os.path.exists(srt):
+        return srt
+    print(r.stderr.strip())
+    return None
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -54,18 +77,15 @@ def main():
             sys.exit(3)
 
     url = f"https://www.youtube.com/watch?v={vid}"
-    meta = run(["yt-dlp", "--skip-download", "--print", "%(id)s|%(title)s|%(channel)s|%(upload_date)s", url])
-    print("meta:", (meta.stdout.strip() or "unavailable (yt-dlp failed; take title/channel/date from the page)"))
+    meta = run(["yt-dlp", "--skip-download", "--print", "%(id)s|%(title)s|%(channel)s|%(upload_date)s",
+                "--print", "%(language)s", url])
+    info, _, language = meta.stdout.strip().rpartition("\n")
+    print("meta:", (info or "unavailable (yt-dlp failed; take title/channel/date from the page)"))
+    print("original language:", language if language not in ("", "NA") else "unknown, assuming English")
 
-    srt = os.path.join(out, f"{vid}.en.srt")
-    if not os.path.exists(srt):
-        run(["yt-dlp", "--skip-download", "--write-auto-sub", "--sub-lang", "en", "--convert-subs", "srt",
-             "--no-warnings", url, "-o", os.path.join(out, "%(id)s.%(ext)s")])
-    if not os.path.exists(srt):
-        print("yt-dlp captions failed (likely 429); using transcript API")
-        r = run([sys.executable, os.path.join(HERE, "fetch_transcript_api.py"), vid], cwd=out)
-        if not os.path.exists(srt):
-            sys.exit(f"no captions: {r.stderr.strip()}\nTry the local-whisper skill.")
+    srt = fetch_captions(vid, url, out, language)
+    if not srt:
+        sys.exit("no captions in the original language. Try the local-whisper skill.")
 
     r = run([sys.executable, os.path.join(HERE, "clean_transcript.py"), srt, "--stats"])
     print(r.stdout.strip())

@@ -2,7 +2,7 @@
 
 Load when the video is Romanian.
 
-`start.py` fetches English captions; for Romanian run yt-dlp with `--sub-lang ro` (or `fetch_transcript_api.py ID ro`), then `clean_transcript.py`.
+`start.py` fetches the original language's captions, so a Romanian video gives `<id>.ro.srt` and `.ro.txt`. By hand: yt-dlp with `--sub-lang ro-orig` (plain `ro` can be a translated dub) or `fetch_transcript_api.py ID ro`, then `clean_transcript.py`.
 
 Write the brief in **English** — snapshot, themes, claims, glossary, everything the search, Signals and graph read
 (changed Oct 2026: Romanian briefs were invisible to English search and their claims couldn't
