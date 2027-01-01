@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)</title>
+<meta name="description" content="how to create luck in a tech career · swyx&#x27;s $40,000 bet on AI Engineer · Latent Space&#x27;s top 2026 episodes · AI moving into science · scaling content without slop · Latent Space">
+<meta property="og:site_name" content="underTone">
+<meta property="og:title" content="Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)">
+<meta property="og:description" content="how to create luck in a tech career · swyx&#x27;s $40,000 bet on AI Engineer · Latent Space&#x27;s top 2026 episodes · AI moving into science · scaling content without slop · Latent Space">
+<meta property="og:image" content="https://hutuleac.github.io/undertone/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(16.5px,1.16vw,19.5px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(14.5px,1.12vw,17.5px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(13.5px,1.03vw,15.5px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:15.5px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:17.5px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(26px,3.68vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(14.5px,1.12vw,16.5px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(13.5px,1.03vw,16px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:15.5px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(17px,1.15vw,19px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15.5px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(28px,3.66vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:19.5px;}
+.playbook ol{margin:0;padding-left:18px;font-size:16px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:13px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(22px,2.42vw,30px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(18.5px,1.3vw,21px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(17px,1.15vw,18.5px);line-height:1.6;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:calc(9px + .8em - 3.5px);width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(16.5px,1.21vw,19.5px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:14.5px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:16px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:16px;color:#171916;}
+.namechip span{font-size:14.5px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:15.5px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(15.5px,1.05vw,17px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:13.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:15px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(15.5px,1.05vw,17px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:13px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:13px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(17.5px,1.42vw,21px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:13px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:16px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:14.5px;line-height:1.5;color:var(--muted);}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:25px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:17px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:calc(8px + .75em - 3.5px);}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:18px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:16px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:13px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:13.5px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:15.5px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script data-goatcounter="https://undertone-hithub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="page brief">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="../index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)</h1>
+    <div class="byline">
+      Channel: <b>Latent Space</b> &middot; Speaker: <b>Shawn Wang (swyx), Gergely Orosz</b> &middot; <b>2026-12-31</b>
+      <div class="stats-line"><span class="threads">5 threads · how to create luck in a tech career · swyx's $40,000 bet on AI Engineer · Latent Space's top 2026 episodes · AI moving into science · scaling content without slop &middot; </span><a href="https://www.youtube.com/watch?v=yqnEXp6Zsi0" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li><b>Luck can be built:</b> do more, tell people, prepare for something specific, and get known so that opportunities come to you.</li><li>swyx paid <b>$40,000 </b>for the ai.engineer domain and booked a conference before the field had a name.</li><li><b>New job types follow a pattern.</b> He had watched four earlier waves and deliberately copied the essay that founded data engineering.</li><li>Latent Space made 134 episodes in 2026, up from 82, and he admits listeners can't keep up.</li><li>For 2027 he wants to move from learning just in case to <b>learning just in time</b>, with an archive that people and agents can query.</li><li>AI coverage is moving to science, since coding benchmarks are nearly maxed out.</li><li><b>Forward deployed engineer</b> is the one job category he says is growing faster than AI engineer.</li></ol></div>
+    </section>
+
+    
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
+    
+<section class="theme fold" id="create-luck">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Framework</span>
+    <span class="theme-status">FROM HIS ESSAY HOW TO CREATE LUCK</span><span class="ttag">career</span><span class="ttag">mindset</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Four kinds of luck, and you can work on three of them</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">swyx spent a year posting about JavaScript with no response, until one good write-up of someone else's launch got him noticed.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>1. Blind luck:</b> you have it or you don't. Seeing only this kind is fatalistic, he says.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>2. Surface area:</b> do more things and tell more people about them, so there is more chance for luck to land.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>3. Prepared luck:</b> the discoverer of penicillin had been looking for something that kills bacteria for years. A thousand others would have ignored the mold.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>4. Magnetic luck:</b> you become so well known for something that people come to you.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Pick up what others put down.</b> In 2018 he explained React's new concurrent mode after watching a JSConf Iceland live stream from home. Dan Abramov of the React team shared it widely.</li><li><span class="dot" style="background:#3f6b2e;"></span>Experts always have more work than time. Do a piece of it well and you can become a collaborator, a friend, then a co-worker.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Learn in public:</b> leave behind the blog post, talk or video you wish you had found. Slack and Discord don't count, because nobody outside can see them.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;if it's useful to you, it's probably useful to others.&#8221;<cite>— Latent Space year in review</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The four kinds of luck are not his invention. He says Marc Andreessen usually presents them, and that his own twist was drawing them as a two-by-two.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="ai-engineer-bet">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Personal story</span>
+    <span class="theme-status">ESSAY PUBLISHED IN 2023</span><span class="ttag">career</span><span class="ttag">dev-workflow</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">How swyx named the AI engineer, and bet $40,000 on it first</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">He bought the domain, spent two months on one essay and booked the conference before anyone agreed the job existed.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>The trigger:</b> at a February 2023 hackathon, a woman who couldn't code asked how to join in. He realized she would be at the mercy of engineers, and that the gap between engineers would widen too.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Demand had no name.</b> Companies wanted software engineers who also dabbled in LLMs, and developers wanted a way to stand out. Two words could match them.</li><li><span class="dot" style="background:#3f6b2e;"></span>People hated the term at first. He listed about 20 alternatives and kept the simplest.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Machine learning veterans weren't crossing over.</b> Knowing PyTorch or the difference between an H100 and an A100 did not help them build better AI apps or agents.</li><li><span class="dot" style="background:#3f6b2e;"></span>He had seen the same split with mobile, React, Kubernetes and data engineers: a new field gets its own language, celebrities, tools and problems.</li><li><span class="dot" style="background:#3f6b2e;"></span>He openly copied Maxime Beauchemin's <b>The Rise of the Data Engineer</b>, the essay that launched that field.</li><li><span class="dot" style="background:#3f6b2e;"></span>His conference model is the game industry's <b>GDC</b>, the one place where rival AAA studios share secrets, because they want to hire, brag and give back. Without that in AI, he says, knowledge stays inside the labs.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;It was the most intentional thing I've ever done.&#8221;<cite>— swyx, on the essay</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He runs the AI Engineer conferences, so the field's success is also his business.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="greatest-hits">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#65695f;">Year in review</span>
+    <span class="theme-status">134 EPISODES, 153 HOURS IN 2026</span><span class="ttag">ai-infra</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #65695f;">What AI builders watched, read and hired for in 2026</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Cerebras and Jev led the video list, Marc Andreessen and Jeff Dean were among the audio hits, and the top essay was on killing code review.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span><b>Most watched:</b> Cerebras's technology chief, covering its IPO and OpenAI deal, then the first podcast with Jev. Richard Socher, Periodic Labs, OpenRouter and OpenAI's Mark Chen followed.</li><li><span class="dot" style="background:#65695f;"></span><b>Simile</b> drew the most anger. It replaces people in surveys with simulated ones, and swyx believes its founder spotted a new scaling law before anyone else.</li><li><span class="dot" style="background:#65695f;"></span>Audio favorites were different: Marc Andreessen, Noah Smith on autonomous drones, Ryan Lopopolo on harness engineering, Shopify, Notion and Jeff Dean, who has since left Google to start <b>Discovery Loop</b>.</li><li><span class="dot" style="background:#65695f;"></span><b>How to Kill the Code Review</b> was the most read article. He sees people pulling back after a summer of token maxing and wanting to look at their code again, a point he also discussed with Atlassian's Mike Cannon-Brookes.</li><li><span class="dot" style="background:#65695f;"></span><b>Forward deployed engineers</b>, who build AI at the customer, are the only job category growing faster than AI engineers, he says.</li><li><span class="dot" style="background:#65695f;"></span>Another popular article covered the leak of Claude Code's source. His summary is that nobody cared.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;when you discover new scaling law you should really go for it&#8221;<cite>— swyx</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The show usually covers a company only after a breakout, now about Series B. He invests in some guests and discloses it on the site.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="ai-science">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Emerging</span>
+    <span class="theme-status">CODING BENCHMARKS NEARLY FULL</span><span class="ttag">biotech</span><span class="ttag">ai-infra</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">With coding close to solved, AI's next frontier is science</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Science tests went from zero to about 25% of how top models are measured, by swyx's account of Artificial Analysis's work.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Why now:</b> most coding tests are saturated, so labs need harder problems.</li><li><span class="dot" style="background:#8a6918;"></span>Physicist Alex Lupsasca, now at OpenAI, told the show that a new GPT model could completely recreate his original research.</li><li><span class="dot" style="background:#8a6918;"></span>He had to recruit two hosts with PhDs, <b>Brandon and RJ</b>, because he says he would not ask the right questions.</li><li><span class="dot" style="background:#8a6918;"></span><b>Drug discovery</b> and personalized biology get the most excitement. Which step of the process AI improves is still the key debate.</li><li><span class="dot" style="background:#8a6918;"></span>Science lacks a common thread, since virtual cells and black holes have little in common. He wants to give the field a name and a point of view, as he did for AI engineering.</li><li><span class="dot" style="background:#8a6918;"></span>Three of Jeff Huber's ten favorite podcast episodes of the year came from the show, including Periodic Labs and a GPU for biology.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;as coding gets solved as knowledge work gets solved you want to go into harder problems&#8221;<cite>— swyx</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="without-slop">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Workflow</span>
+    <span class="theme-status">A NEW STRATEGY FOR 2027</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Scaling a show without slop: agents edit, a person checks everything</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">An AI agent cuts the footage and understands a finger snap as a cut, yet swyx still spends four to five hours publishing each episode.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>The snap trick:</b> he snaps his fingers and says the line again. The agent understands audio and video, so it usually drops the bad take.</li><li><span class="dot" style="background:#3f6b2e;"></span>He listens to almost everything before it ships, because the agent still makes mistakes. His video editing skills are open source on GitHub.</li><li><span class="dot" style="background:#3f6b2e;"></span>The hard part is the wiring and the taste: <b>aligning an agent</b> over hundreds of gigabytes of footage and the whole archive of past episodes.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Content overload isn't only slop.</b> There is simply more news, and even people at OpenAI struggle to keep up with OpenAI.</li><li><span class="dot" style="background:#3f6b2e;"></span>So 2027 is about help at the moment of need: a knowledge base of every talk and episode, possibly offered to agents through MCP.</li><li><span class="dot" style="background:#3f6b2e;"></span>He hired YouTube consultants and ignored them, accepting fewer views. <b>Chasing the algorithm crowds out technical depth</b>, though he admires how Veritasium balances the two.</li><li><span class="dot" style="background:#3f6b2e;"></span>He says he will never sell Latent Space and takes no money from it. The aim is a place between the noise of Twitter and the thoughtful essays inside Anthropic's Slack.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I feel embarrassed when we ship, but I still ship anyway.&#8221;<cite>— swyx</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+    <section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div><h2>The Playbook</h2><div class="playbook"><div class="card"><div class="sec-eye">When your own posts get no response</div><h3>Get noticed by someone you admire</h3><ol><li>Follow what an expert or project has just released.</li><li>Study it properly and publish the clearest explanation you can.</li><li>Make sure they can find it, in public and not in a closed chat.</li><li>If they share it, offer to help with the next thing.</li></ol></div><div class="card"><div class="sec-eye">When companies are hiring for something they can't name</div><h3>Name a new field</h3><ol><li>Check that both employers and workers need a label.</li><li>Read the founding essays of earlier fields.</li><li>List all candidate names and choose the simplest.</li><li>Discuss the draft with the smartest people you know.</li><li>Commit before launch, for example with a domain and an event.</li></ol></div><div class="card"><div class="sec-eye"></div><h3>Mark bad takes for an AI video editor</h3><p>Agree on a signal, such as a finger snap, then repeat the line. An agent that understands audio and video can cut the bad take, but review the result.</p><ol></ol></div></div></section>
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🧲</div><div class="tline"><span class="cat">Careers:</span> <span class="txt">Pick one expert you admire and publish a clear breakdown of what they just released.</span></div></div><div class="irow"><div class="ic">🏷️</div><div class="tline"><span class="cat">Strategy:</span> <span class="txt">Look for jobs companies describe in a whole paragraph. They may need a name and a community.</span></div></div><div class="irow"><div class="ic">🎮</div><div class="tline"><span class="cat">Ideas:</span> <span class="txt">Visit an event or read a magazine outside tech, and copy a model that already works there.</span></div></div><div class="irow"><div class="ic">📚</div><div class="tline"><span class="cat">Learning:</span> <span class="txt">Swap some subscriptions for a searchable archive you query when you need it.</span></div></div><div class="irow"><div class="ic">🚧</div><div class="tline"><span class="cat">Careers:</span> <span class="txt">Ask what you want to do but can't, work out why, and build the fix.</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;I've always said to be an exercise of anthropology as well as it is a technical differentiation&#8221; <cite>— swyx, on AI engineering</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;we would be more popular if we were dumber.&#8221; <cite>— swyx</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;people with no skin in the game also don't have any perspective&#8221; <cite>— swyx</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;FDE is one of the breakout jobs of the year.&#8221; <cite>— swyx</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Shawn Wang (swyx):</b> Latent Space will turn its archive into a knowledge base that agents can query <span class="cmeta">product launch · knowledge base, possibly over MCP · 2027</span></div><div class="ritem"><b>Shawn Wang (swyx):</b> Forward deployed engineering is growing faster than AI engineering <span class="cmeta">job growth · fastest-growing category</span></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      
+      <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">📊</div><div><div class="title"><b>The show in numbers:</b> 565,000 YouTube subscribers, 7.5 million lifetime views, 200,000 active newsletter subscribers, listeners in 48 countries. Episodes went from 50 in 2023 to 57, 82 and now 134. <span class="tag">Media</span></div></div></div><div class="irow"><div class="ic">👥</div><div><div class="title">Co-host Alessio left on good terms and <b>Vibhu</b> takes over. Producer Allen, who got the job through a cold email, also left after a year in which the channel grew from about 50,000 to 500,000 subscribers. <span class="tag">Media</span></div></div></div><div class="irow"><div class="ic">🛠️</div><div><div class="title">He runs both businesses on Smol, his own unreleased mix of file storage, chat and podcast-editing agent. <span class="tag">Software</span></div></div></div></div></div>
+    </section>
+
+    
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Learn in Public</b> <span class="rel">article</span> &mdash; swyx's essay on sharing what you learn. His whole career book is now free online. <span class="tag">Gergely Orosz</span></div><div class="ritem"><b>How to Create Luck</b> <span class="rel">article</span> &mdash; The essay behind the four kinds of luck. <span class="tag">Gergely Orosz</span></div><div class="ritem"><b>The Rise of the AI Engineer</b> <span class="rel">article</span> &mdash; His 2023 essay that named the job. <span class="tag">Shawn Wang (swyx)</span></div><div class="ritem"><b>The Rise of the Data Engineer</b> <span class="rel">article</span> &mdash; Maxime Beauchemin's essay, his direct model. <span class="tag">Shawn Wang (swyx)</span></div><div class="ritem"><b>How to Kill the Code Review</b> <span class="rel">article</span> &mdash; Latent Space's most read article of 2026. <span class="tag">Shawn Wang (swyx)</span></div><div class="ritem"><b>Anthropic's agent autonomy study</b> <span class="rel">study</span> &mdash; Among the year's most popular posts. He says to read all of Anthropic's research. <span class="tag">Shawn Wang (swyx)</span></div><div class="ritem"><b>The Pragmatic Engineer</b> <span class="rel">show</span> &mdash; Home of the full conversation with Gergely Orosz. <span class="tag">Shawn Wang (swyx)</span></div><div class="ritem"><b>Veritasium</b> <span class="rel">show</span> &mdash; His model for balancing clickbait and teaching. <span class="tag">Shawn Wang (swyx)</span></div><div class="ritem"><b>Snipd</b> <span class="rel">tool</span> &mdash; Podcast player he uses. It shows public clip counts, and he says he holds no stake. <span class="tag">Shawn Wang (swyx)</span></div><div class="ritem"><b>swyxio/skills on GitHub</b> <span class="rel">tool</span> &mdash; His open-source agent skills, including video production. <span class="tag">Shawn Wang (swyx)</span></div></div></div></section>
+
+    <section class="sec fold" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>4 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>AI engineer</b> &mdash; A software engineer who builds products on top of AI models, as opposed to training them.</div><div><b>Forward deployed engineer (FDE)</b> &mdash; An engineer who works inside a customer's company to make the technology fit.</div><div><b>Just-in-time learning</b> &mdash; Looking something up when you need it, instead of subscribing in case you might.</div><div><b>Luck surface area</b> &mdash; How much chance there is for luck to reach you, widened by doing more and telling more people.</div></div></div>
+    </section>
+  </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
+</div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
+})();</script>
+<script>function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'← Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to…',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();</script>
+</body>
+</html>
