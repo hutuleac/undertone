@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: AI goes vertical in 2027, get ready</title>
+<meta name="description" content="AI agents as the one skill · agent loops and cloud agents · SaaS collapse · Opus 5.6, Gemini 4 Neon and GPT-6.3 Astra compared · zero-dependency rewrites · golden era of software · David Ondrej">
+<meta property="og:site_name" content="underTone">
+<meta property="og:title" content="AI goes vertical in 2027, get ready">
+<meta property="og:description" content="AI agents as the one skill · agent loops and cloud agents · SaaS collapse · Opus 5.6, Gemini 4 Neon and GPT-6.3 Astra compared · zero-dependency rewrites · golden era of software · David Ondrej">
+<meta property="og:image" content="https://hutuleac.github.io/undertone/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(16.5px,1.16vw,19.5px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(14.5px,1.12vw,17.5px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(13.5px,1.03vw,15.5px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:15.5px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:17.5px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(26px,3.68vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(14.5px,1.12vw,16.5px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(13.5px,1.03vw,16px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:15.5px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(17px,1.15vw,19px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15.5px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(28px,3.66vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:19.5px;}
+.playbook ol{margin:0;padding-left:18px;font-size:16px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:13px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(22px,2.42vw,30px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(18.5px,1.3vw,21px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(17px,1.15vw,18.5px);line-height:1.6;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:calc(9px + .8em - 3.5px);width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(16.5px,1.21vw,19.5px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:14.5px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:16px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:16px;color:#171916;}
+.namechip span{font-size:14.5px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:15.5px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(15.5px,1.05vw,17px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:13.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:15px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(15.5px,1.05vw,17px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:13px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:13px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(17.5px,1.42vw,21px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:13px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:16px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:14.5px;line-height:1.5;color:var(--muted);}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:25px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:17px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:calc(8px + .75em - 3.5px);}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:18px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:16px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:13px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:13.5px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:15.5px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script data-goatcounter="https://undertone-hithub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="page brief">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="../index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>AI goes vertical in 2027, get ready</h1>
+    <div class="byline">
+      Channel: <b>David Ondrej</b> &middot; Speaker: <b>David Ondrej (founder of Cloudroom)</b> &middot; <b>2027-01-01</b>
+      <div class="stats-line"><span class="threads">6 threads · AI agents as the one skill · agent loops and cloud agents · SaaS collapse · Opus 5.6, Gemini 4 Neon and GPT-6.3 Astra compared · zero-dependency rewrites · golden era of software &middot; </span><a href="https://www.youtube.com/watch?v=oIVAH29Vmdk" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li>Ondrej's core claim: <b>knowing how to use AI agents</b> is the only skill that matters going into 2027, and it applies to marketing, hiring, research and sales as much as to code.</li><li>His own evidence: a company that went from zero to a <b>$900,000 </b>annual run rate in about three months, with over 600 changes shipped on a day and fewer than 0.1% reverted.</li><li>The gap he sees is among AI users: the median one is on the free ChatGPT plan, while he runs nine paid plans and still has tokens left over.</li><li>All software collapses into <b>inference or hosting</b>, he argues; anything in between, above all simple tools with subscription pricing, gets destroyed.</li><li>He has agents rewrite code from scratch to remove third-party packages, and expects performance and security code to be rewritten monthly, then weekly, daily and hourly.</li><li>Make directions, not plans: three months ahead is plannable, maybe six, and the rest is wishful thinking.</li><li>Against the view that software is finished, he says it is <b>entering its golden era</b>, because the physical world moves too slowly to keep up.</li></ol></div>
+    </section>
+
+    
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
+    
+<section class="theme fold" id="one-skill">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Strong opinion</span>
+    <span class="theme-status">THE GAP IS AMONG AI USERS, NOT JUST NON-USERS</span><span class="ttag">dev-workflow</span><span class="ttag">career</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Using AI agents well is the only skill that matters in 2027</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Ondrej says someone five times better with agents beats a richer, bigger competitor, and most AI users are still on free plans.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span>The median AI user is on the <b>free ChatGPT plan</b>, using GPT-6 Luna with low or no reasoning. Even typical Claude Code and Codex users prompt by hand and run fewer than five agents at once.</li><li><span class="dot" style="background:#8a6918;"></span>His minimum is a <b>$100 </b>a month plan from one or two frontier tools. He pays for two Antigravity, four Claude Code, two Codex plans and one Cursor plan.</li><li><span class="dot" style="background:#8a6918;"></span>With that many tokens the problem flips: it is like getting <b>50 new great employees</b> who sit around with nothing to do until you find them work.</li><li><span class="dot" style="background:#8a6918;"></span>Using agents only for code is like using <b>electricity only for the lights</b>. He wants them in marketing, hiring, research, sales and customer support.</li><li><span class="dot" style="background:#8a6918;"></span>One prompt and under five minutes of his time scanned over <b>13,500 research papers</b> for signs of fraud in data and images. His post got 3 million views, and 67 posts on it passed 10 million; he says many universities then shut down their paper archives.</li><li><span class="dot" style="background:#8a6918;"></span>Within the last week a famous CEO, a founding engineer and an investor were shocked by things his team finds obvious. <b>Elon Musk, Michael Dell and Jensen Huang</b> "get it"; he means people one or two levels below.</li><li><span class="dot" style="background:#8a6918;"></span>He thinks a viewer who isn't at the frontier can get there in about <b>a month</b>, and that an employer who won't pay for a $200 plan is one to leave.</li><li><span class="dot" style="background:#8a6918;"></span>By the end of 2027 he sees people heading one of two ways: a "wage slave" in a dying industry, or an independent person with own hardware, local models and hundreds of agents.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;If know how to use agents five times better than him, you're going to completely crush him.&#8221;<cite>— David Ondrej</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Ondrej founded and sells Cloudroom, a tool for running many agents, so the advice to run more of them is also the case for his product. He says no AI lab pays him.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="software-factory">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Working practice</span>
+    <span class="theme-status">HIS OWN SETUP, SEPTEMBER TO DECEMBER 2026</span><span class="ttag">dev-workflow</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">Hundreds of cloud agents run in loops while he sleeps</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Ondrej ships over 600 changes on a day with under 0.1% reverted, and reads that as a sign he should use agents more.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span>Over 90% of his threads are <b>cloud agents</b>, because a laptop can't handle hundreds at once and cloud ones keep working when it is off.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Agent loops</b> start reviews and other work on their own, and a "director" agent unblocks the others in his style, so he isn't clearing one agent at a time.</li><li><span class="dot" style="background:#3f6b2e;"></span>He counted over <b>33,000 agent sessions</b> in 2026 across all the tools he uses.</li><li><span class="dot" style="background:#3f6b2e;"></span>His company went from zero to over <b>$800,000 </b>in annual run rate in under three months and reached $900,000 a day later, his fastest growth in eight and a half years in business.</li><li><span class="dot" style="background:#3f6b2e;"></span>His answer to "isn't that slop?" is measurement: a public changelog, revenue, in-app usage, bug reports, and a graph with <b>every release</b> comparing its stability with earlier versions.</li><li><span class="dot" style="background:#3f6b2e;"></span>Fewer than one in 1,000 changes gets reverted. His conclusion is to give agents <b>more autonomy</b> and run more loops, not fewer.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;I'm still probably not using agents enough.&#8221;<cite>— David Ondrej</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">The growth figures are for Cloudroom, the agent tool he founded and runs this setup on.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="rewrite">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contrarian practice</span>
+    <span class="theme-status">ANYTHING OLDER THAN SIX MONTHS IS SUBOPTIMAL</span><span class="ttag">dev-workflow</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Let agents rewrite your code from scratch and drop third-party packages</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Ondrej built a video engine 2 to 4 times faster than FFmpeg in under 10 prompts, and now has agents strip outside packages from his code.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>FFTurbo</b>, his free open-source video engine for Apple Silicon, beats FFmpeg by two to four times at re-encoding, scaling and cutting. Gemini 4 Neon wrote it in C++ and Objective-C++ with zero dependencies.</li><li><span class="dot" style="background:#8a6918;"></span>Shopify rewrote its storefront from Ruby on Rails into Rust in <b>90 days</b>, and he says everything runs about 3x faster.</li><li><span class="dot" style="background:#8a6918;"></span>DHH, creator of Ruby on Rails, one-shotted a Rust rewrite of the Terminal Text Effects library in 11 million tokens: startup fell from <b>87 milliseconds to 2</b> and rendering got nearly 10x faster. That was August; Ondrej guesses 2 million tokens today.</li><li><span class="dot" style="background:#8a6918;"></span>The main reason is security: every package is a way in, such as a maintainer whose stolen keys put a <b>poisoned version on NPM</b>.</li><li><span class="dot" style="background:#8a6918;"></span>To the objection that you then have to maintain it all, he answers that <b>agent loops</b> do the maintenance.</li><li><span class="dot" style="background:#8a6918;"></span>Some old technology survives. Agents like <b>Rust and Linux</b>, and NPM and Docker may still be around.</li><li><span class="dot" style="background:#8a6918;"></span>What the person must bring is clarity about the goal and <b>what to optimize for</b>, so the agent can keep improving against it.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Now it is irresponsible writing code by hand into production without using AI, okay?&#8221;<cite>— David Ondrej</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Shopify (SHOP)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>David Ondrej: Cited as proof that a large company can rewrite its storefront in Rust in 90 days.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">When he asked why human programmers still exist, a well-known figure replied that they are "busy building the open source you build on". The two did not settle it.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="what-disappears">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#a23f22;">Disruption warning</span>
+    <span class="theme-status">SAAS LOST OVER HALF A TRILLION IN 2026</span><span class="ttag">software</span><span class="ttag">career</span>
+  </div>
+  <h2 style="border-left:4px solid #a23f22;">Adobe, Salesforce and HubSpot sit in the part of software that gets destroyed</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Ondrej expects all software to end up as either inference or hosting, and anything one good prompt can deliver is already over.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · 6 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#a23f22;"></span><b>Inference</b> is what the agent outputs; <b>hosting</b> is where it runs: sandboxes, GPUs, virtual machines, databases. Everything between the two "will get destroyed".</li><li><span class="dot" style="background:#a23f22;"></span>Ten software companies lost over half a trillion in market value in 2026: Salesforce, Intuit, ServiceNow, Adobe, SAP, Autodesk, Workday, HubSpot, Figma and Atlassian.</li><li><span class="dot" style="background:#a23f22;"></span>Getty Images is down over <b>95%</b> and Stack Overflow is "basically dead". He puts translation apps, stock photos and one-prompt research or consulting in the same group.</li><li><span class="dot" style="background:#a23f22;"></span>He now prices software <b>in prompts</b>: a simple CRM is about five, so why pay Salesforce or HubSpot?</li><li><span class="dot" style="background:#a23f22;"></span><b>Google Calendar</b> stays. It is free, reliable and tied to his account; at $100 a month he would build his own.</li><li><span class="dot" style="background:#a23f22;"></span>In job data from Lenny Rachitsky, <b>forward deployed engineer</b> grew fastest, then security engineer. Front-end, Android and iOS engineers shrank most.</li><li><span class="dot" style="background:#a23f22;"></span>He wouldn't hire for mobile: a polished Mac app is the example agents copy to Linux, Windows and phones, with tests to catch regressions.</li><li><span class="dot" style="background:#a23f22;"></span>Being anti-AI at work will look like refusing <b>the internet or electricity</b>. The fix is to become agent native in your current job, not to find a new one.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#a23f22;"><div class="lbl">Pull quote</div>&#8220;All of software will collapse into either inference or hosting.&#8221;<cite>— David Ondrej</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Adobe (ADBE)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Medium</span></b><span>David Ondrej: Going to get "absolutely demolished" as people reverse engineer its software.</span></div><div class="namechip"><b>Salesforce (CRM), HubSpot (HUBS)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Medium</span></b><span>David Ondrej: A simple CRM is about five prompts, so he sees no reason to pay for one.</span></div><div class="namechip"><b>Microsoft (MSFT)<span class="stance" style="background:#8a6918;">UNCERTAIN · Low</span></b><span>David Ondrej: Office 365 is a dying product, but Azure means the company will be fine.</span></div><div class="namechip"><b>Getty Images (GETY)<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Medium</span></b><span>David Ondrej: Stock photos are over; shares down over 95%.</span></div><div class="namechip"><b>Stack Overflow<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Medium</span></b><span>David Ondrej: Basically dead, his example of a product one prompt replaces.</span></div><div class="namechip"><b>Intuit (INTU), ServiceNow (NOW), SAP (SAP), Autodesk (ADSK), Workday (WDAY), Figma (FIG), Atlassian (TEAM)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>David Ondrej: On his list of software companies that lost over half a trillion in value in 2026.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">He says his own company, Cloudroom, sells both hosting and inference, the two sides he expects to survive.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="models">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Hands-on comparison</span>
+    <span class="theme-status">OPENAI OVERTAKEN, GEMINI AND GROK 5 CLOSING IN</span><span class="ttag">dev-workflow</span><span class="ttag">software</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Opus 5.6 for visuals, Gemini 4 Neon for speed, Astra for reviews</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Ondrej picks a model per task, uses Claude less because it refuses too much, and says OpenAI lost the lead to Anthropic in 2026.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 4 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Opus 5.6</b> is for animation, graphics, interfaces and investigation; <b>Gemini 4 Neon</b> for optimization and performance; <b>GPT-6.3 Astra</b> for reviews and editing.</li><li><span class="dot" style="background:#8a6918;"></span>Claude Code is still his most used tool, with <b>Antigravity</b> rising to second. He says OpenAI went from frontier leader to "absolutely overtaken by Anthropic", with Gemini and SpaceX's Grok 5 on its heels.</li><li><span class="dot" style="background:#8a6918;"></span>His refusal example: Opus 5.6 wouldn't paste the lyrics of <b>Bohemian Rhapsody</b> over copyright, and an uncensored DeepSeek did. He calls Opus the worst for this, Astra still very bad and Gemini looser.</li><li><span class="dot" style="background:#8a6918;"></span>His principle is the <b>hammer</b>: it can build a house or hurt someone, and the person is liable, not the tool.</li><li><span class="dot" style="background:#8a6918;"></span>The costly case is security. Ask for help during an attack and Claude Code drops you to <b>Opus 4.8</b>, he says, while the attacker may run 500 unrestricted agents. Codex does the same.</li><li><span class="dot" style="background:#8a6918;"></span>So he keeps uncensored models for defence, private reverse engineering (his example is a <b>water heater</b> with bad software) and political questions, where he finds Opus 5.6 far left.</li><li><span class="dot" style="background:#8a6918;"></span>Choose the model and reasoning effort yourself. App builders that <b>hide the model</b> keep you from learning what each one can do.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;when you're using Claude, it feels like you might need to have a lawyer next to you&#8221;<cite>— David Ondrej, repeating a line from Twitter</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>OpenAI<span class="stance" style="background:#a23f22;">NEGATIVE VIEW · Medium</span></b><span>David Ondrej: Fell from the frontier to being overtaken by Anthropic in 2026.</span></div><div class="namechip"><b>Anthropic (ANT)<span class="stance" style="background:#8a6918;">UNCERTAIN · Medium</span></b><span>David Ondrej: Took the lead from OpenAI and makes his most used tool, but refusals push more of his work elsewhere.</span></div><div class="namechip"><b>Google DeepMind<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>David Ondrej: Credited for Gemini 4 Neon, strong at optimization and less restrictive.</span></div><div class="namechip"><b>SpaceX (SPCX)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Low</span></b><span>David Ondrej: Became a hyperscaler, bought Cursor, and Grok 5 is catching up with OpenAI.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Cloudroom, his product, offers uncensored models and a one-click switch to them when a closed model refuses.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="why-2027">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#65695f;">Forecast</span>
+    <span class="theme-status">DIRECTIONS, NOT PLANS</span><span class="ttag">software</span><span class="ttag">ai-infra</span><span class="ttag">mindset</span>
+  </div>
+  <h2 style="border-left:4px solid #65695f;">2027 is the deciding year, and software is entering its golden era</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Ondrej expects exponential progress, so he tells people to pick a direction, plan three to six months at most, and build software.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>8 points · 2 names · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span>Claude writes more than 80% of the code at Anthropic, on a chart that ends in the second quarter of 2026. He reads it as <b>AI building AI</b>.</li><li><span class="dot" style="background:#65695f;"></span>Five hyperscalers are expected to spend over a trillion dollars this year, and he says analysts who see that slowing next year are "completely wrong".</li><li><span class="dot" style="background:#65695f;"></span>He credits AI with cracking <b>Navier-Stokes and the Riemann hypothesis</b> in 2026, and says news of AI finding weaknesses in cryptography took Bitcoin from 60,000 to about 41,000.</li><li><span class="dot" style="background:#65695f;"></span>On the <b>Epoch Capability Index</b>, which blends dozens of benchmarks, progress has run over twice as fast since October 2025.</li><li><span class="dot" style="background:#65695f;"></span>Specific plans break because the pace keeps rising: Fable was released and then banned, SpaceX bought Cursor, Gemini recovered with Carbon and Neon. Leaving <b>newspapers for AI</b> is the kind of direction that stays right.</li><li><span class="dot" style="background:#65695f;"></span>Software today is like the <b>1700s before the Industrial Revolution</b>, with "the same boats as Caesar". One person with 100 agents, each maybe 100 times faster than a developer, gets 10,000x leverage.</li><li><span class="dot" style="background:#65695f;"></span>The physical world stays slow: servers, data centers and skyscrapers take time. He gives <b>humanoid robots</b> five to seven years to catch up.</li><li><span class="dot" style="background:#65695f;"></span>Pick work that feels like play for <b>10 plus hours a day</b>, improves with every model release, and isn't in a dying industry or tied to outdated pricing.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;The last 50 years of technological progress will be nothing compared to the next 12 months.&#8221;<cite>— David Ondrej</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Bitcoin (BTC)<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>David Ondrej: Fell from 60,000 to about 41,000 on news of AI finding cryptographic weaknesses, and has not really recovered, he says.</span></div><div class="namechip"><b>Cursor, Instinct, Lovable, Cognition<span class="stance" style="background:#8a6918;">CASUAL MENTION</span></b><span>David Ondrej: His examples that the fastest-growing companies of recent years are all software.</span></div></div>
+      
+    </div>
+  </div>
+</section>
+
+    <section class="sec" id="playbook"><div class="sec-eye">Do these, not just read them</div><h2>The Playbook</h2><div class="playbook"><div class="card"><div class="sec-eye">every working day</div><h3>Become agent native</h3><p>Ondrej's checklist for working at the frontier.</p><ol><li>Write no code by hand.</li><li>Use AI for marketing, product, customer support, hiring and recruiting too.</li><li>Try every frontier model and experiment yourself.</li><li>Pick the model and the reasoning effort yourself.</li><li>Know where your agents run: cloud, local or work trees.</li><li>Know how each harness works and when to use it.</li><li>Pay for more than one top-tier plan.</li><li>Assume the models of the next two months will be much better.</li></ol></div><div class="card"><div class="sec-eye">continuously</div><h3>Dependency-removal loop</h3><p>Run an agent loop that goes through your code, rewrites third-party packages from scratch and removes them, then let loops maintain the result.</p><ol></ol></div><div class="card"><div class="sec-eye">every release</div><h3>Check that agents aren't shipping slop</h3><p>Measure quality instead of reading every change.</p><ol><li>Keep a clear changelog of what each update does and why.</li><li>Track revenue, in-app usage and bug reports.</li><li>Compare each release's stability with earlier versions.</li><li>If it got buggier, ship a quick hotfix.</li><li>Measure how many commits get reverted; if very few do, give agents more autonomy.</li></ol></div><div class="card"><div class="sec-eye">before each task</div><h3>Match the model to the task</h3><p>Opus 5.6 for visuals and investigation, Gemini 4 Neon for optimization, GPT-6.3 Astra for reviews and editing.</p><ol></ol></div><div class="card"><div class="sec-eye">at every model release</div><h3>Benchmark new models on your own work</h3><p>Build something real with each new model and compare it on your own tasks, so you know when to switch.</p><ol></ol></div><div class="card"><div class="sec-eye">after one version is polished</div><h3>Port a finished app to other platforms</h3><p>Use the finished version as the example for the rest.</p><ol><li>Polish one platform first.</li><li>Tell the agent to use it as the example and make it work the same on mobile, Linux or Windows.</li><li>Add a bunch of tests to catch regressions.</li></ol></div><div class="card"><div class="sec-eye">before paying for or renewing a tool</div><h3>Price software in prompts</h3><p>Ask how many prompts it would take to rebuild, then weigh that against price, reliability and lock-in.</p><ol></ol></div><div class="card"><div class="sec-eye">one-off investigations</div><h3>Scan research papers for suspicious data</h3><p>Ask an agent to collect a large set of papers through an API and find the primary sources for suspicious data or images.</p><ol></ol></div></div></section>
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🔌</div><div class="tline"><span class="cat">AI agents:</span> <span class="txt">Move one non-coding job, such as research, hiring or marketing, to an agent this week.</span></div></div><div class="irow"><div class="ic">📏</div><div class="tline"><span class="cat">Quality:</span> <span class="txt">Track your revert rate and bug reports per release before giving agents more autonomy.</span></div></div><div class="irow"><div class="ic">🧹</div><div class="tline"><span class="cat">Security:</span> <span class="txt">List your third-party packages and have an agent replace the ones you can do without.</span></div></div><div class="irow"><div class="ic">🧪</div><div class="tline"><span class="cat">Models:</span> <span class="txt">Test every new model on your own work, then decide which tasks it gets.</span></div></div><div class="irow"><div class="ic">💸</div><div class="tline"><span class="cat">Software costs:</span> <span class="txt">Estimate each paid tool in prompts, and rebuild only those without real lock-in or reliability value.</span></div></div><div class="irow"><div class="ic">🧭</div><div class="tline"><span class="cat">Careers:</span> <span class="txt">Choose a direction you believe in and keep detailed plans to three months.</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;I predict that 2027 will be the craziest year in all of human history.&#8221; <cite>— David Ondrej</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;If you are not running agent loops, rewriting parts of your codebase every week from scratch to make them more secure and more performant, you are falling behind.&#8221; <cite>— David Ondrej</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;How are there still any human programmers?&#8221; <cite>— David Ondrej</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;AI will increase the gap between the people on the frontier and everybody else.&#8221; <cite>— David Ondrej</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;Office 365 is just a dying product.&#8221; <cite>— David Ondrej</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;I think software is entering its golden era.&#8221; <cite>— David Ondrej</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Elon Musk (cited by David Ondrej):</b> Digital superintelligence will exceed almost all, maybe all, humans at everything in 2027 <span class="cmeta">AI ability versus humans · exceeds almost all humans at everything · 2027-12</span></div><div class="ritem"><b>David Ondrej:</b> Five hyperscalers spend over a trillion dollars in 2027 <span class="cmeta">combined hyperscaler spending · over $1 trillion · 2027-12</span></div><div class="ritem"><b>David Ondrej:</b> AI spending keeps growing in the years after 2027 until AI is the majority of the world economy <span class="cmeta">AI share of the world economy · majority</span></div><div class="ritem"><b>David Ondrej:</b> The next 12 months bring more technological progress than the last 50 years <span class="cmeta">technological progress · more than the last 50 years · 2027-12</span></div><div class="ritem"><b>David Ondrej:</b> Humanoid robots catch up and robotics transforms the physical world in five to seven years <span class="cmeta">robotics revolution · 5-7 years</span></div><div class="ritem"><b>David Ondrej:</b> Performance and security code gets rewritten monthly, then twice a month, weekly, daily and hourly <span class="cmeta">rewrite frequency · monthly, moving to hourly</span> <i>if Each new frontier model can write it better</i></div><div class="ritem"><b>David Ondrej:</b> All software collapses into either inference or hosting <span class="cmeta">surviving software categories · inference or hosting only</span></div></div></div>
+    </section>
+
+    <section class="sec fold">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>3 ties</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>SpaceX (SPCX)</b> <span class="rel">acquires</span> <b>Cursor</b> &mdash; After becoming a hyperscaler</div><div class="ritem"><b>Anthropic (ANT)</b> <span class="rel">competes with</span> <b>OpenAI</b> &mdash; Overtook it as the frontier lab in 2026, he says</div><div class="ritem"><b>SpaceX (SPCX)</b> <span class="rel">competes with</span> <b>OpenAI</b> &mdash; Grok 5 is on its heels</div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🗓</div><div><div class="title">His 2026 timeline of model jumps: <b>Opus 4.5 and 4.6</b> made AI coding click, Fable 5 made anything feel buildable, GPT-6 Astra led for three weeks, and Opus 5.5 confirmed there was no slowdown. <span class="tag">AI models</span></div></div></div><div class="irow"><div class="ic">🎬</div><div><div class="title">A <b>Nuremberg movie trailer</b> made by one person with AI blew up on Twitter, his example that film, audio and art now move at software speed. <span class="tag">Culture</span></div></div></div><div class="irow"><div class="ic">💬</div><div><div class="title">Lab chiefs he quotes from the past month: Sam Altman says we are on the <b>eve of singularity</b>, and Dario Amodei says "this thing really starts to snowball". <span class="tag">AI</span></div></div></div></div></div>
+    </section>
+
+    <section class="sec" id="leads"><div class="sec-eye">Said on air, easy to miss</div><h2>Stakes &amp; Unnamed Companies</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#6d4b9c;"><div class="ritem"><b>Cloudroom</b> <span class="rel">David Ondrej founded</span> &mdash; Open-source app for running many AI coding agents locally or in the cloud; passed a $900,000 annual run rate within about three months.</div><div class="ritem"><b>Vectal</b> <span class="rel">David Ondrej founded</span> &mdash; His first AI startup, built with Sonnet 3.5 around the end of 2024; the interface took him a week or two and would now be one prompt.</div></div></div></section>
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Epoch Capability Index</b> <span class="rel">study</span> &mdash; Combines dozens of coding, math and science benchmarks; his evidence that progress sped up. <span class="tag">David Ondrej</span></div><div class="ritem"><b>Lenny Rachitsky</b> <span class="rel">person</span> &mdash; Lenny's Podcast host, whose post on job demand shows which engineering roles grow and shrink. <span class="tag">David Ondrej</span></div><div class="ritem"><b>DHH</b> <span class="rel">person</span> &mdash; Ruby on Rails creator, for his one-shot Rust rewrite of Terminal Text Effects. <span class="tag">David Ondrej</span></div><div class="ritem"><b>FFTurbo</b> <span class="rel">tool</span> &mdash; His own free, open-source video engine for Apple Silicon, faster than FFmpeg in his tests. <span class="tag">David Ondrej</span></div><div class="ritem"><b>OpenClaw and Hermes Agent</b> <span class="rel">tool</span> &mdash; Personal agents that, from early 2026, could be trusted with email and calendar. <span class="tag">David Ondrej</span></div><div class="ritem"><b>Build Anything with ChatGPT</b> <span class="rel">show</span> &mdash; His 2023 video on AI coding, now over a million views. <span class="tag">David Ondrej</span></div></div></div></section>
+
+    <section class="sec fold" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Agent loop</b> &mdash; An agent task that restarts on its own, so work continues without a new prompt.</div><div><b>Cloud agent</b> &mdash; An agent running on a remote machine, so it isn't limited by your laptop or stopped when it is off.</div><div><b>Harness</b> &mdash; The program around a model that lets it act, such as Claude Code, Codex, Antigravity or Cursor.</div><div><b>Director</b> &mdash; An agent that supervises other agents and unblocks them in the owner's style.</div><div><b>Revert rate</b> &mdash; The share of shipped changes that later have to be undone.</div><div><b>Uncensored model</b> &mdash; An open model with its refusals removed, so it answers requests closed models decline.</div><div><b>Agent native</b> &mdash; Starting every task with an agent, in every part of the business, and writing no code by hand.</div></div></div>
+    </section>
+  </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
+</div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
+})();</script>
+<script>function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'← Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to…',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();</script>
+</body>
+</html>

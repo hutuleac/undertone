@@ -2,6 +2,232 @@
  "generated_from": "youtube-research-brief generate.py --reindex",
  "briefs": [
   {
+   "html": "david-ondrej_2027-01-01_ai-goes-vertical-in-2027-get-ready.html",
+   "title": "AI goes vertical in 2027, get ready",
+   "channel": "David Ondrej",
+   "date": "2027-01-01",
+   "speakers": "David Ondrej (founder of Cloudroom)",
+   "thread_line": "6 threads · AI agents as the one skill · agent loops and cloud agents · SaaS collapse · Opus 5.6, Gemini 4 Neon and GPT-6.3 Astra compared · zero-dependency rewrites · golden era of software",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "career",
+    "dev-workflow",
+    "mindset",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "shopify",
+     "ticker": "SHOP",
+     "display": "Shopify",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "adobe",
+     "ticker": "ADBE",
+     "display": "Adobe",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "salesforce",
+     "ticker": "CRM",
+     "display": "Salesforce",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "hubspot",
+     "ticker": "HUBS",
+     "display": "HubSpot",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "microsoft",
+     "ticker": "MSFT",
+     "display": "Microsoft",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "getty-images",
+     "ticker": "GETY",
+     "display": "Getty Images",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "stack-overflow",
+     "ticker": null,
+     "display": "Stack Overflow",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "intuit",
+     "ticker": "INTU",
+     "display": "Intuit",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "servicenow",
+     "ticker": "NOW",
+     "display": "ServiceNow",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "sap",
+     "ticker": "SAP",
+     "display": "SAP",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "autodesk",
+     "ticker": "ADSK",
+     "display": "Autodesk",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "workday",
+     "ticker": "WDAY",
+     "display": "Workday",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "figma",
+     "ticker": "FIG",
+     "display": "Figma",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "atlassian",
+     "ticker": "TEAM",
+     "display": "Atlassian",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "openai",
+     "ticker": null,
+     "display": "OpenAI",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "anthropic",
+     "ticker": "ANT",
+     "display": "Anthropic",
+     "stance": "UNCERTAIN",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "google-deepmind",
+     "ticker": null,
+     "display": "Google DeepMind",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "spacex",
+     "ticker": "SPCX",
+     "display": "SpaceX",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "bitcoin",
+     "ticker": "BTC",
+     "display": "Bitcoin",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "cursor",
+     "ticker": null,
+     "display": "Cursor",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "instinct-ai",
+     "ticker": null,
+     "display": "Instinct",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "lovable",
+     "ticker": null,
+     "display": "Lovable",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "cognition",
+     "ticker": null,
+     "display": "Cognition",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "brighter-with-herbert_2026-12-31_the-tesla-number-analysts-could-be-getting-wrong.html",
    "title": "The Tesla Number Analysts Could Be Getting Wrong",
    "channel": "Brighter with Herbert",
