@@ -3,7 +3,7 @@
  "meta": {
   "title": "What 30 Conversations Taught Us About the Future | Conversations in Action | New Year Special",
   "channel": "Imagination in Action",
-  "speakers": "John Werner, Alex Wissner-Gross, with clips of 29 guests including Philip Johnston, Dirk Englund, Rebecca Hinds, Peter Kolchinsky, Hugh Herr, Mike Stonebraker",
+  "speakers": "John Werner, Alex Wissner-Gross, with clips of guests including Philip Johnston, Dirk Englund, Rebecca Hinds, Peter Kolchinsky, Hugh Herr, Mike Stonebraker",
   "date": "2026-12-31",
   "video_url": "https://www.youtube.com/watch?v=7WSSdqv8l74",
   "thread_line": "6 threads · data centers in space and AI power needs · AI productivity at work · companion and factory robots · AI cures and bionic limbs · Moon, Mars and alien life · careers after AI",
@@ -411,7 +411,7 @@
   {
    "icon": "📐",
    "tag": "Design",
-   "title": "The alien-looking parts NASA prints come from topology optimization, a decades-old method. GPUs cut the work to hours, and McClelland wants a multiplayer Jarvis where people and AI agents design spacecraft together."
+   "title": "NASA's alien-looking spacecraft parts come from topology optimization, a decades-old method. GPUs cut the work to hours, and McClelland wants a multiplayer Jarvis where people and AI agents design spacecraft together."
   }
  ],
  "glossary": [

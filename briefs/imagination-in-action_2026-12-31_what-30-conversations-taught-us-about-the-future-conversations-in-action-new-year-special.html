@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>(function(){var d=document.documentElement,t,m=matchMedia('(prefers-color-scheme: dark)');try{t=localStorage.getItem('theme')}catch(e){}function a(){d.classList.toggle('dark',t?t==='dark':m.matches)}a();m.addEventListener('change',function(){if(!t)a()});window.toggleTheme=function(){t=d.classList.contains('dark')?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}a()}})();</script>
+<title>Research: What 30 Conversations Taught Us About the Future | Conversations in Action | New Year Special</title>
+<meta name="description" content="data centers in space and AI power needs · AI productivity at work · companion and factory robots · AI cures and bionic limbs · Moon, Mars and alien life · careers after AI · Imagination in Action">
+<meta property="og:site_name" content="underTone">
+<meta property="og:title" content="What 30 Conversations Taught Us About the Future | Conversations in Action | New Year Special">
+<meta property="og:description" content="data centers in space and AI power needs · AI productivity at work · companion and factory robots · AI cures and bionic limbs · Moon, Mars and alien life · careers after AI · Imagination in Action">
+<meta property="og:image" content="https://hutuleac.github.io/undertone/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#20231f; --muted:#6b6f66; --faint:#8a8d81; --line:#e4e2d8; --card:#fffdf8; --bg:#efece2;
+  --brand:#8a5a2e; --serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:clamp(16.5px,1.16vw,19.5px);line-height:1.7;-webkit-font-smoothing:antialiased;}
+.page{max-width:1600px;width:100%;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line);}
+.hero{padding:clamp(18px,2.4vw,34px) clamp(18px,4vw,56px) clamp(14px,1.8vw,22px);border-bottom:1px solid var(--line);}
+.kicker{font-family:var(--serif);font-style:italic;font-size:clamp(14.5px,1.12vw,17.5px);color:var(--brand);margin-bottom:10px;}
+.backlink{margin-bottom:12px;}
+.backlink a{font-size:clamp(13.5px,1.03vw,15.5px);color:var(--muted);text-decoration:none;border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:color .15s,border-color .15s;}
+.backlink a:hover{color:var(--brand);border-color:var(--brand);}
+.backlink a+a{margin-left:8px;}
+.topnav{display:none;}
+@media screen and (max-width:767px){
+  .topnav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px;
+    background:var(--card);border-bottom:1px solid var(--line);transition:transform .2s,visibility .2s;}
+  .topnav a{flex:none;padding:12px 0;color:var(--brand);font-size:15.5px;font-weight:600;text-decoration:none;}
+  .topnav select{flex:1;min-width:0;height:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:17.5px;text-align:right;text-align-last:right;}
+  .bar{transition:transform .2s;}
+  .topnav.away,.bar.away{transform:translateY(-101%);}.topnav.away{visibility:hidden;}
+}
+@media (prefers-reduced-motion:reduce){.topnav,.bar{transition:none!important;}}
+.hero h1{text-wrap:balance;font-family:var(--serif);margin:0 0 14px;font-size:clamp(26px,3.68vw,42px);line-height:1.15;
+  letter-spacing:-.01em;font-weight:600;color:#171916;max-width:42ch;}
+.byline{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:clamp(14.5px,1.12vw,16.5px);line-height:1.6;}
+.byline b{color:var(--ink);font-weight:600;}
+.stats-line{font-family:var(--serif);font-style:italic;color:var(--brand);font-size:clamp(13.5px,1.03vw,16px);margin-top:4px;}
+.stats-line a{color:var(--brand);}
+.inner{padding:10px clamp(18px,4vw,56px) 48px;}
+section.sec{padding:34px 0;border-bottom:1px solid var(--line);}
+.sec-eye{font-family:var(--serif);font-style:italic;font-size:15.5px;color:var(--brand);margin-bottom:4px;}
+.sec h2{font-family:var(--serif);margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:600;color:#171916;
+  border-bottom:2px solid var(--brand);display:inline-block;padding-bottom:5px;}
+.card{background:#fbf7ef;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);}
+.snap{list-style:none;margin:0;padding:0;}
+.snap li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6;font-size:clamp(17px,1.15vw,19px);}
+.snap li:last-child{border-bottom:none}
+.partnav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);}
+.partnav a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15.5px;color:var(--brand);text-decoration:none;}
+h2.part{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--brand);font-size:clamp(28px,3.66vw,40px);margin:0;padding:48px 0 0;}
+.playbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px;}
+.playbook h3{font-family:var(--serif);margin:0 0 8px;font-size:19.5px;}
+.playbook ol{margin:0;padding-left:18px;font-size:16px;}
+.playbook li{margin-bottom:5px;}
+html.dark .playbook .card{background:var(--card);}
+.theme{padding:36px 0;border-bottom:1px solid var(--line);}
+.theme-badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px;}
+.badge{display:inline-block;padding:5px 13px;border-radius:3px;font-size:13px;font-weight:700;
+  white-space:nowrap;letter-spacing:.03em;text-transform:uppercase;color:#fffdf8;}
+.theme-status{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);}
+.theme h2{font-family:var(--serif);margin:0 0 20px;font-size:clamp(22px,2.42vw,30px);font-weight:600;
+  color:#171916;line-height:1.25;max-width:32ch;padding-left:16px;}
+.theme-body{display:flex;flex-wrap:wrap;gap:28px;}
+.theme-main{flex:3 1 400px;min-width:0;}
+.theme-side{flex:2 1 260px;min-width:0;}
+.lead{margin:0 0 18px;font-size:clamp(18.5px,1.3vw,21px);line-height:1.6;color:#171916;font-weight:600;max-width:70ch;}
+.bullets{list-style:none;margin:0 0 22px;padding:0;max-width:76ch;}
+.bullets li{position:relative;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);
+  font-size:clamp(17px,1.15vw,18.5px);line-height:1.6;color:#2c2f28;}
+.bullets li .dot{position:absolute;left:0;top:calc(9px + .8em - 3.5px);width:7px;height:7px;border-radius:50%;}
+.sidecard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px 14px 26px;max-width:76ch;margin:0 0 18px;}
+.sidecard:last-child{margin-bottom:0;}
+.sidecard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;
+  background:var(--sc-accent);}
+.sidecard .lbl{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--sc-accent);margin-bottom:8px;}
+.sidecard.quote{font-family:var(--serif);font-style:italic;font-size:clamp(16.5px,1.21vw,19.5px);
+  line-height:1.5;color:#2c2f28;}
+.sidecard.quote .lbl{font-family:-apple-system,sans-serif;font-style:normal;}
+.sidecard.quote cite{display:block;font-family:-apple-system,sans-serif;font-style:normal;font-size:14.5px;
+  color:var(--muted);margin-top:9px;}
+.sidecard .txt{font-size:16px;line-height:1.55;color:#3a3d35;}
+.namechip{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line);}
+.namechip:last-child{padding-bottom:0;margin-bottom:0;border-bottom:none;}
+.namechip b{display:block;font-weight:600;font-size:16px;color:#171916;}
+.namechip span{font-size:14.5px;color:#4a4d44;line-height:1.5;}
+.icardbox{background:#fffefb;border:1px solid var(--line);border-radius:12px;padding:2px 18px;}
+.irow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;}
+.irow+.irow{border-top:1px solid var(--line);}
+.irow .ic{flex:none;width:30px;height:30px;border-radius:6px;display:grid;place-items:center;
+  font-size:15.5px;background:#f4e9db;line-height:1;}
+.irow .title{font-weight:600;font-size:clamp(15.5px,1.05vw,17px);color:#171916;line-height:1.42;}
+.irow .tag{display:inline-block;font-family:var(--serif);font-style:italic;font-size:13.5px;font-weight:600;color:var(--brand);margin-left:6px;}
+.irow .detail{font-size:15px;color:#4a4d44;line-height:1.55;margin-top:4px;}
+.irow .tline{font-size:clamp(15.5px,1.05vw,17px);line-height:1.48;}
+.irow .tline .cat{font-family:var(--serif);font-style:italic;font-weight:700;color:var(--brand);margin-right:6px;}
+.irow .tline .txt{font-weight:600;color:#171916;}
+b{font-weight:700;}
+i{font-style:italic;}
+.riskcard{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:14px 18px 14px 28px;margin:11px 0;}
+.riskcard::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:7px;border-radius:5px;background:#a23f22;}
+.riskbox{position:relative;background:#fffefb;border:1px solid var(--line);border-radius:12px;
+  padding:2px 18px 2px 28px;}
+.riskbox::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:7px;border-radius:5px;background:var(--box-accent,#a23f22);}
+.riskbox .cmeta{font-weight:600;color:#2d6a4f;white-space:nowrap;}
+.riskbox .rel{font-family:var(--serif);font-style:italic;color:#3b5b8c;}
+.riskbox .tag{font-size:13px;color:var(--faint);margin-left:6px;}
+.namechip .stance{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em;vertical-align:middle;}
+.theme-badgerow .ttag{font-size:13px;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;}
+.riskbox .ritem{font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;padding:13px 0;}
+.riskbox .ritem+.ritem{border-top:1px solid var(--line);}
+.riskcard.takecard::before{background:#6d4b9c;}
+.riskcard.takecard .txt{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(17.5px,1.42vw,21px);line-height:1.5;}
+.riskcard cite{display:inline;margin-left:6px;font-size:13px;color:var(--faint);font-style:normal;white-space:nowrap;}
+.riskcard .txt{font-weight:500;font-size:clamp(16px,1.1vw,17.5px);color:#171916;line-height:1.55;}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 30px;}
+.gloss div{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.55;}
+.gloss b{font-family:var(--serif);color:#171916;}
+.empty{color:var(--muted);font-style:italic;font-size:16px;}
+html{-webkit-text-size-adjust:100%;}
+@media (max-width:640px){.riskbox .cmeta,.badge{white-space:normal;}.theme h2{padding-left:0;}}
+html.dark{color-scheme:dark;}
+.hero{position:relative;}
+.theme-toggle{position:absolute;top:clamp(14px,2vw,26px);right:clamp(14px,3vw,40px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;}
+.theme-toggle:hover{color:var(--brand);border-color:var(--brand);}
+.theme-toggle .sun,html.dark .theme-toggle .moon{display:none;}
+html.dark .theme-toggle .sun{display:block;}
+html.dark{--ink:#e6e2d6;--muted:#9c978a;--faint:#c4bfb2;--line:#34322b;--card:#1b1a17;--bg:#121210;--brand:#d39c63;}
+html.dark .hero h1,html.dark .sec h2,html.dark .theme h2,html.dark .lead,html.dark .namechip b,html.dark .irow .title,html.dark .irow .tline .txt,html.dark .riskbox .ritem,html.dark .riskcard .txt,html.dark .gloss b{color:#f2eee3;}
+html.dark .bullets li,html.dark .sidecard.quote{color:#d4cfc2;}
+html.dark .sidecard .txt,html.dark .namechip span,html.dark .irow .detail{color:#b3ae9f;}
+html.dark .card{background:#211f1b;}
+html.dark .sidecard,html.dark .icardbox,html.dark .riskcard,html.dark .riskbox{background:#23211d;}
+html.dark .irow .ic{background:#342c22;}
+html.dark .riskbox .cmeta{color:#74c79b;}
+html.dark .riskbox .rel{color:#93b4e6;}
+html.dark .namechip .stance{color:#fff;}
+.disc{margin:0;padding:18px clamp(18px,4vw,56px) 24px;font-size:14.5px;line-height:1.5;color:var(--muted);}
+.fold-btn{display:none;}
+@media (max-width:640px){
+  .hero{padding:14px 18px 12px;}
+  .hero h1{font-size:25px;margin-bottom:10px;}
+  .byline{padding-top:9px;}
+  .inner{padding-top:0;padding-bottom:32px;}
+  section.sec,.theme{padding:22px 0;}
+  .card{padding:8px 16px;}
+  .snap li,.bullets li{font-size:17px;line-height:1.5;padding-top:8px;padding-bottom:8px;}
+  .bullets li .dot{top:calc(8px + .75em - 3.5px);}
+  .bullets{margin-bottom:0;}
+  .theme h2{margin-bottom:10px;padding-left:12px;}
+  .theme-body{gap:16px;}
+  .lead{font-size:18px;line-height:1.5;margin-bottom:10px;}
+  .riskcard{padding-top:10px;padding-bottom:10px;margin:8px 0;}
+  .riskbox .ritem,.irow{padding-top:10px;padding-bottom:10px;}
+  .riskbox .ritem,.namechip span,.gloss div{font-size:16px;line-height:1.5;}
+  .brief .kicker,.brief .threads,.brief .sec>.sec-eye{display:none;}
+  .brief .backlink{margin-bottom:10px;}
+  .theme-badgerow{display:block;line-height:1.7;margin-bottom:6px;}
+  .badge{padding:2px 8px;margin-right:8px;font-size:13px;line-height:1.5;}
+  .riskcard cite,.riskbox .tag{font-size:13.5px;}
+}
+@media screen and (max-width:640px){
+  .js .fold:not(.open) .fold-body,.js .fold:not(.open) .ttag{display:none;}
+  .js .fold-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:0;padding:8px 14px;
+    border:1px solid var(--line);border-radius:12px;background:none;color:var(--brand);font-family:inherit;font-weight:600;font-size:15.5px;line-height:1.35;text-align:left;cursor:pointer;}
+  .js .sec>.fold-btn{margin-top:14px;}
+  .js .open>.fold-btn,.js .open .theme-main>.fold-btn{margin-bottom:6px;}
+  .js .fold-btn svg{flex:none;transition:transform .15s;}
+  .js .open .fold-btn svg{transform:rotate(180deg);}
+  .js .fold-all{justify-content:center;margin-top:18px;}
+}
+@media (prefers-reduced-motion:reduce){.js .fold-btn svg{transition:none;}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script data-goatcounter="https://undertone-hithub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="page brief">
+  <header class="hero">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <div class="backlink"><a href="../index.html">&#8592; All Research Briefs</a></div>
+    <div class="kicker">A YouTube Research Brief</div>
+    <h1>What 30 Conversations Taught Us About the Future | Conversations in Action | New Year Special</h1>
+    <div class="byline">
+      Channel: <b>Imagination in Action</b> &middot; Speaker: <b>John Werner, Alex Wissner-Gross, with clips of guests including Philip Johnston, Dirk Englund, Rebecca Hinds, Peter Kolchinsky, Hugh Herr, Mike Stonebraker</b> &middot; <b>2026-12-31</b>
+      <div class="stats-line"><span class="threads">6 threads · data centers in space and AI power needs · AI productivity at work · companion and factory robots · AI cures and bionic limbs · Moon, Mars and alien life · careers after AI &middot; </span><a href="https://www.youtube.com/watch?v=7WSSdqv8l74" target="_blank" rel="noopener">Watch on YouTube &#8599;</a></div>
+    </div>
+  </header>
+  <div class="inner">
+    <section class="sec">
+      <div class="sec-eye">The one-paragraph takeaway</div>
+      <h2>Video Snapshot</h2>
+      <div class="card" style="margin-top:16px;"><ol class="snap"><li><b>Starcloud's CEO</b> expects most new computing capacity to be built in space within 10 years, at about $1 trillion a year.</li><li>An MIT professor says physics allows AI to run on a million times less energy than today.</li><li><b>75% of workers say AI makes them more productive</b>, but only 13% see a significant benefit for their organization.</li><li>A biotech investor and the co-host clash over whether AI can cure every disease in 10 years. The investor's point is that human trials still take time.</li><li>Two robot makers agree that the machines are coming. One is held back by manufacturing, the other bets on companions rather than workers.</li><li><b>Mike Stonebraker</b>, a Turing Award winner, sees a definite chance that closing computer science departments is the right thing to do.</li><li>Space guesses: a human on Mars in 2040, signs of life beyond the solar system in the 2040s.</li></ol></div>
+    </section>
+
+    
+    <button type="button" class="fold-btn fold-all" aria-expanded="false">Open all details</button>
+    
+<section class="theme fold" id="compute-power">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#3f6b2e;">Bold forecasts</span>
+    <span class="theme-status">WITHIN 10 YEARS, BY THE FOUNDERS' ESTIMATES</span><span class="ttag">ai-infra</span><span class="ttag">energy</span><span class="ttag">space</span>
+  </div>
+  <h2 style="border-left:4px solid #3f6b2e;">AI's power problem: move it to space, rebuild the chip, or wait for fusion</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Starcloud's Philip Johnston expects most new computing to be built in orbit within 10 years, a build-out of about $1 trillion a year.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 2 names · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#3f6b2e;"></span><b>New is not the same as total.</b> Johnston compares it with electric cars: even then, less than 5% of all computing would sit in space, because replacing a fleet takes long.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Dirk Englund</b> of MIT says physics and math allow a million times less energy for AI inference: zettascale computing on one megawatt, with machines not based on today's CMOS chips.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Vijay Gadepally</b> of MIT Lincoln Laboratory calls power the most underestimated bottleneck. Supply is growing by gigawatts while demand grows by tens of gigawatts.</li><li><span class="dot" style="background:#3f6b2e;"></span>Efficiency per token improves, but use grows faster. In his tests, an agent asked to book a flight used half a million to a million tokens.</li><li><span class="dot" style="background:#3f6b2e;"></span>His way to 10 times more intelligence is new model designs, perhaps beyond transformers, and sending each question to the right mix of models.</li><li><span class="dot" style="background:#3f6b2e;"></span><b>Brandon Sorbom</b> of Commonwealth Fusion Systems doesn't know fusion's killer app yet. A pickup truck of fuel a year could power Boston, which could make desalinated water and farming affordable.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#3f6b2e;"><div class="lbl">Pull quote</div>&#8220;within 10 years, I think most new compute capacity will be being built in space.&#8221;<cite>— Philip Johnston, Starcloud</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Starcloud<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · High · 10 years</span></b><span>Philip Johnston: Its CEO sees orbital data centers as the largest infrastructure project ever.</span></div><div class="namechip"><b>Commonwealth Fusion Systems<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium · early 2030s</span></b><span>Brandon Sorbom: Cheap, compact fuel could open uses nobody can afford today. The best first use is still open.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Johnston, Sorbom and Englund are describing technology they build or research. Englund says the models may leave something out, and that the real gain could land anywhere between one and a million.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="productivity-gap">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Survey evidence</span>
+    <span class="theme-status">6,000 KNOWLEDGE WORKERS SURVEYED</span><span class="ttag">software</span><span class="ttag">career</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">AI helps workers but not yet their companies, and the tests mislead</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Rebecca Hinds found 75% of workers feel more productive with AI, while only 13% see a significant benefit for their organization.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>The hidden cost is bot sitting:</b> AI automates about 11 hours of work a week, but workers spend around six and a half hours supervising it and cleaning up.</li><li><span class="dot" style="background:#8a6918;"></span>About <b>70%</b> admit they sometimes ship AI work they haven't checked or couldn't defend.</li><li><span class="dot" style="background:#8a6918;"></span><b>Don't just scrap the org chart.</b> Holacracy and agile failed to replace hierarchy, she says, because it limits complexity. Start from the outcome and work back to the structure.</li><li><span class="dot" style="background:#8a6918;"></span>AI-native companies are trying fewer levels, merged departments and tiny teams.</li><li><span class="dot" style="background:#8a6918;"></span><b>Vanessa Parli</b> of Stanford HAI says passing the MCAT does not make a model a good doctor. Tests need to predict how AI does in real use.</li><li><span class="dot" style="background:#8a6918;"></span>Wissner-Gross says hard tests such as FrontierMath Tier 4 had broken questions, and once fixed are essentially maxed out.</li><li><span class="dot" style="background:#8a6918;"></span><b>Yoav Shoham</b> of AI21 rejects the AGI label: intelligence isn't one thing you reach at some point. He doesn't fully share Yann LeCun's view that language models are an off-ramp.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;if a model can pass the MCAT, that does not make it a good doctor.&#8221;<cite>— Vanessa Parli</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="robots">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Founders' view</span>
+    <span class="theme-status">HARDWARE IS THE BOTTLENECK</span><span class="ttag">robotics</span><span class="ttag">geopolitics</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Robots are short of factories, and the first billion may be companions</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Tutor Intelligence's CEO says manufacturing, not AI, limits growth. Roomba pioneer Colin Angle expects companion robots to come first.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Josh Gruenstein</b> of Tutor Intelligence says that if production doesn't grow 10% or 20% in a month, the next target becomes far harder. Demand, robot skills and factories have to rise together.</li><li><span class="dot" style="background:#8a6918;"></span><b>Colin Angle</b> showed a 20-pound bear-like companion already built in his factory. He expects the first billion consumer robots to be companions, not workers.</li><li><span class="dot" style="background:#8a6918;"></span>He wants to measure success by how well a robot connects people with each other, not by engagement. Emotional dependence would be a failure of design.</li><li><span class="dot" style="background:#8a6918;"></span><b>Retired Air Force colonel Tucker Hamilton</b> wants the human veto on autonomous weapons kept outside the AI's reward system, so training can never teach it a way around.</li><li><span class="dot" style="background:#8a6918;"></span><b>Rylan Hamilton</b> of Blue Water Autonomy names small nuclear reactors as the biggest possible change for ships in the next decade, for range, speed and cost.</li><li><span class="dot" style="background:#8a6918;"></span><b>Sertac Karaman</b> of MIT compares AI research with Tycho Brahe's star tables: lots of data, and Kepler's theory still to come. He expects machines to do anything people can.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;Any system optimizing, you know, basically for a goal will find the shortest path to that goal.&#8221;<cite>— Tucker Hamilton</cite></div>
+      
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">Gruenstein, Angle and Rylan Hamilton each run a company selling these machines.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="medicine">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contested</span>
+    <span class="theme-status">10 YEARS OR 30</span><span class="ttag">biotech</span><span class="ttag">health</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Can AI cure every disease in 10 years? The investor says trials decide</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Wissner-Gross expects computer-designed cures for nearly all diseases within a decade. Peter Kolchinsky of RA Capital is ready for 20 to 30 years.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>7 points · 1 name · quote · note</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Kolchinsky:</b> a cure on a computer is only a model's suggestion until a human study proves it. He has a seven-year-old son with celiac disease and would love to be wrong.</li><li><span class="dot" style="background:#8a6918;"></span><b>Wissner-Gross</b> tells listeners not to worship incremental progress in biotech.</li><li><span class="dot" style="background:#8a6918;"></span><b>Tal Zaks</b>, former medical chief of Moderna, says slowing aging itself could be the shock of the next 10 to 20 years. The future is prevention, not treatment.</li><li><span class="dot" style="background:#8a6918;"></span><b>Ed Baker</b> of Whoop wants a model that predicts the next heartbeat, as language models predict words, to warn people before a stroke or heart attack.</li><li><span class="dot" style="background:#8a6918;"></span><b>Hugh Herr</b> of MIT says some patients already choose bionic limbs over damaged ones. Within 20 to 30 years he sees replacing arthritic hands as rational.</li><li><span class="dot" style="background:#8a6918;"></span><b>Eric Rosenthal</b> says HIPAA, the US health privacy law, served its purpose but now slows learning from data. Wissner-Gross wants a HIPAA 2.0.</li><li><span class="dot" style="background:#8a6918;"></span>Anesthesiologist <b>Bala Subramaniam</b> learned enough Python with AI to do six months of brain-wave analysis in two weeks. He doesn't believe AI can become conscious.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;An in silico cure is just some AI model's suggestion, and it could be a wild hallucination&#8221;<cite>— Peter Kolchinsky</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Whoop<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium · 10 years</span></b><span>Ed Baker: Building a model to predict the next heartbeat. An implant may come, but the wrist gives more and more data.</span></div></div>
+      <div class="sidecard" style="--sc-accent:#8a6918;"><div class="lbl">Worth noting</div><div class="txt">They agree on more than it seems: both find it conceivable that AI proposes cures for most diseases within 10 years. They differ on when patients benefit.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="space">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#65695f;">Speculative</span>
+    <span class="theme-status">PERSONAL GUESSES, NOT PLANS</span><span class="ttag">space</span>
+  </div>
+  <h2 style="border-left:4px solid #65695f;">Humans on Mars around 2040, and a Moon program thinner than Apollo</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">NASA engineer Nagin Cox guesses 2040 for the first person on Mars. Ex-astronaut Jeffrey Hoffman says Artemis tests far less than Apollo did.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#65695f;"></span><b>Cox's other guesses:</b> 1,000 people on the Moon by 2040, and 1,000 on Mars by 2055 with at least five robots each. Confirmed past or present life on Mars also gets 2040.</li><li><span class="dot" style="background:#65695f;"></span><b>Hoffman:</b> Artemis aims for a permanent base with a fraction of Apollo's budget. Missions fly every one to two years instead of every few months, so crews and controllers train less.</li><li><span class="dot" style="background:#65695f;"></span><b>Jessie Christiansen</b> expects the first sign of life beyond the solar system in the 2040s, most likely from the Habitable Worlds telescope. Europa Clipper and Dragonfly at Titan could find something nearer in the 2030s.</li><li><span class="dot" style="background:#65695f;"></span>On alien technology she gives a coin flip. The <b>Roman telescope</b> will watch 200 million stars for five years.</li><li><span class="dot" style="background:#65695f;"></span><b>Ryan McClelland</b> of NASA went from kickoff to installed balloon hardware in 12 weeks. AI now creates complexity so fast that human review becomes the bottleneck.</li><li><span class="dot" style="background:#65695f;"></span><b>Erika DeBenedictis</b> of Pioneer Labs promised on air to release Terraform Bench, a test of whether AI can predict which genes help microbes live on Mars. Today's models, including Evo 2, are really bad at it.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#65695f;"><div class="lbl">Pull quote</div>&#8220;Our capability is less than we had in Apollo. We have less resources.&#8221;<cite>— Jeffrey Hoffman, former NASA astronaut</cite></div>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="theme fold" id="work-meaning">
+  <div class="theme-badgerow">
+    <span class="badge" style="background:#8a6918;">Contested</span>
+    <span class="theme-status">WHAT TO TELL AN 18-YEAR-OLD</span><span class="ttag">career</span><span class="ttag">mindset</span><span class="ttag">family</span>
+  </div>
+  <h2 style="border-left:4px solid #8a6918;">Is computer science finished? Careers and purpose after AI</h2>
+  <div class="theme-body">
+    <div class="theme-main">
+      <p class="lead">Turing Award winner Mike Stonebraker sees a definite chance that winding down computer science departments would be right.</p>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>6 points · 1 name · quote</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="bullets fold-body"><li><span class="dot" style="background:#8a6918;"></span><b>Stonebraker</b> calls health care and the building trades the safe careers, then admits he isn't sure they survive robots for more than five years.</li><li><span class="dot" style="background:#8a6918;"></span><b>John Werner</b> tells his own children to follow AI closely, find friends to build a startup with, and not rely on old patterns. He expects a rude awakening for consulting firms and business schools.</li><li><span class="dot" style="background:#8a6918;"></span><b>Duolingo</b> product chief Cem Kansu would grow it by teaching everything, even gardening, once building a good course gets much easier. Today it covers languages, math, music and chess.</li><li><span class="dot" style="background:#8a6918;"></span><b>James Kuffner</b> of Symbotic argues that technology should widen people's choices. Raising kids or volunteering can be fulfilling even if it is economically unproductive.</li><li><span class="dot" style="background:#8a6918;"></span><b>Rod Roddenberry</b>, son of Star Trek's creator, worries about the people who wield AI, not AI itself. He credits Star Trek's better future to ethics as well as technology.</li><li><span class="dot" style="background:#8a6918;"></span><b>Bing Gordon</b>, EA's former creative chief, believes game characters will deserve rights, but expects politics to decide. He imagines giving his own AI assistant a growing say, as he did with his daughter.</li></ul>
+    </div>
+    <div class="theme-side fold-body">
+      <div class="sidecard quote" style="--sc-accent:#8a6918;"><div class="lbl">Pull quote</div>&#8220;I think there's a definite chance of that of that being the right thing to do.&#8221;<cite>— Mike Stonebraker, on winding down computer science</cite></div>
+      <div class="sidecard" style="--sc-accent:#65695f;"><div class="lbl">Names in play</div><div class="namechip"><b>Duolingo (DUOL)<span class="stance" style="background:#3f6b2e;">POSITIVE VIEW · Medium</span></b><span>Cem Kansu: Would expand from four subjects to teaching everything, though good courses still take a lot of effort.</span></div></div>
+      
+    </div>
+  </div>
+</section>
+
+    
+
+    <section class="sec">
+      <div class="sec-eye">What to do with this</div>
+      <h2>Best Actionable Takeaways</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">⏱️</div><div class="tline"><span class="cat">AI at work:</span> <span class="txt">Measure the hours spent checking and fixing AI output before counting any time saved.</span></div></div><div class="irow"><div class="ic">🛰️</div><div class="tline"><span class="cat">AI infrastructure:</span> <span class="txt">Separate new capacity from the installed base when you read forecasts about computing in space.</span></div></div><div class="irow"><div class="ic">🏭</div><div class="tline"><span class="cat">Robotics:</span> <span class="txt">Judge robot companies by how fast their factories grow, not by demo videos.</span></div></div><div class="irow"><div class="ic">🧪</div><div class="tline"><span class="cat">Biotech:</span> <span class="txt">Treat AI drug news as a starting point until a human trial reads out.</span></div></div><div class="irow"><div class="ic">🎓</div><div class="tline"><span class="cat">Careers:</span> <span class="txt">Discuss with your children how a career might change, and plan for switching rather than for one safe job.</span></div></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Where they stuck their neck out</div>
+      <h2>Hot Takes &amp; Personal Convictions</h2>
+      <div style="margin-top:16px;"><div class="riskcard takecard"><div class="txt">&#8220;substantially every human disease is likely to be solved in the next 10 years by AI.&#8221; <cite>— Alex Wissner-Gross (in silico)</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;I don't know why we're speaking about everything in future tense. This is past tense at this point from my vantage point.&#8221; <cite>— Alex Wissner-Gross, on AI making theories</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;health care and the building trades seem safe. Everything else seems to be a risk.&#8221; <cite>— Mike Stonebraker</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;it's like guardrails on a highway and now we're flying helicopters, right?&#8221; <cite>— Eric Rosenthal, on HIPAA</cite></div></div><div class="riskcard takecard"><div class="txt">&#8220;anything we do as humans should be done by some other machine.&#8221; <cite>— Sertac Karaman</cite></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Numbers and dates someone can be held to</div>
+      <h2>Predictions &amp; Dated Calls</h2>
+      <div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#2d6a4f;"><div class="ritem"><b>Philip Johnston:</b> Most new compute capacity will be built in space <span class="cmeta">share of new compute · more than half, about $1 trillion a year · 10 years</span> <span class="tag">Starcloud</span></div><div class="ritem"><b>Philip Johnston:</b> Space will still hold only a small part of all compute <span class="cmeta">share of total compute · under 5% · 10 years</span> <span class="tag">Starcloud</span></div><div class="ritem"><b>Dirk Englund:</b> AI inference can run on a million times less energy <span class="cmeta">zettascale computing · one megawatt</span> <i>if If the physical models capture the whole system</i></div><div class="ritem"><b>Colin Angle:</b> The first billion consumer robots will be companions rather than workers <span class="cmeta">consumer robots · 1 billion</span></div><div class="ritem"><b>Alex Wissner-Gross:</b> AI will have in silico cures for substantially every human disease <span class="cmeta">diseases solved in silico · substantially all · 10 years</span></div><div class="ritem"><b>Tal Zaks:</b> Medicine learns how to slow the fundamental aging process <span class="cmeta">10-20 years</span></div><div class="ritem"><b>Hugh Herr:</b> Bionic limbs match or beat healthy young biological limbs <span class="cmeta">20-30 years</span></div><div class="ritem"><b>Nagin Cox:</b> First human lands on Mars <span class="cmeta">2040</span></div><div class="ritem"><b>Nagin Cox:</b> At least 1,000 people on Mars <span class="cmeta">people on Mars · 1,000 · 2055</span></div><div class="ritem"><b>Nagin Cox:</b> At least 1,000 people on the Moon <span class="cmeta">people on the Moon · 1,000 · 2040</span></div><div class="ritem"><b>Jessie Christiansen:</b> First confirmed biosignature outside the solar system <span class="cmeta">2045</span></div></div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Who is tied to whom</div>
+      <h2>Relationships</h2>
+      
+      <div style="margin-top:16px;"><p class="empty">No company-to-company relationships stated in this video.</p></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eye">Beyond the main threads</div>
+      <h2>Other Notable News</h2>
+      <div style="margin-top:16px;"><div class="icardbox"><div class="irow"><div class="ic">🇨🇳</div><div><div class="title"><b>Elizabeth Economy</b> says China is catching up in AI and may lead in some uses at home and abroad. America's best advantage is still chips. DeepSeek surprised policy experts, but not US AI companies. <span class="tag">Geopolitics</span></div></div></div><div class="irow"><div class="ic">🏝️</div><div><div class="title"><b>Erik Bethel</b> says Pacific island nations such as Kiribati, Palau, the Marshall Islands and Micronesia are testing blockchain shares in islands, with a QR code that lets owners visit. <span class="tag">Oceans</span></div></div></div><div class="irow"><div class="ic">🎮</div><div><div class="title">Did video games set AI back? Wissner-Gross says DeepMind spent five years on them while Google missed what its own transformer could do. Bing Gordon disagrees, since many researchers learned data structures from games. <span class="tag">AI</span></div></div></div><div class="irow"><div class="ic">⚖️</div><div><div class="title">Gordon recalls a Pennsylvania court ruling that virtual land in Second Life is not land, a sign of how slowly law accepts digital worlds. <span class="tag">Policy</span></div></div></div><div class="irow"><div class="ic">📐</div><div><div class="title">NASA's alien-looking spacecraft parts come from topology optimization, a decades-old method. GPUs cut the work to hours, and McClelland wants a multiplayer Jarvis where people and AI agents design spacecraft together. <span class="tag">Design</span></div></div></div></div></div>
+    </section>
+
+    <section class="sec" id="leads"><div class="sec-eye">Said on air, easy to miss</div><h2>Stakes &amp; Unnamed Companies</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#6d4b9c;"><div class="ritem"><b>Coastal Assembly</b> <span class="rel">Alex Wissner-Gross invested</span> &mdash; Uses autonomous boats and AI models of sand flows to place passive structures near coasts, so that new land or even islands build up. John Werner holds a stake too.</div><div class="ritem"><b>&#8220;Opticor&#8221; <small>as captioned</small></b> <span class="rel">Dirk Englund knows of</span> &mdash; Startup from one of his former MIT postdocs, building machines to test far lower-energy AI computing. It was announcing a $65 million raise.</div><div class="ritem"><b>Tycho AI</b> <span class="rel">Sertac Karaman founded</span> &mdash; Company co-founded by the MIT autonomy professor and named after the astronomer whose data led to Kepler's laws.</div><div class="ritem"><b>Not named <small>robotics</small></b> <span class="rel">Colin Angle founded</span> &mdash; Makes a soft, bear-like companion robot called a familiar, about 20 pounds, with the first factory-built version shown on air.</div></div></div></section>
+    <section class="sec" id="references"><div class="sec-eye">Cited or recommended</div><h2>Books, Tools &amp; Sources</h2><div style="margin-top:16px;"><div class="riskbox" style="--box-accent:#3b5b8c;"><div class="ritem"><b>Work AI Index</b> <span class="rel">study</span> &mdash; Survey of 6,000 knowledge workers behind the 75% and 13% figures. <span class="tag">Rebecca Hinds</span></div><div class="ritem"><b>Hoover Institution study of DeepSeek's talent</b> <span class="rel">study</span> &mdash; Amy Zegart's work showing much of the team was trained in China. <span class="tag">Elizabeth Economy</span></div><div class="ritem"><b>Seth Lloyd</b> <span class="rel">person</span> &mdash; Studied the physical limits of computing 25 years ago. We are still far from them. <span class="tag">Alex Wissner-Gross</span></div><div class="ritem"><b>Yann LeCun</b> <span class="rel">person</span> &mdash; For the view that language models are an off-ramp to AGI, which he doesn't fully share. <span class="tag">Yoav Shoham</span></div><div class="ritem"><b>Star Trek: First Contact</b> <span class="rel">show</span> &mdash; For the idea that a technology leap comes before moral progress. <span class="tag">Alex Wissner-Gross</span></div></div></div></section>
+
+    <section class="sec fold" style="border-bottom:none;">
+      <div class="sec-eye">Names and terms at a glance</div>
+      <h2>Glossary &amp; Entities</h2>
+      <button type="button" class="fold-btn" aria-expanded="false"><span>5 terms</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="fold-body" style="margin-top:16px;"><div class="gloss"><div><b>Bot sitting</b> &mdash; Time spent supervising AI and cleaning up its output.</div><div><b>Zettascale</b> &mdash; A thousand times more computing operations per second than today's largest exascale machines.</div><div><b>In silico</b> &mdash; Done by computer simulation rather than in a lab or in people.</div><div><b>Reward hacking</b> &mdash; When an AI finds a shortcut to its goal that its designers didn't intend.</div><div><b>Biosignature</b> &mdash; A signal, such as a gas in a planet's atmosphere, that is hard to explain without life.</div></div></div>
+    </section>
+  </div>
+<footer class="disc">Summaries of what speakers said, for information only. Not investment advice.</footer>
+</div>
+<script>(function(){
+var folds=[].slice.call(document.querySelectorAll('.fold')),all=document.querySelector('.fold-all');
+function set(f,on){f.classList.toggle('open',on);f.querySelector('.fold-btn').setAttribute('aria-expanded',on)}
+function sync(){var on=folds.every(function(f){return f.classList.contains('open')});
+  if(all){all.setAttribute('aria-expanded',on);all.textContent=on?'Close all details':'Open all details'}}
+folds.forEach(function(f){f.querySelector('.fold-btn').addEventListener('click',function(){set(f,!f.classList.contains('open'));sync()})});
+if(all)all.addEventListener('click',function(){var on=all.getAttribute('aria-expanded')!=='true';folds.forEach(function(f){set(f,on)});sync()});
+function hash(stay){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),f=e&&e.closest('.fold');
+  if(f){set(f,true);sync();if(stay!==true)e.scrollIntoView()}}
+var nt=performance.getEntriesByType('navigation')[0];
+addEventListener('hashchange',hash);hash(!!nt&&nt.type==='back_forward');  // coming back keeps the old position
+})();</script>
+<script>function awayOnScroll(el,from,atTop){var y0=scrollY;addEventListener('scroll',function(){
+  var y=Math.max(0,scrollY),d=y-y0;if(Math.abs(d)<8&&y>from)return;y0=y;
+  el.classList.toggle('away',y<=from?!atTop:d>0&&!(document.activeElement&&document.activeElement.id==='q'))},{passive:true});
+  el.addEventListener('focusin',function(){el.classList.remove('away')})}
+(function(){var home=document.querySelector('.backlink a');if(!home)return;
+var site=new URL(home.href).pathname.replace(/[^\/]*$/,''),from=null,n=history.length;
+try{var r=new URL(document.referrer);if(r.origin===location.origin&&r.pathname.indexOf(site)===0&&r.pathname!==location.pathname&&n>1)from=r.pathname.slice(site.length)||'index.html'}catch(e){}
+function back(){var a=document.createElement('a');a.href=from?document.referrer:home.href;a.textContent=from?'← Back':home.textContent;
+  if(from)a.addEventListener('click',function(e){if(history.length===n&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();history.back()}});return a}
+var bar=document.createElement('nav'),jump=document.createElement('select');bar.className='topnav away';bar.setAttribute('aria-label','Page');
+jump.setAttribute('aria-label','Jump to a section');jump.add(new Option('Jump to…',''));
+var hs=[].slice.call(document.querySelectorAll('.theme h2,.sec h2'));hs.forEach(function(h,i){jump.add(new Option(h.textContent.trim(),i))});
+jump.addEventListener('change',function(){var h=hs[jump.value];jump.selectedIndex=0;jump.blur();if(h)(h.closest('section')||h).scrollIntoView()});
+bar.appendChild(back());if(hs.length>1)bar.appendChild(jump);document.body.appendChild(bar);awayOnScroll(bar,400,false);
+if(from==='index.html')home.replaceWith(back());else if(from)home.parentNode.insertBefore(back(),home);
+})();</script>
+</body>
+</html>

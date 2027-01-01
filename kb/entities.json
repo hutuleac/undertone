@@ -1175,7 +1175,7 @@
   "stand-together": {"name": "Stand Together", "ticker": null, "kind": "org", "aliases": []},
   "standard-chartered": {"name": "Standard Chartered", "ticker": null, "kind": "company", "aliases": []},
   "starbucks": {"name": "Starbucks", "ticker": "SBUX", "kind": "company", "aliases": ["starbucks (sbux)"]},
-  "starcloud": {"name": "StarCloud", "ticker": null, "kind": "company", "aliases": [], "heard": ["star cloud"]},
+  "starcloud": {"name": "StarCloud", "ticker": null, "kind": "company", "aliases": [], "heard": ["star cloud", "starlud"]},
   "starmine": {"name": "Starmine", "ticker": null, "kind": "product", "aliases": []},
   "starstone": {"name": "Starstone", "ticker": null, "kind": "company", "aliases": []},
   "state-street": {"name": "State Street", "ticker": "STT", "kind": "company", "aliases": ["state street (stt)"]},
