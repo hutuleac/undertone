@@ -184,6 +184,149 @@
    ]
   },
   {
+   "html": "imagination-in-action_2026-12-31_what-30-conversations-taught-us-about-the-future-conversations-in-action-new-year-special.html",
+   "title": "What 30 Conversations Taught Us About the Future | Conversations in Action | New Year Special",
+   "channel": "Imagination in Action",
+   "date": "2026-12-31",
+   "speakers": "John Werner, Alex Wissner-Gross, with clips of 29 guests including Philip Johnston, Dirk Englund, Rebecca Hinds, Peter Kolchinsky, Hugh Herr, Mike Stonebraker",
+   "thread_line": "6 threads · data centers in space and AI power needs · AI productivity at work · companion and factory robots · AI cures and bionic limbs · Moon, Mars and alien life · careers after AI",
+   "category": "market",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "biotech",
+    "career",
+    "energy",
+    "family",
+    "geopolitics",
+    "health",
+    "mindset",
+    "robotics",
+    "software",
+    "space"
+   ],
+   "entities": [
+    {
+     "key": "starcloud",
+     "ticker": null,
+     "display": "StarCloud",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": "10 years",
+     "color": "green"
+    },
+    {
+     "key": "commonwealth-fusion-systems",
+     "ticker": null,
+     "display": "Commonwealth Fusion Systems",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "early 2030s",
+     "color": "green"
+    },
+    {
+     "key": "whoop",
+     "ticker": null,
+     "display": "Whoop",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": "10 years",
+     "color": "green"
+    },
+    {
+     "key": "duolingo",
+     "ticker": "DUOL",
+     "display": "Duolingo",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "html": "informo_2026-12-31_marketing-god-40-years-of-marketing-in-40-minutes-seth-godin.html",
+   "title": "Marketing God: 40 Years of Marketing in 40 Minutes | Seth Godin",
+   "channel": "informo",
+   "date": "2026-12-31",
+   "speakers": "Seth Godin, host (informo)",
+   "thread_line": "5 threads · Seth Godin on making AI work for you · iPhone and Cybertruck as stories · Costco and Lululemon · being remarkable · the smallest viable audience",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "career",
+    "consumer",
+    "dev-workflow",
+    "mindset"
+   ],
+   "entities": [
+    {
+     "key": "tesla",
+     "ticker": "TSLA",
+     "display": "Tesla",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "apple",
+     "ticker": "AAPL",
+     "display": "Apple",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "costco",
+     "ticker": "COST",
+     "display": "Costco",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "lululemon",
+     "ticker": "LULU",
+     "display": "Lululemon",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "red"
+    },
+    {
+     "key": "amazon",
+     "ticker": "AMZN",
+     "display": "Amazon",
+     "stance": "NEGATIVE VIEW",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "html": "latent-space_2026-12-31_creating-luck-and-latent-space-ft-pragmaticengineer-and-2026-greatest-hits-year-in-review.html",
+   "title": "Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)",
+   "channel": "Latent Space",
+   "date": "2026-12-31",
+   "speakers": "Shawn Wang (swyx), Gergely Orosz",
+   "thread_line": "5 threads · how to create luck in a tech career · swyx's $40,000 bet on AI Engineer · Latent Space's top 2026 episodes · AI moving into science · scaling content without slop",
+   "category": "dev",
+   "region": "",
+   "tags": [
+    "ai-infra",
+    "biotech",
+    "career",
+    "dev-workflow",
+    "mindset",
+    "software"
+   ],
+   "entities": []
+  },
+  {
    "html": "lex-fridman_2026-12-31_ai-breaking-cryptography-encryption-security-hacking-spying-privacy-lex-fridman-podcast-508.html",
    "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
    "channel": "Lex Fridman",

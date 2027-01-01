@@ -1,0 +1,10059 @@
+1
+00:00:01,399 --> 00:00:06,038
+What a year it's been. Over the course
+
+2
+00:00:03,519 --> 00:00:08,318
+of 31 episodes of Conversations in
+
+3
+00:00:06,038 --> 00:00:10,079
+Action, [music] Alex Vistergross and I
+
+4
+00:00:08,319 --> 00:00:11,839
+have had the privilege of sitting down
+
+5
+00:00:10,079 --> 00:00:13,800
+with some extraordinary minds to explore
+
+6
+00:00:11,839 --> 00:00:16,899
+the ideas, technologies, [music]
+
+7
+00:00:13,800 --> 00:00:19,039
+and discoveries shaping our future.
+
+8
+00:00:16,899 --> 00:00:21,359
+We've challenged assumptions, explored
+
+9
+00:00:19,039 --> 00:00:24,238
+bold predictions, and asked some of the
+
+10
+00:00:21,359 --> 00:00:26,679
+biggest questions facing humanity. As we
+
+11
+00:00:24,239 --> 00:00:29,798
+close out 2026 [music] and look ahead to
+
+12
+00:00:26,679 --> 00:00:32,319
+2027, we wanted to revisit some of our
+
+13
+00:00:29,798 --> 00:00:35,118
+moments from these conversations.
+
+14
+00:00:32,319 --> 00:00:36,919
+Thank you to all of our guests and
+
+15
+00:00:35,118 --> 00:00:40,039
+everyone who [music] has been part of
+
+16
+00:00:36,918 --> 00:00:42,318
+this journey. Happy New Year and welcome
+
+17
+00:00:40,039 --> 00:00:44,560
+to a special edition of Conversations in
+
+18
+00:00:42,319 --> 00:00:44,560
+Action.
+
+19
+00:00:51,279 --> 00:00:54,799
+What do you think LLMs are missing, if
+
+20
+00:00:53,319 --> 00:00:57,359
+anything, to reach more general
+
+21
+00:00:54,798 --> 00:01:00,319
+intelligence? Some technology leaders
+
+22
+00:00:57,359 --> 00:01:01,918
+have said we will have AGI or maybe
+
+23
+00:01:00,319 --> 00:01:04,878
+we've already reached it.
+
+24
+00:01:01,918 --> 00:01:06,598
+What definition of AGI do you use and
+
+25
+00:01:04,878 --> 00:01:08,838
+what capabilities would a system need to
+
+26
+00:01:06,599 --> 00:01:11,879
+demonstrate before you would consider
+
+27
+00:01:08,838 --> 00:01:14,120
+that claim justified?
+
+28
+00:01:11,879 --> 00:01:16,919
+>> Okay. Uh well, first, thanks for having
+
+29
+00:01:14,120 --> 00:01:18,239
+me. Uh and I'll try to answer this
+
+30
+00:01:16,918 --> 00:01:20,238
+opening question which is actually a
+
+31
+00:01:18,239 --> 00:01:22,919
+non-trivial one. There was a couple
+
+32
+00:01:20,239 --> 00:01:26,120
+questions there. Um let's start with the
+
+33
+00:01:22,918 --> 00:01:28,598
+uh phrase AGI, uh which I just like
+
+34
+00:01:26,120 --> 00:01:30,439
+along with other uh terms that we tend
+
+35
+00:01:28,599 --> 00:01:34,000
+to use in AI a little have kind [gasps]
+
+36
+00:01:30,439 --> 00:01:35,459
+of haphazardly ill-defined and it comes
+
+37
+00:01:34,000 --> 00:01:37,739
+back to bite us.
+
+38
+00:01:35,459 --> 00:01:41,819
+And so I don't think intelligence is one
+
+39
+00:01:37,739 --> 00:01:43,900
+thing and uh I don't think you sort of
+
+40
+00:01:41,819 --> 00:01:45,456
+continue along a scale and at some point
+
+41
+00:01:43,900 --> 00:01:49,099
+you reach AGI.
+
+42
+00:01:45,456 --> 00:01:50,739
+[gasps] Um and so I'm I with respect, I
+
+43
+00:01:49,099 --> 00:01:52,459
+think I'll actually demur on that
+
+44
+00:01:50,739 --> 00:01:54,939
+specific question, what will take to
+
+45
+00:01:52,459 --> 00:01:57,139
+reach AGI. But I think the question
+
+46
+00:01:54,939 --> 00:01:59,179
+still stands of
+
+47
+00:01:57,138 --> 00:02:03,491
+looking at today's technology writ
+
+48
+00:01:59,180 --> 00:02:06,212
+large, uh we on the right path or uh or
+
+49
+00:02:03,492 --> 00:02:08,292
+something fundamental missing? So as as
+
+50
+00:02:06,212 --> 00:02:11,252
+you all know, some people have argued
+
+51
+00:02:08,292 --> 00:02:14,092
+that, you know, I think Yann LeCun
+
+52
+00:02:11,252 --> 00:02:15,391
+saying that LLMs are the off ramp to
+
+53
+00:02:14,092 --> 00:02:19,252
+AGI.
+
+54
+00:02:15,391 --> 00:02:22,790
+Um uh and so I don't agree with him
+
+55
+00:02:19,252 --> 00:02:24,052
+quite quite quite on that, but um um
+
+56
+00:02:22,790 --> 00:02:25,311
+[gasps]
+
+57
+00:02:24,051 --> 00:02:27,271
+so
+
+58
+00:02:25,312 --> 00:02:32,112
+so so there's no question that language
+
+59
+00:02:27,271 --> 00:02:38,271
+models took us by surprise. Um and um
+
+60
+00:02:32,111 --> 00:02:41,271
+um I think the fact that so this this um
+
+61
+00:02:38,271 --> 00:02:43,671
+this cartoon that I remember seeing and
+
+62
+00:02:41,271 --> 00:02:46,711
+I can't find it anywhere, but we saw
+
+63
+00:02:43,671 --> 00:02:48,591
+these slaves toiling away in a pit, uh
+
+64
+00:02:46,711 --> 00:02:50,151
+picking these huge boulders and the
+
+65
+00:02:48,592 --> 00:02:52,672
+master standing on top of them with
+
+66
+00:02:50,151 --> 00:02:55,431
+whips, but the masters are robots and
+
+67
+00:02:52,671 --> 00:02:57,551
+the one slave saying to another, and to
+
+68
+00:02:55,431 --> 00:03:00,871
+think it all started with auto complete.
+
+69
+00:02:57,551 --> 00:03:02,711
+Uh and um and so it is surprising that
+
+70
+00:03:00,872 --> 00:03:07,552
+this auto complete on steroid does all
+
+71
+00:03:02,711 --> 00:03:12,311
+it does. Um and I'm conversely surprised
+
+72
+00:03:07,551 --> 00:03:14,591
+and uh frankly don't understand a lot of
+
+73
+00:03:12,312 --> 00:03:15,432
+the functionality that these systems
+
+74
+00:03:14,592 --> 00:03:18,392
+exhibit.
+
+75
+00:03:15,431 --> 00:03:21,151
+The system today are no longer just uh
+
+76
+00:03:18,391 --> 00:03:24,271
+language models. Um they have their
+
+77
+00:03:21,151 --> 00:03:26,031
+whole systems. Um people speak about
+
+78
+00:03:24,271 --> 00:03:29,031
+harnesses and other little defined term,
+
+79
+00:03:26,032 --> 00:03:30,872
+but um you have this LLMs that doing
+
+80
+00:03:29,032 --> 00:03:33,072
+amazing stuff and around it you have
+
+81
+00:03:30,872 --> 00:03:34,752
+tools and you have code and you have all
+
+82
+00:03:33,072 --> 00:03:36,012
+kinds of stuff that I'm sure we can
+
+83
+00:03:34,752 --> 00:03:38,812
+speak about.
+
+84
+00:03:36,012 --> 00:03:40,692
+Uh [gasps] but they're amazing. Yeah. Do
+
+85
+00:03:38,812 --> 00:03:43,212
+we need to just do more of the same?
+
+86
+00:03:40,692 --> 00:03:45,532
+>> There has been recent set of
+
+87
+00:03:43,211 --> 00:03:46,931
+revelations, including in connection
+
+88
+00:03:45,532 --> 00:03:49,492
+with one of my favorite, at least
+
+89
+00:03:46,931 --> 00:03:52,531
+historic benchmarks, uh, which is from
+
+90
+00:03:49,491 --> 00:03:54,371
+Epic Frontier Math Tier four that the
+
+91
+00:03:52,532 --> 00:03:56,332
+benchmarks themselves are broken, and
+
+92
+00:03:54,372 --> 00:03:58,172
+that if you fix the benchmarks, it turns
+
+93
+00:03:56,331 --> 00:04:00,211
+out that they're all essentially
+
+94
+00:03:58,171 --> 00:04:04,213
+saturated at this point by the frontier
+
+95
+00:04:00,211 --> 00:04:06,334
+models and. the the wave of
+
+96
+00:04:04,213 --> 00:04:08,493
+shock and awe, if you will, spreading
+
+97
+00:04:06,334 --> 00:04:10,493
+from Frontier Math to your Four, now
+
+98
+00:04:08,493 --> 00:04:12,734
+version two, to other benchmarks,
+
+99
+00:04:10,493 --> 00:04:14,933
+discovering that actually the reason
+
+100
+00:04:12,734 --> 00:04:17,734
+that all of these otherwise quite
+
+101
+00:04:14,933 --> 00:04:19,653
+challenging benchmarks aren't at 100% is
+
+102
+00:04:17,733 --> 00:04:21,613
+because the definitions were wrong and
+
+103
+00:04:19,653 --> 00:04:23,533
+the benchmarks were broken.
+
+104
+00:04:21,613 --> 00:04:25,613
+How do you deal with that? Are you at
+
+105
+00:04:23,533 --> 00:04:28,093
+all concerned, maybe more specific
+
+106
+00:04:25,613 --> 00:04:30,453
+question, that the benchmarks, maybe
+
+107
+00:04:28,093 --> 00:04:33,173
+you're ensembling them, the benchmarks
+
+108
+00:04:30,454 --> 00:04:35,533
+themselves are unintentionally
+
+109
+00:04:33,173 --> 00:04:37,053
+sandbagging all the performance, and at
+
+110
+00:04:35,533 --> 00:04:38,394
+this point, the benchmarks themselves
+
+111
+00:04:37,053 --> 00:04:41,993
+are cooked.
+
+112
+00:04:38,394 --> 00:04:45,314
+>> Yes, so exactly. We know that there are
+
+113
+00:04:41,994 --> 00:04:48,874
+many flaws in these benchmarks. Um they
+
+114
+00:04:45,314 --> 00:04:51,754
+were developed uh when AI was still
+
+115
+00:04:48,874 --> 00:04:55,114
+being researched in labs. ImageNet was
+
+116
+00:04:51,754 --> 00:04:58,554
+developed in 2012 to figure out how well
+
+117
+00:04:55,113 --> 00:05:00,393
+AI systems can identify images. Um the
+
+118
+00:04:58,553 --> 00:05:02,433
+benefit of benchmarks is it creates a
+
+119
+00:05:00,394 --> 00:05:05,114
+goal for research to go in.
+
+120
+00:05:02,434 --> 00:05:07,154
+Um and so they have historically been
+
+121
+00:05:05,113 --> 00:05:10,953
+able to push research forward in certain
+
+122
+00:05:07,153 --> 00:05:13,593
+directions. Um that said, the AI models
+
+123
+00:05:10,954 --> 00:05:14,593
+are now out of research labs and in the
+
+124
+00:05:13,593 --> 00:05:17,233
+real world.
+
+125
+00:05:14,593 --> 00:05:19,233
+Um and we do it it's a call to action.
+
+126
+00:05:17,233 --> 00:05:21,713
+We need to figure out a better way to
+
+127
+00:05:19,233 --> 00:05:24,433
+really evaluate how these models perform
+
+128
+00:05:21,713 --> 00:05:25,834
+and how we maybe benchmarking isn't
+
+129
+00:05:24,434 --> 00:05:28,554
+right, but at the very least, how we
+
+130
+00:05:25,834 --> 00:05:30,194
+define these benchmarks. Um and and
+
+131
+00:05:28,553 --> 00:05:31,953
+there are researchers that I'm working
+
+132
+00:05:30,194 --> 00:05:35,473
+with at Stanford thinking about this.
+
+133
+00:05:31,954 --> 00:05:37,754
+How do we how do we develop um a science
+
+134
+00:05:35,473 --> 00:05:40,634
+of measurement um that can actually
+
+135
+00:05:37,754 --> 00:05:42,394
+predict how well these systems uh
+
+136
+00:05:40,634 --> 00:05:45,234
+perform when they're deployed in real
+
+137
+00:05:42,394 --> 00:05:47,593
+world scenarios? Because right now, if a
+
+138
+00:05:45,233 --> 00:05:49,513
+if a model can pass the MCAT, that does
+
+139
+00:05:47,593 --> 00:05:51,394
+not make it a good doctor. And so is
+
+140
+00:05:49,514 --> 00:05:54,913
+that really the right benchmark?
+
+141
+00:05:51,394 --> 00:05:56,793
+>> So argue, maybe there are several pieces
+
+142
+00:05:54,913 --> 00:05:57,913
+of one very large elephant in the the
+
+143
+00:05:56,793 --> 00:05:58,553
+room. Historically
+
+144
+00:05:57,913 --> 00:05:59,834
+>> An elephants.
+
+145
+00:05:58,553 --> 00:06:02,033
+>> There are a lot of it's a it's a very
+
+146
+00:05:59,834 --> 00:06:06,735
+big room with maybe one very big
+
+147
+00:06:02,033 --> 00:06:10,175
+elephant. The the challenge is is an
+
+148
+00:06:06,735 --> 00:06:13,014
+enormous cottage industry of evaluators
+
+149
+00:06:10,175 --> 00:06:15,375
+of benchmarkers on the one hand. On the
+
+150
+00:06:13,014 --> 00:06:17,814
+other hand, things are moving so quickly
+
+151
+00:06:15,375 --> 00:06:20,175
+now, an annual report, I I think is sort
+
+152
+00:06:17,814 --> 00:06:24,014
+of it's hopeless to keep up even if the
+
+153
+00:06:20,175 --> 00:06:26,055
+goal is to put maybe an imprimatur of
+
+154
+00:06:24,014 --> 00:06:28,574
+Stanford or or some other trusted
+
+155
+00:06:26,055 --> 00:06:31,454
+institution on it. Do you think video
+
+156
+00:06:28,574 --> 00:06:33,574
+games set AI research back by at least
+
+157
+00:06:31,454 --> 00:06:36,094
+five years?
+
+158
+00:06:33,574 --> 00:06:37,814
+>> No, cuz I think most of most of the
+
+159
+00:06:36,095 --> 00:06:39,615
+leading research played video games when
+
+160
+00:06:37,814 --> 00:06:41,055
+they were 11 and learned about data
+
+161
+00:06:39,615 --> 00:06:43,894
+structures.
+
+162
+00:06:41,055 --> 00:06:47,814
+Um, you know, um many of them didn't
+
+163
+00:06:43,894 --> 00:06:50,254
+stick with it. So the um the the the
+
+164
+00:06:47,814 --> 00:06:54,055
+nice thing about video games is it's
+
+165
+00:06:50,254 --> 00:06:57,534
+play with um um with constraints and
+
+166
+00:06:54,055 --> 00:07:01,855
+falsifiable success uh success
+
+167
+00:06:57,535 --> 00:07:04,335
+measurements. Games are constrained play
+
+168
+00:07:01,855 --> 00:07:07,735
+and there there are outcomes and
+
+169
+00:07:04,334 --> 00:07:10,974
+basically uh in games, the the best ones
+
+170
+00:07:07,735 --> 00:07:12,535
+when they have nested outcomes uh
+
+171
+00:07:10,975 --> 00:07:14,455
+because we find in games the most
+
+172
+00:07:12,535 --> 00:07:16,075
+motivating moment is when you're 90% of
+
+173
+00:07:14,454 --> 00:07:20,995
+the way to something.
+
+174
+00:07:16,074 --> 00:07:23,314
+So let's see. So the um language
+
+175
+00:07:20,995 --> 00:07:27,115
+Well, in games in games in general,
+
+176
+00:07:23,314 --> 00:07:29,154
+there's not um there's not a data set to
+
+177
+00:07:27,115 --> 00:07:31,514
+train on some of the most important most
+
+178
+00:07:29,154 --> 00:07:34,394
+important part of games, which is uh the
+
+179
+00:07:31,514 --> 00:07:36,435
+user reaction and uh the system design,
+
+180
+00:07:34,394 --> 00:07:38,954
+the underlying math.
+
+181
+00:07:36,435 --> 00:07:41,995
+And so nobody nobody's even tried to
+
+182
+00:07:38,954 --> 00:07:44,555
+train on the the underlying math uh
+
+183
+00:07:41,995 --> 00:07:46,555
+instead of of designing the game.
+
+184
+00:07:44,555 --> 00:07:48,834
+Instead, you know, I the first
+
+185
+00:07:46,555 --> 00:07:50,194
+successful consumer chess game back in
+
+186
+00:07:48,834 --> 00:07:54,794
+the 80s.
+
+187
+00:07:50,194 --> 00:07:58,355
+And that's all um um you know, scoring
+
+188
+00:07:54,795 --> 00:08:00,555
+each move and using compute to go 100
+
+189
+00:07:58,355 --> 00:08:03,615
+100 steps ahead in a way that humans
+
+190
+00:08:00,555 --> 00:08:05,215
+couldn't do. So you know, now the
+
+191
+00:08:03,615 --> 00:08:06,574
+question is how are Transformers
+
+192
+00:08:05,214 --> 00:08:09,296
+different than that? And I think
+
+193
+00:08:06,574 --> 00:08:12,896
+Transformers just uh created a whole new
+
+194
+00:08:09,297 --> 00:08:15,377
+kind of uh vector math about the
+
+195
+00:08:12,896 --> 00:08:18,776
+relationship between items, and it seems
+
+196
+00:08:15,377 --> 00:08:20,857
+to work better better for um uh for
+
+197
+00:08:18,776 --> 00:08:22,976
+language than for pictures, and better
+
+198
+00:08:20,857 --> 00:08:24,177
+for pictures than for game moves.
+
+199
+00:08:22,976 --> 00:08:26,816
+>> I'll I'll I'll try asking the same
+
+200
+00:08:24,177 --> 00:08:29,016
+question slightly differently. So, um,
+
+201
+00:08:26,817 --> 00:08:30,776
+so Google, when they decided to acquire
+
+202
+00:08:29,016 --> 00:08:33,655
+DeepMind, I I remember at the time they
+
+203
+00:08:30,776 --> 00:08:35,136
+were particularly excited by internal
+
+204
+00:08:33,655 --> 00:08:37,655
+(they were eventually released, but
+
+205
+00:08:35,136 --> 00:08:39,215
+internal) results at then DeepMind for
+
+206
+00:08:37,655 --> 00:08:41,576
+the Arcade Learning Environment, the
+
+207
+00:08:39,216 --> 00:08:43,177
+ALE, which is this you I'm, I'm sure
+
+208
+00:08:41,576 --> 00:08:46,096
+you're familiar, this it was this
+
+209
+00:08:43,177 --> 00:08:48,017
+compilation of dozens of different Atari
+
+210
+00:08:46,096 --> 00:08:50,537
+games that had all, for the first time,
+
+211
+00:08:48,017 --> 00:08:53,417
+been collected in in one location, in
+
+212
+00:08:50,537 --> 00:08:55,377
+one repository, as a way to test and
+
+213
+00:08:53,417 --> 00:08:57,096
+evaluate and train reinforcement
+
+214
+00:08:55,376 --> 00:08:58,936
+learners. That was very exciting at the
+
+215
+00:08:57,096 --> 00:09:01,057
+time. I remember Larry in particular was
+
+216
+00:08:58,937 --> 00:09:03,496
+very excited about the arcade learning
+
+217
+00:09:01,057 --> 00:09:05,897
+environment and that DeepMind via DQN
+
+218
+00:09:03,496 --> 00:09:07,817
+and other similar algorithms was for the
+
+219
+00:09:05,897 --> 00:09:09,017
+first time making progress on solving
+
+220
+00:09:07,817 --> 00:09:12,017
+video games.
+
+221
+00:09:09,017 --> 00:09:15,057
+But fast forward, DeepMind spent five
+
+222
+00:09:12,017 --> 00:09:18,417
+plus years cracking a succession of
+
+223
+00:09:15,057 --> 00:09:20,697
+Atari games, board games, yeah,
+
+224
+00:09:18,417 --> 00:09:25,096
+real-time strategy games, a variety of
+
+225
+00:09:20,697 --> 00:09:27,336
+other video games; and yet, even though
+
+226
+00:09:25,096 --> 00:09:31,616
+the transformer itself in 2017 was
+
+227
+00:09:27,336 --> 00:09:33,896
+invented at Google, Google flubbed AGI.
+
+228
+00:09:31,616 --> 00:09:35,656
+And instead, arguably, you know, with
+
+229
+00:09:33,897 --> 00:09:38,897
+the benefit of hindsight, they were
+
+230
+00:09:35,657 --> 00:09:40,456
+fixated on these environments with to to
+
+231
+00:09:38,897 --> 00:09:43,657
+your point about video games offering
+
+232
+00:09:40,456 --> 00:09:45,976
+scoring and rewards offering artificial,
+
+233
+00:09:43,657 --> 00:09:48,597
+narrow rewards that turned out not to be
+
+234
+00:09:45,976 --> 00:09:49,677
+a great way to train AGI. And I would I
+
+235
+00:09:48,596 --> 00:09:51,996
+would argue with the benefit of
+
+236
+00:09:49,677 --> 00:09:54,076
+hindsight, we got AGI not from video
+
+237
+00:09:51,996 --> 00:09:55,676
+games, but from again self-supervised
+
+238
+00:09:54,076 --> 00:09:56,876
+learning off of the real world and
+
+239
+00:09:55,677 --> 00:09:58,037
+general human knowledge.
+
+240
+00:09:56,876 --> 00:10:01,556
+>> Yeah, a polynomial can make a big
+
+241
+00:09:58,037 --> 00:10:06,157
+difference. So in the case of uh the um
+
+242
+00:10:01,557 --> 00:10:08,836
+energy needed to uh you know, power uh
+
+243
+00:10:06,157 --> 00:10:11,218
+data centers, uh it it's now reaching
+
+244
+00:10:08,836 --> 00:10:14,418
+the scale multiple of multiple coming
+
+245
+00:10:11,217 --> 00:10:17,017
+online uh every uh every year uh large
+
+246
+00:10:14,418 --> 00:10:18,418
+matrices metropolitan kind of cities. Um
+
+247
+00:10:17,018 --> 00:10:19,817
+what if the energy consumption of that
+
+248
+00:10:18,418 --> 00:10:21,097
+same map, the same thing that we're
+
+249
+00:10:19,817 --> 00:10:23,258
+building these data centers for, could
+
+250
+00:10:21,097 --> 00:10:25,057
+be reduced by a million fold? And that's
+
+251
+00:10:23,258 --> 00:10:26,177
+what the physics and the math tell us,
+
+252
+00:10:25,057 --> 00:10:28,498
+right? So that's why I'm saying like
+
+253
+00:10:26,177 --> 00:10:30,177
+earlier, I believe in the physics and
+
+254
+00:10:28,498 --> 00:10:32,018
+math and so far the physics and math
+
+255
+00:10:30,177 --> 00:10:34,217
+tell us that this is possible. Now we
+
+256
+00:10:32,018 --> 00:10:37,418
+might be wrong. Our models might be not
+
+257
+00:10:34,217 --> 00:10:39,737
+able to include enough of the full
+
+258
+00:10:37,418 --> 00:10:41,018
+end-to-end system to get that number
+
+259
+00:10:39,738 --> 00:10:42,938
+right. But we're we're working on it and
+
+260
+00:10:41,018 --> 00:10:44,538
+we we, you know, we we publish work in
+
+261
+00:10:42,937 --> 00:10:46,577
+their startup companies. One of them
+
+262
+00:10:44,538 --> 00:10:49,577
+actually is announcing a $65 million
+
+263
+00:10:46,577 --> 00:10:51,077
+raise Opticor just today uh from one of
+
+264
+00:10:49,577 --> 00:10:52,637
+my former postdocs.
+
+265
+00:10:51,077 --> 00:10:54,757
+Um so we're building machines to put
+
+266
+00:10:52,638 --> 00:10:56,798
+this thesis to the test. But the thesis
+
+267
+00:10:54,758 --> 00:10:58,317
+is, and this really is like I think I
+
+268
+00:10:56,798 --> 00:11:00,918
+want to just emphasize this. The point
+
+269
+00:10:58,317 --> 00:11:03,597
+is that you could do, here's the right
+
+270
+00:11:00,918 --> 00:11:05,498
+way to put it, zetta scale compute at
+
+271
+00:11:03,597 --> 00:11:07,597
+megawatt power.
+
+272
+00:11:05,498 --> 00:11:09,557
+So the biggest computer made today are
+
+273
+00:11:07,597 --> 00:11:12,317
+sort of exoscale.
+
+274
+00:11:09,557 --> 00:11:15,557
+A zetta scale compute 10 to the 21
+
+275
+00:11:12,317 --> 00:11:19,158
+operations per second at a megawatt. So
+
+276
+00:11:15,557 --> 00:11:22,516
+that's a million times lower energy than
+
+277
+00:11:19,158 --> 00:11:24,278
+today's computers for inference mapping.
+
+278
+00:11:22,517 --> 00:11:25,638
+[gasps] That's what I'm claiming. Right?
+
+279
+00:11:24,278 --> 00:11:27,317
+And that's what the physics says. And I
+
+280
+00:11:25,638 --> 00:11:29,638
+like I said, I believe in the you know,
+
+281
+00:11:27,317 --> 00:11:31,477
+we we have to improve our models and try
+
+282
+00:11:29,638 --> 00:11:33,838
+to see where it is in the in between
+
+283
+00:11:31,477 --> 00:11:37,377
+like one and uh one million or maybe
+
+284
+00:11:33,837 --> 00:11:39,857
+it's worse. Right? Um and uh so
+
+285
+00:11:37,378 --> 00:11:41,858
+so I I believe that in the end the
+
+286
+00:11:39,857 --> 00:11:45,817
+physics and math will always be proven
+
+287
+00:11:41,857 --> 00:11:48,257
+uh right. It might take a long time, but
+
+288
+00:11:45,817 --> 00:11:50,977
+eventually that will be the case. So
+
+289
+00:11:48,258 --> 00:11:53,018
+either we're dead wrong, but I I'm sure
+
+290
+00:11:50,977 --> 00:11:55,737
+we're not, or [gasps] you can build
+
+291
+00:11:53,018 --> 00:11:58,697
+machines that what you would have
+
+292
+00:11:55,738 --> 00:11:59,338
+characterized as are not based on CMOS.
+
+293
+00:11:58,697 --> 00:12:01,337
+And that are
+
+294
+00:11:59,337 --> 00:12:03,817
+>> Yeah, I I I think it's it's pretty
+
+295
+00:12:01,337 --> 00:12:05,778
+obvious and I I I know uh
+
+296
+00:12:03,817 --> 00:12:07,857
+colleague/former colleague Seth Lloyd
+
+297
+00:12:05,778 --> 00:12:09,577
+studied this ad nauseam about a quarter
+
+298
+00:12:07,857 --> 00:12:11,642
+of a century ago, the physical limits of
+
+299
+00:12:09,577 --> 00:12:13,458
+computing, that we're really far right
+
+300
+00:12:11,643 --> 00:12:14,099
+[gasps] now from the physical limits
+
+301
+00:12:13,458 --> 00:12:16,778
+computing.
+
+302
+00:12:14,099 --> 00:12:18,339
+>> Can you share some of the findings and
+
+303
+00:12:16,778 --> 00:12:19,979
+and and maybe explain what's
+
+304
+00:12:18,339 --> 00:12:22,659
+counterintuitive
+
+305
+00:12:19,979 --> 00:12:25,299
+um and and what you think these findings
+
+306
+00:12:22,658 --> 00:12:27,499
+say about the future?
+
+307
+00:12:25,298 --> 00:12:30,338
+>> So essentially what we're seeing is
+
+308
+00:12:27,499 --> 00:12:32,739
+individuals are getting gains from this
+
+309
+00:12:30,339 --> 00:12:35,459
+technology. Uh we earlier this summer
+
+310
+00:12:32,739 --> 00:12:37,699
+published our first work AI index based
+
+311
+00:12:35,458 --> 00:12:41,298
+on a survey of 6,000 knowledge workers
+
+312
+00:12:37,698 --> 00:12:42,738
+across the globe and about 75% say
+
+313
+00:12:41,298 --> 00:12:44,478
+individually they're more productive
+
+314
+00:12:42,739 --> 00:12:46,759
+with this technology. On average,
+
+315
+00:12:44,479 --> 00:12:49,959
+they're automating about 11 hours of
+
+316
+00:12:46,759 --> 00:12:52,438
+work per week. The problem comes when we
+
+317
+00:12:49,958 --> 00:12:55,238
+zoom out at the organizational level and
+
+318
+00:12:52,438 --> 00:12:57,598
+just 13% of those same individuals say
+
+319
+00:12:55,239 --> 00:13:00,239
+their organizations have experienced
+
+320
+00:12:57,599 --> 00:13:01,639
+significant benefit from the technology.
+
+321
+00:13:00,239 --> 00:13:04,199
+So this is something we've seen in
+
+322
+00:13:01,639 --> 00:13:07,839
+headlines for for years now, right? This
+
+323
+00:13:04,198 --> 00:13:10,519
+gap between massive AI investments,
+
+324
+00:13:07,839 --> 00:13:13,199
+ambitions, and disappointing results.
+
+325
+00:13:10,519 --> 00:13:15,558
+The key question we we're we're keen to
+
+326
+00:13:13,198 --> 00:13:17,678
+to understand is, okay, why do we see
+
+327
+00:13:15,558 --> 00:13:19,678
+this gap? Why is it so big? And how do
+
+328
+00:13:17,678 --> 00:13:22,678
+we go about closing it? And one of the
+
+329
+00:13:19,678 --> 00:13:26,238
+things we saw quite starkly in our work
+
+330
+00:13:22,678 --> 00:13:28,519
+AI index is there is a massive hidden
+
+331
+00:13:26,239 --> 00:13:31,339
+human labor cost associated with this
+
+332
+00:13:28,519 --> 00:13:33,219
+technology. Uh we call it bot sitting
+
+333
+00:13:31,339 --> 00:13:35,179
+and workers are telling us that they're
+
+334
+00:13:33,219 --> 00:13:37,539
+spending about six and a half hours
+
+335
+00:13:35,178 --> 00:13:39,899
+every week bot sitting the technology.
+
+336
+00:13:37,538 --> 00:13:42,019
+So supervising it, cleaning up after the
+
+337
+00:13:39,899 --> 00:13:44,739
+output, toggling back and forth between
+
+338
+00:13:42,019 --> 00:13:46,418
+tools. It's exhausting. It quickly leads
+
+339
+00:13:44,739 --> 00:13:48,298
+to what we call bot right?
+
+340
+00:13:46,418 --> 00:13:51,139
+Because workers are so exhausted, the
+
+341
+00:13:48,298 --> 00:13:53,259
+organization isn't valuing this work,
+
+342
+00:13:51,139 --> 00:13:55,818
+they're not accounting for it.
+
+343
+00:13:53,259 --> 00:13:58,379
+Workers start to cut corners and so we
+
+344
+00:13:55,818 --> 00:14:01,338
+see about 70% of of knowledge workers
+
+345
+00:13:58,379 --> 00:14:03,938
+say they sometimes ship AI content that
+
+346
+00:14:01,339 --> 00:14:07,579
+they haven't checked, couldn't defend if
+
+347
+00:14:03,938 --> 00:14:10,538
+asked, right? It becomes a very uh
+
+348
+00:14:07,578 --> 00:14:13,698
+pervasive, perverse incentive system
+
+349
+00:14:10,538 --> 00:14:15,900
+where employees are incentivized to
+
+350
+00:14:13,698 --> 00:14:18,940
+continue to use this technology to do
+
+351
+00:14:15,900 --> 00:14:20,660
+more work faster for many reasons. And
+
+352
+00:14:18,941 --> 00:14:23,100
+we're not, again, thinking about that
+
+353
+00:14:20,660 --> 00:14:25,260
+team system level in a way where, if we
+
+354
+00:14:23,100 --> 00:14:28,181
+step back, we realize so much of this is
+
+355
+00:14:25,260 --> 00:14:29,940
+a hamster wheel of pressure to increase
+
+356
+00:14:28,181 --> 00:14:32,781
+individual productivity in a way that
+
+357
+00:14:29,941 --> 00:14:34,941
+leads to this swap and more cleanup work
+
+358
+00:14:32,780 --> 00:14:36,780
+in a way that is counterbalancing the
+
+359
+00:14:34,941 --> 00:14:38,301
+the benefits.
+
+360
+00:14:36,780 --> 00:14:40,860
+>> So there are a lot of tech companies
+
+361
+00:14:38,301 --> 00:14:44,061
+that are not AI native. They were around
+
+362
+00:14:40,860 --> 00:14:47,061
+before AI became a thing. Uh if you
+
+363
+00:14:44,061 --> 00:14:49,541
+could um uh advise companies that are
+
+364
+00:14:47,061 --> 00:14:53,061
+starting now how to organize from the
+
+365
+00:14:49,541 --> 00:14:54,281
+ground up to be AI native, uh what do
+
+366
+00:14:53,061 --> 00:14:57,120
+you think they should look like? What
+
+367
+00:14:54,280 --> 00:14:58,960
+what advice would you give them?
+
+368
+00:14:57,120 --> 00:15:01,480
+>> So we're we're seeing a a few different
+
+369
+00:14:58,961 --> 00:15:04,201
+things when it comes to to org design.
+
+370
+00:15:01,480 --> 00:15:07,600
+We're certainly seeing a pressure
+
+371
+00:15:04,201 --> 00:15:08,841
+testing of the org chart fundamentally.
+
+372
+00:15:07,600 --> 00:15:10,520
+You know, when we think about org
+
+373
+00:15:08,841 --> 00:15:13,561
+design, and this is where I do lean
+
+374
+00:15:10,520 --> 00:15:16,640
+quite heavily on my academic background,
+
+375
+00:15:13,561 --> 00:15:19,360
+we've seen time and time again different
+
+376
+00:15:16,640 --> 00:15:21,040
+attempts to dismantle hierarchy, right?
+
+377
+00:15:19,360 --> 00:15:23,760
+Dismantle the org chart. We've seen
+
+378
+00:15:21,041 --> 00:15:26,161
+holacracy, we've seen agile movements.
+
+379
+00:15:23,760 --> 00:15:28,040
+Those have failed time and time again
+
+380
+00:15:26,160 --> 00:15:30,120
+because hierarchy serves a very
+
+381
+00:15:28,041 --> 00:15:32,801
+important purpose in our organizations.
+
+382
+00:15:30,120 --> 00:15:36,920
+Essentially [gasps] organizational
+
+383
+00:15:32,801 --> 00:15:38,841
+charts are helpful in minimizing
+
+384
+00:15:36,921 --> 00:15:40,561
+complexity within our organizations,
+
+385
+00:15:38,841 --> 00:15:42,681
+right? Org charts actually tell us quite
+
+386
+00:15:40,561 --> 00:15:44,721
+a lot about how work happens and how
+
+387
+00:15:42,681 --> 00:15:47,360
+work ought to happen. Tells us how to
+
+388
+00:15:44,721 --> 00:15:49,681
+delegate work, who to escalate work to,
+
+389
+00:15:47,360 --> 00:15:52,321
+what our spans of control. What we're
+
+390
+00:15:49,681 --> 00:15:54,281
+seeing now in particular in the AI
+
+391
+00:15:52,321 --> 00:15:56,600
+native organizations is they're
+
+392
+00:15:54,280 --> 00:15:59,040
+recognizing that algorithmic decision
+
+393
+00:15:56,600 --> 00:16:01,681
+making or AI decision making is
+
+394
+00:15:59,041 --> 00:16:03,321
+fundamentally in tension with human
+
+395
+00:16:01,681 --> 00:16:04,740
+decision making and how we've structured
+
+396
+00:16:03,321 --> 00:16:07,181
+our work chart.
+
+397
+00:16:04,740 --> 00:16:10,821
+AI [gasps] can look, you know, at a far
+
+398
+00:16:07,181 --> 00:16:14,021
+broader scope in terms of information
+
+399
+00:16:10,821 --> 00:16:16,541
+silos, processing information. And so my
+
+400
+00:16:14,020 --> 00:16:19,621
+advice would be think very carefully
+
+401
+00:16:16,541 --> 00:16:21,822
+about the processes and workflows that
+
+402
+00:16:19,621 --> 00:16:23,501
+exist within your organization or you're
+
+403
+00:16:21,822 --> 00:16:25,902
+trying to execute within your
+
+404
+00:16:23,501 --> 00:16:29,861
+organization and think about those
+
+405
+00:16:25,902 --> 00:16:32,542
+outcomes first and backtrack into the
+
+406
+00:16:29,861 --> 00:16:35,062
+organizational model that is going to be
+
+407
+00:16:32,542 --> 00:16:36,622
+most conducive to those outcomes. We're
+
+408
+00:16:35,062 --> 00:16:38,542
+starting to see a merging of
+
+409
+00:16:36,621 --> 00:16:40,581
+departments. We're starting to see fewer
+
+410
+00:16:38,542 --> 00:16:43,822
+levels of hierarchy. We're starting to
+
+411
+00:16:40,581 --> 00:16:46,221
+see pod type formations, tiny teams,
+
+412
+00:16:43,822 --> 00:16:49,022
+right? And all of these new work
+
+413
+00:16:46,221 --> 00:16:51,542
+formations, organizational formations
+
+414
+00:16:49,022 --> 00:16:53,942
+are essentially an attempt to get out of
+
+415
+00:16:51,542 --> 00:16:57,862
+the org chart, get out of this rigid
+
+416
+00:16:53,942 --> 00:16:59,701
+assembly line way of working and work
+
+417
+00:16:57,861 --> 00:17:02,501
+more agilely such that we're focused on
+
+418
+00:16:59,701 --> 00:17:05,382
+the outcome, not the individual steps of
+
+419
+00:17:02,501 --> 00:17:05,382
+the the the workflow.
+
+420
+00:17:07,521 --> 00:17:12,801
+>> Any system optimizing, you know,
+
+421
+00:17:10,402 --> 00:17:15,240
+basically for a goal will find the
+
+422
+00:17:12,801 --> 00:17:17,000
+shortest path to that goal. Uh and if
+
+423
+00:17:15,240 --> 00:17:19,521
+you haven't explicitly fenced off the
+
+424
+00:17:17,000 --> 00:17:21,321
+paths you don't want, it'll take them.
+
+425
+00:17:19,521 --> 00:17:23,081
+So that's not science fiction. It's kind
+
+426
+00:17:21,321 --> 00:17:24,561
+of a known property of optimization,
+
+427
+00:17:23,082 --> 00:17:26,962
+especially with artificial intelligence
+
+428
+00:17:24,561 --> 00:17:29,281
+and in reinforcement learning. And it's
+
+429
+00:17:26,961 --> 00:17:31,682
+exactly why the human veto in the
+
+430
+00:17:29,281 --> 00:17:33,201
+architecture that we're building has to
+
+431
+00:17:31,682 --> 00:17:34,961
+sit outside the reward function
+
+432
+00:17:33,201 --> 00:17:37,162
+entirely. So it's not something the
+
+433
+00:17:34,961 --> 00:17:39,442
+system could ever learn its way around,
+
+434
+00:17:37,162 --> 00:17:41,281
+no matter how it's trained. So the story
+
+435
+00:17:39,442 --> 00:17:42,761
+got the facts wrong, um but it got
+
+436
+00:17:41,281 --> 00:17:44,981
+people asking I think the right question
+
+437
+00:17:42,761 --> 00:17:48,021
+and so I I appreciated that very much. I
+
+438
+00:17:44,981 --> 00:17:49,741
+was uh disappointed in the reporting, um
+
+439
+00:17:48,021 --> 00:17:51,821
+but I also may a culpa like I could have
+
+440
+00:17:49,741 --> 00:17:53,142
+been clear with that uh the way that I
+
+441
+00:17:51,821 --> 00:17:55,381
+was demonstrating it. I wasn't trying to
+
+442
+00:17:53,142 --> 00:17:57,701
+sensationalize
+
+443
+00:17:55,382 --> 00:17:59,102
+artificial intelligence. I was trying to
+
+444
+00:17:57,701 --> 00:18:00,741
+make people realize that there's some
+
+445
+00:17:59,102 --> 00:18:02,942
+real concerns with the way that we
+
+446
+00:18:00,741 --> 00:18:06,301
+develop it. And if we're not mindful
+
+447
+00:18:02,942 --> 00:18:07,701
+about those issues and we don't approach
+
+448
+00:18:06,301 --> 00:18:09,741
+AI development ethically and
+
+449
+00:18:07,701 --> 00:18:13,501
+responsibly, we could find ourselves in
+
+450
+00:18:09,741 --> 00:18:16,422
+a very bad situation where an autonomous
+
+451
+00:18:13,501 --> 00:18:18,422
+system could end up doing
+
+452
+00:18:16,422 --> 00:18:21,742
+or accomplishing its objective in a way
+
+453
+00:18:18,422 --> 00:18:24,502
+that actually could harm um you know, a
+
+454
+00:18:21,742 --> 00:18:26,383
+human or our desired goal.
+
+455
+00:18:24,502 --> 00:18:28,942
+>> Yeah, I'm I'm I'm just to maybe
+
+456
+00:18:26,383 --> 00:18:31,303
+editorialize a bit, I'm completely
+
+457
+00:18:28,942 --> 00:18:34,302
+unsympathetic to to anyone complaining
+
+458
+00:18:31,303 --> 00:18:36,423
+Tucker uh about reward hacking. I mean,
+
+459
+00:18:34,303 --> 00:18:38,783
+reward hacking is is endemic in the
+
+460
+00:18:36,423 --> 00:18:41,502
+industry at this point. Uh so if if
+
+461
+00:18:38,782 --> 00:18:44,902
+anything, I I would say uh to to the
+
+462
+00:18:41,502 --> 00:18:46,542
+extent uh anyone who's belly aching uh
+
+463
+00:18:44,903 --> 00:18:49,222
+about any comments about the mere
+
+464
+00:18:46,542 --> 00:18:51,782
+possibility of reward hacking in uh
+
+465
+00:18:49,222 --> 00:18:53,462
+lethal and or autonomous weapons systems
+
+466
+00:18:51,782 --> 00:18:55,742
+should pay closer attention to the state
+
+467
+00:18:53,462 --> 00:18:58,103
+of the art. I I I for the life of me
+
+468
+00:18:55,742 --> 00:18:59,663
+don't understand uh any purported
+
+469
+00:18:58,103 --> 00:19:01,023
+controversy around this at all other
+
+470
+00:18:59,663 --> 00:19:02,903
+than perhaps people who are
+
+471
+00:19:01,022 --> 00:19:05,423
+insufficiently familiar with what's
+
+472
+00:19:02,903 --> 00:19:07,222
+going on uh at the frontier just waking
+
+473
+00:19:05,423 --> 00:19:09,222
+up and discovering too late that reward
+
+474
+00:19:07,222 --> 00:19:11,022
+hacking exists and is a thing.
+
+475
+00:19:09,222 --> 00:19:15,702
+>> Well, yeah, it's becoming clear now and
+
+476
+00:19:11,022 --> 00:19:17,782
+I I fear that because my comments were
+
+477
+00:19:15,702 --> 00:19:19,863
+sensationalized uh you know, through
+
+478
+00:19:17,782 --> 00:19:21,102
+this reporting, people kind of miss the
+
+479
+00:19:19,863 --> 00:19:21,803
+point.
+
+480
+00:19:21,103 --> 00:19:24,623
+And
+
+481
+00:19:21,803 --> 00:19:26,223
+and and it's a shame because I think we
+
+482
+00:19:24,623 --> 00:19:27,783
+could have been addressing this more
+
+483
+00:19:26,222 --> 00:19:29,742
+effectively and appropriately as a
+
+484
+00:19:27,782 --> 00:19:30,742
+society
+
+485
+00:19:29,742 --> 00:19:34,383
+much earlier than now.
+
+486
+00:19:30,742 --> 00:19:36,302
+>> So Rylan, um are there any technologies
+
+487
+00:19:34,383 --> 00:19:38,383
+that you're tracking that could be a
+
+488
+00:19:36,303 --> 00:19:42,663
+step change for your company like
+
+489
+00:19:38,383 --> 00:19:44,702
+orthogonal to what you're doing that um
+
+490
+00:19:42,663 --> 00:19:46,942
+that you are either worried about or
+
+491
+00:19:44,702 --> 00:19:48,822
+excited about? I mean, uh Alex and I
+
+492
+00:19:46,942 --> 00:19:51,623
+talk about Star Trek. If suddenly uh
+
+493
+00:19:48,823 --> 00:19:53,942
+replicators uh happened or or
+
+494
+00:19:51,623 --> 00:19:56,182
+transporters happened, uh suddenly, you
+
+495
+00:19:53,942 --> 00:19:58,383
+know, ships might play a different role.
+
+496
+00:19:56,182 --> 00:20:01,462
+Uh energy sources, you know, you talked
+
+497
+00:19:58,383 --> 00:20:04,783
+uh nuclear. Are there things that that
+
+498
+00:20:01,462 --> 00:20:06,982
+maybe in 10 years uh if you track well,
+
+499
+00:20:04,782 --> 00:20:09,102
+you could be even more powerful or you
+
+500
+00:20:06,982 --> 00:20:11,082
+could be irrelevant uh uh if you don't
+
+501
+00:20:09,103 --> 00:20:13,643
+get it right.
+
+502
+00:20:11,083 --> 00:20:16,403
+>> Now, we talked about uh nuclear and the
+
+503
+00:20:13,643 --> 00:20:18,283
+ability to put affordable small modular
+
+504
+00:20:16,403 --> 00:20:20,323
+reactors whether fission or fusion or
+
+505
+00:20:18,282 --> 00:20:22,722
+you name it on these would be game
+
+506
+00:20:20,323 --> 00:20:24,425
+changing for the maritime industry.
+
+507
+00:20:22,722 --> 00:20:26,224
+Uh it really changes you think about
+
+508
+00:20:24,424 --> 00:20:28,264
+endurance and speed and the size of
+
+509
+00:20:26,224 --> 00:20:31,184
+these different vessels and it takes a
+
+510
+00:20:28,265 --> 00:20:32,785
+lot of the variable cost down. And so
+
+511
+00:20:31,184 --> 00:20:34,304
+we're not the company to go kind of
+
+512
+00:20:32,785 --> 00:20:36,065
+like, you know, built out that
+
+513
+00:20:34,305 --> 00:20:37,424
+technology, but that is something we're
+
+514
+00:20:36,065 --> 00:20:38,904
+we're paying a lot of attention to. And
+
+515
+00:20:37,424 --> 00:20:40,184
+I think that's whether it's commercial
+
+516
+00:20:38,904 --> 00:20:41,585
+naval applications, probably one of the
+
+517
+00:20:40,184 --> 00:20:43,704
+biggest game changers that will happen
+
+518
+00:20:41,585 --> 00:20:45,704
+over the next decade.
+
+519
+00:20:43,704 --> 00:20:48,204
+>> Um so you mentioned that your naval
+
+520
+00:20:45,704 --> 00:20:50,824
+experience is 20 years old.
+
+521
+00:20:48,204 --> 00:20:52,544
+Um how do you stay current uh on what
+
+522
+00:20:50,825 --> 00:20:54,625
+your customer needs? You know, I don't
+
+523
+00:20:52,545 --> 00:20:56,505
+know what your clearance is these days,
+
+524
+00:20:54,625 --> 00:20:59,384
+but are you and and with the very
+
+525
+00:20:56,505 --> 00:21:01,745
+dynamic uh government, how do you make
+
+526
+00:20:59,384 --> 00:21:03,744
+sure you're you're you're getting the
+
+527
+00:21:01,744 --> 00:21:06,444
+latest intel to be able to position
+
+528
+00:21:03,744 --> 00:21:07,844
+yourself to succeed right now?
+
+529
+00:21:06,444 --> 00:21:10,164
+>> Well, we have a great advisory board
+
+530
+00:21:07,845 --> 00:21:12,605
+who's very well connected to the Navy,
+
+531
+00:21:10,164 --> 00:21:15,004
+uh including people like her the former
+
+532
+00:21:12,605 --> 00:21:17,204
+Swo boss or Surface Warfare officer boss
+
+533
+00:21:15,005 --> 00:21:19,045
+of the Navy. And so people like that
+
+534
+00:21:17,204 --> 00:21:20,284
+help us Kate stay current, make sure
+
+535
+00:21:19,045 --> 00:21:20,884
+we're thinking about this in the right
+
+536
+00:21:20,285 --> 00:21:23,205
+way.
+
+537
+00:21:20,884 --> 00:21:25,444
+>> Can we either get access to real models
+
+538
+00:21:23,204 --> 00:21:29,085
+or like the top frontier models that are
+
+539
+00:21:25,444 --> 00:21:33,004
+not even released? Or or can we like do
+
+540
+00:21:29,085 --> 00:21:34,605
+useful research even without them? It's
+
+541
+00:21:33,005 --> 00:21:37,565
+kind of like, I mean, I hope so. I
+
+542
+00:21:34,605 --> 00:21:38,285
+really hope so, but like it doesn't uh I
+
+543
+00:21:37,565 --> 00:21:39,845
+don't think it's like guaranteed.
+
+544
+00:21:38,285 --> 00:21:42,525
+>> So I I have another question we've sort
+
+545
+00:21:39,845 --> 00:21:44,444
+of touched on. If AI can perform
+
+546
+00:21:42,525 --> 00:21:46,525
+cognitive work and robots can perform
+
+547
+00:21:44,444 --> 00:21:49,064
+physical work, how does that change the
+
+548
+00:21:46,525 --> 00:21:50,945
+future of jobs and productivity? You you
+
+549
+00:21:49,065 --> 00:21:53,225
+a few minutes ago you said, uh you know,
+
+550
+00:21:50,944 --> 00:21:53,904
+maybe humans have nothing to do, but I'm
+
+551
+00:21:53,224 --> 00:21:55,064
+curious [clears throat]
+
+552
+00:21:53,904 --> 00:21:56,144
+for you to extrapolate on that.
+
+553
+00:21:55,065 --> 00:21:57,545
+>> I think I I'll tell you something. Like,
+
+554
+00:21:56,144 --> 00:21:59,025
+I think a lot of my colleagues don't
+
+555
+00:21:57,545 --> 00:22:01,985
+agree with this perspective but at least
+
+556
+00:21:59,025 --> 00:22:04,265
+Alex will agree, um is that, you know,
+
+557
+00:22:01,984 --> 00:22:06,464
+like there should be an eventual time
+
+558
+00:22:04,265 --> 00:22:09,465
+where, like, I mean, anything we do as
+
+559
+00:22:06,464 --> 00:22:12,504
+humans should be done by some other
+
+560
+00:22:09,464 --> 00:22:15,504
+machine. I mean, just thinking that it
+
+561
+00:22:12,505 --> 00:22:17,545
+wouldn't be would I don't know how like
+
+562
+00:22:15,505 --> 00:22:19,265
+I don't know what's so special that we
+
+563
+00:22:17,545 --> 00:22:20,985
+have. I I think we're kind of going
+
+564
+00:22:19,265 --> 00:22:23,665
+through this like kind of like we
+
+565
+00:22:20,984 --> 00:22:25,385
+actually named our company Tycho AI,
+
+566
+00:22:23,664 --> 00:22:29,066
+like there was this astronomer called
+
+567
+00:22:25,385 --> 00:22:31,745
+Tycho. He uh kind of collected all the
+
+568
+00:22:29,066 --> 00:22:33,946
+data that's necessary for Kepler to make
+
+569
+00:22:31,746 --> 00:22:36,546
+his discovery that we're not the center
+
+570
+00:22:33,945 --> 00:22:38,545
+of the universe. Um and Kepler actually
+
+571
+00:22:36,546 --> 00:22:41,506
+used Tycho's data. He was an assistant
+
+572
+00:22:38,546 --> 00:22:42,946
+for Tycho for some time. And um I think
+
+573
+00:22:41,506 --> 00:22:44,946
+we're kind of like in that phase right
+
+574
+00:22:42,945 --> 00:22:46,985
+now, like we're trying to a little bit
+
+575
+00:22:44,945 --> 00:22:48,705
+gather data to like, but we don't have
+
+576
+00:22:46,986 --> 00:22:50,546
+like good theories.
+
+577
+00:22:48,705 --> 00:22:52,346
+Um we're kind of going through this
+
+578
+00:22:50,546 --> 00:22:53,746
+phase. Like for example, things like,
+
+579
+00:22:52,346 --> 00:22:55,665
+you know, basic things like scaling
+
+580
+00:22:53,746 --> 00:22:58,666
+laws, you know, people came out, also
+
+581
+00:22:55,665 --> 00:23:01,326
+surprising. Um
+
+582
+00:22:58,665 --> 00:23:03,245
+and it's an empirical thing.
+
+583
+00:23:01,326 --> 00:23:05,605
+Um you know, you basically you don't
+
+584
+00:23:03,246 --> 00:23:06,446
+have a telescope like Tycho did, but but
+
+585
+00:23:05,605 --> 00:23:08,925
+what you have is you have these
+
+586
+00:23:06,445 --> 00:23:10,645
+computers kind of like a telescope, they
+
+587
+00:23:08,925 --> 00:23:13,125
+would peer into the sky, you look at
+
+588
+00:23:10,645 --> 00:23:14,725
+kind of like intelligence or language or
+
+589
+00:23:13,125 --> 00:23:17,165
+whatever you want to call it.
+
+590
+00:23:14,726 --> 00:23:18,566
+And you have these empirical results. Um
+
+591
+00:23:17,165 --> 00:23:21,405
+and I think we're like sort of in that
+
+592
+00:23:18,566 --> 00:23:22,726
+era. I I think we'll get to an era where
+
+593
+00:23:21,405 --> 00:23:24,405
+like we'll have some theories and
+
+594
+00:23:22,726 --> 00:23:26,086
+understanding. Um you know, I'm sure
+
+595
+00:23:24,405 --> 00:23:28,846
+Alex will thinks that, and he's probably
+
+596
+00:23:26,086 --> 00:23:30,365
+right. Um he thinks that, you know, like
+
+597
+00:23:28,846 --> 00:23:32,365
+it's going to be all AI that's going to
+
+598
+00:23:30,365 --> 00:23:33,205
+come up with those theories, probably.
+
+599
+00:23:32,365 --> 00:23:34,205
+Like I actually
+
+600
+00:23:33,205 --> 00:23:35,485
+>> Already is. I I
+
+601
+00:23:34,205 --> 00:23:37,205
+>> Already is, yeah. Um
+
+602
+00:23:35,486 --> 00:23:38,646
+>> I I don't even I for further I don't
+
+603
+00:23:37,205 --> 00:23:41,045
+know why we're speaking about everything
+
+604
+00:23:38,645 --> 00:23:42,526
+in future tense. This is past tense at
+
+605
+00:23:41,046 --> 00:23:44,486
+this point from my vantage point.
+
+606
+00:23:42,526 --> 00:23:47,486
+>> I, I think, you know, what I would say
+
+607
+00:23:44,486 --> 00:23:49,886
+is that, um, like I, I think we're kind
+
+608
+00:23:47,486 --> 00:23:52,086
+of going through this moment, and and
+
+609
+00:23:49,885 --> 00:23:54,645
+again, like it's, um, you know, there
+
+610
+00:23:52,086 --> 00:23:56,645
+are a lot of people who are I, I think,
+
+611
+00:23:54,645 --> 00:23:59,645
+who kind of grasp the moment at this
+
+612
+00:23:56,645 --> 00:24:01,965
+point, like just basically human mind
+
+613
+00:23:59,645 --> 00:24:03,925
+can just perfectly be replicated. And
+
+614
+00:24:01,965 --> 00:24:06,285
+same thing by the way with our physical
+
+615
+00:24:03,925 --> 00:24:08,925
+like abilities, you'll have robots that
+
+616
+00:24:06,286 --> 00:24:12,006
+do the same thing. I think, I mean, I
+
+617
+00:24:08,925 --> 00:24:14,725
+it's just, you know, if if you're not
+
+618
+00:24:12,006 --> 00:24:16,526
+asking, it's just not a matter of when,
+
+619
+00:24:14,726 --> 00:24:18,846
+um, then you're just... you think you're
+
+620
+00:24:16,526 --> 00:24:20,326
+so special for some reason that we won't
+
+621
+00:24:18,846 --> 00:24:21,726
+be able to figure I mean, AI won't be
+
+622
+00:24:20,326 --> 00:24:23,006
+able to figure this out.
+
+623
+00:24:21,726 --> 00:24:25,166
+Let's kind of put it that way.
+
+624
+00:24:23,006 --> 00:24:26,686
+>> It's frustrating because a lot of the
+
+625
+00:24:25,165 --> 00:24:29,307
+work we're doing is very inefficient
+
+626
+00:24:26,685 --> 00:24:31,706
+compared to how we know it's going to in
+
+627
+00:24:29,307 --> 00:24:33,346
+6 months. But the issue is almost every
+
+628
+00:24:31,707 --> 00:24:35,027
+element of our business is like an
+
+629
+00:24:33,346 --> 00:24:37,626
+exponential with high momentum, if that
+
+630
+00:24:35,027 --> 00:24:39,307
+makes sense, right? It's like you you
+
+631
+00:24:37,626 --> 00:24:43,267
+need to go build your manufacturing
+
+632
+00:24:39,307 --> 00:24:44,426
+capacity and it is, you know,
+
+633
+00:24:43,267 --> 00:24:46,947
+if you're not increasing your
+
+634
+00:24:44,426 --> 00:24:48,226
+manufacturing capacity by 10% or 20%
+
+635
+00:24:46,946 --> 00:24:49,786
+this month or something like that, you
+
+636
+00:24:48,227 --> 00:24:52,467
+know, getting to next month's target
+
+637
+00:24:49,787 --> 00:24:54,027
+becomes far, far harder. This is true in
+
+638
+00:24:52,467 --> 00:24:55,826
+robot capabilities as well. And the
+
+639
+00:24:54,027 --> 00:24:57,507
+whole business for us has to scale in
+
+640
+00:24:55,826 --> 00:24:59,146
+parallel, right? It's not just
+
+641
+00:24:57,507 --> 00:25:00,667
+manufacturing and supply chain, it's the
+
+642
+00:24:59,146 --> 00:25:02,186
+go to market, it's the customer success,
+
+643
+00:25:00,666 --> 00:25:04,206
+it's the field operations, it's the data
+
+644
+00:25:02,186 --> 00:25:07,366
+scale in our models. It it all has to
+
+645
+00:25:04,207 --> 00:25:11,047
+move in parallel. Um and so we're we're
+
+646
+00:25:07,366 --> 00:25:15,206
+actually willing to kind of in a
+
+647
+00:25:11,047 --> 00:25:18,646
+somewhat inefficient way uh push forward
+
+648
+00:25:15,207 --> 00:25:20,567
+progress on one element of the business
+
+649
+00:25:18,646 --> 00:25:21,966
+so that the whole business can progress
+
+650
+00:25:20,567 --> 00:25:24,373
+in lockstep, if that makes sense.
+
+651
+00:25:21,967 --> 00:25:26,599
+>> So so so what I I think I just heard you
+
+652
+00:25:24,373 --> 00:25:28,824
+say is that AI or SA is not the limiting
+
+653
+00:25:26,598 --> 00:25:31,048
+factor for the business at this point.
+
+654
+00:25:28,824 --> 00:25:32,987
+That's on autopilot, forgive me, at this
+
+655
+00:25:31,048 --> 00:25:35,427
+point. And the limiting factor is
+
+656
+00:25:32,987 --> 00:25:38,007
+hardware manufacturing and go to market
+
+657
+00:25:35,428 --> 00:25:40,127
+sales, something like that.
+
+658
+00:25:38,007 --> 00:25:41,287
+>> Yeah, I would say very specifically
+
+659
+00:25:40,126 --> 00:25:43,326
+right now for us, it's hardware
+
+660
+00:25:41,287 --> 00:25:45,207
+manufacturing, but I think it's it's all
+
+661
+00:25:43,326 --> 00:25:48,247
+kind of deeply interconnected in that,
+
+662
+00:25:45,207 --> 00:25:50,967
+like, we could not induce the massive
+
+663
+00:25:48,247 --> 00:25:53,366
+demand that we are inducing if we were
+
+664
+00:25:50,967 --> 00:25:54,727
+not also pushing the technology and
+
+665
+00:25:53,366 --> 00:25:55,486
+robot capabilities forward at the rate
+
+666
+00:25:54,727 --> 00:25:57,687
+we're pushing them.
+
+667
+00:25:55,487 --> 00:26:00,846
+>> I think that the relationship between
+
+668
+00:25:57,686 --> 00:26:03,846
+technology and and the next generation
+
+669
+00:26:00,846 --> 00:26:06,686
+uh will once again take a leap forward
+
+670
+00:26:03,846 --> 00:26:08,366
+as the the the world turns.
+
+671
+00:26:06,686 --> 00:26:10,126
+>> All right, you're doing great. My last
+
+672
+00:26:08,366 --> 00:26:11,807
+few and then back to Alex. Do you worry
+
+673
+00:26:10,126 --> 00:26:14,246
+people might become emotionally
+
+674
+00:26:11,807 --> 00:26:15,687
+dependent on on such machines?
+
+675
+00:26:14,247 --> 00:26:17,307
+>> I think it would be a failure of design
+
+676
+00:26:15,686 --> 00:26:20,146
+if we allowed that to happen.
+
+677
+00:26:17,307 --> 00:26:23,027
+Um you know, I think that part of uh you
+
+678
+00:26:20,146 --> 00:26:25,946
+know, you think about what um the
+
+679
+00:26:23,027 --> 00:26:28,626
+measures of success for a robot should
+
+680
+00:26:25,946 --> 00:26:31,268
+be. Um you know, with many of these
+
+681
+00:26:28,626 --> 00:26:34,108
+online tools and and virtual tools, they
+
+682
+00:26:31,269 --> 00:26:35,709
+measure as engagement. Uh I think that's
+
+683
+00:26:34,108 --> 00:26:39,749
+the wrong measure. I think what we
+
+684
+00:26:35,709 --> 00:26:41,589
+really should be measuring uh uh with uh
+
+685
+00:26:39,749 --> 00:26:44,189
+you know, physical AI and and and
+
+686
+00:26:41,588 --> 00:26:47,749
+creatures is is the success at
+
+687
+00:26:44,189 --> 00:26:49,709
+connecting uh that individual to other
+
+688
+00:26:47,749 --> 00:26:53,868
+uh the rest of humanity.
+
+689
+00:26:49,709 --> 00:26:55,989
+And um the robot needs to bow out and
+
+690
+00:26:53,868 --> 00:26:57,788
+know when to bow out in order to avoid
+
+691
+00:26:55,989 --> 00:26:59,308
+that eventuality.
+
+692
+00:26:57,788 --> 00:27:02,308
+>> What is the difference between designing
+
+693
+00:26:59,308 --> 00:27:03,868
+a robot that intimates human emotion and
+
+694
+00:27:02,308 --> 00:27:06,249
+one that actually makes a human feel
+
+695
+00:27:03,868 --> 00:27:07,769
+understood?
+
+696
+00:27:06,249 --> 00:27:12,929
+>> You know, I think that the role of the
+
+697
+00:27:07,769 --> 00:27:15,888
+robot is to um help connect people. Uh
+
+698
+00:27:12,929 --> 00:27:18,169
+and so that um you know, the the whether
+
+699
+00:27:15,888 --> 00:27:20,408
+the robot understands or not is
+
+700
+00:27:18,169 --> 00:27:22,729
+irrelevant. It has some lessons and some
+
+701
+00:27:20,409 --> 00:27:25,369
+opportunities to connect, but its role
+
+702
+00:27:22,729 --> 00:27:27,729
+is not to play you know, the the
+
+703
+00:27:25,368 --> 00:27:29,408
+psychiatrist. The role is to play a
+
+704
+00:27:27,729 --> 00:27:31,129
+support and connector.
+
+705
+00:27:29,409 --> 00:27:34,409
+>> All right, last three. Could the first
+
+706
+00:27:31,128 --> 00:27:35,888
+billion consumer robots be companions
+
+707
+00:27:34,409 --> 00:27:38,528
+rather than workers?
+
+708
+00:27:35,888 --> 00:27:40,088
+>> Absolutely. It will happen.
+
+709
+00:27:38,528 --> 00:27:42,848
+>> All right, you heard it here first. Will
+
+710
+00:27:40,088 --> 00:27:46,128
+the home of 2035
+
+711
+00:27:42,848 --> 00:27:49,489
+have a robot that is as indispensable as
+
+712
+00:27:46,128 --> 00:27:50,828
+a smartphone is today?
+
+713
+00:27:49,489 --> 00:27:52,068
+>> I hope so. That's that's kind of what
+
+714
+00:27:50,828 --> 00:27:54,068
+I'm trying to do.
+
+715
+00:27:52,068 --> 00:27:55,989
+>> All right, last question. And then why
+
+716
+00:27:54,068 --> 00:27:58,509
+don't you get up and go get one of these
+
+717
+00:27:55,989 --> 00:27:59,949
+uh uh Colin uh bears that I don't
+
+718
+00:27:58,509 --> 00:28:00,909
+believe exists. I want to see it for
+
+719
+00:27:59,949 --> 00:28:02,709
+myself.
+
+720
+00:28:00,909 --> 00:28:04,829
+And then Alex, you bring us home. What
+
+721
+00:28:02,709 --> 00:28:07,949
+is the one thing you believe about the
+
+722
+00:28:04,828 --> 00:28:09,588
+future of robotics that most people uh
+
+723
+00:28:07,949 --> 00:28:13,209
+would say you're batshit crazy or would
+
+724
+00:28:09,588 --> 00:28:16,308
+consider science fiction today?
+
+725
+00:28:13,209 --> 00:28:19,269
+>> Well, I think the the idea that um in
+
+726
+00:28:16,308 --> 00:28:22,108
+the not-so-distant future, we will
+
+727
+00:28:19,269 --> 00:28:24,788
+consider having a familiar as part of
+
+728
+00:28:22,108 --> 00:28:26,269
+our lives as something as natural as
+
+729
+00:28:24,788 --> 00:28:28,388
+carrying a cell phone.
+
+730
+00:28:26,269 --> 00:28:30,949
+Um and
+
+731
+00:28:28,388 --> 00:28:32,948
+we can't imagine or we we would feel
+
+732
+00:28:30,949 --> 00:28:34,750
+that our lives were diminished if that
+
+733
+00:28:32,949 --> 00:28:36,430
+weren't the case.
+
+734
+00:28:34,750 --> 00:28:37,789
+>> Yeah, cell phone today is like a limb,
+
+735
+00:28:36,430 --> 00:28:40,190
+you know, you lose it, you feel like
+
+736
+00:28:37,789 --> 00:28:41,269
+you're you're you've lost an arm. Um
+
+737
+00:28:40,190 --> 00:28:43,549
+>> Yeah, I think and I think the
+
+738
+00:28:41,269 --> 00:28:45,069
+opportunity with familiar is I have a
+
+739
+00:28:43,549 --> 00:28:46,069
+sidekick.
+
+740
+00:28:45,069 --> 00:28:47,293
+>> Yeah. Yeah.
+
+741
+00:28:46,069 --> 00:28:49,909
+>> And, you know, you might even find that
+
+742
+00:28:47,294 --> 00:28:51,950
+>> Um I think if we if yeah. So Alex, you
+
+743
+00:28:49,910 --> 00:28:53,150
+you you uh take us places where no one's
+
+744
+00:28:51,950 --> 00:28:54,670
+been before.
+
+745
+00:28:53,150 --> 00:28:55,230
+>> All right, you want me to get the I'm
+
+746
+00:28:54,670 --> 00:28:57,150
+going to go get the robot.
+
+747
+00:28:55,230 --> 00:28:58,389
+>> Oh, holy cow.
+
+748
+00:28:57,150 --> 00:28:59,310
+>> So this is
+
+749
+00:28:58,388 --> 00:29:01,069
+[laughter] this is a familiar.
+
+750
+00:28:59,309 --> 00:29:02,750
+>> Is that a prototype or that's one of the
+
+751
+00:29:01,069 --> 00:29:05,029
+that's the form factor?
+
+752
+00:29:02,750 --> 00:29:08,549
+>> This is the form factor. I mean, it's a
+
+753
+00:29:05,029 --> 00:29:10,629
+uh EP1 robot, which means it's uh was
+
+754
+00:29:08,549 --> 00:29:13,589
+built in our factory.
+
+755
+00:29:10,630 --> 00:29:16,110
+Um but it's the first version that was
+
+756
+00:29:13,589 --> 00:29:16,349
+built in the factory. You know, and so
+
+757
+00:29:16,109 --> 00:29:19,149
+that
+
+758
+00:29:16,349 --> 00:29:21,629
+>> Eyelashes, kind of looks like a sheep.
+
+759
+00:29:19,150 --> 00:29:24,230
+>> Well, it's it's it's an abstract bear.
+
+760
+00:29:21,630 --> 00:29:27,350
+You know, it has a bear-like head. The
+
+761
+00:29:24,230 --> 00:29:29,950
+um you know, the ears are actuated, the
+
+762
+00:29:27,349 --> 00:29:32,230
+eyebrows, the uh you know, it's got sort
+
+763
+00:29:29,950 --> 00:29:35,309
+of a we call it the duck butt. It's sort
+
+764
+00:29:32,230 --> 00:29:39,390
+of a a cool wiggly tail that is uh
+
+765
+00:29:35,309 --> 00:29:43,069
+reliable and um you know, this is
+
+766
+00:29:39,390 --> 00:29:46,470
+this is our little guy. It's um uh
+
+767
+00:29:43,069 --> 00:29:48,589
+luxurious and wonderful to to pet. And
+
+768
+00:29:46,470 --> 00:29:50,110
+um uh you know, these are
+
+769
+00:29:48,589 --> 00:29:52,029
+>> in polka dot?
+
+770
+00:29:50,109 --> 00:29:54,990
+>> You know, the uh the coat is
+
+771
+00:29:52,029 --> 00:29:57,910
+procedurally specified, so uh there will
+
+772
+00:29:54,990 --> 00:30:00,670
+be massive variations in visually in the
+
+773
+00:29:57,910 --> 00:30:03,070
+coat uh as the different threads that go
+
+774
+00:30:00,670 --> 00:30:05,990
+into it to make it beautiful to touch,
+
+775
+00:30:03,069 --> 00:30:07,009
+flexible to um you know, around the
+
+776
+00:30:05,990 --> 00:30:09,269
+joints.
+
+777
+00:30:07,009 --> 00:30:10,789
+The uh you can imagine that this
+
+778
+00:30:09,269 --> 00:30:14,710
+generates heat and so that you need to
+
+779
+00:30:10,789 --> 00:30:17,950
+have air air cooling, so uh you know, uh
+
+780
+00:30:14,710 --> 00:30:22,870
+having a porous uh chest to allow air
+
+781
+00:30:17,950 --> 00:30:24,789
+flow. It's it's um uh this is a insane
+
+782
+00:30:22,869 --> 00:30:27,509
+robot. This is like 5,000 pounds of
+
+783
+00:30:24,789 --> 00:30:30,789
+robot in a 20 pound bag. And so this is
+
+784
+00:30:27,509 --> 00:30:33,990
+um from my perspective,
+
+785
+00:30:30,789 --> 00:30:37,370
+the coolest robot that has ever existed.
+
+786
+00:30:33,990 --> 00:30:37,371
+And it's affordable.
+
+787
+00:30:38,451 --> 00:30:44,131
+>> I'm curious, if you had to build uh
+
+788
+00:30:41,611 --> 00:30:46,651
+Duolingo to a multi-trillion dollar
+
+789
+00:30:44,131 --> 00:30:49,371
+market cap and defy the SaaS pocalypse,
+
+790
+00:30:46,651 --> 00:30:50,971
+what would be your chief product plan
+
+791
+00:30:49,371 --> 00:30:52,932
+for turning Duolingo into a
+
+792
+00:30:50,971 --> 00:30:54,451
+multi-trillion, let's say a $5 trillion
+
+793
+00:30:52,932 --> 00:30:56,651
+company since we have $5 trillion
+
+794
+00:30:54,451 --> 00:31:00,530
+companies now? What would a $5 trillion
+
+795
+00:30:56,651 --> 00:31:02,291
+Duolingo look like?
+
+796
+00:31:00,530 --> 00:31:04,250
+>> Well, I think I what I would do, and we
+
+797
+00:31:02,290 --> 00:31:06,610
+might actually do this at some point,
+
+798
+00:31:04,250 --> 00:31:08,370
+but uh it will take us some time, is
+
+799
+00:31:06,611 --> 00:31:10,712
+right now Duolingo teaches languages,
+
+800
+00:31:08,371 --> 00:31:12,251
+math, music, and chess.
+
+801
+00:31:10,711 --> 00:31:14,730
+These are we pick these topics because
+
+802
+00:31:12,250 --> 00:31:16,932
+they are really large uh high demand
+
+803
+00:31:14,730 --> 00:31:19,092
+topics. But as we get capability to
+
+804
+00:31:16,932 --> 00:31:21,270
+teach more things, I would have Duolingo
+
+805
+00:31:19,092 --> 00:31:22,911
+teach everything. Like, can we teach you
+
+806
+00:31:21,270 --> 00:31:26,030
+gardening? Can we teach you way more
+
+807
+00:31:22,911 --> 00:31:27,791
+niche things? Um and it is hard to do
+
+808
+00:31:26,030 --> 00:31:30,192
+and still takes a lot of effort to teach
+
+809
+00:31:27,790 --> 00:31:32,230
+a topic well, but if it becomes so much
+
+810
+00:31:30,192 --> 00:31:33,951
+easier to teach a topic, we should be
+
+811
+00:31:32,230 --> 00:31:35,411
+teaching you everything with the fun
+
+812
+00:31:33,951 --> 00:31:36,071
+experience we've built.
+
+813
+00:31:35,411 --> 00:31:38,471
+That's what I would do.
+
+814
+00:31:36,071 --> 00:31:39,951
+>> Now it seems almost the arrow of time is
+
+815
+00:31:38,471 --> 00:31:42,270
+is going in the opposite direction. I'd
+
+816
+00:31:39,951 --> 00:31:44,911
+love to ask you to extrapolate forward
+
+817
+00:31:42,270 --> 00:31:46,750
+the arrow of time for wrist wearables.
+
+818
+00:31:44,911 --> 00:31:48,592
+Where is it going to be in 10 years? And
+
+819
+00:31:46,750 --> 00:31:50,671
+in particular, if you remember, do you
+
+820
+00:31:48,592 --> 00:31:52,111
+remember Verily, one of Alphabet's other
+
+821
+00:31:50,671 --> 00:31:54,391
+bets, one of their
+
+822
+00:31:52,111 --> 00:31:56,352
+one of their earliest projects this was
+
+823
+00:31:54,391 --> 00:31:58,711
+publicly reported was going to be a
+
+824
+00:31:56,352 --> 00:32:02,711
+wrist wearable that would communicate
+
+825
+00:31:58,711 --> 00:32:04,311
+electro-optically with um nanoparticles
+
+826
+00:32:02,711 --> 00:32:06,711
+that would be in the bloodstream and do
+
+827
+00:32:04,311 --> 00:32:08,451
+things like real-time cancer detection
+
+828
+00:32:06,711 --> 00:32:10,490
+and other things. So I'm just with that
+
+829
+00:32:08,451 --> 00:32:12,611
+as a provocation, 10 years from now,
+
+830
+00:32:10,490 --> 00:32:14,371
+wrist wearables, where are they and
+
+831
+00:32:12,611 --> 00:32:16,411
+what's the the most mind-blowing feature
+
+832
+00:32:14,371 --> 00:32:17,771
+you think we'll see?
+
+833
+00:32:16,411 --> 00:32:20,291
+>> Well, it's it's funny you share that
+
+834
+00:32:17,770 --> 00:32:23,010
+example because when you first said 10
+
+835
+00:32:20,290 --> 00:32:26,770
+years, my first reaction is, how can we
+
+836
+00:32:23,010 --> 00:32:27,891
+even think about two years from now, let
+
+837
+00:32:26,770 --> 00:32:28,851
+alone 10 years from now?
+
+838
+00:32:27,891 --> 00:32:30,411
+>> You can round down to two if you want.
+
+839
+00:32:28,852 --> 00:32:33,411
+>> No, no, but but actually what I was
+
+840
+00:32:30,411 --> 00:32:36,852
+going to say is 10 years from now, there
+
+841
+00:32:33,411 --> 00:32:38,852
+probably will be ways to implant Woop uh
+
+842
+00:32:36,852 --> 00:32:41,932
+if you want to, you know?
+
+843
+00:32:38,852 --> 00:32:44,692
+Um though I think you also won't have to
+
+844
+00:32:41,932 --> 00:32:47,893
+because there's more and more data that
+
+845
+00:32:44,692 --> 00:32:49,452
+we're realizing you can infer just from
+
+846
+00:32:47,893 --> 00:32:51,293
+wearing it on your wrist in a
+
+847
+00:32:49,452 --> 00:32:54,732
+non-invasive way.
+
+848
+00:32:51,292 --> 00:32:57,972
+Um so especially
+
+849
+00:32:54,732 --> 00:32:59,732
+one of our teams at at Whoop, um Emily
+
+850
+00:32:57,972 --> 00:33:02,492
+was here. I think she had to leave, but
+
+851
+00:32:59,732 --> 00:33:04,492
+she runs our research and data science
+
+852
+00:33:02,492 --> 00:33:06,212
+team, and one of the things they're
+
+853
+00:33:04,492 --> 00:33:10,732
+spending a lot of time on is building
+
+854
+00:33:06,212 --> 00:33:12,572
+out a foundational AI. Um, to basically,
+
+855
+00:33:10,732 --> 00:33:15,893
+if you think about an LLM, predicts the
+
+856
+00:33:12,573 --> 00:33:17,253
+next word, and now LLMs can sound very
+
+857
+00:33:15,893 --> 00:33:19,192
+smart, but they're really just
+
+858
+00:33:17,252 --> 00:33:21,432
+predicting the next word.
+
+859
+00:33:19,192 --> 00:33:22,712
+We'd like to build uh a foundational
+
+860
+00:33:21,432 --> 00:33:24,992
+model that can predict the next
+
+861
+00:33:22,712 --> 00:33:26,873
+heartbeat. And if you can predict the
+
+862
+00:33:24,992 --> 00:33:28,832
+next heartbeat,
+
+863
+00:33:26,873 --> 00:33:29,712
+there's so many different things you can
+
+864
+00:33:28,833 --> 00:33:32,393
+do.
+
+865
+00:33:29,712 --> 00:33:35,113
+Um and we believe that in the future we
+
+866
+00:33:32,393 --> 00:33:36,992
+will be able to let people know before
+
+867
+00:33:35,113 --> 00:33:39,553
+they have a stroke or before they have a
+
+868
+00:33:36,992 --> 00:33:41,272
+heart attack, hey, go go to the
+
+869
+00:33:39,553 --> 00:33:43,393
+hospital. Something bad is about to
+
+870
+00:33:41,272 --> 00:33:45,952
+happen. We also think people will be
+
+871
+00:33:43,393 --> 00:33:49,432
+able to measure everything from, you
+
+872
+00:33:45,952 --> 00:33:52,232
+know, continuous glucose monitoring to
+
+873
+00:33:49,432 --> 00:33:54,192
+uh we already um have blood pressure
+
+874
+00:33:52,232 --> 00:33:55,792
+insights in the Whoop app.
+
+875
+00:33:54,192 --> 00:33:58,113
+Um
+
+876
+00:33:55,792 --> 00:34:00,712
+heart arrhythmia detection. There's so
+
+877
+00:33:58,113 --> 00:34:03,192
+many different things that I think will
+
+878
+00:34:00,712 --> 00:34:04,593
+be able to be measured non-invasively,
+
+879
+00:34:03,192 --> 00:34:07,252
+but there will also continue to be
+
+880
+00:34:04,593 --> 00:34:09,492
+things that where where a blood test or
+
+881
+00:34:07,252 --> 00:34:11,211
+saliva test or other things like that,
+
+882
+00:34:09,492 --> 00:34:14,573
+um, will tell you additional
+
+883
+00:34:11,211 --> 00:34:16,492
+information. And we'd like Whoop to be
+
+884
+00:34:14,572 --> 00:34:19,251
+that health hub where you can integrate
+
+885
+00:34:16,492 --> 00:34:20,293
+all of that information and, using AI
+
+886
+00:34:19,251 --> 00:34:22,251
+help,
+
+887
+00:34:20,293 --> 00:34:23,133
+help coach people in how to live longer,
+
+888
+00:34:22,251 --> 00:34:25,692
+healthier lives.
+
+889
+00:34:23,132 --> 00:34:28,092
+>> Project forward 10 years, uh maybe at
+
+890
+00:34:25,693 --> 00:34:29,693
+the very edges of your comfort zone,
+
+891
+00:34:28,092 --> 00:34:31,373
+what do you think, and and you're
+
+892
+00:34:29,693 --> 00:34:32,373
+allowed to be speculative here, it's
+
+893
+00:34:31,373 --> 00:34:34,293
+okay.
+
+894
+00:34:32,373 --> 00:34:37,173
+What do you think is the most
+
+895
+00:34:34,293 --> 00:34:39,413
+speculatively surprising development
+
+896
+00:34:37,172 --> 00:34:41,752
+that we will see either in cancer
+
+897
+00:34:39,413 --> 00:34:44,353
+medication, medicine more broadly, mRNA
+
+898
+00:34:41,753 --> 00:34:46,992
+therapies, DNA therapies, medicine
+
+899
+00:34:44,353 --> 00:34:50,193
+overall? What do you think that you
+
+900
+00:34:46,992 --> 00:34:53,313
+know, or at least you suspect, 10 years
+
+901
+00:34:50,193 --> 00:34:55,313
+from now we will see that would be
+
+902
+00:34:53,313 --> 00:34:57,074
+relatively shocking to either everyone
+
+903
+00:34:55,313 --> 00:34:59,433
+else in the field or to the general
+
+904
+00:34:57,074 --> 00:34:59,434
+public?
+
+905
+00:35:00,114 --> 00:35:08,833
+>> I think if there's one shocking thing
+
+906
+00:35:03,313 --> 00:35:14,273
+that we could see, it would be
+
+907
+00:35:08,833 --> 00:35:17,433
+uh an understanding of how to slow down
+
+908
+00:35:14,273 --> 00:35:21,353
+the fundamental aging process.
+
+909
+00:35:17,434 --> 00:35:23,274
+I think that what biology and evolution
+
+910
+00:35:21,353 --> 00:35:26,673
+have
+
+911
+00:35:23,273 --> 00:35:28,993
+done in setting us up for the lifespan
+
+912
+00:35:26,673 --> 00:35:31,954
+that we have, that's a function of our
+
+913
+00:35:28,994 --> 00:35:35,794
+reproductive lifespan.
+
+914
+00:35:31,954 --> 00:35:39,673
+Uh doesn't necessarily mean by fiat that
+
+915
+00:35:35,793 --> 00:35:42,033
+that is it. And that there are not ways
+
+916
+00:35:39,673 --> 00:35:43,673
+to better understand our cellular level
+
+917
+00:35:42,034 --> 00:35:45,713
+metabolism
+
+918
+00:35:43,673 --> 00:35:49,554
+and and change that.
+
+919
+00:35:45,713 --> 00:35:51,273
+Because if we could, then it would have
+
+920
+00:35:49,554 --> 00:35:53,233
+a profound implication on all of
+
+921
+00:35:51,273 --> 00:35:55,473
+medicine. The future of medicine is
+
+922
+00:35:53,233 --> 00:35:57,913
+prevention, it's not treatment. I think,
+
+923
+00:35:55,474 --> 00:35:59,114
+you know, people far wiser than me have
+
+924
+00:35:57,914 --> 00:36:02,874
+seen this.
+
+925
+00:35:59,114 --> 00:36:04,954
+Uh we have morphed in the last several
+
+926
+00:36:02,873 --> 00:36:07,833
+years to recognize even as physicians
+
+927
+00:36:04,954 --> 00:36:09,234
+who treat disease that the bigger impact
+
+928
+00:36:07,833 --> 00:36:10,513
+on medicine we're going to have is by
+
+929
+00:36:09,233 --> 00:36:12,913
+preventing disease.
+
+930
+00:36:10,514 --> 00:36:15,874
+And I think if if if we figure out a way
+
+931
+00:36:12,914 --> 00:36:18,794
+to slow down aging and thereby also slow
+
+932
+00:36:15,873 --> 00:36:20,913
+down the processes associated with aging
+
+933
+00:36:18,793 --> 00:36:22,793
+that lead to disease, and cancer is
+
+934
+00:36:20,914 --> 00:36:24,114
+probably first and foremost about, you
+
+935
+00:36:22,793 --> 00:36:25,353
+know, there.
+
+936
+00:36:24,114 --> 00:36:27,554
+I think that's going to be the most
+
+937
+00:36:25,353 --> 00:36:29,513
+surprising and profound impact uh on
+
+938
+00:36:27,554 --> 00:36:32,394
+human beings. And and I do think that's
+
+939
+00:36:29,514 --> 00:36:34,834
+not a 200 year question. I think that's
+
+940
+00:36:32,393 --> 00:36:35,993
+uh, you know, a 10 to 20 year potential
+
+941
+00:36:34,833 --> 00:36:36,953
+surprise.
+
+942
+00:36:35,994 --> 00:36:38,914
+>> Amazing.
+
+943
+00:36:36,954 --> 00:36:41,234
+>> I never thought that I'd ever learn
+
+944
+00:36:38,914 --> 00:36:44,314
+Python coding and um all of that in
+
+945
+00:36:41,233 --> 00:36:46,114
+trying to analyze my EEG data that in in
+
+946
+00:36:44,313 --> 00:36:48,355
+two weeks that would have taken six
+
+947
+00:36:46,114 --> 00:36:52,354
+months with uh this ordinary process
+
+948
+00:36:48,355 --> 00:36:54,275
+that we do. So it is possible that uh
+
+949
+00:36:52,355 --> 00:36:56,195
+you know, I think there was a report
+
+950
+00:36:54,275 --> 00:36:57,795
+recently where a robot is particularly
+
+951
+00:36:56,195 --> 00:36:59,556
+doing the surgery by itself.
+
+952
+00:36:57,795 --> 00:37:02,195
+So for that, you need something in
+
+953
+00:36:59,556 --> 00:37:03,836
+between where there will be unknown
+
+954
+00:37:02,195 --> 00:37:05,195
+directions that comes up, you know,
+
+955
+00:37:03,835 --> 00:37:06,594
+something that might be bleeding, some
+
+956
+00:37:05,195 --> 00:37:09,195
+decisions that might have to taken
+
+957
+00:37:06,594 --> 00:37:11,035
+place. You have to have these uh kind of
+
+958
+00:37:09,195 --> 00:37:13,394
+large language models interacting with
+
+959
+00:37:11,036 --> 00:37:14,956
+the robot telling them, okay, when such
+
+960
+00:37:13,394 --> 00:37:19,235
+a situation comes, how do you handle
+
+961
+00:37:14,956 --> 00:37:19,316
+that? So I do see that um coming. Um we
+
+962
+00:37:19,235 --> 00:37:21,076
+also are
+
+963
+00:37:19,315 --> 00:37:22,915
+>> No, no, I'm sorry. For for for avoidance
+
+964
+00:37:21,076 --> 00:37:24,996
+of doubt, I'm not asking whether robots
+
+965
+00:37:22,916 --> 00:37:28,076
+will perform anesthesia. I I take that
+
+966
+00:37:24,996 --> 00:37:30,675
+as a given. I'm asking, will we develop
+
+967
+00:37:28,076 --> 00:37:32,275
+anesthetics that we can administer to
+
+968
+00:37:30,675 --> 00:37:33,956
+language models?
+
+969
+00:37:32,275 --> 00:37:36,634
+>> To language models?
+
+970
+00:37:33,956 --> 00:37:39,875
+>> Yeah, if we want to anesthetize an AI.
+
+971
+00:37:36,635 --> 00:37:41,875
+>> Um so this is so let me step back one
+
+972
+00:37:39,875 --> 00:37:44,755
+one part of this, right? I'll tell you
+
+973
+00:37:41,875 --> 00:37:46,795
+that this question about artificial
+
+974
+00:37:44,755 --> 00:37:49,995
+intelligence, as the name says what it
+
+975
+00:37:46,795 --> 00:37:51,995
+is, can it develop consciousness, right?
+
+976
+00:37:49,996 --> 00:37:53,595
+That is kind of an implied question
+
+977
+00:37:51,996 --> 00:37:55,595
+here, I suppose. To me
+
+978
+00:37:53,594 --> 00:37:57,195
+>> Isn't I I I I apologize for
+
+979
+00:37:55,594 --> 00:37:59,035
+interrupting. I I want to to test that
+
+980
+00:37:57,195 --> 00:38:00,795
+just a little bit. Do you think
+
+981
+00:37:59,036 --> 00:38:03,516
+consciousness, whatever that means, is
+
+982
+00:38:00,795 --> 00:38:05,715
+implicated say in localized peripheral
+
+983
+00:38:03,516 --> 00:38:07,655
+nervous system anesthetics? Presumably
+
+984
+00:38:05,715 --> 00:38:09,094
+not, but do you do you take a different
+
+985
+00:38:07,655 --> 00:38:11,456
+position?
+
+986
+00:38:09,094 --> 00:38:13,815
+>> No, they won't. Similarly, I don't think
+
+987
+00:38:11,456 --> 00:38:15,375
+that AI models can develop consciousness
+
+988
+00:38:13,815 --> 00:38:17,015
+as I understand from the Eastern
+
+989
+00:38:15,375 --> 00:38:19,016
+perspectives because consciousness is
+
+990
+00:38:17,016 --> 00:38:22,375
+life as as is.
+
+991
+00:38:19,016 --> 00:38:25,416
+Life is something that nothing else can
+
+992
+00:38:22,375 --> 00:38:28,094
+have or nothing else can develop that.
+
+993
+00:38:25,416 --> 00:38:30,216
+So [gasps] from that sense, can we uh
+
+994
+00:38:28,094 --> 00:38:32,655
+anesthetize AI?
+
+995
+00:38:30,215 --> 00:38:35,056
+Uh I would just say submit that I don't
+
+996
+00:38:32,655 --> 00:38:37,456
+know the answer to that question.
+
+997
+00:38:35,056 --> 00:38:39,576
+>> So, all right, you you I I'm sure you
+
+998
+00:38:37,456 --> 00:38:42,615
+want to talk about what consciousness
+
+999
+00:38:39,576 --> 00:38:44,815
+is. Uh clearly you you've spent decades
+
+1000
+00:38:42,614 --> 00:38:47,656
+thinking about it and trying to
+
+1001
+00:38:44,815 --> 00:38:49,536
+selectively toggle it on and off.
+
+1002
+00:38:47,657 --> 00:38:53,057
+What do you this is the obvious
+
+1003
+00:38:49,536 --> 00:38:56,536
+question, but uh, if, if, if you had to,
+
+1004
+00:38:53,056 --> 00:38:58,856
+uh, divorced of, uh, traditions
+
+1005
+00:38:56,536 --> 00:39:02,216
+(Eastern, Western, Northern, Southern),
+
+1006
+00:38:58,856 --> 00:39:04,817
+if if, if you had to try to pin down a
+
+1007
+00:39:02,217 --> 00:39:07,257
+quantifiable, falsifiable definition of
+
+1008
+00:39:04,817 --> 00:39:10,976
+consciousness that maybe could be
+
+1009
+00:39:07,257 --> 00:39:13,777
+measured with biomarkers objectively EEG
+
+1010
+00:39:10,976 --> 00:39:16,136
+signatures or, or any other measurable
+
+1011
+00:39:13,777 --> 00:39:17,697
+objectively, biomarkers, do you have a
+
+1012
+00:39:16,137 --> 00:39:20,356
+working hypothesis for what
+
+1013
+00:39:17,697 --> 00:39:24,317
+consciousness, big C, is?
+
+1014
+00:39:20,356 --> 00:39:27,076
+>> I don't think we can ever um quantify
+
+1015
+00:39:24,317 --> 00:39:29,556
+that, that piece, but we can quantify
+
+1016
+00:39:27,077 --> 00:39:32,557
+the footprints of it. The footprints of
+
+1017
+00:39:29,556 --> 00:39:34,836
+it as in the brain, let's say let's
+
+1018
+00:39:32,556 --> 00:39:37,317
+think of brain as a telescope, right?
+
+1019
+00:39:34,836 --> 00:39:39,996
+With which we see the sky. It's very
+
+1020
+00:39:37,317 --> 00:39:42,237
+hard to for people who have not
+
+1021
+00:39:39,996 --> 00:39:44,556
+developed this idea of what big C is or
+
+1022
+00:39:42,237 --> 00:39:46,396
+even touching the big C aspects of it,
+
+1023
+00:39:44,556 --> 00:39:47,476
+then they think brain is the source of
+
+1024
+00:39:46,396 --> 00:39:49,356
+consciousness.
+
+1025
+00:39:47,476 --> 00:39:51,716
+But we can see what the footprints of
+
+1026
+00:39:49,356 --> 00:39:54,036
+what it does within the brain, but I
+
+1027
+00:39:51,717 --> 00:39:57,037
+don't think we can ever quantify the
+
+1028
+00:39:54,036 --> 00:39:59,556
+large C in itself. So I take that
+
+1029
+00:39:57,036 --> 00:40:02,176
+position humbly because that is the way
+
+1030
+00:39:59,556 --> 00:40:04,416
+I have experienced it.
+
+1031
+00:40:02,177 --> 00:40:06,617
+Uh although albeit for certain moments,
+
+1032
+00:40:04,416 --> 00:40:08,096
+and I do think that that is not
+
+1033
+00:40:06,617 --> 00:40:10,537
+something we can quantify.
+
+1034
+00:40:08,097 --> 00:40:12,857
+>> What you can do is is develop a a
+
+1035
+00:40:10,536 --> 00:40:16,176
+contract and a partnership about, you
+
+1036
+00:40:12,856 --> 00:40:17,576
+know, learning new um insights from
+
+1037
+00:40:16,177 --> 00:40:19,577
+data. That's a a clinical research
+
+1038
+00:40:17,577 --> 00:40:21,657
+support agreement and together we make
+
+1039
+00:40:19,577 --> 00:40:23,377
+discoveries and so forth. But [gasps]
+
+1040
+00:40:21,657 --> 00:40:26,297
+those are the those are laws that sort
+
+1041
+00:40:23,376 --> 00:40:28,016
+of of govern. So the NIH can't be the
+
+1042
+00:40:26,297 --> 00:40:28,717
+custody of
+
+1043
+00:40:28,016 --> 00:40:31,216
+of
+
+1044
+00:40:28,717 --> 00:40:33,336
+of bulk data unless it's consented and
+
+1045
+00:40:31,217 --> 00:40:36,657
+by definition we can't consent that. I
+
+1046
+00:40:33,336 --> 00:40:39,617
+mean, in all of us, uh you know, they
+
+1047
+00:40:36,657 --> 00:40:41,856
+consented a million people, but you
+
+1048
+00:40:39,617 --> 00:40:43,617
+know, it's not it's not pragmatic, I
+
+1049
+00:40:41,856 --> 00:40:45,416
+think uh to do it.
+
+1050
+00:40:43,617 --> 00:40:47,177
+>> So, reading between the lines and maybe
+
+1051
+00:40:45,416 --> 00:40:51,197
+this is a good note, at least on my side
+
+1052
+00:40:47,177 --> 00:40:53,238
+to close on it it's as if HIPAA, which
+
+1053
+00:40:51,197 --> 00:40:56,277
+uh charitably was created with the best
+
+1054
+00:40:53,237 --> 00:40:59,317
+of intentions, but critically was passed
+
+1055
+00:40:56,277 --> 00:41:01,477
+before the scaling hypothesis was well
+
+1056
+00:40:59,318 --> 00:41:03,718
+understood, before we understood that
+
+1057
+00:41:01,478 --> 00:41:07,478
+you can achieve extraordinary outcomes
+
+1058
+00:41:03,717 --> 00:41:09,478
+with more scale, has ironically uh is
+
+1059
+00:41:07,478 --> 00:41:11,758
+basically getting in the way of progress
+
+1060
+00:41:09,478 --> 00:41:14,438
+at at this point. That HIPAA in is
+
+1061
+00:41:11,757 --> 00:41:17,597
+perhaps at the root of all of these
+
+1062
+00:41:14,438 --> 00:41:20,157
+arguably contorted efforts by clinical
+
+1063
+00:41:17,597 --> 00:41:22,237
+service providers to keep their data in
+
+1064
+00:41:20,157 --> 00:41:24,237
+house, but establish consortia such that
+
+1065
+00:41:22,237 --> 00:41:26,317
+the data is being used, but not used
+
+1066
+00:41:24,237 --> 00:41:29,797
+outside of the context of HIPAA. Whereas
+
+1067
+00:41:26,318 --> 00:41:33,078
+if if we had a HIPAA 2.0 in the era of
+
+1068
+00:41:29,797 --> 00:41:34,517
+scaling piled AI, that might be sort of
+
+1069
+00:41:33,077 --> 00:41:35,358
+a a silver bullet to many of these
+
+1070
+00:41:34,518 --> 00:41:37,077
+problems.
+
+1071
+00:41:35,358 --> 00:41:39,118
+>> Yeah, I mean, HIPAA has served its
+
+1072
+00:41:37,077 --> 00:41:41,398
+purpose. It's been a great bridge, but
+
+1073
+00:41:39,117 --> 00:41:43,197
+it's like guardrails on a highway and
+
+1074
+00:41:41,398 --> 00:41:44,637
+now we're flying helicopters, right?
+
+1075
+00:41:43,197 --> 00:41:45,317
+>> Right. Exactly.
+
+1076
+00:41:44,637 --> 00:41:47,837
+>> And um we just need
+
+1077
+00:41:45,318 --> 00:41:49,958
+>> So, my my last question, just to bring
+
+1078
+00:41:47,838 --> 00:41:51,918
+us home, you have a big job. What's the
+
+1079
+00:41:49,958 --> 00:41:54,878
+most daring thing you want to be known
+
+1080
+00:41:51,918 --> 00:41:57,838
+for trying to innovate around uh in your
+
+1081
+00:41:54,878 --> 00:42:00,518
+next chapter uh of being a a leader in
+
+1082
+00:41:57,838 --> 00:42:02,718
+the health space?
+
+1083
+00:42:00,518 --> 00:42:07,077
+>> Um
+
+1084
+00:42:02,717 --> 00:42:08,877
+I want to see us build the team together
+
+1085
+00:42:07,077 --> 00:42:12,518
+that doesn't insulate ourselves in a
+
+1086
+00:42:08,878 --> 00:42:15,718
+specific silo of a hospital [gasps] um
+
+1087
+00:42:12,518 --> 00:42:17,737
+to build what would be a real um
+
+1088
+00:42:15,717 --> 00:42:20,217
+iterative learning health system.
+
+1089
+00:42:17,737 --> 00:42:21,417
+And their learning is in quotes. Used to
+
+1090
+00:42:20,217 --> 00:42:22,777
+be learning health system would be we
+
+1091
+00:42:21,418 --> 00:42:24,338
+want to learn from our, you know,
+
+1092
+00:42:22,777 --> 00:42:26,457
+mistakes and errors. I think in the
+
+1093
+00:42:24,338 --> 00:42:27,898
+future learning is going to be the the,
+
+1094
+00:42:26,458 --> 00:42:29,018
+you know, the machine and computer
+
+1095
+00:42:27,898 --> 00:42:31,978
+learning.
+
+1096
+00:42:29,018 --> 00:42:35,177
+Um and we touched on today sort of some
+
+1097
+00:42:31,978 --> 00:42:37,738
+of the barriers and opportunities there.
+
+1098
+00:42:35,177 --> 00:42:39,617
+But I I I would like to see us really
+
+1099
+00:42:37,737 --> 00:42:41,857
+talk outside of our institutions with
+
+1100
+00:42:39,617 --> 00:42:44,538
+others about not who's going to own the
+
+1101
+00:42:41,858 --> 00:42:46,498
+field or own the data, but um who's
+
+1102
+00:42:44,538 --> 00:42:47,918
+going to partner with patients to sort
+
+1103
+00:42:46,498 --> 00:42:49,458
+of get it
+
+1104
+00:42:47,918 --> 00:42:51,978
+get it right so we can be helpful and
+
+1105
+00:42:49,458 --> 00:42:52,340
+ethically um responsible.
+
+1106
+00:42:51,978 --> 00:42:55,740
+>> I'm not
+
+1107
+00:42:52,340 --> 00:42:58,140
+>> here to pour cold water on, you know, uh
+
+1108
+00:42:55,739 --> 00:43:00,299
+how wonderful AI can be to speed things
+
+1109
+00:42:58,139 --> 00:43:03,299
+up. I just want to make sure that we're
+
+1110
+00:43:00,300 --> 00:43:04,660
+all kind of respectful of some of the
+
+1111
+00:43:03,300 --> 00:43:06,080
+challenges and prepared for the
+
+1112
+00:43:04,659 --> 00:43:07,519
+possibility it might take longer and
+
+1113
+00:43:06,079 --> 00:43:09,460
+that
+
+1114
+00:43:07,519 --> 00:43:11,380
+>> So we should probably reserve time at
+
+1115
+00:43:09,460 --> 00:43:13,820
+the end of this, perhaps for Peter to
+
+1116
+00:43:11,380 --> 00:43:14,780
+interview me as to why I'm so much more
+
+1117
+00:43:13,820 --> 00:43:16,140
+bullish than you are.
+
+1118
+00:43:14,780 --> 00:43:18,120
+>> I don't even want to wait, man. I want
+
+1119
+00:43:16,139 --> 00:43:19,259
+to know like right now.
+
+1120
+00:43:18,119 --> 00:43:21,059
+>> Yeah, why don't you ask me some
+
+1121
+00:43:19,260 --> 00:43:21,740
+questions then? Cuz I I I do think
+
+1122
+00:43:21,059 --> 00:43:24,860
+>> Yeah.
+
+1123
+00:43:21,739 --> 00:43:27,219
+>> at least in silico, substantially every
+
+1124
+00:43:24,860 --> 00:43:29,599
+human disease is likely to be solved in
+
+1125
+00:43:27,219 --> 00:43:32,000
+the next 10 years by AI.
+
+1126
+00:43:29,599 --> 00:43:35,079
+>> Oh, so I can accept the idea that in
+
+1127
+00:43:32,000 --> 00:43:36,880
+silico, AI will say, I have cured in
+
+1128
+00:43:35,079 --> 00:43:37,880
+silico cancer.
+
+1129
+00:43:36,880 --> 00:43:39,559
+>> Okay, we're getting somewhere.
+
+1130
+00:43:37,880 --> 00:43:41,280
+>> Yeah.
+
+1131
+00:43:39,559 --> 00:43:43,679
+What does that mean for somebody who's
+
+1132
+00:43:41,280 --> 00:43:45,720
+got brain cancer and is like, so should
+
+1133
+00:43:43,679 --> 00:43:48,039
+I take this molecule? Will it work? And
+
+1134
+00:43:45,719 --> 00:43:49,799
+when that molecule turns out not to work
+
+1135
+00:43:48,039 --> 00:43:54,759
+because the totality of knowledge we
+
+1136
+00:43:49,800 --> 00:43:57,440
+plugged into AI still was not enough to
+
+1137
+00:43:54,760 --> 00:43:58,400
+recapitulate actual human biology in
+
+1138
+00:43:57,440 --> 00:44:00,200
+cancer.
+
+1139
+00:43:58,400 --> 00:44:02,720
+>> So I I think just in the span of two
+
+1140
+00:44:00,199 --> 00:44:05,679
+minutes, we've bridged maybe 50 plus
+
+1141
+00:44:02,719 --> 00:44:08,119
+percent of the epistemological
+
+1142
+00:44:05,679 --> 00:44:10,239
+and epidemiological divide between us.
+
+1143
+00:44:08,119 --> 00:44:12,159
+So I I think it sounds like we both
+
+1144
+00:44:10,239 --> 00:44:13,959
+agree, not to turn this into a debate,
+
+1145
+00:44:12,159 --> 00:44:16,679
+but it sounds like we both agree that
+
+1146
+00:44:13,960 --> 00:44:18,480
+within 10 years, it's conceivable, if
+
+1147
+00:44:16,679 --> 00:44:20,079
+not likely, that we'll have in silico
+
+1148
+00:44:18,480 --> 00:44:22,880
+cures for
+
+1149
+00:44:20,079 --> 00:44:25,360
+>> Okay, I'm going to get provocative. An
+
+1150
+00:44:22,880 --> 00:44:29,039
+in silico cure [clears throat] is just
+
+1151
+00:44:25,360 --> 00:44:31,360
+some AI model's suggestion, and it could
+
+1152
+00:44:29,039 --> 00:44:32,420
+be a wild hallucination and total
+
+1153
+00:44:32,420 --> 00:44:36,639
+Or it could be true. And I just don't
+
+1154
+00:44:34,480 --> 00:44:38,719
+know which it is until we run the actual
+
+1155
+00:44:36,639 --> 00:44:40,719
+study in humans, which will take an
+
+1156
+00:44:38,719 --> 00:44:43,000
+annoyingly long time for people who are
+
+1157
+00:44:40,719 --> 00:44:45,279
+used to progress in AI like this.
+
+1158
+00:44:43,000 --> 00:44:46,679
+But it's okay. I look forward to the
+
+1159
+00:44:45,280 --> 00:44:51,440
+progress. I've been doing this for over
+
+1160
+00:44:46,679 --> 00:44:54,760
+20 years. I've seen proposals for how to
+
+1161
+00:44:51,440 --> 00:44:57,320
+maybe cure hep C turn into actual
+
+1162
+00:44:54,760 --> 00:45:00,041
+medicines that cure millions of people,
+
+1163
+00:44:57,320 --> 00:45:03,440
+you know, uh from their hep C. That's
+
+1164
+00:45:00,041 --> 00:45:05,601
+amazing, you know? And I look forward to
+
+1165
+00:45:03,440 --> 00:45:08,600
+more such progress and I will get older
+
+1166
+00:45:05,601 --> 00:45:10,201
+and older. My son has celiac and I am
+
+1167
+00:45:08,601 --> 00:45:11,840
+constantly thinking about how we might
+
+1168
+00:45:10,201 --> 00:45:14,440
+be able to cure that. That's a tough
+
+1169
+00:45:11,840 --> 00:45:17,820
+nut. It's a complete like a a tough
+
+1170
+00:45:14,440 --> 00:45:20,840
+branch of uh our immune systems.
+
+1171
+00:45:17,820 --> 00:45:22,681
+And uh we developed a product to help
+
+1172
+00:45:20,840 --> 00:45:24,920
+protect against gluten contamination.
+
+1173
+00:45:22,681 --> 00:45:27,481
+That's progress, you know? And I value
+
+1174
+00:45:24,920 --> 00:45:28,920
+every step of progress along the way. My
+
+1175
+00:45:27,481 --> 00:45:31,361
+son's seven.
+
+1176
+00:45:28,920 --> 00:45:34,080
+You know, I would like to, you know,
+
+1177
+00:45:31,360 --> 00:45:36,280
+ultimately say your dad did something
+
+1178
+00:45:34,081 --> 00:45:38,521
+about celiac in his lifetime. If AI can
+
+1179
+00:45:36,280 --> 00:45:39,960
+help me do that in under 10 years, I'm
+
+1180
+00:45:38,521 --> 00:45:41,240
+not going to be like, damn, I was wrong.
+
+1181
+00:45:39,960 --> 00:45:43,760
+I took the over. It was under. No,
+
+1182
+00:45:41,240 --> 00:45:46,920
+that's awesome. But [laughter] I'm I'm
+
+1183
+00:45:43,760 --> 00:45:49,360
+prepared to put in the steps needed to
+
+1184
+00:45:46,920 --> 00:45:51,840
+make progress on the scale of 20 or 30
+
+1185
+00:45:49,360 --> 00:45:53,520
+years if that's what it takes.
+
+1186
+00:45:51,840 --> 00:45:55,320
+And I hope everybody else is prepared
+
+1187
+00:45:53,521 --> 00:45:57,561
+for that. And if it doesn't come in time
+
+1188
+00:45:55,320 --> 00:45:59,520
+for you, maybe it'll come in time for
+
+1189
+00:45:57,561 --> 00:46:01,521
+your kids. And if it doesn't come in
+
+1190
+00:45:59,521 --> 00:46:04,721
+time for them, it'll come in time for
+
+1191
+00:46:01,521 --> 00:46:06,681
+your grandkids, right? And like I would
+
+1192
+00:46:04,721 --> 00:46:09,041
+wish for everyone to take that grand
+
+1193
+00:46:06,681 --> 00:46:11,001
+view of the progress we're making.
+
+1194
+00:46:09,041 --> 00:46:13,121
+>> Yeah, I'll sound the exact opposite note
+
+1195
+00:46:11,001 --> 00:46:15,081
+and discourage the audience and folks
+
+1196
+00:46:13,121 --> 00:46:17,541
+listening from worshipping at the altar
+
+1197
+00:46:15,081 --> 00:46:19,061
+of incrementalism in biotech. I think
+
+1198
+00:46:17,541 --> 00:46:21,461
+that's the exact opposite of what
+
+1199
+00:46:19,061 --> 00:46:23,581
+>> Oh, racing as hard as we can. I just
+
+1200
+00:46:21,460 --> 00:46:26,260
+don't want somebody who just witnessed
+
+1201
+00:46:23,581 --> 00:46:27,981
+AI solve some math problems think that
+
+1202
+00:46:26,260 --> 00:46:29,860
+everybody who's been making incremental
+
+1203
+00:46:27,981 --> 00:46:32,381
+progress is a
+
+1204
+00:46:29,860 --> 00:46:35,020
+>> Hold on. 10 years from now, what do
+
+1205
+00:46:32,380 --> 00:46:38,100
+bionics look like?
+
+1206
+00:46:35,021 --> 00:46:40,701
+>> Yeah, this is a a remarkable time, I
+
+1207
+00:46:38,101 --> 00:46:43,260
+think, across all tech sectors, and it's
+
+1208
+00:46:40,701 --> 00:46:47,860
+certainly true in Bionics.
+
+1209
+00:46:43,260 --> 00:46:50,300
+Um we're at the cusp of brain interface
+
+1210
+00:46:47,860 --> 00:46:53,621
+in the field of prosthetics where a
+
+1211
+00:46:50,300 --> 00:46:57,101
+person can instead of being driven by
+
+1212
+00:46:53,621 --> 00:47:00,461
+robotic algorithms running their bionic
+
+1213
+00:46:57,101 --> 00:47:02,583
+joints, the will be able to to think and
+
+1214
+00:47:00,461 --> 00:47:05,701
+have direct control of artificial
+
+1215
+00:47:02,583 --> 00:47:07,902
+muscles with with their own agency, with
+
+1216
+00:47:05,702 --> 00:47:11,862
+their own mind. And not only that,
+
+1217
+00:47:07,902 --> 00:47:14,541
+they'll be able to feel the mechatronics
+
+1218
+00:47:11,862 --> 00:47:17,862
+in terms of touch and proprioception and
+
+1219
+00:47:14,541 --> 00:47:20,181
+temperature and whatnot, um as if it's a
+
+1220
+00:47:17,862 --> 00:47:24,021
+natural body part.
+
+1221
+00:47:20,181 --> 00:47:27,461
+Um so we're at the cusp of that
+
+1222
+00:47:24,021 --> 00:47:30,261
+of that what I call bionic
+
+1223
+00:47:27,461 --> 00:47:32,501
+neural integration that we've dreamed of
+
+1224
+00:47:30,262 --> 00:47:34,622
+in sci-fi for
+
+1225
+00:47:32,501 --> 00:47:36,782
+for a very long time. We're at the cusp
+
+1226
+00:47:34,621 --> 00:47:38,501
+of making that a reality.
+
+1227
+00:47:36,782 --> 00:47:40,782
+>> Great. Alex.
+
+1228
+00:47:38,501 --> 00:47:42,342
+>> Yeah, I'd like to maybe ask a question
+
+1229
+00:47:40,782 --> 00:47:44,922
+about the elephant in this particular
+
+1230
+00:47:42,342 --> 00:47:47,181
+room, elective amputation.
+
+1231
+00:47:44,922 --> 00:47:49,902
+When, if ever, do you think we will
+
+1232
+00:47:47,181 --> 00:47:52,701
+start to see elective amputation for
+
+1233
+00:47:49,902 --> 00:47:54,662
+replacement of biological limbs with
+
+1234
+00:47:52,702 --> 00:47:56,622
+non-biological/bionic
+
+1235
+00:47:54,661 --> 00:48:00,101
+limbs?
+
+1236
+00:47:56,621 --> 00:48:03,342
+>> So [clears throat] Alex, almost almost
+
+1237
+00:48:00,101 --> 00:48:10,101
+every week I get an email from a living
+
+1238
+00:48:03,342 --> 00:48:11,621
+breathing human that says, um my arm uh
+
+1239
+00:48:10,101 --> 00:48:13,181
+was
+
+1240
+00:48:11,621 --> 00:48:16,141
+you know, I was in an accident and I
+
+1241
+00:48:13,181 --> 00:48:19,062
+have an arm injury or a leg injury or I
+
+1242
+00:48:16,141 --> 00:48:23,422
+have I have a particular disease.
+
+1243
+00:48:19,063 --> 00:48:26,142
+[gasps] Um and my surgical team has put
+
+1244
+00:48:23,422 --> 00:48:28,822
+me through many, many surgeries and my
+
+1245
+00:48:26,141 --> 00:48:30,501
+limb still doesn't work and I'm in bed
+
+1246
+00:48:28,822 --> 00:48:32,222
+and I can't ambulate, I can't
+
+1247
+00:48:30,501 --> 00:48:36,541
+manipulate.
+
+1248
+00:48:32,222 --> 00:48:39,302
+Uh I have a poor quality of life. Um I'm
+
+1249
+00:48:36,541 --> 00:48:42,382
+thinking about amputating the limb and
+
+1250
+00:48:39,302 --> 00:48:43,298
+getting a bionic limb. What do you
+
+1251
+00:48:42,382 --> 00:48:44,521
+think?
+
+1252
+00:48:43,297 --> 00:48:47,621
+[laughter]
+
+1253
+00:48:44,521 --> 00:48:50,422
+And in many of these cases, Alex, the
+
+1254
+00:48:47,621 --> 00:48:53,821
+answer to the question of should you
+
+1255
+00:48:50,422 --> 00:48:56,342
+keep tissues that no longer work or you
+
+1256
+00:48:53,822 --> 00:48:57,742
+should you replace the tissues with
+
+1257
+00:48:56,342 --> 00:49:00,344
+bionics?
+
+1258
+00:48:57,742 --> 00:49:03,064
+What what would improve quality of the
+
+1259
+00:49:00,344 --> 00:49:05,264
+most? Often the answer is bionic
+
+1260
+00:49:03,063 --> 00:49:08,344
+reconstruction.
+
+1261
+00:49:05,264 --> 00:49:12,144
+Um so we're already there where people
+
+1262
+00:49:08,344 --> 00:49:15,023
+are choosing bionic limbs because the
+
+1263
+00:49:12,143 --> 00:49:16,943
+quality of life improves.
+
+1264
+00:49:15,023 --> 00:49:21,623
+And it's completely rational. You know,
+
+1265
+00:49:16,943 --> 00:49:26,023
+in 2030 years when these bionic limbs
+
+1266
+00:49:21,623 --> 00:49:29,023
+are as good or better than young fully
+
+1267
+00:49:26,023 --> 00:49:31,903
+capable biological limbs.
+
+1268
+00:49:29,023 --> 00:49:34,864
+It's I think completely rational for a
+
+1269
+00:49:31,903 --> 00:49:37,744
+human being that loves to knit
+
+1270
+00:49:34,864 --> 00:49:40,264
+and they're 60 years old and their hands
+
+1271
+00:49:37,744 --> 00:49:42,864
+are arthritic and they they can't knit
+
+1272
+00:49:40,264 --> 00:49:45,544
+anymore and knitting is their passion.
+
+1273
+00:49:42,864 --> 00:49:48,664
+It's completely rational in my view to
+
+1274
+00:49:45,543 --> 00:49:51,663
+upgrade to bionic hands that don't hurt,
+
+1275
+00:49:48,664 --> 00:49:55,104
+that have the motor capability of their
+
+1276
+00:49:51,664 --> 00:49:55,104
+hands when they were 18 years old.
+
+1277
+00:49:57,224 --> 00:50:02,384
+>> So AI, AI and fusion. One of the
+
+1278
+00:50:00,784 --> 00:50:03,903
+challenges, I would say one of the
+
+1279
+00:50:02,384 --> 00:50:04,304
+elephants in the room is
+
+1280
+00:50:03,903 --> 00:50:06,143
+>> Yeah.
+
+1281
+00:50:04,304 --> 00:50:08,224
+>> we're in this era of recursive
+
+1282
+00:50:06,143 --> 00:50:10,863
+self-improvement and super intelligence
+
+1283
+00:50:08,224 --> 00:50:13,304
+now and the energy is needed now, not
+
+1284
+00:50:10,864 --> 00:50:16,784
+just in the early 2030s. What do you
+
+1285
+00:50:13,304 --> 00:50:18,664
+think the killer app of CFS style fusion
+
+1286
+00:50:16,784 --> 00:50:20,423
+is going to be by the time it reaches
+
+1287
+00:50:18,664 --> 00:50:22,344
+the market? Is it the data centers of
+
+1288
+00:50:20,423 --> 00:50:23,623
+the moment? Is it going to be data
+
+1289
+00:50:22,344 --> 00:50:26,134
+centers on the moon?
+
+1290
+00:50:23,623 --> 00:50:26,183
+What where where is the killer app?
+
+1291
+00:50:26,134 --> 00:50:28,364
+[gasps]
+
+1292
+00:50:26,184 --> 00:50:30,604
+>> I I actually, you know, I I've gotten
+
+1293
+00:50:28,364 --> 00:50:32,324
+asked that a lot and I think I actually
+
+1294
+00:50:30,603 --> 00:50:33,884
+don't know yet. I think this is like you
+
+1295
+00:50:32,324 --> 00:50:35,884
+can use energy to do a whole bunch of
+
+1296
+00:50:33,884 --> 00:50:37,644
+things that are like non-intuitive. So
+
+1297
+00:50:35,884 --> 00:50:39,684
+like one one example that I really like
+
+1298
+00:50:37,643 --> 00:50:41,083
+to give is that people talk about water
+
+1299
+00:50:39,684 --> 00:50:42,644
+access a lot, right?
+
+1300
+00:50:41,083 --> 00:50:44,323
+And right now, you know, you can
+
+1301
+00:50:42,643 --> 00:50:45,443
+desalinate water. We have giant oceans,
+
+1302
+00:50:44,324 --> 00:50:46,804
+right? You can't drink the water because
+
+1303
+00:50:45,443 --> 00:50:48,043
+there's salt in it, but there's plants
+
+1304
+00:50:46,804 --> 00:50:49,483
+that can take the salt out, but it's
+
+1305
+00:50:48,043 --> 00:50:51,364
+very energy intensive to do that. And
+
+1306
+00:50:49,483 --> 00:50:53,043
+nobody really, you know, like a couple
+
+1307
+00:50:51,364 --> 00:50:55,403
+of the Gulf states do it, um but it's
+
+1308
+00:50:53,043 --> 00:50:57,403
+super expensive. And with this, you
+
+1309
+00:50:55,403 --> 00:50:59,523
+could actually imagine a power source
+
+1310
+00:50:57,403 --> 00:51:00,923
+that um I I had kind of I sped through
+
+1311
+00:50:59,523 --> 00:51:02,565
+this, but one of the important things
+
+1312
+00:51:00,923 --> 00:51:04,684
+about fusion is that the actual amount
+
+1313
+00:51:02,565 --> 00:51:06,605
+of fuel that it burns is very, very
+
+1314
+00:51:04,684 --> 00:51:08,884
+small. You could fuel a plant that would
+
+1315
+00:51:06,605 --> 00:51:11,644
+power Boston with like a pickup truck's
+
+1316
+00:51:08,885 --> 00:51:14,045
+worth of fuel every year on it. Um and
+
+1317
+00:51:11,644 --> 00:51:16,525
+so you could think about things that
+
+1318
+00:51:14,045 --> 00:51:18,485
+were not imaginable to do economically
+
+1319
+00:51:16,525 --> 00:51:20,805
+before. With one of these things, you
+
+1320
+00:51:18,485 --> 00:51:22,965
+could actually, you know, use energy to
+
+1321
+00:51:20,804 --> 00:51:25,364
+like desalinate water or, you know,
+
+1322
+00:51:22,965 --> 00:51:26,845
+there's a really cool idea uh in the 50s
+
+1323
+00:51:25,364 --> 00:51:28,724
+when people were, you know, much more
+
+1324
+00:51:26,844 --> 00:51:30,125
+optimistic about fission before before
+
+1325
+00:51:28,724 --> 00:51:30,644
+they kind of knew about some some of the
+
+1326
+00:51:30,125 --> 00:51:32,164
+drawbacks.
+
+1327
+00:51:30,644 --> 00:51:34,005
+>> When we had mid-century modern houses.
+
+1328
+00:51:32,164 --> 00:51:36,324
+>> Yeah, exactly. Mid-century modern
+
+1329
+00:51:34,005 --> 00:51:39,164
+houses. Yeah. But there are these things
+
+1330
+00:51:36,324 --> 00:51:40,884
+called, you know, agro uh agroindustrial
+
+1331
+00:51:39,164 --> 00:51:42,925
+islands where you could basically like
+
+1332
+00:51:40,885 --> 00:51:44,165
+desalinate water, you could, you know,
+
+1333
+00:51:42,925 --> 00:51:45,885
+pull nitrogen out of the air to make
+
+1334
+00:51:44,164 --> 00:51:47,164
+fertilizer and actually have farms that
+
+1335
+00:51:45,885 --> 00:51:48,405
+that ran. As long as you have a lot of
+
+1336
+00:51:47,164 --> 00:51:50,005
+energy powering that, you could make
+
+1337
+00:51:48,405 --> 00:51:51,445
+like lots of food. So I think something
+
+1338
+00:51:50,005 --> 00:51:53,965
+like that would be really
+
+1339
+00:51:51,445 --> 00:51:55,805
+>> Interesting. 5 years ahead, what is the
+
+1340
+00:51:53,965 --> 00:51:57,325
+biggest infrastructure bottleneck that
+
+1341
+00:51:55,804 --> 00:51:59,404
+AI industry is currently
+
+1342
+00:51:57,324 --> 00:52:02,605
+underestimating? That's my five. And
+
+1343
+00:51:59,405 --> 00:52:04,405
+then my 10 question is what would uh
+
+1344
+00:52:02,605 --> 00:52:06,565
+need to change for us to get 10 times
+
+1345
+00:52:04,405 --> 00:52:08,365
+more intelligence in the same amount of
+
+1346
+00:52:06,565 --> 00:52:11,724
+computing?
+
+1347
+00:52:08,364 --> 00:52:15,164
+>> So in the 5 year, I think the biggest
+
+1348
+00:52:11,724 --> 00:52:17,444
+underestimating right now is
+
+1349
+00:52:15,164 --> 00:52:20,324
+the power needs that are that are coming
+
+1350
+00:52:17,445 --> 00:52:22,285
+in. We have gigawatts of power that are
+
+1351
+00:52:20,324 --> 00:52:24,444
+coming online
+
+1352
+00:52:22,284 --> 00:52:26,204
+and tens of gigawatts of demand that are
+
+1353
+00:52:24,445 --> 00:52:28,005
+coming online, all slated to happen
+
+1354
+00:52:26,204 --> 00:52:29,965
+within the next few years.
+
+1355
+00:52:28,005 --> 00:52:32,405
+In the interim, we haven't come up with
+
+1356
+00:52:29,965 --> 00:52:34,405
+a better way of solving these problems.
+
+1357
+00:52:32,405 --> 00:52:37,045
+We're just going with larger and larger
+
+1358
+00:52:34,405 --> 00:52:38,405
+models and more and more infrastructure.
+
+1359
+00:52:37,045 --> 00:52:40,164
+So yes, on one end, we have the
+
+1360
+00:52:38,405 --> 00:52:42,685
+infrastructure that is in theory
+
+1361
+00:52:40,164 --> 00:52:43,965
+becoming more efficient in terms of the
+
+1362
+00:52:42,684 --> 00:52:45,764
+measurement that everyone gives, which
+
+1363
+00:52:43,965 --> 00:52:46,965
+is tokens per watt. That number is
+
+1364
+00:52:45,764 --> 00:52:49,284
+improving.
+
+1365
+00:52:46,965 --> 00:52:50,965
+However, what's not improving is the
+
+1366
+00:52:49,284 --> 00:52:53,004
+number of tokens that things are taking.
+
+1367
+00:52:50,965 --> 00:52:55,485
+So I think what we're missing is the
+
+1368
+00:52:53,005 --> 00:52:58,244
+scale of AI and the fact that we are
+
+1369
+00:52:55,485 --> 00:52:59,965
+still in the baby stages of where AI is.
+
+1370
+00:52:58,244 --> 00:53:02,525
+And so if we think that we're having a
+
+1371
+00:52:59,965 --> 00:53:05,327
+problem now, just wait until we turn on
+
+1372
+00:53:02,525 --> 00:53:07,166
+AI agents for everything that we do. A
+
+1373
+00:53:05,327 --> 00:53:09,166
+couple of years ago, we couldn't, you
+
+1374
+00:53:07,166 --> 00:53:10,807
+know, we were using just standard old
+
+1375
+00:53:09,166 --> 00:53:12,927
+Google search, maybe three, four years
+
+1376
+00:53:10,806 --> 00:53:14,766
+now. Now, everything is running through
+
+1377
+00:53:12,927 --> 00:53:16,646
+generative AI. We haven't yet gotten to
+
+1378
+00:53:14,766 --> 00:53:18,806
+the real stage, and so that still has a
+
+1379
+00:53:16,646 --> 00:53:21,126
+measurable amount of tokens. We've done
+
+1380
+00:53:18,806 --> 00:53:23,646
+experiments where we look at AI agents,
+
+1381
+00:53:21,126 --> 00:53:26,246
+which is clearly the next frontier, and
+
+1382
+00:53:23,646 --> 00:53:28,846
+the amount of usage, right? The amount
+
+1383
+00:53:26,246 --> 00:53:31,206
+of infrastructural usage that an AI
+
+1384
+00:53:28,847 --> 00:53:33,447
+agent has. So even a simple, hey, help
+
+1385
+00:53:31,206 --> 00:53:36,007
+me book flight tickets next weekend,
+
+1386
+00:53:33,447 --> 00:53:37,927
+uses half a million to a million tokens
+
+1387
+00:53:36,007 --> 00:53:41,807
+to go through that process. And so we're
+
+1388
+00:53:37,927 --> 00:53:44,047
+using the same old models. The that bend
+
+1389
+00:53:41,806 --> 00:53:46,165
+in the curve can be quite sharp, and we
+
+1390
+00:53:44,047 --> 00:53:47,927
+may not be able to keep up with that.
+
+1391
+00:53:46,166 --> 00:53:52,527
+Looking 10 years out, the piece that I
+
+1392
+00:53:47,927 --> 00:53:54,207
+think we will regret is how lazy we are.
+
+1393
+00:53:52,527 --> 00:53:55,931
+>> No, no, no. I I said, how do we how do
+
+1394
+00:53:54,206 --> 00:53:55,967
+we do 10 times? I the second 10 wasn't
+
+1395
+00:53:55,931 --> 00:53:58,327
+here.
+
+1396
+00:53:55,967 --> 00:54:00,405
+>> How do we do 10 times? Um, so how do we
+
+1397
+00:53:58,327 --> 00:54:02,327
+do 10 times that? It's going to have to
+
+1398
+00:54:00,405 --> 00:54:03,806
+be a we're going to have to come up with
+
+1399
+00:54:02,327 --> 00:54:05,287
+smarter models, things that have
+
+1400
+00:54:03,806 --> 00:54:07,326
+different architectures, maybe moving
+
+1401
+00:54:05,286 --> 00:54:08,766
+off of transformers.
+
+1402
+00:54:07,327 --> 00:54:11,767
+We're going to have to come up with
+
+1403
+00:54:08,766 --> 00:54:13,606
+better ways to route uh your
+
+1404
+00:54:11,766 --> 00:54:15,966
+intelligence. So as you're asking a
+
+1405
+00:54:13,606 --> 00:54:18,206
+query, being able to leverage dozens of
+
+1406
+00:54:15,967 --> 00:54:19,807
+models simultaneously, and at the same
+
+1407
+00:54:18,206 --> 00:54:23,146
+time, on the other end, we better have a
+
+1408
+00:54:19,806 --> 00:54:24,905
+good answer to what power are we using?
+
+1409
+00:54:23,146 --> 00:54:26,665
+What is the impact to local communities?
+
+1410
+00:54:24,905 --> 00:54:27,746
+And how do we do this without disturbing
+
+1411
+00:54:26,666 --> 00:54:29,626
+the environment?
+
+1412
+00:54:27,746 --> 00:54:34,306
+>> So ocean levels have risen, ocean levels
+
+1413
+00:54:29,626 --> 00:54:37,306
+have fallen, beaches come and go. Um, so
+
+1414
+00:54:34,306 --> 00:54:40,306
+perfectly normal and perfectly natural.
+
+1415
+00:54:37,306 --> 00:54:43,067
+Now, uh I think Skyler's uh company is
+
+1416
+00:54:40,306 --> 00:54:45,746
+pretty neat. What [gasps] what I recall
+
+1417
+00:54:43,067 --> 00:54:47,867
+they do is uh they have an autonomous
+
+1418
+00:54:45,746 --> 00:54:49,507
+boat. So they'll go to a place that has
+
+1419
+00:54:47,867 --> 00:54:52,627
+a problem. Like, oh, we have beach
+
+1420
+00:54:49,507 --> 00:54:54,547
+erosion here or we've constantly got to
+
+1421
+00:54:52,626 --> 00:54:56,387
+dredge this channel and it's such a pain
+
+1422
+00:54:54,547 --> 00:54:59,067
+and it's very costly. So he has an
+
+1423
+00:54:56,387 --> 00:55:00,507
+autonomous boat or fleet of them that go
+
+1424
+00:54:59,067 --> 00:55:01,706
+out and they put structures in the
+
+1425
+00:55:00,507 --> 00:55:03,666
+ocean.
+
+1426
+00:55:01,706 --> 00:55:05,386
+Uh [gasps] they do the bathymetry, they
+
+1427
+00:55:03,666 --> 00:55:08,628
+understand the currents and so forth,
+
+1428
+00:55:05,387 --> 00:55:11,063
+and they're able to reshape how through
+
+1429
+00:55:08,628 --> 00:55:12,867
+the use the the force of the water
+
+1430
+00:55:11,063 --> 00:55:17,028
+[gasps] and the sand and so forth will
+
+1431
+00:55:12,867 --> 00:55:18,748
+either re reclaim land or or remove land
+
+1432
+00:55:17,027 --> 00:55:19,867
+as the case may be. I think I have that
+
+1433
+00:55:18,748 --> 00:55:21,668
+sort of right. Is that
+
+1434
+00:55:19,867 --> 00:55:23,788
+>> That's pretty close. And as a matter of
+
+1435
+00:55:21,668 --> 00:55:26,108
+disclosure, John and I both have direct
+
+1436
+00:55:23,788 --> 00:55:28,108
+and indirect financial interests in in
+
+1437
+00:55:26,108 --> 00:55:29,908
+the company, Coastal Assembly. That
+
+1438
+00:55:28,108 --> 00:55:32,668
+that's approximately correct. So so the
+
+1439
+00:55:29,907 --> 00:55:35,228
+the main focus for Coastal is on
+
+1440
+00:55:32,668 --> 00:55:38,268
+developing AI models that through
+
+1441
+00:55:35,228 --> 00:55:40,708
+observation invert the sediment flows
+
+1442
+00:55:38,268 --> 00:55:43,387
+near coastlines so that they can
+
+1443
+00:55:40,708 --> 00:55:45,708
+intelligently place passive structures
+
+1444
+00:55:43,387 --> 00:55:48,268
+near the coasts that cause regrowth or
+
+1445
+00:55:45,708 --> 00:55:50,307
+growth of new coastline, new coastal
+
+1446
+00:55:48,268 --> 00:55:52,108
+land, even islands.
+
+1447
+00:55:50,307 --> 00:55:53,987
+Uh so the the goal is to make land
+
+1448
+00:55:52,108 --> 00:55:56,508
+post-sparse.
+
+1449
+00:55:53,987 --> 00:55:58,667
+>> Yeah, Alex was trying to be uh sci-fi
+
+1450
+00:55:56,507 --> 00:56:00,867
+here and think about like a whole new
+
+1451
+00:55:58,668 --> 00:56:02,948
+geography on the planet. And you just
+
+1452
+00:56:00,867 --> 00:56:04,708
+made me think of, you know, sea level
+
+1453
+00:56:02,947 --> 00:56:06,587
+rising and lowering. We didn't even talk
+
+1454
+00:56:04,708 --> 00:56:08,347
+about that. You know, the the the planet
+
+1455
+00:56:06,588 --> 00:56:10,668
+could look very different as a result. I
+
+1456
+00:56:08,347 --> 00:56:12,748
+don't know if we want to even go there.
+
+1457
+00:56:10,668 --> 00:56:13,907
+>> That's boring. Everyone My My goal is to
+
+1458
+00:56:12,748 --> 00:56:15,307
+to have the most interesting
+
+1459
+00:56:13,907 --> 00:56:17,547
+discussions, and I think everyone's
+
+1460
+00:56:15,307 --> 00:56:19,108
+aware of sea level rise already. Let's
+
+1461
+00:56:17,547 --> 00:56:19,227
+make the most of it and build some ocean
+
+1462
+00:56:19,108 --> 00:56:20,708
+colonies.
+
+1463
+00:56:19,228 --> 00:56:22,907
+>> Yeah, so Alex, take my question twice as
+
+1464
+00:56:20,708 --> 00:56:26,427
+interesting as I tried to do it.
+
+1465
+00:56:22,907 --> 00:56:28,867
+>> Eric, would you like your own island?
+
+1466
+00:56:26,427 --> 00:56:30,027
+>> Uh I may already have one.
+
+1467
+00:56:28,867 --> 00:56:31,107
+>> We visited?
+
+1468
+00:56:30,027 --> 00:56:31,867
+>> Absolutely. [gasps]
+
+1469
+00:56:31,108 --> 00:56:34,428
+>> Amazing.
+
+1470
+00:56:31,867 --> 00:56:37,427
+>> You know what's pretty neat is um uh
+
+1471
+00:56:34,427 --> 00:56:39,587
+some of these Pacific Island nations are
+
+1472
+00:56:37,427 --> 00:56:41,748
+experimenting with blockchain [snorts]
+
+1473
+00:56:39,588 --> 00:56:43,827
+um to highlight [gasps]
+
+1474
+00:56:41,748 --> 00:56:46,947
+um to give you an illustration, whether
+
+1475
+00:56:43,827 --> 00:56:47,907
+it's Kiribati, it's spelled Kiribati. I
+
+1476
+00:56:46,947 --> 00:56:50,347
+don't know why they pronounce it
+
+1477
+00:56:47,907 --> 00:56:52,987
+Kiribati. One day I'll learn. Or Palau
+
+1478
+00:56:50,347 --> 00:56:54,987
+or the Marshall Islands or Micronesia. A
+
+1479
+00:56:52,987 --> 00:56:56,547
+lot of these places, if you were to take
+
+1480
+00:56:54,987 --> 00:56:59,268
+all the little islands and scrunch them
+
+1481
+00:56:56,547 --> 00:57:01,347
+up, they're the size of the District of
+
+1482
+00:56:59,268 --> 00:57:03,188
+Columbia. But when you open them all up,
+
+1483
+00:57:01,347 --> 00:57:06,268
+it's the size of like half the United
+
+1484
+00:57:03,188 --> 00:57:07,748
+States, right? So tons and tons of
+
+1485
+00:57:06,268 --> 00:57:10,568
+little islands. And what they're
+
+1486
+00:57:07,748 --> 00:57:14,128
+experimenting with is
+
+1487
+00:57:10,568 --> 00:57:16,369
+blockchain fractional ownership.
+
+1488
+00:57:14,128 --> 00:57:18,648
+Uh so stay tuned on that. So you you
+
+1489
+00:57:16,369 --> 00:57:21,289
+might be able to own your own Pacific
+
+1490
+00:57:18,648 --> 00:57:23,528
+Island or at least a piece of it uh and
+
+1491
+00:57:21,289 --> 00:57:25,929
+uh it's a it's a QR code on your phone
+
+1492
+00:57:23,528 --> 00:57:27,409
+that allows you to visit. So stay tuned.
+
+1493
+00:57:25,929 --> 00:57:28,209
+>> Is China catching up with the United
+
+1494
+00:57:27,409 --> 00:57:30,369
+States in AI?
+
+1495
+00:57:28,208 --> 00:57:33,408
+>> I
+
+1496
+00:57:30,369 --> 00:57:36,329
+mean, it's catching up. It's it's
+
+1497
+00:57:33,409 --> 00:57:38,209
+it's maybe even potentially surpassing
+
+1498
+00:57:36,329 --> 00:57:40,568
+in some respects, right? So I would
+
+1499
+00:57:38,208 --> 00:57:42,568
+imagine um in certain areas of its
+
+1500
+00:57:40,568 --> 00:57:45,808
+domestic economy, it's deployed AI in
+
+1501
+00:57:42,568 --> 00:57:50,208
+places that we have not. Um I would
+
+1502
+00:57:45,809 --> 00:57:53,649
+guess globally that China China's um use
+
+1503
+00:57:50,208 --> 00:57:56,048
+of Chinese models um is becoming more
+
+1504
+00:57:53,648 --> 00:57:57,628
+dominant than the use of uh US AI models
+
+1505
+00:57:56,048 --> 00:57:59,688
+in some places.
+
+1506
+00:57:57,628 --> 00:58:04,449
+Um and China's, you know, trying to take
+
+1507
+00:57:59,688 --> 00:58:07,688
+a leadership role uh in sort of setting
+
+1508
+00:58:04,449 --> 00:58:13,289
+up some kind of of global organization
+
+1509
+00:58:07,688 --> 00:58:15,568
+um uh that will set standards and and um
+
+1510
+00:58:13,289 --> 00:58:18,689
+and sort of rally countries around, I
+
+1511
+00:58:15,568 --> 00:58:21,628
+think Chinese China's vision of AI
+
+1512
+00:58:18,688 --> 00:58:23,588
+through its um what's it called? It's
+
+1513
+00:58:21,628 --> 00:58:25,389
+World AI,
+
+1514
+00:58:23,588 --> 00:58:27,828
+you know, it was the World AI conference
+
+1515
+00:58:25,389 --> 00:58:30,389
+and organization. So I, you know, I I
+
+1516
+00:58:27,829 --> 00:58:33,329
+would guess in certain spaces that it is
+
+1517
+00:58:30,389 --> 00:58:35,869
+on par or even maybe leading um
+
+1518
+00:58:33,329 --> 00:58:39,548
+>> So for these quick questions, I guess do
+
+1519
+00:58:35,869 --> 00:58:41,789
+you have a unique knowledge on these
+
+1520
+00:58:39,548 --> 00:58:44,068
+that isn't mainstream or do you have a
+
+1521
+00:58:41,789 --> 00:58:46,549
+take on it that um you know, because you
+
+1522
+00:58:44,068 --> 00:58:48,148
+study China so much. So did DeepSeek
+
+1523
+00:58:46,548 --> 00:58:49,829
+demonstrate what what does DeepSeek
+
+1524
+00:58:48,148 --> 00:58:52,228
+demonstrate about China's ability to
+
+1525
+00:58:49,829 --> 00:58:53,589
+innovate?
+
+1526
+00:58:52,228 --> 00:58:56,188
+>> I mean, I don't think I have a unique
+
+1527
+00:58:53,588 --> 00:58:58,509
+take on this. I think um for for my
+
+1528
+00:58:56,188 --> 00:59:00,628
+money, what was most striking about
+
+1529
+00:58:58,509 --> 00:59:02,188
+DeepSeek was the degree to which all the
+
+1530
+00:59:00,628 --> 00:59:03,949
+people in my community were surprised,
+
+1531
+00:59:02,188 --> 00:59:05,268
+but when you talk to US AI companies,
+
+1532
+00:59:03,949 --> 00:59:07,588
+they were not surprised because they'd
+
+1533
+00:59:05,268 --> 00:59:09,868
+been tracking DeepSeek already.
+
+1534
+00:59:07,588 --> 00:59:12,389
+Um I think the fact that so much of
+
+1535
+00:59:09,869 --> 00:59:13,970
+DeepSeek's talent was homegrown, and
+
+1536
+00:59:12,389 --> 00:59:16,291
+that was a study that was done by my
+
+1537
+00:59:13,969 --> 00:59:18,451
+colleague uh Amy Zegart uh at the Hoover
+
+1538
+00:59:16,291 --> 00:59:20,730
+Institution. I think that was surprising
+
+1539
+00:59:18,451 --> 00:59:22,451
+to people. I think because there's been
+
+1540
+00:59:20,730 --> 00:59:23,769
+this sense that we'd been training the
+
+1541
+00:59:22,451 --> 00:59:25,570
+best AI talent.
+
+1542
+00:59:23,769 --> 00:59:27,331
+>> Yeah. So does China have an advantage in
+
+1543
+00:59:25,570 --> 00:59:29,290
+deploying AI because of its scale,
+
+1544
+00:59:27,331 --> 00:59:31,651
+manufacturing ecosystem, and centralized
+
+1545
+00:59:29,291 --> 00:59:33,411
+government? Any unique insight on that
+
+1546
+00:59:31,650 --> 00:59:35,411
+one?
+
+1547
+00:59:33,411 --> 00:59:37,610
+>> I I don't have No, I don't think I have
+
+1548
+00:59:35,411 --> 00:59:39,530
+unique insight on that. I mean, I think
+
+1549
+00:59:37,610 --> 00:59:41,969
+>> Where does America have a technological
+
+1550
+00:59:39,530 --> 00:59:44,891
+advantage that China will find difficult
+
+1551
+00:59:41,969 --> 00:59:46,690
+to overcome?
+
+1552
+00:59:44,891 --> 00:59:49,050
+>> I mean, our technological advantage is
+
+1553
+00:59:46,690 --> 00:59:51,050
+in our chips as it stands.
+
+1554
+00:59:49,050 --> 00:59:53,331
+Um and it's definitely proved difficult
+
+1555
+00:59:51,050 --> 00:59:55,170
+for China to overcome that short of
+
+1556
+00:59:53,331 --> 00:59:57,411
+smuggling them and and getting them
+
+1557
+00:59:55,170 --> 00:59:59,530
+through, you know, diversion, right? Or
+
+1558
+00:59:57,411 --> 01:00:02,291
+access through, you know, remote access.
+
+1559
+00:59:59,530 --> 01:00:04,009
+So I think right now that's probably our
+
+1560
+01:00:02,291 --> 01:00:06,530
+our our greatest advantage.
+
+1561
+01:00:04,010 --> 01:00:07,970
+>> So do you even even think, Mike, that
+
+1562
+01:00:06,530 --> 01:00:09,931
+programming language, you've created a
+
+1563
+01:00:07,969 --> 01:00:12,650
+number of programming languages, at
+
+1564
+01:00:09,931 --> 01:00:14,331
+least maybe more domain specific
+
+1565
+01:00:12,650 --> 01:00:16,170
+languages you created as you mentioned,
+
+1566
+01:00:14,331 --> 01:00:18,411
+Quell. I think there was PostQuell.
+
+1567
+01:00:16,170 --> 01:00:22,130
+Maybe there were others. Do you think
+
+1568
+01:00:18,411 --> 01:00:24,931
+humans even in the near term future will
+
+1569
+01:00:22,130 --> 01:00:27,170
+ever need to learn any programming
+
+1570
+01:00:24,931 --> 01:00:29,490
+languages at all, or will this just be
+
+1571
+01:00:27,170 --> 01:00:32,009
+handled under the hood by Claude and
+
+1572
+01:00:29,489 --> 01:00:34,729
+ChatGPT and frontier models in general
+
+1573
+01:00:32,010 --> 01:00:36,531
+and humans learn English uh for at least
+
+1574
+01:00:34,730 --> 01:00:38,451
+a few more years at least, and that's
+
+1575
+01:00:36,530 --> 01:00:39,610
+it. Programming languages as a whole are
+
+1576
+01:00:38,451 --> 01:00:41,891
+cooked. What do you think?
+
+1577
+01:00:39,610 --> 01:00:43,170
+>> That can be said about most everything
+
+1578
+01:00:41,891 --> 01:00:44,250
+in computer science.
+
+1579
+01:00:43,170 --> 01:00:44,710
+>> I agree.
+
+1580
+01:00:44,250 --> 01:00:46,331
+>> And and so
+
+1581
+01:00:44,710 --> 01:00:48,650
+>> So is computer science cooked? I mean,
+
+1582
+01:00:46,331 --> 01:00:50,811
+should should should the departments
+
+1583
+01:00:48,650 --> 01:00:52,931
+fold up shop uh in a graceful way over
+
+1584
+01:00:50,811 --> 01:00:54,730
+the next few years and just say, all
+
+1585
+01:00:52,931 --> 01:00:56,769
+right, field is over, let's move on to
+
+1586
+01:00:54,730 --> 01:00:59,570
+something else?
+
+1587
+01:00:56,769 --> 01:01:01,411
+>> I think there's a definite chance of
+
+1588
+01:00:59,570 --> 01:01:03,030
+that of that being the right thing to
+
+1589
+01:01:01,411 --> 01:01:04,811
+do.
+
+1590
+01:01:03,030 --> 01:01:06,769
+>> What do you think a graceful wind down
+
+1591
+01:01:04,811 --> 01:01:08,331
+of the discipline of academic computer
+
+1592
+01:01:06,769 --> 01:01:11,210
+science would look like?
+
+1593
+01:01:08,331 --> 01:01:14,431
+>> Uh everybody everybody would transition
+
+1594
+01:01:11,210 --> 01:01:16,251
+to to some other department.
+
+1595
+01:01:14,431 --> 01:01:19,172
+>> Do you have any favorites? What do you
+
+1596
+01:01:16,251 --> 01:01:22,251
+think? I mean, math also in in in the
+
+1597
+01:01:19,172 --> 01:01:24,092
+throes of similarly being cooked by AI.
+
+1598
+01:01:22,251 --> 01:01:26,931
+We see that every day. Do you have a
+
+1599
+01:01:24,092 --> 01:01:29,331
+favorite successor discipline for people
+
+1600
+01:01:26,931 --> 01:01:31,051
+in computer science to migrate to?
+
+1601
+01:01:29,331 --> 01:01:34,411
+>> Well, let me let me put the question
+
+1602
+01:01:31,052 --> 01:01:38,532
+more broadly, which is if you had an 18
+
+1603
+01:01:34,411 --> 01:01:41,331
+year old son uh or daughter, what would
+
+1604
+01:01:38,532 --> 01:01:43,932
+you advise, what career path would you
+
+1605
+01:01:41,331 --> 01:01:45,612
+advise that person to take?
+
+1606
+01:01:43,931 --> 01:01:46,692
+>> You want my view or is this a rhetorical
+
+1607
+01:01:45,612 --> 01:01:48,932
+question?
+
+1608
+01:01:46,692 --> 01:01:52,331
+>> Well, if you ask me that question, I
+
+1609
+01:01:48,931 --> 01:01:55,211
+would say, well, uh health health care
+
+1610
+01:01:52,331 --> 01:01:57,891
+and the building trades seem safe.
+
+1611
+01:01:55,211 --> 01:02:00,172
+Everything else seems to be a risk.
+
+1612
+01:01:57,891 --> 01:02:00,611
+>> For a few years, but a career
+
+1613
+01:02:00,172 --> 01:02:01,492
+presumably.
+
+1614
+01:02:00,612 --> 01:02:05,012
+>> Robots are coming.
+
+1615
+01:02:01,492 --> 01:02:06,812
+>> Yeah, as John says, robots and many
+
+1616
+01:02:05,012 --> 01:02:08,372
+other advances coming.
+
+1617
+01:02:06,811 --> 01:02:11,692
+Do you do you think, Mike, that health
+
+1618
+01:02:08,371 --> 01:02:14,331
+care and uh the trades, quote unquote,
+
+1619
+01:02:11,692 --> 01:02:16,052
+uh are uh on the timescale of say longer
+
+1620
+01:02:14,331 --> 01:02:17,172
+than five years are a safe bet for a
+
+1621
+01:02:16,052 --> 01:02:22,652
+career?
+
+1622
+01:02:17,172 --> 01:02:26,692
+>> Um that's a good question. I think uh
+
+1623
+01:02:22,652 --> 01:02:29,891
+That's a good question. I haven't uh
+
+1624
+01:02:26,692 --> 01:02:32,032
+will the building trades succumb to
+
+1625
+01:02:29,891 --> 01:02:34,711
+robotics?
+
+1626
+01:02:32,032 --> 01:02:36,952
+Uh that's a good question. And will
+
+1627
+01:02:34,711 --> 01:02:38,711
+health care succumb to robotics? We'll
+
+1628
+01:02:36,952 --> 01:02:40,712
+see. I mean
+
+1629
+01:02:38,711 --> 01:02:44,431
+>> I do think we're going to be finding
+
+1630
+01:02:40,711 --> 01:02:46,552
+ways to make better humans and use our,
+
+1631
+01:02:44,431 --> 01:02:48,071
+you know, what's unique about humanity
+
+1632
+01:02:46,552 --> 01:02:49,832
+to to help with that. And we're going to
+
+1633
+01:02:48,072 --> 01:02:52,552
+also have a symbiotic relationship with
+
+1634
+01:02:49,831 --> 01:02:54,831
+technology like we've never had before
+
+1635
+01:02:52,552 --> 01:02:58,032
+and everything is going to be different
+
+1636
+01:02:54,831 --> 01:02:59,751
+and uh we're at a transitional point and
+
+1637
+01:02:58,032 --> 01:03:01,512
+uh we're going to build on, you know,
+
+1638
+01:02:59,751 --> 01:03:03,351
+what is, but the the future is going to
+
+1639
+01:03:01,512 --> 01:03:07,352
+be very different.
+
+1640
+01:03:03,351 --> 01:03:09,991
+>> So you you have an 18 uh you have a high
+
+1641
+01:03:07,351 --> 01:03:10,391
+schoolish, collegeish
+
+1642
+01:03:09,992 --> 01:03:12,272
+kid.
+
+1643
+01:03:10,391 --> 01:03:15,751
+>> I I have yeah, I have a I have a son who
+
+1644
+01:03:12,271 --> 01:03:17,511
+graduated uh college. He's now working
+
+1645
+01:03:15,751 --> 01:03:20,012
+uh at Whoop. I have a daughter who's
+
+1646
+01:03:17,512 --> 01:03:23,813
+pre-med. I I try to tell her medicine's
+
+1647
+01:03:20,012 --> 01:03:25,452
+going to look very different. Um I and
+
+1648
+01:03:23,813 --> 01:03:27,492
+you know, I I think she's just trying to
+
+1649
+01:03:25,452 --> 01:03:29,452
+get through the way they teach medicine
+
+1650
+01:03:27,492 --> 01:03:32,052
+right now. And I have a young son who
+
+1651
+01:03:29,452 --> 01:03:34,652
+wants to study business and finance and
+
+1652
+01:03:32,052 --> 01:03:36,893
+I, you know, Cornell and Tulane and and
+
+1653
+01:03:34,652 --> 01:03:38,612
+I I do wonder,
+
+1654
+01:03:36,893 --> 01:03:40,653
+you know, what what those skills are
+
+1655
+01:03:38,612 --> 01:03:42,212
+going to offer and and what's the way
+
+1656
+01:03:40,652 --> 01:03:44,532
+for career advancement? Is everyone
+
+1657
+01:03:42,213 --> 01:03:47,333
+going to be doing startups and and, you
+
+1658
+01:03:44,532 --> 01:03:49,572
+know, working with AI? Uh and and I
+
+1659
+01:03:47,333 --> 01:03:52,093
+think, you know, these consultant firms
+
+1660
+01:03:49,572 --> 01:03:55,292
+and business schools and, you know, I I
+
+1661
+01:03:52,092 --> 01:03:57,252
+I think they're they're in for uh a rude
+
+1662
+01:03:55,293 --> 01:04:00,733
+awakening.
+
+1663
+01:03:57,253 --> 01:04:02,893
+>> So what would you tell your 18-year-old
+
+1664
+01:04:00,733 --> 01:04:06,653
+offspring to to as a
+
+1665
+01:04:02,893 --> 01:04:08,893
+>> I I tell them to to uh track uh
+
+1666
+01:04:06,652 --> 01:04:11,332
+everything that Alex Twister Gross is
+
+1667
+01:04:08,893 --> 01:04:13,092
+saying and uh make sure you understand
+
+1668
+01:04:11,333 --> 01:04:13,653
+it and and understand what it means for
+
+1669
+01:04:13,092 --> 01:04:15,332
+you.
+
+1670
+01:04:13,652 --> 01:04:18,132
+I I think it's important to follow these
+
+1671
+01:04:15,333 --> 01:04:19,572
+trends that uh that uh we've never been
+
+1672
+01:04:18,132 --> 01:04:21,652
+in a situation like this. You can't
+
+1673
+01:04:19,572 --> 01:04:25,292
+really pattern match to the way things
+
+1674
+01:04:21,652 --> 01:04:27,052
+have been. And uh I think find some best
+
+1675
+01:04:25,293 --> 01:04:29,972
+friends that you want to build a startup
+
+1676
+01:04:27,052 --> 01:04:31,972
+with and and um, you know, understand
+
+1677
+01:04:29,972 --> 01:04:33,733
+the landscape of uh where things are
+
+1678
+01:04:31,972 --> 01:04:34,893
+going. And I think there are a number of
+
+1679
+01:04:33,733 --> 01:04:36,853
+people that are going to just throw up
+
+1680
+01:04:34,893 --> 01:04:38,132
+their arms right now. A number of people
+
+1681
+01:04:36,853 --> 01:04:39,893
+are going to be bridged for the old
+
+1682
+01:04:38,132 --> 01:04:41,292
+economy to the new economy and then
+
+1683
+01:04:39,893 --> 01:04:44,813
+they're going to be leaders and people
+
+1684
+01:04:41,293 --> 01:04:44,813
+need to decide who they want to be.
+
+1685
+01:04:46,512 --> 01:04:51,232
+Which do you suspect is a bigger
+
+1686
+01:04:48,753 --> 01:04:55,633
+evolutionary leap? Going from chemistry
+
+1687
+01:04:51,233 --> 01:04:58,033
+to life or from life to intelligence?
+
+1688
+01:04:55,632 --> 01:05:00,312
+>> So I think life to intelligence seems
+
+1689
+01:04:58,032 --> 01:05:02,353
+like it took longer. Uh in terms of like
+
+1690
+01:05:00,313 --> 01:05:04,153
+the, you know, the astrophysical time
+
+1691
+01:05:02,353 --> 01:05:07,193
+scales of things, if you look at the
+
+1692
+01:05:04,152 --> 01:05:09,272
+geological record, almost as soon as the
+
+1693
+01:05:07,193 --> 01:05:10,833
+earth was ready for life, like it had a
+
+1694
+01:05:09,273 --> 01:05:12,593
+cool enough surface that had water on
+
+1695
+01:05:10,833 --> 01:05:14,072
+it, we start to see evidence of life.
+
+1696
+01:05:12,592 --> 01:05:15,672
+Like it's a it's a few hundred million
+
+1697
+01:05:14,072 --> 01:05:17,632
+years, which is like nothing in the
+
+1698
+01:05:15,672 --> 01:05:20,232
+terms of 13 billion years. It's like
+
+1699
+01:05:17,632 --> 01:05:21,254
+very quick. But then that life is just
+
+1700
+01:05:20,233 --> 01:05:23,495
+simple
+
+1701
+01:05:21,255 --> 01:05:24,735
+life for a few billion years before
+
+1702
+01:05:23,494 --> 01:05:26,014
+eventually we make the leap to
+
+1703
+01:05:24,735 --> 01:05:29,495
+multi-celled life and then things
+
+1704
+01:05:26,014 --> 01:05:31,254
+proliferate uh a lot. So it seems like
+
+1705
+01:05:29,494 --> 01:05:32,974
+on the Earth, again, sample size of one,
+
+1706
+01:05:31,255 --> 01:05:34,894
+hard to extrapolate, life happened
+
+1707
+01:05:32,974 --> 01:05:35,694
+quickly and intelligent life took a long
+
+1708
+01:05:34,894 --> 01:05:38,375
+time.
+
+1709
+01:05:35,695 --> 01:05:40,535
+So it might be that life is common, but
+
+1710
+01:05:38,375 --> 01:05:42,614
+that that big leap is to complicated
+
+1711
+01:05:40,534 --> 01:05:44,174
+multi-celled intelligent life.
+
+1712
+01:05:42,614 --> 01:05:47,574
+>> Actually, one last question. Imagine
+
+1713
+01:05:44,175 --> 01:05:49,935
+tomorrow we find a planet 10 to 40 light
+
+1714
+01:05:47,574 --> 01:05:52,094
+years away with an atmosphere containing
+
+1715
+01:05:49,934 --> 01:05:53,534
+something extremely difficult to explain
+
+1716
+01:05:52,094 --> 01:05:56,574
+without biology.
+
+1717
+01:05:53,534 --> 01:05:58,574
+How certain would we need to be before
+
+1718
+01:05:56,574 --> 01:06:00,934
+scientists would be willing to say we
+
+1719
+01:05:58,574 --> 01:06:02,574
+found life?
+
+1720
+01:06:00,934 --> 01:06:04,855
+>> So NASA actually developed a whole
+
+1721
+01:06:02,574 --> 01:06:07,855
+framework to answer this question in
+
+1722
+01:06:04,855 --> 01:06:09,775
+terms of like how unique is the signal?
+
+1723
+01:06:07,855 --> 01:06:12,094
+Can you confirm it any other way? How
+
+1724
+01:06:09,775 --> 01:06:14,135
+strong is it? Um so there is actually a
+
+1725
+01:06:12,094 --> 01:06:15,974
+whole like flowchart before you announce
+
+1726
+01:06:14,135 --> 01:06:19,095
+life that you're supposed to go through.
+
+1727
+01:06:15,974 --> 01:06:21,054
+Um but if it's a if it's a strong signal
+
+1728
+01:06:19,094 --> 01:06:23,294
+that can't be explained other ways uh
+
+1729
+01:06:21,054 --> 01:06:24,335
+and it's reproducible, then check,
+
+1730
+01:06:23,295 --> 01:06:25,775
+check, check.
+
+1731
+01:06:24,335 --> 01:06:27,414
+You go to the New York Times and you say
+
+1732
+01:06:25,775 --> 01:06:29,855
+we found life.
+
+1733
+01:06:27,414 --> 01:06:30,654
+>> Okay. Uh Alex, why don't you bring us
+
+1734
+01:06:29,855 --> 01:06:33,615
+home?
+
+1735
+01:06:30,655 --> 01:06:36,575
+>> Yeah, closing question/questions
+
+1736
+01:06:33,614 --> 01:06:39,214
+timelines. If you had to guess, what
+
+1737
+01:06:36,574 --> 01:06:42,214
+year would you say we will have the
+
+1738
+01:06:39,215 --> 01:06:45,535
+earliest year we will have confirmed
+
+1739
+01:06:42,215 --> 01:06:47,655
+through spectroscopic analysis, through
+
+1740
+01:06:45,534 --> 01:06:49,614
+any sort of other observations that we
+
+1741
+01:06:47,655 --> 01:06:51,655
+might have available
+
+1742
+01:06:49,614 --> 01:06:53,814
+a biosignature outside of our solar
+
+1743
+01:06:51,655 --> 01:06:53,815
+system?
+
+1744
+01:06:53,934 --> 01:06:58,494
+>> Outside of the solar system? Probably
+
+1745
+01:06:55,735 --> 01:07:00,055
+the 2040s. So like I genuinely it seems
+
+1746
+01:06:58,494 --> 01:07:03,134
+like habitable worlds is the only game
+
+1747
+01:07:00,054 --> 01:07:04,414
+in town that's on a path to doing that
+
+1748
+01:07:03,135 --> 01:07:06,335
+that, you know, has a project office,
+
+1749
+01:07:04,414 --> 01:07:09,094
+it's funded. It's it's not just a
+
+1750
+01:07:06,335 --> 01:07:10,894
+twinkle in someone's eye. Um so, you
+
+1751
+01:07:09,094 --> 01:07:12,855
+know, let's say 2045 just to be the
+
+1752
+01:07:10,894 --> 01:07:15,014
+middle of the decade. If we say our
+
+1753
+01:07:12,855 --> 01:07:17,295
+solar system, like I'm watching things
+
+1754
+01:07:15,014 --> 01:07:19,295
+like Europa Clipper with a lot of
+
+1755
+01:07:17,295 --> 01:07:21,454
+interest and Dragonfly going to Titan,
+
+1756
+01:07:19,295 --> 01:07:22,615
+like that we have not ruled out that
+
+1757
+01:07:21,454 --> 01:07:25,016
+there's life elsewhere in our solar
+
+1758
+01:07:22,615 --> 01:07:27,695
+system yet, or evidence of past life. Um
+
+1759
+01:07:25,016 --> 01:07:29,215
+so, that that's 2030s, right? Looking
+
+1760
+01:07:27,695 --> 01:07:30,576
+looking when those missions get there
+
+1761
+01:07:29,215 --> 01:07:31,835
+and start doing their things. So, that's
+
+1762
+01:07:30,576 --> 01:07:34,456
+exciting.
+
+1763
+01:07:31,835 --> 01:07:36,735
+>> Speculatively, the first year,
+
+1764
+01:07:34,456 --> 01:07:40,056
+conditioning on the answer being a year
+
+1765
+01:07:36,735 --> 01:07:42,175
+at all, that we will have through uh
+
+1766
+01:07:40,056 --> 01:07:44,615
+telescopic observation,
+
+1767
+01:07:42,175 --> 01:07:45,735
+technosignatures outside of our solar
+
+1768
+01:07:44,615 --> 01:07:48,215
+system.
+
+1769
+01:07:45,735 --> 01:07:50,576
+>> Ooh.
+
+1770
+01:07:48,215 --> 01:07:52,056
+One I feel like I I'm not confident
+
+1771
+01:07:50,576 --> 01:07:54,856
+enough that they exist to put a year on
+
+1772
+01:07:52,056 --> 01:07:56,976
+it. Roman the Roman data, five years on
+
+1773
+01:07:54,856 --> 01:07:58,856
+200 million stars is a really good
+
+1774
+01:07:56,976 --> 01:08:01,135
+chance that if they if they occur with
+
+1775
+01:07:58,856 --> 01:08:02,776
+any kind of frequency, we will we will
+
+1776
+01:08:01,135 --> 01:08:04,096
+see them.
+
+1777
+01:08:02,775 --> 01:08:06,655
+>> I'll ask then a more fundamental
+
+1778
+01:08:04,096 --> 01:08:10,135
+question. Your posterior probability
+
+1779
+01:08:06,655 --> 01:08:11,735
+assigned to their being technosignatures
+
+1780
+01:08:10,135 --> 01:08:13,735
+outside of our solar system that we
+
+1781
+01:08:11,735 --> 01:08:16,416
+could potentially observe.
+
+1782
+01:08:13,735 --> 01:08:16,975
+>> It's a flat prior between 0 and 100%.
+
+1783
+01:08:16,417 --> 01:08:17,496
+[laughter]
+
+1784
+01:08:16,975 --> 01:08:19,536
+I [gasps] don't know.
+
+1785
+01:08:17,496 --> 01:08:22,175
+>> Flat a flat posterior means you assign
+
+1786
+01:08:19,536 --> 01:08:23,376
+50% probability. It's either yes or no,
+
+1787
+01:08:22,175 --> 01:08:25,104
+right?
+
+1788
+01:08:23,376 --> 01:08:26,948
+>> Yeah. It's a coin flip. Again, ask me
+
+1789
+01:08:25,104 --> 01:08:28,734
+tomorrow after I've had a different cup
+
+1790
+01:08:26,948 --> 01:08:29,081
+of coffee, and I'll give you a different
+
+1791
+01:08:28,734 --> 01:08:30,983
+answer.
+
+1792
+01:08:29,081 --> 01:08:33,057
+>> It's this weird correlation, apparently
+
+1793
+01:08:30,983 --> 01:08:34,900
+causal relationship between caffeine and
+
+1794
+01:08:33,057 --> 01:08:35,576
+uh non-human intelligence outside our
+
+1795
+01:08:34,900 --> 01:08:37,654
+solar system.
+
+1796
+01:08:35,576 --> 01:08:39,536
+>> life Exactly. My outlook on life is
+
+1797
+01:08:37,654 --> 01:08:40,095
+absolutely driven by how much caffeine I
+
+1798
+01:08:39,536 --> 01:08:41,935
+have.
+
+1799
+01:08:40,095 --> 01:08:44,015
+>> We need adaptive optics for your
+
+1800
+01:08:41,935 --> 01:08:45,215
+caffeine consumption, apparently.
+
+1801
+01:08:44,015 --> 01:08:46,174
+>> That's right.
+
+1802
+01:08:45,215 --> 01:08:47,336
+Everyone should just supply me with
+
+1803
+01:08:46,175 --> 01:08:48,815
+caffeine all the time, and then I'll be
+
+1804
+01:08:47,336 --> 01:08:49,775
+like, life is everywhere, intelligence
+
+1805
+01:08:48,815 --> 01:08:50,416
+is everywhere. We're going to find it
+
+1806
+01:08:49,775 --> 01:08:53,095
+tomorrow.
+
+1807
+01:08:50,416 --> 01:08:56,215
+>> I I'll press you once more, maybe on
+
+1808
+01:08:53,095 --> 01:08:57,935
+timelines. What do you think if as we
+
+1809
+01:08:56,215 --> 01:09:00,416
+just did with the lightning round on
+
+1810
+01:08:57,935 --> 01:09:03,055
+posterior probability estimates for life
+
+1811
+01:09:00,416 --> 01:09:05,654
+at different places in our solar system,
+
+1812
+01:09:03,055 --> 01:09:07,734
+I'll press you for best estimates. Call
+
+1813
+01:09:05,654 --> 01:09:09,975
+these posterior maximum likelihood
+
+1814
+01:09:07,734 --> 01:09:13,694
+estimates for timelines, lightning
+
+1815
+01:09:09,975 --> 01:09:16,455
+round. First. First human to land on
+
+1816
+01:09:13,694 --> 01:09:18,654
+Mars. Maximum likelihood estimate of
+
+1817
+01:09:16,456 --> 01:09:20,775
+when that's going to happen.
+
+1818
+01:09:18,654 --> 01:09:21,615
+>> Sorry, the latest that might happen
+
+1819
+01:09:20,775 --> 01:09:24,815
+maximum?
+
+1820
+01:09:21,615 --> 01:09:27,356
+>> No, you you estimate the the likeliest
+
+1821
+01:09:24,815 --> 01:09:29,275
+year knowing what you know for when a
+
+1822
+01:09:27,356 --> 01:09:30,836
+human will land on Mars?
+
+1823
+01:09:29,275 --> 01:09:35,037
+>> 2040.
+
+1824
+01:09:30,837 --> 01:09:39,317
+>> 2040, wow. Okay. The year that life
+
+1825
+01:09:35,037 --> 01:09:43,715
+anywhere on, above, under Mars, past or
+
+1826
+01:09:39,317 --> 01:09:43,716
+present, is definitively confirmed.
+
+1827
+01:09:47,877 --> 01:09:53,676
+>> 20 Oh, confirmed. So that would mean we
+
+1828
+01:09:51,756 --> 01:09:54,837
+get the samples back and then they've
+
+1829
+01:09:53,676 --> 01:09:57,197
+had a chance to be analyzed on Earth.
+
+1830
+01:09:54,837 --> 01:09:59,197
+>> Or we go to the samples.
+
+1831
+01:09:57,197 --> 01:10:01,356
+>> Uh, [gasps] but they still have to still
+
+1832
+01:09:59,197 --> 01:10:04,078
+have to get
+
+1833
+01:10:01,356 --> 01:10:07,596
+Life on another planet, you need you
+
+1834
+01:10:04,078 --> 01:10:09,797
+need peer review. You need the you you
+
+1835
+01:10:07,596 --> 01:10:10,856
+need it needs to be for real. So I think
+
+1836
+01:10:09,796 --> 01:10:12,817
+it's like 2040.
+
+1837
+01:10:10,856 --> 01:10:15,216
+>> Mars. 2040. Okay.
+
+1838
+01:10:12,817 --> 01:10:17,978
+>> The Yeah, yeah. Well, so then you well,
+
+1839
+01:10:15,216 --> 01:10:20,176
+okay, so I think 2040 because that's
+
+1840
+01:10:17,978 --> 01:10:23,018
+robotic when you bring it back. Having
+
+1841
+01:10:20,176 --> 01:10:25,856
+the infrastructure to have that kind of
+
+1842
+01:10:23,018 --> 01:10:28,256
+human presence on Mars, even if we do
+
+1843
+01:10:25,856 --> 01:10:29,537
+get there 2035,
+
+1844
+01:10:28,256 --> 01:10:32,416
+you know, you're not going to have the
+
+1845
+01:10:29,537 --> 01:10:34,416
+the infrastructure there yet to do that
+
+1846
+01:10:32,417 --> 01:10:36,297
+kind of in situ analysis.
+
+1847
+01:10:34,417 --> 01:10:38,377
+Um, yeah, I think it's got to be peer
+
+1848
+01:10:36,296 --> 01:10:40,856
+reviewed. And I'm an engineer. I'm not a
+
+1849
+01:10:38,377 --> 01:10:41,018
+scientist, right? So, okay, so that's
+
+1850
+01:10:40,856 --> 01:10:43,537
+mine.
+
+1851
+01:10:41,018 --> 01:10:47,417
+>> The the the first year that there are at
+
+1852
+01:10:43,537 --> 01:10:47,416
+least a thousand humans on Mars.
+
+1853
+01:10:48,737 --> 01:10:53,578
+>> A thousand humans on Mars?
+
+1854
+01:10:54,256 --> 01:11:00,216
+It's 2026.
+
+1855
+01:10:56,216 --> 01:11:00,216
+A thousand humans on Mars.
+
+1856
+01:11:01,518 --> 01:11:07,676
+Hmm. I'll be optimistic about this one.
+
+1857
+01:11:04,997 --> 01:11:10,876
+2055.
+
+1858
+01:11:07,676 --> 01:11:13,268
+>> That's optimistic. Okay. Optimism is
+
+1859
+01:11:10,877 --> 01:11:13,637
+definitely subjective in this universe.
+
+1860
+01:11:13,269 --> 01:11:15,078
+[laughter]
+
+1861
+01:11:13,636 --> 01:11:18,157
+>> Actually, and just on that one, what's
+
+1862
+01:11:15,078 --> 01:11:20,677
+the ratio of robots to humans on Mars
+
+1863
+01:11:18,157 --> 01:11:22,797
+when we get to a thousand?
+
+1864
+01:11:20,676 --> 01:11:25,557
+>> Oh, uh, well, and if it it depends on if
+
+1865
+01:11:22,796 --> 01:11:29,538
+you include rovers and hellies, but I
+
+1866
+01:11:25,557 --> 01:11:34,338
+think every human is supported by
+
+1867
+01:11:29,538 --> 01:11:37,219
+to is at least five robotic um partners,
+
+1868
+01:11:34,338 --> 01:11:40,899
+hellies, rovers, you know, Optimus
+
+1869
+01:11:37,219 --> 01:11:44,498
+androids. Um uh yeah, I think it's uh
+
+1870
+01:11:40,899 --> 01:11:47,378
+they're they're far more robotic uh
+
+1871
+01:11:44,498 --> 01:11:48,738
+helpers than there are humans.
+
+1872
+01:11:47,378 --> 01:11:51,179
+>> The first year that there are a
+
+1873
+01:11:48,738 --> 01:11:54,338
+thousand, at least a thousand humans on
+
+1874
+01:11:51,179 --> 01:11:54,338
+the moon or under the moon.
+
+1875
+01:11:55,219 --> 01:12:00,418
+>> On the moon or under the moon, a
+
+1876
+01:11:57,498 --> 01:12:02,179
+thousand humans.
+
+1877
+01:12:00,418 --> 01:12:04,698
+Fascinating.
+
+1878
+01:12:02,179 --> 01:12:06,319
+It's 2026,
+
+1879
+01:12:04,698 --> 01:12:08,438
+uh 2040.
+
+1880
+01:12:06,319 --> 01:12:09,879
+>> There's a lot in the news about Artemis
+
+1881
+01:12:08,439 --> 01:12:11,239
+and you know, Artemis II just went
+
+1882
+01:12:09,878 --> 01:12:14,479
+around the moon. I spent some time with
+
+1883
+01:12:11,238 --> 01:12:16,878
+Victor Glover Jr. recently. Um can you
+
+1884
+01:12:14,479 --> 01:12:18,079
+share things you know about Artemis or
+
+1885
+01:12:16,878 --> 01:12:20,399
+things you're thinking about Artemis
+
+1886
+01:12:18,078 --> 01:12:22,278
+that may not be common knowledge or
+
+1887
+01:12:20,399 --> 01:12:23,399
+mainstream or counterintuitive to what
+
+1888
+01:12:22,279 --> 01:12:26,759
+people are talking about?
+
+1889
+01:12:23,399 --> 01:12:29,079
+>> Yeah, well, I mean, I I
+
+1890
+01:12:26,759 --> 01:12:31,359
+very much am looking forward to seeing
+
+1891
+01:12:29,078 --> 01:12:33,358
+people getting back to the moon. I mean,
+
+1892
+01:12:31,359 --> 01:12:35,999
+I was fortunate enough, I'm old enough,
+
+1893
+01:12:33,359 --> 01:12:38,319
+I I lived through the Apollo program
+
+1894
+01:12:35,998 --> 01:12:41,118
+back when I was a graduate student and
+
+1895
+01:12:38,319 --> 01:12:45,399
+I'd love to see us go back there.
+
+1896
+01:12:41,118 --> 01:12:49,078
+Um what NASA is trying to do with
+
+1897
+01:12:45,399 --> 01:12:53,679
+Artemis, when you really look at it in
+
+1898
+01:12:49,078 --> 01:12:56,104
+detail, is much more uh challenging than
+
+1899
+01:12:53,679 --> 01:12:58,099
+Apollo. I mean, in Apollo, the goal
+
+1900
+01:12:56,104 --> 01:13:00,178
+[gasps] was to land someone on the moon
+
+1901
+01:12:58,099 --> 01:13:02,378
+and bring them back safely and actually
+
+1902
+01:13:00,179 --> 01:13:05,658
+we did a lot more than that. We had, you
+
+1903
+01:13:02,378 --> 01:13:08,939
+know, we we did it a half a dozen times,
+
+1904
+01:13:05,658 --> 01:13:10,658
+but it was not a sustainable program.
+
+1905
+01:13:08,939 --> 01:13:15,219
+It was never designed to be a
+
+1906
+01:13:10,658 --> 01:13:19,058
+sustainable program. Now, NASA wants to
+
+1907
+01:13:15,219 --> 01:13:22,618
+go back to the moon in a sustainable way
+
+1908
+01:13:19,059 --> 01:13:26,538
+and uh actually build and maintain a
+
+1909
+01:13:22,618 --> 01:13:29,538
+permanently staffed uh scientific base
+
+1910
+01:13:26,538 --> 01:13:32,539
+on the moon sort of like we have on the
+
+1911
+01:13:29,538 --> 01:13:35,460
+South Pole here on the Earth.
+
+1912
+01:13:32,539 --> 01:13:38,140
+Much more challenging than Apollo, and
+
+1913
+01:13:35,460 --> 01:13:39,939
+yet they have only a fraction of the
+
+1914
+01:13:38,140 --> 01:13:44,100
+budget that Apollo had.
+
+1915
+01:13:39,939 --> 01:13:48,179
+And and as a result, um the Artemis
+
+1916
+01:13:44,100 --> 01:13:50,860
+program is proceeding with far less
+
+1917
+01:13:48,180 --> 01:13:53,380
+testing than we did in Apollo. I mean,
+
+1918
+01:13:50,859 --> 01:13:57,339
+it's it's hard to believe that the
+
+1919
+01:13:53,380 --> 01:14:00,020
+original plan for Artemis after, you
+
+1920
+01:13:57,340 --> 01:14:03,579
+know, Artemis II, okay. I mean, it was
+
+1921
+01:14:00,020 --> 01:14:05,820
+great. I I love the these guys went
+
+1922
+01:14:03,579 --> 01:14:08,659
+around the moon. They were further away
+
+1923
+01:14:05,819 --> 01:14:10,359
+than any other people. But why why were
+
+1924
+01:14:08,659 --> 01:14:12,840
+they further away? Well, it's because
+
+1925
+01:14:10,359 --> 01:14:15,479
+they had to do a a slingshot around the
+
+1926
+01:14:12,840 --> 01:14:19,480
+moon. They didn't have enough propellant
+
+1927
+01:14:15,479 --> 01:14:22,159
+in their uh service module to go into
+
+1928
+01:14:19,479 --> 01:14:24,759
+orbit around the moon. I mean, people
+
+1929
+01:14:22,159 --> 01:14:28,079
+sometimes compared it to Apollo 8, but
+
+1930
+01:14:24,760 --> 01:14:30,360
+it wasn't. Um our capability is less
+
+1931
+01:14:28,079 --> 01:14:32,000
+than we had in Apollo. We have less
+
+1932
+01:14:30,359 --> 01:14:34,960
+resources.
+
+1933
+01:14:32,000 --> 01:14:37,079
+And as a result, um you know, back in
+
+1934
+01:14:34,960 --> 01:14:39,079
+Apollo, we were flying every few months,
+
+1935
+01:14:37,079 --> 01:14:41,800
+and now we're flying every one to two
+
+1936
+01:14:39,079 --> 01:14:43,119
+years. So there's less training and
+
+1937
+01:14:41,800 --> 01:14:45,600
+mission control.
+
+1938
+01:14:43,119 --> 01:14:48,279
+>> So computers have been optimizing shapes
+
+1939
+01:14:45,600 --> 01:14:51,640
+since the 1980s. What's actually new
+
+1940
+01:14:48,279 --> 01:14:53,399
+here uh and what isn't?
+
+1941
+01:14:51,640 --> 01:14:55,320
+>> Yeah, so when it comes to, you know,
+
+1942
+01:14:53,399 --> 01:14:56,920
+these evolved structures, these, you
+
+1943
+01:14:55,319 --> 01:14:59,902
+know, lightweight sort of alien looking
+
+1944
+01:14:56,920 --> 01:15:01,840
+structures, here's one that's complex.
+
+1945
+01:14:59,902 --> 01:15:03,560
+[gasps] Here's one that is a bit a bit
+
+1946
+01:15:01,840 --> 01:15:05,800
+simpler.
+
+1947
+01:15:03,560 --> 01:15:07,960
+You know, these use an underlying method
+
+1948
+01:15:05,800 --> 01:15:10,279
+called topology optimization. Uh it kind
+
+1949
+01:15:07,960 --> 01:15:12,640
+of got rebranded as generative design.
+
+1950
+01:15:10,279 --> 01:15:14,079
+And that, you know, kind of like neural
+
+1951
+01:15:12,640 --> 01:15:17,020
+networks themselves, you know, they go
+
+1952
+01:15:14,079 --> 01:15:20,100
+back, they go way back. And really, it's
+
+1953
+01:15:17,020 --> 01:15:22,180
+GPU acceleration that has enabled them
+
+1954
+01:15:20,100 --> 01:15:24,300
+to be really powerful and to scale. And
+
+1955
+01:15:22,180 --> 01:15:27,220
+it's similar for topology optimization.
+
+1956
+01:15:24,300 --> 01:15:28,619
+So when this was first invented, you
+
+1957
+01:15:27,220 --> 01:15:31,619
+would basically get this, you know,
+
+1958
+01:15:28,619 --> 01:15:33,822
+weird triangular mesh that you you then
+
+1959
+01:15:31,619 --> 01:15:36,221
+have to like manually wrap to make it
+
+1960
+01:15:33,822 --> 01:15:37,742
+look like, you know, a machineable part.
+
+1961
+01:15:36,221 --> 01:15:39,541
+Uh nowadays that can be done
+
+1962
+01:15:37,742 --> 01:15:41,061
+automatically. So it really is the
+
+1963
+01:15:39,541 --> 01:15:43,461
+advancement of technology sort of
+
+1964
+01:15:41,061 --> 01:15:46,501
+wrapped around that that has enabled it.
+
+1965
+01:15:43,461 --> 01:15:48,900
+So now you can go from
+
+1966
+01:15:46,501 --> 01:15:51,181
+having the requirements of what your
+
+1967
+01:15:48,900 --> 01:15:52,301
+structure has to do to having a design
+
+1968
+01:15:51,181 --> 01:15:54,841
+like this ready to go off to
+
+1969
+01:15:52,301 --> 01:15:55,500
+manufacturing in hours.
+
+1970
+01:15:54,841 --> 01:15:58,061
+And [gasps]
+
+1971
+01:15:55,501 --> 01:15:59,702
+previously topology optimization
+
+1972
+01:15:58,061 --> 01:16:01,582
+would take a lot of manual effort. A lot
+
+1973
+01:15:59,702 --> 01:16:03,940
+of manual effort to set up, a lot of
+
+1974
+01:16:01,582 --> 01:16:06,061
+computation and time to run, and then to
+
+1975
+01:16:03,940 --> 01:16:08,381
+take that run and turn it into something
+
+1976
+01:16:06,061 --> 01:16:10,862
+that you can just go make was a big
+
+1977
+01:16:08,381 --> 01:16:13,900
+effort. So really it's more about making
+
+1978
+01:16:10,862 --> 01:16:15,221
+it easy, right? That is sort of uh what
+
+1979
+01:16:13,900 --> 01:16:17,301
+you have to do to get technologies
+
+1980
+01:16:15,221 --> 01:16:17,701
+adopted. So we've wrapped a process
+
+1981
+01:16:17,301 --> 01:16:18,781
+around it.
+
+1982
+01:16:17,702 --> 01:16:20,900
+>> So so building So so building off of
+
+1983
+01:16:18,782 --> 01:16:22,822
+that, text to spaceship. Paint the
+
+1984
+01:16:20,900 --> 01:16:24,541
+picture. 10 years from now, what does
+
+1985
+01:16:22,822 --> 01:16:26,061
+building a mission like Roman that just
+
+1986
+01:16:24,541 --> 01:16:29,101
+went up, going to look at 200 million
+
+1987
+01:16:26,061 --> 01:16:31,461
+stars, I believe, uh look like? Is it Is
+
+1988
+01:16:29,101 --> 01:16:35,061
+it Jarvis?
+
+1989
+01:16:31,461 --> 01:16:36,981
+>> Multiplayer Jarvis for spacecraft design
+
+1990
+01:16:35,061 --> 01:16:38,940
+really is the goal. So I think it does
+
+1991
+01:16:36,980 --> 01:16:41,426
+look a lot like Jarvis where you have
+
+1992
+01:16:38,940 --> 01:16:43,301
+humans and AI agents collaborating.
+
+1993
+01:16:41,426 --> 01:16:45,781
+[gasps] Uh and I haven't seen a lot of
+
+1994
+01:16:43,301 --> 01:16:47,822
+work on this yet, but collaborating in
+
+1995
+01:16:45,782 --> 01:16:49,541
+an augmented reality or virtual reality
+
+1996
+01:16:47,822 --> 01:16:51,202
+space so you can sort of build the
+
+1997
+01:16:49,541 --> 01:16:52,742
+virtual thing before you start making
+
+1998
+01:16:51,202 --> 01:16:54,742
+it.
+
+1999
+01:16:52,742 --> 01:16:57,101
+Uh and having multiple teams of people
+
+2000
+01:16:54,742 --> 01:16:58,900
+come in, look at the design, edit it in
+
+2001
+01:16:57,101 --> 01:17:01,341
+real time with AI agents, do the
+
+2002
+01:16:58,900 --> 01:17:02,980
+simulations, uh and then have confidence
+
+2003
+01:17:01,341 --> 01:17:04,241
+that you can, you know, go forward to
+
+2004
+01:17:02,980 --> 01:17:06,121
+the testing phase. I think it really
+
+2005
+01:17:04,242 --> 01:17:08,122
+does Yeah, it looks like Jarvis. That's
+
+2006
+01:17:06,122 --> 01:17:09,642
+what That's what a lot of people uh want
+
+2007
+01:17:08,122 --> 01:17:09,802
+to build. But multiplayer, that is
+
+2008
+01:17:09,641 --> 01:17:11,520
+important.
+
+2009
+01:17:09,801 --> 01:17:13,641
+>> So So your your balloon payload, and
+
+2010
+01:17:11,520 --> 01:17:16,201
+maybe explain what that payload was,
+
+2011
+01:17:13,641 --> 01:17:19,322
+went from idea to installed hardware in
+
+2012
+01:17:16,202 --> 01:17:23,082
+12 weeks. What breaks first when you try
+
+2013
+01:17:19,322 --> 01:17:24,961
+to do that to a whole mission?
+
+2014
+01:17:23,082 --> 01:17:25,541
+>> Yeah, I think one of the challenges that
+
+2015
+01:17:24,961 --> 01:17:27,001
+you start to
+
+2016
+01:17:25,541 --> 01:17:27,520
+>> Maybe maybe just say what the balloon is
+
+2017
+01:17:27,001 --> 01:17:28,440
+also.
+
+2018
+01:17:27,520 --> 01:17:31,681
+>> Okay. So
+
+2019
+01:17:28,440 --> 01:17:34,841
+So NASA scientific balloons are a way
+
+2020
+01:17:31,681 --> 01:17:38,412
+for um us to test out new technologies
+
+2021
+01:17:34,841 --> 01:17:39,582
+in sort of a low impact platform. So
+
+2022
+01:17:38,412 --> 01:17:40,662
+[gasps] we can launch these balloons,
+
+2023
+01:17:39,582 --> 01:17:43,021
+they're like the size of a football
+
+2024
+01:17:40,662 --> 01:17:44,422
+stadium. They go way up to like 40
+
+2025
+01:17:43,021 --> 01:17:45,643
+kilometers above most of Earth's
+
+2026
+01:17:44,422 --> 01:17:46,742
+atmosphere.
+
+2027
+01:17:45,643 --> 01:17:49,382
+And they're sort of at the edge of
+
+2028
+01:17:46,743 --> 01:17:51,143
+space. So they're a great platform to
+
+2029
+01:17:49,382 --> 01:17:52,742
+use to new technologies. You know, I
+
+2030
+01:17:51,143 --> 01:17:55,021
+worked on a mission where you can
+
+2031
+01:17:52,743 --> 01:17:57,743
+actually look at the atmospheres of
+
+2032
+01:17:55,021 --> 01:18:00,103
+exoplanets from a balloon over
+
+2033
+01:17:57,743 --> 01:18:02,903
+Antarctica. So it it's hovering over
+
+2034
+01:18:00,103 --> 01:18:05,021
+Antarctica and it can just stare at the
+
+2035
+01:18:02,903 --> 01:18:06,463
+stars as the earth earth wheels
+
+2036
+01:18:05,021 --> 01:18:07,903
+underneath it. [gasps] Uh but the
+
+2037
+01:18:06,462 --> 01:18:10,662
+balloon that you're talking about, the
+
+2038
+01:18:07,903 --> 01:18:12,983
+Texas Spaceship One mission was the boot
+
+2039
+01:18:10,662 --> 01:18:15,182
+balloon where you can sort of bolt on.
+
+2040
+01:18:12,983 --> 01:18:17,983
+It's like a big cube and it's pretty low
+
+2041
+01:18:15,182 --> 01:18:19,823
+impact to just bolt on uh a payload that
+
+2042
+01:18:17,983 --> 01:18:21,302
+you have and as long as it's safe, uh
+
+2043
+01:18:19,823 --> 01:18:23,021
+you're allowed to put on almost anything
+
+2044
+01:18:21,302 --> 01:18:24,863
+you want to raise the technology level.
+
+2045
+01:18:23,021 --> 01:18:27,582
+So that was [gasps]
+
+2046
+01:18:24,863 --> 01:18:29,061
+sort of the story behind that payload.
+
+2047
+01:18:27,582 --> 01:18:32,862
+And you know, we didn't get a lot of
+
+2048
+01:18:29,061 --> 01:18:35,262
+time when we were made aware of this
+
+2049
+01:18:32,863 --> 01:18:37,222
+opportunity, we really only had about 12
+
+2050
+01:18:35,262 --> 01:18:39,542
+weeks from the kickoff meeting to
+
+2051
+01:18:37,222 --> 01:18:42,823
+bolting it on down at Wallops.
+
+2052
+01:18:39,542 --> 01:18:45,663
+And that is something that um is pretty
+
+2053
+01:18:42,823 --> 01:18:48,182
+fast in NASA terms. But what breaks, I
+
+2054
+01:18:45,662 --> 01:18:51,422
+think is you can
+
+2055
+01:18:48,182 --> 01:18:53,103
+create so much complexity so quickly
+
+2056
+01:18:51,422 --> 01:18:55,422
+that
+
+2057
+01:18:53,103 --> 01:18:56,823
+humans reviewing it uh can end up being
+
+2058
+01:18:55,422 --> 01:18:58,422
+a bottleneck. And I think people are
+
+2059
+01:18:56,823 --> 01:18:58,783
+saying the same thing with in the code
+
+2060
+01:18:58,422 --> 01:19:01,302
+world.
+
+2061
+01:18:58,783 --> 01:19:03,103
+>> I I want to go back to Starlud. Uh if
+
+2062
+01:19:01,302 --> 01:19:06,103
+you achieve your vision over the next
+
+2063
+01:19:03,103 --> 01:19:08,502
+decade, what percentage of global AI
+
+2064
+01:19:06,103 --> 01:19:10,382
+training and inference moves off planet?
+
+2065
+01:19:08,502 --> 01:19:13,103
+And how does that change Earth's power
+
+2066
+01:19:10,382 --> 01:19:15,862
+grid? I I'm thinking very practically
+
+2067
+01:19:13,103 --> 01:19:18,302
+about how you can kind of change how we
+
+2068
+01:19:15,863 --> 01:19:20,463
+do things in the near term. You know, 10
+
+2069
+01:19:18,302 --> 01:19:21,983
+years is relatively near term compared
+
+2070
+01:19:20,462 --> 01:19:25,782
+to 80,000 years.
+
+2071
+01:19:21,983 --> 01:19:27,823
+>> Yeah. Um so the number of that I that I
+
+2072
+01:19:25,783 --> 01:19:29,943
+often give is within 10 years, I think
+
+2073
+01:19:27,823 --> 01:19:33,423
+most new compute capacity will be being
+
+2074
+01:19:29,943 --> 01:19:34,903
+built in space. Um within 10 years, that
+
+2075
+01:19:33,422 --> 01:19:36,902
+that's likely to be on the order of a
+
+2076
+01:19:34,903 --> 01:19:37,743
+trillion dollars a year of capex at that
+
+2077
+01:19:36,903 --> 01:19:39,344
+point.
+
+2078
+01:19:37,743 --> 01:19:40,704
+Um so I think we are talking about by
+
+2079
+01:19:39,344 --> 01:19:42,984
+far the largest infrastructure project
+
+2080
+01:19:40,703 --> 01:19:45,543
+ever. Um but what that
+
+2081
+01:19:42,984 --> 01:19:47,450
+>> Hoover dams.
+
+2082
+01:19:45,543 --> 01:19:48,903
+>> Yeah, much larger than that.
+
+2083
+01:19:47,449 --> 01:19:50,063
+[laughter] Yeah. Um
+
+2084
+01:19:48,904 --> 01:19:52,904
+>> Plural.
+
+2085
+01:19:50,064 --> 01:19:54,984
+>> Hoover dams, yes, yes, yes.
+
+2086
+01:19:52,904 --> 01:19:56,624
+Um but that doesn't necessarily mean
+
+2087
+01:19:54,984 --> 01:19:58,944
+that a particularly large percentage of
+
+2088
+01:19:56,623 --> 01:20:00,903
+total computers in space in 10 years.
+
+2089
+01:19:58,944 --> 01:20:03,584
+And the way a good analogy for this I
+
+2090
+01:20:00,904 --> 01:20:04,784
+think is is the electric car revolution.
+
+2091
+01:20:03,583 --> 01:20:06,304
+So there are certain places in the world
+
+2092
+01:20:04,783 --> 01:20:07,823
+where more than half of all electric
+
+2093
+01:20:06,304 --> 01:20:09,684
+cars, or more than half of cars coming
+
+2094
+01:20:07,823 --> 01:20:11,203
+off the production line are electric.
+
+2095
+01:20:09,684 --> 01:20:13,444
+If [gasps] you ask what's the total
+
+2096
+01:20:11,203 --> 01:20:15,764
+percentage of electric cars on the road,
+
+2097
+01:20:13,444 --> 01:20:17,044
+you're talking about like 4 or 5%. And
+
+2098
+01:20:15,764 --> 01:20:19,163
+the reason is it just takes a long time
+
+2099
+01:20:17,043 --> 01:20:20,844
+to replace the fleet. Um and I think
+
+2100
+01:20:19,163 --> 01:20:22,844
+given the build out that we're seeing
+
+2101
+01:20:20,844 --> 01:20:25,963
+now with terrestrial compute, it will
+
+2102
+01:20:22,844 --> 01:20:27,003
+take a long time to for there to be more
+
+2103
+01:20:25,963 --> 01:20:28,684
+compute in space than there is
+
+2104
+01:20:27,003 --> 01:20:30,163
+terrestrially. So let's say in 10 years,
+
+2105
+01:20:28,684 --> 01:20:32,284
+more than half of new computer on any
+
+2106
+01:20:30,163 --> 01:20:34,163
+given year will be in space. Still
+
+2107
+01:20:32,283 --> 01:20:35,884
+probably less than 5% of the total
+
+2108
+01:20:34,163 --> 01:20:36,563
+amount of compute will be in space in 10
+
+2109
+01:20:35,884 --> 01:20:38,604
+years.
+
+2110
+01:20:36,564 --> 01:20:41,804
+>> I think we have a ways to go and it's
+
+2111
+01:20:38,604 --> 01:20:44,564
+it's the trouble with the biological AI
+
+2112
+01:20:41,804 --> 01:20:45,989
+is it's very we don't yet have good um
+
+2113
+01:20:44,564 --> 01:20:48,218
+we don't have scaling laws. We don't
+
+2114
+01:20:45,989 --> 01:20:50,445
+know how far we are from from success.
+
+2115
+01:20:48,217 --> 01:20:52,747
+So I I can say with great certainty it
+
+2116
+01:20:50,445 --> 01:20:54,604
+will get better, but it's really hard to
+
+2117
+01:20:52,747 --> 01:20:56,609
+know how long it's going to take.
+
+2118
+01:20:54,604 --> 01:20:58,763
+>> That was going to be my question. I
+
+2119
+01:20:56,609 --> 01:21:00,768
+mean, so maybe I'm just, uh, slightly by
+
+2120
+01:20:58,764 --> 01:21:03,070
+order of magnitude or or two more
+
+2121
+01:21:00,769 --> 01:21:05,002
+optimistic that this is going to work
+
+2122
+01:21:03,070 --> 01:21:07,305
+out really well, really soon. But
+
+2123
+01:21:05,002 --> 01:21:09,606
+scaling laws, uh benchmarks and Evals,
+
+2124
+01:21:07,305 --> 01:21:11,761
+do you have you thought about putting
+
+2125
+01:21:09,606 --> 01:21:13,840
+together a, uh, Terraform bench, as it
+
+2126
+01:21:11,761 --> 01:21:16,291
+were? benchmark that you you, to the
+
+2127
+01:21:13,840 --> 01:21:18,965
+extent that you're in possession of held
+
+2128
+01:21:16,291 --> 01:21:21,489
+out information around the environmental
+
+2129
+01:21:18,965 --> 01:21:23,735
+proclivities or tolerances of microbes,
+
+2130
+01:21:21,489 --> 01:21:25,724
+launching a Terraform bench that all
+
+2131
+01:21:23,735 --> 01:21:27,876
+[gasps] the frontier labs can fall over
+
+2132
+01:21:25,724 --> 01:21:30,253
+each other to see? Oh, they're already
+
+2133
+01:21:27,877 --> 01:21:32,631
+building in native protein synthesis
+
+2134
+01:21:30,253 --> 01:21:34,561
+capabilities. Even in the past month or
+
+2135
+01:21:32,631 --> 01:21:36,864
+two, we've seen huge lumps, uh, huge
+
+2136
+01:21:34,561 --> 01:21:38,583
+jumps in those capabilities. Would be
+
+2137
+01:21:36,863 --> 01:21:41,103
+lovely to have them fall over each other
+
+2138
+01:21:38,583 --> 01:21:41,784
+to to bench max out on a Terraform bench
+
+2139
+01:21:41,104 --> 01:21:43,784
+that you launch.
+
+2140
+01:21:41,784 --> 01:21:45,104
+>> Indeed. I I literally I wrote it down.
+
+2141
+01:21:43,784 --> 01:21:46,425
+Terraform Bench. Yeah, we've been
+
+2142
+01:21:45,104 --> 01:21:48,625
+thinking about releasing some of the
+
+2143
+01:21:46,425 --> 01:21:51,625
+functional genomics like as an eval,
+
+2144
+01:21:48,625 --> 01:21:57,064
+right? So the current models, so like
+
+2145
+01:21:51,625 --> 01:21:58,824
+Evo 2 and and others are um right now it
+
+2146
+01:21:57,064 --> 01:22:00,864
+looks like just super overfit. So
+
+2147
+01:21:58,824 --> 01:22:04,185
+they're actually really, really bad at
+
+2148
+01:22:00,864 --> 01:22:07,024
+predicting which genes are are helpful
+
+2149
+01:22:04,185 --> 01:22:08,505
+um on Mars. Um and yeah, no, that would
+
+2150
+01:22:07,024 --> 01:22:10,224
+be awesome. I literally wrote it I wrote
+
+2151
+01:22:08,505 --> 01:22:11,065
+it in my I wrote it down. Terraform
+
+2152
+01:22:10,225 --> 01:22:12,105
+Bench. I love the name.
+
+2153
+01:22:11,064 --> 01:22:15,185
+>> You you you you should you should launch
+
+2154
+01:22:12,104 --> 01:22:17,344
+it. Uh there are uh I I think many I I I
+
+2155
+01:22:15,185 --> 01:22:19,404
+know I have many followers, OpenAI and
+
+2156
+01:22:17,345 --> 01:22:22,324
+Anthropic, who who watch the show.
+
+2157
+01:22:19,404 --> 01:22:24,484
+So uh launch Terraform Bench. I think
+
+2158
+01:22:22,324 --> 01:22:26,125
+it's very likely that they'll be in
+
+2159
+01:22:24,484 --> 01:22:28,524
+touch and interested in working with
+
+2160
+01:22:26,125 --> 01:22:31,125
+you. Uh maybe you have a held out data
+
+2161
+01:22:28,524 --> 01:22:32,644
+set, but launch Terraform Bench and
+
+2162
+01:22:31,125 --> 01:22:34,685
+maybe we can get this entire
+
+2163
+01:22:32,645 --> 01:22:35,965
+terraforming process jump started by at
+
+2164
+01:22:34,685 --> 01:22:36,484
+least a few years.
+
+2165
+01:22:35,965 --> 01:22:37,805
+You heard it here first.
+
+2166
+01:22:36,484 --> 01:22:37,844
+>> Yeah, no, that would be awesome. Yeah,
+
+2167
+01:22:37,805 --> 01:22:39,725
+yeah.
+
+2168
+01:22:37,845 --> 01:22:41,005
+>> So, Erica, make a declaration that
+
+2169
+01:22:39,725 --> 01:22:41,525
+you're going to do it, not just write it
+
+2170
+01:22:41,005 --> 01:22:43,885
+down.
+
+2171
+01:22:41,524 --> 01:22:46,324
+>> I I I hereby promise to release a a
+
+2172
+01:22:43,885 --> 01:22:48,885
+Terraform Bench both of held out held
+
+2173
+01:22:46,324 --> 01:22:51,404
+out um functional genomics data set. And
+
+2174
+01:22:48,885 --> 01:22:54,485
+then the other angle is also um like
+
+2175
+01:22:51,404 --> 01:22:57,125
+agentic literature search. So, you know,
+
+2176
+01:22:54,484 --> 01:22:59,005
+we we tried the thing of like could an
+
+2177
+01:22:57,125 --> 01:23:00,685
+agent have just read the entire
+
+2178
+01:22:59,005 --> 01:23:02,685
+scientific literature and thought about
+
+2179
+01:23:00,685 --> 01:23:05,304
+it real hard to just tell us what genes
+
+2180
+01:23:02,685 --> 01:23:08,224
+to test? And the answer is no. [gasps]
+
+2181
+01:23:05,305 --> 01:23:10,784
+So, um the the agents so far are very
+
+2182
+01:23:08,225 --> 01:23:13,505
+good at after we have data on what genes
+
+2183
+01:23:10,784 --> 01:23:15,585
+help, they're very good at helping us
+
+2184
+01:23:13,505 --> 01:23:17,984
+rationalize or understand like what
+
+2185
+01:23:15,585 --> 01:23:19,784
+might this gene be doing in retrospect,
+
+2186
+01:23:17,984 --> 01:23:22,304
+but they're really bad at predicting
+
+2187
+01:23:19,784 --> 01:23:24,024
+which genes pop out as useful. So, so
+
+2188
+01:23:22,305 --> 01:23:25,825
+there's there's two different benchmarks
+
+2189
+01:23:24,024 --> 01:23:27,024
+actually potentially to to release.
+
+2190
+01:23:25,824 --> 01:23:28,944
+>> You could have different evals. You
+
+2191
+01:23:27,024 --> 01:23:30,625
+could have bench uh Terraform Bench as a
+
+2192
+01:23:28,944 --> 01:23:32,024
+suite of different evals that will all
+
+2193
+01:23:30,625 --> 01:23:33,666
+be helpful to accelerating the
+
+2194
+01:23:32,024 --> 01:23:34,944
+terraforming of Mars and the rest of the
+
+2195
+01:23:33,666 --> 01:23:36,385
+solar system.
+
+2196
+01:23:34,944 --> 01:23:37,545
+>> Yeah, no, that'd be great.
+
+2197
+01:23:36,385 --> 01:23:38,784
+>> Very exciting. [laughter]
+
+2198
+01:23:37,545 --> 01:23:39,505
+All right, you heard it here first.
+
+2199
+01:23:38,784 --> 01:23:41,345
+>> Alex
+
+2200
+01:23:39,505 --> 01:23:43,025
+Alex, let me ask you, you know, I know
+
+2201
+01:23:41,345 --> 01:23:44,827
+you're passionate about what Eric is
+
+2202
+01:23:43,024 --> 01:23:46,666
+doing. You're doing a lot of things you
+
+2203
+01:23:44,827 --> 01:23:49,027
+don't have time to singularly focus on
+
+2204
+01:23:46,667 --> 01:23:53,027
+this. Is there any questions you have
+
+2205
+01:23:49,027 --> 01:23:55,047
+for um Eric about uh her timelines and
+
+2206
+01:23:53,027 --> 01:23:56,547
+and what she wants to achieve?
+
+2207
+01:23:55,046 --> 01:23:58,106
+>> Well, I think we just sped up Erica's
+
+2208
+01:23:56,546 --> 01:24:00,146
+timelines potentially by a few years
+
+2209
+01:23:58,106 --> 01:24:02,226
+with this conversation. So I I don't
+
+2210
+01:24:00,146 --> 01:24:03,827
+view timelines as immutable. I I think
+
+2211
+01:24:02,226 --> 01:24:06,106
+everything is subject to scrutiny and
+
+2212
+01:24:03,827 --> 01:24:06,106
+compression.
+
+2213
+01:24:08,226 --> 01:24:14,506
+Anthropic builds into Claude a so-called
+
+2214
+01:24:11,627 --> 01:24:17,347
+soul document that informs the model
+
+2215
+01:24:14,506 --> 01:24:18,446
+that it is morally deserving of certain
+
+2216
+01:24:17,346 --> 01:24:20,606
+rights.
+
+2217
+01:24:18,447 --> 01:24:23,487
+Do you think that in the future super
+
+2218
+01:24:20,606 --> 01:24:25,407
+intelligent NPCs and maybe NPCs won't
+
+2219
+01:24:23,487 --> 01:24:27,846
+even be the right term in the future,
+
+2220
+01:24:25,407 --> 01:24:30,207
+but do you think NPC equivalents in
+
+2221
+01:24:27,846 --> 01:24:32,806
+video games in the future will have an
+
+2222
+01:24:30,207 --> 01:24:34,343
+opportunity to opt out of participating
+
+2223
+01:24:32,806 --> 01:24:35,527
+in the video games?
+
+2224
+01:24:34,342 --> 01:24:39,846
+[laughter]
+
+2225
+01:24:35,527 --> 01:24:41,886
+>> Um Yeah. I would hope so. I mean, I kind
+
+2226
+01:24:39,846 --> 01:24:44,447
+of opt out of participating in some kind
+
+2227
+01:24:41,886 --> 01:24:46,046
+of video games. The um
+
+2228
+01:24:44,447 --> 01:24:47,686
+>> But you're a player character. At least
+
+2229
+01:24:46,046 --> 01:24:50,686
+we think you're not an NPC. I'm not
+
+2230
+01:24:47,686 --> 01:24:50,686
+sure.
+
+2231
+01:24:52,127 --> 01:24:56,847
+>> That
+
+2232
+01:24:53,487 --> 01:24:59,846
+um that's beyond the brink of uh of my
+
+2233
+01:24:56,846 --> 01:24:59,846
+prognostication.
+
+2234
+01:25:00,127 --> 01:25:02,367
+The uh
+
+2235
+01:25:00,686 --> 01:25:04,987
+>> Okay. You're you're registering a not
+
+2236
+01:25:02,367 --> 01:25:06,226
+sure whether NPCs will have will have an
+
+2237
+01:25:04,987 --> 01:25:08,547
+opportunity to opt out of play.
+
+2238
+01:25:06,226 --> 01:25:12,626
+>> I I thought where I thought you were
+
+2239
+01:25:08,546 --> 01:25:14,186
+going is will NPCs have constitutional
+
+2240
+01:25:12,627 --> 01:25:16,067
+rights?
+
+2241
+01:25:14,186 --> 01:25:17,306
+>> I asked that already. I was asking you
+
+2242
+01:25:16,067 --> 01:25:20,346
+earlier whether you thought they would
+
+2243
+01:25:17,306 --> 01:25:22,546
+be deserving of of any rights.
+
+2244
+01:25:20,346 --> 01:25:24,666
+>> Well, they're deserving. I'm I'm
+
+2245
+01:25:22,546 --> 01:25:27,226
+I'm positive I believe they'll be
+
+2246
+01:25:24,667 --> 01:25:31,227
+deserving. I don't know what's going to
+
+2247
+01:25:27,226 --> 01:25:34,106
+happen with um um political will. You
+
+2248
+01:25:31,226 --> 01:25:36,546
+know, this had an experience uh early on
+
+2249
+01:25:34,106 --> 01:25:38,386
+with SimCity. Or no, with uh, with
+
+2250
+01:25:36,546 --> 01:25:40,906
+Second Life where [gasps] I think it was
+
+2251
+01:25:38,386 --> 01:25:45,506
+in Pennsylvania, uh, somebody took to
+
+2252
+01:25:40,907 --> 01:25:48,908
+court a um a land case, uh, for some
+
+2253
+01:25:45,506 --> 01:25:52,507
+kind of land fraud and they said, uh,
+
+2254
+01:25:48,908 --> 01:25:54,628
+uh, land in Second Life qualifies as
+
+2255
+01:25:52,507 --> 01:25:56,507
+land and somebody did some fraudulent,
+
+2256
+01:25:54,627 --> 01:25:58,987
+so they should they should get
+
+2257
+01:25:56,507 --> 01:26:02,188
+compensated based on a Pennsylvania law,
+
+2258
+01:25:58,988 --> 01:26:04,648
+and the court said no, um, digital land
+
+2259
+01:26:02,188 --> 01:26:07,908
+doesn't qualify as land.
+
+2260
+01:26:04,648 --> 01:26:10,108
+And I think we see so far that um um
+
+2261
+01:26:07,908 --> 01:26:12,428
+internet platforms
+
+2262
+01:26:10,108 --> 01:26:15,467
+um aren't treated the same way as
+
+2263
+01:26:12,427 --> 01:26:20,269
+physical platforms like um movie movie
+
+2264
+01:26:15,467 --> 01:26:21,828
+theaters and uh and and radio towers.
+
+2265
+01:26:20,269 --> 01:26:24,229
+So the question is there going to be a
+
+2266
+01:26:21,828 --> 01:26:28,987
+point where the the digital first or the
+
+2267
+01:26:24,229 --> 01:26:32,628
+AI first um uh humans [gasps] um flip
+
+2268
+01:26:28,988 --> 01:26:35,349
+from thinking that the digital world is
+
+2269
+01:26:32,627 --> 01:26:40,547
+um not a parallel world and not worthy
+
+2270
+01:26:35,349 --> 01:26:41,948
+of of uh considering in um uh human law.
+
+2271
+01:26:40,547 --> 01:26:44,349
+You know, I don't know. I think that's a
+
+2272
+01:26:41,948 --> 01:26:47,389
+people question. It seems like it should
+
+2273
+01:26:44,349 --> 01:26:48,668
+happen, but there's resistance to it.
+
+2274
+01:26:47,389 --> 01:26:50,627
+>> Yeah, I I think it's an interesting
+
+2275
+01:26:48,667 --> 01:26:52,707
+question. At at what point do NPCs
+
+2276
+01:26:50,627 --> 01:26:57,027
+become persons, person characters? The
+
+2277
+01:26:52,707 --> 01:26:59,147
+NPC to PC transition seems like from my
+
+2278
+01:26:57,028 --> 01:27:00,507
+perspective, it wants to happen sometime
+
+2279
+01:26:59,148 --> 01:27:03,349
+in the not too distant future, but it
+
+2280
+01:27:00,507 --> 01:27:04,868
+sounds like your thinking is this is
+
+2281
+01:27:03,349 --> 01:27:06,908
+more a political question and your
+
+2282
+01:27:04,868 --> 01:27:09,907
+crystal ball is cloudy on this.
+
+2283
+01:27:06,908 --> 01:27:12,229
+>> Yes. I I do think we're going to, you
+
+2284
+01:27:09,908 --> 01:27:15,349
+know, with our own personal agent, we're
+
+2285
+01:27:12,229 --> 01:27:18,309
+going to imbue them with personhood.
+
+2286
+01:27:15,349 --> 01:27:22,389
+And uh we'll decide just as we do kind
+
+2287
+01:27:18,309 --> 01:27:23,748
+of with um an exec assistant or an
+
+2288
+01:27:22,389 --> 01:27:26,427
+intern.
+
+2289
+01:27:23,748 --> 01:27:28,349
+Uh we're going to decide when when they
+
+2290
+01:27:26,427 --> 01:27:30,309
+get to get when they get half the vote
+
+2291
+01:27:28,349 --> 01:27:32,309
+or just as a parent with a teenager, you
+
+2292
+01:27:30,309 --> 01:27:35,148
+know, when when do you allow the
+
+2293
+01:27:32,309 --> 01:27:37,148
+teenager to carry the day on some votes?
+
+2294
+01:27:35,148 --> 01:27:39,148
+And when you start giving them the
+
+2295
+01:27:37,148 --> 01:27:41,627
+ability to carry the day on some votes,
+
+2296
+01:27:39,148 --> 01:27:45,587
+you're kind of imbuing them with
+
+2297
+01:27:41,627 --> 01:27:48,748
+adulthood. And I can imagine, um, me
+
+2298
+01:27:45,587 --> 01:27:51,068
+doing that with with an assistant, just
+
+2299
+01:27:48,748 --> 01:27:54,148
+as I did with, um, uh, my daughter
+
+2300
+01:27:51,069 --> 01:27:57,270
+writing a book, you know? She was, um,
+
+2301
+01:27:54,149 --> 01:27:59,950
+there was a time when I was her boss,
+
+2302
+01:27:57,270 --> 01:28:02,990
+and now we became peers, and there's
+
+2303
+01:27:59,949 --> 01:28:05,869
+some stuff that she, she carried the day
+
+2304
+01:28:02,989 --> 01:28:10,108
+on on the book. And so [gasps]
+
+2305
+01:28:05,869 --> 01:28:12,548
+um I can imagine giving um giving giving
+
+2306
+01:28:10,109 --> 01:28:15,350
+my AI assistant
+
+2307
+01:28:12,548 --> 01:28:17,789
+um personal rights, which is different
+
+2308
+01:28:15,350 --> 01:28:21,509
+than them being able to go to court, you
+
+2309
+01:28:17,789 --> 01:28:24,390
+know, in Northern California and suing
+
+2310
+01:28:21,509 --> 01:28:25,949
+somebody on the basis of existing law.
+
+2311
+01:28:24,390 --> 01:28:27,470
+>> All of these elaborate principles,
+
+2312
+01:28:25,949 --> 01:28:30,188
+although parenthetically as as John
+
+2313
+01:28:27,470 --> 01:28:32,668
+would remind me, commander not captain,
+
+2314
+01:28:30,189 --> 01:28:34,970
+Cisco points out paraphrasing, it's easy
+
+2315
+01:28:32,668 --> 01:28:37,648
+to be a saint in heaven.
+
+2316
+01:28:34,970 --> 01:28:39,810
+And does raise the question of whether
+
+2317
+01:28:37,649 --> 01:28:43,369
+scientific and technological development
+
+2318
+01:28:39,810 --> 01:28:45,089
+comes before necessarily ethical and
+
+2319
+01:28:43,369 --> 01:28:46,729
+moral development with you know, it's
+
+2320
+01:28:45,088 --> 01:28:49,329
+very easy if you have a planet filled
+
+2321
+01:28:46,729 --> 01:28:51,850
+with replicators to to then be a very
+
+2322
+01:28:49,329 --> 01:28:53,449
+peaceful planet and and loving. And if
+
+2323
+01:28:51,850 --> 01:28:54,048
+you have longevity escape
+
+2324
+01:28:53,449 --> 01:28:55,528
+>> Is it?
+
+2325
+01:28:54,048 --> 01:28:57,208
+>> Do you do you think it is or or do you
+
+2326
+01:28:55,529 --> 01:28:59,330
+think it's the other way around?
+
+2327
+01:28:57,208 --> 01:29:01,250
+>> It's it's one of the the the I I I love
+
+2328
+01:28:59,329 --> 01:29:03,208
+the conversation of, you know, if we
+
+2329
+01:29:01,250 --> 01:29:06,770
+were to get the replicator relatively
+
+2330
+01:29:03,208 --> 01:29:08,409
+soon in in in our our our species here,
+
+2331
+01:29:06,770 --> 01:29:10,569
+do we have the intellect? And this is
+
+2332
+01:29:08,409 --> 01:29:13,009
+for any advanced technology. I mean, go
+
+2333
+01:29:10,569 --> 01:29:15,169
+back to the atom bomb, of course. Do we
+
+2334
+01:29:13,009 --> 01:29:17,489
+have the intellect to wield that
+
+2335
+01:29:15,168 --> 01:29:19,608
+technology responsibly?
+
+2336
+01:29:17,489 --> 01:29:20,969
+Um and and that that is my concern. You
+
+2337
+01:29:19,609 --> 01:29:23,350
+know, everyone talks about Moore's law
+
+2338
+01:29:20,970 --> 01:29:26,229
+and technology. Well, how about our our
+
+2339
+01:29:23,350 --> 01:29:29,430
+intellectual evolution? I I sometimes I
+
+2340
+01:29:26,229 --> 01:29:31,949
+feel that that's uh and when I say ours,
+
+2341
+01:29:29,430 --> 01:29:34,909
+I am grouping our entire species into
+
+2342
+01:29:31,949 --> 01:29:36,470
+one. So I I do not mean to put um you
+
+2343
+01:29:34,909 --> 01:29:38,628
+guys necessarily in a box or anyone else
+
+2344
+01:29:36,470 --> 01:29:42,509
+in that box, but
+
+2345
+01:29:38,628 --> 01:29:45,909
+I I'm not sure we have I'm concerned we
+
+2346
+01:29:42,509 --> 01:29:50,270
+don't have uh the the intellectual um
+
+2347
+01:29:45,909 --> 01:29:51,750
+and ethical uh ideologies to wield these
+
+2348
+01:29:50,270 --> 01:29:53,371
+these technologies.
+
+2349
+01:29:51,750 --> 01:29:56,730
+Uh again, I don't think AI is going to
+
+2350
+01:29:53,371 --> 01:29:58,251
+kill us. I I don't think my if I'm
+
+2351
+01:29:56,730 --> 01:29:59,650
+concerned, it's it's the people who
+
+2352
+01:29:58,251 --> 01:30:01,690
+wield it. It's us.
+
+2353
+01:29:59,650 --> 01:30:04,890
+>> So, in in the Star Trek cinematic
+
+2354
+01:30:01,690 --> 01:30:06,770
+universe, there is a definitive sequence
+
+2355
+01:30:04,890 --> 01:30:09,210
+of events that actually plays out over
+
+2356
+01:30:06,770 --> 01:30:13,010
+and over again. So, I'll I'll broadly
+
+2357
+01:30:09,211 --> 01:30:15,891
+construe this as there's: a a physics
+
+2358
+01:30:13,011 --> 01:30:18,291
+breakthrough that leads to a propulsion
+
+2359
+01:30:15,890 --> 01:30:20,570
+breakthrough (warp drive), uh in, in the
+
+2360
+01:30:18,291 --> 01:30:23,251
+case of First contact Star Trek: First
+
+2361
+01:30:20,570 --> 01:30:27,131
+Contact with Zefram Cochrane which then
+
+2362
+01:30:23,251 --> 01:30:29,490
+leads to first contact, or open first
+
+2363
+01:30:27,131 --> 01:30:32,891
+contact I should say, which then leads
+
+2364
+01:30:29,490 --> 01:30:36,030
+to, subsequently, the moral and ethical
+
+2365
+01:30:32,890 --> 01:30:38,010
+development of human civilization. So, I
+
+2366
+01:30:36,030 --> 01:30:40,291
+I'll repeat the line that was uttered
+
+2367
+01:30:38,011 --> 01:30:43,851
+during TNG and then Star Trek 8 over and
+
+2368
+01:30:40,291 --> 01:30:46,891
+over again: that within 10 years of
+
+2369
+01:30:43,850 --> 01:30:49,411
+humanity breaking the warp barrier and
+
+2370
+01:30:46,890 --> 01:30:52,411
+making first open contact with the
+
+2371
+01:30:49,411 --> 01:30:54,690
+Vulcans, that poverty, disease, war are
+
+2372
+01:30:52,411 --> 01:30:58,131
+all resolved within 50 years, or
+
+2373
+01:30:54,690 --> 01:30:58,970
+whatever Deanna Troy's line was.
+
+2374
+01:30:58,131 --> 01:31:00,211
+That to me
+
+2375
+01:30:58,970 --> 01:31:02,290
+>> And I think that in Star Trek, that's
+
+2376
+01:31:00,211 --> 01:31:02,931
+attributed to our own ethical
+
+2377
+01:31:02,291 --> 01:31:05,730
+>> Yeah.
+
+2378
+01:31:02,930 --> 01:31:06,250
+>> understanding and and and evolution
+
+2379
+01:31:05,730 --> 01:31:07,930
+>> You think so?
+
+2380
+01:31:06,251 --> 01:31:08,931
+>> not technology.
+
+2381
+01:31:07,930 --> 01:31:11,210
+Well, [gasps] I'm I'm sure it's the use
+
+2382
+01:31:08,930 --> 01:31:13,690
+of technology. I'm I'm I'm jumping in,
+
+2383
+01:31:11,211 --> 01:31:15,811
+but I I do think that is the message in
+
+2384
+01:31:13,690 --> 01:31:19,291
+Star Trek. We become our better selves.
+
+2385
+01:31:15,810 --> 01:31:21,451
+Now, technology helps us, but I
+
+2386
+01:31:19,291 --> 01:31:23,851
+I do not want to give technology all of
+
+2387
+01:31:21,451 --> 01:31:25,971
+the credit.
+
+2388
+01:31:23,850 --> 01:31:28,130
+I I think our our intellect has to
+
+2389
+01:31:25,970 --> 01:31:29,530
+evolve to use these technologies in a
+
+2390
+01:31:28,131 --> 01:31:31,691
+responsible way.
+
+2391
+01:31:29,530 --> 01:31:34,331
+>> Everyone is going to have choices and
+
+2392
+01:31:31,690 --> 01:31:36,490
+and self-determination is obviously
+
+2393
+01:31:34,331 --> 01:31:38,211
+important. Maybe that's related to your
+
+2394
+01:31:36,490 --> 01:31:40,770
+question about the American dream is
+
+2395
+01:31:38,211 --> 01:31:42,570
+like freedoms, providing more choices to
+
+2396
+01:31:40,770 --> 01:31:43,610
+people, I guess.
+
+2397
+01:31:42,570 --> 01:31:45,610
+You know, [gasps] I'll probably be a
+
+2398
+01:31:43,610 --> 01:31:47,291
+workaholic no matter what. No matter how
+
+2399
+01:31:45,610 --> 01:31:48,810
+many robots can do things for me, I
+
+2400
+01:31:47,291 --> 01:31:51,331
+still like to do things. It's just the
+
+2401
+01:31:48,810 --> 01:31:53,490
+way I am, but um I'm I'm not forced to
+
+2402
+01:31:51,331 --> 01:31:55,992
+do things. And so people have more
+
+2403
+01:31:53,490 --> 01:31:58,952
+choice. So freedom to uh have
+
+2404
+01:31:55,992 --> 01:32:01,311
+self-determination and uh pursue your
+
+2405
+01:31:58,952 --> 01:32:04,032
+passions, your dreams. You could choose
+
+2406
+01:32:01,311 --> 01:32:06,391
+to to to to spend your time in a
+
+2407
+01:32:04,032 --> 01:32:09,471
+factorial world or you could choose your
+
+2408
+01:32:06,391 --> 01:32:11,112
+spent a time growing organic food in
+
+2409
+01:32:09,471 --> 01:32:12,551
+your own garden. Like there's lots of
+
+2410
+01:32:11,112 --> 01:32:14,912
+different choices that I think people
+
+2411
+01:32:12,551 --> 01:32:16,991
+will will embrace the technology. My
+
+2412
+01:32:14,912 --> 01:32:18,952
+hope is that we enable those choices.
+
+2413
+01:32:16,992 --> 01:32:21,992
+That that's what I'm I'm saying is that
+
+2414
+01:32:18,952 --> 01:32:24,712
+I we want to create the the the
+
+2415
+01:32:21,992 --> 01:32:26,552
+foundation for a society that enables
+
+2416
+01:32:24,712 --> 01:32:28,792
+that that freedom.
+
+2417
+01:32:26,551 --> 01:32:30,471
+>> Critically, without economic pressure on
+
+2418
+01:32:28,792 --> 01:32:32,672
+individual actors, I I do think this is
+
+2419
+01:32:30,471 --> 01:32:35,471
+a point worth underlining. In a world
+
+2420
+01:32:32,671 --> 01:32:37,031
+where, again, I'll paint an in extremist
+
+2421
+01:32:35,471 --> 01:32:39,532
+caricature of what I think you're
+
+2422
+01:32:37,032 --> 01:32:41,931
+saying. In a world where large fractions
+
+2423
+01:32:39,532 --> 01:32:45,412
+of the population are basically
+
+2424
+01:32:41,931 --> 01:32:48,011
+gardening uh or or doing producing art
+
+2425
+01:32:45,412 --> 01:32:50,612
+or other activities in in my mind, but I
+
+2426
+01:32:48,011 --> 01:32:52,811
+I correct me if if I'm misconstruing.
+
+2427
+01:32:50,612 --> 01:32:56,692
+That's essentially economically
+
+2428
+01:32:52,811 --> 01:32:58,692
+unproductive activity versus say a human
+
+2429
+01:32:56,692 --> 01:33:00,091
+layer on top of factorio mining of the
+
+2430
+01:32:58,692 --> 01:33:01,532
+solar system. Presumably, if we're
+
+2431
+01:33:00,091 --> 01:33:04,411
+mining the solar system, we're not just
+
+2432
+01:33:01,532 --> 01:33:05,971
+doing it for pleasure or for some
+
+2433
+01:33:04,412 --> 01:33:07,412
+aesthetic sensibility, but we're doing
+
+2434
+01:33:05,971 --> 01:33:09,011
+it because it actually expands
+
+2435
+01:33:07,412 --> 01:33:10,652
+humanity's freedom of action and we're
+
+2436
+01:33:09,011 --> 01:33:12,451
+doing it because it's economically
+
+2437
+01:33:10,652 --> 01:33:14,811
+valuable activity. So I'll I'll just
+
+2438
+01:33:12,452 --> 01:33:17,811
+push on this point a bit. Do you think
+
+2439
+01:33:14,811 --> 01:33:20,851
+that in 10 ish years or or, if you think
+
+2440
+01:33:17,811 --> 01:33:22,931
+that's too ambitious 10 times N years,
+
+2441
+01:33:20,851 --> 01:33:25,771
+substantially all or a large fraction of
+
+2442
+01:33:22,931 --> 01:33:27,532
+humanity will basically be using their
+
+2443
+01:33:25,771 --> 01:33:30,372
+their cognitive surplus and the economic
+
+2444
+01:33:27,532 --> 01:33:32,372
+surplus to be gardening and creating art
+
+2445
+01:33:30,372 --> 01:33:35,332
+and other forms of economically
+
+2446
+01:33:32,372 --> 01:33:37,412
+unproductive activity? Or will most of
+
+2447
+01:33:35,332 --> 01:33:39,731
+the human population, to the extent
+
+2448
+01:33:37,412 --> 01:33:42,572
+they're involved in the economy at all,
+
+2449
+01:33:39,731 --> 01:33:45,211
+will they uplevel and instead be doing
+
+2450
+01:33:42,572 --> 01:33:47,492
+economically productive activities?
+
+2451
+01:33:45,212 --> 01:33:48,972
+>> I think again, it's a false choice. I
+
+2452
+01:33:47,492 --> 01:33:51,292
+think you're going to have people doing
+
+2453
+01:33:48,971 --> 01:33:53,692
+both and choosing to do both. You know,
+
+2454
+01:33:51,292 --> 01:33:56,074
+is our society, is our whole goal and
+
+2455
+01:33:53,692 --> 01:33:58,033
+our whole purpose to maximize economic
+
+2456
+01:33:56,073 --> 01:34:00,473
+productivity.
+
+2457
+01:33:58,033 --> 01:34:02,313
+Is that happiness? I think these are
+
+2458
+01:34:00,474 --> 01:34:04,554
+fundamental questions we have to ask
+
+2459
+01:34:02,313 --> 01:34:07,833
+ourselves, and, you know, once you reach
+
+2460
+01:34:04,554 --> 01:34:11,713
+a certain point where the constraints of
+
+2461
+01:34:07,832 --> 01:34:14,634
+food or basic necessities is is
+
+2462
+01:34:11,713 --> 01:34:17,434
+is is not a limitation, then maximizing
+
+2463
+01:34:14,634 --> 01:34:20,274
+economic output may not be the the end
+
+2464
+01:34:17,434 --> 01:34:23,274
+state that we all think is is is going
+
+2465
+01:34:20,274 --> 01:34:25,753
+to bring us happiness, if, if after all,
+
+2466
+01:34:23,274 --> 01:34:27,169
+that's what we're after as a society and
+
+2467
+01:34:25,753 --> 01:34:27,742
+as individuals. So from my point of
+
+2468
+01:34:27,168 --> 01:34:30,253
+view, I don't think
+
+2469
+01:34:27,743 --> 01:34:31,994
+>> So you you think the hedonic treadmill
+
+2470
+01:34:30,253 --> 01:34:33,713
+The hedonic treadmill you think ends.
+
+2471
+01:34:31,993 --> 01:34:35,793
+You you think basically once we've
+
+2472
+01:34:33,713 --> 01:34:38,474
+provided like basic sustenance for all
+
+2473
+01:34:35,793 --> 01:34:40,474
+of humanity, like basically people run
+
+2474
+01:34:38,474 --> 01:34:41,213
+out of desires and aspirations and are
+
+2475
+01:34:40,474 --> 01:34:43,173
+happy with their lives.
+
+2476
+01:34:41,213 --> 01:34:46,293
+>> you know, people is said like, well,
+
+2477
+01:34:43,173 --> 01:34:48,094
+will money have meaning anymore if if if
+
+2478
+01:34:46,293 --> 01:34:51,693
+all your basic necessities are taken
+
+2479
+01:34:48,094 --> 01:34:54,854
+care of? I I think it will, but but it
+
+2480
+01:34:51,694 --> 01:34:57,014
+just it won't be maybe the only thing
+
+2481
+01:34:54,854 --> 01:34:59,014
+that people are pursuing, just like
+
+2482
+01:34:57,014 --> 01:35:02,974
+today. Some people pursue money, some
+
+2483
+01:34:59,014 --> 01:35:04,854
+people don't. And you can be happy in
+
+2484
+01:35:02,974 --> 01:35:07,534
+either of those with those either of
+
+2485
+01:35:04,854 --> 01:35:10,734
+those goals, but it's up to you. And so
+
+2486
+01:35:07,533 --> 01:35:13,453
+to me, I feel like we shouldn't force a
+
+2487
+01:35:10,734 --> 01:35:15,313
+one size fits all end state of what's
+
+2488
+01:35:13,453 --> 01:35:17,594
+our goal as a society.
+
+2489
+01:35:15,313 --> 01:35:20,274
+If if people fundamentally and you could
+
+2490
+01:35:17,594 --> 01:35:22,033
+look at the Maslow hierarchy of needs,
+
+2491
+01:35:20,274 --> 01:35:24,354
+but um how do you find fulfillment? How
+
+2492
+01:35:22,033 --> 01:35:26,073
+do you find ikigai and and happiness if
+
+2493
+01:35:24,354 --> 01:35:27,394
+you will? And I think it'll be different
+
+2494
+01:35:26,073 --> 01:35:30,193
+for different people. And some people
+
+2495
+01:35:27,394 --> 01:35:32,673
+will spend their time doing maximizing
+
+2496
+01:35:30,194 --> 01:35:34,594
+economic productivity. Other people will
+
+2497
+01:35:32,673 --> 01:35:36,274
+will will just volunteer in their
+
+2498
+01:35:34,594 --> 01:35:37,673
+community, take care of their kids.
+
+2499
+01:35:36,274 --> 01:35:39,914
+There might be you could call that
+
+2500
+01:35:37,673 --> 01:35:40,753
+economically unproductive, but maybe
+
+2501
+01:35:39,913 --> 01:35:43,554
+it's
+
+2502
+01:35:40,753 --> 01:35:46,514
+it's fulfilling. So that that to me is
+
+2503
+01:35:43,554 --> 01:35:47,634
+more important than than maximizing, you
+
+2504
+01:35:46,514 --> 01:35:49,434
+know, one metric.
+
+2505
+01:35:47,634 --> 01:35:51,234
+>> If there's one thing these 31
+
+2506
+01:35:49,434 --> 01:35:53,394
+conversations have taught us, it's that
+
+2507
+01:35:51,234 --> 01:35:55,594
+the future is full of possibilities.
+
+2508
+01:35:53,394 --> 01:35:57,673
+We're only just getting started. On
+
+2509
+01:35:55,594 --> 01:35:59,875
+behalf of Alex, myself, and and entire
+
+2510
+01:35:57,673 --> 01:36:01,914
+imagination action team, thank you for
+
+2511
+01:35:59,875 --> 01:36:04,234
+being part of Conversations in Action.
+
+2512
+01:36:01,914 --> 01:36:05,875
+And here's to another year of curiosity,
+
+2513
+01:36:04,234 --> 01:36:08,034
+imagination, and extraordinary
+
+2514
+01:36:05,875 --> 01:36:11,354
+conversations. Happy New Year. We'll see
+
+2515
+01:36:08,034 --> 01:36:11,354
+you in 2027.
