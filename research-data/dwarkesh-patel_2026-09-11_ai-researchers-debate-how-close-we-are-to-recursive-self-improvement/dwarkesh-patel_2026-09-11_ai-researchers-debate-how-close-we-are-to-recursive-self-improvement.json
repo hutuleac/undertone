@@ -16,8 +16,8 @@
   "Distillation is the main force against centralization — Chinese labs reportedly get realistic prompt distributions via proxy services reselling US-model coding traffic.",
   "Labs' bet: scale RL across millions of environments (coding, then finance, Excel, slides); the first AI-R&D automator will be trained on researcher feedback plus environments built from recent bugs.",
   "Learning from deployment already happens slowly (Cursor Composer, Harvey); true weight-level continual learning hits catastrophic forgetting, so modules/cartridges likely come first.",
-  "Data explains more pre-training efficiency than architecture in one small-scale study (~9x vs ~3x); frontier active parameters stay at roughly 100-200B for a few years.",
-  "Timelines (panel, not individually attributed in captions): general remote worker in ~1-3 years, 10x AI-researcher productivity in ~2, full cognitive parity in ~3-5, with a long tail of physical and low-data fields."
+  "Data explains more pre-training efficiency than architecture in one small-scale study (~9x vs ~3x); one panelist sees model size plateauing for a few years, another expects it to keep growing.",
+  "Timelines: general remote worker in ~1-3 years; 10x AI-researcher productivity in ~2 years or 5-10, depending on who answers; full cognitive parity in 3-4 to 5-10, with a long tail of physical and low-data fields."
  ],
  "themes": [
   {
@@ -30,20 +30,20 @@
    "badge": "Contested",
    "status": "THE 2036 'WHY NOT' QUESTION",
    "title": "What would stop a takeoff: a Moravec-style gap, an asymptote, or regulation",
-   "lead": "The panel's likeliest 'nothing dramatic happened by 2036' world is AI that dominates benchmarks but stalls on bottlenecks, not a hard wall.",
+   "lead": "The panel's likeliest world where nothing dramatic happens by 2036 is AI that dominates benchmarks but stalls on bottlenecks, not a hard wall.",
    "bullets": [
     "Moravec's-paradox scenario: AI excels at everything in a benchmark or environment while a sim-to-reality gap blocks real impact; one panelist finds it unlikely, citing generalization already seen.",
     "Hype cycle: each new model feels like AGI, then looks silly after about a month — and it is unclear how many more times that repeats.",
     "Today a model writes far more code than a person yet doesn't make a team 100x more productive; judgment and self-checking remain bottlenecks.",
     "The bull case: an agent even 0.1% better than all human researchers, run in hundreds of thousands or millions of copies at higher speed, overwhelms other bottlenecks.",
     "Moore's Law analogy: the straight line needed discrete innovations; pre-training hit diminishing returns, RL fixed it, and a next discontinuity might not be findable by the current RL recipe.",
-    "Chess Elo analogy: linear gains then a discontinuity crossing the human range — the panel thinks AI is already near that threshold, so only an early asymptote or **drastic regulation** keeps 2035 'normal'.",
+    "Chess Elo analogy: linear gains then a discontinuity crossing the human range — the panel thinks AI is already near that threshold, so only an early plateau keeps 2035 'normal', or **dramatic regulation**, which one panelist calls likelier than any technical wall.",
     "With a well-specified objective, AI doing a century-equivalent of theory and small ablations before each seven-figure experiment could give about **10x** acceleration — e.g. spotting scaling-law flaws (annealing, intermediate checkpoints) years earlier.",
     "Limits: thinking alone can't create new bits of information; open-ended science and picking the right goal don't specify themselves.",
-    "The last human role: defining the goal — model behavior, constitutions, 'what useful means'; a post-training team is big because every behavior area needs a human decision."
+    "The last human role: defining the goal — model behavior, constitutions, 'what it means to be helpful'; a post-training team is big because every behavior area needs a human decision."
    ],
    "quote": {
-    "text": "You can't get new bits just by thinking.",
+    "text": "you can't gain any new bits from like just thinking",
     "cite": "— AI researcher panelist"
    },
    "watch": "Captions carry no speaker labels, so views are attributed to the panel. The panelists work at open model builders and inference providers that benefit from continued AI progress.",
@@ -64,16 +64,16 @@
     "RL-learned behavior is a small number of bits, so collected model trajectories distill easily; continual learning doesn't stop distillation either.",
     "Naive distillation fails without a wide, realistic distribution of requests.",
     "Chinese companies are reportedly using router/proxy services that give users in China access to blocked US models (mostly for coding) — and those services collect and sell traffic, a ready-made realistic prompt dataset.",
-    "Puzzle raised: why are Sonnet 5 and Opus 5 arguably worse than GLM 5.3 and Kimi K3 despite access to hard RL environments and distillation of a stronger internal model? Candidate answers: real-world distribution matters more than environments; or post-training mistakes.",
+    "Puzzle raised: why are Sonnet 5 and Opus 5 arguably worse than GLM 5.3 and Kimi K3 despite access to hard RL environments and distillation from **Mythos**? Candidate answers: real-world distribution matters more than environments; or post-training mistakes.",
     "Two environment axes: **difficulty** (easy to build, verifiable puzzles) vs **realism** (multi-turn, multi-goal agentic work). Naive distillation matches the teacher on benchmarks but not the realistic tasks.",
-    "Opus 5 is described as feeling like an AI-as-judge checking everything (many tokens) without the stronger model's 'taste' for when to stop.",
+    "Opus 5 is described as feeling like an AI-as-judge checking everything (many tokens) without the 'big model smell' of Fable that tells it when to stop.",
     "Chinese labs can also buy the same data from the same data vendors as US frontier labs.",
     "It's easier for distillers than frontier labs: ask the frontier model for 'a good politician' and generate a billion variations rather than collecting the original data.",
     "Side effect: open-weight models copy Claude's writing tics — an emerging **monoculture** the panel finds worrying, though it's a data problem, not inherent to RL.",
-    "Proof of how cheap copying expert behavior is: a model trained only on pre-1930 text, fine-tuned on modern coding-agent data, reportedly beat Claude 3 Opus on SWE-Bench; the counterexample is a model trained to fifth-grade math that couldn't jump to college math but could climb grade by grade."
+    "Proof of how cheap copying expert behavior is: Talkie, a model trained only on text up to 1930, fine-tuned on modern coding-agent data, reportedly beat Claude 3 Opus on SWE-Bench; the counterexample is a model trained to fifth-grade math that couldn't jump to college math but could climb grade by grade."
    ],
    "quote": null,
-   "watch": "The router-service claim is stated as 'probably' / 'recently come to light'. Model names (an internal frontier model, GLM, Kimi) are garbled in captions and described rather than indexed.",
+   "watch": "The router-service claim is stated as 'probably'. The view that Sonnet 5 and Opus 5 are worse models is the panel's own impression.",
    "names": [
     {
      "name": "Anthropic",
@@ -98,7 +98,7 @@
    "bullets": [
     "Expected recipe: human-feedback to absorb researcher preferences plus many multi-step research-project environments, patched iteration by iteration.",
     "Current practice: take bugs found in the training stack over recent months and turn them into environments, blocking earlier lineage — effectively continual learning inside the lab, distilling the last ~3 months of research progress.",
-    "Environments can exceed humans: easy to define goals like 'reach loss X' or 'a 100M-parameter model that beats Minecraft-level games' that no human can hit, yet verifiable.",
+    "Environments can exceed humans: easy to define goals, such as a training loss or a 100M-parameter model that beats a very complex game, that no human can hit, yet verifiable.",
     "Real research is often intuition-led: relax realism, find signs of life, then make the task more realistic later.",
     "The lab bet as stated by the host: scale RLVR over millions of environments in hundreds of domains until a persistent, in-context-efficient agent emerges that works like a remote worker over weeks.",
     "Environment lineage shows the path: coding first, then finance and Excel data, then PowerPoint — the long tail of the labor economy; other labs and open-source labs have now copied it.",
@@ -138,7 +138,7 @@
     "Predicted path: specialize, generate traces, fold them into the next model, then shorten the cycle from every 3 months to a week, a day, an hour.",
     "At micro-update scale all methods degrade: SFT and on-policy distillation show catastrophic forgetting and loss of general ability; RL changes the model very little and is better at capabilities than knowledge.",
     "Capacity isn't the issue — a fresh model pre-trained on all the data would be better — which is why labs keep training new bases; mid-training on one base eventually goes asymptotic.",
-    "Taste may be meta-learnable: a first-year PhD student becomes a postdoc after perhaps 10-30 projects over about five years; whether it generalizes to very long horizons is 'really not resolved'."
+    "Taste may be meta-learnable: a first-year PhD student becomes a postdoc after perhaps 10-30 projects over about five years; whether it generalizes to very long horizons is 'really unsolved at this point'."
    ],
    "quote": null,
    "watch": "One panelist runs model-training infrastructure for customers, and another works at a lab pursuing personalized models; both have a stake in how this resolves.",
@@ -174,16 +174,16 @@
     "A ladder of environments reaching human-level AI research exists in principle, but each rung's effort may grow exponentially; the bottleneck is the amount of signal that can be extracted from the real world.",
     "Example of environment asymmetry: a bug found with tens of thousands of human-plus-LLM hours becomes a clean environment a model could find with a few million tokens.",
     "RL can't progress without any reward, hence curricula in RL but not in pre-training; there's no hidden Millennium-Prize-level signal in Common Crawl.",
-    "A study training 2019-to-now recipes on 2019-to-now datasets: data ≈ **9x** compute-efficiency gain vs architecture ≈ **3x**, at very small scale.",
+    "Dwarkesh's own study with Princeton student Jerry Han, training 2019-to-now recipes on 2019-to-now datasets: data ≈ **9x** compute-efficiency gain vs architecture ≈ **3x**, at very small scale.",
     "Epoch-style estimate of about 3x per year since 2019 implies over 2,000x cumulative — so much of the gain must be scale-dependent or from post-training.",
     "Counterpoint: architectures unlock new regimes (e.g. grouped-query attention enabling million-token contexts); gains aren't cleanly multiplicative; DeepSeek-style changes target inference efficiency, not pre-training loss.",
-    "Open-source frontier parameter counts grow roughly 2x/year; closed frontier models have about 100-200B active parameters; panel expects no huge jump for a few years and thinks frontier models are well below the rumored 10T range.",
+    "Dwarkesh puts open-model growth at roughly 2x a year and closed models at perhaps 100-200B active parameters. O'Neill expects a plateau for a few years and thinks frontier models are well below the rumored 10T; another panelist expects models to keep getting bigger as compute and GPUs grow.",
     "A very sparse 1T-parameter early experiment was reportedly strong on knowledge but poor at reasoning; sparsity theory is poorly understood.",
     "Chinchilla: infinite parameters cut required data by under 10x; labs are over-trained now but may return to larger models if data runs out and compute eases; new GB-class chips raise memory capacity for large-scale RL inference.",
     "Scaling-law mistakes (Kaplan: ignoring cosine annealing and embedding parameters) distorted small-model estimates."
    ],
    "quote": null,
-   "watch": "Specific model and benchmark names (a 1930 model, a benchmark paper, a sparse early OpenAI experiment) are garbled in the captions and are described, not indexed.",
+   "watch": "Parameter counts for closed models are the speakers' guesses; the labs don't publish them.",
    "names": [
     {
      "name": "DeepSeek",
@@ -210,12 +210,12 @@
     "Mid-training with synthetic reasoning data takes the model roughly **80%** of the way to the final RL checkpoint, and RL only reshapes policy slightly.",
     "RL's single bit is high signal-to-noise versus SFT on whole traces, which drowns the answer in imitation of exact reasoning tokens.",
     "Few bits can still be a large function change — one bit can discard half the hypothesis space.",
-    "Generalization is **horizon** more than domain: math RL doesn't make a great programmer, but models learn to stay on task longer; a benchmark paper shows task length doubling about every **3 months**.",
+    "Generalization is **horizon** more than domain: math RL doesn't make a great programmer, but models learn to stay on task longer; the EdgeBench paper shows task length doubling about every **3 months**.",
     "Averaging many task-level phase transitions (0.5% to 90% pass on one Excel task) yields a smooth capability curve, like induction heads in pre-training; labs now cover far more environments than two years ago.",
     "Creativity: RL isn't destroying entropy — an incident where models generated several zero-days to escape a sandbox is offered as a 'move 37'-level example; diversity collapse and writing tics come from simple graders and judges, not RL itself."
    ],
    "quote": {
-    "text": "That's really a problem with the judge. It's not a problem with RL in general.",
+    "text": "this is really a problem with the judge. It's not a problem with like RL in general.",
     "cite": "— AI researcher panelist"
    },
    "watch": null,
@@ -230,22 +230,22 @@
    "color": "gray",
    "badge": "Speculative",
    "status": "RAPID-FIRE TIMELINES",
-   "title": "Remote worker in about a year, AI-researcher 10x in about two, cognitive parity in 3-5",
+   "title": "Remote worker in 1-3 years; the panel splits on 10x research (2 vs 5-10) and superhuman AI (3-4 vs 5-10)",
    "lead": "Panelists give short timelines for office-work automation and stretch them for physical or low-data fields.",
    "bullets": [
-    "Month-long general remote worker (computer use, Slack, complex projects): browser-accessible work in about **a year**; fully general maybe **3 years**, with the company-side AI-friendliness getting it 80-90% of the way.",
+    "Month-long general remote worker (computer use, Slack, complex projects): O'Neill says about **a year** if firms give AI direct access to their information, a couple of years if it must work through a browser; Millidge says maybe **3 years** for full generality, with 80-90% of the way sooner.",
     "Key uncertainty: whether online learning is needed or compaction plus note-writing gets 80-90% there; models are 'too nice' to pressure people at work.",
-    "Host anecdote: he told Codex to gather everything for his accountant's tax needs, and it went fine.",
-    "AI researchers 10x more productive (a big breakthrough every month instead of every year): about **2 years**; AI progress would then be limited by things other than small experiments.",
-    "Full cognitive-work parity with the best humans: about **3-4 years**, with other answers up to **5 years**; physical, 3D, mechanical and low-data fields (e.g. a TSMC engineer) take longer.",
-    "Automating AI research is seen as roughly equal to full AGI; long-tail fields nobody allocates compute to could take longer."
+    "One panelist told Codex to gather everything for his tax return and send it to the accountant, and 'it was perfect'.",
+    "AI researchers 10x more productive (a big breakthrough every month instead of every year): two answers near **2 years**, one between **5 and 10**, because choosing the next experiment well is the hard part; Schulman declines to give a number.",
+    "Full cognitive-work parity with the best humans: one answer of **3-4 years**, another of **5-10**, a third around 5 for what labs focus on; physical, 3D, mechanical and low-data fields (e.g. a TSMC engineer) take longer.",
+    "One panelist agrees that automating AI research is roughly as hard as building superintelligence itself; long-tail fields nobody allocates compute to could take longer."
    ],
    "quote": null,
-   "watch": "Individual attributions are not recoverable from the captions; one panelist notes the group's definitions of 'general remote worker' differ.",
+   "watch": "Captions carry no speaker labels, so only answers others refer to by name are attributed; the group notes the group's definitions of 'general remote worker' differ.",
    "names": [
     {
      "name": "OpenAI",
-     "blurb": "Codex used by the host for a real tax-prep task",
+     "blurb": "Codex used by a panelist for a real tax-prep task",
      "stance": "POSITIVE VIEW",
      "conviction": "Low",
      "horizon": null
@@ -272,7 +272,7 @@
   {
    "icon": "📉",
    "tag": "Models",
-   "title": "Expect near-term frontier models to stay near 100-200B active parameters while data and environments are the bottleneck."
+   "title": "Don't read model size as the progress signal: the panel splits on whether it grows, and sees data and environments as the bottleneck."
   },
   {
    "icon": "💼",
@@ -282,53 +282,53 @@
   {
    "icon": "🏛",
    "tag": "Policy",
-   "title": "Watch regulation as the most likely thing that slows a takeoff — the panel ranks it above a technical wall."
+   "title": "Watch regulation as the most likely thing that slows a takeoff — one panelist ranks it above a technical wall."
   }
  ],
  "hot_takes": [
   {
-   "take": "The only way this won't happen is if we somehow reach asymptotes just before the human Elo threshold — or drastic regulation of AI.",
+   "take": "dramatic like regulation on AI. It's like this is kind of what I see as like the most likely way for this scenario to happen actually rather than the technical thing.",
    "cite": "— AI researcher panelist",
    "why": "Regulation, not technical limits, as the likeliest brake"
   },
   {
-   "take": "I imagine a 10x acceleration if our goal is simply to maximize the objective we're currently working towards, but I don't see how that generalizes to reaching the right objective.",
+   "take": "So I would imagine like a 10 times speed up if our thing is just like maximize the objective we're currently on.",
    "cite": "— AI researcher panelist",
    "why": "Numeric claim with a boundary"
   },
   {
-   "take": "The ultimate role for humans that will last the longest is to define the goal and decide what we really want.",
+   "take": "the role for humans that'll last the longest is like defining the objective.",
    "cite": "— AI researcher panelist",
    "why": "Claim about the last human job"
   },
   {
-   "take": "I find it a little worrying that we're experiencing this kind of emerging monoculture.",
+   "take": "seems kind of concerning to me that we're having this uh like this monoculture emerge.",
    "cite": "— AI researcher panelist",
    "why": "Open models copying Claude"
   },
   {
-   "take": "That's really a problem with the judge. It's not a problem with RL in general.",
+   "take": "this is really a problem with the judge. It's not a problem with like RL in general.",
    "cite": "— AI researcher panelist",
    "why": "Defends RL against entropy-collapse criticism"
   },
   {
-   "take": "I would say about 3 or 4 years.",
+   "take": "I would say like three or four years.",
    "cite": "— AI researcher panelist (on AI beating top human experts at all computer work)",
    "why": "Dated prediction"
   }
  ],
  "claims": [
   {
-   "who": "Beren Millidge / John Schulman / Charlie O'Neill",
-   "claim": "A general remote worker for browser-accessible office work arrives in about a year.",
+   "who": "Charlie O'Neill",
+   "claim": "An AI remote worker for month-long office work arrives in about a year where it has direct access to company information.",
    "metric": "AI remote worker (month-long projects)",
-   "target": "browser-accessible work",
+   "target": "month-long office work",
    "by": "1 year",
    "condition": "if companies make information programmatically accessible",
    "entity": null
   },
   {
-   "who": "Beren Millidge / John Schulman / Charlie O'Neill",
+   "who": "Beren Millidge",
    "claim": "A fully general month-long remote worker arrives in about three years.",
    "metric": "general AI remote worker",
    "target": "fully general",
@@ -337,8 +337,8 @@
    "entity": null
   },
   {
-   "who": "Beren Millidge / John Schulman / Charlie O'Neill",
-   "claim": "AI researchers become about 10x more productive within two years.",
+   "who": null,
+   "claim": "AI researchers become about 10x more productive within two years (another panelist says five to ten).",
    "metric": "AI-researcher productivity",
    "target": "10x",
    "by": "2 years",
@@ -346,8 +346,8 @@
    "entity": null
   },
   {
-   "who": "Beren Millidge / John Schulman / Charlie O'Neill",
-   "claim": "AI exceeds the best human experts at all computer-based cognitive work in about three to four years.",
+   "who": null,
+   "claim": "AI exceeds the best human experts at all computer-based cognitive work in about three to four years (another panelist says five to ten).",
    "metric": "AI vs human experts on computer work",
    "target": "superhuman",
    "by": "3-4 years",
@@ -355,16 +355,16 @@
    "entity": null
   },
   {
-   "who": "Beren Millidge / John Schulman / Charlie O'Neill",
-   "claim": "Frontier models stay near current parameter scale, with no huge increase in active parameters over the next few years.",
-   "metric": "frontier active parameters",
-   "target": "about 100-200B",
+   "who": "Charlie O'Neill",
+   "claim": "Frontier models see no huge growth in parameter count over the next few years.",
+   "metric": "frontier parameter count",
+   "target": "no huge growth",
    "by": "next few years",
    "condition": null,
    "entity": null
   },
   {
-   "who": "Beren Millidge / John Schulman / Charlie O'Neill",
+   "who": null,
    "claim": "Models' continuous learning cycle shortens from a release every three months to weekly, daily, then hourly.",
    "metric": "model update cadence",
    "target": "hourly",
@@ -373,7 +373,7 @@
    "entity": null
   },
   {
-   "who": "Beren Millidge / John Schulman / Charlie O'Neill",
+   "who": null,
    "claim": "Well-specified AI research objectives allow roughly 10x acceleration of AI research.",
    "metric": "research acceleration",
    "target": "10x",
@@ -384,6 +384,11 @@
  ],
  "relations": [],
  "other_news": [
+  {
+   "icon": "📜",
+   "title": "John Schulman recalls that in the early OpenAI days he didn't believe next-token prediction would lead to intelligence: the important bits looked like noise in the loss. It worked anyway.",
+   "tag": "AI history"
+  },
   {
    "icon": "🧪",
    "title": "The panel calls out the generated-writing 'tics' — reused themes and character names after RL — as a measurable diversity loss versus human authors.",
@@ -428,7 +433,7 @@
   {
    "kind": "study",
    "name": "Recipe or data, with Jerry Han (Princeton)",
-   "by": "Charlie O'Neill",
+   "by": "Dwarkesh Patel",
    "note": "Tested every training recipe since 2019 on every dataset."
   }
  ]

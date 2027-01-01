@@ -11,7 +11,7 @@ META = {
 
 SNAPSHOT = [
     "Broccoli automates the front office (calls, prospects, scheduling by voice, text and SMS) for HVAC, plumbing and electrical companies: **500+ clients**, ARR expected above $60M by end of year from $0 two years ago.",
-    "The founders came to it after two dead ideas: a campus delivery app era, an EdTech product that could not scale, then EV APIs (Telematica) that sold into a market too small and too indifferent.",
+    "The founders came to it after two dead ideas: a campus delivery app, an EdTech product that could not scale, then EV APIs (Telematica) that sold into a market too small and too indifferent.",
     "The pivot rule: pick a market that is large from day one, and solve the customer's single biggest problem, not their third or fourth.",
     "Selling failed; learning worked. Pitching AI to contractors got doors slammed, asking to learn about their family business got 8 conversations a day and 140 interviews in two months.",
     "The biggest pain was after-hours calls going to $5,000-$10,000 a month answering services; the first customer was won by demoing an AI voice, not by selling a solution.",
@@ -30,11 +30,11 @@ THEMES = [
         "bullets": [
             "Friends from adjacent dorms at BITS Pilani, building ideas since 2017; the EdTech idea ran about three years and could not expand.",
             "Their framework afterward: pick an idea, work on it for three months, and if it does not work, move on, even if that takes ten years.",
-            "Telematica (APIs for electric vehicles) went from idea to YC application in **25 days**; they moved from India to London four months after acceptance because the Indian EV market was too small.",
+            "Telematica (APIs for electric vehicles) went from idea to YC application in **25 days**; the Indian EV market was too small, so they spent two months meeting 20+ companies in Norway, then moved to London.",
             "Consumer demand-response never worked: remote charging control saves about **$50 a year**, which is not worth risking a car that is uncharged on a work morning; energy companies never found a business use case for the API.",
-            "During the pivot an early angel investor suggested returning the money and getting a proper job; they concluded the problem might be the market, not themselves.",
+            "During the pivot an early angel investor suggested returning the money and getting real jobs; they concluded the problem might be the market, not themselves.",
         ],
-        "quote": {"text": "If it is the fifth priority, it probably isn't a problem we need to solve.", "cite": "— Broccoli co-founder"},
+        "quote": {"text": "If it's the fifth top most priority, probably it's not something that you should be solving.", "cite": "— Broccoli co-founder"},
         "watch": None,
         "names": None,
     },
@@ -48,12 +48,12 @@ THEMES = [
         "lead": "Founders who walked in as AI salespeople got thrown out; the same founders who asked to learn about the family business got welcomed.",
         "bullets": [
             "Selection criteria for the next idea: a large market from the start (not one with potential for growth), and the customer's number-one pain.",
-            "Of the three Telematica customer types (energy, electrical construction, vehicle maintenance) they chose construction/contractors, partly on personal preference for selling to owners over being a product manager at a 5,000-person utility.",
-            "Two weeks of LinkedIn-style outreach to contractors in the Bay Area produced **zero conversations**; a plumber shouted at them to get out and someone slammed the door.",
+            "Of the three Telematica customer types (energy utilities, electrical contractors, fleet operators) they chose contractors, partly because one founder prefers selling to owners over selling to a product manager at a 5,000-person utility.",
+            "After trying LinkedIn they were told to go door to door. At first that produced **zero conversations**: a plumber shouted at them to get out and someone slammed the door.",
             "Even two years earlier the word 'AI' was unmentionable in the service industry, in what are often family-run businesses.",
-            "Switching to 'we are students, we would like to learn your family's plumbing business' gave 8 conversations a day, 140 contractors in about two months, and ride-alongs in technicians' trucks.",
+            "Switching to 'we're students and we're here just to learn a bit more about family-owned plumbing businesses' gave 8 conversations a day, 140 contractors in about two months, and ride-alongs in technicians' trucks.",
         ],
-        "quote": {"text": "I think I probably underestimated the contractors.", "cite": "— Broccoli co-founder"},
+        "quote": {"text": "We maybe underestimated a contractor and we thought that they'll love talking to an AI founder.", "cite": "— Broccoli co-founder"},
         "watch": None,
         "names": None,
     },
@@ -66,14 +66,14 @@ THEMES = [
         "title": "After-hours calls were the pain, and the first customer arrived without a pitch",
         "lead": "The problem was a missed call at 5 p.m., and the demo was the sale.",
         "bullets": [
-            "After-hours emergencies hit offices with nobody in them; callers who reach voicemail find another plumber on Google or Yelp. About **80%** of customers who had an answering service were paying **$5,000-$10,000 a month** for it.",
-            "No solution was proposed in interviews; contractors had none in mind. After hearing 60 daily-life stories, about 60% pointed to phone response.",
+            "After-hours emergencies hit offices with nobody in them; callers who reach voicemail find another plumber on Google or Yelp. About **80%** of the contractors they met already had an answering service, at **$5,000-$10,000 a month**.",
+            "No solution was proposed in interviews; contractors had none in mind. About 60% of the time, an open chat about their day led to answering services.",
             "They played contractors a recording of an AI voice; the owner's first use case was calling customers to confirm appointments, the lowest-risk option.",
-            "First client was a Sacramento plumbing company; the owner, Marcella Flowers, later joined Broccoli. The founder commuted daily from San Francisco and wrote his first code at her workshop, connected to her CRM ServiceTitan.",
+            "First client was a Sacramento plumbing company; the owner, Marcella Flowers, later joined Broccoli. The founder commuted daily from San Francisco and wrote the first line of code in her shop, connected to her CRM ServiceTitan.",
             "Version one went live in two weeks, covering 5-7 p.m. calls: **3 appointments in two hours** versus a prior overnight maximum of about two. The owner wanted to cancel the answering service the next day; a full weekend then produced **19 bookings** versus a previous maximum near 5.",
-            "That client's word of mouth brought up to 20 customers without door-to-door sales.",
+            "Her referrals and word of mouth brought the next **20** customers without door-to-door sales.",
         ],
-        "quote": {"text": "I no longer needed to do direct door-to-door sales.", "cite": "— Broccoli co-founder"},
+        "quote": {"text": "So we then never had to go door-to-door.", "cite": "— Broccoli co-founder"},
         "watch": "The founders are YC alumni speaking on a YC channel about their own company; all revenue and client figures are company-stated.",
         "names": None,
     },
@@ -86,14 +86,14 @@ THEMES = [
         "title": "From voice assistant to front office, and AI that compresses the technician learning curve",
         "lead": "A voice product that answers calls expanded into the whole front office and now targets the knowledge work behind a repair.",
         "bullets": [
-            "Scale: 500+ clients (large operators, not single stores), about **75 employees**, from roughly 15 people at $2M revenue. The company says that AI-driven bookings for clients passed $1 billion in annual revenue last week.",
-            "Customers spend about 2% of revenue on software such as ServiceTitan or QuickBooks and about 15% on office labor, of which roughly 2% is front-office automation today.",
+            "Scale: 500+ clients, some of them very large, about **75 employees**, from roughly 15 people at $2M revenue. The jobs its AI books for clients reached a run rate of over $1 billion last week, the founder says.",
+            "Customers spend about 2% of revenue on software such as ServiceTitan or QuickBooks and about 15% on office labor, of which Broccoli automates about 2% today. US trades spend about $1.5 trillion a year; home services is a **$650 billion** market, he says.",
             "Becoming an expert technician takes 10-15 years plus certification; the founder expects AI to cut that to about **two years**, with AI already helping with at least 20% of problems.",
-            "Most diagnosis is operational: serial number, finding the right document, knowing where to look. Today a technician without a connection must phone headquarters; with a smartphone and AI the lookup happens on site.",
-            "Culture at scale: new engineers (including from India) spend time in San Francisco with customers at the plumbing store, since working beside the customer is the easiest way to teach customer thinking.",
+            "Most diagnosis is operational: serial number, finding the right document, knowing where to look. Today a technician without a connection must phone the back office; with a smartphone and AI the lookup happens on site.",
+            "Culture at scale: new engineers (including from India) spend time in San Francisco with customers in plumbing and HVAC shops, since working beside the customer is the easiest way to teach customer thinking.",
         ],
-        "quote": {"text": "I really can't do anything other than this job.", "cite": "— Broccoli co-founder"},
-        "watch": "The market figure in the title ($650B) is not cleanly spoken in the captions, so no market-size claim is recorded here.",
+        "quote": {"text": "there's nothing else for me to do. So we're just going to keep on doing this.", "cite": "— Broccoli co-founder"},
+        "watch": "Market-size and revenue figures are the founders' own.",
         "names": None,
     },
 ]
@@ -107,8 +107,8 @@ TAKEAWAYS = [
 ]
 
 HOT_TAKES = [
-    {"take": "I think AI will narrow that gap to about two years.", "cite": "— Broccoli co-founder", "why": "Expert technician time from 10-15 years to 2"},
-    {"take": "AI is already helping with at least 20% of problems.", "cite": "— Broccoli co-founder", "why": "numeric claim on diagnosis"},
+    {"take": "I think AI is going to reduce that gap to maybe 2 years of field experience", "cite": "— Broccoli co-founder", "why": "Expert technician time from 10-15 years to 2"},
+    {"take": "even some of the frontier models that are not even trained on actual data are performing really well.", "cite": "— Broccoli co-founder", "why": "general models already help with about 20% of repair issues, he says"},
 ]
 
 CLAIMS = [

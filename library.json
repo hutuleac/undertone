@@ -6643,7 +6643,7 @@
    "title": "The Psychological Trick To Get Exactly What You Want ft. Jefferson Fisher and Chris Voss",
    "channel": "Joe Polish",
    "date": "2026-12-14",
-   "speakers": "Joe Polish (host), Chris Voss, Jefferson Fisher, Dean Jackson, unnamed Genius Network speakers",
+   "speakers": "Joe Polish (host), Chris Voss, Jefferson Fisher, Jason Fladlien, Dean Jackson, Evan Carmichael, Benjamin Hardy, Anthony Amos",
    "thread_line": "6 threads · Voss on mirroring and no · staying calm under pressure · ethical selling and objections · vision, capability and reach · transformational relationships · entrepreneur support and congruence",
    "category": "life",
    "region": "",
@@ -39588,7 +39588,7 @@
    "title": "Superhuman CEO: How to Position Yourself Now Before the Next AI Phase (2026-2027)",
    "channel": "Silicon Valley Girl",
    "date": "2026-09-08",
-   "speakers": "Shishir Mehrotra (CEO, Superhuman/Grammarly) & Sasha (host)",
+   "speakers": "Shishir Mehrotra (CEO, Superhuman/Grammarly) & Marina Mogilko (host)",
    "thread_line": "6 threads · career strategy, becoming a manager, the PSHE ladder, AI-doesn't-replace framing, a hiring exercise, and inside Grammarly/Superhuman Go's agent stack",
    "category": "dev",
    "region": "",
@@ -45070,15 +45070,6 @@
      "conviction": "Low",
      "horizon": null,
      "color": "green"
-    },
-    {
-     "key": "openai",
-     "ticker": null,
-     "display": "OpenAI",
-     "stance": "CASUAL MENTION",
-     "conviction": "None",
-     "horizon": null,
-     "color": "amber"
     },
     {
      "key": "cursor",

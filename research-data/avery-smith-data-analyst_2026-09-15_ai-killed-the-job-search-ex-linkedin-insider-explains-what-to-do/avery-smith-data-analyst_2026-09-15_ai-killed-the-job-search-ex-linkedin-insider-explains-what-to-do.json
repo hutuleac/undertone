@@ -11,8 +11,8 @@
  },
  "snapshot": [
   "Both job seekers and recruiters have weaponized AI, producing a mutual arms race — Jeremy Schifeling says the result is that purely mechanical, AI-driven mass-applying now converts at roughly **0%**, not 0.01%.",
-  "AI's real-world reliability gap matters: he cites that AI solves about **66%** of a given task well, leaving a third needing manual correction — and that programmers who felt they were saving 20-30 hours/week with AI were actually measured as 20-30 hours/week *slower* than expected.",
-  "A referral was worth **10x** a cold application in 2016; Jeremy now estimates it's worth roughly **20x** in 2026, because online applicant volume has exploded since.",
+  "AI's real-world reliability gap matters: Avery's rule of thumb is that AI gets about **66%** of a task right and leaves a third to fix by hand; Jeremy adds that programmers who felt they were saving 20-30 hours/week with AI were actually measured as 20-30 hours/week *slower* than expected.",
+  "A referral was worth **10x** a cold application in 2016; Jeremy puts it at **20x** in 2026, as online applicant volume has exploded since.",
   "Employers benefit too — referred hires are more likely to accept the offer, stay longer, and perform better — which is why some companies (Google, per Jeremy) pay bonuses up to **$25,000** for a strong referral, and some firms now only accept referred candidates.",
   "The practical playbook: find shared affinity (alma mater, volunteer group, church, employer), get a warm introduction, then ask for *advice* rather than pitching yourself — a 'golden question' script does double duty as relationship-building and referral-generation.",
   "AI is genuinely useful for two narrow jobs — checking your target role/fit and diagnosing resume/JD keyword gaps — but crosses a line the moment it invents accomplishments you didn't actually do.",
@@ -31,14 +31,14 @@
    "title": "The AI arms race between job seekers and recruiters is a lose-lose",
    "lead": "Job seekers and recruiters have both armed themselves with AI, and the result is more noise, more fake data, and a mass-apply success rate of effectively zero.",
    "bullets": [
-    "Job seekers now use resume/cover-letter chatbots (GPT, Claude) to mass-apply; recruiters have countered with AI-driven application screening — both sides are trying to out-scale the other, and Jeremy says \"I don't think anyone is winning.\"",
+    "Job seekers now use resume/cover-letter chatbots (GPT, Claude) to mass-apply; recruiters have countered with AI-driven application screening — both sides are trying to out-scale the other, and asked who is winning, Jeremy answers \"no one to be honest.\"",
     "Recruiters report the job has gotten worse, not better, because the volume of applications to process has exploded and a large share of it is AI-generated fake or low-signal data.",
-    "The reliability gap is real: AI solves roughly **66%** of a given task well but leaves a third needing manual correction — and in a cited early-AI-coding study, programmers who reported \"saving 20-30 hours a week\" were actually measured making progress 20-30 hours/week *slower* than expected.",
-    "Purely mechanical, randomized mass-applying (\"apply to 1,000 jobs, don't stop until done\") converts at effectively **0%**, not the 0.01% people assume — throwing more darts doesn't help when the dartboard is thousands of feet away.",
+    "The reliability gap is real: Avery finds AI gets roughly **66%** of a task right and leaves a third to fix by hand — and in early AI-coding studies Jeremy cites, programmers who reported saving 20-30 hours a week were actually measured making progress 20-30 hours/week *slower* than expected.",
+    "Purely mechanical, randomized mass-applying (\"Go apply to a thousand jobs. Don't stop till you're done.\") converts at effectively **0%**, not the 0.01% people assume — throwing more darts doesn't help when the board has moved a thousand feet away.",
     "Why people keep doing it anyway: mass-applying (or asking an AI agent to do it) delivers an immediate dopamine hit — \"I did something today\" — while real networking (sending messages that may get no reply) doesn't feel good even though it works better."
    ],
    "quote": {
-    "text": "Applying for jobs randomly in a completely mechanical way results in a success rate of not 0.01%, but 0%.",
+    "text": "if we're just applying for random jobs in a completely mechanical way, it's not really .01%, it's 0% period.",
     "cite": "— Jeremy Schifeling"
    },
    "watch": null,
@@ -58,8 +58,8 @@
     "In 2016, a referred candidate was about **10x** more likely to be hired than an online applicant for the same role (Jeremy's figure, discussed relative to Adobe as an example).",
     "By 2026, Jeremy estimates that advantage has grown to roughly **20x**, because AI-assisted mass-applying has pushed online applicant volume far higher than in 2016.",
     "Employers have a rational reason to favor referrals: referred hires are more likely to accept the offer, more likely to stay long-term, and tend to perform better because they were vetted by someone inside.",
-    "Some companies pay real money for this — the highest referral bonus Jeremy saw at Google was **$25,000**; more typical bonuses run **$500-$1,000**, and Avery cites a **$5,000** referral bonus example from his own network.",
-    "The value is strong enough that some hiring managers now refuse open applications entirely — one company told Avery, when he offered to post a role publicly, \"No, that's fine. We are only looking for recommended candidates.\""
+    "Some companies pay real money for this — the highest referral bonus Jeremy saw at Google was **$25,000**; Avery mentions **$500-$1,000** as common, and Jeremy's example of an insider has a **$5,000** bonus waiting.",
+    "The value is strong enough that some hiring managers now refuse open applications entirely — one company told Avery, when he offered to post a role publicly, no thanks: \"We're only looking for referred\" candidates."
    ],
    "quote": null,
    "watch": null,
@@ -78,14 +78,14 @@
    "lead": "Trust is the real currency once resumes, cover letters, and LinkedIn profiles are all AI-polished and indistinguishable — and trust is built through concrete shared context, not credentials.",
    "bullets": [
     "AI has made every resume, cover letter, and LinkedIn profile look equally polished, which destroys their differentiating power — a warm relationship with an insider is now the stronger signal.",
-    "Concrete affinity groups that work: shared alma mater, shared employer alumni, volunteer organizations (searching \"Google employees volunteering at Habitat for Humanity\" on LinkedIn surfaces 1,000+ current Google employees), and even shared religious community — Jeremy says he replies faster to messages from his own alma mater or church.",
-    "The psychology behind why this works is a form of generativity — an instinct (possibly evolutionary) to want to help the next generation succeed; Jeremy frames it as \"giving is just as important as receiving,\" and says he's more willing to help someone who frames a message as seeking his mentorship, not asking for a favor.",
-    "Even without shared credentials, persistence in adding value works: Jeremy hired someone based in Africa who had commented on his LinkedIn posts every day for six months before he reached out to ask who they were — though he notes that person had to repeat outreach roughly **89** times without payoff before it worked.",
+    "Concrete affinity groups that work: shared alma mater, shared employer alumni, volunteer organizations (a LinkedIn search for Googlers who volunteer with Habitat for Humanity finds over 1,000), and even shared religious community — Avery, with about 150,000 followers, says he is likelier to answer people from his university or church.",
+    "The psychology behind why this works is a form of generativity — an instinct (possibly evolutionary) to want to help the next generation succeed; Jeremy says a younger person who asks for guidance gives him the sense of leaving a legacy, so he wants to go to bat for them in return.",
+    "Even without shared credentials, persistence works: Avery hired someone based in Africa who had commented on his LinkedIn posts every day for six months, perhaps **89** times without payoff. Jeremy calls that the hardest route, since the two had nothing in common.",
     "You don't need a privileged background for this to work — Avery's own example: he skipped a midterm to attend a STEM job fair and got hired, while a higher-performing classmate who studied instead did not; the intermediate goal (grades, perfect resume) isn't the actual goal (getting noticed by a person).",
-    "Self-doubt is the main blocker Jeremy sees in the students he works with — people assume they \"don't deserve\" a referral or that someone else is more qualified, when in reality most organizations badly need the value a motivated new hire can add."
+    "Self-doubt is the main blocker Jeremy sees in the students he works with — people assume they aren't worthy of a referral or that someone else deserves it more, when in reality most organizations badly need the value a motivated new hire can add."
    ],
    "quote": {
-    "text": "I am giving a gift to others... don't forget that giving is just as important as receiving.",
+    "text": "So don't forget that you're giving that gift as well as receiving it.",
     "cite": "— Jeremy Schifeling"
    },
    "watch": null,
@@ -100,17 +100,17 @@
    "badge": "Recommendation",
    "status": "ACTIONABLE",
    "title": "There are two kinds of referrals — and the checkbox kind is the weak one",
-   "lead": "A referral logged into the Applicant Tracking System is a small checkbox; a referral that comes from a recruiter or hiring manager who knows you personally is what actually moves the needle.",
+   "lead": "A referral logged into the Applicant Tracking System is a small checkbox; an insider who goes to the recruiter or hiring manager in person and makes your case is what moves the needle.",
    "bullets": [
-    "The basic/mechanical referral is someone entering your name into the company's ATS — recruiters and hiring managers can see it, but Jeremy calls it \"just a small checkbox.\"",
-    "The stronger method is contacting the recruiter or hiring manager directly and explaining your specific strengths — this works because recruiters are the one person in the org whose own career success is tied to finding genuinely good talent, unlike a hiring manager juggling dozens of open roles.",
+    "The basic/mechanical referral is someone entering your name into the company's ATS — recruiters and hiring managers can see it, but Jeremy calls it \"just one little box.\"",
+    "Go to the **hiring manager** yourself when you can: their own career rides on hiring the best person. A recruiter's job, Jeremy says, is to fill the seat fast and move on to the 39 other roles.",
     "Never cold-DM or cold-email a stranger — Jeremy says most people aren't active on LinkedIn and a cold message can sit unread indefinitely. Find a common connection for a warm introduction instead.",
-    "Once introduced, don't lead with an elevator pitch about yourself — ask about *their* journey instead (\"How did you get from X to Y? What surprised you along the way?\"). Jeremy's 'golden question' script: ask what they'd do differently if they were job-hunting today, and why — people who share advice often volunteer a referral unprompted.",
-    "Avery demonstrated a related tool built for this exact problem: his site findajob.com / Premium Data Jobs lists recruiters currently hiring (with name, title, company, LinkedIn profile) and flags job postings by how few public comments they have, so a thoughtful direct message stands out against the crowd."
+    "Once introduced, don't lead with an elevator pitch about yourself — ask about *their* journey instead (how they got there, \"What surprised you along the way?\"). Jeremy's 'golden question' script: if they were back at your stage today, knowing what they know, what would they do to get the best shot at this company — people who share advice often volunteer a referral unprompted.",
+    "Avery demonstrated a related tool built for this exact problem: his job board, Premium Data Jobs, lists recruiters currently hiring (with name, title, company, LinkedIn profile) and flags job postings by how few public comments they have, so a thoughtful direct message stands out against the crowd."
    ],
    "quote": {
-    "text": "If you ask for a recommendation, you get advice, and if you receive advice, you get recommendations.",
-    "cite": "— a headhunter, quoted by Jeremy Schifeling"
+    "text": "if you ask for a referral, you end up with advice and if you end up for advice, you end up with a referral.",
+    "cite": "— a recruiter, quoted by Avery Smith"
    },
    "watch": null,
    "names": null
@@ -129,12 +129,12 @@
    "bullets": [
     "Good use #1 — career-fit check: feed AI your strengths and passions and ask it to recommend roles, similar to the Japanese concept of *ikigai*; because AI has training data on nearly every job that's ever existed, it might surface a better fit (e.g. a healthcare BI role) than the obvious path (e.g. data scientist).",
     "Good use #2 — gap analysis: paste a job description and your resume into ChatGPT/Claude/Perplexity and ask what important keywords are missing — this is exactly what an ATS is doing anyway, so it's a legitimate way to reverse-engineer it.",
-    "The line gets crossed when someone says \"acknowledge all the skills in my experience section and apply right away\" — that produces a fabricated accomplishment story that falls apart the moment a future boss asks about it in person.",
+    "The line gets crossed when someone says \"Now give me credit for all of those skills in my experience bullet points so I can apply immediately\" — that produces a fabricated accomplishment story that falls apart the moment a future boss asks about it in person.",
     "On AI tutoring: tools with a Socratic/learning mode (present in Gemini, GPT, and likely Claude) can guide rather than hand over answers, but Jeremy compares using it well to Odysseus tying himself to the mast — you have to deliberately resist the pull toward instant answers to get real learning value.",
-    "His mental model for over-trusting fluent AI output: AI is like a sophisticated British accent — precise, assertive, sounds 20 IQ points smarter — while still making intern-level mistakes underneath."
+    "His mental model for over-trusting fluent AI output: AI is like a sophisticated British accent — correct, opinionated, good for 20 extra IQ points — while still making intern-level mistakes underneath."
    ],
    "quote": {
-    "text": "I think AI is similar to a British accent... despite that sophisticated accent, he makes mistakes at an intern level.",
+    "text": "it makes those intern level mistakes even with that posh accent.",
     "cite": "— Jeremy Schifeling"
    },
    "watch": null,
@@ -151,9 +151,9 @@
    "title": "Buy fewer, better lottery tickets: shrink your list, raise your acceptance rate",
    "lead": "Jeremy's closing first principle is to deliberately cut the number of companies you apply to and invest that saved time into raising your odds at each one.",
    "bullets": [
-    "His core advice: reduce the number of companies you target, and push your personal acceptance rate up toward 1-10% rather than accepting a 0.01% (or effectively 0%) mass-apply rate — quality over quantity is \"a basic mathematical principle,\" not just a platitude.",
-    "He frames it like portfolio diversification: don't put every egg in one basket (obsessing over a single dream company), but also don't scatter effort across a thousand low-probability bets.",
-    "For skeptics of the 20x referral-multiplier claim, his suggested compromise is a middle path — cut mass applications from 100 to 80, and add just a couple of genuine relationship-building messages, rather than an all-or-nothing switch."
+    "His core advice: reduce the number of companies you target, and push your personal acceptance rate up toward 1-10% rather than accepting a 0.01% (or effectively 0%) mass-apply rate — quality over quantity is \"fundamental mathematics\", he says.",
+    "He likes a balanced portfolio: keep some applications, add real conversations, and don't put every egg in one basket.",
+    "For skeptics of the 20x referral-multiplier claim, Avery suggests a middle path — cut mass applications from 100 to 80, and add just a couple of genuine relationship-building messages, rather than an all-or-nothing switch."
    ],
    "quote": null,
    "watch": null,
@@ -184,39 +184,34 @@
   {
    "icon": "📧",
    "tag": "Careers",
-   "title": "Contact the recruiter or hiring manager directly instead of relying on the ATS checkbox referral — that's the version that actually moves your odds."
+   "title": "Get to the hiring manager, directly or through an insider who makes your case, instead of relying on the ATS checkbox referral — that's the version that actually moves your odds."
   }
  ],
  "hot_takes": [
   {
-   "take": "Applying for jobs randomly in a completely mechanical way results in a success rate of not 0.01%, but 0%.",
+   "take": "if we're just applying for random jobs in a completely mechanical way, it's not really .01%, it's 0% period.",
    "cite": "— Jeremy Schifeling",
    "why": "specific, checkable dismissal of the dominant AI-mass-apply strategy"
   },
   {
-   "take": "I don't think anyone is winning [the AI arms race between recruiters and job seekers].",
-   "cite": "— Jeremy Schifeling",
+   "take": "I'd say no one to be honest.",
+   "cite": "— Jeremy Schifeling, on who is winning the AI arms race",
    "why": "blunt claim that a widely-hyped AI use case is net-negative for both sides"
   },
   {
-   "take": "Think about what a recruiter's job entails. Their job is not to find the world's best talent, but to hire the right people as quickly as possible.",
+   "take": "their job is not to find the best talent in the world. Their job is to put a warm body in that seat as fast as possible",
    "cite": "— Jeremy Schifeling",
    "why": "unflattering, specific characterization of an entire profession"
   },
   {
-   "take": "I think AI is similar to a British accent... despite that sophisticated accent, he makes mistakes at an intern level.",
+   "take": "it makes those intern level mistakes even with that posh accent.",
    "cite": "— Jeremy Schifeling",
    "why": "memorable, pointed claim about over-trusting fluent AI output"
   },
   {
-   "take": "A referral increases your chances of getting a job by 20 times.",
+   "take": "If you could get a 20x advantage on an opportunity that changes the course of your career and maybe your life, why wouldn't you go for that?",
    "cite": "— Jeremy Schifeling",
    "why": "specific, checkable multiplier a listener could hold him to"
-  },
-  {
-   "take": "The highest referral bonus when I worked at Google was $25,000.",
-   "cite": "— Jeremy Schifeling",
-   "why": "specific dollar figure from firsthand experience"
   }
  ],
  "claims": [
@@ -248,7 +243,7 @@
    "entity": null
   },
   {
-   "who": "Jeremy Schifeling",
+   "who": "Avery Smith",
    "claim": "AI solves about two-thirds of a given task well, leaving the remainder needing manual correction",
    "metric": "AI task-completion rate",
    "target": "66%",
@@ -288,12 +283,12 @@
  "other_news": [
   {
    "icon": "🗂️",
-   "title": "Avery demoed his own platform, findajob.com (Premium Data Jobs), which lists recruiters actively hiring (55 listed at time of recording, with name/title/company/LinkedIn) and 121 premium job postings, ranked partly by which have the fewest public comments so a direct message stands out.",
+   "title": "Avery demoed his own platform, Premium Data Jobs, which lists recruiters actively hiring (55 listed at time of recording, with name/title/company/LinkedIn) and 121 premium job postings, ranked partly by which have the fewest public comments so a direct message stands out.",
    "tag": "Tool"
   },
   {
    "icon": "📚",
-   "title": "Sources referenced this episode: Jeremy Schifeling's own books and podcast on the data job market; an unnamed headhunter's line about advice-and-referrals being reciprocal; a psychology concept (locus of control) and a second concept describing the instinct to help the next generation succeed, both cited without a specific named source.",
+   "title": "Sources referenced this episode: Jeremy Schifeling's own books and podcast on the data job market; an unnamed recruiter's line about advice-and-referrals being reciprocal; a psychology concept (locus of control) and a second concept describing the instinct to help the next generation succeed, both cited without a specific named source.",
    "tag": "Sources"
   }
  ],
@@ -320,7 +315,7 @@
    "ai": "writing",
    "kind": "prompt",
    "name": "Find the keywords your resume is missing",
-   "what": "Paste both and ask: \"What important keywords are missing?\" Don't claim skills you lack",
+   "what": "Paste both and ask \"which important keywords am I missing?\" Don't claim skills you lack",
    "who": "Jeremy Schifeling",
    "theme": "where-ai-helps-and-hurts"
   },
@@ -328,7 +323,7 @@
    "ai": "research",
    "kind": "prompt",
    "name": "Ask which roles fit your strengths",
-   "what": "Give it your strengths and passions and ask it to \"recommend 10 jobs\"",
+   "what": "Give it your strengths and passions and ask it to \"figure out the 10 job titles that are a perfect fit\"",
    "who": "Jeremy Schifeling",
    "theme": "where-ai-helps-and-hurts"
   },
@@ -347,7 +342,7 @@
     "Find someone inside who shares a school, past employer or volunteer group",
     "Get a warm introduction through a common connection",
     "Ask about their path, not about a job",
-    "Ask what they would do differently if they were job-hunting today, and why"
+    "Ask what they would do to get the best shot at this company if they were back at your stage today"
    ]
   },
   {
@@ -355,7 +350,7 @@
    "when": "when mass applying brings nothing",
    "steps": [
     "Shorten the list of target companies",
-    "Contact the recruiter or hiring manager with your specific strengths",
+    "Contact the hiring manager with how you solve their problem",
     "If you are unsure, go from 100 applications to 80 and add a few personal messages"
    ]
   }

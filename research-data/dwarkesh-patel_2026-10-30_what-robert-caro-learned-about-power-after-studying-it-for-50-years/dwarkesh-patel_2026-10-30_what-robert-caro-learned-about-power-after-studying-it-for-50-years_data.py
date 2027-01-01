@@ -10,13 +10,12 @@ META = {
 }
 
 SNAPSHOT = [
-    "Caro on why we can't build: every era says nothing can be built, and then a rare **political genius** finds a way. He wants \"a little Moses\", just not his ruthlessness.",
+    "Caro on why we can't build: every era says nothing can be built, and then a rare **political genius** finds a way. We need someone who gets things built, he says, but without Moses's ruthlessness.",
     "Moses started as an idealist reformer and hardened into a man who evicted **tens of thousands** for the Cross Bronx Expressway.",
     "Dwarkesh's frame: the Second Avenue Subway built 1.5 miles for $4B+, and California spent $15B in a decade without a new rail mile.",
     "Johnson's persuasion worked because of the power behind it: committee seats and bills he could grant or withhold.",
     "Caro's method: before writing, sum the whole book up in **one sentence** or at most one paragraph.",
     "The Power Broker manuscript was about 1,050,000 words; 350,000 were cut, and his archive went to the New York Historical Society for less money so it stays accessible.",
-    "The captions appear to be a machine re-translation, so quotes are close to Caro's words but not exact.",
 ]
 
 THEMES = [
@@ -31,11 +30,11 @@ THEMES = [
         "bullets": [
             "In the 1920s people also said nothing could be built: highways were blocked by property owners. Moses saw Jones Beach, **27 miles** from the city, and built the road anyway.",
             "Dwarkesh: the Second Avenue Subway, nearly 50 years, 1.5 miles, over **$4B**; California spent $15B in a decade with no new rail line. China today resembles 1940s-50s New York.",
-            "Caro doubts there is a \"right place\" between the two; decades pass with no builder, then someone arrives. He sees this in Johnson on civil rights and Moses on public works.",
+            "Caro: \"I'm not sure there is a good spot\" between the two; decades pass with no builder, then someone arrives. He sees this in Johnson on civil rights and Moses on public works.",
             "The Great Depression helped: Moses hired thousands of idle architects for very low wages and fired them at will.",
             "Cheap skilled labor also explains ornate old buildings, like stone carving on a rooftop only two neighboring apartments can see.",
         ],
-        "quote": {"text": "I certainly do n't want someone as ruthless and defiant of public opinion as Robert Moses. But at the same time, you need someone who can find a way to make things happen.", "cite": "— Robert Caro"},
+        "quote": {"text": "I certainly don't want someone as ruthless and disregarding public opinion as a Robert Moses. But at the same time, you need someone who's going to find a way to get things built.", "cite": "— Robert Caro"},
         "watch": None,
         "names": None,
     },
@@ -48,13 +47,13 @@ THEMES = [
         "title": "How power hardens an idealist",
         "lead": "Moses went from civil-service reformer to a builder deaf to all opposition, and Caro's one question for him would be whether he noticed.",
         "bullets": [
-            "Young Moses pushed **merit-based** civil service and devoted hundreds of pages' worth of energy to giving city people beaches.",
-            "He became a man who built regardless: the Cross Bronx Expressway evicted tens of thousands without relocation help and opened to huge traffic jams.",
+            "Young Moses fought for **merit-based** promotion in the civil service and for beaches city people could reach; hundreds of pages of the book are about that idealist.",
+            "He became a man who built regardless: the Cross Bronx Expressway evicted tens of thousands without relocation help and, Caro says, became the world's longest traffic jam the minute it opened.",
             "When Bronx politician Henry Epstein proposed a route two blocks south that would evict only a few hundred, Moses destroyed him by exposing an affair.",
             "Stacked posts (State Power Authority, Triborough, parks) made him nearly impossible to fire, until his resignation threat in 1962 got \"I regretfully accept\" from Nelson Rockefeller.",
-            "Caro's last interview: no phone messages were waiting, and he felt the pain of someone losing power. Moses, in his 80s, never realized it.",
+            "At what may have been Caro's last interview, the secretary had no calls to report, and he felt the poignance of someone losing power. Moses, in his 80s, never realized it.",
         ],
-        "quote": {"text": "Do you realize you're changing?", "cite": "— Robert Caro, his one question for Moses"},
+        "quote": {"text": "Did you realize you were changing?", "cite": "— Robert Caro, his one question for Moses"},
         "watch": "Moses stopped speaking to Caro after a seventh interview raised a parkway rerouted to spare a donor's golf course.",
         "names": None,
     },
@@ -68,13 +67,13 @@ THEMES = [
         "lead": "The arm around the shoulder worked because every senator knew Johnson could grant or withhold what they needed.",
         "bullets": [
             "Senators knew Johnson controlled their committee assignments and the bills they wanted passed.",
-            "John Connally explained Johnson's notes on donations (\"OK 1,500\", or 500, or nothing): some congressmen were never going to take Johnson's money.",
+            "John Connally explained Johnson's notes on donations (okay and the sum, \"no\", or \"no, never\"): the last meant that congressman was never going to get money from Johnson.",
             "A Kennedy-era Johnson as majority leader would not have passed the 1964-65 laws; Kennedy had charm and foreign-policy skill but not the drive to change America.",
             "Teaching poor children in Cotulla shaped Johnson's education and anti-poverty agenda, and Vietnam wrecked it. Caro is still working out why Johnson escalated.",
             "Caro wished Coke Stevenson (\"Mr. Texas\") had won the 1948 Senate race; he never imagined anyone would do what Johnson did to win it.",
-            "Both men's energy came from willpower, not physiology; Johnson made calls at 2 and 3 a.m.",
+            "Both men's energy came from willpower, not physiology; Johnson made calls at 2 and 3 a.m., and one senator woken at 5 joked that he was just lying there waiting for it.",
         ],
-        "quote": {"text": "There was power behind his persuasion.", "cite": "— Robert Caro"},
+        "quote": {"text": "Behind his persuasion was the power.", "cite": "— Robert Caro"},
         "watch": None,
         "names": None,
     },
@@ -88,13 +87,13 @@ THEMES = [
         "lead": "He refuses \"no\" from sources, reads every document, and anchors each book to a one-sentence purpose.",
         "bullets": [
             "Before starting, he sits at his desk until he can say what the book is about in **one sentence** or one paragraph, a lesson learned the hard way on The Power Broker.",
-            "He read LaGuardia's papers in file cabinets three floors below the 79th Street Boat Basin, sometimes finding Moses's own notes.",
+            "He read LaGuardia's papers in file cabinets three levels down in the 79th Street Boat Basin, sometimes finding Moses's own notes.",
             "The Power Broker manuscript was about **1,050,000 words**; Bob Gottlieb cut about 350,000 to fit one volume, including material Caro still mourns.",
             "Digital archives speed up finding documents (for example oral histories for his Vietnam volume), but finding is minor next to reading them.",
             "About **700 interviews** for The Power Broker alone; Sam Rayburn still lacks a good biography and the material sits in Caro's files.",
             "He gave his archive to the New York Historical Society for much less money than other offers, so researchers can reach it easily.",
         ],
-        "quote": {"text": "Bob, you learned that you have to sum it up in one sentence", "cite": "— Robert Caro"},
+        "quote": {"text": "you learned you better get it down to one sentence or 3 years from now you're going to be writing and you're going to be saying,'What am I trying to do?'", "cite": "— Robert Caro"},
         "watch": None,
         "names": None,
     },
@@ -107,12 +106,12 @@ THEMES = [
         "title": "Loneliness on the frontier and at the desk",
         "lead": "Hill Country isolation shaped Johnson, and Caro's own solitude is the price of concentration.",
         "bullets": [
-            "Johnson grew up on a farm outside Johnson City; Caro had to cut pages on his mother's isolation, walking up a hill and seeing only hills.",
+            "Johnson grew up on a ranch miles outside Johnson City; Caro had to cut his section on Johnson's mother and her isolation to about three pages, walking up a hill and seeing only hills.",
             "Interviewing elderly neighbors meant driving **22 miles** without passing another house or person.",
             "He thinks America still doesn't understand the heroism of frontier families living in that solitude.",
-            "Caro turns off his phone every morning and talks to no one all day, and returns calls only at night, which many friends don't understand.",
+            "Caro turns off his phone every morning and talks to no one all day, and returns calls only at the end of the day, which many friends don't understand.",
         ],
-        "quote": {"text": "I come here in the morning and turn off my phone. I'm not going to talk to anyone all day.", "cite": "— Robert Caro"},
+        "quote": {"text": "I'm not going to talk to anybody all day. I'm a friendly guy.", "cite": "— Robert Caro"},
         "watch": None,
         "names": None,
     },
@@ -126,8 +125,8 @@ TAKEAWAYS = [
 ]
 
 HOT_TAKES = [
-    {"take": "Kennedy did not have a strong desire to change America.", "cite": "— Robert Caro", "why": "contrarian on JFK"},
-    {"take": "the first part of the book, hundreds of pages, is about a young idealist", "cite": "— Robert Caro", "why": "rebuts 'Moses all bad' reading"},
+    {"take": "what he did not have was this vision, this desire to change America that Lyndon Johnson had.", "cite": "— Robert Caro", "why": "contrarian on JFK"},
+    {"take": "hundreds of pages are about a young idealist who sees this great need for recreation", "cite": "— Robert Caro", "why": "rebuts 'Moses all bad' reading"},
 ]
 
 CLAIMS = []
@@ -135,7 +134,7 @@ CLAIMS = []
 RELATIONS = []
 
 OTHER_NEWS = [
-    {"icon": "\U0001F4DA", "title": "Books referenced: The Power Broker, Means of Ascent, Master of the Senate, and his Vietnam-era volume in progress (including a little-covered battle drawn from soldiers' oral histories).", "tag": "Sources"},
+    {"icon": "\U0001F4DA", "title": "Books referenced: The Power Broker, Means of Ascent, Master of the Senate, and his Vietnam-era volume in progress (including the Battle of the Ia Drang Valley, drawn from soldiers' oral histories).", "tag": "Sources"},
 ]
 
 GLOSSARY = [

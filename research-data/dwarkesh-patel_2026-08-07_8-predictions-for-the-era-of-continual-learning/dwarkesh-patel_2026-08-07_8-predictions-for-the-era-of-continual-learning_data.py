@@ -33,7 +33,7 @@ THEMES = [
             "At some point the skill has to accumulate in the learner's own brain; the same applies to workplace skills AI is meant to pick up.",
             "Everything below assumes true continual learning arrives; Dwarkesh says much will change before it works and the biggest changes are the hardest to predict.",
         ],
-        "quote": {"text": "I don't think there is any sequence of text they could write to each other that would allow the next student to immediately master the saxophone on the first try.", "cite": "— Dwarkesh Patel"},
+        "quote": {"text": "I don't think there's any sequence of text they could write to each other that would allow the subsequent student to just nail the saxophone from the first try.", "cite": "— Dwarkesh Patel"},
         "watch": None,
         "names": None,
     },
@@ -44,11 +44,11 @@ THEMES = [
         "badge": "Structural critique",
         "status": "PREDICTIONS 1–2",
         "title": "Train-then-deploy safety regimes stop making sense",
-        "lead": "If a model improves daily from millions of work sessions, 'check it before deployment' stops being a meaningful category.",
+        "lead": "If a model improves daily from millions of work sessions, checking it before deployment stops being a meaningful category.",
         "bullets": [
-            "Many AI regulation proposals assume train, test, deploy — Dwarkesh is **concerned about locking in a safety regime now** when the technology a year out is unknown.",
+            "Many AI regulation proposals assume train, test, deploy — Dwarkesh is **kind of worried about locking in a safety regime now** when the technology a year out is unknown.",
             "Alternative: monthly or quarterly risk inspections rather than isolating a point between training and deployment.",
-            "Lab compliance research mostly asks how a fixed set of weights behaves; little covers constant weight updates without hacking or a deceptive or evil personality.",
+            "Lab compliance research mostly asks how a fixed set of weights behaves; little covers keeping a constantly updated model safe from jailbreaks or a deceptive or evil persona.",
             "Cross-user learning raises a new attack surface: users planting backdoors or malicious biases in the shared model.",
             "He frames it as alignment for people: children learn out in the world, sometimes pick up crazy ideologies; you hope early values let them self-improve safely.",
         ],
@@ -68,11 +68,11 @@ THEMES = [
             "Today fewer than five prominent foundation models serve hundreds of millions of users, all similar because of roughly the same training data.",
             "Learning from experience that differs by company and by instance should diversify outputs — he sees that as positive and fears a boring monolithic 'singleton'.",
             "If the best model attracts more complex work and more feedback, it gets smarter — **returns to leadership accelerate**.",
-            "Labs would feel pressure to release their smartest models early: Anthropic reportedly used an internal model from February but only released it publicly in June.",
+            "Labs would feel pressure to release their smartest models early: Anthropic reportedly used **Mythos** internally from February but only shipped it to the public in June.",
             "Under real continual learning a four-month internal-to-external gap is untenable — the competitor shipping the worse model would gain a better version from real-world experience.",
         ],
         "quote": None,
-        "watch": "The internal model name is garbled in the captions, so it is described rather than named; the Anthropic timeline is stated as 'reportedly'.",
+        "watch": "The Anthropic timeline is stated as 'reportedly'.",
         "names": [
             {"name": "Anthropic", "blurb": "Cited for a reported February internal / June public release gap that continual learning would make uncompetitive", "stance": "CASUAL MENTION", "conviction": "None", "horizon": None},
         ],
@@ -99,7 +99,6 @@ THEMES = [
         "watch": "Dwarkesh is an interviewer and commentator, not a lab insider; the 2,400-sequence figure is described as a rough estimate.",
         "names": [
             {"name": "Anthropic", "blurb": "Claude Code named as one of three interchangeable coding tools today; Amodei's cloud-margin analogy", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
-            {"name": "OpenAI", "blurb": "Codex named as a coding tool a dev can switch between today", "stance": "CASUAL MENTION", "conviction": "None", "horizon": None},
             {"name": "Cursor", "blurb": "Named as a coding tool a dev can switch between today", "stance": "CASUAL MENTION", "conviction": "None", "horizon": None},
             {"name": "Amazon (AMZN), Alphabet (GOOGL)", "blurb": "Cloud providers whose high margins come from switching costs — the analogy for AI labs", "stance": "POSITIVE VIEW", "conviction": "Low", "horizon": None},
             {"name": "DeepSeek", "blurb": "DeepSeek V3 used as the example sparse model for the batch-size estimate", "stance": "CASUAL MENTION", "conviction": "None", "horizon": None},
@@ -116,10 +115,10 @@ TAKEAWAYS = [
 ]
 
 HOT_TAKES = [
-    {"take": "I'm really concerned about putting any kind of safety regulatory regime in place now, because we don't know what technology we'll be dealing with even a year from now.", "cite": "— Dwarkesh Patel", "why": "Opposes near-term AI safety regulation"},
-    {"take": "You wouldn't be able to maintain a four-month pause between internal and external deployments and remain competitive.", "cite": "— Dwarkesh Patel", "why": "Dated, numeric prediction about lab release practice"},
-    {"take": "If you want to change AI, you will effectively fire an employee who has accumulated months of experience working with your company and replace them with an inexperienced intern.", "cite": "— Dwarkesh Patel", "why": "Lock-in claim"},
-    {"take": "An individual user working with only a batch size of one can get computing efficiency over a hundred times lower.", "cite": "— Dwarkesh Patel", "why": "Numeric claim on personalization economics"},
+    {"take": "I'm actually kind of worried about locking in some kind of safety regulatory regime right now because we don't know what kind of technology we're going to be dealing with even within a year", "cite": "— Dwarkesh Patel", "why": "Opposes near-term AI safety regulation"},
+    {"take": "You could not keep a four-month gap between internal and external deployment and still be competitive", "cite": "— Dwarkesh Patel", "why": "Dated, numeric prediction about lab release practice"},
+    {"take": "you basically have to fire an employee that has accumulated months of context on your organization and you replace them with a very fresh, very unexperienced new intern", "cite": "— Dwarkesh Patel", "why": "Lock-in claim"},
+    {"take": "an individual user who's only running a batch size one may suffer more than two orders of magnitude worse efficiency on their compute.", "cite": "— Dwarkesh Patel", "why": "Numeric claim on personalization economics"},
 ]
 
 CLAIMS = [

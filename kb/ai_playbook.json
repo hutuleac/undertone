@@ -282,7 +282,7 @@
    "ai": "writing",
    "kind": "prompt",
    "name": "Find the keywords your resume is missing",
-   "what": "Paste both and ask: \"What important keywords are missing?\" Don't claim skills you lack",
+   "what": "Paste both and ask \"which important keywords am I missing?\" Don't claim skills you lack",
    "who": "Jeremy Schifeling",
    "theme": "where-ai-helps-and-hurts"
   },
@@ -290,7 +290,7 @@
    "ai": "research",
    "kind": "prompt",
    "name": "Ask which roles fit your strengths",
-   "what": "Give it your strengths and passions and ask it to \"recommend 10 jobs\"",
+   "what": "Give it your strengths and passions and ask it to \"figure out the 10 job titles that are a perfect fit\"",
    "who": "Jeremy Schifeling",
    "theme": "where-ai-helps-and-hurts"
   },
