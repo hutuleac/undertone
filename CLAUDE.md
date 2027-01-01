@@ -24,22 +24,7 @@ Use the **undertone** skill (`skill/undertone/`, symlinked from
 `~/.claude/skills/undertone`) for every new video. Read `SKILL.md` fresh each time — it gets
 tuned periodically and this doc is not a substitute for it. `generate.py` is never edited per video;
 each video gets a per-video Python data file.
-
-Skill layout (progressive disclosure — the core file stays short, detail loads only when relevant):
-- `SKILL.md` — workflow, theme/field rules, content-type routing table, quality checks.
-- `ref/` — `market.md`, `non-market.md` (dev/life), `romanian.md`, `long-video.md` (inventory +
-  coverage check, >~50k chars), `outputs.md`, `weekly-memo.md`.
-- `scripts/start.py <url|id> <scratchpad>` — duplicate check (exits `EXISTS:`), metadata, captions
-  (yt-dlp, auto-fallback to the transcript API on 429), clean, `flag:` lines for likely sponsor
-  paragraphs and a cut-off ending.
-- `scripts/generate.py <data-file>` — builds html/json/index/library/KB.
-- `scripts/finish.py <slug-substring> --src <scratchpad> [--kind key=kind ...] [--no-push|--amend]` —
-  archives transcripts, sets registry kinds, regenerates, runs `check_quotes.py`, refuses to commit
-  while a new entity is `unknown`, commits (no Co-Authored-By) and pushes. `--amend` only works when
-  HEAD is an `Add brief:` commit.
-- `scripts/check_quotes.py <research-data/slug>` — quotes/hot takes must be in the transcript;
-  `names` must be ticker-index kinds and spoken. Report-only; read every flag.
-- `scripts/check_coverage.py` — inventory-vs-brief fact check for long videos.
+Before changing the scripts, site design, Signals or memos, read `skill/undertone/scripts/CLAUDE.md`.
 
 Key things baked into the current skill that aren't obvious from a first read:
 - **`META["category"]`** is `"market"` (default — investing/AI-news mix) or `"dev"` (dev/systems/
@@ -57,21 +42,6 @@ Key things baked into the current skill that aren't obvious from a first read:
   (`region: "ro"`, overlaps the categories) and a List/Channels switch. It is one table filtered in JS;
   old links (`#dev`, `#ro`, `#channel`, `#dossiers`) still work via `ALIAS` in `INDEX_JS`. Test: `test_index.py`.
   Rebuilt automatically on every `generate.py` run, or standalone via `python3 <skill-folder>/generate.py --reindex`.
-- **Index behaviour (Nov 2026 critique rounds):** brief tables show the newest 50 + "Show all" (all rows
-  stay in the HTML for SEO); search ranks titles naming the query/matched company first; an exact
-  ticker/company query shows a card linking to Companies. The ~5 MB Quotes data is written to
-  `search-hits.json` and fetched after first paint — commit it with `index.html` (`finish.py` does).
-  Design changes go in `generate.py`/`signals.py`, never in the generated HTML. Critique snapshots:
-  `.impeccable/critique/`.
-- **Phone layout (Dec 2026):** up to 640px a brief shows each theme as title + lead, with details, relationships and
-  glossary behind a tap (`fold_btn`, `FOLD_JS`, one media block in `CSS`). Everything stays in the HTML and is open on
-  desktop, in print and without JS. Test: `test_brief.py`. So title + lead must stand alone: `check_quotes.py` prints
-  `lead (info only)` when a held, bought or sold company is missing from title, lead and status. `thread_line` topics open the Google/share description (`describe`).
-  Dossier tracks on phones keep only the lanes in use and hide single dots (CSS in `dossier.py`).
-- **Navigation (Dec 2026):** on the index every section, filter and new search is a history entry; `keep`/`read` in `INDEX_JS`
-  save and restore scroll, "Show all" and open groups, so never rewrite the address outside `apply`/`push`. Other pages get
-  `NAV_JS`: "← Back" when the reader came from the site, plus a slim bar (Back, Jump to) on scroll up, phones only. The index bar
-  hides on scroll down (`SCROLL_JS`). Memos W40 and W41 were patched by hand: re-rendering them changes their content.
 - **Channel names feed brief slugs.** Never rename `channel` in a data file to merge channels — it
   creates duplicate briefs. Merge display names via `CHANNEL_ALIASES` in `generate.py` and add the
   speaker string as an alias in `kb/entities.json`.
@@ -100,13 +70,6 @@ Key things baked into the current skill that aren't obvious from a first read:
   numeric calls) and `RELATIONS` (entity edges with a fixed verb set) are the knowledge-graph
   payload. `generate.py` warns on unknown tag/stance/verb — a clean run prints no `warning:`.
   Older briefs lack these fields and regenerate fine; no backfill unless asked.
-- **Join layer and dossiers (Dec 2026):** `scripts/enrich.py` derives, for `kb/brain.db`, who holds
-  each stance (`mentions.who_key`, `who_basis` = stated/solo/named/interview; NULL when ambiguous),
-  the theme of claims/takes, second-level topics (terms in `kb/topics.json`) and quote timestamps
-  (cached in `kb/quote_times.json`, committed). Explicit brief fields always win. `scripts/dossier.py
-  --all` writes `dossiers/<key>.html` (topics: `topic-<key>.html`) for every company, person and topic
-  with 3+ briefs; every `generate.py` run does it, and Companies, People, Topics and search link to them.
-  Dossiers show views side by side, never prediction scores.
 - **Leads (Dec 2026):** `LEADS` in a brief = stakes a speaker disclosed, and companies they described
   without naming (never guess the name; an unconfirmed caption spelling goes in `heard`). `start.py`
   prints `lead?` lines so they aren't missed. Older briefs: `kb/leads_backfill.json` (keyed by video id,
@@ -146,31 +109,6 @@ Key things baked into the current skill that aren't obvious from a first read:
     entity_aliases, themes, theme_tags, mentions, claims (+due_date), claim_entities,
     claim_speakers, relations, takes`; views `entity_timeline`, `co_mentions`, `speaker_claims`.
   - Registry/KB checks warn, never fail a run (explicit decision).
-  - **Signals tab** (`scripts/signals.py`, rendered from `kb/brain.db` on every run): spot ideas
-    before they go mainstream. Redesigned Oct 2026 after the user rejected calendar windows
-    (uneven input makes month-over-month comparisons measure curation, not attention):
-    **market briefs only**, windows counted in briefs (latest 30 vs the 90 before), no channel
-    counts, no contested/gaining/turning lenses (user doesn't want them). The unit is the
-    **narrative**: entities named together cluster automatically (cosine co-mention, label
-    propagation; hubs in >20% of briefs left out). Each gets a vector (convergence = briefs naming
-    >=2 members, growth = recent vs prior share, direction = net stance) and rows show the
-    converging information itself (theme titles + leads, forward claims). Emerging = growing
-    (>=1.25x) and under 30% of recent briefs; the rest sit collapsed under Established. **New
-    names** = entities first seen in the recent window, in >=2 briefs, not yet in any narrative.
-    Week-to-week narrative identity = >=50% member overlap (memo diff: new / faded / share moves /
-    now emerging). Labels stick by carrying forward through the memo snapshots (memo.py
-    `carry_labels`), so no separate narrative registry. Don't turn this into prediction scoring.
-  - **By Company / Ticker** shows registry kinds company/fund/crypto/commodity/unknown only
-    (`TICKER_KINDS` in `generate.py`); people, countries, products stay findable via All Briefs
-    search. `unknown` stays visible on purpose so new auto-registered tickers don't vanish.
-  - **Weekly memo** (`scripts/memo.py`, `memos/<ISO-week>.{json,html}`, linked from Signals):
-    `generate.py` prints `memo due:` once a week; the workflow is in `ref/weekly-memo.md`. Each
-    memo records the `briefs` it covered (new = not listed by any earlier memo; W40-W45 backfilled
-    from git), watch items carry `entities` for a computed follow-up next week, and narrative
-    `label`s carry forward to matching clusters so names stay stable.
-  - **Monthly memo** (`memo.py month`, `memos/<YYYY-MM>.{json,html}`): due once last month has
-    weekly memos; computed month diff + trajectory across the weekly snapshots, written title +
-    summary only.
 
 ## Backlog (agreed, not built — Oct 2026)
 - **Scheduled memo routine: parked by the user on 2026-12-26**, don't raise it again. Memos are written by hand when `memo due:` prints.
