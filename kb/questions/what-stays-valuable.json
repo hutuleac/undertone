@@ -43,13 +43,14 @@
   },
   {
    "h": "Choose the right problem",
-   "text": "Execution moves down the ladder to AI. Deciding what to solve, and whether it should be built at all, moves up in value.",
+   "text": "Execution moves down the ladder to AI. Deciding what to solve, and whether it should be built at all, moves up in value. Ondrej calls using agents the only skill that matters, yet still says you need to know what you want and what to optimize for.",
    "who": {
     "Shishir Mehrotra": "JEZVl3BkSLk#pshe-ladder",
     "Yossi Matias": "W4TATlqBD0A#friction-judgment",
     "Yoav Shoham": "QXTsBpkZ5Ao#what-stays-human",
     "Vanessa Parli": "QXTsBpkZ5Ao#next-generation",
-    "Jeff Patton": "asPA1ke_c8c#dumb-faster"
+    "Jeff Patton": "asPA1ke_c8c#dumb-faster",
+    "David Ondrej": "oIVAH29Vmdk#rewrite"
    },
    "quote": {
     "q": "the hardest thing is to know what to want",
