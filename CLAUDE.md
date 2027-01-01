@@ -80,6 +80,10 @@ Key things baked into the current skill that aren't obvious from a first read:
   `META["region"] = "ro"` puts it under the **Romania** filter; the `romania` tag goes only on themes about
   Romania itself (leu, BVB, local airlines), never on a Romanian show's global stories. All 5
   earlier Romanian briefs were backfilled this way — don't revert to Romanian-language briefs.
+- **Dubbed videos (Jan 2027):** channels add dubbed audio to English and Romanian videos, and YouTube's plain `en`/`ro` track can then
+  be a dub translated back. `start.py` takes only the video's original-language track (`<lang>-orig`); never fetch plain `en` by hand.
+  12 older briefs built from translated captions were reread and repaired on 2027-01-01. Sign of a translation: spaces before
+  punctuation and no fillers. `check_quotes.py` can't catch it, since it compares the brief with the same wrong captions.
 - **yt-dlp 429 / missing:** `start.py` falls back to `scripts/fetch_transcript_api.py` itself
   (`youtube_transcript_api`); no manual step.
 - **`names` is the permanent ticker index, not a general "notable things" slot.** Every entry
@@ -173,11 +177,12 @@ Key things baked into the current skill that aren't obvious from a first read:
   If wanted later: create it at claude.ai/code/routines (no environment id needed), instructions in `ref/scheduled-memo.md`.
 - **Weekly memo W53 was written early, on Sat 2026-12-26**. The December monthly memo
   is written (2027-01-01) from the weekly memos only. Next: the weekly in W01 (from Mon 2027-01-04), which also picks up the
-  22 December briefs no memo covers yet. Workflow: `ref/weekly-memo.md`.
+  37 briefs no memo covers yet (26 from December). Workflow: `ref/weekly-memo.md`.
 - **Claim outcomes:** `kb/claim_outcomes.json` exists but stays empty by design (direction over
   precision). Only fill it if the user asks for speaker track records.
 - **Fixing a brief after the root data file is deleted:** edit
   `research-data/<slug>/<slug>_data.py` in place and run `generate.py` against that path.
+  Commit it by hand: `finish.py` would label it "Add brief". `check_quotes.py` checks wording only, so check who said it in the transcript.
 
 ## Sibling repo
 **yt-studio** (`~/Projects/yt-studio`, remote `hutuleac/yt-studio`) turns short-form
