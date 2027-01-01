@@ -18,7 +18,7 @@ SNAPSHOT = [
     "Both job seekers and recruiters have weaponized AI, producing a mutual arms race — Jeremy Schifeling says the result is that purely mechanical, AI-driven mass-applying now converts at roughly **0%**, not 0.01%.",
     "AI's real-world reliability gap matters: Avery's rule of thumb is that AI gets about **66%** of a task right and leaves a third to fix by hand; Jeremy adds that programmers who felt they were saving 20-30 hours/week with AI were actually measured as 20-30 hours/week *slower* than expected.",
     "A referral was worth **10x** a cold application in 2016; Jeremy puts it at **20x** in 2026, as online applicant volume has exploded since.",
-    "Employers benefit too — referred hires are more likely to accept the offer, stay longer, and perform better — which is why some companies (Google, per Jeremy) pay bonuses up to **$25,000** for a strong referral, and some firms now only accept referred candidates.",
+    "Employers benefit too — referred hires are more likely to accept the offer, stay longer, and perform better — which is why some companies (Google, per Jeremy) pay bonuses up to **$25,000** for referring someone with very specialized skills, and some firms now only accept referred candidates.",
     "The practical playbook: find shared affinity (alma mater, volunteer group, church, employer), get a warm introduction, then ask for *advice* rather than pitching yourself — a 'golden question' script does double duty as relationship-building and referral-generation.",
     "AI is genuinely useful for two narrow jobs — checking your target role/fit and diagnosing resume/JD keyword gaps — but crosses a line the moment it invents accomplishments you didn't actually do.",
     "Core recommendation: shrink your applicant list and raise your per-application acceptance rate (aim for 1-10%) instead of maximizing volume — quality over quantity, like a diversified portfolio instead of one big bet.",
@@ -38,7 +38,7 @@ THEMES = [
             "Recruiters report the job has gotten worse, not better, because the volume of applications to process has exploded and a large share of it is AI-generated fake or low-signal data.",
             "The reliability gap is real: Avery finds AI gets roughly **66%** of a task right and leaves a third to fix by hand — and in early AI-coding studies Jeremy cites, programmers who reported saving 20-30 hours a week were actually measured making progress 20-30 hours/week *slower* than expected.",
             "Purely mechanical, randomized mass-applying (\"Go apply to a thousand jobs. Don't stop till you're done.\") converts at effectively **0%**, not the 0.01% people assume — throwing more darts doesn't help when the board has moved a thousand feet away.",
-            "Why people keep doing it anyway: mass-applying (or asking an AI agent to do it) delivers an immediate dopamine hit — \"I did something today\" — while real networking (sending messages that may get no reply) doesn't feel good even though it works better.",
+            "Why people keep doing it anyway: mass-applying (or asking an AI agent to do it) delivers an immediate dopamine hit, which Avery describes as \"I did something today\", while real networking (sending messages that may get no reply) doesn't feel good even though it works better.",
         ],
         "quote": {"text": "if we're just applying for random jobs in a completely mechanical way, it's not really .01%, it's 0% period.", "cite": "— Jeremy Schifeling"},
         "watch": None,
@@ -56,7 +56,7 @@ THEMES = [
             "In 2016, a referred candidate was about **10x** more likely to be hired than an online applicant for the same role (Jeremy's figure, discussed relative to Adobe as an example).",
             "By 2026, Jeremy estimates that advantage has grown to roughly **20x**, because AI-assisted mass-applying has pushed online applicant volume far higher than in 2016.",
             "Employers have a rational reason to favor referrals: referred hires are more likely to accept the offer, more likely to stay long-term, and tend to perform better because they were vetted by someone inside.",
-            "Some companies pay real money for this — the highest referral bonus Jeremy saw at Google was **$25,000**; Avery mentions **$500-$1,000** as common, and Jeremy's example of an insider has a **$5,000** bonus waiting.",
+            "Some companies pay real money for this — the top referral bonus when Jeremy worked at Google was **$25,000**, for very specialized skills; Avery mentions **$500-$1,000** as common, and Jeremy's example of an insider has a **$5,000** bonus waiting.",
             "The value is strong enough that some hiring managers now refuse open applications entirely — one company told Avery, when he offered to post a role publicly, no thanks: \"We're only looking for referred\" candidates.",
         ],
         "quote": None,
@@ -76,7 +76,7 @@ THEMES = [
             "Concrete affinity groups that work: shared alma mater, shared employer alumni, volunteer organizations (a LinkedIn search for Googlers who volunteer with Habitat for Humanity finds over 1,000), and even shared religious community — Avery, with about 150,000 followers, says he is likelier to answer people from his university or church.",
             "The psychology behind why this works is a form of generativity — an instinct (possibly evolutionary) to want to help the next generation succeed; Jeremy says a younger person who asks for guidance gives him the sense of leaving a legacy, so he wants to go to bat for them in return.",
             "Even without shared credentials, persistence works: Avery hired someone based in Africa who had commented on his LinkedIn posts every day for six months, perhaps **89** times without payoff. Jeremy calls that the hardest route, since the two had nothing in common.",
-            "You don't need a privileged background for this to work — Avery's own example: he skipped a midterm to attend a STEM job fair and got hired, while a higher-performing classmate who studied instead did not; the intermediate goal (grades, perfect resume) isn't the actual goal (getting noticed by a person).",
+            "You don't need a privileged background for this to work — Avery's own example: he went to a STEM career fair during midterms, got an F on the test and a job from the fair, while a classmate who stayed home to study got an A and struggled to find one; the intermediate goal (grades, perfect resume) isn't the actual goal (getting noticed by a person).",
             "Self-doubt is the main blocker Jeremy sees in the students he works with — people assume they aren't worthy of a referral or that someone else deserves it more, when in reality most organizations badly need the value a motivated new hire can add.",
         ],
         "quote": {"text": "So don't forget that you're giving that gift as well as receiving it.", "cite": "— Jeremy Schifeling"},
@@ -159,7 +159,7 @@ HOT_TAKES = [
 CLAIMS = [
     {"who": "Jeremy Schifeling", "claim": "A referred candidate was about 10x more likely to be hired than an online applicant in 2016", "metric": "referral hiring-probability multiplier", "target": "10x", "by": "2016", "condition": None, "entity": None},
     {"who": "Jeremy Schifeling", "claim": "A referred candidate is now roughly 20x more likely to be hired than an online applicant", "metric": "referral hiring-probability multiplier", "target": "20x", "by": "2026", "condition": None, "entity": None},
-    {"who": "Jeremy Schifeling", "claim": "The highest employee-referral bonus he saw while at Google was $25,000", "metric": "referral bonus", "target": "$25,000", "by": None, "condition": None, "entity": None},
+    {"who": "Jeremy Schifeling", "claim": "The top employee-referral bonus at Google when he worked there was $25,000, for very specialized skills", "metric": "referral bonus", "target": "$25,000", "by": None, "condition": None, "entity": None},
     {"who": "Avery Smith", "claim": "AI solves about two-thirds of a given task well, leaving the remainder needing manual correction", "metric": "AI task-completion rate", "target": "66%", "by": None, "condition": None, "entity": None},
     {"who": "Jeremy Schifeling", "claim": "Programmers who reported saving 20-30 hours/week using AI were measured making progress 20-30 hours/week slower than expected", "metric": "measured vs. perceived AI productivity gain", "target": "20-30 hours/week slower than perceived", "by": None, "condition": None, "entity": None},
     {"who": "Jeremy Schifeling", "claim": "Mechanical, randomized mass-applying to jobs converts at effectively 0%", "metric": "application conversion rate", "target": "0%", "by": None, "condition": None, "entity": None},
@@ -170,7 +170,7 @@ RELATIONS = []
 
 OTHER_NEWS = [
     {"icon": "\U0001F5C2️", "title": "Avery demoed his own platform, Premium Data Jobs, which lists recruiters actively hiring (55 listed at time of recording, with name/title/company/LinkedIn) and 121 premium job postings, ranked partly by which have the fewest public comments so a direct message stands out.", "tag": "Tool"},
-    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: Jeremy Schifeling's own books and podcast on the data job market; an unnamed recruiter's line about advice-and-referrals being reciprocal; a psychology concept (locus of control) and a second concept describing the instinct to help the next generation succeed, both cited without a specific named source.", "tag": "Sources"},
+    {"icon": "\U0001F4DA", "title": "Sources referenced this episode: Jeremy Schifeling's own books and podcast on the data job market; an unnamed recruiter from Avery's channel on advice and referrals leading to each other; a psychology concept (locus of control) and a second concept describing the instinct to help the next generation succeed, both cited without a specific named source.", "tag": "Sources"},
 ]
 
 GLOSSARY = [
