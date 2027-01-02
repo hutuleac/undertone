@@ -228,6 +228,99 @@
    ]
   },
   {
+   "html": "genius-network-highlights_2027-01-01_new-year-2027-what-s-coming-next-in-ai-and-health-peter-diamandis-ray-kurzweil-dan-sullivan.html",
+   "title": "New Year 2027: What's Coming Next in AI and Health | Peter Diamandis, Ray Kurzweil & Dan Sullivan",
+   "channel": "Genius Network Highlights",
+   "date": "2027-01-01",
+   "speakers": "Peter Diamandis, Ray Kurzweil, Dan Sullivan, Steven Kotler, Robin Farmanfarmaian, Celia Black, David Kekich, Joe Polish (host)",
+   "thread_line": "6 threads · longevity escape velocity by 2033 · AI cancer treatment · AI in healthcare · Peter Diamandis on the next 10 years · predictions that hit and missed · Star Trek or Terminator",
+   "category": "life",
+   "region": "",
+   "tags": [
+    "biotech",
+    "energy",
+    "health",
+    "mindset",
+    "policy",
+    "robotics",
+    "software"
+   ],
+   "entities": [
+    {
+     "key": "insilico-medicine",
+     "ticker": null,
+     "display": "Insilico Medicine",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "isomorphic-labs",
+     "ticker": null,
+     "display": "Isomorphic Labs",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "curewise",
+     "ticker": null,
+     "display": "Curewise",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "swiss-rockets",
+     "ticker": null,
+     "display": "Swiss Rockets",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "digital-diagnostics",
+     "ticker": null,
+     "display": "Digital Diagnostics",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null,
+     "color": "green"
+    },
+    {
+     "key": "epic-systems",
+     "ticker": null,
+     "display": "Epic Systems",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "unitedhealth",
+     "ticker": "UNH",
+     "display": "UnitedHealth",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null,
+     "color": "amber"
+    },
+    {
+     "key": "meta",
+     "ticker": "META",
+     "display": "Meta",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null,
+     "color": "amber"
+    }
+   ]
+  },
+  {
    "html": "brighter-with-herbert_2026-12-31_the-tesla-number-analysts-could-be-getting-wrong.html",
    "title": "The Tesla Number Analysts Could Be Getting Wrong",
    "channel": "Brighter with Herbert",

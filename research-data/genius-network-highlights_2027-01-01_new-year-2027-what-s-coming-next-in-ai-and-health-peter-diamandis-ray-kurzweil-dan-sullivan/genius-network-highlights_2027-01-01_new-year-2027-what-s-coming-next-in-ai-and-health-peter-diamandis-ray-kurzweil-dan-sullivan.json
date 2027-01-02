@@ -1,0 +1,624 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "title": "New Year 2027: What's Coming Next in AI and Health | Peter Diamandis, Ray Kurzweil & Dan Sullivan",
+  "channel": "Genius Network Highlights",
+  "speakers": "Peter Diamandis, Ray Kurzweil, Dan Sullivan, Steven Kotler, Robin Farmanfarmaian, Celia Black, David Kekich, Joe Polish (host)",
+  "date": "2027-01-01",
+  "video_url": "https://www.youtube.com/watch?v=7oCU3_Q-CZU",
+  "thread_line": "6 threads · longevity escape velocity by 2033 · AI cancer treatment · AI in healthcare · Peter Diamandis on the next 10 years · predictions that hit and missed · Star Trek or Terminator",
+  "category": "life",
+  "region": ""
+ },
+ "snapshot": [
+  "A mashup of Genius Network talks from **2013 to 2026**, so the year of each forecast matters. Ray Kurzweil's 2018 talk on 3D printing, jobs and abundance is covered in the 2026-12-08 brief from this channel.",
+  "Diamandis (2026) expects AI labs to turn to **health**, because curing diseases wins over the public in a way that solving equations doesn't.",
+  "He cites Kurzweil's date of 2033 for longevity escape velocity, when science adds more than a year of life for every year you live.",
+  "Cancer care is moving to **the individual**: software that searches every trial and physician, and radioactive antibodies built from a sample of your own tumour.",
+  "Farmanfarmaian (2025) gives a working rule for healthcare: generative AI always needs a human in the loop, agentic AI in a controlled setting may not.",
+  "Looking back, Diamandis was most surprised that AI became **free**; Kotler by how far off they were on biofuels and VR.",
+  "They disagree on where it ends: Diamandis sees two possible futures and pushes for the good one, Kotler says history always takes the **middle path**."
+ ],
+ "themes": [
+  {
+   "id": "longevity",
+   "tags": [
+    "health",
+    "biotech"
+   ],
+   "color": "amber",
+   "badge": "Forecast",
+   "status": "SAID IN 2026, SULLIVAN IN 2017",
+   "title": "AI labs turn to health, and lifespans could start outrunning age by 2033",
+   "lead": "Diamandis says labs need cures, not solved equations, to win the public, and cites Kurzweil's 2033 date for longevity escape velocity.",
+   "bullets": [
+    "In 2026 he said the top **5,000 diseases** are likely to be solved within two years, and physics, chemistry, biology and material science within five.",
+    "Longevity escape velocity is the point where each year you live adds **more than a year** to your life. He calls GLP-1s \"the first longevity drug\".",
+    "**Insilico Medicine** has longevity drugs in phase three and 40 drugs in development, he says.",
+    "David Sinclair has finished first human trials of **partial epigenetic reprogramming**. Your 22,000 genes don't change with age, but which ones are switched on does, and the aim is to reset that.",
+    "The Chan Zuckerberg Initiative, Isomorphic and DeepMind are funding a **virtual cell**: a computer model of your cells, from your DNA, showing which drug works for you. He guesses two to three years.",
+    "Dan Sullivan (2017) aims to live to **156**, against a documented record of 122 and a half. Once people change the age they expect to die, he says, \"every thought in their brain starts restructuring\"."
+   ],
+   "quote": {
+    "text": "other than AI, longevity is the biggest marketplace in the world",
+    "cite": "— Peter Diamandis, 2026"
+   },
+   "watch": "Diamandis was one of Insilico's first investors and advisors, and runs a yearly longevity event.",
+   "names": [
+    {
+     "name": "Insilico Medicine",
+     "blurb": "Longevity drugs in phase three, 40 in development.",
+     "who": "Peter Diamandis",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "Isomorphic Labs",
+     "blurb": "One of the groups funding a fully virtual cell.",
+     "who": "Peter Diamandis",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "tags": [
+    "health",
+    "biotech"
+   ],
+   "color": "green",
+   "badge": "Recommendation",
+   "status": "SAID IN 2026",
+   "title": "Curewise and Swiss Rockets show cancer care built around one patient",
+   "lead": "Diamandis says cancer's days are numbered, and points patients to AI that searches every trial and to drugs made from their own tumour.",
+   "bullets": [
+    "**Curewise** takes in your cancer data and searches the world for the trials and physicians that fit your exact cancer. Your own doctor, he says, likely doesn't have all that information.",
+    "Its founder, Steve Brown, is an AI developer who found out he had cancer, then used AI to **diagnose himself** and find treatments around the world.",
+    "**Swiss Rockets** reads your full genome for $200, which shows what might happen, then regularly reads your transcriptome, which shows which genes are active now.",
+    "Its \"torpedoes\" are antibodies built against a sample of your cancer and loaded with **radioactive atoms**, so the radiation goes to the cancer cells even when stage four has spread.",
+    "A third company is building an arm patch, like a glucose monitor, that reads **50 biomarkers** continuously for a month. It uses DNA origami from MIT and Harvard.",
+    "He has blood drawn **every month** to adjust supplements and medicines, but that is one moment in time. The patch would feed a personal AI, and even a kitchen robot, all day."
+   ],
+   "quote": {
+    "text": "I do think cancer's days are very numbered.",
+    "cite": "— Peter Diamandis, 2026"
+   },
+   "watch": "The companies come from his own circle: Curewise's founder is a member of his Abundance group, and the other two presented at his longevity event.",
+   "names": [
+    {
+     "name": "Curewise",
+     "blurb": "Platform that matches a patient's cancer data to trials and physicians worldwide.",
+     "who": "Peter Diamandis",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null
+    },
+    {
+     "name": "Swiss Rockets",
+     "blurb": "Genome and transcriptome reading plus radioactive antibodies aimed at a patient's own cancer.",
+     "who": "Peter Diamandis",
+     "stance": "POSITIVE VIEW",
+     "conviction": "High",
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "healthcare-ai",
+   "tags": [
+    "health",
+    "software"
+   ],
+   "color": "green",
+   "badge": "Framework",
+   "status": "SAID IN 2025",
+   "title": "In healthcare, generative AI needs a human in the loop; agentic AI may not",
+   "lead": "Farmanfarmaian sorts medical AI by what it does (optimize, create or act) and by how far it can be trusted alone.",
+   "bullets": [
+    "**Narrow AI optimizes** one task. Digital Diagnostics reads an eye image in under 60 seconds and answers yes or no on early diabetic retinopathy, which puts it at autonomy level four of five.",
+    "That reliability comes from being narrow: the same program would miss **cataracts**, or an object sticking out of the eye.",
+    "**Generative AI creates**, so it also invents. A medical scribe is only level two because of hallucinations, like the lawyer whose legal brief cited six court cases that didn't exist.",
+    "**Agentic AI acts.** It runs on generative AI, usually sits at level three or four, and can work without a human if it has a goal and a controlled environment.",
+    "Scribes are the first use that clearly makes sense: they transcribe a visit, summarize it for patient and doctor, and fill in paperwork. UnitedHealthcare spends **13 million hours a year** on prior authorizations alone.",
+    "Farmanfarmaian built a scribe for **chiropractors** because Epic and Cerner have locked up the hospital specialties. Dentists, optometrists and podiatrists were open too."
+   ],
+   "quote": {
+    "text": "when we're dealing with generative AI, we always need a human in the loop, always",
+    "cite": "— Robin Farmanfarmaian, 2025"
+   },
+   "watch": "Farmanfarmaian co-founded ChiroScript AI, which sells the kind of scribe described here.",
+   "names": [
+    {
+     "name": "Digital Diagnostics",
+     "blurb": "Example of narrow AI reliable enough to work at level four.",
+     "who": "Robin Farmanfarmaian",
+     "stance": "POSITIVE VIEW",
+     "conviction": "Medium",
+     "horizon": null
+    },
+    {
+     "name": "Epic Systems",
+     "blurb": "A giant that has locked up the hospital specialties, so new scribes need other niches.",
+     "who": "Robin Farmanfarmaian",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    },
+    {
+     "name": "UnitedHealth (UNH)",
+     "blurb": "Spends 13 million hours a year on prior authorizations, work AI can cut.",
+     "who": "Robin Farmanfarmaian",
+     "stance": "CASUAL MENTION",
+     "conviction": null,
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "next-decade",
+   "tags": [
+    "mindset",
+    "robotics"
+   ],
+   "color": "gray",
+   "badge": "Forecast",
+   "status": "SAID IN 2013, 2017, 2019 AND 2026",
+   "title": "Expect a century of change by 2035, because your intuition only counts in straight lines",
+   "lead": "Diamandis repeats Kurzweil's forecast that 2025 to 2035 brings as much progress as 1925 to 2025, which brains built for straight lines miss.",
+   "bullets": [
+    "For scale: in 1925 the **Ford Model T** was the top technology and about 30% of homes had electricity or a phone.",
+    "Kurzweil (2017): 30 steps in a line get you to 30. Thirty doublings get you to **a billion**. Even Nobel Prize winners argue with him from the straight-line view.",
+    "He traces computing power per dollar back to the **1890 census**, long before Moore's Law. Doubling took three years in 1900, two in 1950, 12 months in 2000 and 11 months by 2017.",
+    "Training compute for top models is up **10,000-fold** since the end of 2020, and the price of intelligence fell 99.67% in 18 months, Diamandis said in 2026. He expects it to be effectively free by 2029.",
+    "Also on his 2026 list: humanoid robots at $20,000 to $30,000, superintelligence \"a billionfold\" beyond humans, and high-bandwidth **brain-computer links** by the mid-2030s.",
+    "David Kekich (2013) expected tools a **billion times** more powerful within 30 years, strong enough to intervene in aging.",
+    "Diamandis's filter (2019) is a clear **purpose**: if a new technology serves it, grab it. If not, it is just interesting."
+   ],
+   "quote": {
+    "text": "We think in a local and linear fashion, but the world is global and exponential.",
+    "cite": "— Peter Diamandis, 2019"
+   },
+   "watch": null,
+   "names": null
+  },
+  {
+   "id": "hits-misses",
+   "tags": [
+    "mindset",
+    "energy"
+   ],
+   "color": "amber",
+   "badge": "Looking back",
+   "status": "2026 ON A BOOK FROM 2012",
+   "title": "AI went free faster than anyone guessed; biofuels and VR fell short",
+   "lead": "Diamandis says nearly everything in their 2012 book Abundance scaled. Kotler is more struck by the predictions that were \"wildly off\".",
+   "bullets": [
+    "Diamandis would \"never have predicted free\" for AI that does your coding, writing and research. It **happened faster and bigger** than they expected.",
+    "On his list of things that hit and scaled: **solar**, vertical farms and flying cars.",
+    "Kotler's first miss is **biofuels** from algae. It was hard to bet against Craig Venter, who decoded the human genome, yet it didn't arrive.",
+    "The second is **VR**, which he has followed since the 1990s. He still sees massive potential, but thinks Mark Zuckerberg renamed his company \"maybe a little too soon\".",
+    "Diamandis (2017) forecast 8 billion people online by 2024, up from 3.5 billion: **4.5 billion new customers** wanting health care, education, insurance and banking at almost no cost.",
+    "In the same talk he said the following 10 years would create more wealth than the past century and make the **Forbes list** radically different.",
+    "In 2019 he expected that decade to bring the turning point for **autonomous cars**, Uber's flying vehicles, and trials pointing to 10 to 20 extra healthy years."
+   ],
+   "quote": {
+    "text": "I'm actually more surprised by stuff we talked about that didn't get there yet.",
+    "cite": "— Steven Kotler, 2026"
+   },
+   "watch": null,
+   "names": [
+    {
+     "name": "Meta (META)",
+     "blurb": "Renamed itself around VR maybe a little too soon.",
+     "who": "Steven Kotler",
+     "stance": "UNCERTAIN",
+     "conviction": "Low",
+     "horizon": null
+    }
+   ]
+  },
+  {
+   "id": "two-futures",
+   "tags": [
+    "mindset",
+    "policy"
+   ],
+   "color": "amber",
+   "badge": "Open disagreement",
+   "status": "SAID IN 2018 AND 2026",
+   "title": "Star Trek, Terminator or the middle path: Diamandis and Kotler disagree",
+   "lead": "Diamandis says both futures are possible and we must steer to the good one. Kotler calls that fear-based and expects the usual middle.",
+   "bullets": [
+    "**Diamandis:** you aim where your mind is, so leaders must keep describing the future they want. He puts his XPRIZE work, investments and entrepreneurs behind the Star Trek version.",
+    "**Kotler:** apocalypse and utopia are both extremes, and history lands in between \"every single time\". Saying this time is different is \"historically ignorant\".",
+    "Kotler's reason: when the brain can't see past a point, it **defaults to the extremes**. Knowing that helps you sleep at night.",
+    "**Celia Black** (2018) says no Terminator: people and machines merge gradually, as AI in the phone becomes more embedded and less visible.",
+    "Connor Blakley, from the audience, asked what happens when **bad actors** get the technology. Black answered that people have found solutions to every dangerous technology so far.",
+    "Black's advice for a future you can't picture is to watch the **small steps**. The smartphone had them, and so do driverless cars and medicine. Read, talk to people, and do your own research.",
+    "Diamandis warns against feeling that AI is happening **to you and not for you**, because fear is the worst place to meet the future from."
+   ],
+   "quote": {
+    "text": "historically, every single time, it's the middle path",
+    "cite": "— Steven Kotler, 2026"
+   },
+   "watch": "Not settled between them. Diamandis invests in the technologies he is optimistic about.",
+   "names": null
+  }
+ ],
+ "takeaways": [
+  {
+   "icon": "🎂",
+   "tag": "Longevity",
+   "title": "Write down the age you expect to reach, then ask whether your habits match a longer number."
+  },
+  {
+   "icon": "🧬",
+   "tag": "Health",
+   "title": "If someone close has cancer, use AI to list matching trials and specialists, and take the list to their doctor."
+  },
+  {
+   "icon": "🛑",
+   "tag": "AI safety",
+   "title": "Keep a person checking anything generative AI writes where a mistake is costly."
+  },
+  {
+   "icon": "📈",
+   "tag": "Forecasting",
+   "title": "Before judging a new technology, check how fast it doubles rather than how good it is today."
+  },
+  {
+   "icon": "🧭",
+   "tag": "Purpose",
+   "title": "Write your purpose in one sentence and use it to decide which new tools deserve your time."
+  }
+ ],
+ "hot_takes": [
+  {
+   "take": "We're likely to solve the top 5,000 diseases in the next two years.",
+   "cite": "— Peter Diamandis, 2026",
+   "theme": "longevity",
+   "why": "dated, huge"
+  },
+  {
+   "take": "I would argue that a hallucination in generative AI isn't necessarily a bug, but a feature.",
+   "cite": "— Robin Farmanfarmaian, 2025",
+   "theme": "healthcare-ai",
+   "why": "contrarian"
+  },
+  {
+   "take": "I think it's historically ignorant to say, okay, this time we're the anomaly.",
+   "cite": "— Steven Kotler, 2026",
+   "theme": "two-futures",
+   "why": "against the whole stage"
+  },
+  {
+   "take": "I think Mark Zuckerberg changed his company's name maybe a little too soon.",
+   "cite": "— Steven Kotler, 2026",
+   "theme": "hits-misses",
+   "why": "names a person"
+  },
+  {
+   "take": "I have a goal of living to 156 and I'm not halfway there.",
+   "cite": "— Dan Sullivan, 2017",
+   "theme": "longevity",
+   "why": "beyond the human record"
+  },
+  {
+   "take": "We're at AGI right now.",
+   "cite": "— Peter Diamandis, 2026",
+   "theme": "next-decade",
+   "why": "disputed"
+  }
+ ],
+ "claims": [
+  {
+   "who": "Ray Kurzweil (cited by Peter Diamandis)",
+   "claim": "Access to extraordinary AI is effectively free by 2029 (cited in 2026)",
+   "metric": "cost of AI",
+   "target": "effectively free",
+   "by": "2029",
+   "condition": null,
+   "entity": null,
+   "theme": "next-decade"
+  },
+  {
+   "who": "Ray Kurzweil (cited by Peter Diamandis)",
+   "claim": "Longevity escape velocity arrives by 2033 (cited in 2026)",
+   "metric": "longevity escape velocity",
+   "target": "more than a year gained per year lived",
+   "by": "2033",
+   "condition": null,
+   "entity": null,
+   "theme": "longevity"
+  },
+  {
+   "who": "Ray Kurzweil (cited by Peter Diamandis)",
+   "claim": "2025 to 2035 brings as much progress as 1925 to 2025",
+   "metric": "technological progress",
+   "target": "a century's worth",
+   "by": "2035",
+   "condition": null,
+   "entity": null,
+   "theme": "next-decade"
+  },
+  {
+   "who": "Peter Diamandis",
+   "claim": "AI solves the top 5,000 diseases within two years (said in 2026)",
+   "metric": "diseases solved",
+   "target": "5,000",
+   "by": "2028",
+   "condition": null,
+   "entity": null,
+   "theme": "longevity"
+  },
+  {
+   "who": "Peter Diamandis",
+   "claim": "AI solves physics, chemistry, biology and material science within five years (said in 2026)",
+   "metric": "scientific fields solved",
+   "target": "physics, chemistry, biology, materials",
+   "by": "2031",
+   "condition": null,
+   "entity": null,
+   "theme": "longevity"
+  },
+  {
+   "who": "Peter Diamandis",
+   "claim": "A virtual model of a person's own cell exists in two to three years, though he is unsure of the timing (said in 2026)",
+   "metric": "virtual cell",
+   "target": "working model",
+   "by": "2029",
+   "condition": null,
+   "entity": null,
+   "theme": "longevity"
+  },
+  {
+   "who": "Peter Diamandis",
+   "claim": "Humanoid robots become accessible at $20,000 to $30,000 (said in 2026)",
+   "metric": "humanoid robot price",
+   "target": "$20,000-30,000",
+   "by": null,
+   "condition": null,
+   "entity": null,
+   "theme": "next-decade"
+  },
+  {
+   "who": "Ray Kurzweil (cited by Peter Diamandis)",
+   "claim": "High-bandwidth brain-computer interfaces arrive by the mid-2030s",
+   "metric": "brain-computer interface",
+   "target": "high bandwidth",
+   "by": "mid-2030s",
+   "condition": null,
+   "entity": null,
+   "theme": "next-decade"
+  },
+  {
+   "who": "Dario Amodei (cited by Peter Diamandis)",
+   "claim": "Human lifespan doubles in the next 5 to 10 years (cited in 2026)",
+   "metric": "human lifespan",
+   "target": "doubled",
+   "by": "5-10 years",
+   "condition": null,
+   "entity": null,
+   "theme": "longevity"
+  },
+  {
+   "who": "Robin Farmanfarmaian",
+   "claim": "Level five AI autonomy probably exists within the next few years (said in 2025)",
+   "metric": "AI autonomy level",
+   "target": "level five",
+   "by": "next few years",
+   "condition": null,
+   "entity": null,
+   "theme": "healthcare-ai"
+  },
+  {
+   "who": "Peter Diamandis",
+   "claim": "The Forbes 500 list is radically different 10 years on (said in 2017)",
+   "metric": "Forbes 500 list",
+   "target": "radically different",
+   "by": "2027",
+   "condition": null,
+   "entity": null,
+   "theme": "hits-misses"
+  },
+  {
+   "who": "David Kekich",
+   "claim": "Tools are a billion times more powerful in 30 years (said in 2013)",
+   "metric": "technology power per dollar",
+   "target": "1,000,000,000x",
+   "by": "2043",
+   "condition": null,
+   "entity": null,
+   "theme": "next-decade"
+  }
+ ],
+ "relations": [],
+ "other_news": [
+  {
+   "icon": "🐺",
+   "title": "**Colossal** has brought back the dire wolf, announced six species and has 15 to 20 more planned. Diamandis, an early investor, says AI can now design living things letter by letter (2026).",
+   "tag": "Synthetic biology"
+  },
+  {
+   "icon": "💧",
+   "title": "Technology turns scarce things abundant, Diamandis argued in 2017: an **XPRIZE** to draw 20 liters of clean water from air for a family, 8,000 times more solar energy than we use, platinum from asteroids. Only time stays scarce.",
+   "tag": "Abundance"
+  },
+  {
+   "icon": "🧸",
+   "title": "In 2019 he saw **$5 machine-learning chips** in China going into toys that know a child's name, a sign of everything becoming smart.",
+   "tag": "AI"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Longevity escape velocity",
+   "def": "The point where science adds more than a year of life expectancy for each year that passes."
+  },
+  {
+   "term": "Epigenome",
+   "def": "The layer above your genes that controls which are switched on or off."
+  },
+  {
+   "term": "Transcriptome",
+   "def": "The set of genes active in your body right now, read from messenger RNA."
+  },
+  {
+   "term": "Virtual cell",
+   "def": "A computer model of a cell, used to test how a drug would work on it."
+  },
+  {
+   "term": "DNA origami",
+   "def": "Folding DNA into tiny shapes, here used as a sensor."
+  },
+  {
+   "term": "Human in the loop",
+   "def": "A person who checks the AI's output before it counts."
+  },
+  {
+   "term": "Massively transformative purpose",
+   "def": "Diamandis's term for the big aim that decides which technologies you take up."
+  }
+ ],
+ "playbook": [
+  {
+   "name": "Change the age in your head",
+   "when": "once, about 15 minutes",
+   "steps": [
+    "Say the age you expect to die at.",
+    "Describe how you want to be one year before that.",
+    "If you were really in that shape, ask how many more years you would live.",
+    "Pick one exact number, and add it to get your new age."
+   ],
+   "who": "Dan Sullivan",
+   "theme": "longevity"
+  },
+  {
+   "name": "Purpose filter for new technology",
+   "when": "whenever something new appears",
+   "steps": [
+    "Define your purpose, and the big projects inside it.",
+    "Keep updating yourself on what is now possible.",
+    "If a new technology helps your purpose, apply it.",
+    "If it doesn't, read about it and move on."
+   ],
+   "who": "Peter Diamandis",
+   "theme": "next-decade"
+  },
+  {
+   "name": "Decide when AI needs a human in the loop",
+   "ai": "business",
+   "kind": "tip",
+   "when": "before automating a task",
+   "what": "If the AI writes or creates, always have a person check it. Let an agent act alone only with a clear goal in a controlled environment.",
+   "steps": [],
+   "tool": null,
+   "who": "Robin Farmanfarmaian",
+   "theme": "healthcare-ai"
+  },
+  {
+   "name": "Search trials and specialists for one exact cancer",
+   "ai": "everyday",
+   "kind": "tool",
+   "when": "after a diagnosis",
+   "what": "Enter the patient's cancer data and get matching trials and physicians worldwide. Diamandis recommends it; its founder is in his Abundance group.",
+   "steps": [],
+   "tool": "Curewise",
+   "who": "Peter Diamandis",
+   "theme": "cancer"
+  }
+ ],
+ "references": [
+  {
+   "kind": "article",
+   "name": "Solve Everything",
+   "by": "Peter Diamandis",
+   "note": "Paper he wrote with Alex Wissner-Gross: AI solves math first, then physics, chemistry, biology and materials."
+  },
+  {
+   "kind": "book",
+   "name": "The Singularity Is Near",
+   "by": "Celia Black",
+   "note": "Ray Kurzweil's book, for the idea that humans and machines merge."
+  },
+  {
+   "kind": "book",
+   "name": "Abundance",
+   "by": "Peter Diamandis",
+   "note": "His 2012 book with Steven Kotler, the source of the predictions they look back on."
+  },
+  {
+   "kind": "tool",
+   "name": "Curewise",
+   "by": "Peter Diamandis",
+   "note": "One of two companies in his blog post for people who write to him about a loved one with cancer."
+  },
+  {
+   "kind": "person",
+   "name": "David Sinclair",
+   "by": "Peter Diamandis",
+   "note": "For first human trials of partial epigenetic reprogramming."
+  },
+  {
+   "kind": "person",
+   "name": "Mark Cuban",
+   "by": "Connor Blakley",
+   "note": "Quoted on preparing for military AI even at a 1% chance."
+  }
+ ],
+ "leads": [
+  {
+   "name": "Insilico Medicine",
+   "heard": null,
+   "who": "Peter Diamandis",
+   "tie": "invested",
+   "sector": "biotech",
+   "what": "AI drug developer with longevity drugs in phase three and 40 drugs in development; also an advisor.",
+   "quote": "I was one of his first investors and advisors",
+   "theme": "longevity"
+  },
+  {
+   "name": "Colossal Biosciences",
+   "heard": null,
+   "who": "Peter Diamandis",
+   "tie": "invested",
+   "sector": "biotech",
+   "what": "Designs genomes with AI to bring back extinct animals: dire wolf done, six species announced, 15 to 20 more in the pipeline.",
+   "quote": "I was one of the first investors in a company called Colossal, the de-extinction company with Ben Lamm",
+   "theme": null
+  },
+  {
+   "name": "NeoGenesis Capital",
+   "heard": null,
+   "who": "Peter Diamandis",
+   "tie": "founded",
+   "sector": "biotech",
+   "what": "Fund launched in 2026 with Yianni Psaltis, presented alongside Colossal's AI and synthetic biology platform.",
+   "quote": "launched a uh a fund called NeoGenesis Capital",
+   "theme": null
+  },
+  {
+   "name": "ChiroScript AI",
+   "heard": null,
+   "who": "Robin Farmanfarmaian",
+   "tie": "founded",
+   "sector": "health",
+   "what": "AI scribe for chiropractors that transcribes visits and fills in paperwork; one of two companies co-founded the year before, the other not named.",
+   "quote": "One is called ChiroScript AI, and it's a generative AI scribe specifically for chiropractors",
+   "theme": "healthcare-ai"
+  },
+  {
+   "name": null,
+   "heard": "continuity",
+   "who": "Peter Diamandis",
+   "tie": "knows_of",
+   "sector": "health",
+   "what": "Arm patch reading 50 blood biomarkers continuously for a month, based on DNA origami from MIT and Harvard; presented at his longevity event.",
+   "quote": "they're building it to read 50 different biomarkers in your bloodstream",
+   "theme": "cancer"
+  }
+ ]
+}
